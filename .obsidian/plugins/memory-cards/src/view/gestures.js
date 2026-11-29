@@ -46,8 +46,7 @@ function bindSwipe(stage, card, h) {
       h.onDragStart();
     }
     s.dx = dx;
-    const p = Math.max(-1, Math.min(1, dx / (stage.clientWidth || 360)));
-    card.style.transform = `perspective(900px) translateX(${dx}px) rotateY(${p * 16}deg) rotateZ(${p * 2.5}deg)`;
+    card.style.transform = `translateX(${dx}px)`;
     e.preventDefault();
   };
 
@@ -66,7 +65,7 @@ function bindSwipe(stage, card, h) {
       h.onCommit(g.dx < 0 ? 1 : -1, g.dx);
     } else {
       card.animate(
-        [{ transform: card.style.transform }, { transform: "perspective(900px) translateX(0)" }],
+        [{ transform: card.style.transform }, { transform: "translateX(0)" }],
         { duration: MOTION.snapBack, easing: "cubic-bezier(.2,1.3,.4,1)" },
       );
       card.style.transform = "";

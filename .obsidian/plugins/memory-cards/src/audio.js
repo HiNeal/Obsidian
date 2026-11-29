@@ -79,22 +79,20 @@ class Player {
     this.abort = null;
   }
 
+  ensureAudio() {
+    if (!this.audio) {
+      this.audio = new Audio();
+      this.audio.preload = "auto";
+    }
+    return this.audio;
+  }
+
   stop() {
     this.generation++;
     if (this.abort) { this.abort(); this.abort = null; }
-    this.release();
-  }
-
-  /** 去掉 src 后必须 load() 一次, 媒体元素才会真正丢掉已缓冲的数据和解码器。 */
-  release() {
-    const audio = this.audio;
-    this.audio = null;
-    if (!audio) return;
-    try {
-      audio.pause();
-      audio.removeAttribute("src");
-      audio.load();
-    } catch (e) { /* 已释放 */ }
+    if (this.audio) {
+      try { this.audio.pause(); } catch (e) { /* ignore */ }
+    }
   }
 
   /** 依次播放; 全部结束 (坏文件跳过) 返回 true, 被 stop() 打断返回 false。 */
@@ -110,20 +108,21 @@ class Player {
 
   playOne(url) {
     return new Promise((resolve) => {
-      const audio = new Audio(url);
+      const audio = this.ensureAudio();
       let timer = null;
       const finish = () => {
         clearTimeout(timer);
         audio.onended = audio.onerror = null;
         if (this.abort === finish) this.abort = null;
-        if (this.audio === audio) this.release(); // 播完也释放, 不留着上一条录音
+        try { audio.pause(); } catch (e) { /* ignore */ }
         resolve();
       };
       timer = setTimeout(finish, AUDIO_ITEM_TIMEOUT);
       audio.onended = finish;
       audio.onerror = finish;
-      this.audio = audio;
       this.abort = finish;
+      if (audio.src !== url) audio.src = url;
+      else audio.currentTime = 0;
       audio.play().catch(finish);
     });
   }

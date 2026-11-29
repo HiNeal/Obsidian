@@ -4127,6 +4127,74 @@ class TableSoundPlugin extends Plugin {
       }
     });
 
+    // 移动端表格模式：轻点有发音行的任意一列单元格都直接播放本行读音，不唤起软键盘（滑动滚动照常放行）
+    if (typeof document !== "undefined") {
+      let mobileTap = null;
+      let lastHandledTap = { td: null, time: 0 };
+      const toElement = (target) => (target && target.nodeType === 1 ? target : target && target.parentElement);
+      const resolveRowAudio = (target) => {
+        if (!document.body || !document.body.classList.contains("is-mobile")) return null;
+        const el = toElement(target);
+        if (!el || typeof el.closest !== "function") return null;
+        if (el.closest(".audio-playback-btn, a, button, input, textarea")) return null;
+        const td = el.closest("td");
+        if (!td) return null;
+        if (td.hasAttribute("data-audio-bound") && typeof td.__tableSoundPlayFn === "function") {
+          return { td, audioCell: td };
+        }
+        const row = td.closest("tr");
+        const audioCell = row && row.querySelector("td[data-audio-bound]");
+        if (!audioCell || typeof audioCell.__tableSoundPlayFn !== "function") return null;
+        return { td, audioCell };
+      };
+      this.registerDomEvent(document, "touchstart", (e) => {
+        if (!e.touches || e.touches.length !== 1) { mobileTap = null; return; }
+        const hit = resolveRowAudio(e.target);
+        if (!hit) { mobileTap = null; return; }
+        const t = e.touches[0];
+        mobileTap = { ...hit, x: t.clientX, y: t.clientY, moved: false };
+      }, { capture: true, passive: true });
+      this.registerDomEvent(document, "touchmove", (e) => {
+        if (!mobileTap || !e.touches || !e.touches[0]) return;
+        const t = e.touches[0];
+        if (Math.hypot(t.clientX - mobileTap.x, t.clientY - mobileTap.y) > 8) mobileTap.moved = true;
+      }, { capture: true, passive: true });
+      this.registerDomEvent(document, "touchend", (e) => {
+        const tap = mobileTap;
+        mobileTap = null;
+        if (!tap || tap.moved) return;
+        const hit = resolveRowAudio(e.target);
+        if (hit && hit.td !== tap.td) return;
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        lastHandledTap = { td: tap.td, time: Date.now() };
+        if (document.activeElement && typeof document.activeElement.blur === "function") {
+          document.activeElement.blur();
+        }
+        tap.audioCell.__tableSoundPlayFn();
+      }, { capture: true, passive: false });
+      this.registerDomEvent(document, "touchcancel", () => { mobileTap = null; }, { capture: true, passive: true });
+      const swallowAfterTap = (e) => {
+        if (!lastHandledTap.td || Date.now() - lastHandledTap.time > 500) return;
+        const el = toElement(e.target);
+        const td = el && el.closest && el.closest("td");
+        if (td === lastHandledTap.td) {
+          e.preventDefault();
+          e.stopPropagation();
+          e.stopImmediatePropagation();
+        }
+      };
+      for (const evt of ["pointerup", "mousedown", "mouseup", "click"]) {
+        this.registerDomEvent(document, evt, swallowAfterTap, { capture: true });
+      }
+      this.registerDomEvent(document, "focusin", (e) => {
+        if (!lastHandledTap.td || Date.now() - lastHandledTap.time > 500) return;
+        const el = toElement(e.target);
+        if (el && typeof el.blur === "function") el.blur();
+      }, { capture: true });
+    }
+
     // Debounce table processing while Markdown views update.
     this.requestUpdate = (immediate = false, tables = null) => {
       if (tables === null) {

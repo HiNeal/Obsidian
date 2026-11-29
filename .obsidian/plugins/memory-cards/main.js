@@ -1063,22 +1063,20 @@ class Player {
     this.abort = null;
   }
 
+  ensureAudio() {
+    if (!this.audio) {
+      this.audio = new Audio();
+      this.audio.preload = "auto";
+    }
+    return this.audio;
+  }
+
   stop() {
     this.generation++;
     if (this.abort) { this.abort(); this.abort = null; }
-    this.release();
-  }
-
-  /** 去掉 src 后必须 load() 一次, 媒体元素才会真正丢掉已缓冲的数据和解码器。 */
-  release() {
-    const audio = this.audio;
-    this.audio = null;
-    if (!audio) return;
-    try {
-      audio.pause();
-      audio.removeAttribute("src");
-      audio.load();
-    } catch (e) { /* 已释放 */ }
+    if (this.audio) {
+      try { this.audio.pause(); } catch (e) { /* ignore */ }
+    }
   }
 
   /** 依次播放; 全部结束 (坏文件跳过) 返回 true, 被 stop() 打断返回 false。 */
@@ -1094,20 +1092,21 @@ class Player {
 
   playOne(url) {
     return new Promise((resolve) => {
-      const audio = new Audio(url);
+      const audio = this.ensureAudio();
       let timer = null;
       const finish = () => {
         clearTimeout(timer);
         audio.onended = audio.onerror = null;
         if (this.abort === finish) this.abort = null;
-        if (this.audio === audio) this.release(); // 播完也释放, 不留着上一条录音
+        try { audio.pause(); } catch (e) { /* ignore */ }
         resolve();
       };
       timer = setTimeout(finish, AUDIO_ITEM_TIMEOUT);
       audio.onended = finish;
       audio.onerror = finish;
-      this.audio = audio;
       this.abort = finish;
+      if (audio.src !== url) audio.src = url;
+      else audio.currentTime = 0;
       audio.play().catch(finish);
     });
   }
@@ -2036,7 +2035,7 @@ class CardView extends ItemView {
 
   // ==================== 渲染 ====================
 
-  render({ keepReveal = false, deferLayout = true } = {}) {
+  render({ keepReveal = false, deferLayout = true, save = true } = {}) {
     const card = this.session.card;
     const prefs = this.prefs;
     const wasRevealed = this.face.revealed;
@@ -2050,7 +2049,7 @@ class CardView extends ItemView {
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });
       else { this.face.fit(); this.placeDict(); }
-      this.saveProgress();
+      if (save) this.saveProgress();
     }
     this.syncDict(card, keepReveal);
     this.progress.set(this.session.index, this.session.size);
@@ -2104,45 +2103,36 @@ class CardView extends ItemView {
     const card = this.face.el;
     const quick = reduceMotion();
     const width = this.stage.clientWidth || 360;
-    const out = -direction * width * 1.05;
-    const outEnd = `perspective(900px) translateX(${out}px) rotateY(${-direction * 22}deg)`;
-
-    // 不用 fill: "forwards" 保持动画终点: 那样的动画效果可能残留在卡片上 (浏览器不再列出,
-    // 却一直盖住样式), 表现为卡片永久透明。做法是先把行内样式设成终点, 动画只负责过程;
-    // 无论动画完成、被取消还是渲染出错, finally 都把卡片还原成可见。
-    const outDuration = quick ? 1 : fromDx ? MOTION.outSwipe : MOTION.outTap;
-    const inDuration = quick ? 1 : MOTION.in;
+    const inDuration = quick ? 1 : 160;
+    const startX = direction * Math.min(width * 0.22, 90);
+    let spoke = false;
     try {
-      card.style.transform = outEnd;
-      card.style.opacity = "0";
-      await settle(card.animate(
-        [
-          { transform: `perspective(900px) translateX(${fromDx}px)`, opacity: 1 },
-          { transform: outEnd, opacity: 0 },
-        ],
-        { duration: outDuration, easing: "cubic-bezier(.4,0,.8,.6)" },
-      ), outDuration);
-      if (this.closed) return;
-
       this.session.advance(direction, this.arrangePrefs());
-      this.render({ deferLayout: false });
-
+      this.render({ deferLayout: false, save: false });
       card.style.transform = "";
       card.style.opacity = "";
-      await settle(card.animate(
+      const inAnim = card.animate(
         [
-          { transform: `perspective(900px) translateX(${-out * 0.5}px) rotateY(${direction * 18}deg)`, opacity: 0 },
-          { transform: "perspective(900px) translateX(0) rotateY(0)", opacity: 1 },
+          { transform: `translateX(${startX}px)`, opacity: 0.6 },
+          { transform: "translateX(0)", opacity: 1 },
         ],
-        { duration: inDuration, easing: "cubic-bezier(.2,1.15,.35,1)" },
-      ), inDuration);
+        { duration: inDuration, easing: "cubic-bezier(.22,1,.36,1)" },
+      );
+      if (!this.closed && !this.autoplay.on) {
+        spoke = true;
+        requestAnimationFrame(() => { if (!this.closed) this.speakCurrent(); });
+      }
+      await settle(inAnim, inDuration);
     } finally {
       card.getAnimations().forEach((a) => a.cancel());
       card.style.transform = "";
       card.style.opacity = "";
       this.transitioning = false;
     }
-    if (!this.closed) this.startCardCycle();
+    if (!this.closed) {
+      this.saveProgress();
+      this.startCardCycle({ speak: !spoke });
+    }
   }
 
   jumpTo(index) {
@@ -3352,8 +3342,7 @@ function bindSwipe(stage, card, h) {
       h.onDragStart();
     }
     s.dx = dx;
-    const p = Math.max(-1, Math.min(1, dx / (stage.clientWidth || 360)));
-    card.style.transform = `perspective(900px) translateX(${dx}px) rotateY(${p * 16}deg) rotateZ(${p * 2.5}deg)`;
+    card.style.transform = `translateX(${dx}px)`;
     e.preventDefault();
   };
 
@@ -3372,7 +3361,7 @@ function bindSwipe(stage, card, h) {
       h.onCommit(g.dx < 0 ? 1 : -1, g.dx);
     } else {
       card.animate(
-        [{ transform: card.style.transform }, { transform: "perspective(900px) translateX(0)" }],
+        [{ transform: card.style.transform }, { transform: "translateX(0)" }],
         { duration: MOTION.snapBack, easing: "cubic-bezier(.2,1.3,.4,1)" },
       );
       card.style.transform = "";
