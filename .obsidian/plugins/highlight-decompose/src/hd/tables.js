@@ -144,9 +144,10 @@ function markScoreHighlight(table) {
   const wordCol = wordColumnIndex(table);
   for (const row of table.querySelectorAll("tbody tr")) {
     const cell = row.cells[wordCol];
-    if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor")) continue;
+    if (!cell || cell.tagName !== "TD") continue;
     const scored = scoreOf(row.cells[scoreCol]) >= 1;
     cell.classList.toggle("hd-scored", scored);
+    if (cell.querySelector(".cm-editor")) continue;
     if (scored) wrapScoreMark(cell);
     else unwrapScoreMark(cell);
   }

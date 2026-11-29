@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/b. 剑雅阅读真题/01-自然地理.md",
+  "lastDeck": "a. language/02. word/b. 剑雅阅读真题/05-学校教育.md",
   "recent": [
+    "a. language/02. word/b. 剑雅阅读真题/05-学校教育.md",
+    "a. language/02. word/b. 剑雅阅读真题/03-动物保护.md",
+    "a. language/02. word/b. 剑雅阅读真题/02-植物研究.md",
     "a. language/02. word/b. 剑雅阅读真题/01-自然地理.md",
     "a. language/02. word/b. 剑雅阅读真题/20-行为动作.md",
-    "a. language/02. word/b. 剑雅阅读真题/03-动物保护.md",
-    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
-    "a. language/09. speaking/常用口语/常见词组、翻译、例句600.md",
-    "a. language/09. speaking/常用口语/a. 常用英语500句.md"
+    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -20,13 +20,13 @@
       "dictation": false
     },
     "a. language/02. word/b. 剑雅阅读真题/01-自然地理.md": {
-      "progress": 41,
+      "progress": 5,
       "dictation": false,
       "contentMode": "meaningUnit",
       "focus": false,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "spray",
+        "word": "archipelago",
         "occurrence": 0
       }
     },
@@ -269,12 +269,13 @@
       "progress": 0
     },
     "a. language/02. word/b. 剑雅阅读真题/03-动物保护.md": {
-      "progress": 7,
+      "progress": 16,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "fledgling",
+        "word": "cod",
         "occurrence": 0
-      }
+      },
+      "order": "loop"
     },
     "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md": {
       "progress": 0,
@@ -466,10 +467,10 @@
       }
     },
     "a. language/02. word/b. 剑雅阅读真题/05-学校教育.md": {
-      "progress": 70,
+      "progress": 10,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "specialise",
+        "word": "treatise",
         "occurrence": 0
       }
     },
@@ -774,6 +775,15 @@
         "word": "scale",
         "occurrence": 0
       }
+    },
+    "a. language/02. word/b. 剑雅阅读真题/02-植物研究.md": {
+      "progress": 4,
+      "bookmark": {
+        "tableKey": "[\"\",\"单词\",1]",
+        "word": "pollination",
+        "occurrence": 0
+      },
+      "order": "loop"
     }
   },
   "prefsVersion": 2,

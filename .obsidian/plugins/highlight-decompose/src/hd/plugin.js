@@ -74,6 +74,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupDoubleClickHighlight();
     this.setupAudioSeek();
     this.setupReadingWords();
+    this.setupScoreCellEditorHighlight();
     this.setupHighlightVisibility();
     this.registerMarkdownPostProcessor(async (el, ctx) => {
       if (!isInScope(ctx.sourcePath)) return;
