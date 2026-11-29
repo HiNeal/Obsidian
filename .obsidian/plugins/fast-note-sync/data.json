@@ -1,6 +1,6 @@
 {
   "syncEnabled": true,
-  "configSyncEnabled": true,
+  "configSyncEnabled": false,
   "logEnabled": "off",
   "startupDelay": 500,
   "offlineSyncStrategy": "",

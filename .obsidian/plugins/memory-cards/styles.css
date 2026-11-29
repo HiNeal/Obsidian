@@ -322,12 +322,20 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .mc-card.is-concealed .mc-root-annotations { visibility: hidden; }
 
 .mc-divider {
+  position: relative;
+  z-index: 1;
   flex-shrink: 0;
   width: 28px;
   height: 2px;
   margin: 0 auto;
   border-radius: 2px;
   background: var(--mc-hair);
+}
+/* 扩大分割线周围的悬浮命中区, 覆盖单词与释义之间的留白, 避免 2px 细线难以触发或移动途中闪退 */
+.mc-divider::before {
+  content: "";
+  position: absolute;
+  inset: -22px -60px -20px;
 }
 
 .mc-lower {
@@ -969,6 +977,7 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
   .mc-card-under { display: none; }
   .mc-upper { align-items: center; padding: 20px; }
   .mc-divider { width: 2px; height: 28px; margin: auto 0; background: repeating-linear-gradient(to bottom, var(--mc-hair) 0 4px, transparent 4px 7px); }
+  .mc-divider::before { inset: -40px -20px; }
   .mc-lower { justify-content: center; padding: 20px; -webkit-mask-image: none; mask-image: none; }
 }
 

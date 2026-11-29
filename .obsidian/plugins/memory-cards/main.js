@@ -2702,8 +2702,8 @@ module.exports = { StudySession, arrangeDeck };
 const { meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml } = require("../text");
 
 const SCORE_LINGER = 900; // 最后一次操作后停留多久再收起 (毫秒)
-const LEAVE_GRACE = 500; // 离开单词后留多久再收起, 够鼠标穿过释义移到悬浮卡上 (毫秒)
-const PEEK_DELAY = 0; // 鼠标停在单词上立即浮出英意与意群 (毫秒)
+const LEAVE_GRACE = 500; // 离开触发区后留多久再收起, 够鼠标移到悬浮卡上 (毫秒)
+const PEEK_DELAY = 0; // 鼠标停在单词、分割线或释义上立即浮出英意与意群 (毫秒)
 
 // 标注和单词随同一张卡片变换, 必须使用布局坐标, 避免翻页旋转影响测量。
 function layoutBox(el, ancestor) {
@@ -2729,13 +2729,13 @@ class CardFace {
     this.wordEl = upper.createDiv("mc-word");
     this.annotationEl = upper.createDiv("mc-root-annotations");
     this.rootAnnotations = [];
-    this.el.createDiv("mc-divider");
+    this.dividerEl = this.el.createDiv("mc-divider");
     const lower = this.el.createDiv("mc-lower");
     this.meaningEl = lower.createDiv("mc-meaning");
     this.examplesEl = this.el.createDiv("mc-examples is-hidden");
     this.exampleWordsEl = this.examplesEl.createDiv("mc-example-words");
     this.hintEl = this.el.createDiv("mc-hint");
-    // 悬浮卡: 鼠标停在单词上时, 在释义下面浮出另一张卡片 (顶边贴释义底部, 三角指向释义中间),
+    // 悬浮卡: 鼠标停在单词、分割线或释义上时, 在释义下面浮出另一张卡片 (顶边贴释义底部, 三角指向释义中间),
     // 顶行单词 + 音标, 下面依次是意群、记忆、英意 (ODE 英文释义); 只认鼠标, 触屏不触发
     this.peekEl = this.el.createDiv("mc-peek");
     this.peekBody = this.peekEl.createDiv("mc-peek-body");
@@ -2770,15 +2770,15 @@ class CardFace {
       this.pointer = { x: e.clientX, y: e.clientY };
     };
     this.el.ownerDocument.addEventListener("pointermove", this.onPointerMove, true);
-    // 只在鼠标停在单词本身 (.mc-word-text) 上时浮出; 单词每次换卡重建, 用事件委托
-    const onWord = (t) => Boolean(t && t.closest && t.closest(".mc-word-text"));
+    // 鼠标停在单词 (.mc-word-text)、分割线 (.mc-divider) 或释义 (.mc-meaning) 上时浮出; 单词每次换卡重建, 用事件委托
+    const inTrigger = (t) => this.inTrigger(t);
     const inPeek = (t) => Boolean(t && this.peekEl.contains(t));
-    // 回到单词或进入悬浮卡: 取消收起
+    // 回到触发区或进入悬浮卡: 取消收起
     const stay = () => {
       clearTimeout(this.leaveTimer);
       this.hovering = true;
     };
-    // 离开单词或悬浮卡: 默认立即收起; 只有鼠标向下移动离开时才留 LEAVE_GRACE 毫秒, 让鼠标移到下方的悬浮卡上
+    // 离开触发区或悬浮卡: 默认立即收起; 只有鼠标向下移动离开时才留 LEAVE_GRACE 毫秒, 让鼠标移到下方的悬浮卡上
     const leave = (e) => {
       clearTimeout(this.leaveTimer);
       const dy = e && this.pointer ? e.clientY - this.pointer.y : 0;
@@ -2794,24 +2794,14 @@ class CardFace {
       }, LEAVE_GRACE);
     };
     this.el.addEventListener("pointerover", (e) => {
-      if (e.pointerType !== "mouse" || !onWord(e.target)) return;
+      if (e.pointerType !== "mouse" || !inTrigger(e.target)) return;
       const was = this.hovering;
       stay();
       if (!was) this.schedulePeek();
     });
-    // 单词与悬浮卡之间隔着释义: 鼠标在释义上也算还在悬停区, 否则往下移动时卡会在半路消失
-    const inMeaning = (t) => Boolean(t && this.meaningEl && this.meaningEl.contains(t));
-    this.el.addEventListener("pointerover", (e) => {
-      if (e.pointerType === "mouse" && inMeaning(e.target) && this.peekEl.hasClass("is-visible")) stay();
-    });
     this.el.addEventListener("pointerout", (e) => {
-      if (!inMeaning(e.target) || onWord(e.relatedTarget) || inMeaning(e.relatedTarget) || inPeek(e.relatedTarget)) return;
-      if (this.peekEl.hasClass("is-visible")) leave(e);
-    });
-    this.el.addEventListener("pointerout", (e) => {
-      if (!onWord(e.target) || onWord(e.relatedTarget) || inPeek(e.relatedTarget)) return;
-      if (inMeaning(e.relatedTarget) && this.peekEl.hasClass("is-visible")) return;
-      // 悬浮卡还没浮出时, 离开单词直接取消, 不等
+      if (!inTrigger(e.target) || inTrigger(e.relatedTarget) || inPeek(e.relatedTarget)) return;
+      // 悬浮卡还没浮出时, 离开触发区直接取消, 不等
       if (!this.peekEl.hasClass("is-visible")) {
         clearTimeout(this.leaveTimer);
         this.hovering = false;
@@ -2824,11 +2814,20 @@ class CardFace {
       if (e.pointerType === "mouse") stay();
     });
     this.peekEl.addEventListener("pointerleave", (e) => {
-      if (onWord(e.relatedTarget) || inMeaning(e.relatedTarget)) return;
+      if (inTrigger(e.relatedTarget)) return;
       leave(e);
     });
     // 按下即收起: 不挡拖动翻页与轻点
     this.el.addEventListener("pointerdown", () => this.hidePeek());
+  }
+
+  inTrigger(t) {
+    return Boolean(
+      t && (
+        (t.closest && (t.closest(".mc-word-text") || t.closest(".mc-divider"))) ||
+        (this.meaningEl && this.meaningEl.contains(t))
+      )
+    );
   }
 
   get hasPeek() {
@@ -2865,12 +2864,12 @@ class CardFace {
     }, delay);
   }
 
-  /** 翻页后判断鼠标是否还停在新单词上, 或还在翻页前悬浮卡所占的范围内。 */
+  /** 翻页后判断鼠标是否还停在新单词、分割线或释义上, 或还在翻页前悬浮卡所占的范围内。 */
   pointerStillOver() {
     const p = this.pointer;
     if (!p) return false;
     const t = this.el.ownerDocument.elementFromPoint(p.x, p.y);
-    if (t && t.closest && t.closest(".mc-word-text")) return true;
+    if (this.inTrigger(t)) return true;
     const r = this.resumeRect;
     return Boolean(r && p.x >= r.left && p.x <= r.right && p.y >= r.top && p.y <= r.bottom);
   }
@@ -3216,25 +3215,43 @@ class ProgressBar {
       this.el.addEventListener(evt, stop, { passive: true });
     }
 
+    this.onWindowUp = () => setTimeout(this.end, 0);
+    this.end = () => {
+      if (!this.scrubbing) return;
+      this.scrubbing = false;
+      this.unbindWindow();
+      this.el.removeClass("is-scrubbing");
+      this.handlers.onCommit(Number(this.input.value));
+    };
+
     this.input.addEventListener("pointerdown", () => this.begin());
     this.input.addEventListener("input", () => {
       this.begin();
       this.paint();
     });
-    const end = () => {
-      if (!this.scrubbing) return;
-      this.scrubbing = false;
-      this.el.removeClass("is-scrubbing");
-      this.handlers.onCommit(Number(this.input.value));
-    };
-    this.input.addEventListener("change", end);
-    this.input.addEventListener("pointerup", () => setTimeout(end, 0));
-    this.input.addEventListener("pointercancel", end);
+    this.input.addEventListener("change", this.end);
+    this.input.addEventListener("pointerup", this.onWindowUp);
+    this.input.addEventListener("pointercancel", this.end);
+  }
+
+  bindWindow() {
+    const win = this.input.ownerDocument?.defaultView || window;
+    win.addEventListener("pointerup", this.onWindowUp);
+    win.addEventListener("pointercancel", this.end);
+    win.addEventListener("blur", this.end);
+  }
+
+  unbindWindow() {
+    const win = this.input.ownerDocument?.defaultView || window;
+    win.removeEventListener("pointerup", this.onWindowUp);
+    win.removeEventListener("pointercancel", this.end);
+    win.removeEventListener("blur", this.end);
   }
 
   begin() {
     if (this.scrubbing) return;
     this.scrubbing = true;
+    this.bindWindow();
     this.el.addClass("is-scrubbing");
     this.handlers.onScrubStart();
   }

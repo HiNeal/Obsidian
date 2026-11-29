@@ -22,25 +22,43 @@ class ProgressBar {
       this.el.addEventListener(evt, stop, { passive: true });
     }
 
+    this.onWindowUp = () => setTimeout(this.end, 0);
+    this.end = () => {
+      if (!this.scrubbing) return;
+      this.scrubbing = false;
+      this.unbindWindow();
+      this.el.removeClass("is-scrubbing");
+      this.handlers.onCommit(Number(this.input.value));
+    };
+
     this.input.addEventListener("pointerdown", () => this.begin());
     this.input.addEventListener("input", () => {
       this.begin();
       this.paint();
     });
-    const end = () => {
-      if (!this.scrubbing) return;
-      this.scrubbing = false;
-      this.el.removeClass("is-scrubbing");
-      this.handlers.onCommit(Number(this.input.value));
-    };
-    this.input.addEventListener("change", end);
-    this.input.addEventListener("pointerup", () => setTimeout(end, 0));
-    this.input.addEventListener("pointercancel", end);
+    this.input.addEventListener("change", this.end);
+    this.input.addEventListener("pointerup", this.onWindowUp);
+    this.input.addEventListener("pointercancel", this.end);
+  }
+
+  bindWindow() {
+    const win = this.input.ownerDocument?.defaultView || window;
+    win.addEventListener("pointerup", this.onWindowUp);
+    win.addEventListener("pointercancel", this.end);
+    win.addEventListener("blur", this.end);
+  }
+
+  unbindWindow() {
+    const win = this.input.ownerDocument?.defaultView || window;
+    win.removeEventListener("pointerup", this.onWindowUp);
+    win.removeEventListener("pointercancel", this.end);
+    win.removeEventListener("blur", this.end);
   }
 
   begin() {
     if (this.scrubbing) return;
     this.scrubbing = true;
+    this.bindWindow();
     this.el.addClass("is-scrubbing");
     this.handlers.onScrubStart();
   }

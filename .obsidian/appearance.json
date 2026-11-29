@@ -6,6 +6,6 @@
   "monospaceFontFamily": "Maple Mono NF CN",
   "interfaceFontFamily": "Maple Mono NF CN",
   "enabledCssSnippets": [],
-  "showRibbon": true,
+  "showRibbon": false,
   "translucency": true
 }
