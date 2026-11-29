@@ -48,12 +48,13 @@ function articleFallback(local, text) {
 }
 
 const DICT_SOURCES = [
-  { dir: "a. language/20. resource/18. dict-index/01. oald", label: "OALD" },
-  { dir: "a. language/20. resource/18. dict-index/02. cambridge", label: "剑桥" },
-  { dir: "a. language/20. resource/18. dict-index/03. webster", label: "韦氏" },
-  { dir: "a. language/20. resource/18. dict-index/05. oed", label: "OED" },
+  { dir: "a. language/20. resource/18. dict-index/01. 牛津高阶英汉双解词典第10版完美版", label: "OALD" },
+  { dir: "a. language/20. resource/18. dict-index/02. 剑桥在线英汉双解词典完美版", label: "剑桥" },
+  { dir: "a. language/20. resource/18. dict-index/03. 韦氏高阶英汉双解词典2019完美版", label: "韦氏" },
+  { dir: "a. language/20. resource/18. dict-index/05. 新牛津英汉双解大词典第2版", label: "新牛津" },
+  { dir: "a. language/20. resource/18. dict-index/06. 牛津大词典", label: "OED" },
 ];
-const ROOTS_INDEX_DIR = "a. language/20. resource/18. dict-index/04. roots";
+const ROOTS_INDEX_DIR = "a. language/20. resource/18. dict-index/04. 词根词缀字典（合并增强版）";
 
 class TooltipMethods {
   async loadDictShard(dir, bucket) {
