@@ -2095,7 +2095,72 @@ function articleFallback(local, text) {
   return best;
 }
 
+const DICT_SOURCES = [
+  { dir: "a. language/20. resource/18. dict-index/01. oald", label: "OALD" },
+  { dir: "a. language/20. resource/18. dict-index/02. cambridge", label: "剑桥" },
+  { dir: "a. language/20. resource/18. dict-index/03. webster", label: "韦氏" },
+  { dir: "a. language/20. resource/18. dict-index/05. oed", label: "OED" },
+];
+const ROOTS_INDEX_DIR = "a. language/20. resource/18. dict-index/04. roots";
+
 class TooltipMethods {
+  async loadDictShard(dir, bucket) {
+    if (!this.dictShardCache) this.dictShardCache = new Map();
+    const cacheKey = `${dir}/${bucket}`;
+    if (this.dictShardCache.has(cacheKey)) return this.dictShardCache.get(cacheKey);
+    const adapter = this.app?.vault?.adapter;
+    if (!adapter?.read) return null;
+    const path = `${dir}/${bucket}.json`;
+    const promise = (async () => {
+      try {
+        if (adapter.exists && !(await adapter.exists(path))) return null;
+        const raw = await adapter.read(path);
+        return JSON.parse(raw);
+      } catch {
+        return null;
+      }
+    })();
+    this.dictShardCache.set(cacheKey, promise);
+    const data = await promise;
+    this.dictShardCache.set(cacheKey, data);
+    return data;
+  }
+
+  async lookupRootMemory(word) {
+    if (!word) return "";
+    const bucket = /^[a-z]/.test(word) ? word[0] : "_";
+    const shard = await this.loadDictShard(ROOTS_INDEX_DIR, bucket);
+    return shard && typeof shard[word] === "string" ? shard[word] : "";
+  }
+
+  async lookupDictionary(text) {
+    const keys = candidates(text);
+    for (const source of DICT_SOURCES) {
+      for (const key of keys) {
+        if (!key) continue;
+        const bucket = /^[a-z]/.test(key) ? key[0] : "_";
+        const shard = await this.loadDictShard(source.dir, bucket);
+        if (!shard || !(key in shard)) continue;
+        let val = shard[key];
+        let headword = key;
+        if (typeof val === "string") {
+          const target = val;
+          const targetBucket = /^[a-z]/.test(target) ? target[0] : "_";
+          const targetShard = targetBucket === bucket ? shard : await this.loadDictShard(source.dir, targetBucket);
+          if (!targetShard || typeof targetShard[target] !== "object" || !targetShard[target]) continue;
+          val = targetShard[target];
+          headword = target;
+        }
+        if (!val || typeof val !== "object") continue;
+        const mem = (await this.lookupRootMemory(headword)) || (headword !== key ? await this.lookupRootMemory(key) : "");
+        const decomp = composeDecomp(val.zh || "", val.en || "", mem);
+        if (!decomp.trim()) continue;
+        return { word: headword, decomp, ph: val.ph || "", fromDictionary: source.label };
+      }
+    }
+    return null;
+  }
+
   // 中文释义：每个词性一行，直接取自笔记。
   renderMeaning(meaning, annotation = null, preserveHighlights = !annotation) {
     const box = this.tip.createDiv({ cls: "hd-meaning hd-zh-block" });
@@ -2446,9 +2511,12 @@ class TooltipMethods {
     }
     if (!annotation && text.length > 60) return this.hide();
     const context = isRow ? "" : (el.closest("p, li, blockquote, .cm-line") || el.parentElement)?.textContent || "";
-    const entry = isRow ? this.lookupRow(el, path) : annotation
+    let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
       : el.matches("mark, .cm-highlight") ? this.lookup(occurrence?.text || text, path, context) : null;
+    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && el.matches("mark, .cm-highlight")) {
+      entry = await this.lookupDictionary(occurrence?.text || text);
+    }
     if (token !== this.hoverToken || this.activeEl !== el) return;
     if (!entry?.decomp) {
       if (isRow && el.closest(".hd-context-card")) return this.showRowContext(el, anchor);
@@ -2506,10 +2574,16 @@ class TooltipMethods {
     } else if (headword) {
       // 阅读卡片首行: search 词在左, 音标在右, 同一行对齐。
       const head = this.tip.createDiv({ cls: "hd-head-row" });
-      head.createDiv({ cls: "hd-headword", text: headword });
+      const titleEl = head.createDiv({ cls: "hd-headword", text: headword });
+      if (entry.fromDictionary) titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
       if (phText) head.createDiv({ cls: "hd-ph", text: phText });
-    } else if (phText) {
-      this.tip.createDiv({ cls: "hd-ph", text: phText });
+    } else if (phText || entry.fromDictionary) {
+      const head = this.tip.createDiv({ cls: "hd-head-row" });
+      if (entry.fromDictionary) {
+        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.word || "" });
+        titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
+      }
+      if (phText) head.createDiv({ cls: "hd-ph", text: phText });
     }
     // Library tables already show the definition beside the headword.
     if (meaning && meaning.trim() && !(isRow && el.closest(".hd-context-card"))) {

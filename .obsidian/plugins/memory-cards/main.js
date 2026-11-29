@@ -25,6 +25,7 @@ class MemoryCardsPlugin extends Plugin {
     this.store = await PrefsStore.load(this);
     this.addSettingTab(new MemoryCardsSettingTab(this.app, this));
     this.audio = new AudioLibrary(this.app);
+    this.views = new Set();
     this.registerView(VIEW_TYPE, (leaf) => new CardView(leaf, this));
     // 必须紧跟 registerView 注册: 卸载时 register 回调倒序执行, 这一条会先于「注销视图 + 关闭卡片页」运行
     this.register(() => this.restoreNotesOnDisable());
@@ -84,7 +85,17 @@ class MemoryCardsPlugin extends Plugin {
     document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
   }
 
+  /** 同一时刻只允许一张卡片页播音或自动播放: 当前卡片页开始播放时, 其余卡片页全部暂停。 */
+  pauseOtherViews(currentView) {
+    if (!this.views) return;
+    for (const view of this.views) {
+      if (view !== currentView) view.pausePlayback();
+    }
+  }
+
   onunload() {
+    for (const view of this.views || []) view.pausePlayback();
+    this.views && this.views.clear();
     document.body.classList.remove("mc-card-active");
     if (document.body.mcSheet) document.body.mcSheet.close();
     this.store.flush();
@@ -1056,6 +1067,8 @@ class AudioLibrary {
   }
 }
 
+let activePlayer = null;
+
 class Player {
   constructor() {
     this.audio = null;
@@ -1072,6 +1085,7 @@ class Player {
   }
 
   stop() {
+    if (activePlayer === this) activePlayer = null;
     this.generation++;
     if (this.abort) { this.abort(); this.abort = null; }
     if (this.audio) {
@@ -1081,12 +1095,16 @@ class Player {
 
   /** 依次播放; 全部结束 (坏文件跳过) 返回 true, 被 stop() 打断返回 false。 */
   async play(urls) {
+    if (activePlayer && activePlayer !== this) activePlayer.stop();
     this.stop();
+    if (!urls || !urls.length) return true;
+    activePlayer = this;
     const generation = this.generation;
     for (const url of urls) {
       if (generation !== this.generation) return false;
       await this.playOne(url);
     }
+    if (activePlayer === this && generation === this.generation) activePlayer = null;
     return generation === this.generation;
   }
 
@@ -1785,6 +1803,7 @@ class CardView extends ItemView {
     this.reloadTimer = null;
     this.ownWrite = null;    // 最近一次评分写盘后的全文: modify 事件读到同样内容就是自己写的
     this.loadToken = 0;      // 每次切换卡组自增, 晚到的旧结果直接丢弃
+    this.speakToken = 0;     // 每次播音或被暂停自增, 晚到的异步取音频结果直接丢弃
     this.reloadSeq = 0;      // 笔记编辑触发的重读: 只应用比已应用的更新的那一次
     this.appliedSeq = 0;
     this.closed = false;
@@ -1792,15 +1811,19 @@ class CardView extends ItemView {
     this.round = { judged: 0, wrong: new Set() }; // 听写这一轮: 判了几张, 拼错的词 (cardKey)
     this.autoplay = new Autoplay({
       speak: () => this.speakCurrent(),
-      stopSpeech: () => this.player.stop(),
+      stopSpeech: () => { this.speakToken++; this.player.stop(); },
       delayAfter: (elapsed) => {
         const p = this.prefs;
         const reveal = p.review && !p.dictation ? Math.max(0, p.revealDelay - elapsed) : 0;
         return p.interval + reveal;
       },
       advance: () => this.move(1),
-      onState: (on) => this.controls && this.controls.setPlaying(on),
+      onState: (on) => {
+        if (on) this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
+        this.controls && this.controls.setPlaying(on);
+      },
     });
+    this.plugin.views && this.plugin.views.add(this);
   }
 
   getViewType() { return VIEW_TYPE; }
@@ -1852,6 +1875,7 @@ class CardView extends ItemView {
   async onClose() {
     // 先停下所有会继续动的东西, 再等评分写盘, 避免关闭途中还在翻页或发声
     this.closed = true;
+    this.plugin.views && this.plugin.views.delete(this);
     this.loadToken++;
     if (this.contentEl.mcSheet) this.contentEl.mcSheet.close();
     this.autoplay.stop();
@@ -2097,6 +2121,7 @@ class CardView extends ItemView {
       return;
     }
     this.transitioning = true;
+    this.speakToken++;
     this.player.stop();
     this.clearReveal();
     this.face.dismissPeek();
@@ -2153,12 +2178,21 @@ class CardView extends ItemView {
     else if (speak) this.speakCurrent();
   }
 
+  /** 被其他卡片页接管播放时调用: 立刻停止本页自动播放与音频, 并作废进行中的取音频异步任务。 */
+  pausePlayback() {
+    this.speakToken++;
+    this.autoplay.stop();
+    this.player.stop();
+  }
+
   async speakCurrent() {
     const card = this.session.card;
     // 听写靠听音拼写 (单词与释义都遮着): 听写模式下不管「发音」开关都朗读
     if (this.closed || !card || !(this.store.speech || this.prefs.dictation)) return true;
+    const token = ++this.speakToken;
+    this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
     const urls = await this.plugin.audio.urlsFor(this.deckPath, card);
-    if (this.closed || card !== this.session.card) return false;
+    if (this.closed || token !== this.speakToken || card !== this.session.card) return false;
     return this.player.play(urls);
   }
 

@@ -72,6 +72,8 @@ class AudioLibrary {
   }
 }
 
+let activePlayer = null;
+
 class Player {
   constructor() {
     this.audio = null;
@@ -88,6 +90,7 @@ class Player {
   }
 
   stop() {
+    if (activePlayer === this) activePlayer = null;
     this.generation++;
     if (this.abort) { this.abort(); this.abort = null; }
     if (this.audio) {
@@ -97,12 +100,16 @@ class Player {
 
   /** 依次播放; 全部结束 (坏文件跳过) 返回 true, 被 stop() 打断返回 false。 */
   async play(urls) {
+    if (activePlayer && activePlayer !== this) activePlayer.stop();
     this.stop();
+    if (!urls || !urls.length) return true;
+    activePlayer = this;
     const generation = this.generation;
     for (const url of urls) {
       if (generation !== this.generation) return false;
       await this.playOne(url);
     }
+    if (activePlayer === this && generation === this.generation) activePlayer = null;
     return generation === this.generation;
   }
 

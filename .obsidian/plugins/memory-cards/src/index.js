@@ -22,6 +22,7 @@ class MemoryCardsPlugin extends Plugin {
     this.store = await PrefsStore.load(this);
     this.addSettingTab(new MemoryCardsSettingTab(this.app, this));
     this.audio = new AudioLibrary(this.app);
+    this.views = new Set();
     this.registerView(VIEW_TYPE, (leaf) => new CardView(leaf, this));
     // 必须紧跟 registerView 注册: 卸载时 register 回调倒序执行, 这一条会先于「注销视图 + 关闭卡片页」运行
     this.register(() => this.restoreNotesOnDisable());
@@ -81,7 +82,17 @@ class MemoryCardsPlugin extends Plugin {
     document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
   }
 
+  /** 同一时刻只允许一张卡片页播音或自动播放: 当前卡片页开始播放时, 其余卡片页全部暂停。 */
+  pauseOtherViews(currentView) {
+    if (!this.views) return;
+    for (const view of this.views) {
+      if (view !== currentView) view.pausePlayback();
+    }
+  }
+
   onunload() {
+    for (const view of this.views || []) view.pausePlayback();
+    this.views && this.views.clear();
     document.body.classList.remove("mc-card-active");
     if (document.body.mcSheet) document.body.mcSheet.close();
     this.store.flush();
