@@ -9,17 +9,23 @@ class ProgressBar {
   constructor(parent, handlers) {
     this.handlers = handlers;
     this.el = parent.createDiv("mc-progress");
-    const track = this.el.createDiv("mc-progress-track");
-    this.input = track.createEl("input", {
+    this.track = this.el.createDiv("mc-progress-track");
+    this.input = this.track.createEl("input", {
       cls: "mc-range mc-progress-range",
       attr: { type: "range", min: "0", max: "0", step: "1", value: "0" },
     });
     this.scrubbing = false;
 
+    // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势，避免拖进度条时页面跟着滑动
+    const stop = (e) => e.stopPropagation();
+    for (const evt of ["touchstart", "touchmove", "touchend", "pointerdown", "pointermove"]) {
+      this.el.addEventListener(evt, stop, { passive: true });
+    }
+
     this.input.addEventListener("pointerdown", () => this.begin());
     this.input.addEventListener("input", () => {
       this.begin();
-      paintRange(this.input);
+      this.paint();
     });
     const end = () => {
       if (!this.scrubbing) return;
@@ -39,11 +45,16 @@ class ProgressBar {
     this.handlers.onScrubStart();
   }
 
+  paint() {
+    paintRange(this.input);
+    this.track.style.setProperty("--mc-fill", this.input.style.getPropertyValue("--mc-fill"));
+  }
+
   set(index, total) {
     this.input.max = String(Math.max(total - 1, 0));
     if (!this.scrubbing) this.input.value = String(index);
     this.input.disabled = total <= 1;
-    paintRange(this.input);
+    this.paint();
   }
 }
 

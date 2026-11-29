@@ -5,6 +5,7 @@
 
 /* ==================== 令牌 ==================== */
 
+.workspace-leaf-content[data-type="memory-cards-view"],
 .mc-view,
 .mc-sheet {
   --mc-font: "Maple Mono NF CN", "Maple Mono", var(--font-monospace), monospace;
@@ -36,6 +37,7 @@
   -webkit-font-smoothing: antialiased;
 }
 
+.theme-dark .workspace-leaf-content[data-type="memory-cards-view"],
 .theme-dark .mc-view,
 .theme-dark .mc-sheet {
   --mc-page: #141312;
@@ -91,9 +93,118 @@
   -webkit-user-select: none;
   container-type: inline-size; /* 给 .mc-stage 的 max-height 提供宽度 (cqw) */
 }
-/* iPhone 底部悬浮导航栏会覆盖 .view-content 底部，给播放控制栏让出空间（不影响桌面端） */
+/* 卡片页标题栏：标题绝对水平与垂直居中对齐左右按钮；覆盖 Baseline 主题对非 markdown 视图隐藏倒数第二个按钮的规则 */
+.workspace-leaf-content[data-type="memory-cards-view"] .view-header {
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+}
+.workspace-leaf-content[data-type="memory-cards-view"] .view-header-title-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: calc(100% - 220px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none;
+}
+.workspace-leaf-content[data-type="memory-cards-view"] .view-header-title {
+  text-align: center;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions button.view-action {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* 移动端卡片模式下隐藏 App 底部导航条，切回普通笔记自动恢复 */
+body.is-mobile.mc-card-active .mobile-navbar {
+  display: none !important;
+}
+/* 移动端整个屏幕就是卡片：去掉卡片轮廓、阴影、圆角与背后叠纸，撑满可视区域 */
+body.is-mobile .workspace-leaf-content[data-type="memory-cards-view"] {
+  position: relative;
+}
+body.is-mobile .workspace-leaf-content[data-type="memory-cards-view"] .view-header {
+  margin-bottom: 0 !important;
+}
+body.is-mobile .workspace-leaf-content[data-type="memory-cards-view"] .view-content.mc-view {
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+}
 body.is-mobile .mc-root {
-  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  flex: 1 1 0;
+  max-width: none;
+  padding: 0 16px calc(44px + env(safe-area-inset-bottom, 0px));
+  justify-content: flex-start;
+}
+body.is-mobile .mc-root::before,
+body.is-mobile .mc-root::after {
+  display: none;
+}
+body.is-mobile .mc-stage {
+  flex: 1 1 0;
+  min-height: 0;
+  max-height: none;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  container-type: normal;
+}
+body.is-mobile .mc-card-under {
+  display: none;
+}
+body.is-mobile .mc-card {
+  flex: 1 1 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+body.is-mobile .mc-upper {
+  flex: 1 1 39%;
+  padding: 12px 12px 18px;
+}
+body.is-mobile .mc-lower {
+  flex: 1 1 61%;
+  padding: 18px 12px 20px;
+}
+body.is-mobile .mc-score {
+  z-index: 20;
+}
+/* 移动端进度条：位置略上移、宽度略收窄，触控热区扩大到 44px 高，滑块微大更易拖动 */
+body.is-mobile .mc-progress {
+  padding: 2px 14px 16px;
+}
+body.is-mobile .mc-controls {
+  padding: 10px 4px 0;
+}
+body.is-mobile .mc-view input.mc-progress-range {
+  --mc-thumb: 20px;
+  --mc-hit: 44px;
+  height: var(--mc-hit);
+  touch-action: none;
+}
+body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-runnable-track {
+  height: var(--mc-hit);
+}
+body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
+  margin-top: calc((var(--mc-hit) - var(--mc-thumb)) / 2);
 }
 /* 卡片 + 进度条 + 控制栏作为一组, 多出来的高度按 2 : 3 分到上下: 整组略偏上, 控制栏紧跟卡片 */
 .mc-root::before,
@@ -773,7 +884,40 @@ body.is-mobile .mc-root {
   padding: 22px 2px 2px;
   flex-shrink: 0;
 }
-.mc-progress-track { position: relative; flex: 1; }
+.mc-progress-track {
+  position: relative;
+  flex: 1;
+}
+.mc-progress-track::before,
+.mc-progress-track::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 4px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  pointer-events: none;
+}
+.mc-progress-track::before {
+  width: 100%;
+  background: var(--mc-hair);
+}
+.mc-progress-track::after {
+  width: var(--mc-fill, 0%);
+  background: var(--mc-accent);
+}
+.mc-view input.mc-progress-range {
+  position: relative;
+  z-index: 1;
+}
+.mc-view input.mc-progress-range::-webkit-slider-runnable-track {
+  background: transparent;
+}
+.mc-view input.mc-progress-range::-moz-range-track,
+.mc-view input.mc-progress-range::-moz-range-progress {
+  background: transparent;
+}
 
 /* ---------- 控制栏: [顺序] [‹] [▶] [›] [⚙] ---------- */
 
@@ -807,9 +951,9 @@ body.is-mobile .mc-root {
 .mc-view button.mc-ctrl.mc-play {
   width: 56px;
   height: 56px;
-  color: #fff;
-  background: linear-gradient(155deg, #9d8be2 0%, var(--mc-accent-deep) 100%);
-  box-shadow: 0 8px 18px -8px rgba(111, 92, 192, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  color: var(--mc-ink);
+  background: var(--mc-surface);
+  box-shadow: var(--mc-shadow-raise), 0 6px 16px -8px rgba(68, 52, 36, 0.22);
 }
 .mc-view button.mc-ctrl.mc-play .mc-svg { width: 21px; height: 21px; }
 

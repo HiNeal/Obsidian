@@ -67,14 +67,22 @@ class MemoryCardsPlugin extends Plugin {
       menu.addItem((item) => item.setTitle("展示成单词卡").setIcon("mc-cards").onClick(() => this.openDeck(file.path)));
     }));
 
-    // 每篇笔记标题栏右上角: 一键展示成卡片 (手机同样显示在标题栏)
-    const addHeaderButtons = () => this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => this.addHeaderButton(leaf.view));
-    this.app.workspace.onLayoutReady(addHeaderButtons);
-    this.registerEvent(this.app.workspace.on("layout-change", addHeaderButtons));
-    this.registerEvent(this.app.workspace.on("active-leaf-change", addHeaderButtons));
+    // 每篇笔记标题栏右上角: 一键展示成卡片 (手机同样显示在标题栏); 同步 body 状态类供移动端隐藏底部导航条
+    const onWorkspaceChange = () => {
+      this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => this.addHeaderButton(leaf.view));
+      this.syncActiveClass();
+    };
+    this.app.workspace.onLayoutReady(onWorkspaceChange);
+    this.registerEvent(this.app.workspace.on("layout-change", onWorkspaceChange));
+    this.registerEvent(this.app.workspace.on("active-leaf-change", onWorkspaceChange));
+  }
+
+  syncActiveClass() {
+    document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
   }
 
   onunload() {
+    document.body.classList.remove("mc-card-active");
     if (document.body.mcSheet) document.body.mcSheet.close();
     this.store.flush();
     this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => {

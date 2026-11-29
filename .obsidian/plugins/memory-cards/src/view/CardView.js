@@ -175,7 +175,7 @@ class CardView extends ItemView {
     bindSwipe(this.stage, this.face.el, {
       canStart: () => !this.loading && !this.deleting && !this.transitioning && this.session.size > 0,
       onDragStart: () => this.autoplay.interrupt(),
-      onTap: (target) => this.onTap(target),
+      onTap: (target, e) => this.onTap(target, e),
       onCommit: (direction, dx) => this.move(direction, dx),
       onCancel: () => this.autoplay.on && this.autoplay.cycle(),
     });
@@ -549,12 +549,19 @@ class CardView extends ItemView {
     else this.dict.retry(spellKey(typed) ? "拼写错误" : "没拼出来");
   }
 
-  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况看分数。不改分。 */
-  onTap(target) {
+  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况点右边加分、点左边减分 (第一下看分, 弹窗期间再点才 ±1)。 */
+  onTap(target, e) {
     if (this.loading || this.deleting || this.transitioning || !this.session.card) return;
+    if (target && this.face.peekEl && this.face.peekEl.contains(target)) return;
     const p = this.prefs;
     if (!this.face.revealed && ((p.review && !p.dictation) || (p.dictation && this.face.isOnMask(target)))) {
       this.reveal();
+      return;
+    }
+    if (e && typeof e.clientX === "number") {
+      const rect = this.face.el.getBoundingClientRect();
+      const mid = rect.left + rect.width / 2;
+      this.adjustScore(e.clientX >= mid ? 1 : -1);
       return;
     }
     this.face.showScore();

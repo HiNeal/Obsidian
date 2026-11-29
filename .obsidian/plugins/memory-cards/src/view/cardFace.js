@@ -447,6 +447,15 @@ class CardFace {
    */
   showScore({ changed = false, down = false, blocked = false, hint = "" } = {}) {
     if (!this.card) return;
+    if (document.body.classList.contains("is-mobile")) {
+      const leaf = this.el.closest(".workspace-leaf-content");
+      const header = leaf && leaf.querySelector(".view-header");
+      if (leaf && header) {
+        if (this.scoreEl.parentElement !== leaf) leaf.appendChild(this.scoreEl);
+        const top = Math.round(header.getBoundingClientRect().bottom - leaf.getBoundingClientRect().top + 4);
+        this.scoreEl.style.top = `${Math.max(top, 4)}px`;
+      }
+    }
     const score = this.card.score;
     this.scoreNum.setText(String(score));
     this.scoreHint.setText(hint);
@@ -475,6 +484,7 @@ class CardFace {
     clearTimeout(this.peekTimer);
     clearTimeout(this.leaveTimer);
     this.el.ownerDocument.removeEventListener("pointermove", this.onPointerMove, true);
+    this.scoreEl.remove();
     this.peekEl.remove();
   }
 }

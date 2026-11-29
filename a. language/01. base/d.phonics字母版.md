@@ -1,4 +1,6 @@
-# 元音
+# 单字母
+
+## 元音
 
 | 字母 | 一声(两个辅音中间) | 二声(词首 \| 中间 \| m 和 n 前面) |
 | --- | --- | --- |
@@ -14,40 +16,42 @@ e 在 t 后面一般都不发音
 
 e 在单词结尾也不发音
 
-# 半元音
+## 半元音
 
-| 字母 | 一声 | 二声(开头) | 三声(双音节词尾) | 四声(单音节词尾) |
-| --- | --- | --- | --- | --- |
-| y | 不常用 | /j/<br><br>**y**es, **y**ellow | /ɪ/<br><br>bab**y**, happ**y** | /aɪ/<br><br>cr**y**, b**y** |
+| 字母  | 一声    | 二声(开头)                         | 三声(双音节词尾)                      | 四声(单音节词尾)                   |
+| --- | ----- | ------------------------------ | ------------------------------ | --------------------------- |
+| y   | /waɪ/ | /j/<br><br>**y**es, **y**ellow | /ɪ/<br><br>bab**y**, happ**y** | /aɪ/<br><br>cr**y**, b**y** |
 
-# 辅音
+## 辅音
 
-| 字母 | 一声 | 二声 | 三声 |
-| --- | --- | --- | --- |
-| b | 不常用 | /b/<br><br>**b**at, ca**b** | |
-| c | 原声 /si:/ | /k/<br><br>**c**at, **c**up | /s/<br><br>**c**ity, **c**ent, cycle (在 e, i, y 前) |
-| d | | /d/<br><br>**d**og, be**d** | |
-| f | | /f/<br><br>**f**ox, lea**f** | |
-| g | | /g/<br><br>**g**un, bi**g** | /dʒ/<br><br>**g**em, **g**ym (在 e, i, y 前) |
-| h | | /h/<br><br>**h**at, **h**ot | |
-| j | | /dʒ/<br><br>**j**am, **j**ob | |
-| k | | /k/<br><br>**k**ite, mil**k** | |
-| l | | /l/<br><br>**l**eg, **l**ike (词首清晰音) | /l/<br><br>ba**ll**, mi**l**k (词尾模糊音) |
-| m | | /m/<br><br>**m**ap, ha**m** | |
-| n | | /n/<br><br>**n**et, te**n** | |
-| p | | /p/<br><br>**p**en, to**p** | |
-| q | | /kw/<br><br>**qu**een, **qu**ick (常与 u 连用) | |
-| r | | /r/<br><br>**r**ed, **r**un | |
-| s | | /s/<br><br>**s**un, bu**s** | /z/<br><br>i**s**, ro**s**e |
-| t | | /t/<br><br>**t**op, ca**t** | |
-| v | | /v/<br><br>**v**an, ha**v**e | |
-| w | | /w/<br><br>**w**et, **w**in | |
-| x | | /ks/<br><br>bo**x**, fo**x** | /gz/<br><br>e**x**am, e**x**ist |
-| z | | /z/<br><br>**z**oo, bu**zz** | |
+| 字母  | 一声  | 二声                                         | 三声                                                 |
+| --- | --- | ------------------------------------------ | -------------------------------------------------- |
+| b   | /biː/ | /b/<br><br>**b**at, ca**b**                |                                                    |
+| c   | /siː/ | /k/<br><br>**c**at, **c**up                | /s/<br><br>**c**ity, **c**ent, cycle (在 e, i, y 前) |
+| d   | /diː/ | /d/<br><br>**d**og, be**d**                |                                                    |
+| f   | /ef/ | /f/<br><br>**f**ox, lea**f**               |                                                    |
+| g   | /dʒiː/ | /g/<br><br>**g**un, bi**g**                | /dʒ/<br><br>**g**em, **g**ym (在 e, i, y 前)         |
+| h   | /eɪtʃ/ | /h/<br><br>**h**at, **h**ot                |                                                    |
+| j   | /dʒeɪ/ | /dʒ/<br><br>**j**am, **j**ob               |                                                    |
+| k   | /keɪ/ | /k/<br><br>**k**ite, mil**k**              |                                                    |
+| l   | /el/ | /l/<br><br>**l**eg, **l**ike (词首清晰音)       | /l/<br><br>ba**ll**, mi**l**k (词尾模糊音)              |
+| m   | /em/ | /m/<br><br>**m**ap, ha**m**                |                                                    |
+| n   | /en/ | /n/<br><br>**n**et, te**n**                |                                                    |
+| p   | /piː/ | /p/<br><br>**p**en, to**p**                |                                                    |
+| q   | /kjuː/ | /kw/<br><br>**qu**een, **qu**ick (常与 u 连用) |                                                    |
+| r   | /ɑː(r)/ | /r/<br><br>**r**ed, **r**un                |                                                    |
+| s   | /es/ | /s/<br><br>**s**un, bu**s**                | /z/<br><br>i**s**, ro**s**e                        |
+| t   | /tiː/ | /t/<br><br>**t**op, ca**t**                |                                                    |
+| v   | /viː/ | /v/<br><br>**v**an, ha**v**e               |                                                    |
+| w   | /ˈdʌbljuː/ | /w/<br><br>**w**et, **w**in                |                                                    |
+| x   | /eks/ | /ks/<br><br>bo**x**, fo**x**               | /gz/<br><br>e**x**am, e**x**ist                    |
+| z   | /zed/ | /z/<br><br>**z**oo, bu**zz**               |                                                    |
 
-# 组合音
+# 元音组合
 
-## a 的一声组合音
+## a
+
+### 一声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -59,7 +63,7 @@ e 在单词结尾也不发音
 | ate | /eɪt/<br><br>date, gate, fate | 注意：“t” 气音, 不要太重 |
 | ave | /eɪv/<br><br>cave, wave, brave | 注意：v 不是 W, 记得区分。 |
 
-## a 的二声组合音
+### 二声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -69,22 +73,24 @@ e 在单词结尾也不发音
 | an | /æn/<br><br>van | |
 | and | /ænd/<br><br>band, hand, stand | |
 
-## a 的特殊组合音
+### 特殊
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
 | ai | /eɪ/<br><br>main, pain, gain | 注意：嘴巴从微微张开向内滑, 类似中文 “诶”。 |
-| ai | /eɪ/<br><br>gray, play, say | 注意：嘴巴从微微张开向内滑, 类似中文 “诶”。 |
-| au | /ɔː/<br><br>because, sauce, naoghty | 注意：口型稍微圆一点, 舌尖贴近下齿。 |
-| aw | /ɔː/<br><br>awfu, raw, law | 注意：口型稍微圆一点, 舌尖贴近下齿。 |
+| ay | /eɪ/<br><br>gray, play, say | 注意：嘴巴从微微张开向内滑, 类似中文 “诶”。 |
+| au | /ɔː/<br><br>because, sauce, naughty | 注意：口型稍微圆一点, 舌尖贴近下齿。 |
+| aw | /ɔː/<br><br>awful, raw, law | 注意：口型稍微圆一点, 舌尖贴近下齿。 |
 
-## e 的一声组合音
+## e
+
+### 一声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
 | eve | /iːv/<br><br>steve | |
 
-## e 的二声组合音
+### 二声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -94,7 +100,7 @@ e 在单词结尾也不发音
 | eg | /eg/<br><br>leg, beg, peg | |
 | ell | /el/<br><br>bell, well, yell | |
 
-## e 的特殊发音
+### 特殊
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -106,7 +112,9 @@ e 在单词结尾也不发音
 | ey | /ɪ/<br><br>monkey, honey | 发微笑音 “ee”, y 不发音 |
 | ey | /eɪ/<br><br>they, obey | |
 
-## i 的一声组合音
+## i
+
+### 一声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -117,7 +125,7 @@ e 在单词结尾也不发音
 | ipe | /aɪp/<br><br>pipe, wipe | |
 | ite | /aɪt/<br><br>bite, kite, site | |
 
-## i 的二声组合音
+### 二声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -129,7 +137,9 @@ e 在单词结尾也不发音
 | ix | /ɪks/<br><br>six, fix, mix | |
 | ill | /ɪl/<br><br>mill, hill, will | l 在单词尾部要抬舌, 是一个动态发音 |
 
-## o 的一声组合音
+## o
+
+### 一声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -141,7 +151,7 @@ e 在单词结尾也不发音
 | ose | /əʊz/<br><br>rose, nose, those | 注意：“os” 有点浊化 “oz”。 |
 | ote | /əʊt/<br><br>vote, note, remote | |
 
-## o 的二声组合音
+### 二声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -152,7 +162,7 @@ e 在单词结尾也不发音
 | od | /ɒd/<br><br>god, pod, cod | "d" 是浊音, 但在词尾不要太重 |
 | ob | /ɒb/<br><br>job, sob, rob | "b" 是浊音, 但在词尾不要太重 |
 
-## o 的特殊组合音
+### 特殊
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -165,11 +175,13 @@ e 在单词结尾也不发音
 | oi | /ɔɪ/<br><br>noise, toilet | |
 | oy | /ɔɪ/<br><br>enjoy, oyster, boy | |
 | oo | /uː/<br><br>too, zoo | oo 后面没有其他字母的情况 |
-| oo | /uː/<br><br>room, noon, school | 00 后面是 m/n/l 时候 |
+| oo | /uː/<br><br>room, noon, school | oo 后面是 m/n/l 时候 |
 | oo | /uː/<br><br>food, goose | 表示食物或者有生命的东西 |
-| oo | /ʊ/<br><br>good, took, foot | oo 后面是 dlk/t 时, 除了 boot, tooth 除外, 这两个依旧是发长音 |
+| oo | /ʊ/<br><br>good, took, foot | oo 后面是 d/k/t 时, 除了 boot, tooth 除外, 这两个依旧是发长音 |
 
-## u 的一声组合音
+## u
+
+### 一声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -178,7 +190,7 @@ e 在单词结尾也不发音
 
 特殊情况：如果 j/l/r 紧贴在 u + 辅音字母 + e 的组合前面, 组合中的 “U” 发 “巫” 音。例如 June, rule, flute
 
-## u 的二声组合音
+### 二声
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -188,7 +200,7 @@ e 在单词结尾也不发音
 | up | /ʌp/<br><br>up, cup, upset | "p" 是爆破音, 但在词尾不要太重 |
 | ut | /ʌt/<br><br>nut, cut, but | "t" 是爆破音, 但在词尾不要太重 |
 
-# 元音字母 + R
+## 元音 + r
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -198,7 +210,9 @@ e 在单词结尾也不发音
 | ur | /ɜː/<br><br>urgent, nurse, purse | |
 | ar/or | /ə/<br><br>scholar, beggar, doctor | ar 和 or 组合在做表示某一类人的名词后缀时, 发音会变成 “er” |
 
-# 辅音字母 l
+# 辅音组合
+
+## 辅音 + l
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -209,7 +223,7 @@ e 在单词结尾也不发音
 | pl | /pl/<br><br>plan, plate, please | |
 | sl | /sl/<br><br>slide, slim, slice | |
 
-# 辅音字母 + R
+## 辅音 + r
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -221,7 +235,7 @@ e 在单词结尾也不发音
 | pr | /pr/<br><br>press, price, project | |
 | tr | /tr/<br><br>trap, trip | |
 
-# 复合辅音
+## 复合辅音
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -230,7 +244,7 @@ e 在单词结尾也不发音
 | th | /θ/, /ð/<br><br>teeth, this, thanks | |
 | wh | /w/<br><br>why, which, when | who, whom 特殊 |
 
-# 特殊发音组合
+## 特殊组合
 
 | 组合音 | 例子 | 备注 |
 | --- | --- | --- |
@@ -239,4 +253,4 @@ e 在单词结尾也不发音
 | wr | /r/<br><br>write, wrong, wrap | 注意：W 不发音, r 发二声 “若”, 抬舌 |
 | mb | /m/<br><br>lamb, bomb, climb | 注意：m 发二声 “么”, b 不发声 |
 | ck | /k/<br><br>duck, clock, check | 注意：只发一个轻音, “K” 二声 “渴” |
-| ph | /f/<br><br>photo, phone, phase | 注意：ph 发十的二声 “辅” |
+| ph | /f/<br><br>photo, phone, phase | 注意：ph 发 f 的二声 “辅” |

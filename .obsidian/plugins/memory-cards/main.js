@@ -70,14 +70,22 @@ class MemoryCardsPlugin extends Plugin {
       menu.addItem((item) => item.setTitle("展示成单词卡").setIcon("mc-cards").onClick(() => this.openDeck(file.path)));
     }));
 
-    // 每篇笔记标题栏右上角: 一键展示成卡片 (手机同样显示在标题栏)
-    const addHeaderButtons = () => this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => this.addHeaderButton(leaf.view));
-    this.app.workspace.onLayoutReady(addHeaderButtons);
-    this.registerEvent(this.app.workspace.on("layout-change", addHeaderButtons));
-    this.registerEvent(this.app.workspace.on("active-leaf-change", addHeaderButtons));
+    // 每篇笔记标题栏右上角: 一键展示成卡片 (手机同样显示在标题栏); 同步 body 状态类供移动端隐藏底部导航条
+    const onWorkspaceChange = () => {
+      this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => this.addHeaderButton(leaf.view));
+      this.syncActiveClass();
+    };
+    this.app.workspace.onLayoutReady(onWorkspaceChange);
+    this.registerEvent(this.app.workspace.on("layout-change", onWorkspaceChange));
+    this.registerEvent(this.app.workspace.on("active-leaf-change", onWorkspaceChange));
+  }
+
+  syncActiveClass() {
+    document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
   }
 
   onunload() {
+    document.body.classList.remove("mc-card-active");
     if (document.body.mcSheet) document.body.mcSheet.close();
     this.store.flush();
     this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => {
@@ -1897,7 +1905,7 @@ class CardView extends ItemView {
     bindSwipe(this.stage, this.face.el, {
       canStart: () => !this.loading && !this.deleting && !this.transitioning && this.session.size > 0,
       onDragStart: () => this.autoplay.interrupt(),
-      onTap: (target) => this.onTap(target),
+      onTap: (target, e) => this.onTap(target, e),
       onCommit: (direction, dx) => this.move(direction, dx),
       onCancel: () => this.autoplay.on && this.autoplay.cycle(),
     });
@@ -2271,12 +2279,19 @@ class CardView extends ItemView {
     else this.dict.retry(spellKey(typed) ? "拼写错误" : "没拼出来");
   }
 
-  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况看分数。不改分。 */
-  onTap(target) {
+  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况点右边加分、点左边减分 (第一下看分, 弹窗期间再点才 ±1)。 */
+  onTap(target, e) {
     if (this.loading || this.deleting || this.transitioning || !this.session.card) return;
+    if (target && this.face.peekEl && this.face.peekEl.contains(target)) return;
     const p = this.prefs;
     if (!this.face.revealed && ((p.review && !p.dictation) || (p.dictation && this.face.isOnMask(target)))) {
       this.reveal();
+      return;
+    }
+    if (e && typeof e.clientX === "number") {
+      const rect = this.face.el.getBoundingClientRect();
+      const mid = rect.left + rect.width / 2;
+      this.adjustScore(e.clientX >= mid ? 1 : -1);
       return;
     }
     this.face.showScore();
@@ -3141,6 +3156,15 @@ class CardFace {
    */
   showScore({ changed = false, down = false, blocked = false, hint = "" } = {}) {
     if (!this.card) return;
+    if (document.body.classList.contains("is-mobile")) {
+      const leaf = this.el.closest(".workspace-leaf-content");
+      const header = leaf && leaf.querySelector(".view-header");
+      if (leaf && header) {
+        if (this.scoreEl.parentElement !== leaf) leaf.appendChild(this.scoreEl);
+        const top = Math.round(header.getBoundingClientRect().bottom - leaf.getBoundingClientRect().top + 4);
+        this.scoreEl.style.top = `${Math.max(top, 4)}px`;
+      }
+    }
     const score = this.card.score;
     this.scoreNum.setText(String(score));
     this.scoreHint.setText(hint);
@@ -3169,6 +3193,7 @@ class CardFace {
     clearTimeout(this.peekTimer);
     clearTimeout(this.leaveTimer);
     this.el.ownerDocument.removeEventListener("pointermove", this.onPointerMove, true);
+    this.scoreEl.remove();
     this.peekEl.remove();
   }
 }
@@ -3188,17 +3213,23 @@ class ProgressBar {
   constructor(parent, handlers) {
     this.handlers = handlers;
     this.el = parent.createDiv("mc-progress");
-    const track = this.el.createDiv("mc-progress-track");
-    this.input = track.createEl("input", {
+    this.track = this.el.createDiv("mc-progress-track");
+    this.input = this.track.createEl("input", {
       cls: "mc-range mc-progress-range",
       attr: { type: "range", min: "0", max: "0", step: "1", value: "0" },
     });
     this.scrubbing = false;
 
+    // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势，避免拖进度条时页面跟着滑动
+    const stop = (e) => e.stopPropagation();
+    for (const evt of ["touchstart", "touchmove", "touchend", "pointerdown", "pointermove"]) {
+      this.el.addEventListener(evt, stop, { passive: true });
+    }
+
     this.input.addEventListener("pointerdown", () => this.begin());
     this.input.addEventListener("input", () => {
       this.begin();
-      paintRange(this.input);
+      this.paint();
     });
     const end = () => {
       if (!this.scrubbing) return;
@@ -3218,11 +3249,16 @@ class ProgressBar {
     this.handlers.onScrubStart();
   }
 
+  paint() {
+    paintRange(this.input);
+    this.track.style.setProperty("--mc-fill", this.input.style.getPropertyValue("--mc-fill"));
+  }
+
   set(index, total) {
     this.input.max = String(Math.max(total - 1, 0));
     if (!this.scrubbing) this.input.value = String(index);
     this.input.disabled = total <= 1;
-    paintRange(this.input);
+    this.paint();
   }
 }
 
@@ -3268,25 +3304,42 @@ module.exports = { ControlBar };
 
 },
 "view/gestures": function (module, exports, require) {
-// 手势: 横向拖动卡片 = 翻页 (左滑下一张, 右滑上一张), 轻点 = 揭晓 / 看分数。纵向滑动留给释义滚动。
+// 手势: 横向拖动卡片 = 翻页 (左滑下一张, 右滑上一张), 轻点 = 揭晓 / 看分与左右加减分。纵向滑动留给释义滚动。
 
 const { MOTION } = require("../constants");
 
 /**
  * @param {HTMLElement} stage   接收手势的区域 (卡片外起手也能翻)
  * @param {HTMLElement} card    跟手移动的卡片
- * @param {{ canStart(): boolean, onDragStart(): void, onTap(target): void, onCommit(direction, dx): void, onCancel(): void }} h
+ * @param {{ canStart(): boolean, onDragStart(): void, onTap(target, e): void, onCommit(direction, dx): void, onCancel(): void }} h
  */
 function bindSwipe(stage, card, h) {
   let s = null;
+  let touchEdge = false; // 从屏幕最左边缘起手时放行给 Obsidian 左侧栏手势
+
+  const onTouchStart = (e) => {
+    const t = e.touches && e.touches[0];
+    touchEdge = Boolean(t && t.clientX <= 20);
+    if (!touchEdge) e.stopPropagation();
+  };
+  const onTouchMove = (e) => {
+    if (!touchEdge) e.stopPropagation();
+  };
+  const onTouchEnd = (e) => {
+    if (!touchEdge) e.stopPropagation();
+    touchEdge = false;
+  };
 
   const onDown = (e) => {
     if (e.button > 0 || !h.canStart()) return;
+    if (e.pointerType === "touch" && e.clientX <= 20) return;
+    if (e.pointerType === "touch") e.stopPropagation();
     s = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, dragging: false, id: e.pointerId };
   };
 
   const onMove = (e) => {
     if (!s || e.pointerId !== s.id) return;
+    if (e.pointerType === "touch") e.stopPropagation();
     const dx = e.clientX - s.x;
     const dy = e.clientY - s.y;
     if (!s.dragging) {
@@ -3309,7 +3362,7 @@ function bindSwipe(stage, card, h) {
     const g = s;
     s = null;
     if (!g.dragging) {
-      if (e.type === "pointerup" && Math.hypot(e.clientX - g.x, e.clientY - g.y) < 10) h.onTap(e.target);
+      if (e.type === "pointerup" && Math.hypot(e.clientX - g.x, e.clientY - g.y) < 10) h.onTap(e.target, e);
       return;
     }
     card.removeClass("is-dragging");
@@ -3327,6 +3380,10 @@ function bindSwipe(stage, card, h) {
     }
   };
 
+  stage.addEventListener("touchstart", onTouchStart, { passive: true });
+  stage.addEventListener("touchmove", onTouchMove, { passive: true });
+  stage.addEventListener("touchend", onTouchEnd, { passive: true });
+  stage.addEventListener("touchcancel", onTouchEnd, { passive: true });
   stage.addEventListener("pointerdown", onDown);
   stage.addEventListener("pointermove", onMove, { passive: false });
   stage.addEventListener("pointerup", onUp);

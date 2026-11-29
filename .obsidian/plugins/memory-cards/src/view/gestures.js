@@ -1,22 +1,39 @@
-// 手势: 横向拖动卡片 = 翻页 (左滑下一张, 右滑上一张), 轻点 = 揭晓 / 看分数。纵向滑动留给释义滚动。
+// 手势: 横向拖动卡片 = 翻页 (左滑下一张, 右滑上一张), 轻点 = 揭晓 / 看分与左右加减分。纵向滑动留给释义滚动。
 
 const { MOTION } = require("../constants");
 
 /**
  * @param {HTMLElement} stage   接收手势的区域 (卡片外起手也能翻)
  * @param {HTMLElement} card    跟手移动的卡片
- * @param {{ canStart(): boolean, onDragStart(): void, onTap(target): void, onCommit(direction, dx): void, onCancel(): void }} h
+ * @param {{ canStart(): boolean, onDragStart(): void, onTap(target, e): void, onCommit(direction, dx): void, onCancel(): void }} h
  */
 function bindSwipe(stage, card, h) {
   let s = null;
+  let touchEdge = false; // 从屏幕最左边缘起手时放行给 Obsidian 左侧栏手势
+
+  const onTouchStart = (e) => {
+    const t = e.touches && e.touches[0];
+    touchEdge = Boolean(t && t.clientX <= 20);
+    if (!touchEdge) e.stopPropagation();
+  };
+  const onTouchMove = (e) => {
+    if (!touchEdge) e.stopPropagation();
+  };
+  const onTouchEnd = (e) => {
+    if (!touchEdge) e.stopPropagation();
+    touchEdge = false;
+  };
 
   const onDown = (e) => {
     if (e.button > 0 || !h.canStart()) return;
+    if (e.pointerType === "touch" && e.clientX <= 20) return;
+    if (e.pointerType === "touch") e.stopPropagation();
     s = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, dragging: false, id: e.pointerId };
   };
 
   const onMove = (e) => {
     if (!s || e.pointerId !== s.id) return;
+    if (e.pointerType === "touch") e.stopPropagation();
     const dx = e.clientX - s.x;
     const dy = e.clientY - s.y;
     if (!s.dragging) {
@@ -39,7 +56,7 @@ function bindSwipe(stage, card, h) {
     const g = s;
     s = null;
     if (!g.dragging) {
-      if (e.type === "pointerup" && Math.hypot(e.clientX - g.x, e.clientY - g.y) < 10) h.onTap(e.target);
+      if (e.type === "pointerup" && Math.hypot(e.clientX - g.x, e.clientY - g.y) < 10) h.onTap(e.target, e);
       return;
     }
     card.removeClass("is-dragging");
@@ -57,6 +74,10 @@ function bindSwipe(stage, card, h) {
     }
   };
 
+  stage.addEventListener("touchstart", onTouchStart, { passive: true });
+  stage.addEventListener("touchmove", onTouchMove, { passive: true });
+  stage.addEventListener("touchend", onTouchEnd, { passive: true });
+  stage.addEventListener("touchcancel", onTouchEnd, { passive: true });
   stage.addEventListener("pointerdown", onDown);
   stage.addEventListener("pointermove", onMove, { passive: false });
   stage.addEventListener("pointerup", onUp);

@@ -1,107 +1,107 @@
 # 001–100
 
-| 短语 | 中文 |
-| --- | --- |
-| What's up? | 你好/怎么啦？（打招呼） |
-| I see. | 我明白 |
-| Shut up. | 闭嘴 |
-| Not bad. | 还不错 |
-| I'll do my best. | 我会尽全力 |
-| Take it easy. | 放轻松 |
-| On my way. | 我在路上了 |
-| Are you serious? | 你是认真的吗？ |
-| See you later. | 待会见 |
-| Good job. | 做的好 |
-| What's going on? | 怎么回事？ |
-| I promise. | 我保证 |
-| I can't breathe. | 我无法呼吸 |
-| Absolutely. | 肯定的 |
-| None of your business. | 这不关你事 |
-| My turn. | 轮到我了 |
-| Who's turn? | 该谁了？ |
-| Watch out. | 当心 |
-| Be careful. | 小心 |
-| Not yet. | 还没 |
-| Congratulations. | 恭喜 |
-| Trust me. | 相信我 |
-| Proud of you. | 为你骄傲 |
-| Do me a favor. | 帮我个忙 |
-| My fault. | 我的错 |
-| It's a big deal. | 这是个大事 |
-| How's it going! | 最近怎么样 |
-| Are you kidding? | 你在开玩笑吧？ |
-| Unbelievable. | 难以置信 |
-| I hope so. | 我希望如此 |
-| I miss you. | 我想你 |
-| What did I miss? | 我错过什么啦？ |
-| Take care. | 保重 |
-| What's your problem? | 你有毛病吧？ |
-| I screwed up. | 我搞砸了 |
-| I'll make it up to you. | 我会补偿你的 |
-| Leave me alone. | 离我远点 |
-| Awesome. | 太好了 |
-| Knock it off. | 别闹了 |
-| Anything else? | 还有什么 |
-| That's disgusting. | 这太恶心了 |
-| Out of my way. | 给我让开 |
-| Who cares. | 谁在乎呢 |
-| It doesn't make sense. | 这没道理呀 |
-| That's weird. | 太奇怪了 |
-| That's ridiculous. | 这太荒唐了 |
-| No wonder. | 难怪 |
-| How dare you. | 你敢 |
-| Take your time. | 别着急 |
-| Way to go. | 做得好 |
-| Me neither. | 我也不会/我也没 |
-| Mark my words. | 记住我说的 |
-| That would be great. | 那太好了 |
-| Full of shit. | 胡说八道 |
-| That depends. | 那得看情况 |
-| I'm impressed. | 我很佩服 |
-| Shame on you. | 真不要脸 |
-| Be my guest. | 请自便 |
-| Get out of here. | 快离开这里 |
-| That's true. | 那是真的 |
-| You're fired. | 你被炒了 |
-| Speaking of which. | 话说到这 |
-| Settle down | 安静 |
-| No need | 不用 |
-| Bite me. | 不用你管（你咬我啊） |
-| I'll be right back. | 我马上回来 |
-| As always. | 一如既往 |
-| Where were we? | 我们说到哪了 |
-| Not again. | 又来了 |
-| Give me a break. | 饶了我吧 |
-| What's the point? | 有什么意义 |
-| Went well. | 进展顺利 |
-| Don't panic. | 别慌 |
-| Sit tight. | 坐着别动 |
-| Gotcha. | 明白了 |
-| What are you waiting for? | 你在等什么呢？ |
-| Who told you? | 谁告诉你的 |
-| That's so sweet | 太贴心了 |
-| Whatever you say. | 随便你怎么说 |
-| Don't get me wrong. | 别误会我 |
-| You bet. | 当然、一定 |
-| That's the spirit. | 这样才对嘛 |
-| I beg your pardon. | 你能再说一遍吗 |
-| I hate you. | 我讨厌你 |
-| Just say it. | 有话直说 |
-| It doesn't matter. | 没关系 |
-| All that matters. | 最重要的是 |
-| Not even close. | 差远了 |
-| What am I supposed to do? | 我该怎么办？ |
-| To be honest. | 老实说 |
-| What can I say? | 我还能说什么 |
-| Hear me out. | 听我说完 |
-| Outstanding. | 好极了 |
-| We're even. | 咱们打平 |
-| Will do. | 没问题 |
-| Don't give up | 别放弃 |
-| Bring it on. | 放马过来 |
-| Hard to say. | 很难说 |
-| Just in time. | 时间刚刚好 |
-| Here's the deal. | 这样吧 |
+| 短语                        | 中文           |
+| ------------------------- | ------------ |
+| What's up?                | 你好/怎么啦？（打招呼） |
+| I see.                    | 我明白          |
+| Shut up.                  | 闭嘴           |
+| Not bad.                  | 还不错          |
+| I'll do my best.          | 我会尽全力        |
+| Take it easy.             | 放轻松          |
+| On my way.                | 我在路上了        |
+| Are you serious?          | 你是认真的吗？      |
+| See you later.            | 待会见          |
+| Good job.                 | 做的好          |
+| What's going on?          | 怎么回事？        |
+| I promise.                | 我保证          |
+| I can't breathe.          | 我无法呼吸        |
+| Absolutely.               | 肯定的          |
+| None of your business.    | 这不关你事        |
+| My turn.                  | 轮到我了         |
+| Who's turn?               | 该谁了？         |
+| Watch out.                | 当心           |
+| Be careful.               | 小心           |
+| Not yet.                  | 还没           |
+| Congratulations.          | 恭喜           |
+| Trust me.                 | 相信我          |
+| Proud of you.             | 为你骄傲         |
+| Do me a favor.            | 帮我个忙         |
+| My fault.                 | 我的错          |
+| It's a big deal.          | 这是个大事        |
+| How's it going!           | 最近怎么样        |
+| Are you kidding?          | 你在开玩笑吧？      |
+| Unbelievable.             | 难以置信         |
+| I hope so.                | 我希望如此        |
+| I miss you.               | 我想你          |
+| What did I miss?          | 我错过什么啦？      |
+| Take care.                | 保重           |
+| What's your problem?      | 你有毛病吧？       |
+| I screwed up.             | 我搞砸了         |
+| I'll make it up to you.   | 我会补偿你的       |
+| Leave me alone.           | 离我远点         |
+| Awesome.                  | 太好了          |
+| Knock it off.             | 别闹了          |
+| Anything else?            | 还有什么         |
+| That's disgusting.        | 这太恶心了        |
+| Out of my way.            | 给我让开         |
+| Who cares.                | 谁在乎呢         |
+| It doesn't make sense.    | 这没道理呀        |
+| That's weird.             | 太奇怪了         |
+| That's ridiculous.        | 这太荒唐了        |
+| No wonder.                | 难怪           |
+| How dare you.             | 你敢           |
+| Take your time.           | 别着急          |
+| Way to go.                | 做得好          |
+| Me neither.               | 我也不会/我也没     |
+| Mark my words.            | 记住我说的        |
+| That would be great.      | 那太好了         |
+| Full of shit.             | 胡说八道         |
+| That depends.             | 那得看情况        |
+| I'm impressed.            | 我很佩服         |
+| Shame on you.             | 真不要脸         |
+| Be my guest.              | 请自便          |
+| Get out of here.          | 快离开这里        |
+| That's true.              | 那是真的         |
+| You're fired.             | 你被炒了         |
+| Speaking of which.        | 话说到这         |
+| Settle down               | 安静           |
+| No need                   | 不用           |
+| Bite me.                  | 不用你管（你咬我啊）   |
+| I'll be right back.       | 我马上回来        |
+| As always.                | 一如既往         |
+| Where were we?            | 我们说到哪了       |
+| Not again.                | 又来了          |
+| Give me a break.          | 饶了我吧         |
+| What's the point?         | 有什么意义        |
+| Went well.                | 进展顺利         |
+| Don't panic.              | 别慌           |
+| Sit tight.                | 坐着别动         |
+| Gotcha.                   | 明白了          |
+| What are you waiting for? | 你在等什么呢？      |
+| Who told you?             | 谁告诉你的        |
+| That's so sweet           | 太贴心了         |
+| Whatever you say.         | 随便你怎么说       |
+| Don't get me wrong.       | 别误会我         |
+| You bet.                  | 当然、一定        |
+| That's the spirit.        | 这样才对嘛        |
+| I beg your pardon.        | 你能再说一遍吗      |
+| I hate you.               | 我讨厌你         |
+| Just say it.              | 有话直说         |
+| It doesn't matter.        | 没关系          |
+| All that matters.         | 最重要的是        |
+| Not even close.           | 差远了          |
+| What am I supposed to do? | 我该怎么办？       |
+| To be honest.             | 老实说          |
+| What can I say?           | 我还能说什么       |
+| Hear me out.              | 听我说完         |
+| Outstanding.              | 好极了          |
+| We're even.               | 咱们打平         |
+| Will do.                  | 没问题          |
+| Don't give up             | 别放弃          |
+| Bring it on.              | 放马过来         |
+| Hard to say.              | 很难说          |
+| Just in time.             | 时间刚刚好        |
+| Here's the deal.          | 这样吧          |
 
 # 101–200
 

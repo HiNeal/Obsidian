@@ -355,9 +355,14 @@ table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-tabl
 }
 
 table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > thead > tr > th:first-child,
-table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child,
-table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child .table-cell-wrapper {
+table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child {
   width: 1% !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+}
+
+table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child .table-cell-wrapper {
+  width: auto !important;
   white-space: nowrap !important;
   word-break: keep-all !important;
 }
