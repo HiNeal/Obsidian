@@ -2100,9 +2100,20 @@ const DICT_SOURCES = [
   { dir: "a. language/20. resource/18. dict-index/02. 剑桥在线英汉双解词典完美版", label: "剑桥" },
   { dir: "a. language/20. resource/18. dict-index/03. 韦氏高阶英汉双解词典2019完美版", label: "韦氏" },
   { dir: "a. language/20. resource/18. dict-index/05. 新牛津英汉双解大词典第2版", label: "新牛津" },
-  { dir: "a. language/20. resource/18. dict-index/06. 牛津大词典", label: "OED" },
+  { dir: "a. language/20. resource/18. dict-index/06. The Little Dict", label: "TLD" },
+  { dir: "a. language/20. resource/18. dict-index/07. 牛津大词典", label: "OED" },
 ];
 const ROOTS_INDEX_DIR = "a. language/20. resource/18. dict-index/04. 词根词缀字典（合并增强版）";
+
+function isSpellingVariant(a, b) {
+  const x = (a || "").toLowerCase().replace(/-/g, "");
+  const y = (b || "").toLowerCase().replace(/-/g, "");
+  if (x === y) return true;
+  for (const [p, q] of [["ise", "ize"], ["isation", "ization"], ["iser", "izer"], ["ae", "e"], ["oe", "e"], ["our", "or"], ["re", "er"], ["ller", "ler"], ["lling", "ling"], ["lled", "led"]]) {
+    if (x.replace(p, q) === y.replace(p, q)) return true;
+  }
+  return false;
+}
 
 class TooltipMethods {
   async loadDictShard(dir, bucket) {
@@ -2136,27 +2147,33 @@ class TooltipMethods {
 
   async lookupDictionary(text) {
     const keys = candidates(text);
-    for (const source of DICT_SOURCES) {
+    // 第一轮: 严格按词头候选顺序在五本词典里找独立词条或拼写变体(如 organise -> organize)，
+    // 跳过派生跳转(如 OALD 里 tokenize -> token)，避免抢占后续词典里真正的独立词条(如剑桥 tokenize)。
+    // 第二轮: 五本词典都没有独立词条时，才回退到派生跳转。
+    for (const allowDerivedRedirect of [false, true]) {
       for (const key of keys) {
         if (!key) continue;
         const bucket = /^[a-z]/.test(key) ? key[0] : "_";
-        const shard = await this.loadDictShard(source.dir, bucket);
-        if (!shard || !(key in shard)) continue;
-        let val = shard[key];
-        let headword = key;
-        if (typeof val === "string") {
-          const target = val;
-          const targetBucket = /^[a-z]/.test(target) ? target[0] : "_";
-          const targetShard = targetBucket === bucket ? shard : await this.loadDictShard(source.dir, targetBucket);
-          if (!targetShard || typeof targetShard[target] !== "object" || !targetShard[target]) continue;
-          val = targetShard[target];
-          headword = target;
+        for (const source of DICT_SOURCES) {
+          const shard = await this.loadDictShard(source.dir, bucket);
+          if (!shard || !(key in shard)) continue;
+          let val = shard[key];
+          let headword = key;
+          if (typeof val === "string") {
+            const target = val;
+            if (!allowDerivedRedirect && !isSpellingVariant(key, target)) continue;
+            const targetBucket = /^[a-z]/.test(target) ? target[0] : "_";
+            const targetShard = targetBucket === bucket ? shard : await this.loadDictShard(source.dir, targetBucket);
+            if (!targetShard || typeof targetShard[target] !== "object" || !targetShard[target]) continue;
+            val = targetShard[target];
+            headword = target;
+          }
+          if (!val || typeof val !== "object") continue;
+          const mem = (await this.lookupRootMemory(headword)) || (headword !== key ? await this.lookupRootMemory(key) : "");
+          const decomp = composeDecomp(val.zh || "", val.en || "", mem);
+          if (!decomp.trim()) continue;
+          return { word: headword, decomp, ph: val.ph || "", fromDictionary: source.label };
         }
-        if (!val || typeof val !== "object") continue;
-        const mem = (await this.lookupRootMemory(headword)) || (headword !== key ? await this.lookupRootMemory(key) : "");
-        const decomp = composeDecomp(val.zh || "", val.en || "", mem);
-        if (!decomp.trim()) continue;
-        return { word: headword, decomp, ph: val.ph || "", fromDictionary: source.label };
       }
     }
     return null;
