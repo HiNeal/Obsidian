@@ -27,6 +27,11 @@ class Sheet {
     this.isOpen = true;
 
     this.containerEl = host.createDiv({ cls: `mc-sheet-container${this.host ? "" : " is-global"}` });
+    // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势, 避免在弹窗内操作滑块或滑动时页面跟着移动
+    const stop = (e) => e.stopPropagation();
+    for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
+      this.containerEl.addEventListener(evt, stop, { passive: true });
+    }
     const backdrop = this.containerEl.createDiv("mc-sheet-backdrop");
     backdrop.addEventListener("click", () => this.close());
     this.modalEl = this.containerEl.createDiv({ cls: "mc-sheet", attr: { role: "dialog", "aria-modal": "true" } });

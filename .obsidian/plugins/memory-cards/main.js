@@ -1419,6 +1419,11 @@ class Sheet {
     this.isOpen = true;
 
     this.containerEl = host.createDiv({ cls: `mc-sheet-container${this.host ? "" : " is-global"}` });
+    // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势, 避免在弹窗内操作滑块或滑动时页面跟着移动
+    const stop = (e) => e.stopPropagation();
+    for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
+      this.containerEl.addEventListener(evt, stop, { passive: true });
+    }
     const backdrop = this.containerEl.createDiv("mc-sheet-backdrop");
     backdrop.addEventListener("click", () => this.close());
     this.modalEl = this.containerEl.createDiv({ cls: "mc-sheet", attr: { role: "dialog", "aria-modal": "true" } });
@@ -1552,6 +1557,13 @@ function rangeField({ title, min, max, step, value, format, onInput, onChange })
   scale.createSpan({ text: format(min) });
   scale.createSpan({ text: format(max) });
   paintRange(input);
+
+  // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势, 避免拖滑块时整个页面跟着滑动
+  const stop = (e) => e.stopPropagation();
+  for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
+    el.addEventListener(evt, stop, { passive: true });
+  }
+
   input.addEventListener("input", () => {
     const v = Math.round(Number(input.value) / step) * step;
     paintRange(input);
@@ -1761,6 +1773,7 @@ const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
 const { OrderSheet, SettingsSheet, RoundSheet, ScopeSheet } = require("../ui/sheets");
+const { DetailSheet } = require("../ui/detailSheet");
 const { CardFace } = require("./cardFace");
 const { ProgressBar } = require("./progress");
 const { ControlBar } = require("./controls");
@@ -1884,6 +1897,7 @@ class CardView extends ItemView {
     clearTimeout(this.reloadTimer);
     this.reloadTimer = null;
     this.face && this.face.destroy();
+    this.progress && this.progress.destroy();
     this.resizeObserver && this.resizeObserver.disconnect();
     await this.deleteWrite;
     await this.flushScores();
@@ -1927,7 +1941,7 @@ class CardView extends ItemView {
 
     bindSwipe(this.stage, this.face.el, {
       canStart: () => !this.loading && !this.deleting && !this.transitioning && this.session.size > 0,
-      onDragStart: () => this.autoplay.interrupt(),
+      onDragStart: () => { this.progress && this.progress.cancel(); this.autoplay.interrupt(); },
       onTap: (target, e) => this.onTap(target, e),
       onCommit: (direction, dx) => this.move(direction, dx),
       onCancel: () => this.autoplay.on && this.autoplay.cycle(),
@@ -1944,6 +1958,7 @@ class CardView extends ItemView {
   async loadDeck(path, tableKey = null) {
     const token = ++this.loadToken;
     this.loading = true;
+    this.progress && this.progress.cancel();
     this.autoplay.stop();
     this.player.stop();
     this.clearReveal();
@@ -2050,6 +2065,7 @@ class CardView extends ItemView {
   }
 
   rearrange() {
+    this.progress && this.progress.cancel();
     this.autoplay.stop();
     this.resetRound();
     this.session.arrange(this.session.cards, this.arrangePrefs(), { index: 0 });
@@ -2121,6 +2137,7 @@ class CardView extends ItemView {
       return;
     }
     this.transitioning = true;
+    this.progress && this.progress.cancel();
     this.speakToken++;
     this.player.stop();
     this.clearReveal();
@@ -2303,7 +2320,19 @@ class CardView extends ItemView {
     else this.dict.retry(spellKey(typed) ? "拼写错误" : "没拼出来");
   }
 
-  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况点右边加分、点左边减分 (第一下看分, 弹窗期间再点才 ±1)。 */
+  /** 移动端弹出词根拆解、核心意象、意群、同义词与英意详情抽屉; 打开期间暂停自动翻页, 关闭后继续。 */
+  openDetail() {
+    const card = this.session.card;
+    if (!card || this.loading || this.deleting || this.transitioning || !this.face.revealed || !this.face.hasPeek) return;
+    if (this.autoplay.on) this.autoplay.interrupt();
+    const sheet = new DetailSheet(this.app, this, card);
+    sheet.onClosed = () => {
+      if (this.autoplay.on && !this.closed) this.autoplay.cycle();
+    };
+    sheet.open();
+  }
+
+  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 触屏/移动端中间 30% 打开详情卡片, 左右各 35% 加减分; 桌面端左右加减分。 */
   onTap(target, e) {
     if (this.loading || this.deleting || this.transitioning || !this.session.card) return;
     if (target && this.face.peekEl && this.face.peekEl.contains(target)) return;
@@ -2314,6 +2343,16 @@ class CardView extends ItemView {
     }
     if (e && typeof e.clientX === "number") {
       const rect = this.face.el.getBoundingClientRect();
+      const isTouch = e.pointerType !== "mouse" || document.body.classList.contains("is-mobile");
+      if (isTouch && rect.width > 0 && this.face.hasPeek) {
+        const ratio = (e.clientX - rect.left) / rect.width;
+        if (ratio >= 0.35 && ratio <= 0.65) {
+          this.openDetail();
+          return;
+        }
+        this.adjustScore(ratio > 0.65 ? 1 : -1);
+        return;
+      }
       const mid = rect.left + rect.width / 2;
       this.adjustScore(e.clientX >= mid ? 1 : -1);
       return;
@@ -2728,6 +2767,82 @@ class StudySession {
 }
 
 module.exports = { StudySession, arrangeDeck };
+
+},
+"ui/detailSheet": function (module, exports, require) {
+// 移动端悬浮卡片弹窗: 轻点卡片中间区域弹出, 与桌面端 .mc-peek 保持完全一致的结构、顺序与排版。
+// 点卡片外空白处即可关闭; 阻止触摸事件冒泡到外层翻页与 Obsidian 侧栏手势。
+
+const { phraseHtml, memoryHtml, englishHtml } = require("../text");
+
+class DetailSheet {
+  constructor(app, view, card) {
+    this.app = app;
+    this.view = view;
+    this.host = view.contentEl;
+    this.card = card;
+    this.isOpen = false;
+    this.onKeyDown = (e) => {
+      if (e.key !== "Escape") return;
+      e.preventDefault();
+      e.stopPropagation();
+      this.close();
+    };
+  }
+
+  open() {
+    const host = this.host || document.body;
+    if (host.mcSheet) host.mcSheet.close();
+    host.mcSheet = this;
+    this.isOpen = true;
+
+    this.containerEl = host.createDiv("mc-sheet-container mc-peek-modal");
+    const stop = (e) => e.stopPropagation();
+    for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
+      this.containerEl.addEventListener(evt, stop, { passive: true });
+    }
+
+    const backdrop = this.containerEl.createDiv("mc-sheet-backdrop");
+    backdrop.addEventListener("click", () => this.close());
+
+    const peek = this.containerEl.createDiv({
+      cls: "mc-peek is-visible is-mobile-card",
+      attr: { role: "dialog", "aria-modal": "true" },
+    });
+    const body = peek.createDiv("mc-peek-body");
+
+    const head = body.createDiv("mc-peek-head");
+    head.createDiv({ cls: "mc-peek-word", text: this.card.word || "" });
+    const phonetic = head.createDiv({ cls: "mc-peek-phonetic", text: this.card.phonetic || "" });
+    phonetic.toggleClass("is-hidden", !this.card.phonetic);
+
+    const addSection = (label, cls, text, toHtml) => {
+      if (!text) return;
+      const el = body.createDiv("mc-peek-section");
+      el.createDiv({ cls: "mc-peek-label", text: label });
+      el.createDiv(cls).innerHTML = toHtml(text);
+    };
+    addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
+    addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
+    addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
+    addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
+    addSection("英意", "mc-peek-en", this.card.english, englishHtml);
+
+    window.addEventListener("keydown", this.onKeyDown, true);
+  }
+
+  close() {
+    if (!this.isOpen) return;
+    this.isOpen = false;
+    window.removeEventListener("keydown", this.onKeyDown, true);
+    const host = this.host || document.body;
+    if (host.mcSheet === this) host.mcSheet = null;
+    this.containerEl.remove();
+    if (this.onClosed) this.onClosed();
+  }
+}
+
+module.exports = { DetailSheet };
 
 },
 "view/cardFace": function (module, exports, require) {
@@ -3242,15 +3357,24 @@ class ProgressBar {
       attr: { type: "range", min: "0", max: "0", step: "1", value: "0" },
     });
     this.scrubbing = false;
+    this.pointerDown = false;
+    this.endTimer = null;
 
     // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势，避免拖进度条时页面跟着滑动
     const stop = (e) => e.stopPropagation();
-    for (const evt of ["touchstart", "touchmove", "touchend", "pointerdown", "pointermove"]) {
+    for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
       this.el.addEventListener(evt, stop, { passive: true });
     }
 
-    this.onWindowUp = () => setTimeout(this.end, 0);
+    this.scheduleEnd = () => {
+      this.pointerDown = false;
+      clearTimeout(this.endTimer);
+      this.endTimer = setTimeout(this.end, 0);
+    };
     this.end = () => {
+      this.pointerDown = false;
+      clearTimeout(this.endTimer);
+      this.endTimer = null;
       if (!this.scrubbing) return;
       this.scrubbing = false;
       this.unbindWindow();
@@ -3258,36 +3382,67 @@ class ProgressBar {
       this.handlers.onCommit(Number(this.input.value));
     };
 
-    this.input.addEventListener("pointerdown", () => this.begin());
-    this.input.addEventListener("input", () => {
+    const onDown = () => {
+      if (this.input.disabled) return;
+      this.pointerDown = true;
       this.begin();
+    };
+    this.input.addEventListener("pointerdown", onDown);
+    this.input.addEventListener("touchstart", onDown, { passive: true });
+    this.input.addEventListener("input", () => {
       this.paint();
+      if (this.pointerDown) this.begin();
+      else if (!this.scrubbing) this.handlers.onCommit(Number(this.input.value));
     });
     this.input.addEventListener("change", this.end);
-    this.input.addEventListener("pointerup", this.onWindowUp);
+    this.input.addEventListener("pointerup", this.scheduleEnd);
+    this.input.addEventListener("touchend", this.scheduleEnd, { passive: true });
     this.input.addEventListener("pointercancel", this.end);
+    this.input.addEventListener("touchcancel", this.end, { passive: true });
+    this.input.addEventListener("lostpointercapture", this.end);
+    this.input.addEventListener("blur", this.end);
   }
 
   bindWindow() {
     const win = this.input.ownerDocument?.defaultView || window;
-    win.addEventListener("pointerup", this.onWindowUp);
+    win.addEventListener("pointerup", this.scheduleEnd);
     win.addEventListener("pointercancel", this.end);
+    win.addEventListener("touchend", this.scheduleEnd, { passive: true });
+    win.addEventListener("touchcancel", this.end, { passive: true });
     win.addEventListener("blur", this.end);
   }
 
   unbindWindow() {
     const win = this.input.ownerDocument?.defaultView || window;
-    win.removeEventListener("pointerup", this.onWindowUp);
+    win.removeEventListener("pointerup", this.scheduleEnd);
     win.removeEventListener("pointercancel", this.end);
+    win.removeEventListener("touchend", this.scheduleEnd);
+    win.removeEventListener("touchcancel", this.end);
     win.removeEventListener("blur", this.end);
   }
 
   begin() {
+    clearTimeout(this.endTimer);
+    this.endTimer = null;
     if (this.scrubbing) return;
     this.scrubbing = true;
     this.bindWindow();
     this.el.addClass("is-scrubbing");
     this.handlers.onScrubStart();
+  }
+
+  cancel() {
+    this.pointerDown = false;
+    clearTimeout(this.endTimer);
+    this.endTimer = null;
+    if (!this.scrubbing) return;
+    this.scrubbing = false;
+    this.unbindWindow();
+    this.el.removeClass("is-scrubbing");
+  }
+
+  destroy() {
+    this.cancel();
   }
 
   paint() {

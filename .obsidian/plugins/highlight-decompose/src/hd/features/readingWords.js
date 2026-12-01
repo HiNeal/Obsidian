@@ -18,9 +18,21 @@ class ReadingWordMethods {
     }
     const { editorInfoField, editorLivePreviewField } = require("obsidian");
     const plugin = this;
+    const selectionOverlaps = (selection, from, to) =>
+      selection.ranges.some(s => s.from <= to && s.to >= from);
+    const activeHighlightKey = (ranges, selection) =>
+      ranges.filter(r => selectionOverlaps(selection, r.from, r.to)).map(r => r.from).join(",");
+    const fallbackMarkers = (ranges, selection) => ranges
+      .filter(r => !selectionOverlaps(selection, r.from, r.to))
+      .flatMap(r => [
+        Decoration.replace({}).range(r.from, r.from + 2),
+        Decoration.replace({}).range(r.to - 2, r.to),
+      ]);
     this.registerEditorExtension(ViewPlugin.fromClass(class {
       constructor(view) {
         this.libraryRevision = -1;
+        this.highlightRanges = [];
+        this.activeKey = "";
         this.rebuild(view);
       }
       update(update) {
@@ -28,8 +40,10 @@ class ReadingWordMethods {
         const live = update.state.field(editorLivePreviewField, false);
         const revision = plugin.libraryRevision;
         const highlightRevision = plugin.highlightRevision || 0;
+        const selChanged = update.selectionSet && live && this.highlightRanges.length > 0
+          && activeHighlightKey(this.highlightRanges, update.state.selection) !== this.activeKey;
         if (update.docChanged || path !== this.path || live !== this.live || revision !== this.libraryRevision
-          || highlightRevision !== this.highlightRevision) {
+          || highlightRevision !== this.highlightRevision || selChanged) {
           this.rebuild(update.view);
         }
       }
@@ -38,6 +52,8 @@ class ReadingWordMethods {
         this.live = view.state.field(editorLivePreviewField, false);
         this.libraryRevision = plugin.libraryRevision;
         this.highlightRevision = plugin.highlightRevision || 0;
+        this.highlightRanges = [];
+        this.activeKey = "";
         this.decorations = Decoration.none;
         this.hiddenAnnotations = Decoration.none;
         if (!isInScope(this.path)) return;
@@ -52,7 +68,9 @@ class ReadingWordMethods {
           const isPlain = !r.para && (articleNotePath(this.path)
             ? !plugin.hasReadingEntry(r.text, r.annotation, this.path) && !plugin.lookup(r.text, this.path, "", true)
             : !r.annotation);
-          let cls = r.question ? "hd-passage-highlight hd-question-highlight" : "hd-passage-highlight";
+          // 补加 cm-highlight: 当上文存在未闭合的 <...> 占位符导致 Obsidian 原生解析跳过 ==...== 时仍保持高亮底色。
+          let cls = this.live ? "cm-highlight hd-passage-highlight" : "hd-passage-highlight";
+          if (r.question) cls += " hd-question-highlight";
           if (isPlain) cls += " hd-plain-highlight";
           return Decoration.mark({
             class: cls,
@@ -62,12 +80,15 @@ class ReadingWordMethods {
         // 听力笔记只隐藏 search 注释(与阅读一致), 悬浮卡片仍走听力专用逻辑。
         if (/(?:^|\/)05\. listening\//.test(this.path) && this.live) {
           const all = highlightsForDoc(view.state.doc);
+          this.highlightRanges = all;
+          this.activeKey = activeHighlightKey(all, view.state.selection);
           const notes = all.filter(r => r.annotationRange).map(r =>
             Decoration.replace({}).range(r.annotationRange.from, r.annotationRange.to));
           this.hiddenAnnotations = Decoration.set([...notes, ...blanks], true);
           const paras = all.filter(r => r.para).map(r =>
             Decoration.mark({ class: "hd-para-word", attributes: { "data-hd-para": r.para } }).range(r.from + 2, r.to - 2));
-          this.decorations = Decoration.set([...notes, ...blanks, ...passageMarks(all), ...paras], true);
+          const markers = fallbackMarkers(all, view.state.selection);
+          this.decorations = Decoration.set([...notes, ...blanks, ...markers, ...passageMarks(all), ...paras], true);
           return;
         }
         if (!readingNotePath(this.path)) return;
@@ -81,7 +102,7 @@ class ReadingWordMethods {
           .filter(r => !r.para && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text) && plugin.hasReadingEntry(r.text, r.annotation, this.path))
           .map(r => Decoration.mark({ class: "hd-reading-word" }).range(r.from + 2, r.to - 2));
         // 关闭展示高亮: 两侧 == 标记隐藏, 高亮词不加底色; 纯高亮(无 search/para)不加隐藏 marker 保持原生展示; 悬浮卡片与朗读仍靠词标记工作, 源码模式同样生效。
-        if (plugin.hideReadingHighlights()) {
+        if (typeof plugin.hideReadingHighlights === "function" && plugin.hideReadingHighlights()) {
           const markers = ranges.filter(r => !r.para && (r.annotation || plugin.hasReadingEntry(r.text, null, this.path))).flatMap(r => [
             Decoration.replace({}).range(r.from, r.from + 2),
             Decoration.replace({}).range(r.to - 2, r.to)]);
@@ -89,7 +110,10 @@ class ReadingWordMethods {
           return;
         }
         if (!this.live) return;
-        this.decorations = Decoration.set([...hidden, ...blanks, ...passageMarks(ranges), ...words, ...paras], true);
+        this.highlightRanges = ranges;
+        this.activeKey = activeHighlightKey(ranges, view.state.selection);
+        const markers = fallbackMarkers(ranges, view.state.selection);
+        this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras], true);
       }
     }, {
       decorations: instance => instance.decorations,

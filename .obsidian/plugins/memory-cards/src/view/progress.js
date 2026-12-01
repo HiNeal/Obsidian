@@ -15,15 +15,24 @@ class ProgressBar {
       attr: { type: "range", min: "0", max: "0", step: "1", value: "0" },
     });
     this.scrubbing = false;
+    this.pointerDown = false;
+    this.endTimer = null;
 
     // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势，避免拖进度条时页面跟着滑动
     const stop = (e) => e.stopPropagation();
-    for (const evt of ["touchstart", "touchmove", "touchend", "pointerdown", "pointermove"]) {
+    for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
       this.el.addEventListener(evt, stop, { passive: true });
     }
 
-    this.onWindowUp = () => setTimeout(this.end, 0);
+    this.scheduleEnd = () => {
+      this.pointerDown = false;
+      clearTimeout(this.endTimer);
+      this.endTimer = setTimeout(this.end, 0);
+    };
     this.end = () => {
+      this.pointerDown = false;
+      clearTimeout(this.endTimer);
+      this.endTimer = null;
       if (!this.scrubbing) return;
       this.scrubbing = false;
       this.unbindWindow();
@@ -31,36 +40,67 @@ class ProgressBar {
       this.handlers.onCommit(Number(this.input.value));
     };
 
-    this.input.addEventListener("pointerdown", () => this.begin());
-    this.input.addEventListener("input", () => {
+    const onDown = () => {
+      if (this.input.disabled) return;
+      this.pointerDown = true;
       this.begin();
+    };
+    this.input.addEventListener("pointerdown", onDown);
+    this.input.addEventListener("touchstart", onDown, { passive: true });
+    this.input.addEventListener("input", () => {
       this.paint();
+      if (this.pointerDown) this.begin();
+      else if (!this.scrubbing) this.handlers.onCommit(Number(this.input.value));
     });
     this.input.addEventListener("change", this.end);
-    this.input.addEventListener("pointerup", this.onWindowUp);
+    this.input.addEventListener("pointerup", this.scheduleEnd);
+    this.input.addEventListener("touchend", this.scheduleEnd, { passive: true });
     this.input.addEventListener("pointercancel", this.end);
+    this.input.addEventListener("touchcancel", this.end, { passive: true });
+    this.input.addEventListener("lostpointercapture", this.end);
+    this.input.addEventListener("blur", this.end);
   }
 
   bindWindow() {
     const win = this.input.ownerDocument?.defaultView || window;
-    win.addEventListener("pointerup", this.onWindowUp);
+    win.addEventListener("pointerup", this.scheduleEnd);
     win.addEventListener("pointercancel", this.end);
+    win.addEventListener("touchend", this.scheduleEnd, { passive: true });
+    win.addEventListener("touchcancel", this.end, { passive: true });
     win.addEventListener("blur", this.end);
   }
 
   unbindWindow() {
     const win = this.input.ownerDocument?.defaultView || window;
-    win.removeEventListener("pointerup", this.onWindowUp);
+    win.removeEventListener("pointerup", this.scheduleEnd);
     win.removeEventListener("pointercancel", this.end);
+    win.removeEventListener("touchend", this.scheduleEnd);
+    win.removeEventListener("touchcancel", this.end);
     win.removeEventListener("blur", this.end);
   }
 
   begin() {
+    clearTimeout(this.endTimer);
+    this.endTimer = null;
     if (this.scrubbing) return;
     this.scrubbing = true;
     this.bindWindow();
     this.el.addClass("is-scrubbing");
     this.handlers.onScrubStart();
+  }
+
+  cancel() {
+    this.pointerDown = false;
+    clearTimeout(this.endTimer);
+    this.endTimer = null;
+    if (!this.scrubbing) return;
+    this.scrubbing = false;
+    this.unbindWindow();
+    this.el.removeClass("is-scrubbing");
+  }
+
+  destroy() {
+    this.cancel();
   }
 
   paint() {

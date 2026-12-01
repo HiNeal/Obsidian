@@ -526,11 +526,13 @@ class TooltipMethods {
 
     let meaning = parts[0] || "";
     let remaining = parts.slice(1);
-    let enBlock = null;
+    const enParts = [];
 
-    if (remaining.length > 0 && !/[\u4e00-\u9fa5]/.test(remaining[remaining.length - 1])) {
-      enBlock = remaining.pop();
+    // 末尾连续的不含中文段落全部归入「英意」区，避免英意内出现 <br><br> 时把前段英文漏进「记忆」区。
+    while (remaining.length > 0 && !/[\u4e00-\u9fa5]/.test(remaining[remaining.length - 1])) {
+      enParts.unshift(remaining.pop());
     }
+    const enBlock = enParts.length ? enParts.join("<br>") : null;
     const decompParts = remaining;
 
     this.tip.empty();

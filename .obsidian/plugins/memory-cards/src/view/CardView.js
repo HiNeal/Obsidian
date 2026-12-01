@@ -14,6 +14,7 @@ const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
 const { OrderSheet, SettingsSheet, RoundSheet, ScopeSheet } = require("../ui/sheets");
+const { DetailSheet } = require("../ui/detailSheet");
 const { CardFace } = require("./cardFace");
 const { ProgressBar } = require("./progress");
 const { ControlBar } = require("./controls");
@@ -137,6 +138,7 @@ class CardView extends ItemView {
     clearTimeout(this.reloadTimer);
     this.reloadTimer = null;
     this.face && this.face.destroy();
+    this.progress && this.progress.destroy();
     this.resizeObserver && this.resizeObserver.disconnect();
     await this.deleteWrite;
     await this.flushScores();
@@ -180,7 +182,7 @@ class CardView extends ItemView {
 
     bindSwipe(this.stage, this.face.el, {
       canStart: () => !this.loading && !this.deleting && !this.transitioning && this.session.size > 0,
-      onDragStart: () => this.autoplay.interrupt(),
+      onDragStart: () => { this.progress && this.progress.cancel(); this.autoplay.interrupt(); },
       onTap: (target, e) => this.onTap(target, e),
       onCommit: (direction, dx) => this.move(direction, dx),
       onCancel: () => this.autoplay.on && this.autoplay.cycle(),
@@ -197,6 +199,7 @@ class CardView extends ItemView {
   async loadDeck(path, tableKey = null) {
     const token = ++this.loadToken;
     this.loading = true;
+    this.progress && this.progress.cancel();
     this.autoplay.stop();
     this.player.stop();
     this.clearReveal();
@@ -303,6 +306,7 @@ class CardView extends ItemView {
   }
 
   rearrange() {
+    this.progress && this.progress.cancel();
     this.autoplay.stop();
     this.resetRound();
     this.session.arrange(this.session.cards, this.arrangePrefs(), { index: 0 });
@@ -374,6 +378,7 @@ class CardView extends ItemView {
       return;
     }
     this.transitioning = true;
+    this.progress && this.progress.cancel();
     this.speakToken++;
     this.player.stop();
     this.clearReveal();
@@ -556,7 +561,19 @@ class CardView extends ItemView {
     else this.dict.retry(spellKey(typed) ? "拼写错误" : "没拼出来");
   }
 
-  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 其余情况点右边加分、点左边减分 (第一下看分, 弹窗期间再点才 ±1)。 */
+  /** 移动端弹出词根拆解、核心意象、意群、同义词与英意详情抽屉; 打开期间暂停自动翻页, 关闭后继续。 */
+  openDetail() {
+    const card = this.session.card;
+    if (!card || this.loading || this.deleting || this.transitioning || !this.face.revealed || !this.face.hasPeek) return;
+    if (this.autoplay.on) this.autoplay.interrupt();
+    const sheet = new DetailSheet(this.app, this, card);
+    sheet.onClosed = () => {
+      if (this.autoplay.on && !this.closed) this.autoplay.cycle();
+    };
+    sheet.open();
+  }
+
+  /** 轻点: 复习模式任意处揭晓; 听写模式点单词揭晓; 触屏/移动端中间 30% 打开详情卡片, 左右各 35% 加减分; 桌面端左右加减分。 */
   onTap(target, e) {
     if (this.loading || this.deleting || this.transitioning || !this.session.card) return;
     if (target && this.face.peekEl && this.face.peekEl.contains(target)) return;
@@ -567,6 +584,16 @@ class CardView extends ItemView {
     }
     if (e && typeof e.clientX === "number") {
       const rect = this.face.el.getBoundingClientRect();
+      const isTouch = e.pointerType !== "mouse" || document.body.classList.contains("is-mobile");
+      if (isTouch && rect.width > 0 && this.face.hasPeek) {
+        const ratio = (e.clientX - rect.left) / rect.width;
+        if (ratio >= 0.35 && ratio <= 0.65) {
+          this.openDetail();
+          return;
+        }
+        this.adjustScore(ratio > 0.65 ? 1 : -1);
+        return;
+      }
       const mid = rect.left + rect.width / 2;
       this.adjustScore(e.clientX >= mid ? 1 : -1);
       return;

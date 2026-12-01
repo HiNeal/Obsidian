@@ -46,6 +46,13 @@ function rangeField({ title, min, max, step, value, format, onInput, onChange })
   scale.createSpan({ text: format(min) });
   scale.createSpan({ text: format(max) });
   paintRange(input);
+
+  // 阻止触摸与指针事件冒泡到 Obsidian 移动端外层抽屉手势, 避免拖滑块时整个页面跟着滑动
+  const stop = (e) => e.stopPropagation();
+  for (const evt of ["touchstart", "touchmove", "touchend", "touchcancel", "pointerdown", "pointermove"]) {
+    el.addEventListener(evt, stop, { passive: true });
+  }
+
   input.addEventListener("input", () => {
     const v = Math.round(Number(input.value) / step) * step;
     paintRange(input);

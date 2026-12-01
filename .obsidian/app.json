@@ -14,5 +14,6 @@
   "defaultViewMode": "source",
   "livePreview": true,
   "showLineNumber": false,
-  "showUnsupportedFiles": false
+  "showUnsupportedFiles": false,
+  "showInlineTitle": true
 }
