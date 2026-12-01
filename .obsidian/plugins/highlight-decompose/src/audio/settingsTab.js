@@ -1,4 +1,4 @@
-const { PluginSettingTab, Setting, Notice } = require("obsidian");
+const { Platform, PluginSettingTab, Setting, Notice } = require("obsidian");
 const { DEFAULT_SETTINGS } = require("./settings");
 
 class TableSoundSettingTab extends PluginSettingTab {
@@ -12,6 +12,19 @@ class TableSoundSettingTab extends PluginSettingTab {
     const settings = this.plugin.settings;
     const save = async () => this.plugin.saveSettings();
     containerEl.empty();
+
+    // ---------- 表格（仅桌面端） ----------
+    if (!Platform.isMobile) {
+      new Setting(containerEl).setName("表格").setHeading();
+
+      new Setting(containerEl)
+        .setName("展示记忆列")
+        .setDesc("开启后在词汇表第三列展示「记忆」列")
+        .addToggle((toggle) => toggle.setValue(settings.showMemoryColumn).onChange(async (value) => {
+          settings.showMemoryColumn = value;
+          await save();
+        }));
+    }
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------

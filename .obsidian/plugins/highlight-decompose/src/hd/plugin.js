@@ -147,7 +147,7 @@ class HighlightDecomposePlugin extends Plugin {
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path);
+          markTable(t, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
           markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
@@ -164,6 +164,7 @@ class HighlightDecomposePlugin extends Plugin {
     };
     this.registerEvent(this.app.workspace.on("file-open", scheduleScan));
     this.registerEvent(this.app.workspace.on("active-leaf-change", scheduleScan));
+    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", scheduleScan));
     this.observer = new MutationObserver(scheduleScan);
     this.observer.observe(document.body, { childList: true, subtree: true });
     this.app.workspace.onLayoutReady(scan);

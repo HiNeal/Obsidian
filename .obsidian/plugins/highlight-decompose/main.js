@@ -209,7 +209,7 @@ class HighlightDecomposePlugin extends Plugin {
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path);
+          markTable(t, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
           markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
@@ -226,6 +226,7 @@ class HighlightDecomposePlugin extends Plugin {
     };
     this.registerEvent(this.app.workspace.on("file-open", scheduleScan));
     this.registerEvent(this.app.workspace.on("active-leaf-change", scheduleScan));
+    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", scheduleScan));
     this.observer = new MutationObserver(scheduleScan);
     this.observer.observe(document.body, { childList: true, subtree: true });
     this.app.workspace.onLayoutReady(scan);
@@ -1194,14 +1195,16 @@ function markContextCard(table, names, path, hidden) {
   return [...new Set([...hidden.filter(i => names[i] !== "释义"), context])];
 }
 
-// 手机端只显示词头与释义两列。音标列(第二列, 显示层始终隐藏)存在时, 释义列后移, 不能再按「前两列」取。
-function mobileHiddenColumns(headers) {
+// 默认只显示词头与释义两列；桌面端开启「展示记忆列」后在第三列展示「记忆」列。
+// 音标列(第二列, 显示层始终隐藏)存在时, 释义列后移, 不能再按「前两列」取。
+function mobileHiddenColumns(headers, showMemoryColumn = false) {
   const names = headers.map(headerText);
   const keep = new Set([0, names[1] === "音标" && names.includes("释义") ? names.indexOf("释义") : 1]);
+  if (showMemoryColumn && !Platform.isMobile && names.includes("记忆")) keep.add(names.indexOf("记忆"));
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
-function markTable(table, path) {
+function markTable(table, path, showMemoryColumn = false) {
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -1239,7 +1242,7 @@ function markTable(table, path) {
   const isPhrase = !isVocab && chunkCol >= 0;
   if (!isVocab && !isPhrase) return markHiddenColumns(table, []);
   table.classList.add(isVocab ? "hd-decomp-table" : "hd-phrase-table");
-  const hiddenColumns = mobileHiddenColumns(headers);
+  const hiddenColumns = mobileHiddenColumns(headers, showMemoryColumn);
   markHiddenColumns(table, markContextCard(table, headers.map(headerText), path, hiddenColumns));
   for (const row of table.querySelectorAll("tr")) {
     const cells = row.querySelectorAll("th, td");
@@ -1724,7 +1727,7 @@ class TableSessionMethods {
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
     const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
-    markTable(table, path);
+    markTable(table, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
   }
 
   // 编辑评分 ≥ 1 的词头单元格时, 用 CodeMirror 行内装饰只高亮词头文字本身, 宽度与非编辑态一致。
@@ -4486,6 +4489,9 @@ const DEFAULT_SETTINGS = {
   // 严格模式只认「文章级同名目录内的精确匹配」，命中不了直接报缺失，
   // 不做跨文章的全库模糊回退（对应知识库「不得跨文章回退读取同名音频」的约定）。
 
+  // --- 表格显示 ---
+  showMemoryColumn: false,
+
   // --- 高亮显示 ---
   showListeningHighlights: false,
   showReadingHighlights: false,
@@ -4585,7 +4591,7 @@ module.exports = { DEFAULT_SETTINGS, buildAudioColumnLookup, getSettings, applyR
 
 },
 "audio/settingsTab": function (module, exports, require) {
-const { PluginSettingTab, Setting, Notice } = require("obsidian");
+const { Platform, PluginSettingTab, Setting, Notice } = require("obsidian");
 const { DEFAULT_SETTINGS } = require("./settings");
 
 class TableSoundSettingTab extends PluginSettingTab {
@@ -4599,6 +4605,19 @@ class TableSoundSettingTab extends PluginSettingTab {
     const settings = this.plugin.settings;
     const save = async () => this.plugin.saveSettings();
     containerEl.empty();
+
+    // ---------- 表格（仅桌面端） ----------
+    if (!Platform.isMobile) {
+      new Setting(containerEl).setName("表格").setHeading();
+
+      new Setting(containerEl)
+        .setName("展示记忆列")
+        .setDesc("开启后在词汇表第三列展示「记忆」列")
+        .addToggle((toggle) => toggle.setValue(settings.showMemoryColumn).onChange(async (value) => {
+          settings.showMemoryColumn = value;
+          await save();
+        }));
+    }
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------
@@ -5936,7 +5955,8 @@ class SettingsStoreMethods {
                        "excludeColumnKeywords"]) {
       if (!Array.isArray(merged[key])) merged[key] = DEFAULT_SETTINGS[key];
     }
-    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    for (const key of ["showMemoryColumn",
+                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

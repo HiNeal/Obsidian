@@ -59,7 +59,8 @@ class SettingsStoreMethods {
                        "excludeColumnKeywords"]) {
       if (!Array.isArray(merged[key])) merged[key] = DEFAULT_SETTINGS[key];
     }
-    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    for (const key of ["showMemoryColumn",
+                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

@@ -12,6 +12,9 @@ const DEFAULT_SETTINGS = {
   // 严格模式只认「文章级同名目录内的精确匹配」，命中不了直接报缺失，
   // 不做跨文章的全库模糊回退（对应知识库「不得跨文章回退读取同名音频」的约定）。
 
+  // --- 表格显示 ---
+  showMemoryColumn: false,
+
   // --- 高亮显示 ---
   showListeningHighlights: false,
   showReadingHighlights: false,

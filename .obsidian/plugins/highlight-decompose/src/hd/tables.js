@@ -42,14 +42,16 @@ function markContextCard(table, names, path, hidden) {
   return [...new Set([...hidden.filter(i => names[i] !== "释义"), context])];
 }
 
-// 手机端只显示词头与释义两列。音标列(第二列, 显示层始终隐藏)存在时, 释义列后移, 不能再按「前两列」取。
-function mobileHiddenColumns(headers) {
+// 默认只显示词头与释义两列；桌面端开启「展示记忆列」后在第三列展示「记忆」列。
+// 音标列(第二列, 显示层始终隐藏)存在时, 释义列后移, 不能再按「前两列」取。
+function mobileHiddenColumns(headers, showMemoryColumn = false) {
   const names = headers.map(headerText);
   const keep = new Set([0, names[1] === "音标" && names.includes("释义") ? names.indexOf("释义") : 1]);
+  if (showMemoryColumn && !Platform.isMobile && names.includes("记忆")) keep.add(names.indexOf("记忆"));
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
-function markTable(table, path) {
+function markTable(table, path, showMemoryColumn = false) {
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -87,7 +89,7 @@ function markTable(table, path) {
   const isPhrase = !isVocab && chunkCol >= 0;
   if (!isVocab && !isPhrase) return markHiddenColumns(table, []);
   table.classList.add(isVocab ? "hd-decomp-table" : "hd-phrase-table");
-  const hiddenColumns = mobileHiddenColumns(headers);
+  const hiddenColumns = mobileHiddenColumns(headers, showMemoryColumn);
   markHiddenColumns(table, markContextCard(table, headers.map(headerText), path, hiddenColumns));
   for (const row of table.querySelectorAll("tr")) {
     const cells = row.querySelectorAll("th, td");
