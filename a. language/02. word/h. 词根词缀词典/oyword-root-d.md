@@ -134,7 +134,7 @@
 | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | diploid | /ˈdɪplɔɪd/ | adj. 二倍体的(含有两套染色体) | **dipl(o)(双, 复)**, -oid(似…的（物）)<br>形状像“二”, 即“二倍 (的)” | adj. containing two complete sets of chromosomes, one from each parent |  a normal **diploid** cell  |  | 0 |
-| diplomacy | /dɪˈpləʊməsi/ | n. 外交, 外交技巧, 外交手腕; (处理人际关系的)手腕, 手段, 策略 | **diploma(文凭)**, -cy(性质, 状态)<br><br>发展双边关系 | n. the activity of managing relations between different countries; the skill in doing this<br>skill in dealing with people in difficult situations without upsetting or offending them |  resolve the dispute through **diplomacy**  | n. statesmanship, negotiation(s), tact, statecraft, discussion(s), talks, consultation, conference | 0 |
+| diplomacy | /dɪˈpləʊməsi/ | n. 外交, 外交技巧, 外交手腕; (处理人际关系的)手腕, 手段, 策略 | **dipl(o)(双, 复)**, -ma(结果), -cy(性质, 状态)<br><br>发展双边关系 | n. the activity of managing relations between different countries; the skill in doing this<br>skill in dealing with people in difficult situations without upsetting or offending them |  resolve the dispute through **diplomacy**  | n. statesmanship, negotiation(s), tact, statecraft, discussion(s), talks, consultation, conference | 0 |
 | diplopia | /dɪˈpləʊpiə/ | n. 复视 | **dipl(o)(双, 复)**, **op(眼, 视觉)**, -ia(疾病名称后缀)<br>核心意象(词根 dipl“双, 复”): “双”重的“视”觉, 即复视 | n. a condition in which someone sees two images of a single object | the sudden onset of **diplopia** |  | 0 |
 
 # dit

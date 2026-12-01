@@ -506,7 +506,7 @@
 | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | tropic | /ˈtrɒpɪk/ | n. 回归线(北回归线称 the Tropic of Cancer, 南回归线称 the Tropic of Capricorn); 热带, 热带地区 | **trop(转)**, -ic(…的)<br>太阳到此往回转 | n. one of the two imaginary lines drawn around the world 23° 26′ north (the Tropic of Cancer) or south (the Tropic of Capricorn) of the equator<br>the area between the two tropics, which is the hottest part of the world |  near the **tropic** zone  |  | 0 |
-| tropical | /ˈtrɒpɪkl/ | adj. 热带的, 来自热带的, 产于热带的 | **tropic(回归线)**, -al(…的, 行为, 人, 物)<br><br>炎热多雨的热带的 | adj. coming from, found in or typical of the tropics |  lush **tropical** rainforests  | adj. very hot, humid, sweltering, baking hot, torrid, sultry, steamy, sticky | 0 |
+| tropical | /ˈtrɒpɪkl/ | adj. 热带的, 来自热带的, 产于热带的 | **trop(转)**, -ical(…的)<br><br>炎热多雨的热带的 | adj. coming from, found in or typical of the tropics |  lush **tropical** rainforests  | adj. very hot, humid, sweltering, baking hot, torrid, sultry, steamy, sticky | 0 |
 | entropy | /ˈentrəpi/ | n. 无序状态测量法; 熵(物质系统中不能用来做功的能量的度量); 无序状态 | en-(在...内, 进入...之中), **trop(转)**, -y(性质, 状态)<br>物理系统中能量转化及混乱度量 | n. a way of measuring the lack of order that exists in a system<br>a measurement of the energy that is present in a system or process but is not available to do work<br>a complete lack of order |  an increase in system **entropy**  |  | 0 |
 
 # tru, trust

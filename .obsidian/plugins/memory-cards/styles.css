@@ -313,9 +313,12 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
   left: var(--mc-root-inset-l, 0);
   right: var(--mc-root-inset-r, 0);
   bottom: -0.18em;
-  height: 0;
+  height: 5px;
   pointer-events: none;
-  border-bottom: 5px dotted var(--mc-accent);
+  background-image: radial-gradient(circle, var(--mc-accent) 2.2px, transparent 2.5px);
+  background-size: 9px 5px;
+  background-repeat: space no-repeat;
+  background-position: left center;
 }
 .mc-word-root.is-overline::after { top: -0.18em; bottom: auto; }
 .mc-card.is-concealed .mc-word-root::after { display: none; }

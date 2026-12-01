@@ -1,9 +1,9 @@
 {
-  "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/21-身心健康.md",
+  "speech": false,
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
   "recent": [
-    "a. language/02. word/a. 雅思词汇真经/21-身心健康.md",
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
+    "a. language/02. word/a. 雅思词汇真经/21-身心健康.md",
     "a. language/02. word/b. 剑雅阅读真题/05-学校教育.md",
     "a. language/02. word/b. 剑雅阅读真题/03-动物保护.md",
     "a. language/02. word/b. 剑雅阅读真题/02-植物研究.md",
@@ -31,12 +31,13 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md": {
-      "progress": 43,
+      "progress": 88,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "destructive",
+        "word": "Atlantic",
         "occurrence": 0
-      }
+      },
+      "order": "loop"
     },
     "a. language/02. word/a. 雅思词汇真经/02-植物研究.md": {
       "progress": 0,
@@ -795,5 +796,5 @@
     "speaking": false
   },
   "showMemory": true,
-  "memoryHints": false
+  "memoryHints": true
 }
