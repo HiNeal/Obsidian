@@ -391,7 +391,7 @@ Probably my answer has crossed yours.
 | quid | /kwɪd/ | n. 一英镑 | 英国口语里的一英镑 | n. one pound in money | even 30 million **quid** |  | 0 |
 | prying | /ˈpraɪɪŋ/ | v. ==探听, 打听, 探查(隐私)==; 强行使分开, 撬开 | pry(窥探), -ing(…的)<br><br>过分窥探他人私事 | v. to try to find out information about other people’s private lives in a way that is annoying or rude<br>to use force to separate something from something else | you don't stop **prying** | adj. inquisitive, curious, busybody, probing, spying, eavesdropping, impertinent, interfering | 0 |
 | reliably | /rɪˈlaɪəbli/ | adv. 可信赖地, 可靠地 | reli(依赖), -ably(可…地)<br><br>稳定、准确地 | adv. in a way that can be trusted or relied on | have been **reliably** informed |  | 0 |
-| ripping | /ˈrɪpɪŋ/ | adj. 极好的, 美妙的 | 英式老派用语, 表示太棒了 | adj. wonderful | You **ripping** my clothes |  | 0 |
+| ripping | /ˈrɪpɪŋ/ | adj. 极好的, 美妙的 | **rip(裂, 撕)**, p(双写字母), -ing(…的)<br><br>英式老派用语, 表示太棒了 | adj. wonderful | You **ripping** my clothes |  | 0 |
 
 # 短语
 
