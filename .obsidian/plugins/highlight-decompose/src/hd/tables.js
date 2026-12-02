@@ -2,6 +2,7 @@ const { Platform } = require("obsidian");
 const { BASE_FILE, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
+const { senseLeadRanges } = require("./reading");
 const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 
 // 阅读、听力文章里的 `# 单词` / `# 短语` 表按 02. word / 03. phrase 的词表规则显示; 源码不变。
@@ -52,6 +53,7 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
 }
 
 function markTable(table, path, showMemoryColumn = false) {
+  markMeaningLeads(table);
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -155,4 +157,75 @@ function markScoreHighlight(table) {
   }
 }
 
-module.exports = { markBaseExampleTable, markTable, markScoreHighlight, contextCardColumn };
+// 释义列每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)套 .hd-sense-lead; 编辑态跳过。
+function collectTextNodes(node, out) {
+  if (node.nodeType === 3) {
+    if (node.nodeValue) out.push(node);
+    return;
+  }
+  if (node.nodeType !== 1) return;
+  if (node.matches(".cm-editor, button, .hd-sense-lead")) return;
+  for (const child of Array.from(node.childNodes)) collectTextNodes(child, out);
+}
+
+function wrapLineLeads(lineNodes) {
+  const textNodes = [];
+  for (const n of lineNodes) collectTextNodes(n, textNodes);
+  if (!textNodes.length) return;
+  let lineText = "";
+  const spans = [];
+  for (const node of textNodes) {
+    const start = lineText.length;
+    lineText += node.nodeValue;
+    spans.push({ node, start, end: lineText.length });
+  }
+  const ranges = senseLeadRanges(lineText, true);
+  if (!ranges.length) return;
+  for (const item of spans) {
+    const hits = [];
+    for (const [a, b] of ranges) {
+      const s = Math.max(a, item.start), e = Math.min(b, item.end);
+      if (e > s) hits.push([s - item.start, e - item.start]);
+    }
+    if (!hits.length) continue;
+    const text = item.node.nodeValue;
+    const frag = document.createDocumentFragment();
+    let pos = 0;
+    for (const [s, e] of hits) {
+      if (s > pos) frag.appendChild(document.createTextNode(text.slice(pos, s)));
+      const el = document.createElement("span");
+      el.className = "hd-sense-lead";
+      el.textContent = text.slice(s, e);
+      frag.appendChild(el);
+      pos = e;
+    }
+    if (pos < text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
+    item.node.replaceWith(frag);
+  }
+}
+
+function markMeaningLeads(table) {
+  if (typeof document === "undefined") return;
+  const headerRow = table.querySelector("thead tr, tr");
+  if (!headerRow) return;
+  const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
+  const meaningCol = headers.indexOf("释义");
+  if (meaningCol < 0) return;
+  for (const row of table.querySelectorAll("tbody tr")) {
+    const cell = row.cells[meaningCol];
+    if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor, .hd-sense-lead")) continue;
+    const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
+    let bucket = [];
+    for (const child of Array.from(host.childNodes)) {
+      if (child.nodeName === "BR") {
+        if (bucket.length) wrapLineLeads(bucket);
+        bucket = [];
+      } else {
+        bucket.push(child);
+      }
+    }
+    if (bucket.length) wrapLineLeads(bucket);
+  }
+}
+
+module.exports = { markBaseExampleTable, markTable, markScoreHighlight, markMeaningLeads, contextCardColumn };

@@ -21,6 +21,7 @@
   --mc-accent: #8a76d6;
   --mc-accent-deep: #6f5cc0;
   --mc-accent-soft: rgba(138, 118, 214, 0.12);
+  --mc-sense-lead: var(--mc-accent);
   --mc-focus: #ff2d4a;
   --mc-ok: #2f9e5b;
   --mc-exam: rgba(118, 196, 112, 0.24);
@@ -50,6 +51,7 @@
   --mc-ink-2: #b4aea6;
   --mc-ink-3: #77726b;
   --mc-accent-soft: rgba(138, 118, 214, 0.2);
+  --mc-sense-lead: var(--mc-accent);
   --mc-ok: #62c987;
   --mc-exam: rgba(110, 190, 105, 0.24);
   --mc-mask: #34312d;
@@ -393,6 +395,7 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .mc-sense.is-gap > span { margin-top: 8px; }
 .mc-pos { color: var(--mc-ink-3); white-space: nowrap; }
 .mc-def { min-width: 0; overflow-wrap: anywhere; }
+.mc-sense-lead { color: var(--mc-sense-lead); font-weight: 600; }
 .mc-exam {
   color: inherit;
   background: var(--mc-exam);

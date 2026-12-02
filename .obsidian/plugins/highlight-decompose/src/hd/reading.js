@@ -34,17 +34,68 @@ function chunkMatchesContext(entry, context) {
 // Article cards read the entry from the article's own table, where ==...== marks
 // this article's context sense: preserveHighlights === "context" keeps them as such.
 // false drops the marks (old annotation-driven cards pick their own sense).
-function appendMeaningInline(parent, text, preserveHighlights = true) {
+const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.\s*/;
+
+// 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
+// 跳过行首词性标签, 并忽略 `==...==` / `**...**` 标记内部的分号与逗号。
+function senseLeadRanges(text, skipPos = true) {
+  let start = 0;
+  if (skipPos) {
+    const m = text.match(MEANING_POS_RE);
+    if (m) start = m[0].length;
+  }
+  const ranges = [];
+  let depth = 0, inMark = false, inBold = false;
+  let segStart = start, firstComma = -1;
+  const flush = (end) => {
+    const cut = firstComma >= 0 ? firstComma : end;
+    let a = segStart, b = cut;
+    while (a < b && /\s/.test(text[a])) a++;
+    while (b > a && /\s/.test(text[b - 1])) b--;
+    if (b > a) ranges.push([a, b]);
+  };
+  for (let i = start; i < text.length; i++) {
+    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
+    if (text[i] === "*" && text[i + 1] === "*") { inBold = !inBold; i++; continue; }
+    const ch = text[i];
+    if (ch === "(" || ch === "（") { depth++; continue; }
+    if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
+    if (depth > 0 || inMark || inBold) continue;
+    if (ch === "," && firstComma < 0) firstComma = i;
+    else if (ch === ";") {
+      flush(i);
+      segStart = i + 1;
+      firstComma = -1;
+    }
+  }
+  flush(text.length);
+  return ranges.length > 1 ? ranges : [];
+}
+
+function appendMeaningTokens(parent, text, preserveHighlights = true) {
   let offset = 0;
   for (const match of text.matchAll(/(\*\*|==)(.+?)\1/g)) {
-    parent.appendText(text.slice(offset, match.index));
+    if (match.index > offset) parent.appendText(text.slice(offset, match.index));
     const target = match[1] === "**" ? parent.createEl("strong")
       : preserveHighlights === "context" ? parent.createEl("mark", { cls: "hd-context-sense" })
       : preserveHighlights ? parent.createEl("mark", { cls: "hd-tested-sense" }) : parent;
-    appendMeaningInline(target, match[2], preserveHighlights);
+    appendMeaningTokens(target, match[2], preserveHighlights);
     offset = match.index + match[0].length;
   }
-  parent.appendText(text.slice(offset));
+  if (offset < text.length) parent.appendText(text.slice(offset));
+}
+
+function appendMeaningInline(parent, text, preserveHighlights = true) {
+  const ranges = senseLeadRanges(text, true);
+  if (!ranges.length) return appendMeaningTokens(parent, text, preserveHighlights);
+  let pos = 0;
+  for (const [a, b] of ranges) {
+    if (a > pos) appendMeaningTokens(parent, text.slice(pos, a), preserveHighlights);
+    const lead = parent.createEl("span", { cls: "hd-sense-lead" });
+    appendMeaningTokens(lead, text.slice(a, b), preserveHighlights);
+    pos = b;
+  }
+  if (pos < text.length) appendMeaningTokens(parent, text.slice(pos), preserveHighlights);
 }
 
 function surfaceForm(text) {
@@ -374,4 +425,4 @@ function unwrapCardMarks(root) {
   root.querySelectorAll("mark, .cm-highlight").forEach(mark => mark.replaceWith(...mark.childNodes));
 }
 
-module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, appendMeaningInline, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
+module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };

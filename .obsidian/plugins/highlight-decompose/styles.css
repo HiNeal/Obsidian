@@ -801,6 +801,7 @@ body {
   --hd-peek-ink: #1d1c1a;
   --hd-peek-ink-2: #5d5953;
   --hd-peek-ink-3: #a19b92;
+  --hd-sense-lead: #8a76d6;
   --hd-peek-shadow: 0 0 0 1px var(--hd-peek-edge), 0 10px 28px -10px rgba(68, 52, 36, 0.32), 0 2px 6px rgba(68, 52, 36, 0.08);
 }
 body.theme-dark {
@@ -810,6 +811,7 @@ body.theme-dark {
   --hd-peek-ink: #f1eee8;
   --hd-peek-ink-2: #b4aea6;
   --hd-peek-ink-3: #77726b;
+  --hd-sense-lead: #8a76d6;
   --hd-peek-shadow: 0 0 0 1px var(--hd-peek-edge), 0 12px 30px -10px rgba(0, 0, 0, 0.7);
 }
 body .hd-tooltip.hd-tooltip {
@@ -824,6 +826,8 @@ body .hd-tooltip.hd-tooltip {
   line-height: 1.65;
 }
 body .hd-tooltip.hd-tooltip :is(.hd-card-context, .hd-meaning, .hd-zh-block) { color: var(--hd-peek-ink-2); font-size: 13px; line-height: 1.6; margin: 10px 0 0; }
+.hd-sense-lead,
+body .hd-tooltip.hd-tooltip .hd-sense-lead { color: var(--hd-sense-lead); font-weight: 600; }
 /* 顶行里的 .hd-card-context 是单词本身, 不需要块与块之间的上边距 */
 body .hd-tooltip.hd-tooltip .hd-table-card-topline > .hd-card-context { margin: 0; }
 /* 释义、记忆、同义词、英意正文统一 13px, 内部子元素一律继承 */

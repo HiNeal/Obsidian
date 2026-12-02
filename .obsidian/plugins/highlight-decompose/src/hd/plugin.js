@@ -322,6 +322,7 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll(".hd-base-examples-table").forEach((t) => t.classList.remove("hd-base-examples-table"));
     document.querySelectorAll(".hd-row").forEach((r) => r.classList.remove("hd-row"));
     document.querySelectorAll(".hd-phrase-meaning").forEach((m) => m.replaceWith(...m.childNodes));
+    document.querySelectorAll(".hd-sense-lead").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-cell-phonetic").forEach((m) => m.replaceWith(...m.childNodes));
     document.querySelectorAll(".hd-br-space").forEach((sp) => sp.remove());
     document.querySelectorAll(".hd-qtype").forEach((q) => q.replaceWith(...q.childNodes));

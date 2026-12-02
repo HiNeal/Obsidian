@@ -498,11 +498,60 @@ const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s)))
 const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.)\s*/;
 
 /**
+ * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
+ * 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
+ */
+function senseLeadRanges(text, skipPos = false) {
+  let start = 0;
+  if (skipPos) {
+    const m = text.match(POS_RE);
+    if (m) start = m[0].length;
+  }
+  const ranges = [];
+  let depth = 0, inMark = false;
+  let segStart = start, firstComma = -1;
+  const flush = (end) => {
+    const cut = firstComma >= 0 ? firstComma : end;
+    let a = segStart, b = cut;
+    while (a < b && /\s/.test(text[a])) a++;
+    while (b > a && /\s/.test(text[b - 1])) b--;
+    if (b > a) ranges.push([a, b]);
+  };
+  for (let i = start; i < text.length; i++) {
+    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
+    const ch = text[i];
+    if (ch === "(" || ch === "（") { depth++; continue; }
+    if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
+    if (depth > 0 || inMark) continue;
+    if (ch === "," && firstComma < 0) firstComma = i;
+    else if (ch === ";") {
+      flush(i);
+      segStart = i + 1;
+      firstComma = -1;
+    }
+  }
+  flush(text.length);
+  return ranges.length > 1 ? ranges : [];
+}
+
+/**
  * 释义 → HTML: 每行一条, 行首词性 (n. / adj. ...) 放在左侧一列, 释义在右侧左对齐,
- * 折行时对齐到释义起点; ==考过义项== 浅绿底; 空行 = 词性之间留一点空。输入是 multiline() 之后的文本。
+ * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
 function meaningHtml(text) {
   const mark = (s) => escapeHtml(s).replace(/==([^=]+)==/g, '<mark class="mc-exam">$1</mark>');
+  const formatBody = (body) => {
+    const ranges = senseLeadRanges(body, false);
+    if (!ranges.length) return mark(body);
+    let html = "", pos = 0;
+    for (const [a, b] of ranges) {
+      if (a > pos) html += mark(body.slice(pos, a));
+      html += `<span class="mc-sense-lead">${mark(body.slice(a, b))}</span>`;
+      pos = b;
+    }
+    if (pos < body.length) html += mark(body.slice(pos));
+    return html;
+  };
   const out = [];
   let gap = false;
   for (const raw of text.split("\n")) {
@@ -512,8 +561,8 @@ function meaningHtml(text) {
     gap = false;
     const m = line.match(POS_RE);
     out.push(m
-      ? `<div class="${cls}"><span class="mc-pos">${escapeHtml(m[1])}</span><span class="mc-def">${mark(line.slice(m[0].length))}</span></div>`
-      : `<div class="${cls} is-plain"><span class="mc-def">${mark(line)}</span></div>`);
+      ? `<div class="${cls}"><span class="mc-pos">${escapeHtml(m[1])}</span><span class="mc-def">${formatBody(line.slice(m[0].length))}</span></div>`
+      : `<div class="${cls} is-plain"><span class="mc-def">${formatBody(line)}</span></div>`);
   }
   return out.join("");
 }
@@ -784,7 +833,8 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
-const isConnector = ({ word, meaning }) => !word || /词:|连接/.test(meaning || "") || /→/.test(word);
+const LINK_MEANING_RE = /连接(?:元音|字母|成分)/;
+const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
 
 /**
@@ -880,7 +930,7 @@ function resolveRootHints(memory, word, index) {
         if (root) {
           const forms = rootForms(root.word);
           // hem + o 等连接成分, 仅当拼成 Base 已有的 hemo 形式时并入同色范围。
-          for (let j = i + 1; j < parts.length && /连接(?:元音|字母|成分)/.test(parts[j].meaning); j++) {
+          for (let j = i + 1; j < parts.length && LINK_MEANING_RE.test(parts[j].meaning || ""); j++) {
             const combined = word.slice(span.start, spans[j].end).toLowerCase();
             if (!forms.some(form => form.startsWith(combined))) break;
             if (forms.includes(combined)) { end = spans[j].end; next = j + 1; }
@@ -888,7 +938,7 @@ function resolveRootHints(memory, word, index) {
         }
         const rootIndex = root ? roots.findIndex(entry => entry.word === root.word && entry.meaning === root.meaning) : -1;
         const part = parts[i];
-        const kind = /连接/.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
+        const kind = LINK_MEANING_RE.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
         rootRanges.push({ start: span.start, end, rootIndex, kind });
         i = next - 1;
       }

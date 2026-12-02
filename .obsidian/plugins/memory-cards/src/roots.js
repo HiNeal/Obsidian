@@ -50,7 +50,8 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
-const isConnector = ({ word, meaning }) => !word || /词:|连接/.test(meaning || "") || /→/.test(word);
+const LINK_MEANING_RE = /连接(?:元音|字母|成分)/;
+const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
 
 /**
@@ -146,7 +147,7 @@ function resolveRootHints(memory, word, index) {
         if (root) {
           const forms = rootForms(root.word);
           // hem + o 等连接成分, 仅当拼成 Base 已有的 hemo 形式时并入同色范围。
-          for (let j = i + 1; j < parts.length && /连接(?:元音|字母|成分)/.test(parts[j].meaning); j++) {
+          for (let j = i + 1; j < parts.length && LINK_MEANING_RE.test(parts[j].meaning || ""); j++) {
             const combined = word.slice(span.start, spans[j].end).toLowerCase();
             if (!forms.some(form => form.startsWith(combined))) break;
             if (forms.includes(combined)) { end = spans[j].end; next = j + 1; }
@@ -154,7 +155,7 @@ function resolveRootHints(memory, word, index) {
         }
         const rootIndex = root ? roots.findIndex(entry => entry.word === root.word && entry.meaning === root.meaning) : -1;
         const part = parts[i];
-        const kind = /连接/.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
+        const kind = LINK_MEANING_RE.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
         rootRanges.push({ start: span.start, end, rootIndex, kind });
         i = next - 1;
       }

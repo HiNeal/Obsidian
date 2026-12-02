@@ -52,6 +52,7 @@ test("划线范围: 兼容去尾 e、连字符/空格、共用字母与末尾哑
   assert.deepStrictEqual(rootRanges("**aer(o)(空气)**, **bi(o)(生命)**, -ic(…的)", "aerobic"), ["aero", "b"]);
   assert.deepStrictEqual(rootRanges("dif-(分开), **fus(流)**", "diffuse"), ["fus"]);
   assert.deepStrictEqual(rootRanges("**air(空气)**, **condition(状态)**, -ing(名词后缀)", "air conditioning"), ["air", "condition"]);
+  assert.deepStrictEqual(rootRanges("dis-(分开, 分离), **sert(插入, 连接)**, -ation(行为, 结果)", "dissertation"), ["sert"]);
 });
 test("删除卡片: 同名词只删除当前表的当前一行", () => {
   const table = "| 单词 | 释义 | 评分 |\n| --- | --- | --- |\n| same | 甲 | 0 |\n| same | 甲 | 0 |\n";

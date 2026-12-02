@@ -384,6 +384,7 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll(".hd-base-examples-table").forEach((t) => t.classList.remove("hd-base-examples-table"));
     document.querySelectorAll(".hd-row").forEach((r) => r.classList.remove("hd-row"));
     document.querySelectorAll(".hd-phrase-meaning").forEach((m) => m.replaceWith(...m.childNodes));
+    document.querySelectorAll(".hd-sense-lead").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-cell-phonetic").forEach((m) => m.replaceWith(...m.childNodes));
     document.querySelectorAll(".hd-br-space").forEach((sp) => sp.remove());
     document.querySelectorAll(".hd-qtype").forEach((q) => q.replaceWith(...q.childNodes));
@@ -807,17 +808,68 @@ function chunkMatchesContext(entry, context) {
 // Article cards read the entry from the article's own table, where ==...== marks
 // this article's context sense: preserveHighlights === "context" keeps them as such.
 // false drops the marks (old annotation-driven cards pick their own sense).
-function appendMeaningInline(parent, text, preserveHighlights = true) {
+const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.\s*/;
+
+// 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
+// 跳过行首词性标签, 并忽略 `==...==` / `**...**` 标记内部的分号与逗号。
+function senseLeadRanges(text, skipPos = true) {
+  let start = 0;
+  if (skipPos) {
+    const m = text.match(MEANING_POS_RE);
+    if (m) start = m[0].length;
+  }
+  const ranges = [];
+  let depth = 0, inMark = false, inBold = false;
+  let segStart = start, firstComma = -1;
+  const flush = (end) => {
+    const cut = firstComma >= 0 ? firstComma : end;
+    let a = segStart, b = cut;
+    while (a < b && /\s/.test(text[a])) a++;
+    while (b > a && /\s/.test(text[b - 1])) b--;
+    if (b > a) ranges.push([a, b]);
+  };
+  for (let i = start; i < text.length; i++) {
+    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
+    if (text[i] === "*" && text[i + 1] === "*") { inBold = !inBold; i++; continue; }
+    const ch = text[i];
+    if (ch === "(" || ch === "（") { depth++; continue; }
+    if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
+    if (depth > 0 || inMark || inBold) continue;
+    if (ch === "," && firstComma < 0) firstComma = i;
+    else if (ch === ";") {
+      flush(i);
+      segStart = i + 1;
+      firstComma = -1;
+    }
+  }
+  flush(text.length);
+  return ranges.length > 1 ? ranges : [];
+}
+
+function appendMeaningTokens(parent, text, preserveHighlights = true) {
   let offset = 0;
   for (const match of text.matchAll(/(\*\*|==)(.+?)\1/g)) {
-    parent.appendText(text.slice(offset, match.index));
+    if (match.index > offset) parent.appendText(text.slice(offset, match.index));
     const target = match[1] === "**" ? parent.createEl("strong")
       : preserveHighlights === "context" ? parent.createEl("mark", { cls: "hd-context-sense" })
       : preserveHighlights ? parent.createEl("mark", { cls: "hd-tested-sense" }) : parent;
-    appendMeaningInline(target, match[2], preserveHighlights);
+    appendMeaningTokens(target, match[2], preserveHighlights);
     offset = match.index + match[0].length;
   }
-  parent.appendText(text.slice(offset));
+  if (offset < text.length) parent.appendText(text.slice(offset));
+}
+
+function appendMeaningInline(parent, text, preserveHighlights = true) {
+  const ranges = senseLeadRanges(text, true);
+  if (!ranges.length) return appendMeaningTokens(parent, text, preserveHighlights);
+  let pos = 0;
+  for (const [a, b] of ranges) {
+    if (a > pos) appendMeaningTokens(parent, text.slice(pos, a), preserveHighlights);
+    const lead = parent.createEl("span", { cls: "hd-sense-lead" });
+    appendMeaningTokens(lead, text.slice(a, b), preserveHighlights);
+    pos = b;
+  }
+  if (pos < text.length) appendMeaningTokens(parent, text.slice(pos), preserveHighlights);
 }
 
 function surfaceForm(text) {
@@ -1147,7 +1199,7 @@ function unwrapCardMarks(root) {
   root.querySelectorAll("mark, .cm-highlight").forEach(mark => mark.replaceWith(...mark.childNodes));
 }
 
-module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, appendMeaningInline, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
+module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
 
 },
 "hd/tables": function (module, exports, require) {
@@ -1155,6 +1207,7 @@ const { Platform } = require("obsidian");
 const { BASE_FILE, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
+const { senseLeadRanges } = require("./reading");
 const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 
 // 阅读、听力文章里的 `# 单词` / `# 短语` 表按 02. word / 03. phrase 的词表规则显示; 源码不变。
@@ -1205,6 +1258,7 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
 }
 
 function markTable(table, path, showMemoryColumn = false) {
+  markMeaningLeads(table);
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -1308,7 +1362,78 @@ function markScoreHighlight(table) {
   }
 }
 
-module.exports = { markBaseExampleTable, markTable, markScoreHighlight, contextCardColumn };
+// 释义列每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)套 .hd-sense-lead; 编辑态跳过。
+function collectTextNodes(node, out) {
+  if (node.nodeType === 3) {
+    if (node.nodeValue) out.push(node);
+    return;
+  }
+  if (node.nodeType !== 1) return;
+  if (node.matches(".cm-editor, button, .hd-sense-lead")) return;
+  for (const child of Array.from(node.childNodes)) collectTextNodes(child, out);
+}
+
+function wrapLineLeads(lineNodes) {
+  const textNodes = [];
+  for (const n of lineNodes) collectTextNodes(n, textNodes);
+  if (!textNodes.length) return;
+  let lineText = "";
+  const spans = [];
+  for (const node of textNodes) {
+    const start = lineText.length;
+    lineText += node.nodeValue;
+    spans.push({ node, start, end: lineText.length });
+  }
+  const ranges = senseLeadRanges(lineText, true);
+  if (!ranges.length) return;
+  for (const item of spans) {
+    const hits = [];
+    for (const [a, b] of ranges) {
+      const s = Math.max(a, item.start), e = Math.min(b, item.end);
+      if (e > s) hits.push([s - item.start, e - item.start]);
+    }
+    if (!hits.length) continue;
+    const text = item.node.nodeValue;
+    const frag = document.createDocumentFragment();
+    let pos = 0;
+    for (const [s, e] of hits) {
+      if (s > pos) frag.appendChild(document.createTextNode(text.slice(pos, s)));
+      const el = document.createElement("span");
+      el.className = "hd-sense-lead";
+      el.textContent = text.slice(s, e);
+      frag.appendChild(el);
+      pos = e;
+    }
+    if (pos < text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
+    item.node.replaceWith(frag);
+  }
+}
+
+function markMeaningLeads(table) {
+  if (typeof document === "undefined") return;
+  const headerRow = table.querySelector("thead tr, tr");
+  if (!headerRow) return;
+  const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
+  const meaningCol = headers.indexOf("释义");
+  if (meaningCol < 0) return;
+  for (const row of table.querySelectorAll("tbody tr")) {
+    const cell = row.cells[meaningCol];
+    if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor, .hd-sense-lead")) continue;
+    const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
+    let bucket = [];
+    for (const child of Array.from(host.childNodes)) {
+      if (child.nodeName === "BR") {
+        if (bucket.length) wrapLineLeads(bucket);
+        bucket = [];
+      } else {
+        bucket.push(child);
+      }
+    }
+    if (bucket.length) wrapLineLeads(bucket);
+  }
+}
+
+module.exports = { markBaseExampleTable, markTable, markScoreHighlight, markMeaningLeads, contextCardColumn };
 
 },
 "hd/columns": function (module, exports, require) {
