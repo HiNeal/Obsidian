@@ -910,3 +910,8 @@ body div:is(.markdown-preview-view, .is-live-preview, .markdown-source-view) tab
   color: var(--text-muted);
   background: var(--background-modifier-hover);
 }
+
+/* 手机端限制通知弹窗最多显示 2 条, 防止同步告警刷满屏幕 */
+body.is-mobile .notice-container .notice:nth-child(n+3) {
+  display: none !important;
+}

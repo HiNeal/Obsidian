@@ -40,6 +40,19 @@ test("划线范围: 每个成分 (含前缀、后缀、连接成分) 都画, 不
   assert.deepStrictEqual(range("core(基础词)", "core"), []);
   assert.deepStrictEqual(resolveRootHints("只描述词义", "calculus").roots, []);
 });
+
+test("划线范围: 兼容去尾 e、连字符/空格、共用字母与末尾哑音 e", () => {
+  const rootRanges = (memory, word) => resolveRootHints(memory, word).rootRanges
+    .filter(r => r.kind === "root")
+    .map(r => word.slice(r.start, r.end));
+  assert.deepStrictEqual(rootRanges("**cap(t)(抓夺; 容纳)**, -ive(…的), -ate(做, 使)", "captivate"), ["capt"]);
+  assert.deepStrictEqual(rootRanges("ac-(到), com-(共同), **mod(方式)**, -ate(使), -ing(…的)", "accommodating"), ["mod"]);
+  assert.deepStrictEqual(rootRanges("ab-(脱离), **sent(存在)**, **mind(心思)**, -ed(…的)", "absent-minded"), ["sent", "mind"]);
+  assert.deepStrictEqual(rootRanges("dis-(分开), **spers(散)**, -ant(物)", "dispersant"), ["spers"]);
+  assert.deepStrictEqual(rootRanges("**aer(o)(空气)**, **bi(o)(生命)**, -ic(…的)", "aerobic"), ["aero", "b"]);
+  assert.deepStrictEqual(rootRanges("dif-(分开), **fus(流)**", "diffuse"), ["fus"]);
+  assert.deepStrictEqual(rootRanges("**air(空气)**, **condition(状态)**, -ing(名词后缀)", "air conditioning"), ["air", "condition"]);
+});
 test("删除卡片: 同名词只删除当前表的当前一行", () => {
   const table = "| 单词 | 释义 | 评分 |\n| --- | --- | --- |\n| same | 甲 | 0 |\n| same | 甲 | 0 |\n";
   const text = "# 一\n" + table + "\n# 二\n" + table;

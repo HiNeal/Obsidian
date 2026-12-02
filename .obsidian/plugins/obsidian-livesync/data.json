@@ -57,7 +57,7 @@
   "showMergeDialogOnlyOnActive": false,
   "syncInternalFiles": true,
   "syncInternalFilesBeforeReplication": false,
-  "syncInternalFilesIgnorePatterns": "\\/node_modules\\/, \\/\\.git\\/, \\/obsidian-livesync\\/, \\/app\\.json$, \\/workspace.*\\.json$, ^\\.git($|\\/), \\/\\.cache\\/, ^\\.cache($|\\/),\\/workspace$ ,\\/workspace.json$,\\/workspace-mobile.json$",
+  "syncInternalFilesIgnorePatterns": "\\/node_modules\\/, \\/\\.git\\/, \\/obsidian-livesync\\/, \\/app\\.json$, \\/workspace.*\\.json$, ^\\.git($|\\/), \\/\\.cache\\/, ^\\.cache($|\\/),\\/workspace$ ,\\/workspace.json$,\\/workspace-mobile.json$, \\/highlight-decompose\\/data\\.json$, \\/memory-cards\\/data\\.json$",
   "syncInternalFilesTargetPatterns": "",
   "syncInternalFilesInterval": 30,
   "additionalSuffixOfDatabaseName": "6727cac828e4d5ef",

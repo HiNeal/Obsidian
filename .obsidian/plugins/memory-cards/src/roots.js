@@ -64,22 +64,67 @@ function pickRoots(parts) {
     ? null : { word: part.word, meaning: part.meaning || "", kind: "root" }));
 }
 
-/** 必须按已有拆解完整拼回单词, 才能标出位置; 不靠子串搜索猜词根。 */
+/** 为非末段生成常见英语接缀拼写变体 (去尾 e、-le 省 le、y→i/省 y、双写尾辅音), 精确拼写优先。 */
+function partCandidates(forms, isLast) {
+  const out = [];
+  const seen = new Set();
+  const add = (form, cost) => {
+    if (!form || seen.has(form)) return;
+    seen.add(form);
+    out.push({ form, cost });
+  };
+  for (const form of forms) add(form, 0);
+  if (!isLast) {
+    for (const form of forms) {
+      if (form.length >= 2 && form.endsWith("e")) add(form.slice(0, -1), 1);
+      if (form.length >= 3 && form.endsWith("le")) add(form.slice(0, -2), 1);
+      if (form.length >= 2 && form.endsWith("y")) {
+        add(form.slice(0, -1) + "i", 1);
+        add(form.slice(0, -1), 1);
+      }
+      if (form.length >= 2 && /[bcdfglmnprstz]$/.test(form)) add(form + form.slice(-1), 1);
+    }
+  }
+  return out;
+}
+
+/** 必须按已有拆解完整拼回单词, 才能标出位置; 不靠子串搜索猜词根。
+ *  精确拼写优先 (cost=0), 失败时按常见英语拼写规则回退: 跳过连字符/空格、去哑音 e、y→i、双写辅音、相邻共用 1 字母、末尾哑音 e。 */
 function alignParts(word, parts) {
-  const options = parts.map(part => rootForms(part.word.split("→").pop().replace(/^-+|-+$/g, "")));
-  const paths = [];
-  const walk = (i, offset, spans) => {
-    if (paths.length > 1) return;
+  const lower = word.toLowerCase();
+  const rawOptions = parts.map(part => rootForms(part.word.split("→").pop().replace(/^-+|-+$/g, "")));
+  const options = rawOptions.map((forms, i) => partCandidates(forms, i === parts.length - 1));
+  let best = null;
+  let bestCost = Infinity;
+
+  const walk = (i, offset, spans, cost) => {
+    if (cost >= bestCost) return;
+    while (offset < lower.length && /[\s\-’']/.test(lower[offset])) offset++;
     if (i === parts.length) {
-      if (offset === word.length) paths.push(spans);
+      if (offset === lower.length) {
+        best = spans;
+        bestCost = cost;
+      } else if (offset === lower.length - 1 && lower[offset] === "e" && cost + 1 < bestCost) {
+        best = spans;
+        bestCost = cost + 1;
+      }
       return;
     }
-    for (const form of options[i]) {
-      if (word.toLowerCase().startsWith(form, offset)) walk(i + 1, offset + form.length, [...spans, { start: offset, end: offset + form.length }]);
+    const nextForms = i < parts.length - 1 ? options[i + 1] : null;
+    for (const { form, cost: stepCost } of options[i]) {
+      if (lower.startsWith(form, offset)) {
+        walk(i + 1, offset + form.length, [...spans, { start: offset, end: offset + form.length }], cost + stepCost);
+      }
+      if (nextForms && form.length >= 2 && lower.startsWith(form.slice(0, -1), offset)) {
+        const shared = form.slice(-1);
+        if (nextForms.some(nf => nf.form.startsWith(shared))) {
+          walk(i + 1, offset + form.length - 1, [...spans, { start: offset, end: offset + form.length - 1 }], cost + stepCost + 2);
+        }
+      }
     }
   };
-  walk(0, 0, []);
-  return paths.length === 1 ? paths[0] : null;
+  walk(0, 0, [], 0);
+  return best;
 }
 
 function resolveRootHints(memory, word, index) {
