@@ -85,6 +85,13 @@ class CardView extends ItemView {
   getIcon() { return "mc-cards"; }
   getState() { return { file: this.deckPath, tableKey: this.tableKey }; }
 
+  syncHeaderTitle() {
+    const title = this.getDisplayText();
+    const titleEl = this.titleEl || (this.containerEl && this.containerEl.querySelector(".view-header-title"));
+    if (titleEl) titleEl.textContent = title;
+    this.leaf.updateHeader && this.leaf.updateHeader();
+  }
+
   async setState(state, result) {
     this.ensureBuilt();
     if (state && state.file) await this.loadDeck(state.file, state.tableKey ?? null);
@@ -118,7 +125,7 @@ class CardView extends ItemView {
     this.registerEvent(this.app.vault.on("rename", (file, oldPath) => {
       if (oldPath !== this.deckPath) return;
       this.deckPath = file.path;
-      this.leaf.updateHeader && this.leaf.updateHeader();
+      this.syncHeaderTitle();
     }));
     this.registerEvent(this.app.vault.on("delete", (file) => {
       if (file.path === this.deckPath) this.loadDeck(this.deckPath);
@@ -211,6 +218,7 @@ class CardView extends ItemView {
       const changedFile = path !== this.deckPath;
       this.deckPath = path;
       this.tableKey = tableKey;
+      this.syncHeaderTitle();
       this.ownWrite = null;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
@@ -232,7 +240,7 @@ class CardView extends ItemView {
       this.session.arrange(cards, this.arrangePrefs());
       this.session.index = restorePosition(this.session, bookmark, index);
       this.store.touch(path);
-      this.leaf.updateHeader && this.leaf.updateHeader();
+      this.syncHeaderTitle();
       this.render();
     } finally {
       if (token === this.loadToken) {
@@ -355,12 +363,13 @@ class CardView extends ItemView {
       this.scopeButton.setAttribute("aria-disabled", String(!this.tables.length));
     }
     if (this.deleteButton) {
-      const disabled = !this.session.card || this.deleting || this.loading;
+      const disabled = !this.session.card || Boolean(this.session.card.grid) || this.deleting || this.loading;
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
       this.deleteButton.toggleClass("is-disabled", disabled);
     }
     this.controls.setOrder(prefs.order);
     this.controls.setPlaying(this.autoplay.on);
+    this.syncHeaderTitle();
   }
 
   // ==================== 翻页 ====================
@@ -710,7 +719,7 @@ class CardView extends ItemView {
 
   deleteCurrentCard() {
     const card = this.session.card;
-    if (!card || this.loading || this.deleting || this.transitioning || this.closed) return;
+    if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
     this.deleting = true;
     this.autoplay.stop();
     this.player.stop();

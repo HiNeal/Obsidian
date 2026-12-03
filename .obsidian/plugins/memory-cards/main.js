@@ -270,6 +270,66 @@ const { SCORE_HEADER, clampScore } = require("./score");
 const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
+const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
+const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
+
+function gridLabel(lines, tableStart, fallbackIndex) {
+  for (let j = tableStart - 1; j >= 0; j--) {
+    const t = lines[j].trim();
+    if (!t) continue;
+    if (/^#{1,6}\s/.test(t) || isTableLine(t)) break;
+    const m = t.match(/^\*\*(.+?)\*\*$/);
+    if (m) return plain(m[1]).replace(/[（(][^）)]*[）)]/g, "").trim();
+  }
+  return `音标表 ${fallbackIndex}`;
+}
+
+/** 从音标笔记后续分节表中提取每个音标的发音技巧。 */
+function parsePhonemeDetails(lines) {
+  const details = new Map();
+  let inCode = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
+    if (inCode) continue;
+    if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
+    const header = splitRow(line).map(headerName);
+    const symCol = header.indexOf("音标");
+    const tipCol = header.indexOf("发音技巧");
+    const vlCol = header.indexOf("清音");
+    const vdCol = header.indexOf("浊音");
+    const glideCol = header.indexOf("滑动方向");
+    const btnCol = header.findIndex((h) => h.includes("按钮"));
+    i += 1;
+    while (isTableLine(lines[i + 1])) {
+      i++;
+      const row = splitRow(lines[i]);
+      if (symCol >= 0 && tipCol >= 0) {
+        const sym = normPhoneme(row[symCol] || "");
+        const tip = parseMeaning(row[tipCol] || "");
+        if (sym && tip && !details.has(sym)) details.set(sym, tip);
+      } else if (vlCol >= 0 && vdCol >= 0 && tipCol >= 0) {
+        const tip = parseMeaning(row[tipCol] || "");
+        if (!tip) continue;
+        for (const col of [vlCol, vdCol]) {
+          const sym = normPhoneme(row[col] || "");
+          if (sym && !details.has(sym)) details.set(sym, tip);
+        }
+      } else if (symCol >= 0 && glideCol >= 0) {
+        const splitBr = (cell) => (cell || "").split(/<br\s*\/?>\s*<br\s*\/?>/i);
+        const syms = splitBr(row[symCol]).map(normPhoneme).filter(Boolean);
+        const glides = splitBr(row[glideCol]).map(parseMeaning).filter(Boolean);
+        const btns = btnCol >= 0 ? splitBr(row[btnCol]).map(parseMeaning).filter(Boolean) : [];
+        for (let k = 0; k < syms.length; k++) {
+          if (details.has(syms[k])) continue;
+          const parts = [glides[k], btns[k]].filter(Boolean);
+          if (parts.length) details.set(syms[k], parts.join("\n\n"));
+        }
+      }
+    }
+  }
+  return details;
+}
 
 function tableColumns(header) {
   const names = header.map(headerName);
@@ -327,6 +387,8 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
   const occurrences = new Map();
   let table = -1;
   let inCode = false;
+  let phonemeDetails = null;
+  let gridCount = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
@@ -341,16 +403,56 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
     }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
-    const cols = tableColumns(header);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     const tableStart = i;
-    const identity = JSON.stringify([heading, header[0]]);
+    const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
+    const identity = JSON.stringify([heading, tableHeader]);
     const occurrence = (occurrences.get(identity) || 0) + 1;
     occurrences.set(identity, occurrence);
-    const tableKey = JSON.stringify([heading, header[0], occurrence]);
+    const tableKey = JSON.stringify([heading, tableHeader, occurrence]);
     table += 1;
     i += 1;
+    if (grid && !phonemeDetails) phonemeDetails = parsePhonemeDetails(lines);
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        const row = splitRow(lines[i]);
+        for (let c = 0; c < row.length; c++) {
+          const head = parseHeadCell(row[c] || "");
+          const sym = normPhoneme(head.word);
+          if (!sym) continue;
+          const score = head.focus;
+          cards.push({
+            id: cards.length,
+            word: `/${sym}/`,
+            score,
+            focus: score >= 1 ? 1 : 0,
+            phonetic: "",
+            meaning: phonemeDetails.get(sym) || tableHeader,
+            paired: false,
+            grid: true,
+            table,
+            tableKey,
+            tableStart,
+            tableHeading: heading,
+            tableHeader,
+            roots: [],
+            rootRanges: [],
+            memory: "",
+            english: "",
+            synonyms: "",
+            phrase: "",
+            examples: "",
+            h1,
+            source: "",
+            line: i,
+            wordCol: c,
+            scoreCol: -1,
+          });
+        }
+        continue;
+      }
       if (!cols) continue;
       const row = splitRow(lines[i]);
       const head = parseHeadCell(row[cols.word] || "");
@@ -371,7 +473,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
         tableKey,
         tableStart,
         tableHeading: heading,
-        tableHeader: header[0],
+        tableHeader,
         ...(cols.paired ? { roots: [], rootRanges: [] } : resolveRootHints(memory, head.word, rootIndex)),
         memory,
         english: cols.english >= 0 ? parseMeaning(row[cols.english] || "") : "",
@@ -403,6 +505,7 @@ function scanTables(markdown) {
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
+  let gridCount = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
@@ -411,15 +514,30 @@ function scanTables(markdown) {
     if (hm) { heading = plain(hm[2]); continue; }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
-    const cols = tableColumns(header);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     const tableStart = i;
-    const identity = JSON.stringify([heading, header[0]]);
+    const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
+    const identity = JSON.stringify([heading, tableHeader]);
     const occurrence = (occurrences.get(identity) || 0) + 1;
     occurrences.set(identity, occurrence);
-    const tableKey = JSON.stringify([heading, header[0], occurrence]);
+    const tableKey = JSON.stringify([heading, tableHeader, occurrence]);
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        for (const cell of splitRow(lines[i])) {
+          if (!normPhoneme(cell)) continue;
+          rows.push({
+            tableKey,
+            tableStart,
+            tableHeading: heading,
+            tableHeader,
+            line: i,
+          });
+        }
+        continue;
+      }
       if (!cols) continue;
       const cell = splitRow(lines[i])[cols.word] || "";
       if (!hasHeadWord(cell)) continue;
@@ -427,7 +545,7 @@ function scanTables(markdown) {
         tableKey,
         tableStart,
         tableHeading: heading,
-        tableHeader: header[0],
+        tableHeader,
         line: i,
       });
     }
@@ -438,16 +556,25 @@ function scanTables(markdown) {
 /** 找到第一张有效卡片即立刻返回, 供打开笔记时快速判定是否自动切卡片。 */
 function hasDeckCards(markdown) {
   const lines = markdown.split(/\r?\n/);
+  let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
     if (inCode) continue;
+    const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
+    if (hm) { heading = plain(hm[2]); continue; }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
-    const cols = tableColumns(splitRow(line).map(headerName));
+    const header = splitRow(line).map(headerName);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        if (splitRow(lines[i]).some((cell) => normPhoneme(cell))) return true;
+        continue;
+      }
       if (!cols) continue;
       if (hasHeadWord(splitRow(lines[i])[cols.word] || "")) return true;
     }
@@ -797,8 +924,8 @@ const BASE_SOURCES = [
 
 function rootForms(word) {
   const expand = form => {
-    const m = form.match(/\([a-z]+\)/i);
-    if (!m) return /^[a-z]+$/i.test(form) ? [form.toLowerCase()] : [];
+    const m = form.match(/\(\p{Script=Latin}+\)/u);
+    if (!m) return /^\p{Script=Latin}+$/u.test(form) ? [form.toLowerCase()] : [];
     return ["", m[0].slice(1, -1)].flatMap(value => expand(form.slice(0, m.index) + value + form.slice(m.index + m[0].length)));
   };
   return [...new Set(word.split(/[,/]/).flatMap(form => expand(form.trim().replace(/^-+|-+$/g, ""))))];
@@ -833,7 +960,7 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
-const LINK_MEANING_RE = /连接(?:元音|字母|成分)/;
+const LINK_MEANING_RE = /连接(?:元音|字母|成分)|双写|所有格|复数/;
 const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
 
@@ -1137,10 +1264,18 @@ class AudioLibrary {
   }
 
   async find(dirs, text) {
+    const raw = (text || "").trim().replace(/^\/+|\/+$/g, "").trim();
     const slugs = slugVariants(text);
     for (const dir of dirs) {
       const files = await this.list(dir);
       if (!files.size) continue;
+      if (raw) {
+        // 先试原样文件名 (如音标 iː.mp3 / eɪ.mp3 / tʃ.mp3), 避免 toSlug 丢失 IPA 字符后误命中 e.mp3 / t.mp3
+        for (const ext of AUDIO_EXTENSIONS) {
+          const hit = files.get(key(raw + ext));
+          if (hit) return hit;
+        }
+      }
       for (const slug of slugs) {
         // 单词录音优先; 短语词条的录音按 chunk_ 命名, 作为后备
         const bases = [slug, `chunk_${slug}`, `cs_${slug}`];
@@ -1939,6 +2074,13 @@ class CardView extends ItemView {
   getIcon() { return "mc-cards"; }
   getState() { return { file: this.deckPath, tableKey: this.tableKey }; }
 
+  syncHeaderTitle() {
+    const title = this.getDisplayText();
+    const titleEl = this.titleEl || (this.containerEl && this.containerEl.querySelector(".view-header-title"));
+    if (titleEl) titleEl.textContent = title;
+    this.leaf.updateHeader && this.leaf.updateHeader();
+  }
+
   async setState(state, result) {
     this.ensureBuilt();
     if (state && state.file) await this.loadDeck(state.file, state.tableKey ?? null);
@@ -1972,7 +2114,7 @@ class CardView extends ItemView {
     this.registerEvent(this.app.vault.on("rename", (file, oldPath) => {
       if (oldPath !== this.deckPath) return;
       this.deckPath = file.path;
-      this.leaf.updateHeader && this.leaf.updateHeader();
+      this.syncHeaderTitle();
     }));
     this.registerEvent(this.app.vault.on("delete", (file) => {
       if (file.path === this.deckPath) this.loadDeck(this.deckPath);
@@ -2065,6 +2207,7 @@ class CardView extends ItemView {
       const changedFile = path !== this.deckPath;
       this.deckPath = path;
       this.tableKey = tableKey;
+      this.syncHeaderTitle();
       this.ownWrite = null;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
@@ -2086,7 +2229,7 @@ class CardView extends ItemView {
       this.session.arrange(cards, this.arrangePrefs());
       this.session.index = restorePosition(this.session, bookmark, index);
       this.store.touch(path);
-      this.leaf.updateHeader && this.leaf.updateHeader();
+      this.syncHeaderTitle();
       this.render();
     } finally {
       if (token === this.loadToken) {
@@ -2209,12 +2352,13 @@ class CardView extends ItemView {
       this.scopeButton.setAttribute("aria-disabled", String(!this.tables.length));
     }
     if (this.deleteButton) {
-      const disabled = !this.session.card || this.deleting || this.loading;
+      const disabled = !this.session.card || Boolean(this.session.card.grid) || this.deleting || this.loading;
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
       this.deleteButton.toggleClass("is-disabled", disabled);
     }
     this.controls.setOrder(prefs.order);
     this.controls.setPlaying(this.autoplay.on);
+    this.syncHeaderTitle();
   }
 
   // ==================== 翻页 ====================
@@ -2564,7 +2708,7 @@ class CardView extends ItemView {
 
   deleteCurrentCard() {
     const card = this.session.card;
-    if (!card || this.loading || this.deleting || this.transitioning || this.closed) return;
+    if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
     this.deleting = true;
     this.autoplay.stop();
     this.player.stop();
@@ -2688,6 +2832,7 @@ const { parseDeck } = require("./parse");
 
 // 重读当前表, 按同名词的出现次序定位。行号会随外部插入漂移, 不能直接拿旧行号删除。
 function removeCardRow(markdown, target, expectedCards) {
+  if (target?.grid) return null;
   const sameWord = card => card.tableKey === target.tableKey && card.word === target.word;
   const before = expectedCards.filter(sameWord);
   const fresh = parseDeck(markdown).filter(sameWord);
@@ -3222,13 +3367,7 @@ class CardFace {
     this.rootAnnotations = [];
     const word = this.wordEl.createSpan("mc-word-text");
     let offset = 0;
-    let end = 0;
-    const ranges = (card.rootRanges || []).filter(range => {
-      if (["prefix", "suffix", "link"].includes(range.kind)) return false; // 只给词根画线
-      const ok = range.start >= end && range.end <= card.word.length && range.end > range.start;
-      if (ok) end = range.end;
-      return ok;
-    });
+    const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
     for (const [index, range] of ranges.entries()) {
       word.appendText(card.word.slice(offset, range.start));
       const mark = word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
@@ -3431,7 +3570,20 @@ class CardFace {
   }
 }
 
-module.exports = { CardFace };
+/** 选出需要画线的范围：优先只画词根；若没有词根（如只有前缀和后缀），则给前缀画线。 */
+function selectUnderlineRanges(rootRanges, wordLength) {
+  const all = rootRanges || [];
+  const hasRoot = all.some(range => !["prefix", "suffix", "link"].includes(range.kind));
+  let end = 0;
+  return all.filter(range => {
+    if (hasRoot ? ["prefix", "suffix", "link"].includes(range.kind) : range.kind !== "prefix") return false;
+    const ok = range.start >= end && range.end <= wordLength && range.end - range.start > 1;
+    if (ok) end = range.end;
+    return ok;
+  });
+}
+
+module.exports = { CardFace, selectUnderlineRanges };
 
 },
 "view/progress": function (module, exports, require) {

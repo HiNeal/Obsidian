@@ -14,8 +14,8 @@ const BASE_SOURCES = [
 
 function rootForms(word) {
   const expand = form => {
-    const m = form.match(/\([a-z]+\)/i);
-    if (!m) return /^[a-z]+$/i.test(form) ? [form.toLowerCase()] : [];
+    const m = form.match(/\(\p{Script=Latin}+\)/u);
+    if (!m) return /^\p{Script=Latin}+$/u.test(form) ? [form.toLowerCase()] : [];
     return ["", m[0].slice(1, -1)].flatMap(value => expand(form.slice(0, m.index) + value + form.slice(m.index + m[0].length)));
   };
   return [...new Set(word.split(/[,/]/).flatMap(form => expand(form.trim().replace(/^-+|-+$/g, ""))))];
@@ -50,7 +50,7 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
-const LINK_MEANING_RE = /连接(?:元音|字母|成分)/;
+const LINK_MEANING_RE = /连接(?:元音|字母|成分)|双写|所有格|复数/;
 const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
 

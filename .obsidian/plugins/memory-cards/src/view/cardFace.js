@@ -279,13 +279,7 @@ class CardFace {
     this.rootAnnotations = [];
     const word = this.wordEl.createSpan("mc-word-text");
     let offset = 0;
-    let end = 0;
-    const ranges = (card.rootRanges || []).filter(range => {
-      if (["prefix", "suffix", "link"].includes(range.kind)) return false; // 只给词根画线
-      const ok = range.start >= end && range.end <= card.word.length && range.end > range.start;
-      if (ok) end = range.end;
-      return ok;
-    });
+    const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
     for (const [index, range] of ranges.entries()) {
       word.appendText(card.word.slice(offset, range.start));
       const mark = word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
@@ -488,4 +482,17 @@ class CardFace {
   }
 }
 
-module.exports = { CardFace };
+/** 选出需要画线的范围：优先只画词根；若没有词根（如只有前缀和后缀），则给前缀画线。 */
+function selectUnderlineRanges(rootRanges, wordLength) {
+  const all = rootRanges || [];
+  const hasRoot = all.some(range => !["prefix", "suffix", "link"].includes(range.kind));
+  let end = 0;
+  return all.filter(range => {
+    if (hasRoot ? ["prefix", "suffix", "link"].includes(range.kind) : range.kind !== "prefix") return false;
+    const ok = range.start >= end && range.end <= wordLength && range.end - range.start > 1;
+    if (ok) end = range.end;
+    return ok;
+  });
+}
+
+module.exports = { CardFace, selectUnderlineRanges };

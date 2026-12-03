@@ -2,6 +2,7 @@ const { parseDeck } = require("./parse");
 
 // 重读当前表, 按同名词的出现次序定位。行号会随外部插入漂移, 不能直接拿旧行号删除。
 function removeCardRow(markdown, target, expectedCards) {
+  if (target?.grid) return null;
   const sameWord = card => card.tableKey === target.tableKey && card.word === target.word;
   const before = expectedCards.filter(sameWord);
   const fresh = parseDeck(markdown).filter(sameWord);

@@ -47,10 +47,18 @@ class AudioLibrary {
   }
 
   async find(dirs, text) {
+    const raw = (text || "").trim().replace(/^\/+|\/+$/g, "").trim();
     const slugs = slugVariants(text);
     for (const dir of dirs) {
       const files = await this.list(dir);
       if (!files.size) continue;
+      if (raw) {
+        // 先试原样文件名 (如音标 iː.mp3 / eɪ.mp3 / tʃ.mp3), 避免 toSlug 丢失 IPA 字符后误命中 e.mp3 / t.mp3
+        for (const ext of AUDIO_EXTENSIONS) {
+          const hit = files.get(key(raw + ext));
+          if (hit) return hit;
+        }
+      }
       for (const slug of slugs) {
         // 单词录音优先; 短语词条的录音按 chunk_ 命名, 作为后备
         const bases = [slug, `chunk_${slug}`, `cs_${slug}`];

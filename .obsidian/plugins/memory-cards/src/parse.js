@@ -13,6 +13,66 @@ const { SCORE_HEADER, clampScore } = require("./score");
 const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
+const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
+const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
+
+function gridLabel(lines, tableStart, fallbackIndex) {
+  for (let j = tableStart - 1; j >= 0; j--) {
+    const t = lines[j].trim();
+    if (!t) continue;
+    if (/^#{1,6}\s/.test(t) || isTableLine(t)) break;
+    const m = t.match(/^\*\*(.+?)\*\*$/);
+    if (m) return plain(m[1]).replace(/[（(][^）)]*[）)]/g, "").trim();
+  }
+  return `音标表 ${fallbackIndex}`;
+}
+
+/** 从音标笔记后续分节表中提取每个音标的发音技巧。 */
+function parsePhonemeDetails(lines) {
+  const details = new Map();
+  let inCode = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
+    if (inCode) continue;
+    if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
+    const header = splitRow(line).map(headerName);
+    const symCol = header.indexOf("音标");
+    const tipCol = header.indexOf("发音技巧");
+    const vlCol = header.indexOf("清音");
+    const vdCol = header.indexOf("浊音");
+    const glideCol = header.indexOf("滑动方向");
+    const btnCol = header.findIndex((h) => h.includes("按钮"));
+    i += 1;
+    while (isTableLine(lines[i + 1])) {
+      i++;
+      const row = splitRow(lines[i]);
+      if (symCol >= 0 && tipCol >= 0) {
+        const sym = normPhoneme(row[symCol] || "");
+        const tip = parseMeaning(row[tipCol] || "");
+        if (sym && tip && !details.has(sym)) details.set(sym, tip);
+      } else if (vlCol >= 0 && vdCol >= 0 && tipCol >= 0) {
+        const tip = parseMeaning(row[tipCol] || "");
+        if (!tip) continue;
+        for (const col of [vlCol, vdCol]) {
+          const sym = normPhoneme(row[col] || "");
+          if (sym && !details.has(sym)) details.set(sym, tip);
+        }
+      } else if (symCol >= 0 && glideCol >= 0) {
+        const splitBr = (cell) => (cell || "").split(/<br\s*\/?>\s*<br\s*\/?>/i);
+        const syms = splitBr(row[symCol]).map(normPhoneme).filter(Boolean);
+        const glides = splitBr(row[glideCol]).map(parseMeaning).filter(Boolean);
+        const btns = btnCol >= 0 ? splitBr(row[btnCol]).map(parseMeaning).filter(Boolean) : [];
+        for (let k = 0; k < syms.length; k++) {
+          if (details.has(syms[k])) continue;
+          const parts = [glides[k], btns[k]].filter(Boolean);
+          if (parts.length) details.set(syms[k], parts.join("\n\n"));
+        }
+      }
+    }
+  }
+  return details;
+}
 
 function tableColumns(header) {
   const names = header.map(headerName);
@@ -70,6 +130,8 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
   const occurrences = new Map();
   let table = -1;
   let inCode = false;
+  let phonemeDetails = null;
+  let gridCount = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
@@ -84,16 +146,56 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
     }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
-    const cols = tableColumns(header);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     const tableStart = i;
-    const identity = JSON.stringify([heading, header[0]]);
+    const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
+    const identity = JSON.stringify([heading, tableHeader]);
     const occurrence = (occurrences.get(identity) || 0) + 1;
     occurrences.set(identity, occurrence);
-    const tableKey = JSON.stringify([heading, header[0], occurrence]);
+    const tableKey = JSON.stringify([heading, tableHeader, occurrence]);
     table += 1;
     i += 1;
+    if (grid && !phonemeDetails) phonemeDetails = parsePhonemeDetails(lines);
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        const row = splitRow(lines[i]);
+        for (let c = 0; c < row.length; c++) {
+          const head = parseHeadCell(row[c] || "");
+          const sym = normPhoneme(head.word);
+          if (!sym) continue;
+          const score = head.focus;
+          cards.push({
+            id: cards.length,
+            word: `/${sym}/`,
+            score,
+            focus: score >= 1 ? 1 : 0,
+            phonetic: "",
+            meaning: phonemeDetails.get(sym) || tableHeader,
+            paired: false,
+            grid: true,
+            table,
+            tableKey,
+            tableStart,
+            tableHeading: heading,
+            tableHeader,
+            roots: [],
+            rootRanges: [],
+            memory: "",
+            english: "",
+            synonyms: "",
+            phrase: "",
+            examples: "",
+            h1,
+            source: "",
+            line: i,
+            wordCol: c,
+            scoreCol: -1,
+          });
+        }
+        continue;
+      }
       if (!cols) continue;
       const row = splitRow(lines[i]);
       const head = parseHeadCell(row[cols.word] || "");
@@ -114,7 +216,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
         tableKey,
         tableStart,
         tableHeading: heading,
-        tableHeader: header[0],
+        tableHeader,
         ...(cols.paired ? { roots: [], rootRanges: [] } : resolveRootHints(memory, head.word, rootIndex)),
         memory,
         english: cols.english >= 0 ? parseMeaning(row[cols.english] || "") : "",
@@ -146,6 +248,7 @@ function scanTables(markdown) {
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
+  let gridCount = 0;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
@@ -154,15 +257,30 @@ function scanTables(markdown) {
     if (hm) { heading = plain(hm[2]); continue; }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
-    const cols = tableColumns(header);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     const tableStart = i;
-    const identity = JSON.stringify([heading, header[0]]);
+    const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
+    const identity = JSON.stringify([heading, tableHeader]);
     const occurrence = (occurrences.get(identity) || 0) + 1;
     occurrences.set(identity, occurrence);
-    const tableKey = JSON.stringify([heading, header[0], occurrence]);
+    const tableKey = JSON.stringify([heading, tableHeader, occurrence]);
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        for (const cell of splitRow(lines[i])) {
+          if (!normPhoneme(cell)) continue;
+          rows.push({
+            tableKey,
+            tableStart,
+            tableHeading: heading,
+            tableHeader,
+            line: i,
+          });
+        }
+        continue;
+      }
       if (!cols) continue;
       const cell = splitRow(lines[i])[cols.word] || "";
       if (!hasHeadWord(cell)) continue;
@@ -170,7 +288,7 @@ function scanTables(markdown) {
         tableKey,
         tableStart,
         tableHeading: heading,
-        tableHeader: header[0],
+        tableHeader,
         line: i,
       });
     }
@@ -181,16 +299,25 @@ function scanTables(markdown) {
 /** 找到第一张有效卡片即立刻返回, 供打开笔记时快速判定是否自动切卡片。 */
 function hasDeckCards(markdown) {
   const lines = markdown.split(/\r?\n/);
+  let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
     if (inCode) continue;
+    const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
+    if (hm) { heading = plain(hm[2]); continue; }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
-    const cols = tableColumns(splitRow(line).map(headerName));
+    const header = splitRow(line).map(headerName);
+    const grid = isPhonemeGrid(heading, header);
+    const cols = grid ? null : tableColumns(header);
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
+      if (grid) {
+        if (splitRow(lines[i]).some((cell) => normPhoneme(cell))) return true;
+        continue;
+      }
       if (!cols) continue;
       if (hasHeadWord(splitRow(lines[i])[cols.word] || "")) return true;
     }

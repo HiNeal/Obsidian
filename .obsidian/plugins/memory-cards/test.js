@@ -137,6 +137,18 @@ test("悬浮: 记忆列与构词切分", () => {
   assert.ok(memoryHtml("以某一点为中心(比喻)").includes("mc-mem-line"), "中文开头的行不当构词");
 });
 
+test("画线范围: 有词根只画词根, 无词根仅有前后缀时画前缀", () => {
+  const { selectUnderlineRanges } = require("./src/view/cardFace");
+  const pick = (memory, word) => selectUnderlineRanges(resolveRootHints(memory, word).rootRanges, word.length)
+    .map(r => word.slice(r.start, r.end));
+  assert.deepStrictEqual(pick("quadru-(四), -ple(…倍的)", "quadruple"), ["quadru"]);
+  assert.deepStrictEqual(pick("tri-(三, 三次), -ple(…倍的)", "triple"), ["tri"]);
+  assert.deepStrictEqual(pick("dis-(分开), **spers(散)**, -ant(物)", "dispersant"), ["spers"]);
+  assert.deepStrictEqual(pick("**cyber(网络)**, **café(咖啡馆)**", "cybercafé"), ["cyber", "café"]);
+  assert.deepStrictEqual(pick("pro-(向前), **gram(写)**, m(双写字母), -er(人)", "programmer"), ["gram"]);
+  assert.deepStrictEqual(pick("ab-(脱离), **s(存在)**, -ence(性质, 状态)", "absence"), []);
+});
+
 test("词根释义定位不读取翻页变换后的屏幕坐标", () => {
   const { CardFace } = require("./src/view/cardFace");
   const parent = {};
@@ -496,6 +508,41 @@ test("轻量表范围扫描与完整解析结果一致", () => {
     const content = fs.readFileSync(real, "utf8");
     assert.deepStrictEqual(scanTableScopes(content), tableScopes(parseDeck(content)));
   }
+});
+
+test("音标总表的元音区与辅音区生成 44 张卡片并匹配发音技巧与录音", () => {
+  const { hasDeckCards } = require("./src/parse");
+  const { tableScopes, scanTableScopes } = require("./src/tableScopes");
+  const { removeCardRow } = require("./src/delete");
+  const { AudioLibrary } = require("./src/audio");
+  const phonemesPath = path.join(vault, "01. base/a.phonemes.md");
+  if (!fs.existsSync(phonemesPath)) return;
+  const content = fs.readFileSync(phonemesPath, "utf8");
+  assert.strictEqual(hasDeckCards(content), true);
+  const cards = parseDeck(content);
+  assert.strictEqual(cards.length, 44);
+  const scopes = tableScopes(cards);
+  assert.deepStrictEqual(scanTableScopes(content), scopes);
+  assert.deepStrictEqual(scopes.map(s => [s.label, s.count]), [
+    ["音标表 · 元音区", 20],
+    ["音标表 · 辅音区", 24],
+  ]);
+  assert.ok(cards.every(c => c.grid && c.scoreCol === -1 && c.meaning && c.meaning !== c.tableHeader));
+  assert.strictEqual(removeCardRow(content, cards[0], cards), null);
+  const lib = new AudioLibrary({
+    vault: {
+      adapter: {
+        exists: async () => true,
+        list: async () => ({ files: ["a/e.mp3", "a/eɪ.mp3", "a/t.mp3", "a/tʃ.mp3", "a/iː.mp3"] }),
+        getResourcePath: (p) => p,
+      },
+    },
+  });
+  return Promise.all([
+    lib.find(["a"], "/eɪ/").then(hit => assert.strictEqual(hit, "a/eɪ.mp3")),
+    lib.find(["a"], "/tʃ/").then(hit => assert.strictEqual(hit, "a/tʃ.mp3")),
+    lib.find(["a"], "/iː/").then(hit => assert.strictEqual(hit, "a/iː.mp3")),
+  ]);
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);
