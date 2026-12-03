@@ -63,17 +63,29 @@
 
 /* 阅读、听力原文的高亮完全交给 Obsidian 原生样式, 插件不再给原文高亮上色。 */
 
+/* 防止插件兜底补加的 .cm-highlight 与 Obsidian 原生 .cm-highlight 嵌套时叠出双层底色和多余内边距。 */
+body .cm-s-obsidian .cm-highlight .cm-highlight {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+
 /* 「隐藏原文高亮底色」开关: 只把本篇表格已收录词的正文高亮底色设为透明, 不隐藏 ==;
    未收录的纯高亮(hd-plain-highlight)保持底色, 表格内高亮不受影响。 */
 body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-plain-highlight, .hd-plain-highlight *, :has(.hd-plain-highlight)) {
   background: transparent !important;
   box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
 }
 
 /* 写作、口语隐藏全部正文高亮, 不要求词表收录; 表格与嵌入内容保持原样。 */
 body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
   background: transparent !important;
   box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
 }
 
 .hd-current-sense {
