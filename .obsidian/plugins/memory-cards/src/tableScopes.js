@@ -10,7 +10,7 @@ function tableScopes(cards) {
     });
     const group = groups.get(card.tableKey);
     group.count++;
-    group.end = card.line;
+    group.end = Math.max(group.end, card.line);
   }
   const tables = [...groups.values()];
   for (const table of tables) {

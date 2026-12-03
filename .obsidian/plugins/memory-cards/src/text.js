@@ -34,11 +34,11 @@ const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|=
 const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s))));
 
 // 释义行开头的词性标签, 单独成列显示
-const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.)\s*/;
+const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
- * 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
+ * 单义项行同样高亮其第一个释义; 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
  */
 function senseLeadRanges(text, skipPos = false) {
   let start = 0;
@@ -70,7 +70,7 @@ function senseLeadRanges(text, skipPos = false) {
     }
   }
   flush(text.length);
-  return ranges.length > 1 ? ranges : [];
+  return ranges;
 }
 
 /**

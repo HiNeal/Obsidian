@@ -305,6 +305,12 @@ for (const key of ["maskColumns", "maskGap", "maskModes", "maskAllVisibleLeaves"
     plugin.tip = new Element();
     plugin.renderMeaning("n. 数字, 数码; 人物");
     check("未标注的释义不会自动扩展高亮", marked(plugin.tip, "mark"), []);
+    const { senseLeadRanges } = require("./src/hd/reading");
+    const leads = (s) => senseLeadRanges(s, true).map(([a, b]) => s.slice(a, b));
+    check("单义项多译法高亮第一个中文语义", leads("n. 岩石圈, 岩石层"), ["岩石圈"]);
+    check("单义项单译法高亮唯一中文语义", leads("n. 氧化物"), ["氧化物"]);
+    check("多义项分别高亮各方向第一个中文语义", leads("v. 掩埋; (秘密等)隐藏, 埋藏"), ["掩埋", "(秘密等)隐藏"]);
+    check("comb. 词性前缀不计入首义项高亮", leads("comb. 表示“水”, 液态"), ["表示“水”"]);
   }
   {
     const g = [{ pos: "n.", rows: ["main", "sub", "main"] }, { pos: "v.", rows: ["main", "sub", "sub", "main"] }];
@@ -522,6 +528,7 @@ async function checkCardSources() {
   const node = (options = {}) => ({
     cls: options.cls, children: options.text ? [options.text] : [],
     createDiv(options) { const child = node(options); this.children.push(child); return child; },
+    createEl(_, options) { const child = node(options); this.children.push(child); return child; },
     appendText(text) { this.children.push(text); },
     empty() { this.children = []; }, hide() {}, show() {},
     get textContent() { return this.children.map(child => typeof child === "string" ? child : child.textContent).join(""); },

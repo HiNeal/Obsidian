@@ -1,12 +1,12 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md",
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
   "recent": [
+    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md",
     "a. language/01. base/b.connected.md",
     "a. language/01. base/a.phonemes.md",
     "a. language/02. word/a. 雅思词汇真经/05-学校教育.md",
-    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/21-身心健康.md"
   ],
   "decks": {
@@ -31,10 +31,10 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md": {
-      "progress": 245,
+      "progress": 38,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "desertification",
+        "word": "hurricane",
         "occurrence": 0
       },
       "order": "loop"
@@ -169,10 +169,10 @@
       "review": false
     },
     "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md": {
-      "progress": 21,
+      "progress": 139,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "prevalence",
+        "word": "figure",
         "occurrence": 0
       }
     },

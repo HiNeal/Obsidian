@@ -372,14 +372,18 @@ test("slug 与 tts-audio-engine 一致", () => {
   assert.deepStrictEqual(slugVariants("one's own"), ["one_s_own", "one_someone_s_own"]);
 });
 
-test("释义 HTML: 词性单独成列、转义、考过义项、空行分段", () => {
+test("释义 HTML: 词性单独成列、转义、考过义项、空行分段与首义项高亮", () => {
   assert.strictEqual(
-    meaningHtml(multiline("n. 地球 ==泥土==<br><br>adj. 土的<br>v. 掩埋")),
-    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def">地球 <mark class="mc-exam">泥土</mark></span></div>'
-    + '<div class="mc-sense is-gap"><span class="mc-pos">adj.</span><span class="mc-def">土的</span></div>'
-    + '<div class="mc-sense"><span class="mc-pos">v.</span><span class="mc-def">掩埋</span></div>',
+    meaningHtml(multiline("n. 地球 ==泥土==<br><br>adj. 土的, 泥土的<br>v. 掩埋; 隐藏, 埋藏")),
+    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">地球 <mark class="mc-exam">泥土</mark></span></span></div>'
+    + '<div class="mc-sense is-gap"><span class="mc-pos">adj.</span><span class="mc-def"><span class="mc-sense-lead">土的</span>, 泥土的</span></div>'
+    + '<div class="mc-sense"><span class="mc-pos">v.</span><span class="mc-def"><span class="mc-sense-lead">掩埋</span>; <span class="mc-sense-lead">隐藏</span>, 埋藏</span></div>',
   );
-  assert.strictEqual(meaningHtml("a < b"), '<div class="mc-sense is-plain"><span class="mc-def">a &lt; b</span></div>');
+  assert.strictEqual(
+    meaningHtml("comb. 表示“水”, 液态"),
+    '<div class="mc-sense"><span class="mc-pos">comb.</span><span class="mc-def"><span class="mc-sense-lead">表示“水”</span>, 液态</span></div>',
+  );
+  assert.strictEqual(meaningHtml("a < b", { highlightLeads: false }), '<div class="mc-sense is-plain"><span class="mc-def">a &lt; b</span></div>');
 });
 
 // 真实笔记冒烟: 每张卡都有词头和释义
@@ -521,6 +525,15 @@ test("音标总表的元音区与辅音区生成 44 张卡片并匹配发音技�
   assert.strictEqual(hasDeckCards(content), true);
   const cards = parseDeck(content);
   assert.strictEqual(cards.length, 44);
+  assert.deepStrictEqual(cards.map(c => c.word), [
+    "/iː/", "/ɪ/", "/ʊ/", "/uː/",
+    "/e/", "/ə/", "/ɜː/", "/ɔː/",
+    "/æ/", "/ʌ/", "/ɑː/", "/ɒ/",
+    "/ɪə/", "/ʊə/", "/eə/", "/eɪ/", "/ɔɪ/", "/aɪ/", "/əʊ/", "/aʊ/",
+    "/p/", "/b/", "/t/", "/d/", "/tʃ/", "/dʒ/", "/k/", "/g/",
+    "/f/", "/v/", "/θ/", "/ð/", "/s/", "/z/", "/ʃ/", "/ʒ/",
+    "/m/", "/n/", "/ŋ/", "/h/", "/l/", "/r/", "/w/", "/j/",
+  ]);
   const scopes = tableScopes(cards);
   assert.deepStrictEqual(scanTableScopes(content), scopes);
   assert.deepStrictEqual(scopes.map(s => [s.label, s.count]), [

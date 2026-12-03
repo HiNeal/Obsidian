@@ -808,10 +808,10 @@ function chunkMatchesContext(entry, context) {
 // Article cards read the entry from the article's own table, where ==...== marks
 // this article's context sense: preserveHighlights === "context" keeps them as such.
 // false drops the marks (old annotation-driven cards pick their own sense).
-const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.\s*/;
+const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
 
 // 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
-// 跳过行首词性标签, 并忽略 `==...==` / `**...**` 标记内部的分号与逗号。
+// 单义项行同样高亮其第一个释义; 跳过行首词性标签, 并忽略 `==...==` / `**...**` 标记内部的分号与逗号。
 function senseLeadRanges(text, skipPos = true) {
   let start = 0;
   if (skipPos) {
@@ -843,7 +843,7 @@ function senseLeadRanges(text, skipPos = true) {
     }
   }
   flush(text.length);
-  return ranges.length > 1 ? ranges : [];
+  return ranges;
 }
 
 function appendMeaningTokens(parent, text, preserveHighlights = true) {

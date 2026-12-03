@@ -161,6 +161,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     table += 1;
     i += 1;
     if (grid && !phonemeDetails) phonemeDetails = parsePhonemeDetails(lines);
+    const gridCards = grid ? [] : null;
     while (isTableLine(lines[i + 1])) {
       i++;
       if (grid) {
@@ -170,33 +171,36 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
           const sym = normPhoneme(head.word);
           if (!sym) continue;
           const score = head.focus;
-          cards.push({
-            id: cards.length,
-            word: `/${sym}/`,
-            score,
-            focus: score >= 1 ? 1 : 0,
-            phonetic: "",
-            meaning: phonemeDetails.get(sym) || tableHeader,
-            paired: false,
-            grid: true,
-            plainMeaning: true,
-            table,
-            tableKey,
-            tableStart,
-            tableHeading: heading,
-            tableHeader,
-            roots: [],
-            rootRanges: [],
-            memory: "",
-            english: "",
-            synonyms: "",
-            phrase: "",
-            examples: "",
-            h1,
-            source: "",
-            line: i,
-            wordCol: c,
-            scoreCol: -1,
+          gridCards.push({
+            sym,
+            card: {
+              id: 0,
+              word: `/${sym}/`,
+              score,
+              focus: score >= 1 ? 1 : 0,
+              phonetic: "",
+              meaning: phonemeDetails.get(sym) || tableHeader,
+              paired: false,
+              grid: true,
+              plainMeaning: true,
+              table,
+              tableKey,
+              tableStart,
+              tableHeading: heading,
+              tableHeader,
+              roots: [],
+              rootRanges: [],
+              memory: "",
+              english: "",
+              synonyms: "",
+              phrase: "",
+              examples: "",
+              h1,
+              source: "",
+              line: i,
+              wordCol: c,
+              scoreCol: -1,
+            },
           });
         }
         continue;
@@ -235,6 +239,19 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         wordCol: cols.word,
         scoreCol: cols.score,
       });
+    }
+    if (gridCards) {
+      // 音标总表按后续分节表顺序排列 (如元音区先单元音后双元音, 再辅音), 未在分节表出现的保留原表顺序。
+      const rank = new Map([...phonemeDetails.keys()].map((sym, idx) => [sym, idx]));
+      gridCards.sort((a, b) => {
+        const ra = rank.has(a.sym) ? rank.get(a.sym) : Infinity;
+        const rb = rank.has(b.sym) ? rank.get(b.sym) : Infinity;
+        return ra - rb;
+      });
+      for (const { card } of gridCards) {
+        card.id = cards.length;
+        cards.push(card);
+      }
     }
   }
   return cards;

@@ -437,7 +437,7 @@
 
 | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- |
-| phosphor | /ˈfɒsfə/ | n. 无机发光材料, 磷光体 | 表示发光物质或磷光体 | n. a synthetic fluorescent or phosphorescent substance, especially any of those used to coat the screens of cathode ray tubes |  a luminescent **phosphor** coating  |  | 0 |
+| phosphor | /ˈfɒsfə/ | n. 无机发光材料, 磷光体 | **phos(光)**, **phor(带, 产生)**<br><br>表示发光物质或磷光体 | n. a synthetic fluorescent or phosphorescent substance, especially any of those used to coat the screens of cathode ray tubes |  a luminescent **phosphor** coating  |  | 0 |
 | phosphorus | /ˈfɒsfərəs/ | n. 磷 | **phosphor(o)(磷, 磷光)**, -us(名词词尾)<br>词根本身即表示“磷”, 整词沿用该义 | n. a chemical element. Phosphorus is found in several different forms, including as a poisonous, pale yellow substance that shines in the dark and starts to burn as soon as it is placed in air. |  nitrogen and **phosphorus**  |  | 0 |
 | phosphorous | /ˈfɒsfərəs/ | adj. (含)磷的 | **phosphor(o)(磷, 磷光)**, -ous(…的)<br>在前词基础上加“-ous”构成形容词, 表示“磷的” | adj. of or containing phosphorus |  a sample of **phosphorous** acid  |  | 0 |
 
@@ -450,7 +450,7 @@
 | phosphate | /ˈfɒsfeɪt/ | n. 磷酸盐, 磷酸酯 | **phosph(o)(磷, 磷光)**, -ate(做, 使, …的, 人)<br>含“磷”的盐, 即磷酸盐 | n. any compound containing phosphorus, used in industry or for helping plants to grow |  a source of inorganic **phosphate**  |  | 0 |
 | phosphide | /ˈfɒsfaɪd/ | n. 磷化物 | **phosph(o)(磷, 磷光)**, -ide(化合物)<br>围绕“磷”这一核心含义构成, 表示“磷化物” |  n. a binary compound of phosphorus with another element or group  |  a sample of aluminium **phosphide**  |  | 0 |
 | phosphite | /ˈfɒsfaɪt/ | n. 亚磷酸盐 | **phosph(o)(磷, 磷光)**, -ite(矿物)<br>含亚磷酸根的物质, 即亚磷酸盐 |  n. old-fashioned term for phosphonate  |  a solution of potassium **phosphite**  |  | 0 |
-| phosphor | /ˈfɒsfə/ | n. 无机发光材料, 磷光体 | 表示发光物质或磷光体 | n. a synthetic fluorescent or phosphorescent substance, especially any of those used to coat the screens of cathode ray tubes |  a luminescent **phosphor** coating  |  | 0 |
+| phosphor | /ˈfɒsfə/ | n. 无机发光材料, 磷光体 | **phos(光)**, **phor(带, 产生)**<br><br>表示发光物质或磷光体 | n. a synthetic fluorescent or phosphorescent substance, especially any of those used to coat the screens of cathode ray tubes |  a luminescent **phosphor** coating  |  | 0 |
 | phosphorescence | /ˌfɒsfəˈresns/ | n. 磷光 | **phosphor(o)(磷, 磷光)**, -escence(开始或正在形成某种状态)<br>在前词基础上加“-escence”构成名词, 表示“磷光” | n. light produced without heat or with so little heat that it cannot be felt |  the **phosphorescence** of marine organisms  |  | 0 |
 | phosphorus | /ˈfɒsfərəs/ | n. 磷 | **phosphor(o)(磷, 磷光)**, -us(名词词尾)<br>词根本身即表示“磷”, 整词沿用该义 | n. a chemical element. Phosphorus is found in several different forms, including as a poisonous, pale yellow substance that shines in the dark and starts to burn as soon as it is placed in air. |  nitrogen and **phosphorus**  |  | 0 |
 | phosphorescent | /ˌfɒsfəˈresnt/ | adj. (在黑暗中)发微光的, 发荧光的; 发磷光的 | **phosphor(o)(磷, 磷光)**, -escent(开始或正在形成…的)<br>在前词基础上加“-escent”构成形容词, 表示“发磷光的” | adj. producing a small amount of light in the dark<br>producing light without heat or with so little heat that it cannot be felt |  a glow of **phosphorescent** light  |  | 0 |

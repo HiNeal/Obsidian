@@ -488,6 +488,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     table += 1;
     i += 1;
     if (grid && !phonemeDetails) phonemeDetails = parsePhonemeDetails(lines);
+    const gridCards = grid ? [] : null;
     while (isTableLine(lines[i + 1])) {
       i++;
       if (grid) {
@@ -497,33 +498,36 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
           const sym = normPhoneme(head.word);
           if (!sym) continue;
           const score = head.focus;
-          cards.push({
-            id: cards.length,
-            word: `/${sym}/`,
-            score,
-            focus: score >= 1 ? 1 : 0,
-            phonetic: "",
-            meaning: phonemeDetails.get(sym) || tableHeader,
-            paired: false,
-            grid: true,
-            plainMeaning: true,
-            table,
-            tableKey,
-            tableStart,
-            tableHeading: heading,
-            tableHeader,
-            roots: [],
-            rootRanges: [],
-            memory: "",
-            english: "",
-            synonyms: "",
-            phrase: "",
-            examples: "",
-            h1,
-            source: "",
-            line: i,
-            wordCol: c,
-            scoreCol: -1,
+          gridCards.push({
+            sym,
+            card: {
+              id: 0,
+              word: `/${sym}/`,
+              score,
+              focus: score >= 1 ? 1 : 0,
+              phonetic: "",
+              meaning: phonemeDetails.get(sym) || tableHeader,
+              paired: false,
+              grid: true,
+              plainMeaning: true,
+              table,
+              tableKey,
+              tableStart,
+              tableHeading: heading,
+              tableHeader,
+              roots: [],
+              rootRanges: [],
+              memory: "",
+              english: "",
+              synonyms: "",
+              phrase: "",
+              examples: "",
+              h1,
+              source: "",
+              line: i,
+              wordCol: c,
+              scoreCol: -1,
+            },
           });
         }
         continue;
@@ -562,6 +566,19 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         wordCol: cols.word,
         scoreCol: cols.score,
       });
+    }
+    if (gridCards) {
+      // 音标总表按后续分节表顺序排列 (如元音区先单元音后双元音, 再辅音), 未在分节表出现的保留原表顺序。
+      const rank = new Map([...phonemeDetails.keys()].map((sym, idx) => [sym, idx]));
+      gridCards.sort((a, b) => {
+        const ra = rank.has(a.sym) ? rank.get(a.sym) : Infinity;
+        const rb = rank.has(b.sym) ? rank.get(b.sym) : Infinity;
+        return ra - rb;
+      });
+      for (const { card } of gridCards) {
+        card.id = cards.length;
+        cards.push(card);
+      }
     }
   }
   return cards;
@@ -700,11 +717,11 @@ const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|=
 const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s))));
 
 // 释义行开头的词性标签, 单独成列显示
-const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix)\.)\s*/;
+const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
- * 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
+ * 单义项行同样高亮其第一个释义; 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
  */
 function senseLeadRanges(text, skipPos = false) {
   let start = 0;
@@ -736,7 +753,7 @@ function senseLeadRanges(text, skipPos = false) {
     }
   }
   flush(text.length);
-  return ranges.length > 1 ? ranges : [];
+  return ranges;
 }
 
 /**
@@ -2047,7 +2064,7 @@ function tableScopes(cards) {
     });
     const group = groups.get(card.tableKey);
     group.count++;
-    group.end = card.line;
+    group.end = Math.max(group.end, card.line);
   }
   const tables = [...groups.values()];
   for (const table of tables) {
