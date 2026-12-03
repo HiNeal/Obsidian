@@ -26,6 +26,7 @@ class MemoryCardsPlugin extends Plugin {
     this.addSettingTab(new MemoryCardsSettingTab(this.app, this));
     this.audio = new AudioLibrary(this.app);
     this.views = new Set();
+    this._activeExplorerEls = new Set();
     this.registerView(VIEW_TYPE, (leaf) => new CardView(leaf, this));
     // 必须紧跟 registerView 注册: 卸载时 register 回调倒序执行, 这一条会先于「注销视图 + 关闭卡片页」运行
     this.register(() => this.restoreNotesOnDisable());
@@ -33,8 +34,13 @@ class MemoryCardsPlugin extends Plugin {
 
     // 按模块设置自动展示卡片。点「返回笔记」后这个标签页记住「这篇要看笔记」,
     // 直到它换成别的文件, 免得刚回到笔记又被切回卡片。
+    // 若标签页刚从卡片页切去另一篇可上卡的笔记 (而非点「返回笔记」), 保持卡片模式。
     this.noteByChoice = new WeakMap();
-    this.registerEvent(this.app.workspace.on("file-open", (file) => this.autoOpenCards(file)));
+    this.wasCardLeaf = new WeakMap();
+    this.registerEvent(this.app.workspace.on("file-open", (file) => {
+      this.syncFileExplorer();
+      this.autoOpenCards(file);
+    }));
 
     const ribbon = this.addRibbonIcon("mc-cards", "单词卡", () => {
       const file = this.app.workspace.getActiveFile();
@@ -81,8 +87,55 @@ class MemoryCardsPlugin extends Plugin {
     this.registerEvent(this.app.workspace.on("active-leaf-change", onWorkspaceChange));
   }
 
+  activeCardView() {
+    const active = this.app.workspace.getActiveViewOfType(CardView);
+    if (active) return active;
+    const recent = this.app.workspace.getMostRecentLeaf?.()?.view;
+    return recent instanceof CardView ? recent : null;
+  }
+
+  /** 卡片页继承 ItemView 而非 FileView, Obsidian 不会自动高亮左侧文件目录; 同步给 file-explorer 保持当前文章唯一标记。 */
+  syncFileExplorer() {
+    const apply = () => {
+      const view = this.activeCardView();
+      const targetPath = view?.deckPath || "";
+      if (!targetPath) {
+        const activePath = this.app.workspace.getActiveFile()?.path || "";
+        for (const el of this._activeExplorerEls) {
+          if (el.dataset?.path !== activePath) el.classList.remove("is-active");
+        }
+        this._activeExplorerEls.clear();
+        return;
+      }
+      const nextEls = new Set();
+      for (const leaf of this.app.workspace.getLeavesOfType("file-explorer")) {
+        const explorer = leaf.view;
+        const item = explorer?.fileItems?.[targetPath];
+        const selfEl = item?.selfEl || null;
+        explorer?.containerEl?.querySelectorAll(".tree-item-self.is-active, .nav-file-title.is-active").forEach((el) => {
+          if (el !== selfEl) el.classList.remove("is-active");
+        });
+        if (selfEl) {
+          selfEl.classList.add("is-active");
+          nextEls.add(selfEl);
+        }
+      }
+      for (const el of this._activeExplorerEls) {
+        if (!nextEls.has(el)) el.classList.remove("is-active");
+      }
+      this._activeExplorerEls = nextEls;
+    };
+    apply();
+    if (this._explorerFrame) cancelAnimationFrame(this._explorerFrame);
+    this._explorerFrame = requestAnimationFrame(() => {
+      this._explorerFrame = null;
+      apply();
+    });
+  }
+
   syncActiveClass() {
     document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
+    this.syncFileExplorer();
   }
 
   /** 同一时刻只允许一张卡片页播音或自动播放: 当前卡片页开始播放时, 其余卡片页全部暂停。 */
@@ -94,6 +147,9 @@ class MemoryCardsPlugin extends Plugin {
   }
 
   onunload() {
+    if (this._explorerFrame) { cancelAnimationFrame(this._explorerFrame); this._explorerFrame = null; }
+    for (const el of this._activeExplorerEls || []) el.classList.remove("is-active");
+    this._activeExplorerEls && this._activeExplorerEls.clear();
     for (const view of this.views || []) view.pausePlayback();
     this.views && this.views.clear();
     document.body.classList.remove("mc-card-active");
@@ -146,20 +202,34 @@ class MemoryCardsPlugin extends Plugin {
     }
   }
 
+  markCardLeaf(leaf) {
+    if (leaf) this.wasCardLeaf.set(leaf, Date.now());
+  }
+
+  consumeCardLeaf(leaf) {
+    if (!leaf || !this.wasCardLeaf.has(leaf)) return false;
+    const at = this.wasCardLeaf.get(leaf);
+    this.wasCardLeaf.delete(leaf);
+    return Date.now() - at < 2000;
+  }
+
   async autoOpenCards(file) {
     if (!isDeckCandidate(file)) return;
     const view = this.app.workspace.getActiveViewOfType(MarkdownView);
     if (!view || view.file !== file) return;
     const leaf = view.leaf;
+    const keepCardMode = this.consumeCardLeaf(leaf);
     if (this.noteByChoice.has(leaf)) {
       if (this.noteByChoice.get(leaf) === file.path) return;
       this.noteByChoice.delete(leaf);
     }
-    if (!this.store.shouldAutoOpen(file.path)) return;
+    if (!keepCardMode && !this.store.shouldAutoOpen(file.path)) return;
+    if (keepCardMode && !inDeckRoots(file.path)) return;
     const text = await this.app.vault.cachedRead(file);
-    if (!hasDeckCards(text)) return;
+    if (!hasDeckCards(text, { path: file.path })) return;
     if (leaf.view !== view || view.file !== file) return; // 读文件期间已切走
-    if (this.noteByChoice.get(leaf) === file.path || !this.store.shouldAutoOpen(file.path)) return;
+    if (this.noteByChoice.get(leaf) === file.path) return;
+    if (!keepCardMode && !this.store.shouldAutoOpen(file.path)) return;
     await this.openDeck(file.path, leaf);
   }
 
@@ -271,6 +341,7 @@ const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
 const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
+const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path);
 const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
 
 function gridLabel(lines, tableStart, fallbackIndex) {
@@ -331,9 +402,11 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header) {
+function tableColumns(header, { allowExplain = false } = {}) {
   const names = header.map(headerName);
-  const meaning = names.indexOf("释义");
+  let meaning = names.indexOf("释义");
+  const isExplain = meaning < 0 && allowExplain;
+  if (isExplain) meaning = names.indexOf("解释");
   const original = names.indexOf("原文表达");
   if (meaning < 0 && original < 0) return null;
   const word = names[0] === "意群" && names.length > 1 ? 1 : 0;
@@ -347,8 +420,8 @@ function tableColumns(header) {
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   return meaning >= 0
-    ? { word, meaning, score, paired: false, english, phrase, memory, examples, synonyms, phonetic }
-    : { word, meaning: original, score, paired: true };
+    ? { word, meaning, score, paired: false, plainMeaning: isExplain, english, phrase, memory, examples, synonyms, phonetic }
+    : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
 function parseHeadCell(raw) {
@@ -379,9 +452,10 @@ function parseMeaning(raw) {
  *   score: 0–5; focus: score ≥ 1 (进阶); h1: 最近的一级标题 (集中听力表定位来源文章);
  *   line: 源码行号; wordCol / scoreCol: 写回评分时定位单元格 (scoreCol = -1 表示该表没有评分列)
  */
-function parseDeck(markdown, { rootIndex = null } = {}) {
+function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const cards = [];
+  const allowExplain = isExplainDeck(path);
   let h1 = "";
   let heading = "";
   const occurrences = new Map();
@@ -404,7 +478,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -432,6 +506,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
             meaning: phonemeDetails.get(sym) || tableHeader,
             paired: false,
             grid: true,
+            plainMeaning: true,
             table,
             tableKey,
             tableStart,
@@ -469,6 +544,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
         phonetic: head.phonetic || (cols.phonetic >= 0 ? plain(row[cols.phonetic] || "").trim() : ""),
         meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell),
         paired: cols.paired,
+        plainMeaning: Boolean(cols.plainMeaning),
         table,
         tableKey,
         tableStart,
@@ -499,9 +575,10 @@ function hasHeadWord(raw) {
 }
 
 /** 仅扫描可用于学习范围的表格与行数, 不解析释义/构词/英意等重字段。 */
-function scanTables(markdown) {
+function scanTables(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const rows = [];
+  const allowExplain = isExplainDeck(path);
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
@@ -515,7 +592,7 @@ function scanTables(markdown) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -554,8 +631,9 @@ function scanTables(markdown) {
 }
 
 /** 找到第一张有效卡片即立刻返回, 供打开笔记时快速判定是否自动切卡片。 */
-function hasDeckCards(markdown) {
+function hasDeckCards(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
+  const allowExplain = isExplainDeck(path);
   let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
@@ -567,7 +645,7 @@ function hasDeckCards(markdown) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
@@ -610,7 +688,7 @@ const brToNewline = (s) => s.replace(/<br\s*\/?>/gi, "\n");
 const stripTags = (s) => s.replace(/<[^>]*>/g, "");
 const decodeEntities = (s) => s
   .replace(/&emsp;|&ensp;|&nbsp;/g, " ")
-  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'").replace(/&#124;/g, "|")
   .replace(/&amp;/g, "&");
 const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const isPhonetic = (s) => /^\/[^/]+\/$/.test(s.trim());
@@ -665,9 +743,10 @@ function senseLeadRanges(text, skipPos = false) {
  * 释义 → HTML: 每行一条, 行首词性 (n. / adj. ...) 放在左侧一列, 释义在右侧左对齐,
  * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
-function meaningHtml(text) {
+function meaningHtml(text, { highlightLeads = true } = {}) {
   const mark = (s) => escapeHtml(s).replace(/==([^=]+)==/g, '<mark class="mc-exam">$1</mark>');
   const formatBody = (body) => {
+    if (!highlightLeads) return mark(body);
     const ranges = senseLeadRanges(body, false);
     if (!ranges.length) return mark(body);
     let html = "", pos = 0;
@@ -1876,12 +1955,11 @@ function registerNoteTables(plugin) {
       let tablesChanged = false;
       if (!cached || (docObj ? cached.docObj !== docObj : cached.text !== (view.editor?.getValue() ?? view.data ?? ''))) {
         const text = docObj ? docObj.toString() : (view.editor?.getValue() ?? view.data ?? '');
-        if (!cached || cached.text !== text) {
-          cached = { docObj, text, path: view.file.path, tables: scanTableScopes(text) };
+        if (!cached || cached.text !== text || cached.path !== view.file.path) {
+          cached = { docObj, text, path: view.file.path, tables: scanTableScopes(text, { path: view.file.path }) };
           tablesChanged = true;
         } else {
           cached.docObj = docObj;
-          if (cached.path !== view.file.path) { cached.path = view.file.path; tablesChanged = true; }
         }
         cache.set(view, cached);
       } else if (cached.path !== view.file.path) {
@@ -1981,7 +2059,7 @@ function tableScopes(cards) {
   }
   return tables;
 }
-const scanTableScopes = (markdown) => tableScopes(scanTables(markdown));
+const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opts));
 const scopeCards = (cards, key) => key == null ? cards : cards.filter(c => c.tableKey === key);
 module.exports = { tableScopes, scanTableScopes, scopeCards };
 
@@ -2115,6 +2193,7 @@ class CardView extends ItemView {
       if (oldPath !== this.deckPath) return;
       this.deckPath = file.path;
       this.syncHeaderTitle();
+      this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
     }));
     this.registerEvent(this.app.vault.on("delete", (file) => {
       if (file.path === this.deckPath) this.loadDeck(this.deckPath);
@@ -2125,6 +2204,10 @@ class CardView extends ItemView {
   async onClose() {
     // 先停下所有会继续动的东西, 再等评分写盘, 避免关闭途中还在翻页或发声
     this.closed = true;
+    const returningToNote = this.plugin.noteByChoice && this.plugin.noteByChoice.get(this.leaf) === this.deckPath;
+    if (!returningToNote && !this.plugin._userDisabled && this.plugin.markCardLeaf) {
+      this.plugin.markCardLeaf(this.leaf);
+    }
     this.plugin.views && this.plugin.views.delete(this);
     this.loadToken++;
     if (this.contentEl.mcSheet) this.contentEl.mcSheet.close();
@@ -2208,6 +2291,7 @@ class CardView extends ItemView {
       this.deckPath = path;
       this.tableKey = tableKey;
       this.syncHeaderTitle();
+      this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
       this.ownWrite = null;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
@@ -2280,7 +2364,7 @@ class CardView extends ItemView {
   }
 
   readScope(data) {
-    this.allCards = parseDeck(data);
+    this.allCards = parseDeck(data, { path: this.deckPath });
     this.tables = tableScopes(this.allCards);
     return scopeCards(this.allCards, this.tableKey);
   }
@@ -2737,7 +2821,7 @@ class CardView extends ItemView {
       const file = this.app.vault.getAbstractFileByPath(path);
       if (!(file instanceof TFile)) return;
       const data = await this.app.vault.process(file, text => {
-        const updated = removeCardRow(text, card, expectedCards);
+        const updated = removeCardRow(text, card, expectedCards, { path });
         removed = updated !== null;
         return updated ?? text;
       });
@@ -2831,11 +2915,11 @@ module.exports = { CardView };
 const { parseDeck } = require("./parse");
 
 // 重读当前表, 按同名词的出现次序定位。行号会随外部插入漂移, 不能直接拿旧行号删除。
-function removeCardRow(markdown, target, expectedCards) {
+function removeCardRow(markdown, target, expectedCards, opts = {}) {
   if (target?.grid) return null;
   const sameWord = card => card.tableKey === target.tableKey && card.word === target.word;
   const before = expectedCards.filter(sameWord);
-  const fresh = parseDeck(markdown).filter(sameWord);
+  const fresh = parseDeck(markdown, opts).filter(sameWord);
   const occurrence = before.indexOf(target);
   const fields = ["meaning", "phonetic", "paired", "memory", "english", "phrase", "examples", "source"];
   // 同名行数量或内容变了就停止, 交给界面重读, 不猜要删哪一条。评分与高亮可由待写队列更新。
@@ -3379,7 +3463,7 @@ class CardFace {
 
     // 英英对仗卡 (题目表达 | 原文表达) 的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);
-    else this.meaningEl.innerHTML = meaningHtml(card.meaning);
+    else this.meaningEl.innerHTML = meaningHtml(card.meaning, { highlightLeads: !card.plainMeaning });
     const examples = card.paired ? [] : exampleWords(card.examples || "");
     this.exampleWordsEl.empty();
     for (const text of examples) this.exampleWordsEl.createSpan({ cls: "mc-example-word", text });

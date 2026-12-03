@@ -22,7 +22,7 @@ const brToNewline = (s) => s.replace(/<br\s*\/?>/gi, "\n");
 const stripTags = (s) => s.replace(/<[^>]*>/g, "");
 const decodeEntities = (s) => s
   .replace(/&emsp;|&ensp;|&nbsp;/g, " ")
-  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'")
+  .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'").replace(/&#124;/g, "|")
   .replace(/&amp;/g, "&");
 const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const isPhonetic = (s) => /^\/[^/]+\/$/.test(s.trim());
@@ -77,9 +77,10 @@ function senseLeadRanges(text, skipPos = false) {
  * 释义 → HTML: 每行一条, 行首词性 (n. / adj. ...) 放在左侧一列, 释义在右侧左对齐,
  * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
-function meaningHtml(text) {
+function meaningHtml(text, { highlightLeads = true } = {}) {
   const mark = (s) => escapeHtml(s).replace(/==([^=]+)==/g, '<mark class="mc-exam">$1</mark>');
   const formatBody = (body) => {
+    if (!highlightLeads) return mark(body);
     const ranges = senseLeadRanges(body, false);
     if (!ranges.length) return mark(body);
     let html = "", pos = 0;

@@ -22,6 +22,6 @@ function tableScopes(cards) {
   }
   return tables;
 }
-const scanTableScopes = (markdown) => tableScopes(scanTables(markdown));
+const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opts));
 const scopeCards = (cards, key) => key == null ? cards : cards.filter(c => c.tableKey === key);
 module.exports = { tableScopes, scanTableScopes, scopeCards };

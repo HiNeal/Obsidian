@@ -14,6 +14,7 @@ const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
 const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
+const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path);
 const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
 
 function gridLabel(lines, tableStart, fallbackIndex) {
@@ -74,9 +75,11 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header) {
+function tableColumns(header, { allowExplain = false } = {}) {
   const names = header.map(headerName);
-  const meaning = names.indexOf("释义");
+  let meaning = names.indexOf("释义");
+  const isExplain = meaning < 0 && allowExplain;
+  if (isExplain) meaning = names.indexOf("解释");
   const original = names.indexOf("原文表达");
   if (meaning < 0 && original < 0) return null;
   const word = names[0] === "意群" && names.length > 1 ? 1 : 0;
@@ -90,8 +93,8 @@ function tableColumns(header) {
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   return meaning >= 0
-    ? { word, meaning, score, paired: false, english, phrase, memory, examples, synonyms, phonetic }
-    : { word, meaning: original, score, paired: true };
+    ? { word, meaning, score, paired: false, plainMeaning: isExplain, english, phrase, memory, examples, synonyms, phonetic }
+    : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
 function parseHeadCell(raw) {
@@ -122,9 +125,10 @@ function parseMeaning(raw) {
  *   score: 0–5; focus: score ≥ 1 (进阶); h1: 最近的一级标题 (集中听力表定位来源文章);
  *   line: 源码行号; wordCol / scoreCol: 写回评分时定位单元格 (scoreCol = -1 表示该表没有评分列)
  */
-function parseDeck(markdown, { rootIndex = null } = {}) {
+function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const cards = [];
+  const allowExplain = isExplainDeck(path);
   let h1 = "";
   let heading = "";
   const occurrences = new Map();
@@ -147,7 +151,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -175,6 +179,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
             meaning: phonemeDetails.get(sym) || tableHeader,
             paired: false,
             grid: true,
+            plainMeaning: true,
             table,
             tableKey,
             tableStart,
@@ -212,6 +217,7 @@ function parseDeck(markdown, { rootIndex = null } = {}) {
         phonetic: head.phonetic || (cols.phonetic >= 0 ? plain(row[cols.phonetic] || "").trim() : ""),
         meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell),
         paired: cols.paired,
+        plainMeaning: Boolean(cols.plainMeaning),
         table,
         tableKey,
         tableStart,
@@ -242,9 +248,10 @@ function hasHeadWord(raw) {
 }
 
 /** 仅扫描可用于学习范围的表格与行数, 不解析释义/构词/英意等重字段。 */
-function scanTables(markdown) {
+function scanTables(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const rows = [];
+  const allowExplain = isExplainDeck(path);
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
@@ -258,7 +265,7 @@ function scanTables(markdown) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -297,8 +304,9 @@ function scanTables(markdown) {
 }
 
 /** 找到第一张有效卡片即立刻返回, 供打开笔记时快速判定是否自动切卡片。 */
-function hasDeckCards(markdown) {
+function hasDeckCards(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
+  const allowExplain = isExplainDeck(path);
   let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
@@ -310,7 +318,7 @@ function hasDeckCards(markdown) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header);
+    const cols = grid ? null : tableColumns(header, { allowExplain });
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;

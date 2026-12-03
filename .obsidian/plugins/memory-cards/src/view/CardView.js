@@ -126,6 +126,7 @@ class CardView extends ItemView {
       if (oldPath !== this.deckPath) return;
       this.deckPath = file.path;
       this.syncHeaderTitle();
+      this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
     }));
     this.registerEvent(this.app.vault.on("delete", (file) => {
       if (file.path === this.deckPath) this.loadDeck(this.deckPath);
@@ -136,6 +137,10 @@ class CardView extends ItemView {
   async onClose() {
     // 先停下所有会继续动的东西, 再等评分写盘, 避免关闭途中还在翻页或发声
     this.closed = true;
+    const returningToNote = this.plugin.noteByChoice && this.plugin.noteByChoice.get(this.leaf) === this.deckPath;
+    if (!returningToNote && !this.plugin._userDisabled && this.plugin.markCardLeaf) {
+      this.plugin.markCardLeaf(this.leaf);
+    }
     this.plugin.views && this.plugin.views.delete(this);
     this.loadToken++;
     if (this.contentEl.mcSheet) this.contentEl.mcSheet.close();
@@ -219,6 +224,7 @@ class CardView extends ItemView {
       this.deckPath = path;
       this.tableKey = tableKey;
       this.syncHeaderTitle();
+      this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
       this.ownWrite = null;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
@@ -291,7 +297,7 @@ class CardView extends ItemView {
   }
 
   readScope(data) {
-    this.allCards = parseDeck(data);
+    this.allCards = parseDeck(data, { path: this.deckPath });
     this.tables = tableScopes(this.allCards);
     return scopeCards(this.allCards, this.tableKey);
   }
@@ -748,7 +754,7 @@ class CardView extends ItemView {
       const file = this.app.vault.getAbstractFileByPath(path);
       if (!(file instanceof TFile)) return;
       const data = await this.app.vault.process(file, text => {
-        const updated = removeCardRow(text, card, expectedCards);
+        const updated = removeCardRow(text, card, expectedCards, { path });
         removed = updated !== null;
         return updated ?? text;
       });

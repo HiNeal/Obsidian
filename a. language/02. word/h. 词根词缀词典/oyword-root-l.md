@@ -364,7 +364,7 @@
 | cryolite | /ˈkraɪəʊlaɪt/ | n. 冰晶石 | **cry(o)(冷, 冻)**, -lite(石)<br>外观似“冷”冰的“石”, 即冰晶石 | n. a white or colourless mineral used in the production of aluminium, glass, and other substances |  the use of molten **cryolite**  |  | 0 |
 | lithograph | /ˈlɪθəɡrɑːf/ | n. 平版印刷画 | **lith(o)(石)**, **graph(写, 画)**<br>记录或描绘“石”的方法, 即“平版 (指石版或金属版) 画” | n. a picture printed by lithography |  an original signed **lithograph**  |  | 0 |
 | lithology | /lɪˈθɒlədʒi/ | n. 岩性学, 岩石学; 岩性 | **lith(o)(石)**, -logy(…学, …研究)<br>以“石”为研究对象的学科, 即“岩性学” | n. the study of the general physical characteristics of rocks<br>the general physical characteristics of a rock or the rocks in a particular area |  the **lithology** of sedimentary rocks  |  | 0 |
-| lithosphere | /ˈlɪθəsfɪə(r)/ | n. 岩石圈, 岩石层 | **lith(o)(石)**, **sphere(球)**<br>由“石”与“球”共同限定词义, 表示“岩石圈” | n. the layer of rock that forms the outer part of the earth |  the oceanic **lithosphere**  |  | 0 |
+| lithosphere | /ˈlɪθəsfɪə(r)/ | n. 岩石圈, 岩石层 | **lith(o)(石)**, **spher(o)(球)**, e(连接字母)<br>由“石”与“球”共同限定词义, 表示“岩石圈” | n. the layer of rock that forms the outer part of the earth |  the oceanic **lithosphere**  |  | 0 |
 | microlite | /ˈmaɪkrəʊlaɪt/ | n. 微型飞机 | micro-(小), **lit(石)**, e(连接字母)<br>极小晶体或微小矿物 | n. an extremely light and small aircraft with a very small engine, designed to carry only one or two people | a **microlite** in volcanic glass |  | 0 |
 | megalithic | /ˌmeɡəˈlɪθɪk/ | adj. 史前巨石的 | **meg(a)(大, 百万)**, **lith(o)(石)**, -ic(…的)<br>由“大”与“石”共同限定词义, 表示“巨石 (制) 的” | adj. connected with megaliths (= very large stones that were put in a place that was used for ceremonies in ancient times) |  massive **megalithic** monuments  |  | 0 |
 

@@ -66,12 +66,11 @@ function registerNoteTables(plugin) {
       let tablesChanged = false;
       if (!cached || (docObj ? cached.docObj !== docObj : cached.text !== (view.editor?.getValue() ?? view.data ?? ''))) {
         const text = docObj ? docObj.toString() : (view.editor?.getValue() ?? view.data ?? '');
-        if (!cached || cached.text !== text) {
-          cached = { docObj, text, path: view.file.path, tables: scanTableScopes(text) };
+        if (!cached || cached.text !== text || cached.path !== view.file.path) {
+          cached = { docObj, text, path: view.file.path, tables: scanTableScopes(text, { path: view.file.path }) };
           tablesChanged = true;
         } else {
           cached.docObj = docObj;
-          if (cached.path !== view.file.path) { cached.path = view.file.path; tablesChanged = true; }
         }
         cache.set(view, cached);
       } else if (cached.path !== view.file.path) {

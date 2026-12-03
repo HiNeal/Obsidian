@@ -545,4 +545,39 @@ test("音标总表的元音区与辅音区生成 44 张卡片并匹配发音技�
   ]);
 });
 
+test("b.connected.md 的全部解释表生成卡片且不影响 a.phonemes.md", () => {
+  const { hasDeckCards } = require("./src/parse");
+  const { tableScopes, scanTableScopes } = require("./src/tableScopes");
+  const connectedPath = path.join(vault, "01. base/b.connected.md");
+  if (!fs.existsSync(connectedPath)) return;
+  const content = fs.readFileSync(connectedPath, "utf8");
+  const opts = { path: "a. language/01. base/b.connected.md" };
+  assert.strictEqual(hasDeckCards(content, opts), true);
+  const cards = parseDeck(content, opts);
+  const scopes = tableScopes(cards);
+  assert.strictEqual(scopes.length, 51);
+  assert.strictEqual(cards.length, 484);
+  assert.deepStrictEqual(scanTableScopes(content, opts), scopes);
+  assert.strictEqual(cards[0].word, "I have a question");
+  assert.ok(cards[0].meaning.includes("辅元相拼"));
+  const phonemesPath = path.join(vault, "01. base/a.phonemes.md");
+  if (fs.existsSync(phonemesPath)) {
+    const pCards = parseDeck(fs.readFileSync(phonemesPath, "utf8"), { path: "a. language/01. base/a.phonemes.md" });
+    assert.strictEqual(pCards.length, 44);
+  }
+  const prosodyPath = path.join(vault, "01. base/c.prosody.md");
+  if (fs.existsSync(prosodyPath)) {
+    const prContent = fs.readFileSync(prosodyPath, "utf8");
+    const prOpts = { path: "a. language/01. base/c.prosody.md" };
+    assert.strictEqual(hasDeckCards(prContent, prOpts), true);
+    const prCards = parseDeck(prContent, prOpts);
+    const prScopes = tableScopes(prCards);
+    assert.strictEqual(prScopes.length, 10);
+    assert.strictEqual(prCards.length, 64);
+    assert.deepStrictEqual(scanTableScopes(prContent, prOpts), prScopes);
+    assert.ok(prCards.every(c => !c.word.includes("&#124;") && c.plainMeaning));
+    assert.ok(!meaningHtml(prCards[0].meaning, { highlightLeads: !prCards[0].plainMeaning }).includes("mc-sense-lead"));
+  }
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

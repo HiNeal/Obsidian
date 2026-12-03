@@ -211,7 +211,7 @@
 | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | corroborative | /kəˈrɒbərətɪv/ | adj. (对陈述或理论)提供支持的, 使确凿的 | cor-(加强意义), **robor(力量; 橡木)**, -ative(…的)<br>由“巩固”派生为当前词义 | adj. giving support to a statement or theory | independent **corroborative** evidence of guilt |  | 0 |
-| robust | /rəʊˈbʌst/ | adj. 强壮的, 强健的; 结实的, 耐用的, 坚固的; 强劲的, 富有活力的; 坚定的, 信心十足的 | **robust(力量; 橡木)**<br>像“橡木”般强硬, 即强健的 | adj. strong and healthy<br>strong; able to survive being used a lot and not likely to break<br>strong and not likely to fail or become weak<br>strong and determined; showing that you are sure about what you are doing or saying |  a **robust** public health system  | adj. strong, healthy, durable, down-to-earth, vigorous, sturdy, tough, powerful | 0 |
+| robust | /rəʊˈbʌst/ | adj. 强壮的, 强健的; 结实的, 耐用的, 坚固的; 强劲的, 富有活力的; 坚定的, 信心十足的 | 像“橡木”般强硬, 即强健的 | adj. strong and healthy<br>strong; able to survive being used a lot and not likely to break<br>strong and not likely to fail or become weak<br>strong and determined; showing that you are sure about what you are doing or saying |  a **robust** public health system  | adj. strong, healthy, durable, down-to-earth, vigorous, sturdy, tough, powerful | 0 |
 
 # rod, ros
 

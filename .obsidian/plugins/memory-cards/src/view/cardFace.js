@@ -291,7 +291,7 @@ class CardFace {
 
     // 英英对仗卡 (题目表达 | 原文表达) 的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);
-    else this.meaningEl.innerHTML = meaningHtml(card.meaning);
+    else this.meaningEl.innerHTML = meaningHtml(card.meaning, { highlightLeads: !card.plainMeaning });
     const examples = card.paired ? [] : exampleWords(card.examples || "");
     this.exampleWordsEl.empty();
     for (const text of examples) this.exampleWordsEl.createSpan({ cls: "mc-example-word", text });

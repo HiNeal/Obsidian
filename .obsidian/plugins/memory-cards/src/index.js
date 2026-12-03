@@ -23,6 +23,7 @@ class MemoryCardsPlugin extends Plugin {
     this.addSettingTab(new MemoryCardsSettingTab(this.app, this));
     this.audio = new AudioLibrary(this.app);
     this.views = new Set();
+    this._activeExplorerEls = new Set();
     this.registerView(VIEW_TYPE, (leaf) => new CardView(leaf, this));
     // 必须紧跟 registerView 注册: 卸载时 register 回调倒序执行, 这一条会先于「注销视图 + 关闭卡片页」运行
     this.register(() => this.restoreNotesOnDisable());
@@ -30,8 +31,13 @@ class MemoryCardsPlugin extends Plugin {
 
     // 按模块设置自动展示卡片。点「返回笔记」后这个标签页记住「这篇要看笔记」,
     // 直到它换成别的文件, 免得刚回到笔记又被切回卡片。
+    // 若标签页刚从卡片页切去另一篇可上卡的笔记 (而非点「返回笔记」), 保持卡片模式。
     this.noteByChoice = new WeakMap();
-    this.registerEvent(this.app.workspace.on("file-open", (file) => this.autoOpenCards(file)));
+    this.wasCardLeaf = new WeakMap();
+    this.registerEvent(this.app.workspace.on("file-open", (file) => {
+      this.syncFileExplorer();
+      this.autoOpenCards(file);
+    }));
 
     const ribbon = this.addRibbonIcon("mc-cards", "单词卡", () => {
       const file = this.app.workspace.getActiveFile();
@@ -78,8 +84,55 @@ class MemoryCardsPlugin extends Plugin {
     this.registerEvent(this.app.workspace.on("active-leaf-change", onWorkspaceChange));
   }
 
+  activeCardView() {
+    const active = this.app.workspace.getActiveViewOfType(CardView);
+    if (active) return active;
+    const recent = this.app.workspace.getMostRecentLeaf?.()?.view;
+    return recent instanceof CardView ? recent : null;
+  }
+
+  /** 卡片页继承 ItemView 而非 FileView, Obsidian 不会自动高亮左侧文件目录; 同步给 file-explorer 保持当前文章唯一标记。 */
+  syncFileExplorer() {
+    const apply = () => {
+      const view = this.activeCardView();
+      const targetPath = view?.deckPath || "";
+      if (!targetPath) {
+        const activePath = this.app.workspace.getActiveFile()?.path || "";
+        for (const el of this._activeExplorerEls) {
+          if (el.dataset?.path !== activePath) el.classList.remove("is-active");
+        }
+        this._activeExplorerEls.clear();
+        return;
+      }
+      const nextEls = new Set();
+      for (const leaf of this.app.workspace.getLeavesOfType("file-explorer")) {
+        const explorer = leaf.view;
+        const item = explorer?.fileItems?.[targetPath];
+        const selfEl = item?.selfEl || null;
+        explorer?.containerEl?.querySelectorAll(".tree-item-self.is-active, .nav-file-title.is-active").forEach((el) => {
+          if (el !== selfEl) el.classList.remove("is-active");
+        });
+        if (selfEl) {
+          selfEl.classList.add("is-active");
+          nextEls.add(selfEl);
+        }
+      }
+      for (const el of this._activeExplorerEls) {
+        if (!nextEls.has(el)) el.classList.remove("is-active");
+      }
+      this._activeExplorerEls = nextEls;
+    };
+    apply();
+    if (this._explorerFrame) cancelAnimationFrame(this._explorerFrame);
+    this._explorerFrame = requestAnimationFrame(() => {
+      this._explorerFrame = null;
+      apply();
+    });
+  }
+
   syncActiveClass() {
     document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
+    this.syncFileExplorer();
   }
 
   /** 同一时刻只允许一张卡片页播音或自动播放: 当前卡片页开始播放时, 其余卡片页全部暂停。 */
@@ -91,6 +144,9 @@ class MemoryCardsPlugin extends Plugin {
   }
 
   onunload() {
+    if (this._explorerFrame) { cancelAnimationFrame(this._explorerFrame); this._explorerFrame = null; }
+    for (const el of this._activeExplorerEls || []) el.classList.remove("is-active");
+    this._activeExplorerEls && this._activeExplorerEls.clear();
     for (const view of this.views || []) view.pausePlayback();
     this.views && this.views.clear();
     document.body.classList.remove("mc-card-active");
@@ -143,20 +199,34 @@ class MemoryCardsPlugin extends Plugin {
     }
   }
 
+  markCardLeaf(leaf) {
+    if (leaf) this.wasCardLeaf.set(leaf, Date.now());
+  }
+
+  consumeCardLeaf(leaf) {
+    if (!leaf || !this.wasCardLeaf.has(leaf)) return false;
+    const at = this.wasCardLeaf.get(leaf);
+    this.wasCardLeaf.delete(leaf);
+    return Date.now() - at < 2000;
+  }
+
   async autoOpenCards(file) {
     if (!isDeckCandidate(file)) return;
     const view = this.app.workspace.getActiveViewOfType(MarkdownView);
     if (!view || view.file !== file) return;
     const leaf = view.leaf;
+    const keepCardMode = this.consumeCardLeaf(leaf);
     if (this.noteByChoice.has(leaf)) {
       if (this.noteByChoice.get(leaf) === file.path) return;
       this.noteByChoice.delete(leaf);
     }
-    if (!this.store.shouldAutoOpen(file.path)) return;
+    if (!keepCardMode && !this.store.shouldAutoOpen(file.path)) return;
+    if (keepCardMode && !inDeckRoots(file.path)) return;
     const text = await this.app.vault.cachedRead(file);
-    if (!hasDeckCards(text)) return;
+    if (!hasDeckCards(text, { path: file.path })) return;
     if (leaf.view !== view || view.file !== file) return; // 读文件期间已切走
-    if (this.noteByChoice.get(leaf) === file.path || !this.store.shouldAutoOpen(file.path)) return;
+    if (this.noteByChoice.get(leaf) === file.path) return;
+    if (!keepCardMode && !this.store.shouldAutoOpen(file.path)) return;
     await this.openDeck(file.path, leaf);
   }
 

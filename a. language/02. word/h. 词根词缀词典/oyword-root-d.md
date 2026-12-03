@@ -90,7 +90,7 @@
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | dexterity | /dekˈsterəti/ | n. (手)灵巧, 熟练, (思维)敏捷, 灵活 | **dexter(右)**, -ity(性质, 状态)<br>表示与“右”有关的性质或状态, 即“灵巧, 敏捷” | n. skill in using your hands or your mind |  manual **dexterity** and skill  | n. deftness, shrewdness, adeptness, adroitness, agility, nimbleness, handiness, ability | 0 |
 | dextrose | /ˈdekstrəʊz/ /ˈdekstrəʊs/ | n. 右旋糖(一种天然糖) | **dextr(o)(右)**, -ose(糖)<br>围绕“右”这一核心含义构成, 表示“右旋糖, 葡萄糖” | n. a form of glucose (= a type of natural sugar) |  an intravenous **dextrose** solution  |  | 0 |
-| dexter | /ˈdekstə(r)/ | adj. 右边的; 预兆吉利的 | **dexter(右)**<br>表示右侧的; 古代观念中右侧也与吉兆相关 | n. a type of small cow, originally from Ireland, kept for its milk and meat |  on the **dexter** side  |  | 0 |
+| dexter | /ˈdekstə(r)/ | adj. 右边的; 预兆吉利的 | 表示右侧的; 古代观念中右侧也与吉兆相关 | n. a type of small cow, originally from Ireland, kept for its milk and meat |  on the **dexter** side  |  | 0 |
 | dexterous | /ˈdekstrəs/ | adj. 灵巧的, 熟练的, 敏捷的 | **dexter(右)**, -ous(…的)<br>在前词基础上加“-ous”构成形容词, 表示“灵巧的, 敏捷的” | adj. showing or having skill, especially with your hands |  a **dexterous** keyboard player  | adj. deft, shrewd, adept, adroit, agile, nimble, neat, nimble-fingered | 0 |
 
 # di

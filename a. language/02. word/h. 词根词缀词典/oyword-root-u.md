@@ -74,7 +74,7 @@
 | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | urinate | /ˈjʊərɪneɪt/ | v. 排尿, 小便 | **ur(o)(尿)**, -in(名词后缀), -ate(做, 使)<br>排出尿液, 即排尿 | v. to get rid of urine from the body | **urinate** more frequently than usual | v. pass water, go to the toilet, go to the lavatory, relieve oneself, wet one's bed/pants, wet oneself, cock/lift its leg | 0 |
-| albuminuria | /ˌælbjuːmɪˈnjʊəriə/ | n. 蛋白尿 | **albumin(白蛋白)**, **ur(o)(尿)**, -ia(性质, 状态)<br>由“白蛋白”与“尿”共同限定词义, 表示“蛋白尿” | n. the condition of having more than normal amounts of the protein albumin in the urine |  the presence of **albuminuria**  |  | 0 |
+| albuminuria | /ˌælbjuːmɪˈnjʊəriə/ | n. 蛋白尿 | **alb(白)**, -umin(蛋白), **ur(o)(尿)**, -ia(病症)<br>由“白蛋白”与“尿”共同限定词义, 表示“蛋白尿” | n. the condition of having more than normal amounts of the protein albumin in the urine |  the presence of **albuminuria**  |  | 0 |
 | diuresis | /daɪjʊˈriːsɪs/ | n. 利尿; 多尿 | di-(穿过), **ur(o)(尿)**, -esis(生物学或医学名词)<br>尿液排出增多的生理过程, 即利尿、多尿 |  n. increased or excessive production of urine  |  the onset of osmotic **diuresis**  |  | 0 |
 | diuretic | /ˌdaɪjuˈretɪk/ | n. 利尿药<br><br>adj. 利尿的 | di-(穿过), **ur(o)(尿)**, -etic(…的)<br>与“排尿”有关的, 即利尿的 | n. a substance that causes an increase in the flow of urine<br>adj. causing an increase in the flow of urine |  a commonly prescribed **diuretic** drug  |  | 0 |
 | polyuria | /ˌpɒlɪˈjʊərɪə/ | n. 多尿 (症) | poly-(多, 复), **ur(o)(尿)**, -ia(性质, 状态)<br>由“多”与“尿”共同限定词义, 表示“多尿 (症)” |  n. production of abnormally large volumes of dilute urine  |  a patient with persistent **polyuria**  |  | 0 |

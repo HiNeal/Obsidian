@@ -301,7 +301,7 @@
 | --- | :--- | --- | --- | --- | --- | --- | --- |
 | phototherapy | /ˌfəʊtəʊˈθerəpi/ | n. 光照疗法 | **phot(o)(光)**, **therap(y)(治疗, 疗法)**<br>由“光”与“疗法”共同限定词义, 表示“光线疗法” | n. the use of light to treat medical conditions, especially skin problems or mental health problems |  the use of neonatal **phototherapy**  |  | 0 |
 | therapeutics | /ˌθerəˈpjuːtɪks/ | n. 治疗学 | **therapeut(治疗)**, -ics(…学)<br>研究治疗方法的学科, 即治疗学 | n. the branch of medicine that deals with the treatment of diseases |  advances in cancer **therapeutics**  |  | 0 |
-| therapy | /ˈθerəpi/ | n. 治疗, 疗法; 心理治疗 | **therap(y)(治疗, 疗法)**<br>核心义即治疗或疗法 | n. the treatment of a physical problem or an illness<br>the treatment of problems with somebody's mental health by talking with them |  undergo cognitive behavioral **therapy**  | n. treatment, psychotherapy, remedy, cure, remedial treatment, method of healing, psychoanalysis, analysis | 0 |
+| therapy | /ˈθerəpi/ | n. 治疗, 疗法; 心理治疗 | **therap(治疗, 疗法)**, -y(情况, 性质)<br>核心义即治疗或疗法 | n. the treatment of a physical problem or an illness<br>the treatment of problems with somebody's mental health by talking with them |  undergo cognitive behavioral **therapy**  | n. treatment, psychotherapy, remedy, cure, remedial treatment, method of healing, psychoanalysis, analysis | 0 |
 | therapeutic | /ˌθerəˈpjuːtɪk/ | adj. 治疗的, 医疗的, 治病的; 有助于放松精神的 | **therapeut(治疗)**, -ic(…的)<br>与治疗或疗法有关的 | adj. helping to treat an illness<br>helping you to relax |  the **therapeutic** effects of exercise  | adj. healing, curative, curing, remedial, medicinal, restorative, health-giving, tonic | 0 |
 
 # therm(o)
