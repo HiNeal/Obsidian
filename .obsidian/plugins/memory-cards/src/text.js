@@ -38,7 +38,7 @@ const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|ar
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
- * 单义项行同样高亮其第一个释义; 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
+ * 单义项行同样高亮其第一个释义。
  */
 function senseLeadRanges(text, skipPos = false) {
   let start = 0;
@@ -47,7 +47,7 @@ function senseLeadRanges(text, skipPos = false) {
     if (m) start = m[0].length;
   }
   const ranges = [];
-  let depth = 0, inMark = false;
+  let depth = 0;
   let segStart = start, firstComma = -1;
   const flush = (end) => {
     const cut = firstComma >= 0 ? firstComma : end;
@@ -57,11 +57,10 @@ function senseLeadRanges(text, skipPos = false) {
     if (b > a) ranges.push([a, b]);
   };
   for (let i = start; i < text.length; i++) {
-    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
     const ch = text[i];
     if (ch === "(" || ch === "（") { depth++; continue; }
     if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
-    if (depth > 0 || inMark) continue;
+    if (depth > 0) continue;
     if (ch === "," && firstComma < 0) firstComma = i;
     else if (ch === ";") {
       flush(i);
@@ -78,19 +77,44 @@ function senseLeadRanges(text, skipPos = false) {
  * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
 function meaningHtml(text, { highlightLeads = true } = {}) {
-  const mark = (s) => escapeHtml(s).replace(/==([^=]+)==/g, '<mark class="mc-exam">$1</mark>');
   const formatBody = (body) => {
-    if (!highlightLeads) return mark(body);
-    const ranges = senseLeadRanges(body, false);
-    if (!ranges.length) return mark(body);
-    let html = "", pos = 0;
-    for (const [a, b] of ranges) {
-      if (a > pos) html += mark(body.slice(pos, a));
-      html += `<span class="mc-sense-lead">${mark(body.slice(a, b))}</span>`;
-      pos = b;
+    const tokens = [];
+    let plain = "", offset = 0;
+    for (const match of body.matchAll(/==([^=]+)==/g)) {
+      if (match.index > offset) {
+        const part = body.slice(offset, match.index);
+        tokens.push({ mark: false, text: part, start: plain.length, end: plain.length + part.length });
+        plain += part;
+      }
+      const inner = match[1];
+      tokens.push({ mark: true, text: inner, start: plain.length, end: plain.length + inner.length });
+      plain += inner;
+      offset = match.index + match[0].length;
     }
-    if (pos < body.length) html += mark(body.slice(pos));
-    return html;
+    if (offset < body.length) {
+      const part = body.slice(offset);
+      tokens.push({ mark: false, text: part, start: plain.length, end: plain.length + part.length });
+      plain += part;
+    }
+    const ranges = highlightLeads ? senseLeadRanges(plain, false) : [];
+    const renderText = (part, start, end) => {
+      if (!ranges.length) return escapeHtml(part);
+      let out = "", pos = 0;
+      for (const [a, b] of ranges) {
+        const s = Math.max(a, start), e = Math.min(b, end);
+        if (e <= s) continue;
+        const ls = s - start, le = e - start;
+        if (ls > pos) out += escapeHtml(part.slice(pos, ls));
+        out += `<span class="mc-sense-lead">${escapeHtml(part.slice(ls, le))}</span>`;
+        pos = le;
+      }
+      if (pos < part.length) out += escapeHtml(part.slice(pos));
+      return out;
+    };
+    return tokens.map((t) => {
+      const inner = renderText(t.text, t.start, t.end);
+      return t.mark ? `<mark class="mc-exam">${inner}</mark>` : inner;
+    }).join("");
   };
   const out = [];
   let gap = false;

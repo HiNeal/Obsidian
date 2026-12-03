@@ -311,6 +311,12 @@ for (const key of ["maskColumns", "maskGap", "maskModes", "maskAllVisibleLeaves"
     check("单义项单译法高亮唯一中文语义", leads("n. 氧化物"), ["氧化物"]);
     check("多义项分别高亮各方向第一个中文语义", leads("v. 掩埋; (秘密等)隐藏, 埋藏"), ["掩埋", "(秘密等)隐藏"]);
     check("comb. 词性前缀不计入首义项高亮", leads("comb. 表示“水”, 液态"), ["表示“水”"]);
+    const spansByCls = (root, cls) => root.children.flatMap(child => typeof child === "string" ? []
+      : [...(child.cls === cls ? [child.textContent] : []), ...spansByCls(child, cls)]);
+    plugin.tip = new Element();
+    plugin.renderMeaning("n. ==理解, 解释, 说明==; 演绎, 演奏方式, 表演方式", null, "context");
+    check("绿底语境义包含完整义项", marked(plugin.tip, "mark"), ["理解, 解释, 说明"]);
+    check("绿底语境义内仍只把第一个中文释义标紫", spansByCls(plugin.tip, "hd-sense-lead"), ["理解", "演绎"]);
   }
   {
     const g = [{ pos: "n.", rows: ["main", "sub", "main"] }, { pos: "v.", rows: ["main", "sub", "sub", "main"] }];

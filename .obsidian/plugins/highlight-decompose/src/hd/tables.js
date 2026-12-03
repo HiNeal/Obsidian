@@ -53,7 +53,7 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
 }
 
 function markTable(table, path, showMemoryColumn = false) {
-  markMeaningLeads(table);
+  if (!["phrase", "context"].includes(libraryKind(path))) markMeaningLeads(table);
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -209,6 +209,7 @@ function markMeaningLeads(table) {
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
+  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) return;
   const meaningCol = headers.indexOf("释义");
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {

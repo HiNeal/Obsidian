@@ -132,13 +132,13 @@ class TooltipMethods {
   }
 
   // 中文释义：每个词性一行，直接取自笔记。
-  renderMeaning(meaning, annotation = null, preserveHighlights = !annotation) {
+  renderMeaning(meaning, annotation = null, preserveHighlights = !annotation, highlightLeads = true) {
     const box = this.tip.createDiv({ cls: "hd-meaning hd-zh-block" });
     const lines = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean);
     lines.forEach((line, i) => {
       // 不同词性之间空一行
       const gap = i > 0 && /^[a-z]+\.\s/.test(line.replace(/<[^>]*>|\*\*|==/g, ""));
-      appendMeaningInline(box.createDiv({ cls: gap ? "hd-zh-line hd-pos-gap" : "hd-zh-line" }), line, preserveHighlights);
+      appendMeaningInline(box.createDiv({ cls: gap ? "hd-zh-line hd-pos-gap" : "hd-zh-line" }), line, preserveHighlights, highlightLeads);
     });
     if (annotation && !parseEnglishSenseId(annotation.gloss)) highlightReadingSense(box, annotation.gloss);
   }
@@ -182,7 +182,7 @@ class TooltipMethods {
       return false;
     }
     const meaning = entry.decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(s => s.trim()).find(s => s && !/^\/[^/]+\/$/.test(s)) || "";
-    this.renderMeaning(meaning, annotation);
+    this.renderMeaning(meaning, annotation, !annotation, !entry.isPhrase);
     return true;
   }
 
@@ -318,7 +318,9 @@ class TooltipMethods {
     const wordLines = cellMarkdown(wordCellOf(row)).replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i).map((s) => s.trim());
     const wordPh = wordLines.slice(1).find((s) => /^\/[^/]+\/$/.test(s)) || "";
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
-    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", ...(syn ? { syn } : {}) };
+    const wordIdx = headers[0] === "意群" ? 1 : 0;
+    const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
+    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
   }
 
   appendEntrySources(entry, path) {
@@ -503,7 +505,7 @@ class TooltipMethods {
     if (!isRow && listeningNotePath(path)) {
       this.tip.empty();
       // 听力原文卡片: 词条来自本篇词表, 释义里的 ==...== 就是本篇语境义项, 照样高亮。
-      this.renderMeaning(definitionOnly(entry.decomp), null, "context");
+      this.renderMeaning(definitionOnly(entry.decomp), null, "context", !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
       this.tip.show();
       this.position(el, anchor);
@@ -560,8 +562,9 @@ class TooltipMethods {
     // Library tables already show the definition beside the headword.
     if (meaning && meaning.trim() && !(isRow && el.closest(".hd-context-card"))) {
       // 文章原文卡片 (无旧式 search 注释): 词条来自本篇词表, 释义里的 ==...== 是本篇语境义项, 高亮出来。
+      // 短语不标紫色首词(.hd-sense-lead), 保持正常文字显示。
       const articleContext = !isRow && !annotation && articleNotePath(path) && !entry.fromLibrary ? "context" : false;
-      this.renderMeaning(meaning, annotation?.reference ? null : annotation, isRow || articleContext);
+      this.renderMeaning(meaning, annotation?.reference ? null : annotation, isRow || articleContext, !entry.isPhrase);
     }
     if (annotation?.reference) this.renderSenseReference(annotation, path);
     if (decompParts.length) {

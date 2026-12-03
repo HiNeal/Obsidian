@@ -336,7 +336,7 @@ module.exports = {
 // 评分: 表末「评分」列 (0–5) 是唯一来源; 没有评分列的表按词头整格高亮推导 (==word== = 1, 否则 0)。
 
 const { splitRow, isSeparator, isTableLine, stripComments, stripTags, brToNewline, plain, multiline, isPhonetic } = require("./text");
-const { SCORE_HEADER, clampScore } = require("./score");
+const { SCORE_HEADER, clampScore, isPhraseLibrary } = require("./score");
 const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
@@ -402,7 +402,7 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header, { allowExplain = false } = {}) {
+function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const names = header.map(headerName);
   let meaning = names.indexOf("释义");
   const isExplain = meaning < 0 && allowExplain;
@@ -419,8 +419,10 @@ function tableColumns(header, { allowExplain = false } = {}) {
   const examples = names.indexOf("例子");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
+  // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
+  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning: isExplain, english, phrase, memory, examples, synonyms, phonetic }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -456,6 +458,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const cards = [];
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let h1 = "";
   let heading = "";
   const occurrences = new Map();
@@ -478,7 +481,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -596,6 +599,7 @@ function scanTables(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const rows = [];
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
@@ -609,7 +613,7 @@ function scanTables(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -651,6 +655,7 @@ function scanTables(markdown, { path = "" } = {}) {
 function hasDeckCards(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
@@ -662,7 +667,7 @@ function hasDeckCards(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
@@ -721,7 +726,7 @@ const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|ar
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
- * 单义项行同样高亮其第一个释义; 忽略 `==...==` 标记内部的分号/逗号, 避免截断高亮块。
+ * 单义项行同样高亮其第一个释义。
  */
 function senseLeadRanges(text, skipPos = false) {
   let start = 0;
@@ -730,7 +735,7 @@ function senseLeadRanges(text, skipPos = false) {
     if (m) start = m[0].length;
   }
   const ranges = [];
-  let depth = 0, inMark = false;
+  let depth = 0;
   let segStart = start, firstComma = -1;
   const flush = (end) => {
     const cut = firstComma >= 0 ? firstComma : end;
@@ -740,11 +745,10 @@ function senseLeadRanges(text, skipPos = false) {
     if (b > a) ranges.push([a, b]);
   };
   for (let i = start; i < text.length; i++) {
-    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
     const ch = text[i];
     if (ch === "(" || ch === "（") { depth++; continue; }
     if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
-    if (depth > 0 || inMark) continue;
+    if (depth > 0) continue;
     if (ch === "," && firstComma < 0) firstComma = i;
     else if (ch === ";") {
       flush(i);
@@ -761,19 +765,44 @@ function senseLeadRanges(text, skipPos = false) {
  * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
 function meaningHtml(text, { highlightLeads = true } = {}) {
-  const mark = (s) => escapeHtml(s).replace(/==([^=]+)==/g, '<mark class="mc-exam">$1</mark>');
   const formatBody = (body) => {
-    if (!highlightLeads) return mark(body);
-    const ranges = senseLeadRanges(body, false);
-    if (!ranges.length) return mark(body);
-    let html = "", pos = 0;
-    for (const [a, b] of ranges) {
-      if (a > pos) html += mark(body.slice(pos, a));
-      html += `<span class="mc-sense-lead">${mark(body.slice(a, b))}</span>`;
-      pos = b;
+    const tokens = [];
+    let plain = "", offset = 0;
+    for (const match of body.matchAll(/==([^=]+)==/g)) {
+      if (match.index > offset) {
+        const part = body.slice(offset, match.index);
+        tokens.push({ mark: false, text: part, start: plain.length, end: plain.length + part.length });
+        plain += part;
+      }
+      const inner = match[1];
+      tokens.push({ mark: true, text: inner, start: plain.length, end: plain.length + inner.length });
+      plain += inner;
+      offset = match.index + match[0].length;
     }
-    if (pos < body.length) html += mark(body.slice(pos));
-    return html;
+    if (offset < body.length) {
+      const part = body.slice(offset);
+      tokens.push({ mark: false, text: part, start: plain.length, end: plain.length + part.length });
+      plain += part;
+    }
+    const ranges = highlightLeads ? senseLeadRanges(plain, false) : [];
+    const renderText = (part, start, end) => {
+      if (!ranges.length) return escapeHtml(part);
+      let out = "", pos = 0;
+      for (const [a, b] of ranges) {
+        const s = Math.max(a, start), e = Math.min(b, end);
+        if (e <= s) continue;
+        const ls = s - start, le = e - start;
+        if (ls > pos) out += escapeHtml(part.slice(pos, ls));
+        out += `<span class="mc-sense-lead">${escapeHtml(part.slice(ls, le))}</span>`;
+        pos = le;
+      }
+      if (pos < part.length) out += escapeHtml(part.slice(pos));
+      return out;
+    };
+    return tokens.map((t) => {
+      const inner = renderText(t.text, t.start, t.end);
+      return t.mark ? `<mark class="mc-exam">${inner}</mark>` : inner;
+    }).join("");
   };
   const out = [];
   let gap = false;

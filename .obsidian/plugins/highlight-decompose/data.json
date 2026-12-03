@@ -79,7 +79,7 @@
   "showReadingHighlights": false,
   "showListeningQuestionHighlights": false,
   "showReadingQuestionHighlights": false,
-  "hideReadingArticleHighlights": true,
+  "hideReadingArticleHighlights": false,
   "hideListeningArticleHighlights": false,
   "hideWritingArticleHighlights": false,
   "hideSpeakingArticleHighlights": false,

@@ -375,15 +375,48 @@ test("slug 与 tts-audio-engine 一致", () => {
 test("释义 HTML: 词性单独成列、转义、考过义项、空行分段与首义项高亮", () => {
   assert.strictEqual(
     meaningHtml(multiline("n. 地球 ==泥土==<br><br>adj. 土的, 泥土的<br>v. 掩埋; 隐藏, 埋藏")),
-    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">地球 <mark class="mc-exam">泥土</mark></span></span></div>'
+    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">地球 </span><mark class="mc-exam"><span class="mc-sense-lead">泥土</span></mark></span></div>'
     + '<div class="mc-sense is-gap"><span class="mc-pos">adj.</span><span class="mc-def"><span class="mc-sense-lead">土的</span>, 泥土的</span></div>'
     + '<div class="mc-sense"><span class="mc-pos">v.</span><span class="mc-def"><span class="mc-sense-lead">掩埋</span>; <span class="mc-sense-lead">隐藏</span>, 埋藏</span></div>',
+  );
+  assert.strictEqual(
+    meaningHtml("n. ==理解, 解释, 说明==; 演绎, 演奏方式, 表演方式"),
+    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><mark class="mc-exam"><span class="mc-sense-lead">理解</span>, 解释, 说明</mark>; <span class="mc-sense-lead">演绎</span>, 演奏方式, 表演方式</span></div>',
   );
   assert.strictEqual(
     meaningHtml("comb. 表示“水”, 液态"),
     '<div class="mc-sense"><span class="mc-pos">comb.</span><span class="mc-def"><span class="mc-sense-lead">表示“水”</span>, 液态</span></div>',
   );
   assert.strictEqual(meaningHtml("a < b", { highlightLeads: false }), '<div class="mc-sense is-plain"><span class="mc-def">a &lt; b</span></div>');
+});
+
+test("短语/词块/表达卡释义不标紫色首词 (plainMeaning)", () => {
+  const phraseMd = [
+    "| 短语 | 释义 | 意群 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| take it easy | 放松, 别紧张; 慢慢来 | take it easy | 0 |",
+  ].join("\n");
+  const [pCard] = parseDeck(phraseMd);
+  assert.strictEqual(pCard.plainMeaning, true);
+  assert.ok(!meaningHtml(pCard.meaning, { highlightLeads: !pCard.plainMeaning }).includes("mc-sense-lead"));
+
+  const pathPhraseMd = [
+    "| 搭配 | 释义 |",
+    "| --- | --- |",
+    "| heavy rain | 大雨, 暴雨 |",
+  ].join("\n");
+  const [pathCard] = parseDeck(pathPhraseMd, { path: "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md" });
+  assert.strictEqual(pathCard.plainMeaning, true);
+  assert.ok(!meaningHtml(pathCard.meaning, { highlightLeads: !pathCard.plainMeaning }).includes("mc-sense-lead"));
+
+  const wordMd = [
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| earth | n. 地球, 泥土 | 0 |",
+  ].join("\n");
+  const [wCard] = parseDeck(wordMd, { path: "a. language/02. word/未整理单词.md" });
+  assert.strictEqual(wCard.plainMeaning, false);
+  assert.ok(meaningHtml(wCard.meaning, { highlightLeads: !wCard.plainMeaning }).includes("mc-sense-lead"));
 });
 
 // 真实笔记冒烟: 每张卡都有词头和释义

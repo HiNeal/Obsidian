@@ -315,10 +315,10 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
   left: var(--mc-root-inset-l, 0);
   right: var(--mc-root-inset-r, 0);
   bottom: -0.18em;
-  height: 5px;
+  height: 3px;
   pointer-events: none;
-  background-image: radial-gradient(circle, var(--mc-accent) 2.2px, transparent 2.5px);
-  background-size: 9px 5px;
+  background-image: radial-gradient(circle, var(--mc-accent) 0.9px, transparent 1.15px);
+  background-size: 5px 3px;
   background-repeat: space no-repeat;
   background-position: left center;
 }

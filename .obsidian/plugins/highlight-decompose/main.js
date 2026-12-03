@@ -614,6 +614,7 @@ function parseTables(content, path) {
       : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
     const isMeaning = header[decompCol] === "释义";
+    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || h === "意群"));
@@ -656,7 +657,7 @@ function parseTables(content, path) {
         }
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, ph, ...(syn ? { syn } : {}),
+      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }
@@ -811,7 +812,7 @@ function chunkMatchesContext(entry, context) {
 const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
 
 // 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
-// 单义项行同样高亮其第一个释义; 跳过行首词性标签, 并忽略 `==...==` / `**...**` 标记内部的分号与逗号。
+// 单义项行同样高亮其第一个释义; 跳过行首词性标签。
 function senseLeadRanges(text, skipPos = true) {
   let start = 0;
   if (skipPos) {
@@ -819,7 +820,7 @@ function senseLeadRanges(text, skipPos = true) {
     if (m) start = m[0].length;
   }
   const ranges = [];
-  let depth = 0, inMark = false, inBold = false;
+  let depth = 0;
   let segStart = start, firstComma = -1;
   const flush = (end) => {
     const cut = firstComma >= 0 ? firstComma : end;
@@ -829,12 +830,10 @@ function senseLeadRanges(text, skipPos = true) {
     if (b > a) ranges.push([a, b]);
   };
   for (let i = start; i < text.length; i++) {
-    if (text[i] === "=" && text[i + 1] === "=") { inMark = !inMark; i++; continue; }
-    if (text[i] === "*" && text[i + 1] === "*") { inBold = !inBold; i++; continue; }
     const ch = text[i];
     if (ch === "(" || ch === "（") { depth++; continue; }
     if ((ch === ")" || ch === "）") && depth > 0) { depth--; continue; }
-    if (depth > 0 || inMark || inBold) continue;
+    if (depth > 0) continue;
     if (ch === "," && firstComma < 0) firstComma = i;
     else if (ch === ";") {
       flush(i);
@@ -846,30 +845,58 @@ function senseLeadRanges(text, skipPos = true) {
   return ranges;
 }
 
-function appendMeaningTokens(parent, text, preserveHighlights = true) {
+function parseMeaningNodes(text, state = { plain: "" }) {
+  const nodes = [];
   let offset = 0;
   for (const match of text.matchAll(/(\*\*|==)(.+?)\1/g)) {
-    if (match.index > offset) parent.appendText(text.slice(offset, match.index));
-    const target = match[1] === "**" ? parent.createEl("strong")
-      : preserveHighlights === "context" ? parent.createEl("mark", { cls: "hd-context-sense" })
-      : preserveHighlights ? parent.createEl("mark", { cls: "hd-tested-sense" }) : parent;
-    appendMeaningTokens(target, match[2], preserveHighlights);
+    if (match.index > offset) {
+      const part = text.slice(offset, match.index);
+      const start = state.plain.length;
+      state.plain += part;
+      nodes.push({ type: "text", text: part, start, end: state.plain.length });
+    }
+    nodes.push({
+      type: match[1] === "**" ? "strong" : "mark",
+      children: parseMeaningNodes(match[2], state),
+    });
     offset = match.index + match[0].length;
   }
-  if (offset < text.length) parent.appendText(text.slice(offset));
+  if (offset < text.length) {
+    const part = text.slice(offset);
+    const start = state.plain.length;
+    state.plain += part;
+    nodes.push({ type: "text", text: part, start, end: state.plain.length });
+  }
+  return nodes;
 }
 
-function appendMeaningInline(parent, text, preserveHighlights = true) {
-  const ranges = senseLeadRanges(text, true);
-  if (!ranges.length) return appendMeaningTokens(parent, text, preserveHighlights);
-  let pos = 0;
-  for (const [a, b] of ranges) {
-    if (a > pos) appendMeaningTokens(parent, text.slice(pos, a), preserveHighlights);
-    const lead = parent.createEl("span", { cls: "hd-sense-lead" });
-    appendMeaningTokens(lead, text.slice(a, b), preserveHighlights);
-    pos = b;
+function renderMeaningNodes(parent, nodes, ranges, preserveHighlights) {
+  for (const node of nodes) {
+    if (node.type === "text") {
+      let pos = 0;
+      for (const [a, b] of ranges) {
+        const s = Math.max(a, node.start), e = Math.min(b, node.end);
+        if (e <= s) continue;
+        const ls = s - node.start, le = e - node.start;
+        if (ls > pos) parent.appendText(node.text.slice(pos, ls));
+        parent.createEl("span", { cls: "hd-sense-lead", text: node.text.slice(ls, le) });
+        pos = le;
+      }
+      if (pos < node.text.length) parent.appendText(node.text.slice(pos));
+      continue;
+    }
+    const target = node.type === "strong" ? parent.createEl("strong")
+      : preserveHighlights === "context" ? parent.createEl("mark", { cls: "hd-context-sense" })
+      : preserveHighlights ? parent.createEl("mark", { cls: "hd-tested-sense" }) : parent;
+    renderMeaningNodes(target, node.children, ranges, preserveHighlights);
   }
-  if (pos < text.length) appendMeaningTokens(parent, text.slice(pos), preserveHighlights);
+}
+
+function appendMeaningInline(parent, text, preserveHighlights = true, highlightLeads = true) {
+  const state = { plain: "" };
+  const nodes = parseMeaningNodes(text, state);
+  const ranges = highlightLeads ? senseLeadRanges(state.plain, true) : [];
+  renderMeaningNodes(parent, nodes, ranges, preserveHighlights);
 }
 
 function surfaceForm(text) {
@@ -1258,7 +1285,7 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
 }
 
 function markTable(table, path, showMemoryColumn = false) {
-  markMeaningLeads(table);
+  if (!["phrase", "context"].includes(libraryKind(path))) markMeaningLeads(table);
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -1414,6 +1441,7 @@ function markMeaningLeads(table) {
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
+  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) return;
   const meaningCol = headers.indexOf("释义");
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {
@@ -2332,13 +2360,13 @@ class TooltipMethods {
   }
 
   // 中文释义：每个词性一行，直接取自笔记。
-  renderMeaning(meaning, annotation = null, preserveHighlights = !annotation) {
+  renderMeaning(meaning, annotation = null, preserveHighlights = !annotation, highlightLeads = true) {
     const box = this.tip.createDiv({ cls: "hd-meaning hd-zh-block" });
     const lines = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean);
     lines.forEach((line, i) => {
       // 不同词性之间空一行
       const gap = i > 0 && /^[a-z]+\.\s/.test(line.replace(/<[^>]*>|\*\*|==/g, ""));
-      appendMeaningInline(box.createDiv({ cls: gap ? "hd-zh-line hd-pos-gap" : "hd-zh-line" }), line, preserveHighlights);
+      appendMeaningInline(box.createDiv({ cls: gap ? "hd-zh-line hd-pos-gap" : "hd-zh-line" }), line, preserveHighlights, highlightLeads);
     });
     if (annotation && !parseEnglishSenseId(annotation.gloss)) highlightReadingSense(box, annotation.gloss);
   }
@@ -2382,7 +2410,7 @@ class TooltipMethods {
       return false;
     }
     const meaning = entry.decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(s => s.trim()).find(s => s && !/^\/[^/]+\/$/.test(s)) || "";
-    this.renderMeaning(meaning, annotation);
+    this.renderMeaning(meaning, annotation, !annotation, !entry.isPhrase);
     return true;
   }
 
@@ -2518,7 +2546,9 @@ class TooltipMethods {
     const wordLines = cellMarkdown(wordCellOf(row)).replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i).map((s) => s.trim());
     const wordPh = wordLines.slice(1).find((s) => /^\/[^/]+\/$/.test(s)) || "";
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
-    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", ...(syn ? { syn } : {}) };
+    const wordIdx = headers[0] === "意群" ? 1 : 0;
+    const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
+    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
   }
 
   appendEntrySources(entry, path) {
@@ -2703,7 +2733,7 @@ class TooltipMethods {
     if (!isRow && listeningNotePath(path)) {
       this.tip.empty();
       // 听力原文卡片: 词条来自本篇词表, 释义里的 ==...== 就是本篇语境义项, 照样高亮。
-      this.renderMeaning(definitionOnly(entry.decomp), null, "context");
+      this.renderMeaning(definitionOnly(entry.decomp), null, "context", !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
       this.tip.show();
       this.position(el, anchor);
@@ -2760,8 +2790,9 @@ class TooltipMethods {
     // Library tables already show the definition beside the headword.
     if (meaning && meaning.trim() && !(isRow && el.closest(".hd-context-card"))) {
       // 文章原文卡片 (无旧式 search 注释): 词条来自本篇词表, 释义里的 ==...== 是本篇语境义项, 高亮出来。
+      // 短语不标紫色首词(.hd-sense-lead), 保持正常文字显示。
       const articleContext = !isRow && !annotation && articleNotePath(path) && !entry.fromLibrary ? "context" : false;
-      this.renderMeaning(meaning, annotation?.reference ? null : annotation, isRow || articleContext);
+      this.renderMeaning(meaning, annotation?.reference ? null : annotation, isRow || articleContext, !entry.isPhrase);
     }
     if (annotation?.reference) this.renderSenseReference(annotation, path);
     if (decompParts.length) {

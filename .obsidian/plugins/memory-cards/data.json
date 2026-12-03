@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
+  "lastDeck": "a. language/06. reading/20. 未整理阅读/Flower Power.md",
   "recent": [
+    "a. language/06. reading/20. 未整理阅读/Flower Power.md",
+    "a. language/06. reading/20. 未整理阅读/Elephant Communication.md",
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md",
     "a. language/01. base/b.connected.md",
-    "a. language/01. base/a.phonemes.md",
-    "a. language/02. word/a. 雅思词汇真经/05-学校教育.md",
-    "a. language/02. word/a. 雅思词汇真经/21-身心健康.md"
+    "a. language/01. base/a.phonemes.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -698,10 +698,10 @@
       "dictation": true
     },
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md": {
-      "progress": 1,
+      "progress": 10,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "cavity",
+        "word": "auditory",
         "occurrence": 0
       }
     },
@@ -791,6 +791,14 @@
       "bookmark": {
         "tableKey": "[\"音标表\",\"元音区\",1]",
         "word": "/e/",
+        "occurrence": 0
+      }
+    },
+    "a. language/06. reading/20. 未整理阅读/Flower Power.md": {
+      "progress": 22,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "top-note",
         "occurrence": 0
       }
     }

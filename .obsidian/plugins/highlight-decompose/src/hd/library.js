@@ -79,6 +79,7 @@ function parseTables(content, path) {
       : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
     const isMeaning = header[decompCol] === "释义";
+    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || h === "意群"));
@@ -121,7 +122,7 @@ function parseTables(content, path) {
         }
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, ph, ...(syn ? { syn } : {}),
+      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }

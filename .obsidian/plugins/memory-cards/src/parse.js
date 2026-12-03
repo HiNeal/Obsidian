@@ -9,7 +9,7 @@
 // 评分: 表末「评分」列 (0–5) 是唯一来源; 没有评分列的表按词头整格高亮推导 (==word== = 1, 否则 0)。
 
 const { splitRow, isSeparator, isTableLine, stripComments, stripTags, brToNewline, plain, multiline, isPhonetic } = require("./text");
-const { SCORE_HEADER, clampScore } = require("./score");
+const { SCORE_HEADER, clampScore, isPhraseLibrary } = require("./score");
 const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
@@ -75,7 +75,7 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header, { allowExplain = false } = {}) {
+function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const names = header.map(headerName);
   let meaning = names.indexOf("释义");
   const isExplain = meaning < 0 && allowExplain;
@@ -92,8 +92,10 @@ function tableColumns(header, { allowExplain = false } = {}) {
   const examples = names.indexOf("例子");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
+  // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
+  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning: isExplain, english, phrase, memory, examples, synonyms, phonetic }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -129,6 +131,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const cards = [];
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let h1 = "";
   let heading = "";
   const occurrences = new Map();
@@ -151,7 +154,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -269,6 +272,7 @@ function scanTables(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const rows = [];
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
@@ -282,7 +286,7 @@ function scanTables(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -324,6 +328,7 @@ function scanTables(markdown, { path = "" } = {}) {
 function hasDeckCards(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const allowExplain = isExplainDeck(path);
+  const isPhrase = isPhraseLibrary(path);
   let heading = "";
   let inCode = false;
   for (let i = 0; i < lines.length; i++) {
@@ -335,7 +340,7 @@ function hasDeckCards(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
