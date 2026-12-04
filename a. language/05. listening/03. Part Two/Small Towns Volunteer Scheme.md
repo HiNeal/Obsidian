@@ -26,20 +26,20 @@ As a thank you to the volunteers, we arrange an annual event. In recent years we
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | cooperation | n. 合作(配合, 合作社的组建与经营) | — encouraging **cooperation** | 0 |
 | feedback | n. 反馈意见; 啸叫; 反馈调节 | to collect **feedback** they’ve attended | 0 |
 | entertainment | n. 娱乐(娱乐节目, 款待) | some volunteers provide **entertainment** | 0 |
 | essential | adj. 必不可少的(本质的, 必需的); 特发性的<br><br>n. 必需品(要素) | What’s **essential**, though, is being | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | tourist                                                   | n. 游客; 巡回赛队员<br><br>v. 观光 | **tourists** ask for local directions | 0 |
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | among the many people                                     | adv. 在众多人当中 | community **among the many people** | 0 |
 | section of the hall                                       | n. 大厅的一部分 | wrong **section of the hall** | 0 |

@@ -42,7 +42,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | denim | n. 牛仔布(牛仔服装) | fabric, the **denim**, was first made | 0 |
 | rivets | n. 铆钉(铆扣)<br><br>v. 铆接; 使固定(吸引住, 凝视) | manufacturer used copper **rivets** | 0 |

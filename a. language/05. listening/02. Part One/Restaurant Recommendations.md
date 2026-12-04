@@ -80,7 +80,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | fish                                                        | n. 鱼(鱼肉, 双鱼座); 怪人<br><br>v. 钓鱼(在…捕鱼); 摸索(套话, 捞出) | you really like **fish** dishes | 0 |
 | roof                                                        | n. 屋顶(顶部, 栖身之所); 最高限度<br><br>v. 给…盖屋顶(充当…的顶) | up on the **roof** terrace | 0 |
@@ -91,7 +91,7 @@
 | local | adj. 本地的(市内电话的, 站站停的); 局部的(局部变量的, 本机的)<br><br>n. 当地人(附近的酒吧, 慢车, 工会分会) | likes cooking with **local** products | 0 |
 | average                                                     | n. 平均数(一般水平)<br><br>adj. 平均的(普通的, 典型的, 平庸的)<br><br>v. 平均为(求平均数, 平均分配, 平均得出) | I imagine they’d be **average**                                                                       | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | birthday                                                    | n. 生日(出生之日, 诞辰纪念日) | celebrate my sister’s 30th **birthday**                                                               | 0 |
 | station                                                     | n. 车站(汽车站); 站所(军事基地, 邮政支局, 大牧场); 电台; 岗位<br><br>v. 驻扎 | short walk from the **station** | 0 |
@@ -109,7 +109,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | special occasion                                            | n. 特殊场合 | recommend for a **special occasion** | 0 |
 | in town                                                     | adv. 在城里 | restaurant **in town** for food | 0 |

@@ -8,7 +8,8 @@ function extractTargetWord(cell) {
   const contentRoot = getDefinitionContentRoot(cell) || cell;
   let clone = contentRoot.cloneNode ? contentRoot.cloneNode(true) : null;
   if (clone) {
-    const btns = clone.querySelectorAll(PLUGIN_CHROME_SELECTOR);
+    // 单词表显示短语时 .hd-slot-display 只是显示层, 词头仍是 .hd-slot-source 里的原文。
+    const btns = clone.querySelectorAll(`${PLUGIN_CHROME_SELECTOR}, .hd-slot-display`);
     for (let i = 0; i < btns.length; i++) btns[i].remove();
   }
   let text = clone ? (clone.innerHTML || clone.textContent || "") : (contentRoot.innerHTML || contentRoot.textContent || "");

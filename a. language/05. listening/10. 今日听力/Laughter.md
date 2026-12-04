@@ -12,7 +12,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | methodology | n. 方法论 | focus on the **methodology** used | 0 |
 | joke | n. 笑话(恶作剧, 荒唐可笑的人或事)<br><br>v. 开玩笑 | precede laughter than a **joke** is | 0 |
@@ -25,12 +25,12 @@
 | pain | n. 疼痛(精神痛苦, 讨厌的人或事); 苦心<br><br>v. 使痛苦(感到疼痛) | extent to which we feel **pain** | 0 |
 | hormone | n. 激素(合成激素, 影响情绪的性激素) | release a certain **hormone** which makes | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 
 # 同义改写

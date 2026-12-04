@@ -26,7 +26,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | pollution | n. 污染 | **Pollution**, for example | 0 |
 | tax | n. 税; 重负<br><br>v. 征税(缴税); 使负担沉重; 指责过错 | by imposing a **tax** which all | 0 |
@@ -39,7 +39,7 @@
 | wifi | n. 无线网络 | have to guarantee **wifi** | 0 |
 | videos | n. 视频; 录像 | produce first rate **videos** for social | 0 |
 
-| 单词           | 释义                                                                                            | 意群                                             | 评分  |
+| 单词           | 释义                                                                                            | 语块                                             | 评分  |
 | :----------- | :-------------------------------------------------------------------------------------------- | :--------------------------------------------- | --- |
 | cruise       | v. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. ==乘船游览==                                      | the **cruise** ship industry                   | 0   |
 | overtourism  | n. 过度旅游                                                                                       | the effects of **overtourism**                 | 0   |
@@ -70,7 +70,7 @@
 
 # 短语
 
-| 短语               | 释义           | 意群                                                       | 评分  |
+| 短语               | 释义           | 语块                                                       | 评分  |
 | :--------------- | :----------- | :------------------------------------------------------- | --- |
 | cope with        | v. 应对(处理)    | unable to **cope with** thousands of cruise ship passengers                        | 0   |
 | on a daily basis | ==每天==<br>天天 | thousands of cruise ship passengers **on a daily basis** | 0   |

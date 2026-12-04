@@ -54,7 +54,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | pizza | n. 披萨 | how to make **pizza** | 0 |
 | mirror | n. 镜子(写照); 镜像站点<br><br>v. 映照; 反映; 投屏; 镜像备份(磁盘镜像) | to take a **mirror** | 0 |
@@ -62,7 +62,7 @@
 | shirt | n. 衬衫(运动衫, 队员身份) | or a **shirt** | 0 |
 | hammer | n. 锤子(锻锤机, 拍卖槌, 撞击部件); 链球(链球运动)<br><br>v. 锤击(猛敲, 猛击球); 猛烈抨击(彻底击败); 打压股价 | to use a **hammer** because | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | external                                          | adj. 外部的(外用的); 外来的(对外的, 校外的, 外接的)<br><br>n. 外观(表面特征) | Steynford College **external** course registration                                                    | 0 |
 | ringing                                           | adj. 声音响亮的(声明坚定明确的)<br><br>n. 鸣响 | **ringing** to inquire about classes | 0 |

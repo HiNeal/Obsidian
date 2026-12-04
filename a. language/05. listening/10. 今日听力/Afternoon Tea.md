@@ -28,7 +28,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | emperor | n. 皇帝 | At the **Emperor** Hotel | 0 |
 | royalty | n. 王族(==王室成员==, 王权, 顶尖人物); 版税; 开采权(矿区使用费) | serving tea to **royalty** | 0 |
@@ -56,7 +56,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | antique carpet | n. 古董地毯 | expensive fabrics, **antique carpets**, and beautiful handmade furniture | 0 |
 | known as | 被称为 | a special afternoon tea for children **known as** the Playtime Tea | 0 |

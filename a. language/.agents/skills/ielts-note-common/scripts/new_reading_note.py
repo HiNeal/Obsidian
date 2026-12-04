@@ -24,7 +24,7 @@ def build(d):
     paras = paragraphs(d["passagesContent"])
     title = paras[0].rstrip(" .") if paras else d["_title"]
     body = paras[1:]
-    text = "# 原文\n\n" + "\n\n".join(body) + "\n\n# 单词\n\n| 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n\n# 短语\n\n| 短语 | 释义 | 意群 | 评分 |\n| --- | --- | --- | --- |\n\n# 同义改写\n\n| 题目表达 | 原文表达 |\n| --- | --- |\n\n# 错题记录\n"
+    text = "# 原文\n\n" + "\n\n".join(body) + "\n\n# 单词\n\n| 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 评分 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n\n# 短语\n\n| 短语 | 释义 | 意群 | 评分 |\n| --- | --- | --- | --- |\n\n# 同义改写\n\n| 题目表达 | 原文表达 |\n| --- | --- |\n\n# 错题记录\n"
     return title, text
 
 def main():

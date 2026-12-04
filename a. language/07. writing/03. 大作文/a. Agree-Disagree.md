@@ -38,7 +38,7 @@ In conclusion, while moderating severe poverty is essential for social stability
 
 ## 短语
 
-| 通用短语                                       | 释义                    | 意群                                                                                               | 评分  |
+| 通用短语                                       | 释义                    | 语块                                                                                               | 评分  |
 | ------------------------------------------ | --------------------- | ------------------------------------------------------------------------------------------------ | --- |
 | an obsessive pursuit of ...                | 对 ... 的偏执追求           | **an obsessive pursuit of** financial parity disincentivizes productivity                        | 0   |
 | universal access to ...                    | 对 ... 的普遍享有           | **universal access to** public amenities serves as a far more potent buffer                      | 0   |
@@ -48,7 +48,7 @@ In conclusion, while moderating severe poverty is essential for social stability
 | be by no means the ultimate recipe for ... | 绝非实现 ... 的终极秘方        | is **by no means the ultimate recipe for** a thriving, contented populace                        | 0   |
 | be best cultivated by ... while ...        | 最好通过在 ... 的同时 ... 来培养 | **is best cultivated by** rewarding merit **while** establishing equitable public infrastructure | 0   |
 
-| 语境短语 | 释义 | 意群 | 评分 |
+| 语境短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | minimize the income disparity | 缩小收入差距 | is to **minimize the income disparity** between the wealthiest and the most impoverished members of society | 0 |
 | financial parity | 财务均等 | an obsessive pursuit of **financial parity** disincentivizes productivity | 0 |

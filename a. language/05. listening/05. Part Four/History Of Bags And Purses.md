@@ -26,7 +26,7 @@ All in all, the 1980s saw an ==expansion== in active consumption. The bag quickl
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | coins | n. ==硬币==(硬币货币)<br><br>v. 铸造硬币(把金属铸成币, 轻松赚取); 创造新词 | exclusively carried **coins** | 0 |
 | status | n. ==地位==(高地位, 法定身份); 状况(动态) | a symbol of **status** | 0 |
@@ -39,7 +39,7 @@ All in all, the 1980s saw an ==expansion== in active consumption. The bag quickl
 | feminism | n. ==女权主义== | the beginning age of **feminism** | 0 |
 | sports | n. ==体育运动==(运动会, 狩猎之乐); 输得起的人(老兄); 突变体<br><br>v. 穿戴; 嬉戏 | **sports** bags such as Nike bags matched athletic shoes | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | purse | n. ==钱包==(财力, 奖金); 手提包<br><br>v. 噘嘴 | bags were called **purses** | 0 |
 | exclusively | adv. ==仅仅==(独家地) | **exclusively** carried coins | 0 |
@@ -71,7 +71,7 @@ All in all, the 1980s saw an ==expansion== in active consumption. The bag quickl
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 
 # 错题记录

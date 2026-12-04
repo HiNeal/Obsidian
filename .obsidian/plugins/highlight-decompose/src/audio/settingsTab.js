@@ -13,18 +13,24 @@ class TableSoundSettingTab extends PluginSettingTab {
     const save = async () => this.plugin.saveSettings();
     containerEl.empty();
 
-    // ---------- 表格（仅桌面端） ----------
-    if (!Platform.isMobile) {
-      new Setting(containerEl).setName("表格").setHeading();
-
-      new Setting(containerEl)
-        .setName("展示记忆列")
-        .setDesc("开启后在词汇表第三列展示「记忆」列")
-        .addToggle((toggle) => toggle.setValue(settings.showMemoryColumn).onChange(async (value) => {
-          settings.showMemoryColumn = value;
+    // ---------- 单词表（最多三列，仅改显示，源码不动） ----------
+    new Setting(containerEl).setName("单词表").setHeading();
+    const dropdown = (name, desc, key, options) => new Setting(containerEl)
+      .setName(name)
+      .setDesc(desc)
+      .addDropdown((d) => {
+        for (const [value, label] of options) d.addOption(value, label);
+        d.setValue(settings[key]).onChange(async (value) => {
+          settings[key] = value;
           await save();
-        }));
-    }
+        });
+      });
+    dropdown("第一列", "展示单词, 或展示本行语块 (语块中的靶心词紫色高亮)", "vocabColumn1",
+      [["word", "单词"], ["chunk", "语块"]]);
+    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意)", "vocabColumn2",
+      [["zh", "中文释义"], ["en", "英文释义"]]);
+    dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
+      [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------

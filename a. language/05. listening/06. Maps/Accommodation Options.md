@@ -72,7 +72,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | shared     | adj. 分摊的(共用的, 共有的, 被分享的)                                                                                                                        | garden that is **shared** by all  | 0   |
 | corner     | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>v. 使走投无路(缠住交谈); 垄断; 转弯                                                                              | wait on the street **corner**     | 0   |
@@ -90,7 +90,7 @@
 
 # 短语
 
-| 短语              | 释义             | 意群                              | 评分  |
+| 短语              | 释义             | 语块                              | 评分  |
 | :-------------- | :------------- | :------------------------------ | --- |
 | communal garden | n. 公共花园        | flat has a **communal garden**  | 0   |
 | next but one    | adj. 隔一个的      | **next one** to the pool        | 0   |

@@ -59,8 +59,15 @@ class SettingsStoreMethods {
                        "excludeColumnKeywords"]) {
       if (!Array.isArray(merged[key])) merged[key] = DEFAULT_SETTINGS[key];
     }
-    for (const key of ["showMemoryColumn",
-                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    // 迁移：「展示记忆列」开关 → 第三列「记忆」; 「单词表第一列」→ 第一列「语块」。
+    if (stored.vocabColumn3 === undefined) merged.vocabColumn3 = stored.showMemoryColumn === true ? "memory" : DEFAULT_SETTINGS.vocabColumn3;
+    if (stored.vocabColumn1 === undefined) merged.vocabColumn1 = stored.wordFirstColumn === "phrase" ? "chunk" : DEFAULT_SETTINGS.vocabColumn1;
+    delete merged.showMemoryColumn;
+    delete merged.wordFirstColumn;
+    if (!["word", "chunk"].includes(merged.vocabColumn1)) merged.vocabColumn1 = DEFAULT_SETTINGS.vocabColumn1;
+    if (!["zh", "en"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
+    if (!["none", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
+    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

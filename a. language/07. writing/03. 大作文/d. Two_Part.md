@@ -21,7 +21,7 @@ Information about the past of a property can be collected in various ways. The p
 
 ## 短语
 
-| 短语                                                  | 释义                         | 意群                                                                                                                                                       | 评分  |
+| 短语                                                  | 释义                         | 语块                                                                                                                                                       | 评分  |
 | --------------------------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
 | it is true that ...                                 | 确实 ...<br>无可否认 ...         | **It is true that** people in some countries are showing increasing interest in the past of their homes.                                                 | 0   |
 | show increasing interest in ...                     | 对 ... 表现出日益浓厚的兴趣           | people in some countries are **showing increasing interest in** the past of their homes                                                                  | 0   |

@@ -100,7 +100,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | silent | adj. 无声的(==沉默的==, 未说出口的, 字母不发音的) | strangely **silent** about it | 0 |
 | flagged | v. 标记以便处理(==提请注意==); 举旗示意犯规(掷旗判罚); 饰以旗帜; 衰弱 | something's **flagged** as being half price | 0 |
@@ -116,7 +116,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | consists of ... | 由 ... 组成 | the shampoo actually **consists of** | 0 |
 | informed decision | 明智的决定 | making an **informed decision** | 0 |

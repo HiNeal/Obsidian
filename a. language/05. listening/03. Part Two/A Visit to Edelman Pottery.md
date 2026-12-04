@@ -28,7 +28,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | survive                                                     | v. 幸存(从…中幸存, 比…活得久, 艰难维持) | don't **survive in the earth** | 0 |
 | impression                                                  | n. 印象(影响, 作用); 模仿(画像); 印记(牙模); 印数(版次, 版画); 广告展示 | the **impressions on the clay** | 0 |
@@ -39,7 +39,7 @@
 | basic | adj. 基本的(最简单的, 人人必需的); 碱性的<br><br>n. 基础知识(基本必需品) | there are some **basic** tools | 0 |
 | provide | v. 提供(向…供应, 产生有用之物); 为…作准备(供养, 法律准许); 作出法律规定 | We can **provide** these | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | pottery                                                     | n. 陶器(制陶业); 陶器厂 | work here at **Edelman Pottery**                                                                      | 0 |
 | craft                                                       | n. 手艺(手工艺品, 技艺, 精酿的); 诡计; 船(飞行器)<br><br>v. 精心制作 | the ancient **craft of pottery** | 0 |
@@ -66,7 +66,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | stands the test of time                                     | v. 经得起时间考验 | **stands the test of time** | 0 |
 | tie back                                                    | v. 束起(把…扎到后面) | do **tie it back** now                                                                                | 0 |

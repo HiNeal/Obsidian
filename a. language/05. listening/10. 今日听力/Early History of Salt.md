@@ -10,7 +10,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | health | n. 健康(健康状况, 干杯) | the **health** of human beings | 0 |
 | salary | n. 薪金<br><br>v. 向…支付薪金 | the English word **salary** | 0 |
@@ -23,7 +23,7 @@
 | shipping | n. 船舶(运输) | great importance to **shipping** | 0 |
 | transport | v. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(运输, 运输舰); 强烈情感 | a mode of **transport** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | salt | n. ==盐==(趣味); 盐类; 老水手<br><br>adj. 含盐的; 盐生的<br><br>v. 用盐腌(增添趣味); 撒盐融雪 | going to talk about **salt** | 0 |
 | ubiquitous | adj. 无处不在的 | most **ubiquitous** food seasonings | 0 |
@@ -46,7 +46,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | many health experts | 许多健康专家 | **many health experts** warn that we should use less salt | 0 |
 | annual sales | 年销售额 | the **annual sales** of beer in Sweden | 0 |

@@ -1,3 +1,4 @@
+const { isChunkHeader } = require("../shared/headers");
 const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
@@ -45,7 +46,7 @@ function headwordOf(cell) {
 function detailColumn(names) {
   const decomp = names.findIndex((h) => /拆解|英意/.test(h));
   if (decomp >= 0) return decomp;
-  return (names[1] === "短语" || names[1] === "意群" || names[0] === "意群") ? names.indexOf("释义") : -1;
+  return (names[1] === "短语" || isChunkHeader(names[1]) || isChunkHeader(names[0])) ? names.indexOf("释义") : -1;
 }
 
 // 词汇表(`单词 | 释义 | 记忆 | 意群 | 拆解`)的中文释义只存在「释义」列, 记忆锚点只存在「记忆」列;
@@ -74,7 +75,7 @@ function parseTables(content, path) {
     if (heading) sectionSource = listeningSectionSource(heading[1]);
     if (!lines[i].trim().startsWith("|") || !/^\s*\|\s*:?-{3,}/.test(lines[i + 1])) continue;
     const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
-    const wordIdx = header[0] === "意群" ? 1 : 0; // 意群列在首列时词在第 2 列
+    const wordIdx = isChunkHeader(header[0]) ? 1 : 0; // 意群列在首列时词在第 2 列
     const decompCol = detailColumn(header) >= 0 ? detailColumn(header)
       : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
@@ -82,7 +83,7 @@ function parseTables(content, path) {
     const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
-    const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || h === "意群"));
+    const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));
     const phCol = isMeaning ? -1 : header.indexOf("音标");
     const synCol = header.indexOf("同义词");
     let j = i + 2;
@@ -177,7 +178,7 @@ function candidates(text) {
 
 function cellHeadword(cell) {
   const clone = cell.cloneNode(true);
-  clone.querySelectorAll("button, .clickable-icon").forEach((b) => b.remove());
+  clone.querySelectorAll("button, .clickable-icon, .hd-slot-display").forEach((b) => b.remove());
   const first = firstLine(clone.innerHTML);
   const div = document.createElement("div");
   div.innerHTML = first;

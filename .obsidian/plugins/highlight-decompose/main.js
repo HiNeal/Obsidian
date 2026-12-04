@@ -207,7 +207,7 @@ class HighlightDecomposePlugin extends Plugin {
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
+          markTable(t, path, this.tableSound?.settings || {});
           markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
@@ -367,6 +367,8 @@ class HighlightDecomposePlugin extends Plugin {
       delete cell.dataset.hdMobileLabel;
     });
     document.querySelectorAll(".hd-mobile-table").forEach((table) => table.classList.remove("hd-mobile-table"));
+    document.querySelectorAll(".hd-slot-display").forEach((el) => el.remove());
+    document.querySelectorAll(".hd-slot-source").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-chunk-source").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-chunk-meaning-cell, .hd-chunk-meaning-head").forEach((cell) => {
       cell.classList.remove("hd-chunk-meaning-cell", "hd-chunk-meaning-head");
@@ -423,6 +425,7 @@ module.exports = { installMixins };
 
 },
 "hd/dom": function (module, exports, require) {
+const { isChunkHeader } = require("../shared/headers");
 const HIGHLIGHT_SELECTOR = "mark, .cm-highlight, tr.hd-row";
 
 const hoverElement = (target) => target instanceof Element
@@ -442,7 +445,7 @@ const headerText = (cell) => {
 function wordColumnIndex(table) {
   const headerRow = table && table.querySelector ? table.querySelector("thead tr, tr") : null;
   const first = headerRow && headerRow.cells && headerRow.cells[0];
-  return first && headerText(first) === "意群" ? 1 : 0;
+  return first && isChunkHeader(headerText(first)) ? 1 : 0;
 }
 
 // 这一行的词条格（词头所在格）。
@@ -460,7 +463,7 @@ function cellMarkdown(cell) {
   const read = (node) => {
     if (node.nodeType === 3) return node.nodeValue;
     if (node.nodeType !== 1) return "";
-    if (node.matches("button, .audio-playback-btn, .hd-promote, .clickable-icon, .cm-editor")) return "";
+    if (node.matches("button, .audio-playback-btn, .hd-promote, .clickable-icon, .cm-editor, .hd-slot-display")) return "";
     if (node.tagName === "BR") return "<br>";
     const text = Array.from(node.childNodes, read).join("");
     if (node.matches("strong, b")) return `**${text}**`;
@@ -527,10 +530,28 @@ function firstLine(html) {
   return html.replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i)[0];
 }
 
-module.exports = { HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };
+// 单词表第一列显示短语时, 短语放在 .hd-slot-display 里; 读词头的函数都跳过它。
+function createSpan({ cls, text }) {
+  const span = document.createElement("span");
+  span.className = cls;
+  if (text) span.textContent = text;
+  return span;
+}
+
+module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };
+
+},
+"shared/headers": function (module, exports, require) {
+// 意群列的表头: 现在写「语块」, 旧表头「意群」仍认 (两种表头在插件里等价)。
+const CHUNK_HEADERS = ["语块", "意群"];
+
+const isChunkHeader = (name) => CHUNK_HEADERS.includes(name);
+
+module.exports = { CHUNK_HEADERS, isChunkHeader };
 
 },
 "hd/library": function (module, exports, require) {
+const { isChunkHeader } = require("../shared/headers");
 const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
@@ -578,7 +599,7 @@ function headwordOf(cell) {
 function detailColumn(names) {
   const decomp = names.findIndex((h) => /拆解|英意/.test(h));
   if (decomp >= 0) return decomp;
-  return (names[1] === "短语" || names[1] === "意群" || names[0] === "意群") ? names.indexOf("释义") : -1;
+  return (names[1] === "短语" || isChunkHeader(names[1]) || isChunkHeader(names[0])) ? names.indexOf("释义") : -1;
 }
 
 // 词汇表(`单词 | 释义 | 记忆 | 意群 | 拆解`)的中文释义只存在「释义」列, 记忆锚点只存在「记忆」列;
@@ -607,7 +628,7 @@ function parseTables(content, path) {
     if (heading) sectionSource = listeningSectionSource(heading[1]);
     if (!lines[i].trim().startsWith("|") || !/^\s*\|\s*:?-{3,}/.test(lines[i + 1])) continue;
     const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
-    const wordIdx = header[0] === "意群" ? 1 : 0; // 意群列在首列时词在第 2 列
+    const wordIdx = isChunkHeader(header[0]) ? 1 : 0; // 意群列在首列时词在第 2 列
     const decompCol = detailColumn(header) >= 0 ? detailColumn(header)
       : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
@@ -615,7 +636,7 @@ function parseTables(content, path) {
     const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
-    const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || h === "意群"));
+    const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));
     const phCol = isMeaning ? -1 : header.indexOf("音标");
     const synCol = header.indexOf("同义词");
     let j = i + 2;
@@ -710,7 +731,7 @@ function candidates(text) {
 
 function cellHeadword(cell) {
   const clone = cell.cloneNode(true);
-  clone.querySelectorAll("button, .clickable-icon").forEach((b) => b.remove());
+  clone.querySelectorAll("button, .clickable-icon, .hd-slot-display").forEach((b) => b.remove());
   const first = firstLine(clone.innerHTML);
   const div = document.createElement("div");
   div.innerHTML = first;
@@ -1229,8 +1250,9 @@ module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSen
 
 },
 "hd/tables": function (module, exports, require) {
+const { isChunkHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
-const { BASE_FILE, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns } = require("./columns");
+const { BASE_FILE, SLOT_DISPLAY, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
 const { senseLeadRanges } = require("./reading");
@@ -1262,8 +1284,8 @@ function markBaseExampleTable(table) {
 function contextCardColumn(names, path) {
   path = displayPath(path, names[0]);
   if (!["word", "phrase", "context"].includes(libraryKind(path)) || !names.includes("释义")) return -1;
-  const word = names[0] === "意群" ? 1 : 0;
-  return names.findIndex((name, i) => i !== word && (name === "意群" || name === "短语"));
+  const word = isChunkHeader(names[0]) ? 1 : 0;
+  return names.findIndex((name, i) => i !== word && (isChunkHeader(name) || name === "短语"));
 }
 
 function markContextCard(table, names, path, hidden) {
@@ -1283,7 +1305,8 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
-function markTable(table, path, showMemoryColumn = false) {
+// settings: 单词表三列设置 (vocabColumn1/2/3), 见 audio/settings.js。
+function markTable(table, path, settings = {}) {
   if (!["phrase", "context"].includes(libraryKind(path))) markMeaningLeads(table);
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
@@ -1315,14 +1338,14 @@ function markTable(table, path, showMemoryColumn = false) {
   }
   const decompCol = detailColumn(headers.map(headerText));
   const wordCol = wordColumnIndex(table);
-  const chunkCol = headers.findIndex((h, i) => i !== wordCol && (headerText(h) === "短语" || headerText(h) === "意群"));
+  const chunkCol = headers.findIndex((h, i) => i !== wordCol && (headerText(h) === "短语" || isChunkHeader(headerText(h))));
   // 其余表型不做卡片处理, 但评分列仍要隐藏
   if (chunkCol < 0) return markHiddenColumns(table, []);
   const isVocab = decompCol >= 0;
   const isPhrase = !isVocab && chunkCol >= 0;
   if (!isVocab && !isPhrase) return markHiddenColumns(table, []);
   table.classList.add(isVocab ? "hd-decomp-table" : "hd-phrase-table");
-  const hiddenColumns = mobileHiddenColumns(headers, showMemoryColumn);
+  const hiddenColumns = mobileHiddenColumns(headers, settings.vocabColumn3 === "memory");
   markHiddenColumns(table, markContextCard(table, headers.map(headerText), path, hiddenColumns));
   for (const row of table.querySelectorAll("tr")) {
     const cells = row.querySelectorAll("th, td");
@@ -1333,9 +1356,63 @@ function markTable(table, path, showMemoryColumn = false) {
     if (isPhrase) hidePhraseMeaning(cells[wordCol]);
     if (cells[chunkCol]) flattenChunk(cells[chunkCol]);
   }
-  // 必须在 flattenChunk 之后：包装会移动子节点，先包装会打乱短语的换行处理。
+  // 必须在 flattenChunk、词头音标处理之后: 三列显示会把格子内容收进隐藏的包装里。
   const hasExplicitMeaning = headers.some((h) => headerText(h) === "释义");
+  if (isVocab && hasExplicitMeaning) return markVocabSlots(table, headerRow, headers.map(headerText), path, settings, wordCol);
   if (isVocab && !Platform.isMobile && !hasExplicitMeaning) markChunkMeaning(table, headerRow, chunkCol, decompCol);
+}
+
+// 单词表三列显示 (设置 → 单词表):
+//   第一列 单词 | 语块 (语块中的靶心词紫色); 第二列 释义 | 英意; 第三列 无 | 记忆 | 同义词。
+// 只决定显示哪一列、用哪一列的内容; 列位不动, 其余列隐藏进悬浮卡片。
+const SLOT_LABELS = { chunk: "语块", en: "英意", synonym: "同义词" };
+
+function vocabPlan(names, wordCol, settings) {
+  const zh = names.indexOf("释义");
+  const chunk = names.findIndex((n, i) => i !== wordCol && isChunkHeader(n));
+  const en = names.findIndex((n) => n === "英意" || n === "拆解");
+  const memory = names.indexOf("记忆");
+  const synonym = names.indexOf("同义词");
+  let third = -1;
+  let thirdSource = -1;
+  if (settings.vocabColumn3 === "memory") third = memory;
+  else if (settings.vocabColumn3 === "synonym" && synonym >= 0) {
+    third = memory >= 0 ? memory : synonym;
+    thirdSource = third === synonym ? -1 : synonym;
+  }
+  return {
+    zh,
+    chunk: settings.vocabColumn1 === "chunk" ? chunk : -1,
+    en: settings.vocabColumn2 === "en" ? en : -1,
+    third,
+    thirdSource,
+  };
+}
+
+function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
+  const plan = vocabPlan(names, wordCol, settings);
+  const visible = [wordCol, plan.zh, plan.third].filter((i) => i >= 0);
+  const hidden = names.map((_, i) => i).filter((i) => !visible.includes(i));
+  markHiddenColumns(table, markContextCard(table, names, path, hidden));
+  const slot = (cell, lines, chunk = false) => {
+    if (!cell) return;
+    // 语块列为空时保留词头原文; 英意、同义词列为空时显示空白, 不回退到原来的释义或记忆内容。
+    const usable = chunk ? (lines && lines.some((line) => line.length) ? lines : null) : lines || null;
+    applySlot(cell, usable, chunk);
+  };
+  for (const row of table.querySelectorAll("tr")) {
+    const cells = Array.from(row.querySelectorAll("th, td"));
+    if (row === headerRow) {
+      applyHeaderSlot(cells[wordCol], plan.chunk >= 0 ? SLOT_LABELS.chunk : null);
+      applyHeaderSlot(cells[plan.zh], plan.en >= 0 ? SLOT_LABELS.en : null);
+      if (plan.third >= 0) applyHeaderSlot(cells[plan.third], plan.thirdSource >= 0 ? SLOT_LABELS.synonym : null);
+      continue;
+    }
+    if (!cells[0] || cells[0].tagName !== "TD") continue;
+    slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true);
+    slot(cells[plan.zh], plan.en >= 0 ? slotLines(cells[plan.en], "en") : null);
+    if (plan.third >= 0) slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], "synonym") : null);
+  }
 }
 
 // 词头高亮由评分生成: 末列「评分」≥ 1 的词条, 词头文字在渲染层套 .hd-score-mark, 源码里不再写 ==。
@@ -1383,6 +1460,12 @@ function markScoreHighlight(table) {
     const scored = scoreOf(row.cells[scoreCol]) >= 1;
     cell.classList.toggle("hd-scored", scored);
     if (cell.querySelector(".cm-editor")) continue;
+    // 短语模式下高亮落在显示的短语上, 不包住隐藏的词头。
+    const phrase = cell.querySelector(`.${SLOT_DISPLAY}`);
+    if (phrase) {
+      phrase.classList.toggle("hd-score-mark", scored);
+      continue;
+    }
     if (scored) wrapScoreMark(cell);
     else unwrapScoreMark(cell);
   }
@@ -1464,7 +1547,8 @@ module.exports = { markBaseExampleTable, markTable, markScoreHighlight, markMean
 
 },
 "hd/columns": function (module, exports, require) {
-const { cellMarkdown, headerText } = require("./dom");
+const { isChunkHeader } = require("../shared/headers");
+const { cellMarkdown, createSpan, headerText } = require("./dom");
 const { appendMeaningInline } = require("./reading");
 
 // Moves everything from the first <br><br> of a phrase cell into a hidden span.
@@ -1657,7 +1741,7 @@ const HIDDEN_HEADERS = [SCORE_HEADER, "同义词"];
 function hiddenColumnsFor(headers) {
   const names = headers.map(headerText).filter((n) => !HIDDEN_HEADERS.includes(n));
   // 现代词表含意群或拆解时, 释义列是正常展示列, 拆解列由后面的 isVocab 逻辑单独隐藏
-  if (names.includes("意群") || names.some((n) => /拆解|英意/.test(n)) || names.includes("短语")) return null;
+  if (names.some(isChunkHeader) || names.some((n) => /拆解|英意/.test(n)) || names.includes("短语")) return null;
   if (names.length === 2 && names[1] === "释义") return [1];
   return null;
 }
@@ -1772,6 +1856,85 @@ function markChunkMeaning(table, headerRow, chunkCol, decompCol) {
   }
 }
 
+// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义, 第三列 无/记忆/同义词。
+// 源码列不动: 要换内容的格子把原文收进隐藏的 .hd-slot-source, 显示层 .hd-slot-display 放来源格的文字。
+// 读取词头的函数 (cellMarkdown、cellHeadword、extractTargetWord) 跳过显示层, 查词、音频、评分仍按词头工作。
+const SLOT_SOURCE = "hd-slot-source";
+const SLOT_DISPLAY = "hd-slot-display";
+
+// 行内 Markdown 切段: ** 与 == 开关, 返回 {text, bold, mark}。
+function inlineSegments(text) {
+  const out = [];
+  let bold = false;
+  let mark = false;
+  for (const part of String(text).split(/(\*\*|==)/)) {
+    if (part === "**") bold = !bold;
+    else if (part === "==") mark = !mark;
+    else if (part) out.push({ text: part, bold, mark });
+  }
+  return out;
+}
+
+// 语块列是一整句短语: 压成一行; 其余列按 <br> 分行。
+function slotLines(source, kind) {
+  const md = cellMarkdown(source);
+  if (kind === "chunk") return [inlineSegments(md.replace(/<br\s*\/?>/gi, " ").replace(/\s+/g, " ").trim())];
+  return md.split(/<br\s*\/?>/i).map((line) => inlineSegments(line.trim()));
+}
+
+// 靶心词（语块中的加粗）用紫色; 其余加粗、==高亮 用普通样式 (不用 <mark>/<strong>, 避免触发原文高亮的悬浮卡片)。
+function segmentNode({ text, bold, mark }, chunk) {
+  if (bold && chunk) return createSpan({ cls: "hd-phrase-target", text });
+  if (!bold && !mark) return document.createTextNode(text);
+  return createSpan({ cls: [bold && "hd-slot-bold", mark && "hd-slot-mark"].filter(Boolean).join(" "), text });
+}
+
+// 表头只换标签: 标签走 CSS ::after (属性), 不往表头 DOM 里写文字, 列名读取 (headerText) 保持原样。
+function applyHeaderSlot(host, label) {
+  if (!host) return;
+  if (!label) {
+    host.classList.remove("hd-slot-head");
+    delete host.dataset.hdSlotLabel;
+    return;
+  }
+  host.classList.add("hd-slot-head");
+  host.dataset.hdSlotLabel = label;
+}
+
+function unwrapSlot(host) {
+  const root = host.querySelector(":scope > .table-cell-wrapper") || host;
+  for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
+  for (const el of root.querySelectorAll(`:scope > .${SLOT_SOURCE}`)) el.replaceWith(...el.childNodes);
+}
+
+// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏。
+function applySlot(host, lines, chunk = false) {
+  if (host.querySelector(".cm-editor")) return;
+  if (!lines) return unwrapSlot(host);
+  const root = host.querySelector(":scope > .table-cell-wrapper") || host;
+  if (!root.querySelector(`:scope > .${SLOT_SOURCE}`)) {
+    for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
+    const source = createSpan({ cls: SLOT_SOURCE });
+    const kept = Array.from(root.childNodes).filter((node) => !(node.nodeType === 1 && node.matches("button, .audio-playback-btn, .hd-promote")));
+    source.append(...kept);
+    root.prepend(source);
+  }
+  let display = root.querySelector(`:scope > .${SLOT_DISPLAY}`);
+  if (!display) {
+    display = createSpan({ cls: SLOT_DISPLAY });
+    root.append(display);
+  }
+  const key = (chunk ? "c" : "t") + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
+  if (display.dataset.slotKey === key) return;
+  display.dataset.slotKey = key;
+  const nodes = [];
+  lines.forEach((line, i) => {
+    if (i) nodes.push(document.createElement("br"));
+    for (const seg of line) nodes.push(segmentNode(seg, chunk));
+  });
+  display.replaceChildren(...nodes);
+}
+
 function markColumnTable(table, hidden) {
   table.classList.add("hd-column-table");
   markHiddenColumns(table, hidden);
@@ -1781,7 +1944,7 @@ function markColumnTable(table, hidden) {
   }
 }
 
-module.exports = { SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
+module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
 
 },
 "hd/features/promote": function (module, exports, require) {
@@ -1879,7 +2042,7 @@ class TableSessionMethods {
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
     const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
-    markTable(table, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
+    markTable(table, path, this.tableSound?.settings || {});
   }
 
   // 编辑评分 ≥ 1 的词头单元格时, 用 CodeMirror 行内装饰只高亮词头文字本身, 宽度与非编辑态一致。
@@ -2225,6 +2388,7 @@ module.exports = { ReadingWordMethods };
 
 },
 "hd/features/tooltip": function (module, exports, require) {
+const { isChunkHeader } = require("../../shared/headers");
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
@@ -2545,7 +2709,7 @@ class TooltipMethods {
     const wordLines = cellMarkdown(wordCellOf(row)).replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i).map((s) => s.trim());
     const wordPh = wordLines.slice(1).find((s) => /^\/[^/]+\/$/.test(s)) || "";
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
-    const wordIdx = headers[0] === "意群" ? 1 : 0;
+    const wordIdx = isChunkHeader(headers[0]) ? 1 : 0;
     const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
   }
@@ -3395,7 +3559,8 @@ function extractTargetWord(cell) {
   const contentRoot = getDefinitionContentRoot(cell) || cell;
   let clone = contentRoot.cloneNode ? contentRoot.cloneNode(true) : null;
   if (clone) {
-    const btns = clone.querySelectorAll(PLUGIN_CHROME_SELECTOR);
+    // 单词表显示短语时 .hd-slot-display 只是显示层, 词头仍是 .hd-slot-source 里的原文。
+    const btns = clone.querySelectorAll(`${PLUGIN_CHROME_SELECTOR}, .hd-slot-display`);
     for (let i = 0; i < btns.length; i++) btns[i].remove();
   }
   let text = clone ? (clone.innerHTML || clone.textContent || "") : (contentRoot.innerHTML || contentRoot.textContent || "");
@@ -3604,6 +3769,7 @@ module.exports = { extractTargetWord, toSlug, PHONEME_ALIASES, isKnownPhoneme, i
 
 },
 "audio/dom": function (module, exports, require) {
+const { isChunkHeader } = require("../shared/headers");
 const { setIcon } = require("obsidian");
 const { HEADPHONES_SVG, PLUGIN_OWNED_SELECTOR } = require("./constants");
 
@@ -3758,7 +3924,7 @@ function getContentRootOfNode(node) {
 function isVocabularyHeaderRow(row) {
   if (!row) return false;
   const names = Array.from(row.querySelectorAll("th, td")).map((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim());
-  return (names.includes("短语") || names.includes("意群")) && names.some((n) => /拆解|英意/.test(n));
+  return (names.includes("短语") || names.some(isChunkHeader)) && names.some((n) => /拆解|英意/.test(n));
 }
 
 module.exports = { createAudioBtn, getAudioBindingText, fastStringHash, pairChunkColumnWithWord, getAudioBindingKey, normalizeHeaderText, isPhraseHeaderText, getDefinitionContentRoot, isPluginOwnedNode, mutationHasExternalDomChange, collectTablesFromNode, collectChangedTables, getDataRows, getContentRootOfNode, isVocabularyHeaderRow };
@@ -4645,7 +4811,13 @@ const DEFAULT_SETTINGS = {
   // 不做跨文章的全库模糊回退（对应知识库「不得跨文章回退读取同名音频」的约定）。
 
   // --- 表格显示 ---
-  showMemoryColumn: false,
+  // 单词表最多三列 (仅显示层, 源码不动):
+  //   vocabColumn1: "word" 单词 | "chunk" 语块 (靶心词紫色)
+  //   vocabColumn2: "zh" 中文释义 | "en" 英文释义 (英意)
+  //   vocabColumn3: "none" 无 | "memory" 记忆 | "synonym" 同义词
+  vocabColumn1: "word",
+  vocabColumn2: "zh",
+  vocabColumn3: "none",
 
   // --- 高亮显示 ---
   showListeningHighlights: false,
@@ -4761,18 +4933,24 @@ class TableSoundSettingTab extends PluginSettingTab {
     const save = async () => this.plugin.saveSettings();
     containerEl.empty();
 
-    // ---------- 表格（仅桌面端） ----------
-    if (!Platform.isMobile) {
-      new Setting(containerEl).setName("表格").setHeading();
-
-      new Setting(containerEl)
-        .setName("展示记忆列")
-        .setDesc("开启后在词汇表第三列展示「记忆」列")
-        .addToggle((toggle) => toggle.setValue(settings.showMemoryColumn).onChange(async (value) => {
-          settings.showMemoryColumn = value;
+    // ---------- 单词表（最多三列，仅改显示，源码不动） ----------
+    new Setting(containerEl).setName("单词表").setHeading();
+    const dropdown = (name, desc, key, options) => new Setting(containerEl)
+      .setName(name)
+      .setDesc(desc)
+      .addDropdown((d) => {
+        for (const [value, label] of options) d.addOption(value, label);
+        d.setValue(settings[key]).onChange(async (value) => {
+          settings[key] = value;
           await save();
-        }));
-    }
+        });
+      });
+    dropdown("第一列", "展示单词, 或展示本行语块 (语块中的靶心词紫色高亮)", "vocabColumn1",
+      [["word", "单词"], ["chunk", "语块"]]);
+    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意)", "vocabColumn2",
+      [["zh", "中文释义"], ["en", "英文释义"]]);
+    dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
+      [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------
@@ -5578,6 +5756,7 @@ module.exports = { ResolveMethods };
 
 },
 "audio/features/tables": function (module, exports, require) {
+const { isChunkHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
 const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
@@ -5709,7 +5888,7 @@ class TableMethods {
     // 意群列在首列的表（`意群 | 短语 | 释义`）里，「短语」是第二列的词条列。
     const firstHeaderCell = headerCell.parentElement && headerCell.parentElement.firstElementChild;
     const chunkLeads = !!firstHeaderCell && firstHeaderCell !== headerCell
-      && (firstHeaderCell.textContent || "").replace(/[\*_~`#]/g, "").trim() === "意群";
+      && isChunkHeader((firstHeaderCell.textContent || "").replace(/[\*_~`#]/g, "").trim());
     if (matched === "chunk" && clean === "短语" && headerCell.parentElement && (firstHeaderCell === headerCell || chunkLeads)) return "word";
     if (matched) return matched;
 
@@ -5777,7 +5956,7 @@ class TableMethods {
     }
     const names = Array.from(headers).map((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim());
     const hidden = new Set();
-    const hasChunk = names.includes("短语") || names.includes("意群");
+    const hasChunk = names.includes("短语") || names.some(isChunkHeader);
     const table = headers[0] && headers[0].closest ? headers[0].closest("table") : null;
     // 03. phrase 与 02. word 单词表的「释义」列是直接显示的列（后者拆解列才是卡片源），不能算作隐藏列。
     const meaningVisible = (table && table.classList.contains("hd-meaning-visible")) || names.some((n) => /拆解|英意/.test(n));
@@ -5786,7 +5965,7 @@ class TableMethods {
     if (names.includes("评分")) hidden.add(names.indexOf("评分"));
     if (names.includes("同义词")) hidden.add(names.indexOf("同义词"));
     if (names.some((n) => /拆解|英意/.test(n)) && hasChunk && names.includes("音标")) hidden.add(names.indexOf("音标"));
-    if ((names[1] === "短语" || names[1] === "意群") && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
+    if ((names[1] === "短语" || isChunkHeader(names[1])) && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
     if (names[1] === "释义" && !meaningVisible) hidden.add(1);
     for (let i = lastColIndex; i >= 0; i--) if (!hidden.has(i)) return i;
     return lastColIndex;
@@ -5998,14 +6177,14 @@ class TableMethods {
       const candidateIndex = Array.from(headers).findIndex((h, idx) => {
         if (idx === lastColIndex) return false;
         const text = (h.textContent || "").replace(/[\*_~`#]/g, "").trim();
-        return !(idx >= 1 && (text.includes("短语") || text.includes("意群"))) && !text.includes("例子");
+        return !(idx >= 1 && (text.includes("短语") || CHUNK_HEADERS.some((h) => text.includes(h)))) && !text.includes("例子");
       });
       if (candidateIndex !== -1) wordColIndex = candidateIndex;
       else if (wordColIndex === -1) wordColIndex = 0;
     }
     const chunkColIndex = Array.from(headers).findIndex((h, idx) => {
       const text = (h.textContent || "").replace(/[\*_~`#]/g, "").trim();
-      return (idx >= 1 && (text.includes("短语") || text.includes("意群"))) || text.includes("语块") || text.includes("Chunk");
+      return (idx >= 1 && (text.includes("短语") || CHUNK_HEADERS.some((h) => text.includes(h)))) || text.includes("语块") || text.includes("Chunk");
     });
 
     // highlight-decompose 会把部分列收起、改为悬浮卡片（规则须与它的 hiddenColumnsFor 一致）：
@@ -6110,8 +6289,15 @@ class SettingsStoreMethods {
                        "excludeColumnKeywords"]) {
       if (!Array.isArray(merged[key])) merged[key] = DEFAULT_SETTINGS[key];
     }
-    for (const key of ["showMemoryColumn",
-                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    // 迁移：「展示记忆列」开关 → 第三列「记忆」; 「单词表第一列」→ 第一列「语块」。
+    if (stored.vocabColumn3 === undefined) merged.vocabColumn3 = stored.showMemoryColumn === true ? "memory" : DEFAULT_SETTINGS.vocabColumn3;
+    if (stored.vocabColumn1 === undefined) merged.vocabColumn1 = stored.wordFirstColumn === "phrase" ? "chunk" : DEFAULT_SETTINGS.vocabColumn1;
+    delete merged.showMemoryColumn;
+    delete merged.wordFirstColumn;
+    if (!["word", "chunk"].includes(merged.vocabColumn1)) merged.vocabColumn1 = DEFAULT_SETTINGS.vocabColumn1;
+    if (!["zh", "en"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
+    if (!["none", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
+    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

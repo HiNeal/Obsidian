@@ -68,7 +68,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | long-term | adj. 长期的 | focused on more **long-term** issues | 0 |
 | wide-ranging                                         | adj. 广泛的 | **wide-ranging** threats to marine ecosystems | 1 |
@@ -78,7 +78,7 @@
 | summary | n. 总结<br><br>adj. 简要的; 即决的(简易判决的) | was a well-written **summary** of those | 0 |
 | one-sided                                            | adj. 片面的(一边倒的) | presented a rather **one-sided** picture                                                              | 1 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | biodiversity                                         | n. 生物多样性 | learn about rich ocean **biodiversity** | 1 |
 | remotely                                             | adv. 远程地(远距离地); 丝毫 | everyone can work **remotely**                                                                        | 1 |
@@ -93,7 +93,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | showing its age                                      | v. 显出老旧 | documentary was **showing its age** | 1 |
 | stating the obvious                                  | v. 说显而易见的事 | report was **stating the obvious** | 1 |

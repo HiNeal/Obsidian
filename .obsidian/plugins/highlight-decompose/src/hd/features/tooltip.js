@@ -1,3 +1,4 @@
+const { isChunkHeader } = require("../../shared/headers");
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
@@ -318,7 +319,7 @@ class TooltipMethods {
     const wordLines = cellMarkdown(wordCellOf(row)).replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i).map((s) => s.trim());
     const wordPh = wordLines.slice(1).find((s) => /^\/[^/]+\/$/.test(s)) || "";
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
-    const wordIdx = headers[0] === "意群" ? 1 : 0;
+    const wordIdx = isChunkHeader(headers[0]) ? 1 : 0;
     const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
   }

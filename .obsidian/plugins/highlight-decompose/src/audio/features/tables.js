@@ -1,3 +1,4 @@
+const { isChunkHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
 const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
@@ -129,7 +130,7 @@ class TableMethods {
     // 意群列在首列的表（`意群 | 短语 | 释义`）里，「短语」是第二列的词条列。
     const firstHeaderCell = headerCell.parentElement && headerCell.parentElement.firstElementChild;
     const chunkLeads = !!firstHeaderCell && firstHeaderCell !== headerCell
-      && (firstHeaderCell.textContent || "").replace(/[\*_~`#]/g, "").trim() === "意群";
+      && isChunkHeader((firstHeaderCell.textContent || "").replace(/[\*_~`#]/g, "").trim());
     if (matched === "chunk" && clean === "短语" && headerCell.parentElement && (firstHeaderCell === headerCell || chunkLeads)) return "word";
     if (matched) return matched;
 
@@ -197,7 +198,7 @@ class TableMethods {
     }
     const names = Array.from(headers).map((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim());
     const hidden = new Set();
-    const hasChunk = names.includes("短语") || names.includes("意群");
+    const hasChunk = names.includes("短语") || names.some(isChunkHeader);
     const table = headers[0] && headers[0].closest ? headers[0].closest("table") : null;
     // 03. phrase 与 02. word 单词表的「释义」列是直接显示的列（后者拆解列才是卡片源），不能算作隐藏列。
     const meaningVisible = (table && table.classList.contains("hd-meaning-visible")) || names.some((n) => /拆解|英意/.test(n));
@@ -206,7 +207,7 @@ class TableMethods {
     if (names.includes("评分")) hidden.add(names.indexOf("评分"));
     if (names.includes("同义词")) hidden.add(names.indexOf("同义词"));
     if (names.some((n) => /拆解|英意/.test(n)) && hasChunk && names.includes("音标")) hidden.add(names.indexOf("音标"));
-    if ((names[1] === "短语" || names[1] === "意群") && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
+    if ((names[1] === "短语" || isChunkHeader(names[1])) && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
     if (names[1] === "释义" && !meaningVisible) hidden.add(1);
     for (let i = lastColIndex; i >= 0; i--) if (!hidden.has(i)) return i;
     return lastColIndex;
@@ -418,14 +419,14 @@ class TableMethods {
       const candidateIndex = Array.from(headers).findIndex((h, idx) => {
         if (idx === lastColIndex) return false;
         const text = (h.textContent || "").replace(/[\*_~`#]/g, "").trim();
-        return !(idx >= 1 && (text.includes("短语") || text.includes("意群"))) && !text.includes("例子");
+        return !(idx >= 1 && (text.includes("短语") || CHUNK_HEADERS.some((h) => text.includes(h)))) && !text.includes("例子");
       });
       if (candidateIndex !== -1) wordColIndex = candidateIndex;
       else if (wordColIndex === -1) wordColIndex = 0;
     }
     const chunkColIndex = Array.from(headers).findIndex((h, idx) => {
       const text = (h.textContent || "").replace(/[\*_~`#]/g, "").trim();
-      return (idx >= 1 && (text.includes("短语") || text.includes("意群"))) || text.includes("语块") || text.includes("Chunk");
+      return (idx >= 1 && (text.includes("短语") || CHUNK_HEADERS.some((h) => text.includes(h)))) || text.includes("语块") || text.includes("Chunk");
     });
 
     // highlight-decompose 会把部分列收起、改为悬浮卡片（规则须与它的 hiddenColumnsFor 一致）：

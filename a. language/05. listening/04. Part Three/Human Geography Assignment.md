@@ -80,7 +80,7 @@ Right. So it looks as …
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | straightforward | adj. 简单的(坦率的) | quite **straightforward** to find | 0 |
 | fascinating | adj. 迷人的 | Yes, **fascinating**, wasn’t | 0 |
@@ -91,13 +91,13 @@ Right. So it looks as …
 | budget                                                    | n. 预算(财政预算, 经费)<br><br>v. 编入预算(拨出)<br><br>adj. 廉价的 | costs that developers hadn’t **budgeted** | 0 |
 | renewable | adj. 可续期的; 可再生的<br><br>n. 可再生能源 | depend entirely on **renewable** energy | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | sustainability                                            | n. 可持续性(生态可持续性) | environmental principles like **sustainability** | 0 |
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | human geography                                           | n. 人文地理学 | a **human geography** assignment topic | 0 |
 | narrow the topic down a bit                               | v. 把话题稍微缩小 | **narrow topic down a bit** | 0 |

@@ -78,7 +78,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | leader | n. 领导者(议会领袖, 领先者, 领军企业); 首席乐手(首席小提琴手, 指挥); 社论; 引带(前导线); 顶枝 | be as a **leader** | 0 |
 | tennis | n. 网球 | Would **tennis** be okay | 0 |
@@ -91,7 +91,7 @@
 | police | n. 警察机关(警察, 执法机构)<br><br>v. 维持治安(监督规章或协议实施, 执行法律或条约) | checked by the **police** | 0 |
 | discount | n. 折扣(贴现率)<br><br>v. 打折(降价出售, 贴现); 不予考虑 | offer you a **discount** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | advertising | n. 广告业(广告总称) | jobs we're **advertising** | 0 |
 | counselors | n. 顾问(专项顾问); 参赞; 出庭律师; 营地辅导员 | are called **counselors** | 0 |
@@ -101,7 +101,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | summer camp | n. 夏令营 | you're interested in working in a **summer camp** | 0 |
 | different sorts of ... | ... 的不同种类 | there were **different sorts of** positions | 0 |

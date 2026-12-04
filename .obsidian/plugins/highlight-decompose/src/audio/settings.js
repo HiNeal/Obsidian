@@ -13,7 +13,13 @@ const DEFAULT_SETTINGS = {
   // 不做跨文章的全库模糊回退（对应知识库「不得跨文章回退读取同名音频」的约定）。
 
   // --- 表格显示 ---
-  showMemoryColumn: false,
+  // 单词表最多三列 (仅显示层, 源码不动):
+  //   vocabColumn1: "word" 单词 | "chunk" 语块 (靶心词紫色)
+  //   vocabColumn2: "zh" 中文释义 | "en" 英文释义 (英意)
+  //   vocabColumn3: "none" 无 | "memory" 记忆 | "synonym" 同义词
+  vocabColumn1: "word",
+  vocabColumn2: "zh",
+  vocabColumn3: "none",
 
   // --- 高亮显示 ---
   showListeningHighlights: false,

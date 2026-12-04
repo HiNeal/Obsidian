@@ -396,6 +396,12 @@ for (const key of ["maskColumns", "maskGap", "maskModes", "maskAllVisibleLeaves"
   check("英意表头等同拆解", english.decomp, "v. 织<br><br>线来回交错穿插<br><br>v. form fabric");
   check("单词格第二行音标进卡片", english.ph, "wiːv");
   check("单词格音标不进词头", english.word, "weave");
+  // 现行列序: 单词|音标|释义|英意|记忆|语块|同义词|评分 (英意在记忆之前), 与旧列序解析结果一致。
+  const newOrder = "| 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 评分 |\n| --- | :--- | --- | --- | --- | --- | --- | --- |\n| weave | /wiːv/ | v. 织 | v. form fabric | 线来回交错穿插 | **woven** into the literature | v. twist | 0 |";
+  const oldOrder = "| 单词 | 音标 | 释义 | 记忆 | 英意 | 语块 | 同义词 | 评分 |\n| --- | :--- | --- | --- | --- | --- | --- | --- |\n| weave | /wiːv/ | v. 织 | 线来回交错穿插 | v. form fabric | **woven** into the literature | v. twist | 0 |";
+  const newEntry = parseTables(newOrder, path)[0];
+  const oldEntry = parseTables(oldOrder, path)[0];
+  check("新列序解析结果同旧列序", [newEntry.decomp, newEntry.syn, newEntry.word], [oldEntry.decomp, oldEntry.syn, oldEntry.word]);
 }
 
 // Passage marks must respect source annotations and code block boundaries.

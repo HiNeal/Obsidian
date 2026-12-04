@@ -1,3 +1,4 @@
+const { isChunkHeader } = require("../shared/headers");
 const { setIcon } = require("obsidian");
 const { HEADPHONES_SVG, PLUGIN_OWNED_SELECTOR } = require("./constants");
 
@@ -152,7 +153,7 @@ function getContentRootOfNode(node) {
 function isVocabularyHeaderRow(row) {
   if (!row) return false;
   const names = Array.from(row.querySelectorAll("th, td")).map((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim());
-  return (names.includes("短语") || names.includes("意群")) && names.some((n) => /拆解|英意/.test(n));
+  return (names.includes("短语") || names.some(isChunkHeader)) && names.some((n) => /拆解|英意/.test(n));
 }
 
 module.exports = { createAudioBtn, getAudioBindingText, fastStringHash, pairChunkColumnWithWord, getAudioBindingKey, normalizeHeaderText, isPhraseHeaderText, getDefinitionContentRoot, isPluginOwnedNode, mutationHasExternalDomChange, collectTablesFromNode, collectChangedTables, getDataRows, getContentRootOfNode, isVocabularyHeaderRow };

@@ -70,7 +70,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | self-assured | adj. 自信的 | in a very **self-assured** way | 0 |
 | split second | n. 一瞬间<br><br>adj. 极快的 | in just a **split second** that makes | 0 |

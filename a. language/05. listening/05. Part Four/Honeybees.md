@@ -28,7 +28,7 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | cave | n. 洞穴<br><br>v. 探洞; 屈服 | such as a **cave** | 0 |
 | temple | n. 庙宇(耶路撒冷圣殿, 圣地); 太阳穴 | including a **temple** | 0 |

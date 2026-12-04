@@ -58,7 +58,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | time | n. 时间(时光, 时制); 时刻(时候, 时机, 时代); 可用时间(刑期); 次(经历); 倍<br><br>v. 安排时间(把握时机); 计时 | carers sometimes need **time** for all | 0 |
 | break | v. 打破(骨折, 擦破, 损坏); 中断(打破沉默, 中途停留, 暂停); 违反(中止); 摧垮(崩溃, 摧毁); 传开(告知坏消息)<br><br>n. 中断(决裂, 天气变化); 休息(课间休息, 短假); 缺口; 机会 | sometimes need a **break** | 0 |
@@ -71,7 +71,7 @@
 | insurance | n. 保险(保险业, 保险费, 保险赔款); 防范措施 | claim for the **insurance** | 0 |
 | stress | n. 应力(应力值); 压力(压力源, 胁迫); 重视(重音)<br><br>v. 强调(重读); 施加压力; 使紧张(焦虑) | a bit of **stress** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | carer                                                                  | n. 护理者 | family **carers** need respite care | 0 |
 | cheerful | adj. ==快乐的==(令人愉快的) | she is very **cheerful** | 0 |
@@ -80,7 +80,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | local council                                                          | n. 地方议会 | support from the **local council** | 0 |
 | have an assessment                                                     | v. 接受评估 | **have an assessment** of needs | 0 |

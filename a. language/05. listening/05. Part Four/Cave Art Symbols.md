@@ -20,7 +20,7 @@ The idea is that around thirty-five thousand years ago, there was a ==sudden inc
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | triangle | n. ==三角形==(三角形物, 三角铁, 三角板); 三角恋 | forms such as the **triangle** | 0 |
 | horse | n. ==马==(公马, 马科动物, 骑兵); 支架; 海洛因 | a larger picture of a **horse** | 0 |
@@ -33,7 +33,7 @@ The idea is that around thirty-five thousand years ago, there was a ==sudden inc
 | arrows | n. ==箭==(箭头标记)<br><br>v. 飞驰 | different sorts of **arrows** | 0 |
 | wood | n. ==木材==(木桶, 木杆, 木杆击球); 树林 | such as **wood** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | cave | n. ==洞穴==<br><br>v. 探洞; 屈服 | the **cave** paintings produced by prehistoric artists | 0 |
 | size | n. ==大小==(巨大); 尺码(某尺码的人或衣物); 胶料<br><br>v. 按大小分类; 估算尺寸(估量); 上胶<br><br>adj. 某尺寸的 | different shapes and **sizes** | 0 |
@@ -53,7 +53,7 @@ The idea is that around thirty-five thousand years ago, there was a ==sudden inc
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | sudden increase | 突然增加<br>骤增 | a **sudden increase** in creativity | 0 |
 

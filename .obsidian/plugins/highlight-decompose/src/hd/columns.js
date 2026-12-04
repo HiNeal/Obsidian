@@ -1,4 +1,5 @@
-const { cellMarkdown, headerText } = require("./dom");
+const { isChunkHeader } = require("../shared/headers");
+const { cellMarkdown, createSpan, headerText } = require("./dom");
 const { appendMeaningInline } = require("./reading");
 
 // Moves everything from the first <br><br> of a phrase cell into a hidden span.
@@ -191,7 +192,7 @@ const HIDDEN_HEADERS = [SCORE_HEADER, "同义词"];
 function hiddenColumnsFor(headers) {
   const names = headers.map(headerText).filter((n) => !HIDDEN_HEADERS.includes(n));
   // 现代词表含意群或拆解时, 释义列是正常展示列, 拆解列由后面的 isVocab 逻辑单独隐藏
-  if (names.includes("意群") || names.some((n) => /拆解|英意/.test(n)) || names.includes("短语")) return null;
+  if (names.some(isChunkHeader) || names.some((n) => /拆解|英意/.test(n)) || names.includes("短语")) return null;
   if (names.length === 2 && names[1] === "释义") return [1];
   return null;
 }
@@ -306,6 +307,85 @@ function markChunkMeaning(table, headerRow, chunkCol, decompCol) {
   }
 }
 
+// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义, 第三列 无/记忆/同义词。
+// 源码列不动: 要换内容的格子把原文收进隐藏的 .hd-slot-source, 显示层 .hd-slot-display 放来源格的文字。
+// 读取词头的函数 (cellMarkdown、cellHeadword、extractTargetWord) 跳过显示层, 查词、音频、评分仍按词头工作。
+const SLOT_SOURCE = "hd-slot-source";
+const SLOT_DISPLAY = "hd-slot-display";
+
+// 行内 Markdown 切段: ** 与 == 开关, 返回 {text, bold, mark}。
+function inlineSegments(text) {
+  const out = [];
+  let bold = false;
+  let mark = false;
+  for (const part of String(text).split(/(\*\*|==)/)) {
+    if (part === "**") bold = !bold;
+    else if (part === "==") mark = !mark;
+    else if (part) out.push({ text: part, bold, mark });
+  }
+  return out;
+}
+
+// 语块列是一整句短语: 压成一行; 其余列按 <br> 分行。
+function slotLines(source, kind) {
+  const md = cellMarkdown(source);
+  if (kind === "chunk") return [inlineSegments(md.replace(/<br\s*\/?>/gi, " ").replace(/\s+/g, " ").trim())];
+  return md.split(/<br\s*\/?>/i).map((line) => inlineSegments(line.trim()));
+}
+
+// 靶心词（语块中的加粗）用紫色; 其余加粗、==高亮 用普通样式 (不用 <mark>/<strong>, 避免触发原文高亮的悬浮卡片)。
+function segmentNode({ text, bold, mark }, chunk) {
+  if (bold && chunk) return createSpan({ cls: "hd-phrase-target", text });
+  if (!bold && !mark) return document.createTextNode(text);
+  return createSpan({ cls: [bold && "hd-slot-bold", mark && "hd-slot-mark"].filter(Boolean).join(" "), text });
+}
+
+// 表头只换标签: 标签走 CSS ::after (属性), 不往表头 DOM 里写文字, 列名读取 (headerText) 保持原样。
+function applyHeaderSlot(host, label) {
+  if (!host) return;
+  if (!label) {
+    host.classList.remove("hd-slot-head");
+    delete host.dataset.hdSlotLabel;
+    return;
+  }
+  host.classList.add("hd-slot-head");
+  host.dataset.hdSlotLabel = label;
+}
+
+function unwrapSlot(host) {
+  const root = host.querySelector(":scope > .table-cell-wrapper") || host;
+  for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
+  for (const el of root.querySelectorAll(`:scope > .${SLOT_SOURCE}`)) el.replaceWith(...el.childNodes);
+}
+
+// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏。
+function applySlot(host, lines, chunk = false) {
+  if (host.querySelector(".cm-editor")) return;
+  if (!lines) return unwrapSlot(host);
+  const root = host.querySelector(":scope > .table-cell-wrapper") || host;
+  if (!root.querySelector(`:scope > .${SLOT_SOURCE}`)) {
+    for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
+    const source = createSpan({ cls: SLOT_SOURCE });
+    const kept = Array.from(root.childNodes).filter((node) => !(node.nodeType === 1 && node.matches("button, .audio-playback-btn, .hd-promote")));
+    source.append(...kept);
+    root.prepend(source);
+  }
+  let display = root.querySelector(`:scope > .${SLOT_DISPLAY}`);
+  if (!display) {
+    display = createSpan({ cls: SLOT_DISPLAY });
+    root.append(display);
+  }
+  const key = (chunk ? "c" : "t") + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
+  if (display.dataset.slotKey === key) return;
+  display.dataset.slotKey = key;
+  const nodes = [];
+  lines.forEach((line, i) => {
+    if (i) nodes.push(document.createElement("br"));
+    for (const seg of line) nodes.push(segmentNode(seg, chunk));
+  });
+  display.replaceChildren(...nodes);
+}
+
 function markColumnTable(table, hidden) {
   table.classList.add("hd-column-table");
   markHiddenColumns(table, hidden);
@@ -315,4 +395,4 @@ function markColumnTable(table, hidden) {
   }
 }
 
-module.exports = { SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
+module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };

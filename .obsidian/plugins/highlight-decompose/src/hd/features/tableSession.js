@@ -26,7 +26,7 @@ class TableSessionMethods {
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
     const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
-    markTable(table, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
+    markTable(table, path, this.tableSound?.settings || {});
   }
 
   // 编辑评分 ≥ 1 的词头单元格时, 用 CodeMirror 行内装饰只高亮词头文字本身, 宽度与非编辑态一致。

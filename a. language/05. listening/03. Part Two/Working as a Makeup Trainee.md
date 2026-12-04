@@ -28,7 +28,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | transport | v. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(运输, 运输舰); 强烈情感 | Make sure your **transport** costs | 0 |
 | ethnicities                                            | n. 种族(族群) | people of diverse cultural **ethnicities** | 1 |
@@ -40,7 +40,7 @@
 | willing | adj. 愿意的(心甘情愿的) | attitude and being **willing** to do | 0 |
 | swift                                                  | adj. 迅速发生的(移动迅捷的)<br><br>adv. 迅速地<br><br>n. 雨燕 | maintain a **swift** working pace | 1 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | trainee                                                | n. 受训者 | working as a makeup **trainee**                                                                       | 1 |
 | catering                                               | n. 餐饮服务 | hot food and **catering** services | 1 |
@@ -58,7 +58,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | makeup artist                                          | n. 化妆师 | a makeup **artist** on films | 1 |
 | curling tongs                                          | n. 卷发钳 | heat styling with **curling tongs** | 1 |

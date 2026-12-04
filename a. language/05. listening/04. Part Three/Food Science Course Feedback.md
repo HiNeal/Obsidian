@@ -84,7 +84,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | diseases | n. 疾病(弊病) | than 200 different **diseases** | 0 |
 | antibiotics | n. 抗生素<br><br>adj. 抗生素的 | knew resistance to **antibiotics** | 0 |
@@ -97,7 +97,7 @@
 | tasted | n. 味道(味觉, 品尝样品, 初次体验); 口味(爱好); 品味(得体)<br><br>v. 尝出(有…味道, 品尝, 吃一点); 体验 | us had ever **tasted** before | 0 |
 | fun | n. 乐趣(有趣的事物, 嬉闹, 玩笑)<br><br>adj. 有趣的<br><br>v. 开玩笑 | a lot of **fun** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | course                                                  | n. 路线(进程, 方针); 课程(疗程); 一道菜; 场地; 砌层<br><br>v. 流动 | complete your academic degree **course** | 0 |
 | resistance                                              | n. 抵制(武装抵抗, 秘密抵抗组织); 抵抗力(抗药性); 阻力; 电阻(电阻器) | antibiotic **resistance** is increasing rapidly | 0 |
@@ -114,7 +114,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | include in                                              | v. 把…包括在内 | topics to **include in** coursework | 0 |
 | crop yields                                             | n. 作物产量 | increase agricultural **crop yields** sustainably | 0 |

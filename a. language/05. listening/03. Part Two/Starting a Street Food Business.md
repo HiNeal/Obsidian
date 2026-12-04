@@ -24,7 +24,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | vegan                                                  | n. 纯素食者<br><br>adj. 纯素的 | popular stall serving **vegan** food | 0 |
 | converted                                              | adj. 改建的 | operate inside a **converted** van | 0 |

@@ -14,7 +14,7 @@
 
 # 单词
 
-| 答案词        | 释义                                                                                   | 意群                                      | 评分  |
+| 答案词        | 释义                                                                                   | 语块                                      | 评分  |
 | :--------- | :----------------------------------------------------------------------------------- | :-------------------------------------- | --- |
 | smooth     | adj. 光滑的(均匀的, 平静的); 平稳的; 顺利的; 圆滑的; 醇和的<br><br>v. 使平滑(平滑处理); 解决(扫清障碍)<br><br>adv. 顺利地 | laevis means **smooth**                 | 0   |
 | protection | n. 保护(保护者, 保障措施, 避孕措施); 保护费勒索(保护费)                                                   | their sensitive skin **protection**     | 0   |
@@ -27,7 +27,7 @@
 | pest       | n. 害虫; 讨厌的人                                                                          | a type of **pest**                      | 0   |
 | antibiotic | n. 抗生素<br><br>adj. 抗生素的                                                              | properties of an **antibiotic**         | 0   |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | amphibian | n. 两栖动物(水陆两用车)<br><br>adj. 两栖动物的 | another type of **amphibian** | 0 |
 | derive | v. 获得(推导, 源自, 起源于) | Its name is **derived** from the three short claws | 0 |

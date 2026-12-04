@@ -66,7 +66,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | week | n. 一周(周日至周六, 工作日, 每周工时) | seven days a **week** | 0 |
 | voucher                                                      | n. 代金券或优惠券(收据) | refunds – just a **voucher** | 0 |
@@ -76,7 +76,7 @@
 | dolphins | n. 海豚 | a lookout for **dolphins** | 0 |
 | Italian | adj. 意大利的或意大利语的<br><br>n. 意大利人; 意大利语 | found an **Italian** one | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | ferry                                                        | n. 渡船(定期运输服务)<br><br>v. 摆渡(短程或定期运送) | We went by **ferry**                                                                                  | 0 |
 | journey                                                      | n. 旅程(历程)<br><br>v. 旅行 | the **journey** feels like holiday | 0 |
@@ -85,7 +85,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | last year                                                    | adv. 去年 | went to Shetland **last year** | 0 |
 | in advance                                                   | adv. 提前 | book **in advance**                                                                                   | 0 |

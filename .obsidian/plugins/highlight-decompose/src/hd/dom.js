@@ -1,3 +1,4 @@
+const { isChunkHeader } = require("../shared/headers");
 const HIGHLIGHT_SELECTOR = "mark, .cm-highlight, tr.hd-row";
 
 const hoverElement = (target) => target instanceof Element
@@ -17,7 +18,7 @@ const headerText = (cell) => {
 function wordColumnIndex(table) {
   const headerRow = table && table.querySelector ? table.querySelector("thead tr, tr") : null;
   const first = headerRow && headerRow.cells && headerRow.cells[0];
-  return first && headerText(first) === "意群" ? 1 : 0;
+  return first && isChunkHeader(headerText(first)) ? 1 : 0;
 }
 
 // 这一行的词条格（词头所在格）。
@@ -35,7 +36,7 @@ function cellMarkdown(cell) {
   const read = (node) => {
     if (node.nodeType === 3) return node.nodeValue;
     if (node.nodeType !== 1) return "";
-    if (node.matches("button, .audio-playback-btn, .hd-promote, .clickable-icon, .cm-editor")) return "";
+    if (node.matches("button, .audio-playback-btn, .hd-promote, .clickable-icon, .cm-editor, .hd-slot-display")) return "";
     if (node.tagName === "BR") return "<br>";
     const text = Array.from(node.childNodes, read).join("");
     if (node.matches("strong, b")) return `**${text}**`;
@@ -102,4 +103,12 @@ function firstLine(html) {
   return html.replace(LEADING_BREAKS, "").split(/<br\s*\/?>/i)[0];
 }
 
-module.exports = { HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };
+// 单词表第一列显示短语时, 短语放在 .hd-slot-display 里; 读词头的函数都跳过它。
+function createSpan({ cls, text }) {
+  const span = document.createElement("span");
+  span.className = cls;
+  if (text) span.textContent = text;
+  return span;
+}
+
+module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };

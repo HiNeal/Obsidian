@@ -22,7 +22,7 @@ But ==ethical concerns== have been raised about the effects a ==surge== in deman
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | photos | n. ==照片==(终点摄影判定)<br><br>v. 拍照 | first began taking **photos** of their food | 0 |
 | vegan | n. 纯素食者<br><br>adj. ==纯素的== | Companies which sell **vegan** produce | 0 |
@@ -33,7 +33,7 @@ But ==ethical concerns== have been raised about the effects a ==surge== in deman
 | price | n. ==价格==(赔率); 代价<br><br>v. 定价(标价); 询价 | the **price** soared | 0 |
 | soil | n. ==土壤==(国土); 粪便<br><br>v. 弄脏(排泄污染, 玷污) | the fertility of the **soil** decreased dramatically | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | marketeer | n. ==营销人员== | **Marketeers** aim to create a huge demand | 0 |
 | promote | v. 促进(==宣传促销==); 提拔(使球队升级); 增强催化作用 | ways of **promoting** a new food product | 0 |
@@ -53,7 +53,7 @@ But ==ethical concerns== have been raised about the effects a ==surge== in deman
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | brand ambassadors | n. 品牌大使 | using social media influencers as **brand ambassadors** | 0 |
 | command large fees | v. 收取高额费用 | can **command large fees** for their services | 0 |

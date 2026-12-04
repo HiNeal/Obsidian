@@ -22,7 +22,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | disease | n. 疾病(弊病) | may bring a **disease** with them | 0 |
 | ecosystem | n. 生态系统(复杂系统) | damage in an **ecosystem** | 0 |
@@ -35,7 +35,7 @@
 | database | n. 数据库 | to create a **database** | 0 |
 | photograph | n. 照片<br><br>v. 拍照(上相) | be encouraged to **photograph** harmful species | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | invasive                                                             | adj. 侵入性扩散的(侵犯隐私的, 医疗侵入性的) | talk about **invasive** species                                                                       | 0 |
 | thrive                                                               | v. 茁壮成长(兴旺) | species **thrive** in new areas                                                                       | 0 |

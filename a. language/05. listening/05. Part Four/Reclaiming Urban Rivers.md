@@ -30,7 +30,7 @@ And in future, the final stage could even be carried out by ==drone==, although 
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | factories                                                     | n. 工厂 | industrial **factories** along the river | 0 |
 | dead                                                          | adj. 死的(麻木的, 冷漠的, 毫无生机的); 死气沉沉的; 失灵的(不通电的, 失效的, 熄灭的); 过时的(闲置的); 沉闷的(无弹性的, 暗淡的)<br><br>adv. 完全(正好, 径直, 非常) | declared the polluted river **dead** | 0 |
@@ -43,7 +43,7 @@ And in future, the final stage could even be carried out by ==drone==, although 
 | bikes | n. 自行车<br><br>v. 骑车(派人骑车递送) | destination on cargo **bikes** | 0 |
 | drone                                                         | v. 发出嗡嗡声(单调地说, 嗡嗡地移动)<br><br>n. 嗡嗡声(单调的讲话); 持续低音(持续低音管); 雄蜂(寄生虫); 无人机(无人潜航器) | carried out **by drone**                                                                              | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | industries                                                    | n. 工业(行业) | **industries developed** and populations increased | 0 |
 | mean                                                          | v. 意思是(含义为, 当真, 对…重要); 打算(应该, 注定, 用意); 意味着(必然包含)<br><br>adj. 吝啬的; 刻薄的(凶狠的); 简陋的(低劣的); 高超的; 平均的<br><br>n. 平均值; 中庸 | increased population **meant** greater demand | 0 |
@@ -63,7 +63,7 @@ And in future, the final stage could even be carried out by ==drone==, although 
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | built on rivers                                               | adj. 依河而建 | **nearly all built on rivers** | 0 |
 | hundreds or even thousands of                                 | det. 成百上千的 | **thousands of** enthusiastic visitors | 0 |

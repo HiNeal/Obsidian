@@ -40,7 +40,7 @@ And we have a similar friendship with a group called Youth Health. Our connectio
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | attend | v. ==出席==(定期去); 处理(照料, 注意); 侍从; 伴随发生 | Thanks for **attending** tonight's event | 0 |
 | event | n. 事件(==公共活动==, 比赛项目) | attending tonight's **event** | 0 |
@@ -65,7 +65,7 @@ And we have a similar friendship with a group called Youth Health. Our connectio
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | three decades | 三十年 | for **three decades** | 0 |
 | stamp out | 消除<br>根除 | As we try to **stamp out** eye problems | 0 |

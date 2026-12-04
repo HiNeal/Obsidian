@@ -90,7 +90,7 @@
 
 # 单词
 
-| 答案词             | 释义                                                                       | 意群                                              | 评分  |
+| 答案词             | 释义                                                                       | 语块                                              | 评分  |
 | :-------------- | :----------------------------------------------------------------------- | :---------------------------------------------- | --- |
 | weather     | n. 天气(恶劣天气, 迎风的)<br><br>v. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | talk about the local **weather**                | 1   |
 | safety      | n. 安全(防护用的)                                                              | know everything about **safety**                | 1   |
@@ -102,7 +102,7 @@
 | videos      | n. 视频; 录像                                                                | watch training **videos**                       | 1   |
 | lockers     | n. 储物柜                                                                   | wondering if there are **lockers**              | 1   |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | harbour / harbor                                   | n. 港口; 避风港<br><br>v. 心怀; 窝藏 | go out into the **harbour**                                                                           | 1 |
 | dinghies                                           | n. 小艇 | special training **dinghies** for beginners                                                           | 1 |
@@ -115,7 +115,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | no more than                                       | adv. 不超过; 仅仅 | **no more than** ten people | 1 |
 | weather and tides                                  | n. 天气与潮汐 | check the **weather and tides** | 1 |

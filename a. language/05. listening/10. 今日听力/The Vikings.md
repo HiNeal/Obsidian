@@ -24,7 +24,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | coin | n. 硬币(硬币货币)<br><br>v. 铸造硬币(把金属铸成币, 轻松赚取); 创造新词 | a small silver **coin** | 0 |
 | weapons | n. 武器(斗争手段) | a variety of **weapons** | 0 |
@@ -37,7 +37,7 @@
 | poems | n. 诗 | transmitted through **poems** | 0 |
 | divorce | n. 离婚(离婚判决, 脱离)<br><br>v. 与…离婚; 使脱离(使自己脱离) | request a **divorce** | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | explorers | n. 探险家 | traders and **explorers** | 0 |
 | silver | n. 银; 银色; 银器(餐具); 银币(钱)<br><br>adj. ==银的==<br><br>v. 镀银(涂银, 使银白, 使头发变白) | a small **silver** coin | 0 |
@@ -70,7 +70,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | local resources | 本地资源 | textiles for **local resources** | 0 |
 | ceremonial purposes | 仪式用途 | and for **ceremonial purposes** | 0 |

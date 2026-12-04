@@ -145,7 +145,7 @@ class HighlightDecomposePlugin extends Plugin {
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path, Boolean(this.tableSound?.settings?.showMemoryColumn));
+          markTable(t, path, this.tableSound?.settings || {});
           markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
@@ -305,6 +305,8 @@ class HighlightDecomposePlugin extends Plugin {
       delete cell.dataset.hdMobileLabel;
     });
     document.querySelectorAll(".hd-mobile-table").forEach((table) => table.classList.remove("hd-mobile-table"));
+    document.querySelectorAll(".hd-slot-display").forEach((el) => el.remove());
+    document.querySelectorAll(".hd-slot-source").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-chunk-source").forEach((el) => el.replaceWith(...el.childNodes));
     document.querySelectorAll(".hd-chunk-meaning-cell, .hd-chunk-meaning-head").forEach((cell) => {
       cell.classList.remove("hd-chunk-meaning-cell", "hd-chunk-meaning-head");

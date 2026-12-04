@@ -68,7 +68,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | interchangeably                                          | adv. 可互换地 | people use these terms **interchangeably** | 0 |
 | vague | adj. 模糊的(思路不清的) | They're often deliberately **vague** | 0 |
@@ -80,7 +80,7 @@
 | renewable | adj. 可续期的; 可再生的<br><br>n. 可再生能源 | comes from are **renewable** | 0 |
 | antibacterial                                            | adj. 抗菌的 | it's also **antibacterial**                                                                           | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | sustainable                                              | adj. 可持续的(保持生态平衡的); 站得住脚的 | our **sustainable** fashion project                                                                   | 0 |
 | ethical                                                  | adj. 伦理的(道德的, 有社会责任感的); 处方药的 | promote sustainable and **ethical** fashion | 0 |

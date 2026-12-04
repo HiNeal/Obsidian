@@ -24,7 +24,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | signposts | n. 路标(指引)<br><br>v. 设路标(用路标指示) | there are clear **signposts** all along | 0 |
 | stones | n. 石头(铁石般, 石子, 石陨石); 石碑(宝石, 棋子, 排版台); 果核; 英石; 石灰色<br><br>v. 向…扔石头; 去核; 用石铺砌 | a pile of **stones** but it's | 0 |
@@ -36,7 +36,7 @@
 | pony                                                          | n. 小马 | a field with **ponies**                                                                               | 0 |
 | via                                                           | prep. 经由(通过, 凭借) | reach the entrance **via** walkways | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | strenuous                                                     | adj. 费力的 | there are no **strenuous** climbs                                                                     | 0 |
 | trail                                                         | n. 踪迹(追踪线索); 拖垂部分; 乡间小路(专用路线, 滑雪道); 预告片<br><br>v. 拖在后面(蔓生垂挂); 疲惫缓行(声音渐弱); 追踪; 落后; 预先宣传 | hike along the coastal **trail** | 0 |
@@ -47,7 +47,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | coal mine                                                     | n. 煤矿 | a former industrial **coal mine** | 0 |
 | dense woods                                                   | n. 茂密的树林 | walk through the **dense woods** | 0 |

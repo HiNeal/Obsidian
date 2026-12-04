@@ -64,7 +64,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>v. 发证书 | participant with a **certificate** | 0 |
 | online | adj. 在线的(联网的)<br><br>adv. 通过网络(联机, 实时处理); 投入运行 | you must book **online** | 0 |

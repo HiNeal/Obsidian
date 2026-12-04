@@ -42,7 +42,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | graphic | adj. 绘画的(图像的); 生动的; 图表的<br><br>n. 图形 | our **graphic** design company | 0 |
 | rent | n. 租金(租赁费); 裂缝<br><br>v. 租用(出租, 以…租价出租) | the **rent** is very reasonable | 0 |
@@ -58,7 +58,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | industrial estate | n. 工业园区 | relocating to the **industrial estate** | 0 |
 | I know ... | 我知道 ... | **I know** some of you are wondering | 0 |

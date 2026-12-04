@@ -82,11 +82,11 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   if (isExplain) meaning = names.indexOf("解释");
   const original = names.indexOf("原文表达");
   if (meaning < 0 && original < 0) return null;
-  const word = names[0] === "意群" && names.length > 1 ? 1 : 0;
+  const word = (names[0] === "意群" || names[0] === "语块") && names.length > 1 ? 1 : 0;
   const score = names.indexOf(SCORE_HEADER);
   // 悬浮卡片用: 英意 (旧表头「拆解」) 与意群; 意群就是词头列时不重复展示
   const english = names.findIndex((n) => n === "英意" || n === "拆解");
-  const phraseCol = names.indexOf("意群");
+  const phraseCol = names.findIndex((n) => n === "意群" || n === "语块");
   const phrase = phraseCol === word ? -1 : phraseCol;
   const memory = names.indexOf("记忆");
   const examples = names.indexOf("例子");

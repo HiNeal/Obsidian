@@ -26,7 +26,7 @@ Another possibility is a desert shrub grown in Mexico and Texas …
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | metal / metals                                                      | n. 金属 | One of these is **metal**                                                                             | 0 |
 | slow                                                                | adj. 慢的(动作迟缓的, 耗时长的, 不宜快行的); 走得慢的; 迟钝的; 冷清的(生意清淡的); 慢工的(静观式的)<br><br>adv. 缓慢地<br><br>v. 减速(放慢节奏) | commercial crop cultivation is **slow** | 0 |
@@ -39,7 +39,7 @@ Another possibility is a desert shrub grown in Mexico and Texas …
 | roots                                                               | n. 根(根源, 根基) | extract compounds from plant **roots** | 0 |
 | soil                                                                | n. 土壤(国土); 粪便<br><br>v. 弄脏(排泄污染, 玷污) | they don't need rich **soil**                                                                         | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | civilisation                                                        | n. 文明(开化, 文明社会, 现代生活便利) | modern globalized industrial **civilisation** today | 0 |
 | resources                                                           | n. 资源 | conserve scarce natural water **resources** | 0 |
@@ -51,7 +51,7 @@ Another possibility is a desert shrub grown in Mexico and Texas …
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | fossil fuels                                                        | n. 化石燃料 | burn non-renewable **fossil fuels** continuously | 0 |
 | genetic diversity                                                   | n. 遗传多样性 | preserve essential **genetic diversity** | 0 |

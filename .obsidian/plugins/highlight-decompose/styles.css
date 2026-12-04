@@ -354,6 +354,46 @@ table > tbody > tr:last-child > td.hd-visible-last .table-cell-wrapper {
   color: var(--text-normal);
 }
 
+/* 单词表三列显示（设置 → 单词表）: 来源格原文隐藏, 显示层放来源格的内容; 靶心词紫色高亮。
+   编辑中的单元格保持原样, 不打断编辑。 */
+td:not(:has(.cm-editor)) > .table-cell-wrapper > .hd-slot-source,
+td:not(:has(.cm-editor)) > .hd-slot-source,
+th:not(:has(.cm-editor)) > .table-cell-wrapper > .hd-slot-source,
+th:not(:has(.cm-editor)) > .hd-slot-source {
+  display: none;
+}
+
+td:has(.cm-editor) > .hd-slot-display,
+th:has(.cm-editor) > .hd-slot-display,
+td:has(.cm-editor) > .table-cell-wrapper > .hd-slot-display,
+th:has(.cm-editor) > .table-cell-wrapper > .hd-slot-display {
+  display: none;
+}
+
+th.hd-slot-head:not(:has(.cm-editor)) > .table-cell-wrapper {
+  display: none;
+}
+
+th.hd-slot-head:not(:has(.cm-editor))::after {
+  content: attr(data-hd-slot-label);
+}
+
+.hd-slot-bold {
+  font-weight: 600;
+}
+
+.hd-slot-mark {
+  background-color: var(--text-highlight-bg);
+}
+
+.hd-phrase-target {
+  color: var(--hd-phrase-target-ink, #7c3aed);
+}
+
+.theme-dark {
+  --hd-phrase-target-ink: #c084fc;
+}
+
 /* ==========================================================================
    耳机点读（原 table-sound 插件的 styles.css，2026-10-05 原样并入）
    ========================================================================== */

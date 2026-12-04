@@ -68,7 +68,7 @@
 
 # 单词
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | note | n. ==笔记==(注释); 便条(证明书, 照会); 纸币(票据); 音符(乐谱音符, 琴键, 鸟鸣音); 语气(香调)<br><br>v. 注意(指出); 记下 | I've got some **notes** here | 0 |
 | assignment | n. ==任务==(分配); 归类; 转让(转让契据) | our conservation **assignment** | 0 |
@@ -89,7 +89,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | sorts of ... | ... 的种类 | all **sorts of** other results | 0 |
 | trampled down | 踩倒<br>践踏 | the elephants **trampled down** the trees | 0 |

@@ -28,7 +28,7 @@ Okay, now that's all I want to share with you today. Are there any questions?
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | period | n. 一段时间(时代, 地质纪, 课时); 周期(自转或公转周期, 函数周期); 月经; 句号(说完了); 元素周期<br><br>adj. 古时风格的 | in a short **period** | 0 |
 | introduce | v. 引进(引入物种, 介绍话题, 提出议案); 介绍认识; 插入; 作为开头(主持开场) | we've decided to **introduce** new electronic | 0 |

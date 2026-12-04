@@ -80,7 +80,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | waiter | n. 服务员; 等待者; 托盘 | work as a **waiter** | 0 |
 | baseball | n. 棒球运动(棒球) | to become a **baseball** coach | 0 |
@@ -90,7 +90,7 @@
 | Saturday | n. 星期六<br><br>adv. 在星期六(每逢星期六) | can work on **Saturday** mornings then | 0 |
 | radio | n. 无线电; 广播业(广播节目, 电台); 收音机(无线电台)<br><br>v. 用无线电发送(用无线电联络) | heard it on **radio** this morning | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 
 # 短语

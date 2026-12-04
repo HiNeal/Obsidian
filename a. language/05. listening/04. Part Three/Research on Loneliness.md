@@ -80,7 +80,7 @@
 
 # 单词
 
-| 答案词 | 释义 | 意群 | 评分 |
+| 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | designed | n. 设计图(设计, 构造); 图案; 意图<br><br>v. 设计(有意安排) | way cities are **designed** | 0 |
 | cancer                                                        | n. 癌症(恶性肿瘤); 毒瘤 | increase the risk of **cancer** | 0 |
@@ -89,7 +89,7 @@
 | diagnosis                                                     | n. 诊断 | available **diagnosis** or effective treatment | 0 |
 | connected | adj. 连接的; 相关的 | people feel more **connected** with their | 0 |
 
-| 单词 | 释义 | 意群 | 评分 |
+| 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | loneliness                                                    | n. 孤独(无伴); 偏僻 | research into **loneliness** now                                                                      | 0 |
 | eye-opener                                                    | n. 令人大开眼界的事 | It’s been a real **eye-opener**                                                                       | 0 |
@@ -121,7 +121,7 @@
 
 # 短语
 
-| 短语 | 释义 | 意群 | 评分 |
+| 短语 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | extended family                                               | n. 大家庭 | live in **extended family** groups | 0 |
 | similar to                                                    | adj. 与…相似 | health risks **similar to** obesity | 0 |
