@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/20. 未整理阅读/Flower Power.md",
+  "lastDeck": "a. language/11. passages/How to fix your entire life in 1 day.md",
   "recent": [
+    "a. language/11. passages/How to fix your entire life in 1 day.md",
     "a. language/06. reading/20. 未整理阅读/Flower Power.md",
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md",
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md",
-    "a. language/01. base/b.connected.md",
-    "a. language/01. base/a.phonemes.md"
+    "a. language/01. base/b.connected.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -801,6 +801,15 @@
         "word": "top-note",
         "occurrence": 0
       }
+    },
+    "a. language/11. passages/How to fix your entire life in 1 day.md": {
+      "progress": 5,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "nuance",
+        "occurrence": 0
+      },
+      "interval": 0
     }
   },
   "prefsVersion": 2,
@@ -808,6 +817,7 @@
     "word": false,
     "listening": false,
     "reading": false,
+    "passages": false,
     "writing": false,
     "speaking": false
   },

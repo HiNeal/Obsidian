@@ -272,7 +272,7 @@ const AUDIO_EXTENSIONS = [".mp3", ".wav", ".m4a"];
 // 卡组候选范围 (切换卡组列表与笔记标题栏按钮只在 a. language/ 下的这些模块出现)
 const DECK_ROOTS = [
   "01. base/", "02. word/", "03. phrase/", "04. grammer/",
-  "05. listening/", "06. reading/", "07. writing/", "09. speaking/", "10. practice/",
+  "05. listening/", "06. reading/", "07. writing/", "09. speaking/", "10. practice/", "11. passages/",
 ].map((r) => `${SCOPE_PREFIX}${r}`);
 
 // 打开这些模块里的笔记时默认直接展示成卡片 (笔记里有能上卡的表才切)
@@ -280,6 +280,7 @@ const AUTO_CARD_CATEGORIES = [
   { key: "word", label: "单词", roots: [`${SCOPE_PREFIX}02. word/`, `${SCOPE_PREFIX}03. phrase/`] },
   { key: "listening", label: "听力", roots: [`${SCOPE_PREFIX}05. listening/`] },
   { key: "reading", label: "阅读", roots: [`${SCOPE_PREFIX}06. reading/`] },
+  { key: "passages", label: "文章", roots: [`${SCOPE_PREFIX}11. passages/`] },
   { key: "writing", label: "写作", roots: [`${SCOPE_PREFIX}07. writing/`] },
   { key: "speaking", label: "口语", roots: [`${SCOPE_PREFIX}09. speaking/`] },
 ];
@@ -1381,7 +1382,7 @@ class AudioLibrary {
     else if (LISTENING_CENTRAL.test(deckPath) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
     const rel = note.replace(new RegExp(`^${SCOPE_PREFIX.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`), "").replace(/\.md$/i, "");
     const dirs = [`${AUDIO_ROOT}/${rel}/audio`];
-    if (/^(06\. reading|10\. practice\/reading)\//.test(rel)) {
+    if (/^(06\. reading|10\. practice\/reading|11\. passages)\//.test(rel)) {
       const clean = rel.replace(/\s+\([^/]*\)$/, "");
       if (clean !== rel) dirs.push(`${AUDIO_ROOT}/${clean}/audio`);
     }
@@ -2428,7 +2429,7 @@ class CardView extends ItemView {
 
   /** 听说读写篇章的卡组: 本篇词表全部上卡, 不受进阶模式(只刷评分 ≥ 1)过滤。 */
   arrangePrefs() {
-    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking)\//.test(this.deckPath || "");
+    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages)\//.test(this.deckPath || "");
     return article ? { ...this.prefs, focus: false } : this.prefs;
   }
 

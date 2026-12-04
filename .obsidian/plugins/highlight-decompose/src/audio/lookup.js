@@ -76,7 +76,7 @@ function getArticleAudioDirectories(app, contextFile = null) {
   // `Roman shipbuilding and navigation (C16-Test 3-Passage 1).md` →
   // `Roman shipbuilding and navigation/`. Keep the exact path first, then
   // try the clean reading-title variant without weakening article isolation.
-  if (articleRelPath.startsWith("06. reading/") || articleRelPath.startsWith("10. practice/reading/")) {
+  if (articleRelPath.startsWith("06. reading/") || articleRelPath.startsWith("11. passages/") || articleRelPath.startsWith("10. practice/reading/")) {
     const cleanArticlePath = articleRelPath.replace(/\s+\([^/]*\)$/, "");
     if (cleanArticlePath !== articleRelPath) articlePaths.push(cleanArticlePath);
   }

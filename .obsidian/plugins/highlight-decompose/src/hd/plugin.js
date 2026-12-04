@@ -94,7 +94,6 @@ class HighlightDecomposePlugin extends Plugin {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
             mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
           }
-          this.renderAnswerBlanks(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
         }
         return;
       }
@@ -109,7 +108,6 @@ class HighlightDecomposePlugin extends Plugin {
       const lines = source.split("\n");
       const question = lines.slice(0, section.lineStart + 1).filter(line => /^#\s+/.test(line)).at(-1)?.trim() === "# 题目";
       bindReadingSenses(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), ctx.sourcePath, (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true), question);
-      this.renderAnswerBlanks(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")

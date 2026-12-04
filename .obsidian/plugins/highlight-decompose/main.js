@@ -156,7 +156,6 @@ class HighlightDecomposePlugin extends Plugin {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
             mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
           }
-          this.renderAnswerBlanks(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
         }
         return;
       }
@@ -171,7 +170,6 @@ class HighlightDecomposePlugin extends Plugin {
       const lines = source.split("\n");
       const question = lines.slice(0, section.lineStart + 1).filter(line => /^#\s+/.test(line)).at(-1)?.trim() === "# 题目";
       bindReadingSenses(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), ctx.sourcePath, (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true), question);
-      this.renderAnswerBlanks(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")
@@ -757,11 +755,12 @@ function isPluginExcludedNote(file) {
 
 // 听说读写篇章共用本篇词表、卡片与高亮交互。
 function articleNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:05\. listening|06\. reading|07\. writing|09\. speaking)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function articleModule(path) {
-  return articleNotePath(path).match(/^\d+\. (listening|reading|writing|speaking)\//i)?.[1].toLowerCase() || "";
+  const kind = articleNotePath(path).match(/^\d+\. (listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
+  return kind === "books" || kind === "passages" ? "reading" : kind;
 }
 
 function articleHighlightSetting(path) {
@@ -792,7 +791,7 @@ const EN_POS = /^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abb
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
 function readingNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:06\. reading|07\. writing|09\. speaking|10\. practice\/reading|12\. books)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function senseContext(text) {
@@ -2090,7 +2089,7 @@ class ReadingWordMethods {
         this.decorations = Decoration.none;
         this.hiddenAnnotations = Decoration.none;
         if (!isInScope(this.path)) return;
-        const blankRanges = this.live && /(?:^|\/)(?:05\. listening|06\. reading)\//.test(this.path)
+        const blankRanges = this.live && /(?:^|\/)(?:05\. listening|06\. reading|11\. passages)\//.test(this.path)
           ? questionBlanks(view.state.doc.toString()) : [];
         const blankLabels = blankRanges.filter(r => r.labelFrom !== undefined).map(r =>
           Decoration.replace({}).range(r.labelFrom, r.labelTo));
@@ -3072,7 +3071,7 @@ function getArticleAudioDirectories(app, contextFile = null) {
   // `Roman shipbuilding and navigation (C16-Test 3-Passage 1).md` →
   // `Roman shipbuilding and navigation/`. Keep the exact path first, then
   // try the clean reading-title variant without weakening article isolation.
-  if (articleRelPath.startsWith("06. reading/") || articleRelPath.startsWith("10. practice/reading/")) {
+  if (articleRelPath.startsWith("06. reading/") || articleRelPath.startsWith("11. passages/") || articleRelPath.startsWith("10. practice/reading/")) {
     const cleanArticlePath = articleRelPath.replace(/\s+\([^/]*\)$/, "");
     if (cleanArticlePath !== articleRelPath) articlePaths.push(cleanArticlePath);
   }
@@ -4878,7 +4877,7 @@ class RuleMethods {
       || (activeView && activeView.file ? activeView.file : this.app.workspace.getActiveFile());
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
-    return path.includes("06. reading") || path.includes("10. practice/reading") || path.includes("/reading/");
+    return path.includes("06. reading") || path.includes("11. passages") || path.includes("10. practice/reading") || path.includes("/reading/");
   }
 
   // 01. base 默认把耳机留在最后一列；连音与重音笔记例外，按普通语音表挂在第一列。

@@ -39,7 +39,7 @@ class AudioLibrary {
     else if (LISTENING_CENTRAL.test(deckPath) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
     const rel = note.replace(new RegExp(`^${SCOPE_PREFIX.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`), "").replace(/\.md$/i, "");
     const dirs = [`${AUDIO_ROOT}/${rel}/audio`];
-    if (/^(06\. reading|10\. practice\/reading)\//.test(rel)) {
+    if (/^(06\. reading|10\. practice\/reading|11\. passages)\//.test(rel)) {
       const clean = rel.replace(/\s+\([^/]*\)$/, "");
       if (clean !== rel) dirs.push(`${AUDIO_ROOT}/${clean}/audio`);
     }

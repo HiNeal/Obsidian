@@ -25,7 +25,7 @@ class RuleMethods {
       || (activeView && activeView.file ? activeView.file : this.app.workspace.getActiveFile());
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
-    return path.includes("06. reading") || path.includes("10. practice/reading") || path.includes("/reading/");
+    return path.includes("06. reading") || path.includes("11. passages") || path.includes("10. practice/reading") || path.includes("/reading/");
   }
 
   // 01. base 默认把耳机留在最后一列；连音与重音笔记例外，按普通语音表挂在第一列。

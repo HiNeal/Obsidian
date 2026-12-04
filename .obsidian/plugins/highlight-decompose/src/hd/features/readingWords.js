@@ -57,7 +57,7 @@ class ReadingWordMethods {
         this.decorations = Decoration.none;
         this.hiddenAnnotations = Decoration.none;
         if (!isInScope(this.path)) return;
-        const blankRanges = this.live && /(?:^|\/)(?:05\. listening|06\. reading)\//.test(this.path)
+        const blankRanges = this.live && /(?:^|\/)(?:05\. listening|06\. reading|11\. passages)\//.test(this.path)
           ? questionBlanks(view.state.doc.toString()) : [];
         const blankLabels = blankRanges.filter(r => r.labelFrom !== undefined).map(r =>
           Decoration.replace({}).range(r.labelFrom, r.labelTo));

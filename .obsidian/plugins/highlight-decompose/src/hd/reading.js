@@ -17,7 +17,7 @@ const EN_POS = /^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abb
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
 function readingNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:06\. reading|07\. writing|09\. speaking|10\. practice\/reading|12\. books)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function senseContext(text) {

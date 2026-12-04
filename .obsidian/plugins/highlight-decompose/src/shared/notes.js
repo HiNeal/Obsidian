@@ -32,11 +32,12 @@ function isPluginExcludedNote(file) {
 
 // 听说读写篇章共用本篇词表、卡片与高亮交互。
 function articleNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:05\. listening|06\. reading|07\. writing|09\. speaking)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function articleModule(path) {
-  return articleNotePath(path).match(/^\d+\. (listening|reading|writing|speaking)\//i)?.[1].toLowerCase() || "";
+  const kind = articleNotePath(path).match(/^\d+\. (listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
+  return kind === "books" || kind === "passages" ? "reading" : kind;
 }
 
 function articleHighlightSetting(path) {

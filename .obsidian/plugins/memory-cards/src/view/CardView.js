@@ -315,7 +315,7 @@ class CardView extends ItemView {
 
   /** 听说读写篇章的卡组: 本篇词表全部上卡, 不受进阶模式(只刷评分 ≥ 1)过滤。 */
   arrangePrefs() {
-    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking)\//.test(this.deckPath || "");
+    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages)\//.test(this.deckPath || "");
     return article ? { ...this.prefs, focus: false } : this.prefs;
   }
 
