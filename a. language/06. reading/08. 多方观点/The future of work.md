@@ -107,7 +107,7 @@ He adds: 'If there is going to be change to jobs as a result of AI and robotics 
 | (be) founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
 | (be) carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
 | call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
-| creep into ... | 悄悄进入 ...<br>逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
 | in case ... | 以防 ... | **In cases** like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
 | on the subject of ... | 关于 ... | **On the subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
 | one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |

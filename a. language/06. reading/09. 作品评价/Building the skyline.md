@@ -113,7 +113,7 @@ In the final chapter (chapter 10), Barr discusses another of his empirical paper
 | limiting factor | 限制因素 | Later in the book, Barr makes the claim that the depth of bedrock was not a **limiting factor** for developers, as foundation costs were a small fraction of the cost of development. | 0 |
 | (be) located on ... | 位于 ... 之上的 | Most of these enclaves were **located on** the least valuable land, between the industries located on the waterfront and the wealthy neighborhoods bordering Central Park. | 0 |
 | return on investment | 投资回报率 | In chapter five, Barr distinguishes between engineering height, economic height, and developer height – where engineering height is the tallest building that can be safely made at a given time, economic height is the height that is most efficient from society's point of view, and developer height is the actual height chosen by the developer, who is attempting to maximize **return on investment**. | 1 |
-| (be) reversed | 被撤销<br>被反转 | He finds that changes in land values predict future building height, but the **reverse** is not true. | 0 |
+| (be) reversed | 被反转 | He finds that changes in land values predict future building height, but the **reverse** is not true. | 0 |
 | going forward | 今后 | The book ends with an epilogue, in which Barr discusses the impact of climate change on the city and makes policy suggestions for New York **going forward**. | 1 |
 | expand on ... | 展开详述 ... | The author **expands on** this idea in chapter four. | 1 |
 | at first glance | 乍一看 | **At first glance**, it is not obvious why slum clearance would be limiting, while more expensive foundations would not. | 0 |

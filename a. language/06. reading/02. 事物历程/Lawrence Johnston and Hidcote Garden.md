@@ -60,10 +60,10 @@
 | --- | --- | --- | --- |
 | sixty-odd | 六十多 | Today, the National Trust in the UK administers hundreds of public gardens, but **sixty-odd** years ago there was only one: Hidcote Manor near the English village of Chipping Campden. | 0 |
 | entrance tickets | 门票 | Nowadays, Hidcote is famous worldwide as a masterpiece of design and planting, attracting 150,000 visitors and raising nearly £1 million annually from **entrance tickets**. | 0 |
-| dwell on ... | ==详述 ...==<br>老是想着 ... | These documents are a rarity in other ways too, for they never **dwell on** the issues typically addressed in diaries—relationships, loves, and longings. | 0 |
+| dwell on ... | 详述 ... | These documents are a rarity in other ways too, for they never **dwell on** the issues typically addressed in diaries—relationships, loves, and longings. | 0 |
 | be ranked beside ... | 与 ... 齐名 | At that time, Johnston may rightly **be ranked beside** Harold Nicolson and Vita Sackville-West, creators of Sissinghurst, his garden's only surviving equal. | 0 |
 | pull ... down | 拆除 ... | However, Thomas later removed these plants and **pulled the house down**, fearing that such relatively colourless exhibits would not capture the public's imagination. | 0 |
-| contribute to ... | ==促成 ...==<br>为 ... 作贡献 | Johnston’s own origins, the events of his life, and his individual design flair all **contribute to** making Hidcote so unique. | 0 |
+| contribute to ... | 促成 ... | Johnston’s own origins, the events of his life, and his individual design flair all **contribute to** making Hidcote so unique. | 0 |
 | in some respects | 在某些方面 | **In some respects**, Winthrop feared her son's talents for expensive landscape gardening and never allowed him full access to the family's funds. | 0 |
 | on the contrary | 恰恰相反 | **On the contrary**, Hidcote is still with us, a living legacy. | 0 |
 

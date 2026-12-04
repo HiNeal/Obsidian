@@ -340,6 +340,7 @@ class CardView extends ItemView {
     if (!card) this.renderEmpty();
     else {
       this.face.setMemoryHints(this.store.memoryHints);
+      this.face.setTopLine(this.store.topLine);
       this.face.render(card, { dictation: prefs.dictation, review: prefs.review && !prefs.dictation });
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });

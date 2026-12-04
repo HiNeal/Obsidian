@@ -93,8 +93,8 @@ F     Ogilvie hopes to start finding answers to these questions over the next
 | estimate of ... | ... 的估计 | In addition, the tax lists included in the database record the value of farms, workshops, assets and debts; signatures and people's **estimates of** their age indicate literacy and numeracy levels; and court records reveal obstacles (such as the activities of the guilds*) that stifled industry. | 0 |
 | tipping point | 临界点 | Was there a threshold level - a **tipping point** - that needed to be reached to affect economic performance? | 1 |
 | legislate against ... | 立法禁止 ... | It was also the case that local guilds and merchant associations were extremely powerful and **legislated against** anything that undermined their monopolies. | 1 |
-| lead to ... | 导致 ...<br>通向 ... | If economic institutions are poorly set up, for instance, education can't **lead to** growth.' | 0 |
-| set up | 建立<br>设立<br>安排 | If economic institutions are poorly **set up**, for instance, education can't lead to growth.' | 0 |
+| lead to ... | 导致 ... | If economic institutions are poorly set up, for instance, education can't **lead to** growth.' | 0 |
+| set up | 建立 | If economic institutions are poorly **set up**, for instance, education can't lead to growth.' | 0 |
 | over the last decade | 在过去十年间 | A **Over the last decade**, a huge database about the lives of southwest German villagers between 1600 and 1900 has been compiled by a team led by Professor Sheilagh Ogilvie at Cambridge University's Faculty of Economics. | 0 |
 | for instance | 例如 | Was it, **for instance**, literacy, numeracy, book ownership, years of schooling? | 0 |
 | over a period of ... | 在 ... 这段时间内 | This involves following the lives of different people with the same level of wealth **over a period of** time. | 0 |

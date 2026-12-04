@@ -12,17 +12,17 @@
 
 多个形容词做前置定语时遵循特定顺序。中英文顺序往往不同：
 
-| 顺序 | 类别 | 例子 |
-| ---- | -------------------------- | --------------------------------- |
-| 1    | 限定词（冠词、物主代词等） | a, the, my                        |
-| 2    | 主观特征                   | beautiful, good, lovely, handsome |
-| 3    | 尺寸                       | big, small, large, little         |
-| 4    | 形状                       | round, square, flat               |
-| 5    | 新旧                       | new, old, young                   |
-| 6    | 颜色                       | black, white, red                 |
-| 7    | 来源/国籍                  | Chinese, American, French         |
-| 8    | 材料/质地                  | wooden, metal, plastic            |
-| 9    | 用途                       | —（紧跟名词）                     |
+| 类别            | 例子                                |
+| ------------- | --------------------------------- |
+| 限定词（冠词、物主代词等） | a, the, my                        |
+| 主观特征          | beautiful, good, lovely, handsome |
+| 尺寸            | big, small, large, little         |
+| 形状            | round, square, flat               |
+| 新旧            | new, old, young                   |
+| 颜色            | black, white, red                 |
+| 来源/国籍         | Chinese, American, French         |
+| 材料/质地         | wooden, metal, plastic            |
+| 用途            | —（紧跟名词）                           |
 
 从第 3 层（尺寸）开始都是客观描述。例：
 

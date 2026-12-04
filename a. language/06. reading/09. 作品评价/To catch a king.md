@@ -112,18 +112,18 @@ The ==tantalising== question left, in the end, is that of what it all meant. Wou
 | recollection of ... | ... 的回忆 | Over two three-hour sittings, the king related to him in great detail his personal **recollections of** the six weeks he had spent as a fugitive. | 1 |
 | all the more interesting | 更加有趣的 | This makes it **all the more interesting** that Charles II himself loved the story so much ever after. | 0 |
 | reason alone to ... | 值得 ... 的充分理由 | Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be **reason alone to** read *To Catch a King*. | 1 |
-| hunt for ... | 寻找 ...<br>搜捕 ... | Charles Spencer's latest book, *To Catch a King*, tells us the story of the **hunt for** King Charles II in the six weeks after his resounding defeat at the Battle of Worcester in September 1651. | 0 |
+| hunt for ... | 搜捕 ... | Charles Spencer's latest book, *To Catch a King*, tells us the story of the **hunt for** King Charles II in the six weeks after his resounding defeat at the Battle of Worcester in September 1651. | 0 |
 | (be) followed by ... | 随后是 ... 的 | This was **followed by** a Scottish invasion of England. | 0 |
 | face one another | 相互面对 | The two sides finally **faced one another** at Worcester in the west of England in 1651. | 0 |
 | seek refuge in ... | 在 ... 寻求庇护 | Over the following six weeks he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before **seeking refuge in** France. | 1 |
 | request a meeting with ... | 请求与 ... 会面 | Years later, after his restoration as king, the 50-year-old Charles II **requested a meeting with** the writer and diarist Samuel Pepys. | 0 |
 | commit ... to paper | 把 ... 写下来 | His intention when asking Pepys to **commit his story to paper** was to ensure that this most extraordinary episode was never forgotten. | 0 |
-| settle down | 安顿下来<br>定居 | As the king and secretary **settled down** (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be beyond hope of recovery, I began to think of the best way of saving myself.' | 0 |
+| settle down | 安顿下来 | As the king and secretary **settled down** (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be beyond hope of recovery, I began to think of the best way of saving myself.' | 0 |
 | set in train | 使开始进行 | As well as retelling it to anyone who would listen, causing eye-rolling among courtiers, he **set in train** a series of initiatives to memorialise it. | 0 |
-| pull off | 成功做成<br>完成 | It is hard to imagine many other kings marking the lowest point in their life so enthusiastically, or indeed **pulling off** such an escape in the first place. | 0 |
+| pull off | 成功做成 | It is hard to imagine many other kings marking the lowest point in their life so enthusiastically, or indeed **pulling off** such an escape in the first place. | 0 |
 | steer clear of ... | 避开 ... | His pacey, readable prose **steers deftly clear of** modern idioms and elegantly brings to life the details of the great tale. | 0 |
-| escape from ... | 摆脱 ...<br>逃离 ... | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to **escape from** tight corners help form him? | 1 |
-| do justice to ... | 公正对待 ...<br>充分体现 ... | Instead its depiction of Charles II in his final years as an ineffective, pleasure-loving monarch doesn't **do justice to** the man (neither is it accurate), or to the complexity of his character. | 0 |
+| escape from ... | 逃离 ... | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to **escape from** tight corners help form him? | 1 |
+| do justice to ... | 公正对待 ... | Instead its depiction of Charles II in his final years as an ineffective, pleasure-loving monarch doesn't **do justice to** the man (neither is it accurate), or to the complexity of his character. | 0 |
 | over the following six weeks | 在随后的六周里 | **Over the following six weeks** he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before seeking refuge in France. | 0 |
 | in some way | 以某种方式 | The days and nights spent in hiding must have affected him **in some way**. | 0 |
 | ever after | 从此以后一直 | This makes it all the more interesting that Charles II himself loved the story so much **ever after**. | 0 |

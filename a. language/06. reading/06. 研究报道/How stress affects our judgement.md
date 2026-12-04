@@ -66,10 +66,10 @@ The good news, however, is that positive emotions, such as hope, are ==contagiou
 | likelihood of ... | ... 的可能性 | In contrast, stress didn't change how they responded to good news (such as learning that the **likelihood of** card fraud was lower than they'd thought). | 1 |
 | a wave of ... | 一波 ... | After a stressful public event, such as a natural disaster or major financial crash, there is often **a wave of** alarming information in traditional and social media, which individuals become very aware of. | 0 |
 | agents of change | 变革推动者 | Being aware of the close relationship between people's emotional state and how they process information can help us frame our messages more effectively and become conscientious **agents of change**. | 0 |
-| weigh up | 权衡<br>评估 | From medical decisions to financial and professional ones, we are all sometimes required to **weigh up** information under stressful conditions. | 1 |
-| attend to ... | 处理 ...<br>照料 ... | Other days can be hectic, with numerous life-threatening incidents to **attend to**; they'll enter burning homes to rescue trapped residents, and assist with medical emergencies. | 1 |
-| arrive at ... | 到达 ...<br>得出 ... | This is how we **arrived at** these results. | 0 |
-| take in | 理解、消化<br>包含、容纳<br>欺骗 | When we experience stressful events, a physiological change is triggered that causes us to **take in** warnings and focus on what might go wrong. | 1 |
+| weigh up | 权衡 | From medical decisions to financial and professional ones, we are all sometimes required to **weigh up** information under stressful conditions. | 1 |
+| attend to ... | 处理 ... | Other days can be hectic, with numerous life-threatening incidents to **attend to**; they'll enter burning homes to rescue trapped residents, and assist with medical emergencies. | 1 |
+| arrive at ... | 得出 ... | This is how we **arrived at** these results. | 0 |
+| take in | 理解、消化 | When we experience stressful events, a physiological change is triggered that causes us to **take in** warnings and focus on what might go wrong. | 1 |
 | feed on ... | 以 ... 为食 | Studies show that if we observe positive **feeds on** social media, such as images of a pink sunset, we are more likely to post uplifting messages ourselves. | 0 |
 | (be) powerful in ... | 在做 ... 方面很有力的 | The good news, however, is that positive emotions, such as hope, are contagious too, and are **powerful in** inducing people to act to find solutions. | 0 |
 | sure enough | 果然 | **Sure enough**, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence. | 0 |

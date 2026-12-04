@@ -53,7 +53,7 @@
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| take up | 开始从事<br>占用<br>接受<br>运送 | Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would **take up** professionally. | 1 |
+| take up | 开始从事 | Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would **take up** professionally. | 1 |
 | develop strong feelings | 产生强烈的感情 | In 1902, she **developed strong feelings** for a musician who played the cello, Arnold Trowell, although her feelings were not, for the most part, returned. | 0 |
 | for the most part | 大部分 | In 1902, she developed strong feelings for a musician who played the cello, Arnold Trowell, although her feelings were not, **for the most part**, returned. | 0 |
 | set AAA in BBB | 把 AAA 设定在 BBB | Their attempt to **set up as writers in** Paris was cut short by Murry's bankruptcy, which resulted from the failure of this and other journals. | 0 |

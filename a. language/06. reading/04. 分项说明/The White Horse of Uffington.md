@@ -101,7 +101,7 @@ The fact that geoglyphs can disappear easily, along with their associated ritual
 | glimpse into ... | 对 ... 的一瞥 | These giant carvings are a fascinating **glimpse into** the minds of their creators and how they viewed the landscape in which they lived. | 1 |
 | take place | 发生 | The cutting of huge figures or 'geoglyphs' into the earth of English hillsides has **taken place** for more than 3,000 years. | 0 |
 | stretch back | 向过去追溯 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must **stretch back** over millennia. | 1 |
-| melt into ... | 融入 ...<br>渐渐变成 ... | The elegant creature almost **melts into** the landscape. | 0 |
+| melt into ... | 融入 ... | The elegant creature almost **melts into** the landscape. | 0 |
 | differently shaped | 形状不同的 | Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a **different shape** to the original geoglyph. | 0 |
 | in one case at least | 至少在一个例子中 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, **in one case at least**, must stretch back over millennia. | 0 |
 | ...or so | 大约 | Although the majority of these geoglyphs date within the last 300 years **or so**, there are one or two that are much older. | 0 |

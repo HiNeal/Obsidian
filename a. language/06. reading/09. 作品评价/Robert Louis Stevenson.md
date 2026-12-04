@@ -74,16 +74,16 @@
 | --- | --- | --- | --- |
 | one of the few ... | 为数不多的 ... 之一 | **one of the few** writers familiar from his initials alone | 0 |
 | almost religious importance | 近乎宗教般的重要性 | a writer of **almost religious importance** | 0 |
-| be relied on to ... | 可以确信会 ...<br>==被指望去 ...== | the critical pendulum can **be relied on to** swing back again | 0 |
-| swing back | 往回摆<br>==反弹== | the critical pendulum can be relied on to **swing back** again | 4 |
+| be relied on to ... | 被指望去 ... | the critical pendulum can **be relied on to** swing back again | 0 |
+| swing back | 反弹 | the critical pendulum can be relied on to **swing back** again | 4 |
 | linguistic fireworks | 语言上的炫目表现 | a mere master of **linguistic fireworks** | 0 |
 | moral depth | 道德深度 | who lacked **moral depth** | 0 |
-| served to ... | 用来 ...<br>==起到 ... 的作用== | and **served to** distract from the inadequacy of his ideas | 4 |
-| found favour | 受到青睐<br>==受欢迎== | has often not **found favour** in the land of his birth | 4 |
-| collides with ... | ==与 ... 相冲突==<br>与 ... 相撞 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
+| served to ... | 起到 ... 的作用 | and **served to** distract from the inadequacy of his ideas | 4 |
+| found favour | 受欢迎 | has often not **found favour** in the land of his birth | 4 |
+| collides with ... | 与 ... 相冲突 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
 | radical tradition | 激进的传统 | the strong **radical tradition** in Scotland | 5 |
-| stick in the throat | ==令人难以接受==<br>卡在喉咙里 | Stevenson tends to **stick in the throat** even of those writers | 0 |
-| spit ... out | 把 ... 吐出来<br>==排斥 ...== | those writers who would like to **spit** him **out** | 0 |
+| stick in the throat | 令人难以接受 | Stevenson tends to **stick in the throat** even of those writers | 0 |
+| spit ... out | 排斥 ... | those writers who would like to **spit** him **out** | 0 |
 | determined critic | 坚决的批评者 | Galsworthy, who began as a **determined critic** | 0 |
 | cross the ages | 跨越时代 | it was through him that Stevenson has managed to **cross the ages** | 0 |
 | inherent talent | 与生俱来的天赋 | this is not the same thing at all as **inherent talent** | 0 |

@@ -70,9 +70,9 @@ Roman tunnel projects were carefully planned and carried out. The length of time
 | --- | --- | --- | --- |
 | traces of ... | ... 的痕迹 | **Traces of** such tunnels used to mine gold can still be found at the Dolaucothi mines in Wales. | 1 |
 | not uncommon | 并不少见的 | Progress through hard rock could be very slow, and it was **not uncommon** for tunnels to take years, if not decades, to be built. | 0 |
-| pass on | 传递<br>转交 | They later **passed on** their knowledge to the Romans, who also used the qanat method to construct water-supply tunnels for agriculture. | 1 |
+| pass on | 传递 | They later **passed on** their knowledge to the Romans, who also used the qanat method to construct water-supply tunnels for agriculture. | 1 |
 | (be) equipped with ... | 配备有 ... 的 | The shafts were **equipped with** handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid. | 0 |
-| pass over | 越过<br>忽略 | The Romans dug tunnels for their roads using the counter-excavation method, whenever they encountered obstacles such as hills or mountains that were too high for roads to **pass over**. | 1 |
+| pass over | 越过 | The Romans dug tunnels for their roads using the counter-excavation method, whenever they encountered obstacles such as hills or mountains that were too high for roads to **pass over**. | 1 |
 | (be) determined by ... | 由 ... 决定 | When the sole purpose of a tunnel was mineral extraction, construction required less planning, as the tunnel route was **determined by** the mineral vein. | 1 |
 | require less ... | 需要更少的 ... | When the sole purpose of a tunnel was mineral extraction, construction **required less** planning, as the tunnel route was determined by the mineral vein. | 0 |
 | progress through ... | 逐步经过 ... | **Progress through** hard rock could be very slow, and it was not uncommon for tunnels to take years, if not decades, to be built. | 1 |

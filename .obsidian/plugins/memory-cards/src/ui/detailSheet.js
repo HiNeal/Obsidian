@@ -50,7 +50,8 @@ class DetailSheet {
       el.createDiv({ cls: "mc-peek-label", text: label });
       el.createDiv(cls).innerHTML = toHtml(text);
     };
-    addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
+    // 第一行已显示语块时, 详情卡不再重复
+    if (this.view.store.topLine !== "phrase") addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
     addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
     addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
     addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);

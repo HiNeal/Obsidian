@@ -47,7 +47,7 @@
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | piece together | 拼凑起来 | Thousands of sound paths in the ocean can be **pieced together** into a map of global ocean temperatures | 0 |
-| set off | 出发<br>引发<br>触发<br>==引爆== | The researchers **set off** an underwater explosion and learned that it was detected easily by receivers 3,200 kilometres away. | 0 |
+| set off | 引爆 | The researchers **set off** an underwater explosion and learned that it was detected easily by receivers 3,200 kilometres away. | 0 |
 | until quite recently | 直到不久前 | The oceans cover more than 70 per cent of the planet's surface, yet **until quite recently** we knew less about their depths than about the surface of the Moon. | 0 |
 
 # 同义改写

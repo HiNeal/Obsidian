@@ -104,19 +104,19 @@ In his final years, Moore created the Henry Moore Foundation to promote art appr
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| experiment with ... | 试验 ...<br>尝试 ... | Around this time, Moore moved away from the human figure to **experiment with** abstract shapes. | 0 |
+| experiment with ... | 试验 ... | Around this time, Moore moved away from the human figure to **experiment with** abstract shapes. | 0 |
 | shortage of ... | ... 的短缺 | A **shortage of** materials forced him to focus on drawing. | 0 |
 | a series of ... | 一系列的 ... | In 1942, he returned to Castleford to make **a series of** sketches of the miners who worked there. | 0 |
 | work of art | 艺术品 | These were rare examples of Moore's use of the male figure and owe something to his visit to Greece in 1951, when he had the opportunity to study ancient **works of art**. | 1 |
 | (be) awarded ... | 被授予 ... | At the end of that year, he passed the sculpture examination and was **awarded** a scholarship to the Royal College of Art in London. | 1 |
-| turn away from ... | ==背离 ...==<br>不再面对 ... | As he became increasingly interested in these 'primitive' forms of art, he **turned away from** European sculptural traditions. | 0 |
-| turn away | 转身离开<br>拒绝让 AAA 进入 | As he became increasingly interested in these 'primitive' forms of art, he **turned away** from European sculptural traditions. | 0 |
+| turn away from ... | 背离 ... | As he became increasingly interested in these 'primitive' forms of art, he **turned away from** European sculptural traditions. | 0 |
+| turn away | 转身离开 | As he became increasingly interested in these 'primitive' forms of art, he **turned away** from European sculptural traditions. | 0 |
 | (be) impressed by ... | 对 ... 印象深刻的 | When he visited the Trocadero Museum in Paris, he was **impressed by** a cast of a Mayan sculpture of the rain spirit. | 0 |
-| draw up | 起草<br>制定 | It was a male reclining figure with its knees **drawn up** together, and its head at a right angle to its body. | 1 |
-| start as ... | 最初是 ...<br>起初表现为 ... | Moore's exceptional talent soon gained recognition, and in 1926 he **started work as** a sculpture instructor at the Royal College. | 0 |
+| draw up | 屈起 | It was a male reclining figure with its knees **drawn up** together, and its head at a right angle to its body. | 1 |
+| start as ... | 最初是 ... | Moore's exceptional talent soon gained recognition, and in 1926 he **started work as** a sculpture instructor at the Royal College. | 0 |
 | calls for ... | 对 ... 的呼吁 | There were **calls for** his resignation from the Royal College, and the following year, when his contract expired, he left to start a sculpture department at the Chelsea School of Art in London. | 1 |
-| focus on ... | 专注于 ...<br>聚焦于 ... | A shortage of materials forced him to **focus on** drawing. | 0 |
-| signify a dramatic change | 标志着重大变化<br>意味着显著转变 | The resulting work **signifies a dramatic change** in Moore's style, away from the experimentation of the 1930s towards a more natural and humanistic subject matter. | 0 |
+| focus on ... | 专注于 ... | A shortage of materials forced him to **focus on** drawing. | 0 |
+| signify a dramatic change | 标志着重大变化 | The resulting work **signifies a dramatic change** in Moore's style, away from the experimentation of the 1930s towards a more natural and humanistic subject matter. | 0 |
 | achieve international critical acclaim | 获得国际评论界的高度赞誉 | Moore was the first modern English sculptor to **achieve international critical acclaim** and he is still regarded as one of the most important sculptors of the 20th century. | 0 |
 | comply with ... | 遵守 ... | After leaving school, Moore hoped to become a sculptor, but instead he **complied with** his father's wish that he train as a schoolteacher. | 1 |
 | at a right angle to ... | 与 ... 成直角 | It was a male reclining figure with its knees drawn up together, and its head **at a right angle to** its body. | 0 |

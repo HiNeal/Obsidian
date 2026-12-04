@@ -1,5 +1,5 @@
 const { PluginSettingTab, Setting } = require("obsidian");
-const { AUTO_CARD_CATEGORIES } = require("./constants");
+const { AUTO_CARD_CATEGORIES, TOP_LINE_MODES } = require("./constants");
 
 class MemoryCardsSettingTab extends PluginSettingTab {
   constructor(app, plugin) {
@@ -16,6 +16,16 @@ class MemoryCardsSettingTab extends PluginSettingTab {
         .setValue(this.plugin.store.memoryHints)
         .onChange(async value => {
           this.plugin.setMemoryHints(value);
+          await this.plugin.store.flush();
+        }));
+    new Setting(this.containerEl)
+      .setName("第一行显示")
+      .setDesc("卡片第一行显示单词或语块 (语块即意群)")
+      .addDropdown(dropdown => dropdown
+        .addOptions(TOP_LINE_MODES)
+        .setValue(this.plugin.store.topLine)
+        .onChange(async value => {
+          this.plugin.setTopLine(value);
           await this.plugin.store.flush();
         }));
     for (const { key, label } of AUTO_CARD_CATEGORIES) {

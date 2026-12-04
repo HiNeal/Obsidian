@@ -102,10 +102,10 @@ G   The kingdom of Mapungubwe was already in decline by the late 13th century,
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| place stress on ... | 强调 ...<br>重视 ... | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
+| place stress on ... | 给 ... 施加压力 | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
 | (be) located in ... | 位于 ... 的 | **Located in** southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE | 0 |
 | (be) indicated by ... | 由 ... 表明的 | Occupation on the hill dates from the 11th century and the entire complex was surrounded by a wooden palisade, as **indicated by** postholes made in the rock. | 0 |
-| spread out | 展开<br>散开 | The rest of the community lived in mud and thatch housing **spread out** below the hill, although there is one stone structure here. | 1 |
+| spread out | 散开 | The rest of the community lived in mud and thatch housing **spread out** below the hill, although there is one stone structure here. | 1 |
 | dotted around | 散布在各处的 | There were some grander residences **dotted around** the outskirts of Babandyanalo, and these probably belonged to male relatives of the king. | 1 |
 | (be) made from ... | 由 ... 制成的 | Other discoveries include small jewellery items **made from** locally sourced copper. | 0 |
 | (be) dated to ... | 被断定属于 ... 时期的 | These objects were all found at the royal burial site and **date to** c. | 0 |

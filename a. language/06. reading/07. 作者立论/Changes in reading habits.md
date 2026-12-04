@@ -123,7 +123,7 @@ There's an old rule in neuroscience that does not ==alter== with age: use it or 
 | browse through ... | 浏览 ... | Ziming Liu from San Jose State University has conducted a series of studies which indicate that the 'new norm' in reading is skimming, involving word-spotting and **browsing through** the text. | 0 |
 | incentivize a retreat to ... | 促使退回到 ... | It **incentivizes a retreat to** the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas. | 0 |
 | use it or lose it | 用进废退 | There's an old rule in neuroscience that does not alter with age: **use it or lose it**. | 0 |
-| (be) applied to ... | 被应用于 ...<br>被涂抹在 ... | It is a very hopeful principle when **applied to** critical thought in the reading brain because it implies choice. | 0 |
+| (be) applied to ... | 被应用于 ... | It is a very hopeful principle when **applied to** critical thought in the reading brain because it implies choice. | 0 |
 | under threat | 受到威胁的 | Research surfacing in many parts of the world now cautions that each of these essential 'deep reading' processes may be **under threat** as we move into digital-based modes of reading. | 0 |
 | in this hinge moment | 在这一关键转折时刻 | **In this hinge moment** between print and digital cultures, society needs to confront what is diminishing in the expert reading circuit, what our children and older students are not developing, and what we can do about it. | 1 |
 | in chronological order | 按时间先后顺序 | Results indicated that students who read on print were superior in their comprehension to screen-reading peers, particularly in their ability to sequence detail and reconstruct the plot **in chronological order**. | 0 |

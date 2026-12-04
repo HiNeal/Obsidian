@@ -86,10 +86,10 @@ G  The company itself is based at Imperial College London, although Janssen, it
 | (be) absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
 | selling point | 卖点 | Its main **selling point** is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. | 0 |
 | live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
-| aim at ... | 瞄准 ...<br>针对 ...<br>旨在 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
+| aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
 | vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
 | according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
-| depend on ... | 取决于 ...<br>依靠 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
+| depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
 | constant supply of ... | ... 的持续供应 | E The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a **constant supply of** water to people living off the grid in rural parts of the US. | 1 |
 | in operation | 在运转的 | The first commercial versions of the Desolenator are expected to be **in operation** in India early next year, after field tests are carried out. | 0 |
 | on a daily basis | 每天 | They would put the Desolena tor on their roof and hook it up to their municipal supply and they would get very reliable drinking water **on a daily basis**,' Janssen says. | 0 |

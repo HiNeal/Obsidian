@@ -73,19 +73,19 @@
 | household consumption | 家庭消费量 | **Average annual household consumption** of forest fruit had fallen | 0 |
 | (be) present in ... | 在 ... 中出现的 | This was the view **presented in** a seminal paper, Valuation of an Amazonian Rainforest, published in Nature in 1989. | 1 |
 | (be) covered with ... | 被 ... 覆盖的 | His land, an hour’s walk from the Rio Capim, is almost entirely **covered with** primary forest. | 0 |
-| start from scratch | ==从零开始==<br>从头做起 | The only way to find out, Shanley decided, was to **start from scratch** with a scientific study. | 0 |
-| find out | 查明<br>发现 | The only way to **find out**, Shanley decided, was to start from scratch with a scientific study. | 0 |
-| made little sense | 几乎讲不通; 没什么道理 | selling piquia trees to loggers for a few dollars **made little sense** | 0 |
+| start from scratch | 从零开始 | The only way to find out, Shanley decided, was to **start from scratch** with a scientific study. | 0 |
+| find out | 查明 | The only way to **find out**, Shanley decided, was to start from scratch with a scientific study. | 0 |
+| made little sense | 几乎讲不通 | selling piquia trees to loggers for a few dollars **made little sense** | 0 |
 | following ... | 在 ... 之后 | In 1994, one household collected 3,654 uxi fruits; the **following** year, none at all. | 0 |
-| sold off | 卖掉; 低价抛售 | communities downstream had already **sold off** large blocks of forest | 0 |
+| sold off | 卖掉 | communities downstream had already **sold off** large blocks of forest | 0 |
 | in the face of ... | 面对 ... | **In the face of** floods, climate-mitigation strategies have often been overlooked, says Yanira Pineda, a senior sustainability coordinator. | 0 |
 | had no measure of ... | 对 ... 无从衡量 | But, in the face of aggressive tactics from the logging companies, they **had no measure of** the trees’ financial worth. | 0 |
 | carried out | 被执行的 | Roman tunnel projects were carefully planned and **carried out**. | 0 |
 | weigh their catch | 称量他们的猎获物 | Shanley’s team persuaded local hunters to **weigh their catch**, noting the trees under which the animals were caught. | 0 |
-| getting a handle on | 摸清; 把握 | the team was **getting a handle on** which trees were worth keeping | 0 |
-| lie in ... | ==在于 ...==<br>存在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
+| getting a handle on | 摸清 | the team was **getting a handle on** which trees were worth keeping | 0 |
+| lie in ... | 在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
 | much of | 大部分的 | something that is often ignored in **much of** the current research | 0 |
-| well received | 受欢迎; 受好评 | has been so **well received** (and well used) | 0 |
+| well received | 受好评 | has been so **well received** (and well used) | 0 |
 | on the contrary | 恰恰相反 | **On the contrary**, argues Shanley, they are critical for subsistence, something that is often ignored in much of the current research on NTFPs, which tends to focus on their commercial potential. | 0 |
 | at the request of ... | 应 ... 的要求 | The second edition was produced **at the request of** politicians in western Amazonia. | 0 |
 | far from ... | 远非 ... | Whether it would work for the caboclos was **far from** clear. | 0 |

@@ -626,4 +626,25 @@ test("b.connected.md 的全部解释表生成卡片且不影响 a.phonemes.md", 
   }
 });
 
+test("语块显示: 默认悬浮卡片, 非法值忽略, 保存后可读回", () => {
+  const { PrefsStore } = require("./src/store");
+  const { TOP_LINE_MODES, DEFAULT_TOP_LINE } = require("./src/constants");
+  assert.strictEqual(DEFAULT_TOP_LINE, "word");
+  assert.deepStrictEqual(Object.keys(TOP_LINE_MODES), ["word", "phrase"]);
+  const plugin = { saveData: () => Promise.resolve() };
+  const store = new PrefsStore(plugin, {});
+  assert.strictEqual(store.topLine, "word");
+  store.topLine = "phrase";
+  assert.strictEqual(store.topLine, "phrase");
+  store.topLine = "bogus";
+  assert.strictEqual(store.topLine, "phrase");
+  clearTimeout(store.timer);
+  const stored = new PrefsStore(plugin, { topLine: "phrase" });
+  assert.strictEqual(stored.topLine, "phrase");
+  clearTimeout(stored.timer);
+  const broken = new PrefsStore(plugin, { topLine: "nope" });
+  assert.strictEqual(broken.topLine, "word");
+  clearTimeout(broken.timer);
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

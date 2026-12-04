@@ -81,10 +81,10 @@ G   All of this raises questions of social acceptance, acknowledges Russell. '
 | --- | --- | --- | --- |
 | start from a very low base | 从很低的起点开始 | Any reintroduction will **start from a very low base**. | 0 |
 | (be) destined for ... | 预定用于 ... 的 | The wood came in the form of logs **destined for** boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus. | 0 |
-| go back to ... | 回到 ...<br>追溯到 ... | The use of elm is thought to **go back to** the Bronze Age, when it was widely used for tools. | 0 |
+| go back to ... | 追溯到 ... | The use of elm is thought to **go back to** the Bronze Age, when it was widely used for tools. | 0 |
 | appear to ... | 似乎 ... | Local factors **appear to** have contributed to their survival. | 0 |
 | (be) tolerant of ... | 能容忍 ... 的 | F Any prospect of the elm returning relies heavily on trees being either resistant to, or **tolerant of**, the disease. | 0 |
-| derive from ... | 源自 ...<br>得自 ... | This means a widespread reintroduction would involve existing or new hybrid strains **derived from** resistant, generally non-native elm species. | 1 |
+| derive from ... | 源自 ... | This means a widespread reintroduction would involve existing or new hybrid strains **derived from** resistant, generally non-native elm species. | 1 |
 | in the aftermath | 在事件之后 | **In the aftermath**, the elm, once so dominant in the British landscape, was largely forgotten. | 1 |
 | on the face of it | 从表面上看 | G All of this raises questions of social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native - are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more wary. '**On the face of it**, it seems like a good idea,' says Elliot. | 0 |
 | take hold | 开始滋生 | Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to **take hold**. | 0 |

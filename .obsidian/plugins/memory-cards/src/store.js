@@ -1,7 +1,7 @@
 // 持久化: 插件 data.json。每个卡组 (笔记路径) 一份学习偏好, 另有全局发音开关与最近卡组。
 // 写入合并 600ms 再落盘, 卸载时立即落盘。
 
-const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES } = require("./constants");
+const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES, TOP_LINE_MODES, DEFAULT_TOP_LINE } = require("./constants");
 
 class PrefsStore {
   constructor(plugin, data) {
@@ -40,6 +40,13 @@ class PrefsStore {
 
   get memoryHints() { return this.data.memoryHints !== false; }
   set memoryHints(value) { this.data.memoryHints = Boolean(value); this.save(); }
+
+  get topLine() { return TOP_LINE_MODES[this.data.topLine] ? this.data.topLine : DEFAULT_TOP_LINE; }
+  set topLine(value) {
+    if (!TOP_LINE_MODES[value]) return;
+    this.data.topLine = value;
+    this.save();
+  }
 
   autoCardsEnabled(category) { return this.data.autoCards[category] === true; }
 

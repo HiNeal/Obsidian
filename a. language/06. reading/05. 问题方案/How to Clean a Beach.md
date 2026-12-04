@@ -69,7 +69,7 @@
 | --- | --- | --- | --- |
 | take ... into account | 把 ... 考虑在内 | Factors **taken into account** include possible environmental destruction, such as damage to an oiled beach which is home to a breeding colony of seals or seabirds. | 0 |
 | scrape up ... | 把 ... 刮起来 | dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, **scraping up** the small lumps of solidified oil | 0 |
-| in favour of ... | 支持 ...<br>==有利于 ...== | In the end, the desire to safeguard the farm tipped the balance **in favour of** building tracks for bulldozers and earthmovers, which scooped up the oil from the beach. | 0 |
+| in favour of ... | 有利于 ... | In the end, the desire to safeguard the farm tipped the balance **in favour of** building tracks for bulldozers and earthmovers, which scooped up the oil from the beach. | 0 |
 
 # 同义改写
 

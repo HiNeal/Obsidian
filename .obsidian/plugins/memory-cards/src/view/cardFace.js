@@ -133,7 +133,18 @@ class CardFace {
 
   get hasPeek() {
     const c = this.card;
-    return Boolean(c && !c.paired && (c.english || c.phrase || c.examples || c.memory || c.synonyms));
+    return Boolean(c && !c.paired && (c.english || this.showPhrasePeek && c.phrase || c.examples || c.memory || c.synonyms));
+  }
+
+  /** 第一行显示语块时, 意群已在第一行, 悬浮卡不再重复显示。 */
+  get showPhrasePeek() { return this.topLine !== "phrase"; }
+
+  /** 第一行显示内容变化: 收起悬浮卡, 下一次渲染按新设置生成。 */
+  setTopLine(mode) {
+    if (this.topLine === mode) return;
+    this.topLine = mode;
+    this.peekCard = null;
+    this.hidePeek();
   }
 
   /** 开关只控制词根标记线与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
@@ -255,7 +266,7 @@ class CardFace {
       sec.body.innerHTML = text ? toHtml(text) : "";
       sec.el.toggleClass("is-hidden", !text);
     };
-    fill(this.peekPhrase, card.phrase, phraseHtml);
+    fill(this.peekPhrase, this.showPhrasePeek ? card.phrase : "", phraseHtml);
     fill(this.peekExamples, card.examples, phraseHtml);
     fill(this.peekMemory, card.memory, memoryHtml);
     fill(this.peekSyn, card.synonyms, englishHtml);
@@ -278,16 +289,22 @@ class CardFace {
     this.annotationEl.removeClass("is-ready");
     this.rootAnnotations = [];
     const word = this.wordEl.createSpan("mc-word-text");
-    let offset = 0;
-    const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
-    for (const [index, range] of ranges.entries()) {
-      word.appendText(card.word.slice(offset, range.start));
-      const mark = word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
-      offset = range.end;
+    // 第一行可选显示语块 (意群): 有语块时整行换成语块, 不画词根线; 没有语块的卡仍显示单词
+    const showPhrase = this.topLine === "phrase" && !card.paired && Boolean(card.phrase);
+    if (showPhrase) {
+      word.innerHTML = phraseHtml(card.phrase);
+    } else {
+      let offset = 0;
+      const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
+      for (const [index, range] of ranges.entries()) {
+        word.appendText(card.word.slice(offset, range.start));
+        word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
+        offset = range.end;
+      }
+      word.appendText(card.word.slice(offset));
     }
-    word.appendText(card.word.slice(offset));
     if (dictation) word.addClass("mc-mask");
-    this.wordEl.toggleClass("is-multi", /\s/.test(card.word));
+    this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word));
 
     // 英英对仗卡 (题目表达 | 原文表达) 的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);

@@ -202,6 +202,16 @@ class MemoryCardsPlugin extends Plugin {
     }
   }
 
+  /** 语块显示位置变化: 已打开的卡片页重绘当前卡 (保留当前词与揭晓状态)。 */
+  setTopLine(value) {
+    this.store.topLine = value;
+    for (const leaf of this.app.workspace.getLeavesOfType(VIEW_TYPE)) {
+      const view = leaf.view;
+      if (!view.face || !view.session) continue;
+      view.render({ keepReveal: true, deferLayout: false, save: false });
+    }
+  }
+
   markCardLeaf(leaf) {
     if (leaf) this.wasCardLeaf.set(leaf, Date.now());
   }
@@ -306,6 +316,10 @@ const LIMITS = Object.freeze({
 
 const RECENT_LIMIT = 6;
 
+// 卡片第一行 (上半区) 显示的内容: word 单词 | phrase 语块 (意群)。全局保存, 改默认值只改这里。
+const TOP_LINE_MODES = Object.freeze({ word: "单词", phrase: "语块" });
+const DEFAULT_TOP_LINE = "word";
+
 // 动效时长 (毫秒)。系统开启「减弱动态效果」时全部缩短。
 const MOTION = Object.freeze({
   outTap: 110,
@@ -321,7 +335,7 @@ const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT,
+  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };
 
 },
@@ -410,11 +424,11 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   if (isExplain) meaning = names.indexOf("解释");
   const original = names.indexOf("原文表达");
   if (meaning < 0 && original < 0) return null;
-  const word = names[0] === "意群" && names.length > 1 ? 1 : 0;
+  const word = (names[0] === "意群" || names[0] === "语块") && names.length > 1 ? 1 : 0;
   const score = names.indexOf(SCORE_HEADER);
   // 悬浮卡片用: 英意 (旧表头「拆解」) 与意群; 意群就是词头列时不重复展示
   const english = names.findIndex((n) => n === "英意" || n === "拆解");
-  const phraseCol = names.indexOf("意群");
+  const phraseCol = names.findIndex((n) => n === "意群" || n === "语块");
   const phrase = phraseCol === word ? -1 : phraseCol;
   const memory = names.indexOf("记忆");
   const examples = names.indexOf("例子");
@@ -1207,7 +1221,7 @@ module.exports = { ROOT_BASE_PATH, BASE_SOURCES, createRootIndex, resolveRootHin
 // 持久化: 插件 data.json。每个卡组 (笔记路径) 一份学习偏好, 另有全局发音开关与最近卡组。
 // 写入合并 600ms 再落盘, 卸载时立即落盘。
 
-const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES } = require("./constants");
+const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES, TOP_LINE_MODES, DEFAULT_TOP_LINE } = require("./constants");
 
 class PrefsStore {
   constructor(plugin, data) {
@@ -1246,6 +1260,13 @@ class PrefsStore {
 
   get memoryHints() { return this.data.memoryHints !== false; }
   set memoryHints(value) { this.data.memoryHints = Boolean(value); this.save(); }
+
+  get topLine() { return TOP_LINE_MODES[this.data.topLine] ? this.data.topLine : DEFAULT_TOP_LINE; }
+  set topLine(value) {
+    if (!TOP_LINE_MODES[value]) return;
+    this.data.topLine = value;
+    this.save();
+  }
 
   autoCardsEnabled(category) { return this.data.autoCards[category] === true; }
 
@@ -1304,7 +1325,7 @@ module.exports = { PrefsStore };
 },
 "settings": function (module, exports, require) {
 const { PluginSettingTab, Setting } = require("obsidian");
-const { AUTO_CARD_CATEGORIES } = require("./constants");
+const { AUTO_CARD_CATEGORIES, TOP_LINE_MODES } = require("./constants");
 
 class MemoryCardsSettingTab extends PluginSettingTab {
   constructor(app, plugin) {
@@ -1321,6 +1342,16 @@ class MemoryCardsSettingTab extends PluginSettingTab {
         .setValue(this.plugin.store.memoryHints)
         .onChange(async value => {
           this.plugin.setMemoryHints(value);
+          await this.plugin.store.flush();
+        }));
+    new Setting(this.containerEl)
+      .setName("第一行显示")
+      .setDesc("卡片第一行显示单词或语块 (语块即意群)")
+      .addDropdown(dropdown => dropdown
+        .addOptions(TOP_LINE_MODES)
+        .setValue(this.plugin.store.topLine)
+        .onChange(async value => {
+          this.plugin.setTopLine(value);
           await this.plugin.store.flush();
         }));
     for (const { key, label } of AUTO_CARD_CATEGORIES) {
@@ -2454,6 +2485,7 @@ class CardView extends ItemView {
     if (!card) this.renderEmpty();
     else {
       this.face.setMemoryHints(this.store.memoryHints);
+      this.face.setTopLine(this.store.topLine);
       this.face.render(card, { dictation: prefs.dictation, review: prefs.review && !prefs.dictation });
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });
@@ -3193,7 +3225,8 @@ class DetailSheet {
       el.createDiv({ cls: "mc-peek-label", text: label });
       el.createDiv(cls).innerHTML = toHtml(text);
     };
-    addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
+    // 第一行已显示语块时, 详情卡不再重复
+    if (this.view.store.topLine !== "phrase") addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
     addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
     addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
     addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
@@ -3352,7 +3385,18 @@ class CardFace {
 
   get hasPeek() {
     const c = this.card;
-    return Boolean(c && !c.paired && (c.english || c.phrase || c.examples || c.memory || c.synonyms));
+    return Boolean(c && !c.paired && (c.english || this.showPhrasePeek && c.phrase || c.examples || c.memory || c.synonyms));
+  }
+
+  /** 第一行显示语块时, 意群已在第一行, 悬浮卡不再重复显示。 */
+  get showPhrasePeek() { return this.topLine !== "phrase"; }
+
+  /** 第一行显示内容变化: 收起悬浮卡, 下一次渲染按新设置生成。 */
+  setTopLine(mode) {
+    if (this.topLine === mode) return;
+    this.topLine = mode;
+    this.peekCard = null;
+    this.hidePeek();
   }
 
   /** 开关只控制词根标记线与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
@@ -3474,7 +3518,7 @@ class CardFace {
       sec.body.innerHTML = text ? toHtml(text) : "";
       sec.el.toggleClass("is-hidden", !text);
     };
-    fill(this.peekPhrase, card.phrase, phraseHtml);
+    fill(this.peekPhrase, this.showPhrasePeek ? card.phrase : "", phraseHtml);
     fill(this.peekExamples, card.examples, phraseHtml);
     fill(this.peekMemory, card.memory, memoryHtml);
     fill(this.peekSyn, card.synonyms, englishHtml);
@@ -3497,16 +3541,22 @@ class CardFace {
     this.annotationEl.removeClass("is-ready");
     this.rootAnnotations = [];
     const word = this.wordEl.createSpan("mc-word-text");
-    let offset = 0;
-    const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
-    for (const [index, range] of ranges.entries()) {
-      word.appendText(card.word.slice(offset, range.start));
-      const mark = word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
-      offset = range.end;
+    // 第一行可选显示语块 (意群): 有语块时整行换成语块, 不画词根线; 没有语块的卡仍显示单词
+    const showPhrase = this.topLine === "phrase" && !card.paired && Boolean(card.phrase);
+    if (showPhrase) {
+      word.innerHTML = phraseHtml(card.phrase);
+    } else {
+      let offset = 0;
+      const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
+      for (const [index, range] of ranges.entries()) {
+        word.appendText(card.word.slice(offset, range.start));
+        word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
+        offset = range.end;
+      }
+      word.appendText(card.word.slice(offset));
     }
-    word.appendText(card.word.slice(offset));
     if (dictation) word.addClass("mc-mask");
-    this.wordEl.toggleClass("is-multi", /\s/.test(card.word));
+    this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word));
 
     // 英英对仗卡 (题目表达 | 原文表达) 的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);

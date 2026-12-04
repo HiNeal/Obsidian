@@ -88,9 +88,9 @@ If climate change were to lead to their ==extinction==, this would mean not only
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| suffer from ... | 患有 ...<br>遭受 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
-| resort to ... | 诉诸 ...<br>求助于 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
-| take into consideration | 把 ... 纳入考虑<br>考虑到 ... | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
+| suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
+| resort to ... | 诉诸 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
+| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
 | (be) perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
 | miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
 | form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |

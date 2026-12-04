@@ -134,16 +134,16 @@ The time seems right for ==abandoning== the naive notions of ==intelligent== des
 | (be) unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
 | (be) limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
 | propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
-| jump off from ... | 从 ... 起跳<br>以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
+| jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
 | make of ... | 看待 ... | What are we to **make of** this story? | 1 |
-| result from ... | 由 ... 造成<br>来自 ... | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
+| result from ... | 由 ... 造成 | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
 | pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
-| arise from ... | 由 ... 引起<br>因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
-| give lie to ... | 揭穿 ...<br>证明 ... 不实 | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
+| arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
+| give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
 | claim that ... | ... 的断言 | Such examples give lie to the **claim that** ingenious, designing minds are responsible for human creativity and invention. | 0 |
 | (be) advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
-| refrain from ... | 克制不做 ...<br>避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
-| hold that ... | 认为 ...<br>主张 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
+| refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
+| hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
 | (be) constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
 | phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
 | naive notions of ... | ... 的天真观念 | The time seems right for abandoning the **naive notions of** intelligent design and genius, and for scientifically exploring the true origins of creative behavior. | 1 |

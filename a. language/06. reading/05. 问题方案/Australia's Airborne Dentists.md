@@ -50,7 +50,7 @@
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| specialise in ... | 专攻 ...<br>专营 ... | While dentists in town or city centres can **specialise in** certain types of treatment, RFDS dentists need to be 'all-rounders'. | 1 |
+| specialise in ... | 专攻 ... | While dentists in town or city centres can **specialise in** certain types of treatment, RFDS dentists need to be 'all-rounders'. | 1 |
 | resistance to ... | 对 ... 的抵抗 | These illnesses can in turn lead to a lowered **resistance to** infection, including gum and other oral infections. | 1 |
 | put up with ... | 忍受 ... | Because of infrequent dentist visits, patients in these areas often need to **put up with** their dental problems before they can get treatment. | 0 |
 | (be) able to do | 能够做 ... 的 | They need to be **able to do** all kinds of dental procedures, as they don't have the ability to refer patients to more specialised dentists. | 0 |

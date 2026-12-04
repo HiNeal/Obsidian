@@ -58,10 +58,10 @@ A chance discovery in New Zealand has challenged the country’s recorded histor
 | --- | --- | --- | --- |
 | concrete evidence | 确凿证据 | Implausible, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of **concrete evidence** that demands such a drastic re-evaluation of history. | 0 |
 | originate in ... | 起源于 ... | As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had **originated in** the top of the skull. | 0 |
-| come across | ==偶然遇到==<br>给人 AAA 印象 | The Maori people have been living in the country for at least 800 years and scientists frequently **come across** human remains of considerable age. | 0 |
+| come across | 偶然遇到 | The Maori people have been living in the country for at least 800 years and scientists frequently **come across** human remains of considerable age. | 0 |
 | scrape aside | 刮到一边 | But as he **scraped aside** a stone he realised that it was a human bone, something quite new in his experience. | 1 |
 | shed light on ... | 阐明 ... | And if this is the case, it is possible that better understanding of these purposes might **shed light on** the true purpose of our own dreams. | 0 |
-| account for ... | ==解释 ...==<br>占 ... (比例)<br>说明 ... 的下落 | How then do we **account for** the Ruamahanga skull, which appears to be about 100 years older than that? | 1 |
+| account for ... | 解释 ... | How then do we **account for** the Ruamahanga skull, which appears to be about 100 years older than that? | 1 |
 | at last | 终于 | **At last**, the team was getting a handle on which trees were worth keeping, and which could reasonably be sold. | 0 |
 
 # 同义改写

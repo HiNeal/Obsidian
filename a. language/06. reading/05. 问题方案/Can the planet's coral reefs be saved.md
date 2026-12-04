@@ -75,7 +75,7 @@ F    Research in these ==fields== is being conducted in laboratories around th
 | thrive in ... | 在 ... 中茁壮成长 | Samples of the planet’s most spectacular corals – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant tank along with fish that **thrive in** their presence: blue tang, clownfish and many others. | 1 |
 | (be) dedicated to ... | 致力于 ... 的 | The reef is in the zoo’s new gallery, Tiny Giants, which is **dedicated to** the minuscule invertebrate creatures that sustain life across the planet. | 0 |
 | (be) composed of ... | 由 ... 构成 | B Corals are **composed of** tiny animals, known as polyps, with tentacles for capturing small marine creatures in the sea water. | 1 |
-| (be) dismissed by ... | 被 ... 驳回<br>遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
+| (be) dismissed by ... | 遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
 | pinpoint hardy types of ... | 准确找出耐受力强的 ... 类型 | E However, scientists are trying to **pinpoint hardy types of** coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. | 0 |
 | all is not well with ... | ... 情况不妙 | Coral reefs are dying and they are telling us that **all is not well with** our planet.’ | 0 |
 

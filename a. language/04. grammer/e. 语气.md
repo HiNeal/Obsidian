@@ -28,11 +28,14 @@
 
 ## 1. 与事实相反的假设
 
-| 虚拟时间       | if 条件句谓语        | 主句谓语                             |
-| -------------- | -------------------- | ------------------------------------ |
-| 和现在事实相反 | v-ed / were          | would/should/might/could + v         |
-| 和过去事实相反 | had v-ed-en          | would/should/might/could + have v-ed-en |
-| 和未来事实相反 | should + v / were to | would/should/might/could + v         |
+| 语义解释 | if 条件句谓语 | 主句谓语 |
+| --- | --- | --- |
+| **现在要是** xxx（和现在事实相反, 实际不是） | v-ed / were | would/should/might/could + v |
+| **当时要是** xxx（和过去事实相反, 实际没有） | had v-ed-en | would/should/might/could + have v-ed-en |
+| **将来要是** xxx（对将来的假设, 不太可能） | should + v / were to + v | would/should/might/could + v |
+
+- should 表示"万一", 可能性还有一点; were to 表示"几乎不可能", 语气更强。
+- 如果是 I / we 做主语, 多用 should 表示"就会"; 其他人称用 would。
 
 If I saw the rabbit now, I would bite him.  // 如果我现在看到兔子, 我就咬他。
 

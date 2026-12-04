@@ -80,15 +80,15 @@ It seems that the more we find out about past societies, the more our preconcept
 | --- | --- | --- | --- |
 | one way or another | 无论如何 | **One way or another**, the H. naledi story is going to be an example of letting our preconceptions get in the way of the evidence. | 0 |
 | discern the common threads | 辨认共同线索 | But because there are so many species and eras involved, it's hard to **discern the common threads** linking them. | 0 |
-| draw out | 拉长<br>引出<br>提取 | However, I do think it's possible to **draw out** some overall messages from the blizzard of archaeological Finds in recent years. | 0 |
-| stand out | 突出<br>显眼 | Two things **stand out** to me. | 1 |
-| upend the notion ... | 推翻 ... 这一观念<br>颠覆 ... 这一看法 | For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – **upending the old notion** that such environments were only settled by modern humans around 3,600 years ago. | 0 |
+| draw out | 引出 | However, I do think it's possible to **draw out** some overall messages from the blizzard of archaeological Finds in recent years. | 0 |
+| stand out | 突出 | Two things **stand out** to me. | 1 |
+| upend the notion ... | 推翻 ... 这一观念 | For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – **upending the old notion** that such environments were only settled by modern humans around 3,600 years ago. | 0 |
 | (be) typical of ... | 是 ... 典型特征的 | However, it had quite a small brain, **typical of** older hominins – and was therefore, according to palaeoanthropological dogma, incapable of complex behaviours. | 0 |
 | (be) heightened by ... | 因 ... 而加剧 | The dispute has only been **heightened by** the way the results were released, in a non-traditional journal that publishes peer reviews publicly alongside the paper. | 1 |
 | (be) fixated on ... | 执着于 ... 的 | Palaeoanthropologists got **fixated on** brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. | 0 |
 | hit a tipping point | 达到引发重大转变的临界点 | The idea that there was a sudden explosion of intelligence and creativity at some point in our evolution isn't inherently ridiculous: sometimes a system **hits a tipping point** and undergoes runaway change. | 0 |
 | get in the way of ... | 妨碍 ... | letting our preconceptions **get in the way of** the evidence | 0 |
-| turn out | 结果是<br>生产<br>到场 | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out** to be wrong. | 0 |
+| turn out | 结果是 | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out** to be wrong. | 0 |
 | turn out to be | 结果是 ... | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out to be** wrong. | 0 |
 | by now | 到现在为止 | It is **by now** a truism that the story of human evolution is being rethought. | 0 |
 | at the same time | 同时 | **At the same time**, I think the species' small brains are a distraction. | 0 |

@@ -1,13 +1,13 @@
 {
-  "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
+  "speech": false,
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
   "recent": [
+    "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
+    "a. language/02. word/a. 雅思词汇真经/02-植物研究.md",
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
-    "a. language/11. passages/How to fix your entire life in 1 day.md",
-    "a. language/06. reading/20. 未整理阅读/Flower Power.md",
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md",
-    "a. language/02. word/a. 雅思词汇真经/11-时尚潮流.md",
-    "a. language/01. base/b.connected.md"
+    "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md",
+    "a. language/11. passages/How to fix your entire life in 1 day.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -31,25 +31,30 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md": {
-      "progress": 38,
+      "progress": 7,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "hurricane",
+        "word": "core",
         "occurrence": 0
       },
-      "order": "loop"
+      "order": "loop",
+      "review": true,
+      "revealDelay": 0.5,
+      "interval": 1.6
     },
     "a. language/02. word/a. 雅思词汇真经/02-植物研究.md": {
-      "progress": 0,
+      "progress": 7,
       "contentMode": "word",
       "dictation": false,
       "interval": 2.2,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "respire",
+        "word": "bough",
         "occurrence": 0
       },
-      "focus": false
+      "focus": false,
+      "review": true,
+      "revealDelay": 0.5
     },
     "a. language/03. phrase/未整理短语.md": {
       "progress": 10
@@ -99,13 +104,15 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/03-动物保护.md": {
-      "progress": 1,
+      "progress": 0,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "courtship",
+        "word": "brute",
         "occurrence": 0
       },
-      "focus": false
+      "focus": false,
+      "review": true,
+      "revealDelay": 0.9
     },
     "a. language/02. word/a. 雅思词汇真经/04-太空探索.md": {
       "progress": 1,
@@ -698,11 +705,21 @@
       "dictation": true
     },
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md": {
-      "progress": 10,
+      "progress": 26,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "auditory",
+        "word": "mystical",
         "occurrence": 0
+      },
+      "tableProgress": {
+        "[\"短语\",\"短语\",1]": 0
+      },
+      "tableBookmarks": {
+        "[\"短语\",\"短语\",1]": {
+          "tableKey": "[\"短语\",\"短语\",1]",
+          "word": "by means of ...",
+          "occurrence": 0
+        }
       }
     },
     "a. language/06. reading/03. 人物生平/Georgia O'Keeffe.md": {
@@ -810,6 +827,14 @@
         "occurrence": 0
       },
       "interval": 0
+    },
+    "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md": {
+      "progress": 0,
+      "bookmark": {
+        "tableKey": "[\"短语\",\"短语\",1]",
+        "word": "blond hair",
+        "occurrence": 0
+      }
     }
   },
   "prefsVersion": 2,
@@ -822,5 +847,6 @@
     "speaking": false
   },
   "showMemory": true,
-  "memoryHints": true
+  "memoryHints": true,
+  "topLine": "word"
 }

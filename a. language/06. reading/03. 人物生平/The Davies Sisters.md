@@ -80,14 +80,14 @@ The sisters collected French Impressionist paintings ==at a time== when such art
 | safe variety | 稳妥保守的一类 | Instead, their early purchases were of the fashionable, **safe variety**, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot. | 1 |
 | the bulk of ... | ... 的大部分 | Over the next 12 years, the sisters amassed **the bulk of** their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne. | 0 |
 | (be) geared toward ... | 面向 ... 的 | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 0 |
-| gear towards ... | 使适应 ...<br>针对 ... | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 1 |
+| gear towards ... | 针对 ... | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 1 |
 | play a part in ... | 在 ... 中起作用 | The First World War (1914-1918) **played a part in** the development of the sisters’ collection. | 0 |
 | (be) shipped to ... | 被运送到 ... | The paintings were **shipped directly to** Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain. | 1 |
-| go on display | 展出<br>陈列 | The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to **go on display** in a public gallery in Britain. | 0 |
+| go on display | 展出 | The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to **go on display** in a public gallery in Britain. | 0 |
 | (be) obliged to ... | 有义务 ... 的 | Yet they didn’t feel **obliged to** follow fashionable tastes and were free to pursue their own preferences. | 0 |
 | (be) faced with ... | 面临 ... 的 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when **faced with** the poverty and social upheaval created by the First World War. | 0 |
-| (be) purchased | 被购买<br>被购入 | Gwendoline made her final art **purchase** in March 1926. | 0 |
-| be responsible for | ==作为 ... 的主要成因==<br>对 ... 负责 | Two main factors, in my opinion, **are responsible for** people's growing willingness... | 0 |
+| (be) purchased | 被购买 | Gwendoline made her final art **purchase** in March 1926. | 0 |
+| be responsible for | 作为 ... 的主要成因 | Two main factors, in my opinion, **are responsible for** people's growing willingness... | 0 |
 | have a hand in ... | 参与 ... | Several scientists **had a hand in** the discovery. | 0 |
 | much is made of ... | 大肆渲染 ... | **Much is made of** their isolation in rural Wales and the fact that they didn’t make friends with artists or gallery owners. | 0 |
 | on a relatively small scale | 以相对较小的规模 | Margaret also stopped collecting around this time, but started again in the 1930s acquiring, **on a relatively small scale**, work by contemporary British artists. | 0 |

@@ -59,15 +59,15 @@ It is likely that dreaming has served multiple purposes since the first complex 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | that said | 话虽如此 | **That said**, dreaming and REM sleep are unlikely to be universal in the animal kingdom. | 0 |
-| attach to ... | 附属于 ...<br>依附于 ... | Studies using electrodes **attached to** the heads of sleepers have shown that when we sleep, we do so in two ways that alternate throughout the night. | 0 |
+| attach to ... | 附着于 ... | Studies using electrodes **attached to** the heads of sleepers have shown that when we sleep, we do so in two ways that alternate throughout the night. | 0 |
 | (be) attached to ... | 附着于 ... 的 | Studies using electrodes **attached to** the heads of sleepers have shown that when we sleep, we do so in two ways that alternate throughout the night. | 0 |
-| keep ... awake | 使 ... 保持清醒<br>使 ... 无法入睡 | These include whales and dolphins, which do not shut down their entire brain when they sleep, but only half of it, **keeping the rest awake**. | 0 |
+| keep ... awake | 使 ... 保持清醒 | These include whales and dolphins, which do not shut down their entire brain when they sleep, but only half of it, **keeping the rest awake**. | 0 |
 | (be) related to ... | 与 ... 有关的 | However, we still don't understand how this outward behaviour **relates to** internal experience. | 0 |
 | let alone ... | 更不用说 ... | It seems impossible to know what it is like to be a rat or a pigeon, **let alone** imagine their dreamscapes. | 0 |
-| come along | 出现<br>进展<br>一起来<br>伴随 | We are quick to interpret the twitching limbs and quiet barks of sleeping dogs, but the truth is that we don't know if there is an internal experience of chasing rabbits that **comes along** with that. | 1 |
-| come along with ... | 与 ... 一起来<br>随 ... 出现 | We are quick to interpret the twitching limbs and quiet barks of sleeping dogs, but the truth is that we don't know if there is an internal experience of chasing rabbits that **comes along with** that. | 0 |
+| come along | 出现 | We are quick to interpret the twitching limbs and quiet barks of sleeping dogs, but the truth is that we don't know if there is an internal experience of chasing rabbits that **comes along** with that. | 1 |
+| come along with ... | 随 ... 出现 | We are quick to interpret the twitching limbs and quiet barks of sleeping dogs, but the truth is that we don't know if there is an internal experience of chasing rabbits that **comes along with** that. | 0 |
 | (be) based on ... | 以 ... 为基础的 | The nightmare study is intriguing, says Scheel, but is only **based on** one animal. | 0 |
-| go for ... | 选择 ...<br>争取 ...<br>攻击 ...<br>适用于 ... | I'll **go for** the chicken.<br>She **went for** the top job in the company.<br>The dog **went for** the postman.<br>That **goes for** other humans' dreams too. | 0 |
+| go for ... | 选择 ... | I'll **go for** the chicken.<br>She **went for** the top job in the company.<br>The dog **went for** the postman.<br>That **goes for** other humans' dreams too. | 0 |
 | at one point | 在某个时刻 | **At one point**, in the middle of the night, Heidi seemed to dream: her limbs and head moved, and her skin rapidly changed colour, as though she was pursuing a crab. | 0 |
 | even though ... | 虽然 | During this stage our eyes move, **even though** our eyelids are closed. | 0 |
 | as soon as ... | ... 一发生就立即(引出紧接发生的动作) | **As soon as** animals evolved moderately complex lifestyles, they would have needed to dream in order to manage these lifestyles. | 0 |

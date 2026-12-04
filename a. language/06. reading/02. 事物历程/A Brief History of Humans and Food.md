@@ -73,7 +73,7 @@
 | --- | --- | --- | --- |
 | Brussels sprout | 抱子甘蓝 | They give many of the plants we consume, such as coffee or **Brussels sprouts**, their bitter taste. | 0 |
 | dramatic changes | 剧烈的变化 | This all began to change around 10,500 years ago with the advent of farming, which led to **dramatic changes** in human societies. | 0 |
-| share ... in common | 共同具有 ...<br>共同拥有 ... | These four methods all **share one feature in common**—they make the food a more hostile environment for bacteria that can cause it to spoil. | 0 |
+| share ... in common | 共同具有 ... | These four methods all **share one feature in common**—they make the food a more hostile environment for bacteria that can cause it to spoil. | 0 |
 | date back to ... | 追溯到 ... | The earliest mentions of icehouses, thick-walled buildings, half underground, **date back to** 1700 BC in northwest Iran. | 0 |
 | maintain records of ... | 记录 ... | Around this time, writing became more sophisticated and allowed people to **maintain records of** the harvest and taxes. | 0 |
 | (be) combined with ... | 与 ... 结合的 | This, **combined with** the seasonality of production, led them to discover methods of preserving food: smoking, drying, adding acid by fermentation, or adding salt. | 0 |
@@ -82,7 +82,7 @@
 | cause damage to ... | 对 ... 造成损害 | While on a fishing trip with the Inuit in the Canadian Arctic, Birdseye observed that rapid freezing creates smaller ice crystals and therefore **causes less damage to** food—a discovery he had not expected. | 0 |
 | be referred to as ... | 被称为 ... | These toxic chemicals are **referred to as** "plant secondary compounds" because they are not directly involved in the plant's normal growth, development, and reproduction. | 0 |
 | (be) involved in ... | 参与 ... 的 | * cartographer: someone **involved in** the science or practice of drawing maps | 0 |
-| break down | 坏掉<br>崩溃<br>==分解== | The energy expended in chewing to **break down** the tough material is replaced by energy from the fuel used in cooking the food, so the ratio of energy gained to energy expended by the body is greater when food is cooked. | 0 |
+| break down | 分解 | The energy expended in chewing to **break down** the tough material is replaced by energy from the fuel used in cooking the food, so the ratio of energy gained to energy expended by the body is greater when food is cooked. | 0 |
 | the great majority of ... | ... 的绝大部分 | All of us eat some raw food, such as fruit and vegetables, but **the great majority of** food we consume is cooked. | 0 |
 | a wide range of ... | 范围很广的 ... | Appert's method had great advantages over older methods of food preservation: it could be applied to **a wide range of** foods, and the flavor and texture were similar to freshly cooked products. | 0 |
 | a wide variety of ... | 种类繁多的 ... | The advantages of frozen over canned food include the fact that the flavor and consistency are often identical to the fresh product, and freezing can be used to preserve **a wide variety of** foods. | 0 |

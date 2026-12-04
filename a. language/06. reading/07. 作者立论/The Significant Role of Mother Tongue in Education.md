@@ -49,13 +49,13 @@
 | --- | --- | --- | --- |
 | population mobility | 人口流动 | One consequence of **population mobility** is an increasing diversity within schools. | 0 |
 | shape the evolution of ... | 塑造 ... 的演变 | The challenge for educators and policy-makers is to **shape the evolution of** national identity | 0 |
-| national identity | 国家认同<br>民族特性 | to shape the evolution of **national identity** in such a way that the rights of all citizens are respected | 0 |
+| national identity | 国家认同 | to shape the evolution of **national identity** in such a way that the rights of all citizens are respected | 0 |
 | from the point of view of ... | 从 ... 的角度来看 | quite simply unintelligent **from the point of view of** national self-interest | 0 |
 | national self-interest | 国家自身利益 | quite simply unintelligent from the point of view of **national self-interest** | 0 |
 | solid foundation | 坚实的基础 | Children who come to school with a **solid foundation** in their mother tongue develop stronger literacy abilities in the school language. | 0 |
-| majority language | 多数人使用的语言<br>主流语言 | they worry that they take time away from the **majority language** | 0 |
-| subject matter | 主题内容<br>学科内容 | promote literacy and **subject-matter** knowledge in a minority language | 0 |
-| much less | 少得多<br>远不如 | educators are often **much less** aware of how quickly children can lose their ability to use their mother tongue | 0 |
+| majority language | 主流语言 | they worry that they take time away from the **majority language** | 0 |
+| subject matter | 学科内容 | promote literacy and **subject-matter** knowledge in a minority language | 0 |
+| much less | 远不如 | educators are often **much less** aware of how quickly children can lose their ability to use their mother tongue | 0 |
 
 # 同义改写
 

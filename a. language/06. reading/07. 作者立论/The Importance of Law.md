@@ -56,8 +56,8 @@
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | the way in which ... | ... 的方式 | A very telling development in recent history is **the way in which** the idea of law has permeated all parts of social life. | 0 |
-| (be) recognised as ... | 被认可为 ...<br>被评定为 ... | Law has also become much more widely **recognised as** the standard by which behaviour needs to be judged. | 1 |
-| seize up | 卡住<br>==停止运转== | Without their knowledge, many parts of commercial and social life today would **seize up** in minutes. | 1 |
+| (be) recognised as ... | 被认可为 ... | Law has also become much more widely **recognised as** the standard by which behaviour needs to be judged. | 1 |
+| seize up | 停止运转 | Without their knowledge, many parts of commercial and social life today would **seize up** in minutes. | 1 |
 | (be) concerned with ... | 关注 ... 的 | Moreover, much legal work has nothing to do with conflict or misfortune, but is primarily **concerned with** drafting documents. | 0 |
 | all of ... | ... 的全部 | The law influences **all of** us virtually all the time. | 0 |
 | in that ... | 因为 ... | There are undoubtedly lawyers that would fit that bill, just as there are some scientists, journalists and others **in that** category. | 0 |

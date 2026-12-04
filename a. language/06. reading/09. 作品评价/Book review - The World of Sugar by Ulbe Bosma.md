@@ -92,14 +92,14 @@ This is a wonderfully rich book, a model of global history, the history of produ
 | --- | --- | --- | --- |
 | wide range | 广泛的范围 | The book provides a global labour history, investigating the **wide range** of labour regimes associated with growing sugar. | 0 |
 | trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
-| a matter of ... | ==... 的问题==<br>... 的事 | But sugar production was never just **a matter of** agriculture. | 0 |
+| a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
 | matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
 | soft drink | 软饮料 | It is now widely consumed, having been adopted in the making of **soft drinks** and a large number of processed foods, and is regarded as a leading cause of obesity. | 0 |
 | all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
 | give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
-| move to ... | 搬到 ...<br>转向 ...<br>推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
+| move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
 | (be) used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
-| come off ... | ==结果处于 ... 境况==<br>表现为 ...<br>举行, 奏效<br>脱落, 掉落 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
+| come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
 | increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
 | (be) regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
 | leading cause | 主要原因 | It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a **leading cause** of obesity. | 1 |

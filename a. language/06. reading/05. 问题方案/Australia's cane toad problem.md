@@ -65,7 +65,7 @@
 | introduction of ... | ... 的引入 | The lesson that can be learned from the **introduction of** cane toads is important. | 1 |
 | (be) available at ... | 在 ... 可获得的 | Modern pesticides were not developed until the 1940s, so farmers had to use what was **available at** the time. | 0 |
 | (be) wrong to think that ... | 错误地认为 ... 的 | It is **wrong to think that** such an awful biological event could not be repeated. | 0 |
-| take over | ==接管==<br>接替 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 0 |
+| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 0 |
 | more than ... | 超过 ... | Average-sized adults are 10-15 cm long and weigh **more than** a kilo. | 0 |
 | for ... use | 供 ... 使用 | A promising replacement **for copper and arsenic was the use** of biological control. | 0 |
 

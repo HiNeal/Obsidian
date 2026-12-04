@@ -96,12 +96,12 @@ Today, kākāpō management continues to be guided by the kākāpō Recovery Pla
 | cautious optimism | 谨慎乐观 | For the first time, there was **cautious optimism** for the future of kākāpō and by June 2020, a total of 210 birds was recorded. | 1 |
 | a great deal of ... | 大量的 ... | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
 | spend long periods away from ... | 长时间远离 ... | The female kākāpō has to **spend long periods away from** the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators. | 0 |
-| prey on ... | 捕食 ...<br>折磨 ... | With them came the Polynesian dog and rat, which also **preyed on** kākāpō. | 0 |
+| prey on ... | 捕食 ... | With them came the Polynesian dog and rat, which also **preyed on** kākāpō. | 0 |
 | cling to life | 顽强存活 | Only a few **clung to life** in the most isolated parts of New Zealand. | 0 |
 | (be) free from ... | 没有 ... 的 | In 1977, a large population of males was spotted in Rakiura - a large island **free from** stoats, ferrets and weasels. | 1 |
 | (be) spotted in ... | 在 ... 被发现 | In 1977, a large population of males was **spotted in** Rakiura - a large island free from stoats, ferrets and weasels. | 0 |
-| (be) taken to ... | 被带往 ...<br>被转移到 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
-| lead an effort to ... | ==牵头努力 ...==<br>领导 ... 的行动 | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
+| (be) taken to ... | 被采取以 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
+| lead an effort to ... | 牵头努力 ... | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
 | prompt an urgent review of ... | 促使对 ... 进行紧急审查 | The critical situation **prompted an urgent review of** kākāpō management in New Zealand. | 0 |
 | rapid decline in ... | ... 的迅速下降 | Unfortunately, predation by feral cats on Rakiura Island led to a **rapid decline in** kākāpō numbers. | 0 |
 | on target | 对准目标的 | After the first five years of the Recovery Plan, the population was **on target**. | 0 |

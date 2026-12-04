@@ -85,7 +85,7 @@ The two subspecies of West Indian manatee are listed as Endangered by the IUCN. 
 | make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
 | (be) expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
 | undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
-| make up | ==构成==<br>编造<br>化妆<br>弥补 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
+| make up | 构成 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
 | on average | 平均而言 | The West Indian manatee reaches about 3.5 metres long and weighs **on average** around 500 kilogrammes. | 0 |
 
 # 同义改写

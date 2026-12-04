@@ -77,7 +77,7 @@ To me, the conclusion that the public has the ultimate responsibility for the be
 | provided that ... | 只要 ... | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, **provided that** they do so by legal means. | 0 |
 | exert pressure on ... | 对 ... 施压 | In turn, big businesses can **exert powerful pressure on** any suppliers that might ignore public or government pressure. | 0 |
 | cover the added costs | 支付额外费用 | I also believe that the public must accept the necessity for higher prices for products to **cover the added costs**, if any, of sound environmental practices. | 0 |
-| make ... public | 公开 ...<br>使 ... 公之于众 | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
+| make ... public | 公开 ... | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
 
 # 同义改写
 

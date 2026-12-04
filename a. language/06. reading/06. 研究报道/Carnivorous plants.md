@@ -72,16 +72,16 @@
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| benefit from ... | 得益于 ...<br>从 ... 中获益 | Carnivorous plants clearly **benefit from** eating animals; when scientists feed pitcher plants extra bugs, the plants get bigger. | 0 |
+| benefit from ... | 从 ... 中获益 | Carnivorous plants clearly **benefit from** eating animals; when scientists feed pitcher plants extra bugs, the plants get bigger. | 0 |
 | and so on | 等等 | That’s because they have to use a lot of energy to make the equipment they need to catch animals — the enzymes, the pumps, the sticky tentacles, **and so on**. | 0 |
-| bring about | 引起<br>导致 | He thought it incredible that brushing a leaf with a single strand of human hair was enough to **bring about** a response. | 0 |
+| bring about | 引起 | He thought it incredible that brushing a leaf with a single strand of human hair was enough to **bring about** a response. | 0 |
 | react to ... | 对 ... 作出反应 | To **react to** such a false alarm, he reasoned, would obviously be a great evil to the plant. | 0 |
-| figure out | 弄明白<br>想出 | Alexander Volkov, a plant physiologist at Oakwood University in Alabama, believes he has **figured out** the Venus flytrap’s secret. | 0 |
-| open up | 打开<br>开放<br>敞开心扉 | Volkov’s experiments reveal that the electric charge travels down fluid-filled tunnels in a leaf, which **opens up** pores in cell membranes. | 0 |
-| fall into ... | 落入 ...<br>分成 ...<br>属于 ...<br>陷入 ... | Some of the largest have pitchers up to 30cm deep and can consume whole frogs unlucky enough to **fall into** them. | 1 |
-| carry out | 执行<br>实施 | Also, bogs are often flooded with sunshine, so even an inefficient carnivorous plant can **carry out** enough photosynthesis to survive. | 0 |
-| set off | 出发<br>引发<br>==触发== | ‘This,’ Volkov declares, ‘is an electrical plant.’ When an insect brushes against a hair on the leaf of a Venus flytrap, the movement **sets off** an electric charge. | 1 |
-| build up | 逐步建立<br>增强<br>==积累== | Clasen believes that scary stories teach us what it feels like to be afraid without having to experience real danger, and so **build up** resistance to negative emotions. | 0 |
+| figure out | 弄明白 | Alexander Volkov, a plant physiologist at Oakwood University in Alabama, believes he has **figured out** the Venus flytrap’s secret. | 0 |
+| open up | 打开 | Volkov’s experiments reveal that the electric charge travels down fluid-filled tunnels in a leaf, which **opens up** pores in cell membranes. | 0 |
+| fall into ... | 落入 ... | Some of the largest have pitchers up to 30cm deep and can consume whole frogs unlucky enough to **fall into** them. | 1 |
+| carry out | 执行 | Also, bogs are often flooded with sunshine, so even an inefficient carnivorous plant can **carry out** enough photosynthesis to survive. | 0 |
+| set off | 触发 | ‘This,’ Volkov declares, ‘is an electrical plant.’ When an insect brushes against a hair on the leaf of a Venus flytrap, the movement **sets off** an electric charge. | 1 |
+| build up | 积累 | Clasen believes that scary stories teach us what it feels like to be afraid without having to experience real danger, and so **build up** resistance to negative emotions. | 0 |
 | in other words | 换句话说 | Eating animals, **in other words**, lets carnivorous plants do what all plants do: grow by taking energy directly from the sun. | 0 |
 | along with ... | 连同 ... | The low pressure sucks water in, carrying the creature **along with** it. | 0 |
 | in order to ... | 为了 ... | Carnivorous plants, however, take nitrogen and phosphorus from the flesh **in order to** build light-harvesting enzymes. | 0 |

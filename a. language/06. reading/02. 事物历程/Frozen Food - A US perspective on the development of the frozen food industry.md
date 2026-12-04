@@ -90,9 +90,9 @@ Today, the US frozen food industry has a ==turnover== of over $67 billion annual
 | (be) fascinated with ... | 对 ... 着迷的 | While he was there, he became **fascinated with** how the Inuit would quickly freeze fish in the Arctic air. | 0 |
 | (be) responsible for ... | 对 ... 负责的 | Birdseye was **responsible for** several key innovations that made the frozen food industry possible. | 0 |
 | take advantage of ... | 利用 ... | However, few consumers had freezers large enough or efficient enough to **take advantage of** the products. | 0 |
-| look for ... | 寻找 ...<br>期待 ... | 1950s families were also **looking for** convenience at mealtimes, so the moment was right for the arrival of the 'TV Dinner'. | 0 |
-| (be) used by | 被 ... 所利用<br>被 ... 所使用 | This consisted of frozen turkey, potatoes and vegetables served in the same segmented aluminum tray that was **used by** airlines. | 0 |
-| come through | 熬过<br>通过<br>表露出<br>经过、途经 | The remaining $40 billion in frozen food sales **come through** restaurants, cafeterias, hospitals and schools, and that represents a third of the total food service sales. | 1 |
+| look for ... | 寻找 ... | 1950s families were also **looking for** convenience at mealtimes, so the moment was right for the arrival of the 'TV Dinner'. | 0 |
+| (be) used by | 被 ... 所使用 | This consisted of frozen turkey, potatoes and vegetables served in the same segmented aluminum tray that was **used by** airlines. | 0 |
+| come through | 通过 | The remaining $40 billion in frozen food sales **come through** restaurants, cafeterias, hospitals and schools, and that represents a third of the total food service sales. | 1 |
 | at some point | 在某个时候 | **At some point** in history, humans discovered that ice preserved food. | 1 |
 | unique means of ... | ... 的独特方式 | Two thousand years ago, the inhabitants of South America's Andean mountains had a **unique means of** conserving potatoes for later consumption. | 1 |
 | at first | 起初 | They used a compressor to force a gas—ammonia **at first** and later Freon—through a condenser. | 0 |

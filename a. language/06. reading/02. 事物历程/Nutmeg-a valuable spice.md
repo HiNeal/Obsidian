@@ -98,7 +98,7 @@ Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New G
 | (be) desperate for ... | 极度渴望 ... 的 | Doctors were **desperate for** a way to stop the spread of this disease, and they decided nutmeg held the cure. | 0 |
 | spare no expense | 不惜花费 | Everybody wanted nutmeg, and many were willing to **spare no expense** to have it. | 3 |
 | (be) ruled by ... | 受 ... 统治 | The Banda Islands were **ruled by** local sultans who insisted on maintaining a neutral trading policy towards foreign powers. | 0 |
-| take over | ==接管==<br>接替 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
+| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
 | (be) intent on doing ... | 一心要做 ... 的 | She **is intent on** winning the race. | 3 |
 | secure one's hold over ... | 巩固对 ... 的控制 | The king **secured his hold over** the province. | 4 |
 | in danger of ... | 有 ... 危险的 | Always **in danger of** competition from neighbouring Spain, the Portuguese began subcontracting their spice distribution to Dutch traders. | 0 |

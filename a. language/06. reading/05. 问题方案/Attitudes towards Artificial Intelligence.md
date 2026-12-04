@@ -82,13 +82,13 @@ We don't need to understand the ==intricate== inner workings of AI systems, but 
 | attempt to ... | 试图 ... | Their **attempt to** promote this program to cancer doctors was a PR disaster. | 0 |
 | lack of ... | ... 的缺乏 | C This is just one example of people's **lack of** confidence in AI and their reluctance to accept what AI has to offer. | 0 |
 | confirmation bias | 确认偏误 | This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes,a deep-rooted human tendency known as"**confirmation bias**". | 1 |
-| prefer to ... | 宁愿 ...<br>更喜欢 ... | Recent cases show that people don't like relying on AI and **prefer to** trust human experts, even if these experts are wrong. | 0 |
+| prefer to ... | 宁愿 ... | Recent cases show that people don't like relying on AI and **prefer to** trust human experts, even if these experts are wrong. | 0 |
 | take the case of ... | 以 ... 为例 | B **Take the case of** Watson for Oncology, one of technology giant IBM's supercomputer programs. | 0 |
 | see much point in ... | 觉得 ... 很有意义 | On the one hand, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not **see much point in** Watson's recommendations. | 1 |
-| stick to ... | 坚持 ...<br>遵守 ... | Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and **stick to** their own expertise. | 1 |
+| stick to ... | 坚持 ... | Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and **stick to** their own expertise. | 1 |
 | have experience of ... | 具有 ... 的经验 | Trust in other people is often based on our understanding of how others think and **having experience of** their reliability. | 0 |
 | (be) aware of ... | 意识到 ... 的 | Instead, they are acutely **aware of** instances where AI goes wrong. | 0 |
-| rely on ... | 依靠 ...<br>依赖 ... | Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot **rely on** technology. | 0 |
+| rely on ... | 依靠 ... | Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot **rely on** technology. | 0 |
 | in the first place | 最初 | To do that, we need to understand why people are so reluctant to trust AI **in the first place**. | 1 |
 | on the one hand | 一方面 | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations. | 0 |
 | on the other hand | 另一方面 | AI, **on the other hand**, is still fairly new and unfamiliar to most people. | 0 |

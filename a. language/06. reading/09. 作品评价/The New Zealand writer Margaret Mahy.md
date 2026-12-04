@@ -92,12 +92,12 @@
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | linguistic fireworks | 语言上的炫目表现 | the **linguistic fireworks** of Mahy's children's fiction | 0 |
-| throw up ... | 产生 ...<br>引出 ... | any consideration of the style of Mahy's novels and picture books **throws up** some irresistible theories | 0 |
-| immediate environment | 周围环境<br>直接环境 | finding inspiration from her **immediate environment** | 0 |
+| throw up ... | 引出 ... | any consideration of the style of Mahy's novels and picture books **throws up** some irresistible theories | 0 |
+| immediate environment | 周围环境 | finding inspiration from her **immediate environment** | 0 |
 | have ... at their heart | 以 ... 为核心 | Her fictions often **have** a young adult burdened with special powers **at their heart** | 0 |
-| serve up ... | 端上 ...<br>呈现 ... | a clown who **serves up** a joyous torrent of word-play and unexpected rhyme | 0 |
+| serve up ... | 呈现 ... | a clown who **serves up** a joyous torrent of word-play and unexpected rhyme | 0 |
 | public appearances | 公开露面 | kept up a punishing schedule of **public appearances** | 0 |
-| wild ride | 惊险刺激的经历<br>疯狂之旅 | Private conversation with Mahy has always been a **wild ride** | 0 |
+| wild ride | 惊险刺激的经历 | Private conversation with Mahy has always been a **wild ride** | 0 |
 | light fitting | 灯具 | this **light fitting** is irritated | 0 |
 
 # 同义改写

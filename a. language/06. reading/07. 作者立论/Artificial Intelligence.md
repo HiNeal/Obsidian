@@ -89,7 +89,7 @@ There are some crucial lessons here for everyone aiming to boost investments in 
 | (be) appropriate to ... | 适合 ... 的 | AI systems need a lot of data to function, but the public sector typically does not have the **appropriate data infrastructure to** support advanced machine learning. | 1 |
 | reap the benefits of ... | 获得 ... 的益处 | Above all, the public sector typically lacks the human talent with the right technological capabilities to fully **reap the benefits of** machine intelligence. | 0 |
 | (be) susceptible to ... | 易受 ... 影响的 | One of the many difficulties in deploying machine learning systems is that AI is extremely **susceptible to** adversarial attacks. | 0 |
-| roll out | 推出<br>铺开 | Many researchers have warned against the **rolling out** of AI without appropriate security standards and defence mechanisms. | 1 |
+| roll out | 推出 | Many researchers have warned against the **rolling out** of AI without appropriate security standards and defence mechanisms. | 1 |
 | take the lead | 带头 | Most importantly, we need to be aware of the limitations of AI and where people still need to **take the lead**. | 0 |
 | take a step back | 暂时抽身 | Instead of painting an unrealistic picture of the power of AI, it is important to **take a step back** and separate the actual technological capabilities of AI from fantasy. | 0 |
 | come with a cost | 伴随代价 | All solutions **come with a cost** and not everything that can be automated should be. | 0 |

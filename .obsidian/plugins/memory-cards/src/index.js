@@ -199,6 +199,16 @@ class MemoryCardsPlugin extends Plugin {
     }
   }
 
+  /** 语块显示位置变化: 已打开的卡片页重绘当前卡 (保留当前词与揭晓状态)。 */
+  setTopLine(value) {
+    this.store.topLine = value;
+    for (const leaf of this.app.workspace.getLeavesOfType(VIEW_TYPE)) {
+      const view = leaf.view;
+      if (!view.face || !view.session) continue;
+      view.render({ keepReveal: true, deferLayout: false, save: false });
+    }
+  }
+
   markCardLeaf(leaf) {
     if (leaf) this.wasCardLeaf.set(leaf, Date.now());
   }

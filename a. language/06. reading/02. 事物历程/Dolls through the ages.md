@@ -88,10 +88,10 @@
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a trend of ... | ==... 的潮流==<br>... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
+| a trend of ... | ... 的潮流 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
 | trend of ... | ... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting a **trend of** creating realistic dolls. | 0 |
 | mass quantities | 大批量 | German, French, American, and Japanese factories churned out cheaply produced celluloid dolls in **mass quantities**. | 1 |
-| pour into ... | 涌入 ...<br>倒入 ... | Then they would **pour melted wax into** the cast. | 1 |
+| pour into ... | 倒入 ... | Then they would **pour melted wax into** the cast. | 1 |
 | fall out of favour | 不再受欢迎 | However, celluloid **fell out of favour** because of its extreme flammability and propensity to fade in bright light. | 5 |
 | until then | 在那之前 | **Until then**, most French dolls were representations of adults. | 0 |
 | in addition to ... | 除 ... 之外还 | **In addition to** wooden dolls, wax dolls grew in popularity in the 17th and 18th centuries. | 5 |

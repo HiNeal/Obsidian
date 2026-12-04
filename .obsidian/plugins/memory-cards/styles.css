@@ -404,6 +404,11 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 }
 .mc-card.is-paired .mc-meaning { font-size: 15px; color: var(--mc-ink); text-align: center; }
 
+/* 第一行显示语块时: 每条语块一行, 靶心词加粗 (不用悬浮卡的底色, 保持大字单词的观感) */
+.mc-word .mc-phrase-line + .mc-phrase-line { margin-top: 0.1em; }
+.mc-word .mc-phrase-line strong { color: var(--mc-accent-deep); font-weight: 700; }
+.theme-dark .mc-word .mc-phrase-line strong { color: #b6a8ee; }
+
 /* 复习 / 听写: 释义先藏 (.is-hinted: 听写但没有录音, 释义先亮出来看义拼词) */
 .mc-card.is-concealed:not(.is-hinted) .mc-meaning { opacity: 0; filter: blur(5px); transform: translateY(4px); }
 

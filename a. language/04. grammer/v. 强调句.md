@@ -46,7 +46,7 @@
 
 在疑问词后加短语表"到底、究竟"：
 
-| 语块 | 强调对象 | 例子 |
+| 短语 | 强调对象 | 例子 |
 | ------------ | -------- | ---------------------------------------- |
 | in the world | 疑问词   | What in the world are you talking about? |
 | on earth     | 疑问词   | What on earth are you talking about?     |

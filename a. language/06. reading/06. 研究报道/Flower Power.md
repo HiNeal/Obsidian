@@ -80,7 +80,7 @@ G The Rutgers study suggests that flowers may have actually evolved to exploit t
 | become hardwired to ... | 生来就具备 ... 的本能 | **become hardwired to** respond positively to flowers | 5 |
 | rear children | 抚养子女 | possibly a better place to **rear children** | 0 |
 | generally found | 普遍见于 | are **generally found** on those plants | 0 |
-| as much as ... | 正如 ... 一样; 和 ... 一样多 | they are using you just **as much as** you are using them | 0 |
+| as much as ... | 正如 ... 一样 | they are using you just **as much as** you are using them | 0 |
 
 # 同义改写
 

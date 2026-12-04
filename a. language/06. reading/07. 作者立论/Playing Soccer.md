@@ -60,14 +60,14 @@
 | --- | --- | --- | --- |
 | element of ... | ... 的组成部分 | Where most of the world accepts the practice of using your head to hit the ball as an essential **element of** the game, some (youth) soccer parents have worried over the potential for injury to the brain. | 1 |
 | youth soccer | 青少年足球 | As a result, unlike most **youth soccer** players, they acquire resilience. | 0 |
-| add to ... | 增加 ...<br>加剧 ...<br>添加 ... | **Add to** this the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
-| argue that ... | 认为 ...<br>主张 ...<br>提出 ... 的观点 | They **argue that** children need to be taught by experts. | 0 |
+| add to ... | 增加 ... | **Add to** this the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
+| argue that ... | 认为 ... | They **argue that** children need to be taught by experts. | 0 |
 | leave room for ... | 为 ... 留有余地 | This type of instruction **leaves no room for** the trial-and-error approach of street soccer. | 0 |
 | run counter to ... | 与 ... 背道而驰 | Such an assignment **runs counter to** the idea of youth soccer that every child needs to learn every position and will benefit from doing so. | 0 |
-| turn to ... | 转向 ...<br>求助于 ... | Whether it’s their **turn to** be captain, to play a central position or to take a crucial shot, youth soccer players come to believe that hard work and patience aren’t really necessary. | 0 |
+| turn to ... | 转向 ... | Whether it’s their **turn to** be captain, to play a central position or to take a crucial shot, youth soccer players come to believe that hard work and patience aren’t really necessary. | 0 |
 | be such that ... | 情况如此, 以致 ... | However, there are lots of cities in the world today where conditions **are such that** street soccer is no longer possible. | 0 |
 | add to this ... | 再加上 ... | **Add to this** the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
-| get ahead | ==领先==<br>出人头地<br>取得进展 | This need to **get ahead** brings with it a fear of falling behind that only expert instruction can prevent. | 0 |
+| get ahead | 领先 | This need to **get ahead** brings with it a fear of falling behind that only expert instruction can prevent. | 0 |
 | counter to ... | 与 ... 相悖 | Such an assignment runs **counter to** the idea of youth soccer that every child needs to learn every position and will benefit from doing so. | 0 |
 | in spite of ... | 尽管 ... | In 2015, researchers reported that **in spite of** the impact farmers obtaining guard dogs had on cheetahs, the number of jackals killed by dogs and people actually increased. | 0 |
 | two strands of ... | ... 的两个分支 | A further difference between these **two strands of** soccer is that in street soccer a formal record is not kept. | 1 |

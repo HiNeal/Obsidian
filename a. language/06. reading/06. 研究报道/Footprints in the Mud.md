@@ -67,8 +67,8 @@ The dinosaurs may have ==risen to power== in ==as little as 10,000 years==.
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| rise to power | 掌权; 崛起 | The dinosaurs may have **risen to power** in as little as 10,000 years. | 0 |
-| as little as ... | 仅仅; 少至 ... | in **as little as 10,000 years** | 0 |
+| rise to power | 崛起 | The dinosaurs may have **risen to power** in as little as 10,000 years. | 0 |
+| as little as ... | 仅仅 ... | in **as little as 10,000 years** | 0 |
 | a similar impact | 类似的撞击 | **a similar impact** brought about the dinosaurs' rise | 0 |
 | realistically depict | 真实描绘 | turned into the monsters **realistically depicted** in modern books and movies | 0 |
 | rift valley | 裂谷 | a part of the world then full of **rift valleys** | 0 |
@@ -77,7 +77,7 @@ The dinosaurs may have ==risen to power== in ==as little as 10,000 years==.
 | fern spike | 蕨类孢子尖峰 | a surprising abundance of fern spores in rocks just above the boundary layer – a phenomenon known as the ‘**fern spike**' | 0 |
 | volcanic eruption | 火山喷发 | if a piece of land is cleared by, say, a **volcanic eruption** | 0 |
 | ecological release | 生态释放 | the explanation for this may be a phenomenon called **ecological release** | 0 |
-| knock out | ==淘汰==; 击倒; 使出局 | could flourish only when the competition had been **knocked out** | 0 |
+| knock out | 淘汰 | could flourish only when the competition had been **knocked out** | 0 |
 
 # 同义改写
 

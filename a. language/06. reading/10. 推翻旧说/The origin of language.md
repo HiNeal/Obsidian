@@ -57,7 +57,7 @@
 | transmission of ... | ... 的传递 | Indeed, music is perhaps in even greater need of study than language: the latter has a self-evident function—the **transmission of** information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. | 1 |
 | a great deal of | 大量 | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
 | (be) in need of ... | 需要 ... 的 | Indeed, music is perhaps **in even greater need of** study than language: the latter has a self-evident function—the transmission of information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. | 0 |
-| draw on ... | 利用 ...<br>借助 ... | My book therefore provides an alternative view, one that **draws on** the ideas of a linguist who has, I believe, identified the true nature of proto-language. | 1 |
+| draw on ... | 利用 ... | My book therefore provides an alternative view, one that **draws on** the ideas of a linguist who has, I believe, identified the true nature of proto-language. | 1 |
 | in turn | 进而 | This has contributed to the neglect of music, which, **in turn**, has constrained our understanding of language. | 0 |
 | rather than ... | 而不是 ... | She argues that proto-language was 'holistic' **rather than** compositional in character. | 0 |
 | impose AAA on BBB | 把 AAA 强加于 BBB | Even though the Société de Linguistique de Paris had nothing to say about studying the origin of music, academics appear to have had a self-**imposed ban, with limited discussion** of this issue during the 19th and 20th centuries. | 0 |

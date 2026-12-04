@@ -95,9 +95,9 @@ The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an internati
 | (be) separate from ... | 与 ... 分开的 | The DART bus rapid transit (BRT) system runs on bus lanes **separated from** other traffic, mostly in the middle of the road to reduce stoppages. | 0 |
 | cut ... by two-thirds | 把 ... 削减三分之二 | He takes the bus every day and it has **cut his journey time by two-thirds**. | 0 |
 | refuse to ... | 拒绝 ... | He says it is not perfect, though, complaining that drivers often **refuse to** turn on the air conditioning to save fuel. | 1 |
-| stand by | 袖手旁观<br>随时待命<br>支持 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
-| parachute in ... | 从外部直接引入 ...<br>临时空降式引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
-| look after ... | 照顾 ...<br>照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
+| stand by | 随时待命 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
+| parachute in ... | 从外部直接引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
+| look after ... | 照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
 | (be) transformational for ... | 对 ... 带来巨大变革的 | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will look after tickets, fare collection and IT …Bus rapid transit has been **transformational for** Dar es Salaam. | 1 |
 | on the periphery | 在边缘地带 | Nearly all the expansion is happening **on the periphery**, and nearly all takes place informally without any agreed strategy. | 1 |
 | to high standards | 按高标准 | All phases are being planned **to high standards** and, once complete, a third of city residents will be within a short walk of the BRT network. | 0 |

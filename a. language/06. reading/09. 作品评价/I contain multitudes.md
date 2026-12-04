@@ -91,14 +91,14 @@ The readers of Yong's book must be prepared for a ==decidedly== ==unglamorous== 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | naked eye | 肉眼 | Invisible to the **naked eye**, they are ubiquitous. | 0 |
-| mess with ... | 招惹 ...<br>乱动 ... | And, as Yong explains in his utterly absorbing and hugely important book, we **mess with** them at our peril. | 0 |
+| mess with ... | 招惹 ... | And, as Yong explains in his utterly absorbing and hugely important book, we **mess with** them at our peril. | 0 |
 | the world at large | 整个世界 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and **the world at large**. | 1 |
 | attitude towards ... | 对 ... 的态度 | The book also acknowledges that our **attitude towards** bacteria is not a simple one. | 0 |
 | case study | 案例研究 | Among the less appealing **case studies** is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium. | 1 |
 | cocktail of ... | ... 的混合物 | Just imagine a neonatal hospital ward coated in a specially mixed **cocktail of** microbes so that babies get the best start in life. | 1 |
 | outlive us | 比我们活得更久 | Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will **outlive us**. | 0 |
 | (be) present within ... | 存在于 ... 之中的 | They inhabit the soil, air, rocks and water and are **present within** every form of life, from seaweed and coral to dogs and humans. | 0 |
-| (be) dubbed ... | 被称作 ...<br>被冠以 ... 的称呼 | Indeed, some scientists even suggest we should think of each species and its microbes as a single unit, **dubbed** a 'holobiont'. | 0 |
+| (be) dubbed ... | 被称作 ... | Indeed, some scientists even suggest we should think of each species and its microbes as a single unit, **dubbed** a 'holobiont'. | 0 |
 | accepted norms | 公认规范 | The most recent research actually turns **accepted norms** upside down. | 1 |
 | turn ... upside down | 把 ... 彻底颠倒 | The most recent research actually **turns accepted norms upside down**. | 0 |
 | keep ... at bay | 阻止 ... 靠近或侵扰 | For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally **keep the more dangerous germs at bay**. | 0 |

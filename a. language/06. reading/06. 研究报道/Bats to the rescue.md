@@ -79,12 +79,12 @@ Rocha and his colleagues believe that maximising bat ==populations== can help to
 
 | 短语 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| feast on ... | 饱享 ...<br>大吃 ... | Rocha's new study shows that several species of bats are giving Madagascar's rice farmers a vital pest control service by **feasting on** plagues of insects. | 1 |
-| convert to ... | 转变为 ...<br>改信 ... | Madagascar's forests are being **converted to** agricultural land at a rate of one percent every year. | 0 |
-| (be) converted to ... | 被转换为 ...<br>改信 ... | Madagascar's forests are being **converted to** agricultural land at a rate of one percent every year. | 0 |
+| feast on ... | 大吃 ... | Rocha's new study shows that several species of bats are giving Madagascar's rice farmers a vital pest control service by **feasting on** plagues of insects. | 1 |
+| convert to ... | 转变为 ... | Madagascar's forests are being **converted to** agricultural land at a rate of one percent every year. | 0 |
+| (be) converted to ... | 被转换为 ... | Madagascar's forests are being **converted to** agricultural land at a rate of one percent every year. | 0 |
 | (be) fuelled by ... | 受 ... 推动 | Much of this destruction is **fuelled by** the cultivation of the country's main staple crop: rice. | 1 |
-| set out | 出发<br>着手<br>陈述 | The study, now published in the journal Agriculture, Ecosystems and Environment, **set out** to investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country. | 1 |
-| set out to ... | 着手 ...<br>打算 ... | The study, now published in the journal Agriculture, Ecosystems and Environment, **set out to** investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country. | 0 |
+| set out | 着手 | The study, now published in the journal Agriculture, Ecosystems and Environment, **set out** to investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country. | 1 |
+| set out to ... | 着手 ... | The study, now published in the journal Agriculture, Ecosystems and Environment, **set out to** investigate the feeding activity of insectivorous bats in the farmland bordering the Ranomafana National Park in the southeast of the country. | 0 |
 | point out | 指出 | Rocha **points out** that the relationship is complicated. | 0 |
 | (be) significant in ... | 在 ... 中具有重要意义的 | At the same time, however, they are associated with sacred caves and the ancestors, so they can be viewed as beings between worlds, which makes them very **significant in** the culture of the people. | 1 |
 | speed up | 加速 | The team is now calling for further research to quantify this contribution. 'I'm very optimistic,' says Rocha. 'If we give nature a hand, we can **speed up** the process of regeneration.' | 0 |

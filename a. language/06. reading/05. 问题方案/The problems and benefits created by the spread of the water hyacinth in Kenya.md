@@ -72,12 +72,12 @@ Kanyiva says ==affordability== is a challenge worth addressing, given the huge h
 | three out of four | 每四个中有三个 | About **three out of four** families in Kenya depend on wood or charcoal to cook their daily meals, and the rate is even higher in rural areas, Kenya's latest demographic and health survey shows. | 0 |
 | common sight | 常见的景象 | Some years ago, on the shores of Lake Victoria, huge piles of water hyacinth that villagers had taken out of the water in an attempt to clear it were a **common sight**. | 0 |
 | piles of ... | 大量的 ... | Some years ago, on the shores of Lake Victoria, huge **piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
-| cater for ... | 为 ... 提供餐饮<br>满足 ...<br>考虑到 ... | Just about 4kg of the dried plant would be enough to **cater for** a large family's daily energy needs, early research predicted. | 1 |
+| cater for ... | 满足 ... | Just about 4kg of the dried plant would be enough to **cater for** a large family's daily energy needs, early research predicted. | 1 |
 | two-for-one solution | 一举两得的方案 | The project promised a **two-for-one solution** to the dual menaces of the water hyacinth and dependence on firewood. | 0 |
-| give off | 散发<br>发出 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, **giving off** gas that comes out the other end. | 0 |
-| come out | 出来<br>流出<br>现身 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that **comes out** the other end. | 0 |
-| indicate that | 表明<br>显示 | Results **indicate that** the programme seems to be working. | 0 |
-| switch to ... | 转而使用 ...<br>切换到 ... | She says families who **switch to** the smokeless cooking method could expect fewer respiratory diseases. | 0 |
+| give off | 散发 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, **giving off** gas that comes out the other end. | 0 |
+| come out | 流出 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that **comes out** the other end. | 0 |
+| indicate that | 表明 | Results **indicate that** the programme seems to be working. | 0 |
+| switch to ... | 转而使用 ... | She says families who **switch to** the smokeless cooking method could expect fewer respiratory diseases. | 0 |
 | huge piles of ... | 堆积如山的 ... | Some years ago, on the shores of Lake Victoria, **huge piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
 | effective alternative to ... | ... 的有效替代方案 | The project is testing whether biogas can provide an **effective alternative to** firewood and charcoal in rural Kenyan communities. | 0 |
 | worth addressing | 值得应对的 | Kanyiva says affordability is a challenge **worth addressing**, given the huge health and environmental dangers posed by 'dirty' fuels such as wood, charcoal and kerosene. | 0 |

@@ -45,6 +45,10 @@ const LIMITS = Object.freeze({
 
 const RECENT_LIMIT = 6;
 
+// 卡片第一行 (上半区) 显示的内容: word 单词 | phrase 语块 (意群)。全局保存, 改默认值只改这里。
+const TOP_LINE_MODES = Object.freeze({ word: "单词", phrase: "语块" });
+const DEFAULT_TOP_LINE = "word";
+
 // 动效时长 (毫秒)。系统开启「减弱动态效果」时全部缩短。
 const MOTION = Object.freeze({
   outTap: 110,
@@ -60,5 +64,5 @@ const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT,
+  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };
