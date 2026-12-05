@@ -150,7 +150,7 @@
 | Japa**nese**<br><br>单独出现 | **Jap**anese **food**<br><br>重音前移, 与 food 错开 |
 | Chi**nese**<br><br>单独出现 | **Chi**nese **tea**<br><br>重音前移, 与 tea 错开 |
 | after**noon**<br><br>单独出现 | **af**ternoon **tea**<br><br>重音前移, 与 tea 错开 |
-| well-**known**<br><br>复合形容词作表语 | **well**-known **au**thor<br><br>作定语时重音前移 |
+| well-**known**<br><br>复合形容词作主语补语 | **well**-known **au**thor<br><br>作定语时重音前移 |
 
 > **听力避坑**：`thirteen` 与 `thirty` 单独出现时靠重音区分（thir**teen** vs **thir**ty）, 但在名词前 `thirteen` 也变成前重, 此时只能靠词尾辨别——`-teen` 是饱满的长元音 `/iːn/`, `-ty` 是短促的 `/ti/`。
 

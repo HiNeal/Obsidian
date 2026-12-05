@@ -23,7 +23,7 @@
 
 ## 系动词
 
-系动词连接主语和表语, 表语说明主语的身份、性质或状态。
+系动词连接主语和主语补语, 主语补语说明主语的身份、性质或状态。
 
 | 动词 | 类型 | 含义 | 例子 |
 | ---- | ---- | ---- | ---- |
@@ -67,16 +67,3 @@
 | e→o→en 型 | speak, freeze, choose | spoke, froze, chose | spoken, frozen, chosen |
 | ow/aw→ew→wn/awn 型 | blow, grow, know, draw | blew, grew, knew, drew | blown, grown, known, drawn |
 | 改为 -ought | bring, buy, fight, think | brought, bought, fought, thought | brought, bought, fought, thought |
-
-# 非谓语动词
-
-非谓语动词不能单独充当限定谓语, 但可以保留动词的部分特征, 并在句中充当主语、宾语、定语、状语或补语等成分。非谓语形式本身不标示人称和数, 其时间关系通常结合形式和上下文理解。
-
-| 类型 | 形式与说明 |
-| ---- | ---- |
-| 不定式 | to + 动词原形; 裸不定式不带 to, 因此不定式不只指 to v |
-| 动名词 | v-ing; 具有名词性, 可作主语、宾语等 |
-| 现在分词 | v-ing; 可构成非谓语结构, 也可作形容词 |
-| 过去分词 | 规则动词通常加 -ed; 不规则形式包括 -en 等; 可用于非谓语结构, 也可作形容词, 常带被动或完成含义 |
-
-判别时要看动词在句中的功能, 不能只凭形式判断。例如, **-ing** 形式既可能出现在进行时谓语中, 也可能是非谓语动词。

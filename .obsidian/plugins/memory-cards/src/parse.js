@@ -94,8 +94,10 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
   const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
+  // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
+  const headingWord = names[word] === "逻辑";
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic, headingWord }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -210,7 +212,9 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
       }
       if (!cols) continue;
       const row = splitRow(lines[i]);
-      const head = parseHeadCell(row[cols.word] || "");
+      const head = cols.headingWord
+        ? { word: heading, focus: 0, phonetic: "", source: "" }
+        : parseHeadCell(row[cols.word] || "");
       if (!head.word) continue;
       const meaningCell = row[cols.meaning] || "";
       const rawScore = cols.score >= 0 ? plain(row[cols.score] || "") : "";

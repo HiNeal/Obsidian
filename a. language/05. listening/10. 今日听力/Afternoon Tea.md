@@ -31,28 +31,28 @@
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | emperor | n. 皇帝 | At the **Emperor** Hotel | 0 |
-| royalty | n. 王族(==王室成员==, 王权, 顶尖人物); 版税; 开采权(矿区使用费) | serving tea to **royalty** | 0 |
+| royalty | n. 王族(**王室成员**, 王权, 顶尖人物); 版税; 开采权(矿区使用费) | serving tea to **royalty** | 0 |
 | dignitary | n. 要人 | royalty, **dignitaries**, and movie stars | 0 |
-| grand | adj. ==宏伟的==(宏大的, 高贵的, 大…); 最重要的(最高级的, 重大的); 极好的; 隔代的<br><br>n. 一千元; 三角钢琴 | in the **grandest** tradition | 0 |
-| picturesque | adj. ==如画的==(语言生动的) | against the **picturesque** backdrop | 0 |
-| backdrop | n. 背景幕; ==背景== | the picturesque **backdrop** of the boats | 0 |
-| harbor | n. ==港口==(避难所)<br><br>v. 怀有; 窝藏(为…提供栖息地, 携带) | boats on the **harbor** | 0 |
-| reservation | n. ==预订==(预约安排); 保留意见; 保留地 | strongly recommend making **reservations** | 0 |
-| event | n. 事件(==公共活动==, 比赛项目) | Tea is always an **event** here | 0 |
-| exclusively | adv. 仅仅(==独家地==) | created **exclusively** for the hotel | 0 |
-| blend | v. 混合(调配, 结合, 交融)<br><br>n. ==混合物==(混合品, 混成词) | This famous **blend** comes from | 0 |
+| grand | adj. **宏伟的**(宏大的, 高贵的, 大…); 最重要的(最高级的, 重大的); 极好的; 隔代的<br><br>n. 一千元; 三角钢琴 | in the **grandest** tradition | 0 |
+| picturesque | adj. **如画的**(语言生动的) | against the **picturesque** backdrop | 0 |
+| backdrop | n. 背景幕; **背景** | the picturesque **backdrop** of the boats | 0 |
+| harbor | n. **港口**(避难所)<br><br>v. 怀有; 窝藏(为…提供栖息地, 携带) | boats on the **harbor** | 0 |
+| reservation | n. **预订**(预约安排); 保留意见; 保留地 | strongly recommend making **reservations** | 0 |
+| event | n. 事件(**公共活动**, 比赛项目) | Tea is always an **event** here | 0 |
+| exclusively | adv. 仅仅(**独家地**) | created **exclusively** for the hotel | 0 |
+| blend | v. 混合(调配, 结合, 交融)<br><br>n. **混合物**(混合品, 混成词) | This famous **blend** comes from | 0 |
 | renovation | n. 翻新 | During our dining room **renovation** | 0 |
-| wood | n. ==木材==(木桶, 木杆, 木杆击球); 树林 | kept the **wood** from the original floor | 0 |
+| wood | n. **木材**(木桶, 木杆, 木杆击球); 树林 | kept the **wood** from the original floor | 0 |
 | renovate | v. 翻新 | We'll finish **renovating** next year | 0 |
-| staff | n. ==全体员工==(教职员工); 参谋部; 手杖(权杖, 标尺)<br><br>v. 为…配备员工 | Our waiting **staff** have over | 0 |
-| pattern | n. ==图案==(样式, 模式); 样板(编织说明, 模型, 样品); 榜样<br><br>v. 饰以图案; 使成型(模仿) | the **pattern** is still made | 0 |
-| crown | n. ==王冠==(王室或君主, 冠状饰物, 花冠); 顶部(头顶或帽顶, 根颈, 树冠); 牙冠(人造牙冠); 克朗银币(外国克朗货币); 王冠纸开本(小王冠书籍开本, 大王冠书籍开本)<br><br>v. 为…加冕(授予冠军, 使棋子升王); 居于…顶部; 使圆满成功; 为牙齿装冠; 击打头部 | give them **crowns** and dress-up clothes | 0 |
-| bridal | adj. ==新娘的==(婚礼的) | Our **bridal** tea can be customized | 0 |
+| staff | n. **全体员工**(教职员工); 参谋部; 手杖(权杖, 标尺)<br><br>v. 为…配备员工 | Our waiting **staff** have over | 0 |
+| pattern | n. **图案**(样式, 模式); 样板(编织说明, 模型, 样品); 榜样<br><br>v. 饰以图案; 使成型(模仿) | the **pattern** is still made | 0 |
+| crown | n. **王冠**(王室或君主, 冠状饰物, 花冠); 顶部(头顶或帽顶, 根颈, 树冠); 牙冠(人造牙冠); 克朗银币(外国克朗货币); 王冠纸开本(小王冠书籍开本, 大王冠书籍开本)<br><br>v. 为…加冕(授予冠军, 使棋子升王); 居于…顶部; 使圆满成功; 为牙齿装冠; 击打头部 | give them **crowns** and dress-up clothes | 0 |
+| bridal | adj. **新娘的**(婚礼的) | Our **bridal** tea can be customized | 0 |
 | bride | n. 新娘 | remind the **bride** and her friends | 0 |
-| spread | v. ==展开==(伸开); 蔓延(散开, 散布, 传播); 涂抹(涂上, 可涂抹)<br><br>n. 扩散; 范围(翼展, 一片, 大农场); 幅度(差价); 涂抹酱; 跨页广告 | We **spread** a souvenir blanket for you | 0 |
-| beehive | n. ==蜂箱==(蜂窝); 蜂窝式高发髻 | from the chef's own **beehives** | 0 |
+| spread | v. **展开**(伸开); 蔓延(散开, 散布, 传播); 涂抹(涂上, 可涂抹)<br><br>n. 扩散; 范围(翼展, 一片, 大农场); 幅度(差价); 涂抹酱; 跨页广告 | We **spread** a souvenir blanket for you | 0 |
+| beehive | n. **蜂箱**(蜂窝); 蜂窝式高发髻 | from the chef's own **beehives** | 0 |
 | homemade | adj. 自制的 | along with our **homemade** bread | 0 |
-| cozy | adj. ==舒适的==(亲密的, 安于现状的, 互利勾结的)<br><br>n. 保温罩(装饰套, 保冷套)<br><br>v. 使安逸 | in our **cozy** library | 0 |
+| cozy | adj. **舒适的**(亲密的, 安于现状的, 互利勾结的)<br><br>n. 保温罩(装饰套, 保冷套)<br><br>v. 使安逸 | in our **cozy** library | 0 |
 
 # 短语
 

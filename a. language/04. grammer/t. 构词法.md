@@ -92,3 +92,18 @@
 | VIP  | very important person |
 | TV   | television            |
 | CD   | compact disc          |
+
+# ever 构词用法
+
+`ever` 核心意象为"始终、永远、在任何时候" (全时间、无例外)。与其他词组合时, 放词首偏向时间轴上的"一直、不断", 放词尾偏向范围上的"无论、任何"或永久。
+
+| 位置与类型 | 例子 | 说明 |
+| --- | --- | --- |
+| 词首 `ever-` (永恒不变) | **ever**green, **ever**lasting, **ever**more | 常青的、永恒的、永远 |
+| 词首 `ever-` + 分词/形容词 | **ever**-changing, **ever**-growing, **ever**-present | 持续不断 / 日益…, 学术与新闻高频 |
+| 词尾 `wh-` + `-ever` | what**ever**, who**ever**, which**ever**, where**ever**, when**ever**, how**ever** | 无论… / 任何…; 疑问句中表"究竟、到底" |
+| 词尾 (时间 / 否定加强) | for**ever**, n**ever**, whatso**ever** | 永远; 从不 (`ne-` + `ever`); 丝毫 (加强否定, 如 *no doubt whatsoever*) |
+
+- 记忆: `ever` 放前面是"一直、不断", 放后面是"无论、任何"。
+- 亲戚词: `every` (来自 `ever` + `each`, 毫无例外的每一个); `nevertheless` (`never` + `the` + `less`, 从不因此减弱 → 尽管如此)。
+- 相关: 构词见 `t. 构词法.md`, 让步状语从句见 `h. 从句.md`。

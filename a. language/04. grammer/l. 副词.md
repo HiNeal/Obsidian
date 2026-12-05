@@ -12,14 +12,14 @@
 
 # 句子成分
 
-副词主要充当状语, 但也可以充当表语、定语、宾语补语：
+副词主要充当状语, 但也可以充当主语补语、定语、宾语补语：
 
 | 句子成分 | 说明 | 例子 |
 | ---- | -------------- | ----------------------------- |
 | 状语 | 修饰动词/形容词/副词/整句 | The rabbit runs **fast**. |
 | 定语 | 放在被修饰名词后 | The rabbit **here** is smart. |
 | 宾语补语 | 补充说明宾语 | Let me **in**. |
-| 表语 | 在系动词 be 后 | The wolf is **abroad**. |
+| 主语补语 | 在系动词 be 后 | The wolf is **abroad**. |
 
 # 副词构成
 
@@ -56,6 +56,19 @@
 | slowly    | The rabbit eats **slowly**. | 慢   |
 | carefully | Drive **carefully**.        | 小心 |
 
+### 中置（重成分后置）
+
+方式副词在宾语较长时, 可插到动词和宾语之间, 让长宾语落在句末 (end-weight principle), 语义不变, 书面语和学术文章常见。
+
+| 类型 | 例子 | 说明 |
+| --- | --- | --- |
+| 常规 | portray the level of risk **with honesty** | 状语在句尾 |
+| 中置 | portray **with honesty** the level of risk | 仍修饰 portray, 不修饰 risk |
+| 限制 | portray it **with honesty** | 宾语是代词时不能前移 |
+
+- 读句子时先把 `with + 名词` 整体跳过, 再找真正的宾语。
+- 类似: handle **with care** the fragile items = handle the fragile items carefully
+
 ## 程度副词
 
 表示动作或性质的程度。一般放在被修饰词之前
@@ -67,6 +80,7 @@
 | quite           | It's **quite** good.                | 相当                         |
 | ==rather==      | It's **rather** cold.               | 相当; 颇为; 更确切地说       |
 | almost          | I **almost** ate it.                | 几乎                         |
+| as | The hall is **as** large **as** the gallery. | 同……一样（as…as 中的第一个 as, 修饰形容词） |
 | ==exclusively== | It was **exclusively** carnivorous. | 仅仅; 专门地; 纯粹地; 独占地 |
 
 enough 特殊——修饰形容词/副词时放后面：
@@ -139,7 +153,7 @@ enough 特殊——修饰形容词/副词时放后面：
 
 **疑问副词（why, when, where, how）**：仅用于修饰动作, 在句中充当**状语**（询问时间、地点、原因、方式）
 
-**疑问代词（what, who, whom, which, whose）**：不是副词, 在句中充当**主语、宾语、表语**等名词性核心成分
+**疑问代词（what, who, whom, which, whose）**：不是副词, 在句中充当**主语、宾语、主语补语**等名词性核心成分
 
 ## 连接副词
 

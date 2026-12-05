@@ -18,7 +18,7 @@
 | 时间副词句首（now / then）                 | Now comes the wolf's turn.                                                       |
 | 运动方向副词句首（in/out/up/down/away 等） | Up went the carrots into the air. / Down fell the apples. / Away ran the rabbit. |
 | 介词短语句首                               | At the table sat a rabbit.                                                       |
-| 表语 / 主语补语置于句首                    | Seated on the ground is a group of rabbits. / Such were the wolf's tricks.       |
+| 主语补语置于句首                    | Seated on the ground is a group of rabbits. / Such were the wolf's tricks.       |
 
 ⚠️ 主语是代词时不用倒装：Here it comes.
 
@@ -31,6 +31,7 @@
 | 否定意义词置于句首         | Never before have I eaten such a delicious carrot.                                                        |
 | only 置于句首              | Only in this way can we grow delicious carrots. / Only then did the rabbit meet the wolf.                 |
 | if 虚拟语气省略（去掉 if） | Should I win the lottery, I would buy a huge pile of carrots.（= If I should win...）                     |
+| as 引导补充说明 | Goal posts are typically absent, **as are** game officials or referees. |
 | so / neither / nor         | Rabbits love eating carrots. So do wolves. / The rabbit can't ride a bicycle. Neither / Nor can the wolf. / **Nor is it only** about the young. |
 
 # 形式倒装（前置）
@@ -46,13 +47,13 @@
 
 # 比较结构中的主语—助动词倒装
 
-在正式的比较从句中, `than` 后面可以使用“助动词 / be 动词 / 情态动词 + 主语”的倒装结构。助动词代替前面已经出现过的重复动词, 避免重复。
+在正式的比较从句中, than 后面可以使用“助动词 / be 动词 / 情态动词 + 主语”的倒装结构。助动词代替前面已经出现过的重复动词, 避免重复。
 
 | 倒装结构 | 还原语序 | 含义 |
 | --- | --- | --- |
-| `than did the students` | `than the students did` | 比这些学生…… |
-| `than can the other groups` | `than the other groups can` | 比其他组能够…… |
+| than did the students | than the students did | 比这些学生…… |
+| than can the other groups | than the other groups can | 比其他组能够…… |
 
-> `Cheng and Wang then replicated these results in a second study, during which they had participants complete long multiplication questions by hand. Again, participants who watched the humorous video spent significantly more time working on this tedious task and completed more questions correctly **than did the students in either of the other groups**.`
+> Cheng and Wang then replicated these results in a second study, during which they had participants complete long multiplication questions by hand. Again, participants who watched the humorous video spent significantly more time working on this tedious task and completed more questions correctly **than did the students in either of the other groups**.
 >
-> `did` 代替前面的 `completed`; 正常语序是 `than the students in either of the other groups did`。
+> did 代替前面的 completed; 正常语序是 than the students in either of the other groups did。

@@ -4,7 +4,7 @@ const fs = require("fs");
 const path = require("path");
 const { parseDeck } = require("./src/parse");
 const { arrangeDeck, StudySession } = require("./src/session");
-const { toSlug, slugVariants, meaningHtml, multiline, englishHtml, phraseHtml, memoryHtml, splitParts, spellKey } = require("./src/text");
+const { toSlug, slugVariants, meaningHtml, frontBestSense, multiline, englishHtml, phraseHtml, memoryHtml, splitParts, spellKey } = require("./src/text");
 const { rewriteRow, cellSpans, clampScore } = require("./src/score");
 const { removeCardRow } = require("./src/delete");
 const { createRootIndex, resolveRootHints } = require("./src/roots");
@@ -372,17 +372,21 @@ test("slug 与 tts-audio-engine 一致", () => {
   assert.deepStrictEqual(slugVariants("one's own"), ["one_s_own", "one_someone_s_own"]);
 });
 
-test("释义 HTML: 词性单独成列、转义、考过义项、空行分段与首义项高亮", () => {
+test("释义 HTML: 词性单独成列、转义、最佳释义加粗、空行分段与首义项高亮", () => {
   assert.strictEqual(
-    meaningHtml(multiline("n. 地球 ==泥土==<br><br>adj. 土的, 泥土的<br>v. 掩埋; 隐藏, 埋藏")),
-    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">地球 </span><mark class="mc-exam"><span class="mc-sense-lead">泥土</span></mark></span></div>'
+    meaningHtml(multiline("n. 地球 **泥土**<br><br>adj. 土的, 泥土的<br>v. 掩埋; 隐藏, 埋藏")),
+    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">地球 </span><strong class="mc-best"><span class="mc-sense-lead">泥土</span></strong></span></div>'
     + '<div class="mc-sense is-gap"><span class="mc-pos">adj.</span><span class="mc-def"><span class="mc-sense-lead">土的</span>, 泥土的</span></div>'
     + '<div class="mc-sense"><span class="mc-pos">v.</span><span class="mc-def"><span class="mc-sense-lead">掩埋</span>; <span class="mc-sense-lead">隐藏</span>, 埋藏</span></div>',
   );
   assert.strictEqual(
-    meaningHtml("n. ==理解, 解释, 说明==; 演绎, 演奏方式, 表演方式"),
-    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><mark class="mc-exam"><span class="mc-sense-lead">理解</span>, 解释, 说明</mark>; <span class="mc-sense-lead">演绎</span>, 演奏方式, 表演方式</span></div>',
+    meaningHtml("n. **理解, 解释, 说明**; 演绎, 演奏方式, 表演方式"),
+    '<div class="mc-sense"><span class="mc-pos">n.</span><span class="mc-def"><strong class="mc-best"><span class="mc-sense-lead">理解</span>, 解释, 说明</strong>; <span class="mc-sense-lead">演绎</span>, 演奏方式, 表演方式</span></div>',
   );
+  // 最佳释义所在词性行提到最前, 整个义项 (含括号补充) 排到第一位, 空行按行保留; 旧写法 == 改为加粗。
+  assert.strictEqual(frontBestSense("n. 甲; 乙\n\nv. 丙; 丁\nadj. 戊; **己**(补充); 庚"), "adj. **己**(补充); 戊; 庚\nn. 甲; 乙\n\nv. 丙; 丁");
+  assert.strictEqual(frontBestSense("n. 甲\n\nv. 乙; ==丙=="), "v. **丙**; 乙\n\nn. 甲");
+  assert.strictEqual(frontBestSense("n. 甲; 乙"), "n. 甲; 乙");
   assert.strictEqual(
     meaningHtml("comb. 表示“水”, 液态"),
     '<div class="mc-sense"><span class="mc-pos">comb.</span><span class="mc-def"><span class="mc-sense-lead">表示“水”</span>, 液态</span></div>',

@@ -305,7 +305,14 @@ for (const key of ["maskColumns", "maskGap", "maskModes", "maskAllVisibleLeaves"
     plugin.tip = new Element();
     plugin.renderMeaning("n. 数字, 数码; 人物");
     check("未标注的释义不会自动扩展高亮", marked(plugin.tip, "mark"), []);
-    const { senseLeadRanges } = require("./src/hd/reading");
+    const { senseLeadRanges, frontContextSense } = require("./src/hd/reading");
+    check("最佳释义所在词性行提到最前并保持加粗", frontContextSense("n. 数字(数码); **人物**<br>v. 认为"), "n. **人物**; 数字(数码)<br>v. 认为");
+    check("最佳释义已在行首时顺序不变", frontContextSense("n. **理解, 解释**; 演绎<br>v. 表演"), "n. **理解, 解释**; 演绎<br>v. 表演");
+    check("最佳释义在中间行时其余词性行按原序", frontContextSense("n. 甲<br>v. 乙; **丙**; 丁<br>adj. 戊"), "v. **丙**; 乙; 丁<br>n. 甲<br>adj. 戊");
+    check("旧写法 ==...== 同样排到最前并改为加粗", frontContextSense("n. 甲; ==乙=="), "n. **乙**; 甲");
+    check("最佳释义连同括号补充整个义项一起前移", frontContextSense("n. 银行存款; **定金**(押金, 竞选保证金); 沉积物(矿床); 放置<br>v. 放下"), "n. **定金**(押金, 竞选保证金); 银行存款; 沉积物(矿床); 放置<br>v. 放下");
+    check("第三个词性的第二个义项: 整行提前, 其余词性按原序", frontContextSense("n. 甲; 乙<br>v. 丙; 丁<br>adj. 戊; **己**(补充); 庚"), "adj. **己**(补充); 戊; 庚<br>n. 甲; 乙<br>v. 丙; 丁");
+    check("无最佳释义标记时释义原样返回", frontContextSense("n. 甲; 乙"), "n. 甲; 乙");
     const leads = (s) => senseLeadRanges(s, true).map(([a, b]) => s.slice(a, b));
     check("单义项多译法高亮第一个中文语义", leads("n. 岩石圈, 岩石层"), ["岩石圈"]);
     check("单义项单译法高亮唯一中文语义", leads("n. 氧化物"), ["氧化物"]);
@@ -524,7 +531,8 @@ async function checkCentralLibraries() {
 async function checkCardSources() {
   const PluginClass = require("./main.js");
   const plugin = new PluginClass();
-  const path = "a. language/12. books/example.md";
+  // 非文章的阅读笔记: 文章卡片(12. books 等)不显示来源, 见 articleNotePath。
+  const path = "a. language/10. practice/reading/example.md";
   const wordPath = "02. word/b. 剑雅阅读真题/03-动物保护.md";
   const otherPath = "02. word/a. 雅思词汇真经/03-动物保护.md";
   const phrasePath = "03. phrase/未整理短语.md";
@@ -665,6 +673,8 @@ async function checkListeningCards() {
 
 async function checkInitialHighlightSettings() {
   const PluginClass = require("./main.js");
+  // node 没有 DOM: 设置变化时 refreshHighlightSettings 会查询工具栏按钮, 这里给空列表即可。
+  globalThis.document ??= { querySelectorAll: () => [] };
   for (const shown of [false, true]) {
     const plugin = new PluginClass();
     const sound = new PluginClass.TableSound();

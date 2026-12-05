@@ -1,36 +1,23 @@
 # 基础知识
 
-```plaintext
-                         +------------------+
-                     +-->|   动词不定式     |  to v / v (省略to) 
-                     |   +------------------+
-                     |
-                     |   +------------------+
-                     |-->|     动名词       |  v-ing 
-+------------+       |   +------------------+
-| 非谓语动词 |------>|
-+------------+       |   +------------------+
-（非限定动词）       |-->|    现在分词      |  v-ing
-                     |   +------------------+
-                     |
-                     |   +------------------+
-                     +-->|    过去分词      |  v-ed-en
-                         +------------------+
+非谓语动词失去了表达动作的时间、状态和语气的能力, 但可充当除了谓语以外的所有句子成分, 从而达到避免或简化从句的效果, 分为以下四类:
 
-谓语动词：配合助动词具备表达动作的时间、状态、语气的能力;
-非谓语动词：失去了表达动作的时间、状态和语气的能力, 但可充当除了谓语以外的所有句子成分,从而达到避免或简化从句的效果;
+| 类型       | 形式              |
+| ---------- | ----------------- |
+| 动词不定式 | to v / v (省略 to) |
+| 动名词     | v-ing             |
+| 现在分词   | v-ing             |
+| 过去分词   | v-ed-en           |
 
-一个简单句有且只能有一个谓语动词, 其他动词都需要以非谓语动词的形式出现;
-```
 
 # 动词不定式
 
 定义：不受时间/人称等限制的动词形式称之为不定式;
 形式：to + 动词原形（完全不定式）或 直接动词原形（裸不定式）;
 
-| 句子成分   | 例子                                                    |
+| 句子成分   | 例子                                                  |
 | ------ | ----------------------------------------------------- |
-| 主语<br> | To eat a carrot every day is good for the rabbit.<br> |
+| 主语     | To eat a carrot every day is good for the rabbit.     |
 | 宾语     | The rabbit likes to eat carrots.                      |
 | 宾语补语   | The rabbit expected the wolf to eat a carrot.         |
 | 主语补语   | The rabbit's dream is to eat every kind of carrot.    |
@@ -39,7 +26,7 @@
 
 特殊动词 see、find、watch、have、make、let 用裸不定式做宾语补语, 需要省略 to：
 
-| 例子 | 说明 |
+| 例子                                  | 说明                   |
 | ------------------------------------- | ---------------------- |
 | I saw the rabbit eat a carrot.        | see + 宾语 + 裸不定式  |
 | Carrots make the rabbit feel happy.   | make + 宾语 + 裸不定式 |
@@ -59,10 +46,10 @@
 形式：v-ing 转化为名词来用;
 只能接动名词作宾语的动词：avoid、advise、consider、escape、mind、practice、enjoy、insist on、give up、feel like、put off;
 
-| 句子成分 | 例子 |
+| 句子成分 | 例子                                                    |
 | -------- | ------------------------------------------------------- |
 | 主语     | Eating carrots is healthy for the rabbit.               |
-| 表语     | The rabbit's hobby is growing carrots.                  |
+| 主语补语     | The rabbit's hobby is growing carrots.                  |
 | 定语     | A sleeping pill                                         |
 | 动词宾语 | The rabbit enjoys eating carrots.                       |
 | 介词宾语 | The rabbit is fond of eating carrots.                   |
@@ -81,10 +68,10 @@
 
 现在分词做**非谓语动词**时没有时间属性, ⚠️ 现在分词 ≠ 现在时间, 应理解为现在分词 ≈ 形容词, 表示主动的状态
 
-| 句子成分 | 例子 |
+| 句子成分     | 例子                                               |
 | ------------ | -------------------------------------------------- |
 | 定语         | A talking rabbit.                                  |
-| 表语         | The story is interesting.                          |
+| 主语补语         | The story is interesting.                          |
 | 宾补         | The wolf saw the rabbit eating a carrot.           |
 | 状语（时间） | Hearing the news, the rabbit became excited.       |
 | 状语（原因） | Not knowing what to eat, the rabbit skipped lunch. |
@@ -107,11 +94,11 @@
 
 过去分词做**非谓语动词**时没有时间属性, ⚠️ 过去分词 ≠ 过去时间, 应理解为过去分词 ≈ 形容词, 表示**被动的状态**。
 
-| 句子成分 | 例子 |
+| 句子成分     | 例子                                                            |
 | ------------ | --------------------------------------------------------------- |
 | 定语         | Minced carrot / an excited rabbit                               |
 | 定语（后置） | The carrot cake eaten by the rabbit is delicious.               |
-| 表语         | The rabbit is interested in growing carrots.                    |
+| 主语补语         | The rabbit is interested in growing carrots.                    |
 | 宾补         | The rabbit found his carrot stolen.                             |
 | 状语（地点） | Seen from the hill, the carrot field looks beautiful.           |
 | 状语（原因） | Born in the rabbit family, the rabbit has been growing carrots. |

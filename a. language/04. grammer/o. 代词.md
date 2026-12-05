@@ -1,16 +1,5 @@
 # 基础知识
 
-| 类型     | 代表词                  |
-| -------- | ----------------------- |
-| 人称代词 | I/me, he/him, she/her   |
-| 物主代词 | my/mine, your/yours     |
-| 反身代词 | myself, yourself        |
-| 指示代词 | this/these, that/those  |
-| 不定代词 | some/any, many/much     |
-| 疑问代词 | who/whom, what, which   |
-| 相互代词 | each other, one another |
-| 关系代词 | who/which/that/as       |
-
 代词 = pro（代替）+ noun（名词）= 替代名词的词。英语中代词的重要性远超中文——因为英语不喜欢重复名词：
 
 > There is a rabbit. The rabbit is white. The rabbit is eating a carrot.（重复, 不自然）
@@ -146,7 +135,7 @@ whom 紧跟介词时不可用 who 替代：
 | -------- | -------- | ----------------------------------------------- |
 | who      | 宾语从句 | I don't know who you are.                       |
 | what     | 主语从句 | What he said isn't true.                        |
-| which    | 表语从句 | The important thing is which rabbit is smarter. |
+| which    | 主语补语从句 | The important thing is which rabbit is smarter. |
 | whoever  | 宾语从句 | The rabbit will follow whoever has carrots.     |
 | whatever | 宾语从句 | The rabbit wants to eat whatever he likes.      |
 

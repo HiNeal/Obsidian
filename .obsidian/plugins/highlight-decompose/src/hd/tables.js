@@ -55,7 +55,8 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
 
 // settings: 单词表三列设置 (vocabColumn1/2/3), 见 audio/settings.js。
 function markTable(table, path, settings = {}) {
-  if (!["phrase", "context"].includes(libraryKind(path))) markMeaningLeads(table);
+  // 最佳释义排到最前: 所有带「释义」列的表同一规则; 紫色首词只给单词表。
+  markMeaningLeads(table, !["phrase", "context"].includes(libraryKind(path)));
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -266,28 +267,124 @@ function wrapLineLeads(lineNodes) {
   }
 }
 
-function markMeaningLeads(table) {
+// 渲染层: 释义格里 **...** 标的本篇最佳释义所在行提到最前, 它所在的整个义项 (括号外 ; 之间的一段, 含括号补充)
+// 排到词性之后第一位, 保持加粗。源码不变; 旧写法 ==...== 同样处理并改为加粗。与 frontContextSense (reading.js) 同一规则。
+const SENSE_MARKER = new Set(["STRONG", "B", "MARK"]);
+const POS_LEAD = /^[a-z]+\.\s+/;
+const hasMarker = (nodes) => nodes.some(n => SENSE_MARKER.has(n.nodeName));
+
+// 一行节点按括号外的 ; / ； 切成义项, 每个义项是节点数组 (文本节点会被切开, 元素节点整体归入所在义项)。
+function splitSenseNodes(nodes) {
+  const senses = [[]];
+  let depth = 0;
+  const track = (text) => {
+    for (const ch of text) {
+      if (ch === "(" || ch === "（") depth++;
+      else if ((ch === ")" || ch === "）") && depth > 0) depth--;
+    }
+  };
+  for (const node of nodes) {
+    if (node.nodeType !== 3) { senses[senses.length - 1].push(node); track(node.textContent || ""); continue; }
+    let buf = "";
+    for (const ch of node.nodeValue) {
+      if ((ch === ";" || ch === "；") && depth === 0) {
+        if (buf) senses[senses.length - 1].push(document.createTextNode(buf));
+        senses.push([]);
+        buf = "";
+        continue;
+      }
+      if (ch === "(" || ch === "（") depth++;
+      else if ((ch === ")" || ch === "）") && depth > 0) depth--;
+      buf += ch;
+    }
+    if (buf) senses[senses.length - 1].push(document.createTextNode(buf));
+  }
+  // 去掉每个义项首尾空白
+  return senses.map((sense) => {
+    const list = sense.slice();
+    if (list[0]?.nodeType === 3) {
+      const t = list[0].nodeValue.replace(/^\s+/, "");
+      t ? (list[0] = document.createTextNode(t)) : list.shift();
+    }
+    const last = list.length - 1;
+    if (list[last]?.nodeType === 3) {
+      const t = list[last].nodeValue.replace(/\s+$/, "");
+      t ? (list[last] = document.createTextNode(t)) : list.pop();
+    }
+    return list;
+  }).filter(sense => sense.length);
+}
+
+// lines: 每行的节点数组。返回 { hit, front }: 标记所在行号与重排后的该行节点; 没有标记或已在最前时返回 null。
+function frontMarkedSense(lines) {
+  const hit = lines.findIndex(hasMarker);
+  if (hit < 0) return null;
+  const nodes = lines[hit].slice();
+  let pos = [];
+  const lead = nodes[0]?.nodeType === 3 ? nodes[0].nodeValue.match(POS_LEAD) : null;
+  if (lead) {
+    pos = [document.createTextNode(lead[0])];
+    const rest = nodes[0].nodeValue.slice(lead[0].length);
+    rest ? (nodes[0] = document.createTextNode(rest)) : nodes.shift();
+  }
+  const senses = splitSenseNodes(nodes);
+  const k = senses.findIndex(hasMarker);
+  const legacy = senses[k].some(n => n.nodeName === "MARK");
+  // 已经在第一行的第一个义项: 不动 DOM (幂等, 重复渲染不会反复改写)。
+  if (hit === 0 && k === 0 && !legacy) return null;
+  const best = senses[k].map((n) => {
+    if (n.nodeName !== "MARK") return n;
+    const strong = document.createElement("strong");
+    strong.append(...n.childNodes);
+    return strong;
+  });
+  const front = [...pos];
+  [best, ...senses.filter((_, i) => i !== k)].forEach((sense, i) => {
+    if (i) front.push(document.createTextNode("; "));
+    front.push(...sense);
+  });
+  return { hit, front };
+}
+
+function markMeaningLeads(table, leads = true) {
   if (typeof document === "undefined") return;
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
-  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) return;
+  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) leads = false;
   const meaningCol = headers.indexOf("释义");
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {
     const cell = row.cells[meaningCol];
     if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor, .hd-sense-lead")) continue;
     const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
-    let bucket = [];
+    // 按 <br> 分行, 记下每行前面连着几个 <br> (词性之间的 <br><br> 空行要原样保留)。
+    let bucket = [], run = 0;
+    const lines = [], breaks = [];
     for (const child of Array.from(host.childNodes)) {
       if (child.nodeName === "BR") {
-        if (bucket.length) wrapLineLeads(bucket);
+        if (bucket.length) lines.push(bucket);
         bucket = [];
+        run++;
       } else {
+        if (!bucket.length) breaks.push(lines.length ? run : 0);
+        run = 0;
         bucket.push(child);
       }
     }
-    if (bucket.length) wrapLineLeads(bucket);
+    if (bucket.length) lines.push(bucket);
+    let ordered = lines;
+    const moved = frontMarkedSense(lines);
+    if (moved) {
+      const order = [moved.hit, ...lines.map((_, i) => i).filter(i => i !== moved.hit)];
+      ordered = order.map(i => i === moved.hit ? moved.front : lines[i]);
+      // 被提前那行原来前面的换行数交给原来的第一行。
+      const gaps = order.map(i => i === 0 ? breaks[moved.hit] : breaks[i]);
+      gaps[0] = 0;
+      const br = (n) => Array.from({ length: n || 1 }, () => document.createElement("br"));
+      host.replaceChildren(...ordered.flatMap((line, i) => i ? [...br(gaps[i]), ...line] : line));
+    }
+    if (leads) for (const line of ordered) wrapLineLeads(line);
   }
 }
 

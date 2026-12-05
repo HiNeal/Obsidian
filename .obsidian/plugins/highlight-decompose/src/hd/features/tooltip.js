@@ -3,7 +3,7 @@ const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind, libraryPriority } = require("../library");
-const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
+const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
 const { contextCardColumn } = require("../tables");
 
@@ -505,8 +505,8 @@ class TooltipMethods {
 
     if (!isRow && listeningNotePath(path)) {
       this.tip.empty();
-      // 听力原文卡片: 词条来自本篇词表, 释义里的 ==...== 就是本篇语境义项, 照样高亮。
-      this.renderMeaning(definitionOnly(entry.decomp), null, "context", !entry.isPhrase);
+      // 听力原文卡片: 词条来自本篇词表, 释义里的 **...** 是本篇最佳释义, 排到最前并加粗。
+      this.renderMeaning(frontContextSense(definitionOnly(entry.decomp)), null, false, !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
       this.tip.show();
       this.position(el, anchor);
@@ -562,10 +562,10 @@ class TooltipMethods {
     }
     // Library tables already show the definition beside the headword.
     if (meaning && meaning.trim() && !(isRow && el.closest(".hd-context-card"))) {
-      // 文章原文卡片 (无旧式 search 注释): 词条来自本篇词表, 释义里的 ==...== 是本篇语境义项, 高亮出来。
+      // 渲染层: 文章原文卡片里的语境义项排到最前; 所有卡片都不再高亮 ==...== (源码不变)。
       // 短语不标紫色首词(.hd-sense-lead), 保持正常文字显示。
-      const articleContext = !isRow && !annotation && articleNotePath(path) && !entry.fromLibrary ? "context" : false;
-      this.renderMeaning(meaning, annotation?.reference ? null : annotation, isRow || articleContext, !entry.isPhrase);
+      const shown = annotation ? meaning : frontContextSense(meaning);
+      this.renderMeaning(shown, annotation?.reference ? null : annotation, false, !entry.isPhrase);
     }
     if (annotation?.reference) this.renderSenseReference(annotation, path);
     if (decompParts.length) {

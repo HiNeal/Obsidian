@@ -42,26 +42,26 @@ And we have a similar friendship with a group called Youth Health. Our connectio
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| attend | v. ==出席==(定期去); 处理(照料, 注意); 侍从; 伴随发生 | Thanks for **attending** tonight's event | 0 |
-| event | n. 事件(==公共活动==, 比赛项目) | attending tonight's **event** | 0 |
-| charity | n. ==慈善机构==(慈善事业); 施舍(救济物); 宽容 | the early history of our **charity** | 0 |
-| various | det. 若干<br><br>adj. ==各种各样的==; 多变的<br><br>pron. 若干 | doing **various** other things | 0 |
+| attend | v. **出席**(定期去); 处理(照料, 注意); 侍从; 伴随发生 | Thanks for **attending** tonight's event | 0 |
+| event | n. 事件(**公共活动**, 比赛项目) | attending tonight's **event** | 0 |
+| charity | n. **慈善机构**(慈善事业); 施舍(救济物); 宽容 | the early history of our **charity** | 0 |
+| various | det. 若干<br><br>adj. **各种各样的**; 多变的<br><br>pron. 若干 | doing **various** other things | 0 |
 | operational | adj. 运作中的(与组织日常运作有关的, 与军事警务或应急行动有关的); 操作主义的 | **operational** help to those in the public | 0 |
-| occasional | adj. ==偶尔的==(备用的, 应景的) | We receive **occasional** donations | 0 |
-| volunteer | n. ==志愿者==(志愿兵, 自生植物); 义工(受赠人)<br><br>v. 自愿(主动提供, 主动说出, 擅自替…报名); 做义工 | five hundred **volunteers** who work on the streets | 0 |
-| secure | adj. 牢固的(戒备森严的); 安全的(稳妥的); 安心的<br><br>v. 固定(关紧); ==获得==(为…提供担保); 保护 | to **secure** donations from wealthy benefactors | 0 |
+| occasional | adj. **偶尔的**(备用的, 应景的) | We receive **occasional** donations | 0 |
+| volunteer | n. **志愿者**(志愿兵, 自生植物); 义工(受赠人)<br><br>v. 自愿(主动提供, 主动说出, 擅自替…报名); 做义工 | five hundred **volunteers** who work on the streets | 0 |
+| secure | adj. 牢固的(戒备森严的); 安全的(稳妥的); 安心的<br><br>v. 固定(关紧); **获得**(为…提供担保); 保护 | to **secure** donations from wealthy benefactors | 0 |
 | benefactor | n. 捐助者 | donations from wealthy **benefactors** | 0 |
-| patient | adj. 有耐心的<br><br>n. ==病人==; 受事 | collect glasses for our **patients** | 0 |
-| possession | n. ==拥有==(实际占有, 持有违禁毒品, 控球); 财物(属地); 鬼魂附身(思想或情感支配) | old glasses in your **possession** | 0 |
-| critical | adj. 批评的; 评论的(考订的, 批判性的); 危急的(病危的, ==关键的==); 临界的 | so **critical** to our mission | 0 |
-| publicize | v. 使广为人知(==宣传==) | to **publicize** our charity program | 0 |
+| patient | adj. 有耐心的<br><br>n. **病人**; 受事 | collect glasses for our **patients** | 0 |
+| possession | n. **拥有**(实际占有, 持有违禁毒品, 控球); 财物(属地); 鬼魂附身(思想或情感支配) | old glasses in your **possession** | 0 |
+| critical | adj. 批评的; 评论的(考订的, 批判性的); 危急的(病危的, **关键的**); 临界的 | so **critical** to our mission | 0 |
+| publicize | v. 使广为人知(**宣传**) | to **publicize** our charity program | 0 |
 | cost-efficient | adj. 成本效益高的 | We have found it **cost-efficient** and effective | 0 |
 | colleague | n. 同事 | to their friends and **colleagues** | 0 |
 | affiliation | n. 关联或隶属关系及其形成过程 | Our **affiliation** with the National Vision Funding Group | 0 |
 | fame | n. 名声 | allowed us to gain **fame** | 0 |
-| cooperative | adj. ==合作的==(乐于助人的, 合作社的)<br><br>n. 合作社 | run **cooperative** ads | 0 |
-| reputation | n. ==名声==(名气) | universities with good **reputation** | 0 |
-| bright | adj. 明亮的(光亮的, 晴朗的, 鲜艳的); 聪明的; 欢快的(==光明的==); 清亮的<br><br>adv. 明亮地 | a **brighter** and more beautiful | 0 |
+| cooperative | adj. **合作的**(乐于助人的, 合作社的)<br><br>n. 合作社 | run **cooperative** ads | 0 |
+| reputation | n. **名声**(名气) | universities with good **reputation** | 0 |
+| bright | adj. 明亮的(光亮的, 晴朗的, 鲜艳的); 聪明的; 欢快的(**光明的**); 清亮的<br><br>adv. 明亮地 | a **brighter** and more beautiful | 0 |
 
 # 短语
 

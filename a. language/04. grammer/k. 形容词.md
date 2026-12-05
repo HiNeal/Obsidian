@@ -4,7 +4,7 @@
 | -------- | --------------- | ------------------------------------------ |
 | 前置定语     | 直接放在描述对象前       | a hungry rabbit                            |
 | 后置定语     | 修饰复合不定代词; 形容词短语 | somebody nice; carrots good for the rabbit |
-| 表语（主语补语） | 系动词 + 形容词       | The rabbit is hungry.                      |
+| 主语补语 | 系动词 + 形容词       | The rabbit is hungry.                      |
 | 宾语补语     | 补充说明宾语的状态       | Carrots make rabbits happy.                |
 | 状语       | 表现主语的状态         | The rabbit came home, tired and hungry.    |
 
@@ -41,11 +41,11 @@
 > the rabbit eager to eat carrots = the rabbit that is eager to eat carrots;
 > the rabbit busy eating carrots = the rabbit that is busy eating carrots;
 
-# 表语（主语补语）
+# 主语补语
 
-以 a- 开头的形容词通常只做表语：
+以 a- 开头的形容词通常只做主语补语：
 
-| 只做表语 | 做定语要换词      |
+| 只做主语补语 | 做定语要换词      |
 | -------- | ----------------- |
 | alive    | a living rabbit   |
 | asleep   | a sleeping rabbit |

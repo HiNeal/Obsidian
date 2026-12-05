@@ -70,16 +70,16 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| retail | n. ==零售==<br><br>adv. 以零售方式或价格<br><br>v. 零售(以某零售价出售); 详细转述 | many **retail** outlets | 0 |
-| outlets | n. 出口(河口, 插座); ==销售点==(市场, 工厂直销店, 媒体); 发泄途径 | retail **outlets** across the country | 0 |
-| recession | n. ==经济衰退==; 退行 | since the **recession** | 0 |
+| retail | n. **零售**<br><br>adv. 以零售方式或价格<br><br>v. 零售(以某零售价出售); 详细转述 | many **retail** outlets | 0 |
+| outlets | n. 出口(河口, 插座); **销售点**(市场, 工厂直销店, 媒体); 发泄途径 | retail **outlets** across the country | 0 |
+| recession | n. **经济衰退**; 退行 | since the **recession** | 0 |
 | specialize | v. 专攻(专门从事) | now **specialize** in this one product | 0 |
-| drawings | n. 素描(==绘画==); 抽奖 | technical **drawings** of the furniture | 0 |
-| significantly | adv. ==显著地==; 意味深长地(暗示地) | soon improve **significantly** | 0 |
-| interactive | adj. 相互作用的; ==交互式的== | very **interactive** and allows clients | 0 |
-| browse | v. ==随意浏览==(浏览文本或网站数据); 啃食嫩叶<br><br>n. 随便看看(供随意翻阅的书刊网站); 嫩枝叶 | easily **browse** the furniture catalog | 0 |
-| catalog | n. ==目录==<br><br>v. 编目 | browse the furniture **catalog** | 0 |
-| concludes | v. ==结束==(缔结); 断定(总结说) | That **concludes** our session for today | 0 |
+| drawings | n. 素描(**绘画**); 抽奖 | technical **drawings** of the furniture | 0 |
+| significantly | adv. **显著地**; 意味深长地(暗示地) | soon improve **significantly** | 0 |
+| interactive | adj. 相互作用的; **交互式的** | very **interactive** and allows clients | 0 |
+| browse | v. **随意浏览**(浏览文本或网站数据); 啃食嫩叶<br><br>n. 随便看看(供随意翻阅的书刊网站); 嫩枝叶 | easily **browse** the furniture catalog | 0 |
+| catalog | n. **目录**<br><br>v. 编目 | browse the furniture **catalog** | 0 |
+| concludes | v. **结束**(缔结); 断定(总结说) | That **concludes** our session for today | 0 |
 
 # 短语
 

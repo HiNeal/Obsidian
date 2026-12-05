@@ -1,10 +1,10 @@
 {
-  "speech": false,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
+  "speech": true,
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
   "recent": [
+    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
     "a. language/02. word/a. 雅思词汇真经/02-植物研究.md",
-    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md",
     "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md",
     "a. language/11. passages/How to fix your entire life in 1 day.md"
@@ -31,10 +31,10 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md": {
-      "progress": 7,
+      "progress": 13,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "core",
+        "word": "horizontal",
         "occurrence": 0
       },
       "order": "loop",

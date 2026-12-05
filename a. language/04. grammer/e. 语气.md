@@ -1,18 +1,11 @@
 # 基础知识
 
-```plaintext
-	            	+----------+
-              +---> | 陈述语气 |
-              |     +----------+
-              |
-+------+      |     +----------+
-| 语气 |----> |---> | 祈使语气 |
-+------+      |     +----------+
-              |
-              |     +----------+   1. 用于表示与事实相反的假设
-              +---> | 虚拟语气 |
-                    +----------+   2. 用于表达愿望、请求、建议、命令
-```
+| 语气       | 说明                                                   |
+| ---------- | ------------------------------------------------------ |
+| 陈述语气   | 陈述事实                                               |
+| 祈使语气   | 命令、请求                                             |
+| 虚拟语气   | 1. 用于表示与事实相反的假设; 2. 用于表达愿望、请求、建议、命令 |
+
 
 # 祈使语气
 
@@ -58,3 +51,18 @@ I wish that I were a rabbit  // 我希望我是只兔子
 I wish that I had eaten the carrot  // 我希望我吃了那胡萝卜
 
 I wish that I could eat the carrot  // 我希望我能吃到那胡萝卜
+
+## 3. 省略 if 的倒装
+
+虚拟条件句省略 if, 把 were / had / should 提到主语前, 构成部分倒装; 书面语、学术文章常见。
+
+| 还原形式 | 倒装形式 | 说明 |
+| --- | --- | --- |
+| if it were not for ... | **Were it not for** ... | 要不是 ..., (与现在事实相反) |
+| if it had not been for ... | **Had it not been for** ... | 要不是当初 ..., (与过去事实相反) |
+| if + 主语 + should + v | **Should** + 主语 + v | 万一 ... |
+
+- 例: The manuscript would attract little attention **were it not for the fact that** the drawings hint at esoteric knowledge.
+- 条件从句也可以前置: **Were it not for** ..., the manuscript would attract little attention.
+- 读法: 先把 `were it not for the fact that` 当成"要不是"的标记, 读完从句内容再回头接主句。
+- 相关: 倒装见 `u. 倒装句.md`。

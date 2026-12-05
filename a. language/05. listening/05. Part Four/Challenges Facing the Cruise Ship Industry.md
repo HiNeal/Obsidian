@@ -41,7 +41,7 @@
 
 | 单词           | 释义                                                                                            | 语块                                             | 评分  |
 | :----------- | :-------------------------------------------------------------------------------------------- | :--------------------------------------------- | --- |
-| cruise       | v. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. ==乘船游览==                                      | the **cruise** ship industry                   | 0   |
+| cruise       | v. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. **乘船游览**                                      | the **cruise** ship industry                   | 0   |
 | overtourism  | n. 过度旅游                                                                                       | the effects of **overtourism**                 | 0   |
 | excessive    | adj. 过度的                                                                                      | **excessive** numbers of tourists              | 0   |
 | significant  | adj. 重要的; 有所表明的(意味深长的); 统计显著的                                                                 | cause **significant** problems                 | 0   |
@@ -56,16 +56,16 @@
 | manageable   | adj. 易管理的                                                                                     | a more **manageable** level                    | 0   |
 | entries      | n. 参赛作品(条目, 进入)                                                                               | all cruise ship **entries** to the city's port | 0   |
 | measure      | v. 测量(尺寸为, 量尺寸, 量取); 评估(以…衡量, 达标, 打量)<br><br>n. 措施(议案); 计量单位(度量制, 定量, 量器); 程度(标志); 韵律(音步, 小节) | this **measure** does not go far enough        | 0   |
-| customers    | n. ==顾客==; 某种类型的人                                                                             | appeal to younger **customers**                | 0   |
+| customers    | n. **顾客**; 某种类型的人                                                                             | appeal to younger **customers**                | 0   |
 | docked       | adj. 停靠的(靠港的)                                                                                 | keep their engines running while **docked**    | 0   |
 | décor        | n. 装饰(布置)                                                                                     | **décor** in these feels contemporary          | 0   |
-| standard     | n. 水平(规定标准); 衡量标准(道德准则, 标准语, 币制本位); 经典曲目; 旗帜<br><br>adj. ==标准的==(常规规格的, 经典权威的, 标准语的)          | Vegan dishes are **standard**                  | 0   |
+| standard     | n. 水平(规定标准); 衡量标准(道德准则, 标准语, 币制本位); 经典曲目; 旗帜<br><br>adj. **标准的**(常规规格的, 经典权威的, 标准语的)          | Vegan dishes are **standard**                  | 0   |
 | paperless    | adj. 无纸化的                                                                                     | have also gone **paperless**                   | 0   |
 | brochures    | n. 小册子                                                                                        | looking through cruise **brochures**           | 0   |
-| ads          | n. ==广告==; 占先                                                                                 | TV **ads** for cruises                         | 0   |
-| dated        | adj. 标有日期的; ==过时的==                                                                           | always felt **dated**                          | 0   |
+| ads          | n. **广告**; 占先                                                                                 | TV **ads** for cruises                         | 0   |
+| dated        | adj. 标有日期的; **过时的**                                                                           | always felt **dated**                          | 0   |
 | retirees     | n. 退休人员                                                                                       | aimed at **retirees**                          | 0   |
-| agencies     | n. ==代理机构==(政府机构, 代理); 作用(媒介); 能动性                                                            | employ top **agencies**                        | 0   |
+| agencies     | n. **代理机构**(政府机构, 代理); 作用(媒介); 能动性                                                            | employ top **agencies**                        | 0   |
 | imposing     | adj. 壮观的                                                                                      | responded by **imposing** a tax                | 0   |
 
 # 短语
@@ -73,11 +73,11 @@
 | 短语               | 释义           | 语块                                                       | 评分  |
 | :--------------- | :----------- | :------------------------------------------------------- | --- |
 | cope with        | v. 应对(处理)    | unable to **cope with** thousands of cruise ship passengers                        | 0   |
-| on a daily basis | ==每天==<br>天天 | thousands of cruise ship passengers **on a daily basis** | 0   |
+| on a daily basis | **每天**<br>天天 | thousands of cruise ship passengers **on a daily basis** | 0   |
 | catering for     | v. 迎合(满足…需要) | shops only **catering for** tourists                     | 0   |
 | image problem | 形象问题 | they also have an **image problem** | 0 |
 | age range | 年龄段 | those in the **age range** of 21 to 45 | 0 |
-| relied upon | ==依靠==<br>依赖 | wifi that can be **relied upon** at all times | 0 |
+| relied upon | **依靠**<br>依赖 | wifi that can be **relied upon** at all times | 0 |
 
 # 同义改写
 

@@ -22,34 +22,34 @@ The idea is that around thirty-five thousand years ago, there was a ==sudden inc
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| triangle | n. ==三角形==(三角形物, 三角铁, 三角板); 三角恋 | forms such as the **triangle** | 0 |
-| horse | n. ==马==(公马, 马科动物, 骑兵); 支架; 海洛因 | a larger picture of a **horse** | 0 |
-| fat | n. ==脂肪==(油脂, 肥胖); 甘油脂<br><br>adj. 胖的(育肥的, 油腻的, 富含挥发油的); 粗大的(丰厚的); 根本不可能的<br><br>v. 使变胖 | the **fat** from the animals | 0 |
-| straw | n. 稻草(一根稻草, 淡黄色); ==吸管== | looked like a **straw** | 0 |
-| noise | n. ==噪音==(嘈杂声, 客套话); 噪声干扰(随机波动)<br><br>v. 传扬; 喧闹 | a strange **noise** is produced | 0 |
-| code | n. ==密码==(暗语, 代码); 程序代码; 法典(规范)<br><br>v. 把…译成密码(隐晦表达, 给…编码); 编写程序; 编码(决定) | a type of **code** | 0 |
+| triangle | n. **三角形**(三角形物, 三角铁, 三角板); 三角恋 | forms such as the **triangle** | 0 |
+| horse | n. **马**(公马, 马科动物, 骑兵); 支架; 海洛因 | a larger picture of a **horse** | 0 |
+| fat | n. **脂肪**(油脂, 肥胖); 甘油脂<br><br>adj. 胖的(育肥的, 油腻的, 富含挥发油的); 粗大的(丰厚的); 根本不可能的<br><br>v. 使变胖 | the **fat** from the animals | 0 |
+| straw | n. 稻草(一根稻草, 淡黄色); **吸管** | looked like a **straw** | 0 |
+| noise | n. **噪音**(嘈杂声, 客套话); 噪声干扰(随机波动)<br><br>v. 传扬; 喧闹 | a strange **noise** is produced | 0 |
+| code | n. **密码**(暗语, 代码); 程序代码; 法典(规范)<br><br>v. 把…译成密码(隐晦表达, 给…编码); 编写程序; 编码(决定) | a type of **code** | 0 |
 | necklace | n. 项链 | a **necklace** made from the teeth | 0 |
-| boat | n. ==小船==(船); 船形餐具<br><br>v. 泛舟(用船运, 把鱼拉上船) | the invention of the **boat** | 0 |
-| arrows | n. ==箭==(箭头标记)<br><br>v. 飞驰 | different sorts of **arrows** | 0 |
-| wood | n. ==木材==(木桶, 木杆, 木杆击球); 树林 | such as **wood** | 0 |
+| boat | n. **小船**(船); 船形餐具<br><br>v. 泛舟(用船运, 把鱼拉上船) | the invention of the **boat** | 0 |
+| arrows | n. **箭**(箭头标记)<br><br>v. 飞驰 | different sorts of **arrows** | 0 |
+| wood | n. **木材**(木桶, 木杆, 木杆击球); 树林 | such as **wood** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| cave | n. ==洞穴==<br><br>v. 探洞; 屈服 | the **cave** paintings produced by prehistoric artists | 0 |
-| size | n. ==大小==(巨大); 尺码(某尺码的人或衣物); 胶料<br><br>v. 按大小分类; 估算尺寸(估量); 上胶<br><br>adj. 某尺寸的 | different shapes and **sizes** | 0 |
+| cave | n. **洞穴**<br><br>v. 探洞; 屈服 | the **cave** paintings produced by prehistoric artists | 0 |
+| size | n. **大小**(巨大); 尺码(某尺码的人或衣物); 胶料<br><br>v. 按大小分类; 估算尺寸(估量); 上胶<br><br>adj. 某尺寸的 | different shapes and **sizes** | 0 |
 | recognizable | adj. 可辨认的 | Some are easily **recognizable** | 0 |
-| wavy | adj. ==波浪形的==(波浪纹饰的) | the **wavy** line | 0 |
+| wavy | adj. **波浪形的**(波浪纹饰的) | the **wavy** line | 0 |
 | frequently | adv. 经常 | This **frequently** appears on the walls of caves | 0 |
-| variety | n. 多样性(==种种==, 种类, 综艺节目); 变种(栽培品种, 变异体) | a **variety** of things | 0 |
-| hunt | v. ==狩猎==(纵犬猎狐, 捕食); 搜寻(追捕, 搜捕); 振荡(偏离航线摆动)<br><br>n. 打猎(狩猎会, 猎场); 搜寻 | the animals they would have **hunted** | 0 |
-| runny | adj. ==稀的==; 流鼻涕的 | the **runny** paint | 0 |
-| hollow | adj. ==空心的==(凹陷的, 空洞回响的); 空洞的(虚伪的)<br><br>n. 坑洞(空腔, 山谷)<br><br>v. 挖空(挖洞); 掏空 | use something **hollow** | 0 |
-| vital | adj. ==必不可少的==(维持生命的); 充满活力的<br><br>n. 要害器官 | of **vital** importance | 0 |
-| combination | n. 结合(组合过程, ==组合方式==, 连招); 密码组合; 边车摩托; 组合 | used in particular **combinations** | 0 |
-| tribe | n. ==部落==(一大群人); 群体; 族 | different **tribes** of cave people | 0 |
+| variety | n. 多样性(**种种**, 种类, 综艺节目); 变种(栽培品种, 变异体) | a **variety** of things | 0 |
+| hunt | v. **狩猎**(纵犬猎狐, 捕食); 搜寻(追捕, 搜捕); 振荡(偏离航线摆动)<br><br>n. 打猎(狩猎会, 猎场); 搜寻 | the animals they would have **hunted** | 0 |
+| runny | adj. **稀的**; 流鼻涕的 | the **runny** paint | 0 |
+| hollow | adj. **空心的**(凹陷的, 空洞回响的); 空洞的(虚伪的)<br><br>n. 坑洞(空腔, 山谷)<br><br>v. 挖空(挖洞); 掏空 | use something **hollow** | 0 |
+| vital | adj. **必不可少的**(维持生命的); 充满活力的<br><br>n. 要害器官 | of **vital** importance | 0 |
+| combination | n. 结合(组合过程, **组合方式**, 连招); 密码组合; 边车摩托; 组合 | used in particular **combinations** | 0 |
+| tribe | n. **部落**(一大群人); 群体; 族 | different **tribes** of cave people | 0 |
 | deer | n. 鹿 | the teeth of a red **deer** | 0 |
-| significance | n. 重要性; ==含义==; 统计显著性 | the **significance** of what we are seeing | 0 |
-| indicate | v. 指出(==表明==, 暗示, 示意); 建议采用; 打转向灯 | seems to **indicate** that this increase in creativity happened much earlier | 0 |
+| significance | n. 重要性; **含义**; 统计显著性 | the **significance** of what we are seeing | 0 |
+| indicate | v. 指出(**表明**, 暗示, 示意); 建议采用; 打转向灯 | seems to **indicate** that this increase in creativity happened much earlier | 0 |
 
 # 短语
 

@@ -82,27 +82,27 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| deposit | n. 银行存款; ==定金==(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>v. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | Just a **deposit** | 0 |
-| invitations | n. ==邀请函==(邀请, 诱因) | buy some **invitations** | 0 |
-| transport | v. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(==运输==, 运输舰); 强烈情感 | if they want **transport** | 0 |
-| presents | adj. 在场的(存在的, 专注当下的); 现在的(当前讨论的, 现在时的)<br><br>n. 现在; 现在时; ==礼物==<br><br>v. 颁发(向…赠送, 提交审阅, 提示票据付款); 正式介绍(正式出场, 机会出现); 主持节目(公开演出或展出); 显示(造成问题, 描述呈现, 呈现性别外貌); 就诊(病症显现) | Dad doesn't want **presents** | 0 |
+| deposit | n. 银行存款; **定金**(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>v. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | Just a **deposit** | 0 |
+| invitations | n. **邀请函**(邀请, 诱因) | buy some **invitations** | 0 |
+| transport | v. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(**运输**, 运输舰); 强烈情感 | if they want **transport** | 0 |
+| presents | adj. 在场的(存在的, 专注当下的); 现在的(当前讨论的, 现在时的)<br><br>n. 现在; 现在时; **礼物**<br><br>v. 颁发(向…赠送, 提交审阅, 提示票据付款); 正式介绍(正式出场, 机会出现); 主持节目(公开演出或展出); 显示(造成问题, 描述呈现, 呈现性别外貌); 就诊(病症显现) | Dad doesn't want **presents** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| arrangement | n. 排列(排列好的东西); ==安排==(约定); 改编乐曲 | the **arrangements** for Dad's eightieth birthday party | 0 |
-| bay | n. ==海湾==(山凹); 月桂树; 凸窗(开间); 隔间(划定区域); 枣红马<br><br>adj. 枣红色的<br><br>v. 狂吠(叫嚷) | right out over the **bay** | 0 |
+| arrangement | n. 排列(排列好的东西); **安排**(约定); 改编乐曲 | the **arrangements** for Dad's eightieth birthday party | 0 |
+| bay | n. **海湾**(山凹); 月桂树; 凸窗(开间); 隔间(划定区域); 枣红马<br><br>adj. 枣红色的<br><br>v. 狂吠(叫嚷) | right out over the **bay** | 0 |
 | cliff | n. 悬崖 | on a **cliff** top | 0 |
-| valley | n. ==山谷==; 屋面斜沟 | in the **valley** | 0 |
+| valley | n. **山谷**; 屋面斜沟 | in the **valley** | 0 |
 | wheelchair | n. 轮椅 | What about Mom's **wheelchair** | 0 |
-| step | n. 脚步(步距, 步态, 舞步); ==台阶==(门阶, 梯级, 折梯); 措施(阶段, 级别); 音级; 阶跃<br><br>v. 迈步(请移步, 采取) | a lot of **steps** | 0 |
-| ramp | n. ==坡道==(飞机舷梯, 减速带, 匝道); 楼梯扶手的上弯处; 斜坡波形; 骗局<br><br>v. 给…设置坡道; 哄抬股价; 使电压线性升降 | it's had **ramps** installed recently | 0 |
-| variety | n. ==多样性==(种种, 种类, 综艺节目); 变种(栽培品种, 变异体) | whether there's a **variety** or not | 0 |
-| separate | adj. 单独的(==分开的==, 不同的)<br><br>v. 使分开(隔开, 分离, 分居); 分解(分离提取, 区分)<br><br>n. 可搭配的单件衣服; 分体音响组件 | in a **separate** area of the room | 0 |
-| slightly | adv. ==稍微==; 纤细地 | The Star's **slightly** cheaper | 0 |
-| consideration | n. ==考虑==(考虑因素, 体谅); 报酬(对价) | taking everything into **consideration** | 0 |
-| manage | v. ==管理==(监督员工, 担任经纪人或教练, 合理利用资源); 应付(设法完成, 成功处理, 能抽空出席) | could you **manage** the finances | 0 |
-| finance | n. 财政(资金, ==财务状况==)<br><br>v. 为…提供资金 | could you manage the **finances** | 0 |
-| amount | n. 数量(==金额==)<br><br>v. 总计(等于, 发展成) | the whole **amount** in advance | 0 |
+| step | n. 脚步(步距, 步态, 舞步); **台阶**(门阶, 梯级, 折梯); 措施(阶段, 级别); 音级; 阶跃<br><br>v. 迈步(请移步, 采取) | a lot of **steps** | 0 |
+| ramp | n. **坡道**(飞机舷梯, 减速带, 匝道); 楼梯扶手的上弯处; 斜坡波形; 骗局<br><br>v. 给…设置坡道; 哄抬股价; 使电压线性升降 | it's had **ramps** installed recently | 0 |
+| variety | n. **多样性**(种种, 种类, 综艺节目); 变种(栽培品种, 变异体) | whether there's a **variety** or not | 0 |
+| separate | adj. 单独的(**分开的**, 不同的)<br><br>v. 使分开(隔开, 分离, 分居); 分解(分离提取, 区分)<br><br>n. 可搭配的单件衣服; 分体音响组件 | in a **separate** area of the room | 0 |
+| slightly | adv. **稍微**; 纤细地 | The Star's **slightly** cheaper | 0 |
+| consideration | n. **考虑**(考虑因素, 体谅); 报酬(对价) | taking everything into **consideration** | 0 |
+| manage | v. **管理**(监督员工, 担任经纪人或教练, 合理利用资源); 应付(设法完成, 成功处理, 能抽空出席) | could you **manage** the finances | 0 |
+| finance | n. 财政(资金, **财务状况**)<br><br>v. 为…提供资金 | could you manage the **finances** | 0 |
+| amount | n. 数量(**金额**)<br><br>v. 总计(等于, 发展成) | the whole **amount** in advance | 0 |
 
 # 短语
 

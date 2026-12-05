@@ -74,7 +74,7 @@
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | carer                                                                  | n. 护理者 | family **carers** need respite care | 0 |
-| cheerful | adj. ==快乐的==(令人愉快的) | she is very **cheerful** | 0 |
+| cheerful | adj. **快乐的**(令人愉快的) | she is very **cheerful** | 0 |
 | amount | n. 数量(金额)<br><br>v. 总计(等于, 发展成) | the **amount** of time spent | 0 |
 | eligible                                                               | adj. 有资格的(适婚的) | I’m **eligible**, what happens next | 0 |
 

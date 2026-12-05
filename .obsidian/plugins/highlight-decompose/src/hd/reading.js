@@ -124,6 +124,35 @@ function appendMeaningInline(parent, text, preserveHighlights = true, highlightL
   renderMeaningNodes(parent, nodes, ranges, preserveHighlights);
 }
 
+// 卡片渲染层: 释义里 **...** 标的本篇最佳释义所在词性行提到最前, 它所在的整个义项 (括号外 ; 之间的一段,
+// 含后面的括号补充) 排到词性之后第一位, 保持加粗。只改显示, 不改源码; 旧写法 ==...== 同样处理并改为加粗。
+// "n. 银行存款; **定金**(押金); 放置<br>v. 放下" -> "n. **定金**(押金); 银行存款; 放置<br>v. 放下"
+const SENSE_MARK = /(\*\*|==)(.+?)\1/;
+function splitSenses(body) {
+  const out = [];
+  let depth = 0, start = 0;
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    if (ch === "(" || ch === "（") depth++;
+    else if ((ch === ")" || ch === "）") && depth > 0) depth--;
+    else if ((ch === ";" || ch === "；") && depth === 0) { out.push(body.slice(start, i)); start = i + 1; }
+  }
+  out.push(body.slice(start));
+  return out.map(x => x.trim()).filter(Boolean);
+}
+function frontContextSense(meaning) {
+  const lines = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean);
+  const hit = lines.findIndex(l => SENSE_MARK.test(l));
+  if (hit < 0) return meaning;
+  const line = lines[hit];
+  const pos = line.match(/^([a-z]+\.\s+)/)?.[1] ?? "";
+  const senses = splitSenses(line.slice(pos.length));
+  const k = senses.findIndex(x => SENSE_MARK.test(x));
+  const best = senses[k].replace(/==(.+?)==/, "**$1**");
+  const front = pos + [best, ...senses.filter((_, i) => i !== k)].join("; ");
+  return [front, ...lines.filter((_, i) => i !== hit)].join("<br>");
+}
+
 function surfaceForm(text) {
   return String(text).replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
 }
@@ -451,4 +480,4 @@ function unwrapCardMarks(root) {
   root.querySelectorAll("mark, .cm-highlight").forEach(mark => mark.replaceWith(...mark.childNodes));
 }
 
-module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
+module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, frontContextSense, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };

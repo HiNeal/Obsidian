@@ -102,17 +102,17 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| silent | adj. 无声的(==沉默的==, 未说出口的, 字母不发音的) | strangely **silent** about it | 0 |
-| flagged | v. 标记以便处理(==提请注意==); 举旗示意犯规(掷旗判罚); 饰以旗帜; 衰弱 | something's **flagged** as being half price | 0 |
-| brands | n. ==品牌==(商标, 品牌形象, 类型); 烙印(污名); 燃烧的木头<br><br>v. 打烙印(铭刻, 给…加上污名); 为…取品牌名(塑造品牌) | one or two favorite **brands** | 0 |
-| psychological | adj. ==心理的==(心理学的, 心理性的) | what sort of **psychological** response | 0 |
-| commercial | adj. 商业的; 营利的(以利润为首要目标的); 广告资助的<br><br>n. ==电视或广播广告== | The **commercial** about the couple | 0 |
-| characters | n. 品格(特性, 个性特色, 性格力量); ==人物角色==(演员角色, 某类人, 怪人); 字符(字母或数字符号); 性状<br><br>v. 书写(描述) | want to be the **characters** in the commercial | 0 |
-| thin | adj. 薄的(轻薄的, 磨薄的, 细笔画的); 瘦的; 稀疏的(稀薄的); 稀的; ==薄弱的==(尖细的, 勉强的)<br><br>adv. 薄薄地<br><br>v. 变稀疏(间苗, 稀释); 变薄 | in the story was a bit **thin** | 0 |
-| commentary | n. 评论(==实况解说==, 注释) | no **commentary**, just images | 0 |
+| silent | adj. 无声的(**沉默的**, 未说出口的, 字母不发音的) | strangely **silent** about it | 0 |
+| flagged | v. 标记以便处理(**提请注意**); 举旗示意犯规(掷旗判罚); 饰以旗帜; 衰弱 | something's **flagged** as being half price | 0 |
+| brands | n. **品牌**(商标, 品牌形象, 类型); 烙印(污名); 燃烧的木头<br><br>v. 打烙印(铭刻, 给…加上污名); 为…取品牌名(塑造品牌) | one or two favorite **brands** | 0 |
+| psychological | adj. **心理的**(心理学的, 心理性的) | what sort of **psychological** response | 0 |
+| commercial | adj. 商业的; 营利的(以利润为首要目标的); 广告资助的<br><br>n. **电视或广播广告** | The **commercial** about the couple | 0 |
+| characters | n. 品格(特性, 个性特色, 性格力量); **人物角色**(演员角色, 某类人, 怪人); 字符(字母或数字符号); 性状<br><br>v. 书写(描述) | want to be the **characters** in the commercial | 0 |
+| thin | adj. 薄的(轻薄的, 磨薄的, 细笔画的); 瘦的; 稀疏的(稀薄的); 稀的; **薄弱的**(尖细的, 勉强的)<br><br>adv. 薄薄地<br><br>v. 变稀疏(间苗, 稀释); 变薄 | in the story was a bit **thin** | 0 |
+| commentary | n. 评论(**实况解说**, 注释) | no **commentary**, just images | 0 |
 | calming | adj. 使人平静的 | is very **calming** with soft music | 0 |
 | essentially | adv. 本质上(基本上) | what are **essentially** very similar products | 0 |
-| vary | v. ==不同==(变化, 改变) | similar products **vary** so much | 0 |
+| vary | v. **不同**(变化, 改变) | similar products **vary** so much | 0 |
 
 # 短语
 

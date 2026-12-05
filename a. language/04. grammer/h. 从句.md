@@ -42,7 +42,7 @@ I saw [that the rabbit ate a carrot].
 
 | 词性分类                     | 别名                   | 相当于                 | 可充当的句子成分                                           |
 | ------------------------ | -------------------- | ------------------- | -------------------------------------------------- |
-| <br><br>**名词从句**         | <br><br>名词性从句        | <br><br>大名词         | 主语从句<br>宾语从句<br>表语从句<br>同位语从句<br>宾补从句              |
+| <br><br>**名词从句**         | <br><br>名词性从句        | <br><br>大名词         | 主语从句<br>宾语从句<br>主语补语从句<br>同位语从句<br>宾补从句              |
 | **形容词从句**                | 定语从句/关系从句            | 大形容词                | 定语从句                                               |
 | <br><br><br><br>**副词从句** | <br><br><br><br>状语从句 | <br><br><br><br>大副词 | 时间<br>地点<br>比较<br>条件<br>让步<br>方式<br>原因<br>目的<br>结果 |
 
@@ -254,9 +254,9 @@ I saw [that the rabbit ate a carrot].
 
 这样看 that 从句实际上相当于同位语。但原句毕竟没有 fact 之类的词, 所以稍显牵强。学术上无定论, 不影响实际使用。
 
-## 表语从句（主语补语从句）
+## 主语补语从句
 
-系动词后面, 用从句充当表语。
+系动词后面, 用从句充当主语补语。
 
 **最常见的系动词是 be**：
 > The problem is **that the rabbit is hungry**.
@@ -269,9 +269,9 @@ I saw [that the rabbit ate a carrot].
 > It **seems** that the rabbit is hungry.（it 是形式主语）
 > It **feels** that you're not telling the truth.
 
-这些句子中 it 没有实际意义, 只是占个位置, 真正要表达的全部在后面的从句里——后面的从句是表语从句。
+这些句子中 it 没有实际意义, 只是占个位置, 真正要表达的全部在后面的从句里——后面的从句是主语补语从句。
 
-表语从句往往就是把主语从句移到系动词之后。
+主语补语从句往往就是把主语从句移到系动词之后。
 
 ## 同位语从句
 
@@ -349,7 +349,7 @@ I saw [that the rabbit ate a carrot].
 ⚠️ **where 从句的类型取决于在句中的角色**：
 > The rabbit ate the carrot where he found it. → **状语从句**（直接 = 地点）
 > The rabbit ate the carrot at the place where he found it. → **定语从句**（修饰 place）
-> This is where he found the carrot. → **表语从句**
+> This is where he found the carrot. → **主语补语从句**
 > Where he found the carrot is a secret. → **主语从句**
 
 **强调形式**：

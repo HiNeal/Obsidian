@@ -406,14 +406,15 @@ table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-tabl
   table-layout: auto !important;
 }
 
-table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > thead > tr > th:first-child,
-table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child {
+/* 词汇表首列（单词 / 语块）不折行; 语法表（.hd-grammar-table）首列可正常换行 */
+table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table):not(.hd-grammar-table) > thead > tr > th:first-child,
+table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table):not(.hd-grammar-table) > tbody > tr > td:first-child {
   width: 1% !important;
   white-space: nowrap !important;
   word-break: keep-all !important;
 }
 
-table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table) > tbody > tr > td:first-child .table-cell-wrapper {
+table:is(.hd-decomp-table, .hd-phrase-table, .hd-phrase-library, .hd-column-table, .hd-base-examples-table):not(.hd-grammar-table) > tbody > tr > td:first-child .table-cell-wrapper {
   width: auto !important;
   white-space: nowrap !important;
   word-break: keep-all !important;

@@ -8,7 +8,7 @@
 
 1. **肺部气流**：肺部产生并挤压气流;
 2. **声带抉择**：气流来到喉咙的声带时, 声带能决定是否振动(开关);
-3. **调形或受阻**：元音通过嘴唇、舌头、下巴调形气流通道的形状, 辅音通过制造阻碍;
+3. **调形或受阻**：元音通过嘴唇、舌头、下巴来调整气流通道的形状, 辅音通过制造阻碍;
 4. **气流的释放**：气流离开人体, 一个音的发音过程完成;
 
 核心主张：发音最重要的是**肌肉动作**而非认知记忆, 它更接近学跳舞(身体活动), 而不是学语法词汇(认知活动)
@@ -78,9 +78,9 @@
 
 
 
-![[20. resource/01. base/a.phonemes/video/00.Sounds of English 合集(01-40).mp4]]
+![[a. language/20. resource/01. base/a.phonemes/video/00.Sounds of English 合集(01-40).mp4]]
 
-![[20. resource/01. base/a.phonemes/video/DJ音标示范.mp4]]
+![[a. language/20. resource/01. base/a.phonemes/video/DJ音标示范.mp4]]
 
 ## 单元音
 

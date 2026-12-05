@@ -436,8 +436,10 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
   const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
+  // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
+  const headingWord = names[word] === "逻辑";
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic, headingWord }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -552,7 +554,9 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
       }
       if (!cols) continue;
       const row = splitRow(lines[i]);
-      const head = parseHeadCell(row[cols.word] || "");
+      const head = cols.headingWord
+        ? { word: heading, focus: 0, phonetic: "", source: "" }
+        : parseHeadCell(row[cols.word] || "");
       if (!head.word) continue;
       const meaningCell = row[cols.meaning] || "";
       const rawScore = cols.score >= 0 ? plain(row[cols.score] || "") : "";
@@ -775,21 +779,66 @@ function senseLeadRanges(text, skipPos = false) {
   return ranges;
 }
 
+// 本篇最佳释义标记: 源码写 **...** (旧写法 ==...== 兼容)。
+const SENSE_MARK = /(\*\*|==)(.+?)\1/;
+
+// 一行释义按括号外的 ; / ； 切成义项。
+function splitSenses(body) {
+  const out = [];
+  let depth = 0, start = 0;
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    if (ch === "(" || ch === "（") depth++;
+    else if ((ch === ")" || ch === "）") && depth > 0) depth--;
+    else if ((ch === ";" || ch === "；") && depth === 0) { out.push(body.slice(start, i)); start = i + 1; }
+  }
+  out.push(body.slice(start));
+  return out.map((x) => x.trim()).filter(Boolean);
+}
+
+/**
+ * 渲染层: 最佳释义所在词性行提到最前, 它所在的整个义项 (含括号补充) 排到词性之后第一位, 保持加粗;
+ * 其余词性行按原序, 词性之间的空行逐行保留。源码不变, 没有标记时原样返回。
+ * 与 highlight-decompose 的 frontContextSense 同一规则。
+ */
+function frontBestSense(text) {
+  const lines = [];
+  let blank = false;
+  for (const raw of text.split("\n")) {
+    const line = raw.trim();
+    if (!line) { blank = lines.length > 0; continue; }
+    lines.push({ line, gap: blank });
+    blank = false;
+  }
+  const hit = lines.findIndex((l) => SENSE_MARK.test(l.line));
+  if (hit < 0) return text;
+  const { line, gap } = lines[hit];
+  const pos = line.match(POS_RE)?.[0] ?? "";
+  const senses = splitSenses(line.slice(pos.length));
+  const k = senses.findIndex((x) => SENSE_MARK.test(x));
+  const best = senses[k].replace(/==(.+?)==/, "**$1**");
+  const front = { line: pos + [best, ...senses.filter((_, i) => i !== k)].join("; "), gap: false };
+  const rest = lines.filter((_, i) => i !== hit);
+  if (hit > 0) rest[0] = { ...rest[0], gap };
+  return [front, ...rest].map((l, i) => (i && l.gap ? "\n" : "") + l.line).join("\n");
+}
+
 /**
  * 释义 → HTML: 每行一条, 行首词性 (n. / adj. ...) 放在左侧一列, 释义在右侧左对齐,
- * 折行时对齐到释义起点; ==考过义项== 浅绿底; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
+ * 折行时对齐到释义起点; **最佳释义** 排到最前并加粗; 每个方向的第一个释义高亮着色; 空行 = 词性之间留一点空。
  */
 function meaningHtml(text, { highlightLeads = true } = {}) {
+  text = frontBestSense(text);
   const formatBody = (body) => {
     const tokens = [];
     let plain = "", offset = 0;
-    for (const match of body.matchAll(/==([^=]+)==/g)) {
+    for (const match of body.matchAll(/(\*\*|==)(.+?)\1/g)) {
       if (match.index > offset) {
         const part = body.slice(offset, match.index);
         tokens.push({ mark: false, text: part, start: plain.length, end: plain.length + part.length });
         plain += part;
       }
-      const inner = match[1];
+      const inner = match[2];
       tokens.push({ mark: true, text: inner, start: plain.length, end: plain.length + inner.length });
       plain += inner;
       offset = match.index + match[0].length;
@@ -816,7 +865,7 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
     };
     return tokens.map((t) => {
       const inner = renderText(t.text, t.start, t.end);
-      return t.mark ? `<mark class="mc-exam">${inner}</mark>` : inner;
+      return t.mark ? `<strong class="mc-best">${inner}</strong>` : inner;
     }).join("");
   };
   const out = [];
@@ -973,7 +1022,7 @@ const folderOf = (path) => (path || "").split("/").slice(0, -1).join(" / ");
 
 module.exports = {
   splitRow, isSeparator, isTableLine, stripComments, brToNewline, stripTags, decodeEntities,
-  escapeHtml, isPhonetic, plain, multiline, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
+  escapeHtml, isPhonetic, plain, multiline, frontBestSense, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
 };
 
 },

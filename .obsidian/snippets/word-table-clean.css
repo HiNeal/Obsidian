@@ -50,3 +50,12 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
   padding-top: 4px !important;
   padding-bottom: 4px !important;
 }
+
+/* 4. 普通语法表（非词汇表）末列「释义」设最小宽度，避免被长意群挤成竖排 */
+.markdown-rendered table:not(.hd-decomp-table):not(.hd-phrase-table) th:last-child,
+.markdown-rendered table:not(.hd-decomp-table):not(.hd-phrase-table) td:last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget table:not(.hd-decomp-table):not(.hd-phrase-table) th:last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget table:not(.hd-decomp-table):not(.hd-phrase-table) td:last-child {
+  min-width: 9em !important;
+  width: 22%;
+}

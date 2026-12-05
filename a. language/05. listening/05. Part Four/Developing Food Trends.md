@@ -24,32 +24,32 @@ But ==ethical concerns== have been raised about the effects a ==surge== in deman
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| photos | n. ==照片==(终点摄影判定)<br><br>v. 拍照 | first began taking **photos** of their food | 0 |
-| vegan | n. 纯素食者<br><br>adj. ==纯素的== | Companies which sell **vegan** produce | 0 |
-| chefs | n. ==厨师==<br><br>v. 当厨师 | what well-known **chefs** are putting on their menus | 0 |
-| journalists | n. ==记者== | a group of **journalists** to travel out to South Africa | 0 |
-| health | n. ==健康==(健康状况, 干杯) | therefore beneficial for **health** | 0 |
-| environment | n. 环境(背景, 运行环境); ==自然环境== | less of an impact on the **environment** | 0 |
-| price | n. ==价格==(赔率); 代价<br><br>v. 定价(标价); 询价 | the **price** soared | 0 |
-| soil | n. ==土壤==(国土); 粪便<br><br>v. 弄脏(排泄污染, 玷污) | the fertility of the **soil** decreased dramatically | 0 |
+| photos | n. **照片**(终点摄影判定)<br><br>v. 拍照 | first began taking **photos** of their food | 0 |
+| vegan | n. 纯素食者<br><br>adj. **纯素的** | Companies which sell **vegan** produce | 0 |
+| chefs | n. **厨师**<br><br>v. 当厨师 | what well-known **chefs** are putting on their menus | 0 |
+| journalists | n. **记者** | a group of **journalists** to travel out to South Africa | 0 |
+| health | n. **健康**(健康状况, 干杯) | therefore beneficial for **health** | 0 |
+| environment | n. 环境(背景, 运行环境); **自然环境** | less of an impact on the **environment** | 0 |
+| price | n. **价格**(赔率); 代价<br><br>v. 定价(标价); 询价 | the **price** soared | 0 |
+| soil | n. **土壤**(国土); 粪便<br><br>v. 弄脏(排泄污染, 玷污) | the fertility of the **soil** decreased dramatically | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| marketeer | n. ==营销人员== | **Marketeers** aim to create a huge demand | 0 |
-| promote | v. 促进(==宣传促销==); 提拔(使球队升级); 增强催化作用 | ways of **promoting** a new food product | 0 |
-| pioneer | n. 拓荒者(少先队员); ==先驱==<br><br>v. 开创; 开辟道路 | were **pioneers** in being able to increase sales | 0 |
-| well-known | adj. ==众所周知的== | what **well-known** chefs are putting on their menus | 0 |
-| launch | v. 使船下水(新船正式下水, 发射, 猛掷); ==发起==(推出新产品)<br><br>n. 发射或启动(新品发布); 大型汽艇 | successful in **launching** a new fashion trend | 0 |
-| nutrient | n. ==营养物== | rich in **nutrients** | 0 |
-| provocation | n. ==挑衅==(激怒) | used **provocation** as a way of getting their message across effectively | 0 |
-| consumer | n. ==消费者==; 消耗者; 消费者生物 | Many **consumers** prefer it | 0 |
-| footprint | n. 脚印(==生态足迹==, 内存占用); 覆盖区域(信号覆盖区, 占用面积) | a relatively low carbon **footprint** | 0 |
-| delicacy | n. ==佳肴==(精致, 微妙) | a rarely available seasonal fish **delicacy** | 0 |
-| enormously | adv. ==极其== | benefit farmers and food producers **enormously** | 0 |
-| surge | n. 涌动; ==激增==(浪涌); 一阵情绪; 增兵<br><br>v. 涌动(电压骤增); 激增; 涌上心头 | a **surge** in demand | 0 |
-| soar | v. 高飞(翱翔, ==猛增==) | the price **soared** | 0 |
-| fertility | n. ==肥沃==(生育能力) | the **fertility** of the soil decreased dramatically | 0 |
-| desertification | n. ==沙漠化== | lead to **desertification** in some areas | 0 |
+| marketeer | n. **营销人员** | **Marketeers** aim to create a huge demand | 0 |
+| promote | v. 促进(**宣传促销**); 提拔(使球队升级); 增强催化作用 | ways of **promoting** a new food product | 0 |
+| pioneer | n. 拓荒者(少先队员); **先驱**<br><br>v. 开创; 开辟道路 | were **pioneers** in being able to increase sales | 0 |
+| well-known | adj. **众所周知的** | what **well-known** chefs are putting on their menus | 0 |
+| launch | v. 使船下水(新船正式下水, 发射, 猛掷); **发起**(推出新产品)<br><br>n. 发射或启动(新品发布); 大型汽艇 | successful in **launching** a new fashion trend | 0 |
+| nutrient | n. **营养物** | rich in **nutrients** | 0 |
+| provocation | n. **挑衅**(激怒) | used **provocation** as a way of getting their message across effectively | 0 |
+| consumer | n. **消费者**; 消耗者; 消费者生物 | Many **consumers** prefer it | 0 |
+| footprint | n. 脚印(**生态足迹**, 内存占用); 覆盖区域(信号覆盖区, 占用面积) | a relatively low carbon **footprint** | 0 |
+| delicacy | n. **佳肴**(精致, 微妙) | a rarely available seasonal fish **delicacy** | 0 |
+| enormously | adv. **极其** | benefit farmers and food producers **enormously** | 0 |
+| surge | n. 涌动; **激增**(浪涌); 一阵情绪; 增兵<br><br>v. 涌动(电压骤增); 激增; 涌上心头 | a **surge** in demand | 0 |
+| soar | v. 高飞(翱翔, **猛增**) | the price **soared** | 0 |
+| fertility | n. **肥沃**(生育能力) | the **fertility** of the soil decreased dramatically | 0 |
+| desertification | n. **沙漠化** | lead to **desertification** in some areas | 0 |
 
 # 短语
 

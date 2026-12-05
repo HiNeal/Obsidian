@@ -126,6 +126,7 @@
 | no matter how  | **No matter how** hard it is, I won't give up.                                                                                       | 无论多么                                                           |
 | no matter what | **No matter what** happens, stay calm.                                                                                               | 无论什么                                                           |
 | much as        | **Much as** I like carrots, I can't eat them all.                                                                                    | 尽管非常                                                           |
+| as | **Young** **as** he is, he is wise. | 虽然; 尽管（形容词、副词或名词前置 + as + 主谓） |
 | ==albeit==     | He accepted the invitation, **albeit** reluctantly.<br><br>His father received the birthday present, **albeit** two years late.      | 尽管; 虽然（正式; 引导让步短语）                                   |
 | if not         | This preserved their nutritional value—**if not** their aesthetic appeal.<br><br>The repair work will take months, **if not** years. | 即使不, 即便未能（让步）<br><br>if not<br><br>甚至可以说是（递进） |
 
@@ -211,3 +212,13 @@
 - **让步关系（虽然; 尽管）**：承认事实但主旨重心在后半句（= although / even though）
 
 > **While** I admit his cleverness, I don't trust him.
+
+**as**
+
+- **非限制（正如……; 如……所说）**：引导补充说明, 多放句首或句末, 不改变主句结构
+
+>**As** mentioned above, the plan failed.
+
+- **随着（随着; 鉴于）**：后接完整从句, 表示逐渐发展的趋势, 并隐含原因
+
+>how wise it has proven **as** museums have come to place increasing emphasis on sponsorship

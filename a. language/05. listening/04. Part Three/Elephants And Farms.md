@@ -70,22 +70,22 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| note | n. ==笔记==(注释); 便条(证明书, 照会); 纸币(票据); 音符(乐谱音符, 琴键, 鸟鸣音); 语气(香调)<br><br>v. 注意(指出); 记下 | I've got some **notes** here | 0 |
-| assignment | n. ==任务==(分配); 归类; 转让(转让契据) | our conservation **assignment** | 0 |
-| field | n. ==田野==(场地, 产区, 现场); 领域(字段, 语义场); 视野; 全体参赛者; 场(场力)<br><br>v. 接球(接住并回传); 派…上场(推出候选人, 部署); 应对<br><br>adj. 野外的(轻便的, 野生的) | elephants get into farmers' **field** | 0 |
-| crop | n. ==作物==(收成, 浓密头发, 一批幼畜); 一批; 短发; 嗉囊(嗉囊状器官)<br><br>v. 剪短(裁剪); 啃食; 收割(种植, 有收成) | destroy their **crops** | 0 |
-| hostile | adj. ==敌意的==(反对的, 敌意收购的, 排斥性设计的); 敌方的<br><br>n. 敌人 | become very **hostile** to humans | 0 |
-| thick | adj. ==厚的==(厚料的, 粗笔画的); 密集的(布满…的, 浓重的, 昏沉的); 浓稠的; 愚笨的; 含糊的(口音重的)<br><br>n. 最激烈处<br><br>adv. 厚厚地 | the **thick** skin on an adult elephant's body | 0 |
-| sting | n. 螫针(刺毛, ==蜇==伤, 刺痛); 圈套<br><br>v. 蜇(刺痛, 伤害, 激使); 敲竹杠 | even if they don't get **stung** themselves | 0 |
-| hang | v. ==悬挂==(挂在钩上, 挂饰, 铰接); 绞死(被绞死); 悬浮(威胁性地笼罩); 死机; 闲逛<br><br>n. 下垂(悬挂方式, 画作布展方式)<br><br>int. 表示强烈情感的感叹语 | They **hung** containers full of bees | 0 |
-| opposite | adj. 对面的; ==相反的==(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏 | in the **opposite** direction | 0 |
+| note | n. **笔记**(注释); 便条(证明书, 照会); 纸币(票据); 音符(乐谱音符, 琴键, 鸟鸣音); 语气(香调)<br><br>v. 注意(指出); 记下 | I've got some **notes** here | 0 |
+| assignment | n. **任务**(分配); 归类; 转让(转让契据) | our conservation **assignment** | 0 |
+| field | n. **田野**(场地, 产区, 现场); 领域(字段, 语义场); 视野; 全体参赛者; 场(场力)<br><br>v. 接球(接住并回传); 派…上场(推出候选人, 部署); 应对<br><br>adj. 野外的(轻便的, 野生的) | elephants get into farmers' **field** | 0 |
+| crop | n. **作物**(收成, 浓密头发, 一批幼畜); 一批; 短发; 嗉囊(嗉囊状器官)<br><br>v. 剪短(裁剪); 啃食; 收割(种植, 有收成) | destroy their **crops** | 0 |
+| hostile | adj. **敌意的**(反对的, 敌意收购的, 排斥性设计的); 敌方的<br><br>n. 敌人 | become very **hostile** to humans | 0 |
+| thick | adj. **厚的**(厚料的, 粗笔画的); 密集的(布满…的, 浓重的, 昏沉的); 浓稠的; 愚笨的; 含糊的(口音重的)<br><br>n. 最激烈处<br><br>adv. 厚厚地 | the **thick** skin on an adult elephant's body | 0 |
+| sting | n. 螫针(刺毛, **蜇**伤, 刺痛); 圈套<br><br>v. 蜇(刺痛, 伤害, 激使); 敲竹杠 | even if they don't get **stung** themselves | 0 |
+| hang | v. **悬挂**(挂在钩上, 挂饰, 铰接); 绞死(被绞死); 悬浮(威胁性地笼罩); 死机; 闲逛<br><br>n. 下垂(悬挂方式, 画作布展方式)<br><br>int. 表示强烈情感的感叹语 | They **hung** containers full of bees | 0 |
+| opposite | adj. 对面的; **相反的**(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏 | in the **opposite** direction | 0 |
 | presumably | adv. 大概 | **Presumably** looking for the swarm of bees | 0 |
-| conclude | v. 结束(缔结); ==断定==(总结说) | researchers actually **concluded** | 0 |
-| encounter | v. 遭遇困难; ==偶遇==<br><br>n. 偶遇(冲突) | They've never **encountered** any | 0 |
-| herd | n. ==兽群==(人群)<br><br>v. 成群移动; 放牧 | fifty percent of the **herds** | 0 |
-| deterrent | n. ==威慑物==(核威慑力量)<br><br>adj. 威慑的 | a good **deterrent** to elephants | 0 |
-| outlet | n. 出口(河口, ==插座==); 销售点(市场, 工厂直销店, 媒体); 发泄途径 | electrical **outlet** | 0 |
-| plenty | pron. ==大量==<br><br>n. 富足<br><br>adv. 非常 | we've got **plenty** of information | 0 |
+| conclude | v. 结束(缔结); **断定**(总结说) | researchers actually **concluded** | 0 |
+| encounter | v. 遭遇困难; **偶遇**<br><br>n. 偶遇(冲突) | They've never **encountered** any | 0 |
+| herd | n. **兽群**(人群)<br><br>v. 成群移动; 放牧 | fifty percent of the **herds** | 0 |
+| deterrent | n. **威慑物**(核威慑力量)<br><br>adj. 威慑的 | a good **deterrent** to elephants | 0 |
+| outlet | n. 出口(河口, **插座**); 销售点(市场, 工厂直销店, 媒体); 发泄途径 | electrical **outlet** | 0 |
+| plenty | pron. **大量**<br><br>n. 富足<br><br>adv. 非常 | we've got **plenty** of information | 0 |
 
 # 短语
 
