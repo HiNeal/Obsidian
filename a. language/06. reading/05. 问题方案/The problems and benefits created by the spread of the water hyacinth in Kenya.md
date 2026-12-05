@@ -64,7 +64,6 @@ Kanyiva says ==affordability== is a challenge worth addressing, given the huge h
 | vulnerable      | /ˈvʌlnərəbl/ | adj. (身体上或感情上)脆弱的, 易受…伤害的 | adj. weak and easily hurt physically or emotionally | **vulner(伤口)**, -able(可…的)<br><br>容易受伤、防守薄弱的 | highly **vulnerable** to climate change         | adj. in danger, exposed to, in peril, in jeopardy, at risk, endangered, unsafe, unprotected | 1   |
 | affordability    | /əˌfɔːdəˈbɪləti/ | n. 支付能力, 负担能力 | n. the fact of being cheap enough that people can afford to buy it or pay it; how affordable something is | af-(到, 朝, 向), **ford(向前)**, -ability(可…性)<br><br>买得起的程度 | improve housing **affordability**                    |  | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -168,3 +167,29 @@ Scientists started investigating the possibility of using water hyacinth to gene
 > 常见陷阱: 正确项伪装(数据换算)
 > 直接原因: 原文 since as early as the 1980s 研究者开始探索, 1980s 就是上个世纪 in the last century, biofuel 对应 biogas; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> For the women who smoke fish from the lake to sell it has meant declining income, as the boats that once brought the fish to shore by the hundreds struggle to navigate through the mass of plants.
+
+- **主干**：[For the women who smoke fish from the lake to sell] it + has meant + declining income, as [the boats that once brought the fish to shore by the hundreds] + struggle to navigate + [through the mass of plants]
+- **语法**：句首介词短语 For the women 后嵌套定语从句 who smoke fish from the lake to sell, 主句主语 it 指代前文水葫芦蔓延的局面; as 引导原因状语从句, 其主语 the boats 又被长定语从句 that once brought ... by the hundreds 拉长, 直到 struggle 才出现从句谓语
+- **读法**：先把 For the women ... to sell 整块收成背景“对这些熏鱼售卖的妇女而言”, 紧接着读主干 it has meant declining income; 进 as 从句后盯住 the boats, 跨过 that 定语从句直连谓语 struggle to navigate
+- **隐意**：不写 but, 靠 once brought ... by the hundreds ↔ struggle to navigate 制造昔日丰收与如今寸步难行的隐性反差
+- **译文**：对靠熏制湖鱼出售维生的妇女来说, 这意味着收入下滑, 因为曾经成百上千艘把鱼运上岸的渔船如今在成片水草中寸步难行
+
+> But buried in those decaying waxy leaves was a renewable energy gold mine.
+
+- **主干**：[buried in those decaying waxy leaves] + was + a renewable energy gold mine
+- **语法**：表语前置引发完全倒装: 过去分词短语 buried in those decaying waxy leaves 提到系动词 was 之前, 真正主语 a renewable energy gold mine 压轴后置, 既承接上文“成堆水葫芦”, 又把新信息“能源金矿”推向句尾焦点
+- **读法**：见 But buried in ... was 立刻反应为倒装, 先在脑中立起画面“埋在这些腐烂蜡质叶片里的”, 顺势撞上 was 后的真正主语 a renewable energy gold mine
+- **隐意**：借助 decaying waxy leaves ↔ renewable energy gold mine 的意象对撞, 凸显“看似废物的入侵杂草实为宝藏”的反转
+- **译文**：但埋藏在这些腐烂蜡质叶片之中的, 却是一座可再生能源金矿
+
+> How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas International's chief executive.
+
+- **主干**：[How much better the biogas stoves will be for the community's health] + still needs + more research, [says Dominic Kahumbu Wanjihia, Biogas International's chief executive]
+- **语法**：how much better 引导主语从句作整句主语, 主句谓语动词用单数 needs; 句末 says + 人名 + 同位语构成新闻报道常见的引语倒装结构
+- **读法**：句首见 How much better 按“……到底能好多少”往下顺读, 吃掉从句动词 will be, 撞到第 2 个动词 still needs 立刻切出主句主干, 末尾 says ... 当说话人标签顺带收尾
+- **隐意**：still needs more research 用谨慎限定语气暗示: 沼气灶对健康的改善幅度目前尚无定论, 不可过早乐观
+- **译文**：生物沼气国际公司首席执行官多米尼克·卡洪布·万吉希亚表示, 沼气灶对社区健康的改善程度究竟有多大, 仍需更多研究

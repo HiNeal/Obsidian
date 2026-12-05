@@ -91,7 +91,6 @@ While the ==prospect== of bringing extinct animals back to life might ==capture 
 | calculated                | /ˈkælkjuleɪtɪd/ | adj. 精心策划的, 蓄意的 | adj. carefully planned to get what you want | **calcul(计算)**, -ated(…的)<br><br>深思熟虑的、经过盘算的 | a **calculated** move                             | adj. deliberate, premeditated, planned, pre-planned, preconceived, intentional, intended, done on purpose | 0   |
 | measured        | /ˈmeʒəd/ | adj. 缓慢谨慎的, 慎重的, 克制的 | adj. slow and careful; showing control | **meas(测量)**, -ure(行为, 结果), -ed(…的)<br><br>经过测量、有准确度量的 | take **measured** risks                            | adj. regular, guarded, steady, even, uniform, rhythmic, rhythmical, unfaltering | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -204,3 +203,29 @@ A species brought back from extinction could have an important beneficial impact
 > 常见陷阱: 主体混淆
 > 直接原因: beneficial impact on the vegetation of its habitat 对应 D 段 Ben Novak: re-establish that forest disturbance, creating a habitat for many native species; 我选了 Michael Archer
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> The basic premise involves using cloning technology to turn the DNA of extinct animals into a fertilised embryo, which is carried by the nearest relative still in existence — in this case, the abundant band-tailed pigeon — before being born as a living, breathing animal.
+
+- **主干**：The basic premise + involves + [using cloning technology to turn the DNA... into a fertilised embryo] + [which is carried by...]
+- **语法**：主句谓语 involves 后接动名词短语 using... to turn A into B; which 引导非限制性定语从句修饰 embryo, 从句内嵌套双破折号插入语举例说明 nearest relative; 结尾 before being born 为介词 + 被动动名词作时间状语
+- **读法**：顺着“利用克隆技术把 A 变成 B”的动作链往下读, 遇 which 紧接“由现存近亲代孕”, 扫过破折号里的具体物种名, 最后收束到 before 出生环节
+- **隐意**：""
+- **译文**：其基本前提是利用克隆技术将已灭绝动物的 DNA 转化为受精胚胎, 由现存最近的亲缘物种——在此案例中是数量丰富的斑尾鸽——代孕, 最终诞生为一只活生生的动物
+
+> According to Novak, a hybridised band-tailed pigeon, with the added nesting habits of a passenger pigeon, could, in theory, re-establish that forest disturbance, thereby creating a habitat necessary for a great many other native species to thrive.
+
+- **主干**：[a hybridised band-tailed pigeon] + could re-establish + that forest disturbance + [thereby creating a habitat (necessary for... to thrive)]
+- **语法**：主语 a hybridised band-tailed pigeon 与谓语 could re-establish 之间插入介词短语 with... 和插入语 in theory; 逗号后 thereby creating 为现在分词结果状语, 结尾 necessary for... to thrive 为形容词短语作后置定语修饰 habitat
+- **读法**：先抓主语“杂交斑尾鸽”, 把两个逗号插入块当附加说明快速扫过, 立刻接住谓语 could re-establish, 遇 thereby creating 按“从而创造出……”顺推到底
+- **隐意**：用 could 和插入语 in theory 双重降调, 暗示“靠杂交鸽恢复森林生态”目前仅停留在纸面推演, 现实效果尚无把握
+- **译文**：据诺瓦克所说, 一只加入了旅鸽筑巢习性的杂交斑尾鸽, 在理论上能够重新建立这种森林扰动, 从而创造出大量其他本土物种赖以繁衍的栖息地
+
+> While the prospect of bringing extinct animals back to life might capture imaginations, it is, of course, far easier to try to save an existing species which is merely threatened with extinction.
+
+- **主干**：[While the prospect... might capture imaginations] + it + is + far easier + [to try to save an existing species (which is merely threatened...)]
+- **语法**：While 引导让步状语从句 (= 虽然); 主句用形式主语 it 占位, 插入语 of course 强化语气, 真正主语为不定式短语 to try to save..., 结尾 which 定语从句限定 existing species
+- **读法**：句首见 While 先按“虽然”读完前半句, 进主句把 it is, of course, far easier 直接看作评价框架, 一眼锁定后面的真正动作 to try to save...
+- **隐意**：借 capture imaginations (引人遐想) ↔ far easier (务实得多) 以及 merely threatened (仅仅濒危) 委婉泼冷水: 与其花大价钱复活已灭绝物种, 不如优先拯救现存濒危物种
+- **译文**：虽然让已灭绝动物复活的前景或许引人遐想, 但设法拯救一个仅仅面临灭绝威胁的现存物种, 显然要容易得多

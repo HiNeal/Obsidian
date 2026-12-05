@@ -104,3 +104,29 @@
 > 常见陷阱: 事实矛盾
 > 直接原因: B 段 All forms of sound and visual recording (for example, gramophone records, cassettes, videos, CDs, and DVDs) ==joined== the collections in many libraries, 与题干 never collected 直接相反, 应判 FALSE; 核心原因是我没注意时态: 原文 joined 是过去式, 说明这些录音制品已经被收藏过, 我没把它当成「已经发生」的事实, 判成 NOT GIVEN
 > 破局法则: 查绝对词
+
+# 语法拆解
+
+> They are a vital resource in an age in which people and communities desperately need to consider alternative points of view and information in order to challenge the mass media and make up their own minds.
+
+- **主干**：They + are + a vital resource + [in an age in which people and communities desperately need to consider ...]
+- **语法**：介词 + 关系代词 in which 引导定语从句修饰 an age(= when); 从句内 in order to 后并列两个动词原形 challenge 和 make up 表目的
+- **读法**：先定主干 They are a vital resource, 遇到 in an age in which 直接顺译为“在这样一个时代, 人们迫切需要……”, 尾部 in order to 按“以便……”拉直
+- **隐意**：用 desperately、alternative、challenge the mass media 暗示大众媒体存在单一化或偏见风险, 图书馆是维持独立思考的必要平衡力量
+- **译文**：在这样一个时代, 人们和社区迫切需要接触多元的观点与信息, 以便质疑大众媒体并形成自己的判断, 而图书馆正是不可或缺的资源
+
+> It was therefore widely regarded as a logical step for libraries to collect every new medium that contained information as it emerged.
+
+- **主干**：It + was therefore widely regarded as + a logical step + [for libraries to collect every new medium ...]
+- **语法**：It 为形式主语, 真正主语是 for libraries to collect ... 不定式复合结构; medium 后接 that 定语从句, 句尾 as it emerged 为时间状语从句, 两个 it 分别指形式主语和 every new medium
+- **读法**：看到 It was regarded as a logical step 先顺译为“因此被普遍视为顺理成章的一步”, 接着把 for libraries to collect ... 当真正主语顺下来, 句尾 as it emerged 译成“每当新媒介出现时”
+- **隐意**：承接上文“图书馆早于书籍诞生”, 用 logical step 淡化图书馆纳入视听和数字资源的突兀感, 强调这是其历史职能的自然延续
+- **译文**：因此, 每当承载信息的新媒介出现时, 图书馆便将其纳入馆藏, 这被普遍视为顺理成章的一步
+
+> In conclusion, while the format of materials has evolved, the core mission of libraries – to provide free and open access to knowledge – remains as relevant today as it was in ancient Alexandria.
+
+- **主干**：[while the format of materials has evolved] + [the core mission of libraries] + remains + [as relevant today as it was in ancient Alexandria]
+- **语法**：while 置句首引导让步状语从句(= 尽管); 双破折号内不定式短语 to provide ... 作 mission 的同位语; as relevant ... as ... 同级比较结构连接古今
+- **读法**：句首 while 按“尽管”起头, 主语 mission 后遇破折号先顺读定义再接谓语 remains, 尾部 as ... as ... 直接读出“如今与古亚历山大时期同样重要”
+- **隐意**：以“载体之变”衬托“使命之不变”, 反驳前文“实体图书馆已过时”的论调, 暗示技术迭代无法替代免费开放获取知识的核心价值
+- **译文**：总之, 尽管馆藏载体不断演变, 图书馆的核心使命——为人们提供免费且开放的知识获取渠道——在今天依然像在古亚历山大时期一样具有重要意义

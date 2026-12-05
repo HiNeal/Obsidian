@@ -97,7 +97,6 @@ G   The kingdom of Mapungubwe was already in decline by the late 13th century,
 | overpopulation    | /ˌəʊvəˌpɒpjuˈleɪʃn/ | n. 人口过多, 人口过剩 | n. the fact of a country or city having too many people living in it | over-(超过, 过分, 过度), **popul(人民)**, -ation(行为, 情况, 状态)<br><br>人口挤得超过了承载 | problems caused by **overpopulation**           |  | 0 |
 | crisis                 | /ˈkraɪsɪs/ | n. **危机, 危急关头**; 危难时刻, 病危期 | n. a time of great danger, difficulty or doubt when problems must be solved or important decisions must be made<br>a time when a problem, a bad situation or an illness is at its worst point | **cris(评断, 决定)**, -is(性质, 状态)<br><br>生死存亡的关键危机 | resolve the global financial **crisis**              | n. critical point, catastrophe, trouble, decisive point, turning point, crossroads, critical period, crux | 3 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -185,3 +184,29 @@ The Mapungubwe community's \_\_\_\_\_\_\_\_is indicated by the amount of profess
 > 常见陷阱: 细节错配
 > 直接原因: 题干 models of people with stretched ___ 里 people 已出现, humans 是重复; 原文 elongated bodies 对应 stretched, 空格要填人物被拉长的部位 bodies
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> The king and his advisers dwelt in a stone enclosure composed of stone walls and housing built on the highest level of the community's territory, a natural sandstone hill which is some 30 metres high and 100 metres in length.
+
+- **主干**：[The king and his advisers] + dwelt in + [a stone enclosure composed of ... built on the highest level ...] + [a natural sandstone hill which is ...]
+- **语法**：连续两层过去分词后置定语: composed of ... 修饰 enclosure, built on ... 修饰 walls and housing; 逗号后 a natural sandstone hill ... 作 the highest level 的同位语, 内含 which 定语从句
+- **读法**：先抓主干“国王和谋士住在石质围院里”, 随后顺着 composed of 和 built on 逐层展开空间位置, 逗号后把自然砂岩小山当作最高处的具体说明顺读
+- **隐意**：借“高居 30 米山顶石院”的空间布局, 暗示王室与下文“居于山下泥草房的平民”之间鲜明的社会等级分化
+- **译文**：国王及其谋士居住在一处由石墙和房屋构成的石质围院内, 围院建在聚落领地的最高处——一座高约 30 米、长约 100 米的天然砂岩小山上
+
+> The presence of glass beads, almost certainly from India, indicate there was trade of some sort with other states on the coast who, in turn, traded with merchants travelling from India by sea.
+
+- **主干**：[The presence of glass beads, almost certainly from India] + indicate + [there was trade of some sort with other states on the coast who ... traded with merchants ...]
+- **语法**：almost certainly from India 为插入语作后置定语; indicate 后省略 that 引导宾语从句; who 引导定语从句修饰 states(拟人化指代沿海城邦), in turn 插入说明“转手/间接贸易”, travelling ... 现在分词作 merchants 的后置定语
+- **读法**：主语“玻璃珠的存在”跳过插入语直奔 indicate, 宾语从句里顺着“与沿海城邦贸易 → 城邦再与印度海商贸易”读出两级中转链条
+- **隐意**：用 of some sort 和 in turn 谨慎界定贸易性质: 马蓬古布韦并非直接与印度通商, 而是通过沿海城邦间接接入印度洋贸易网
+- **译文**：几乎可以肯定产自印度的玻璃珠的出土表明, 当地曾与沿海其他邦国存在某种贸易往来, 而这些邦国又与乘船来自印度的商人做生意
+
+> The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts.
+
+- **主干**：[The kingdom of Mapungubwe] + was already in decline + [by the late 13th century] + [probably because overpopulation placed too much stress on local resources] + [a situation that may have been brought to a crisis point ...]
+- **语法**：a situation 为概括性同位语, 指代前面整个“人口过剩给当地资源带来过大压力”的局面, 后接 that 定语从句; may have been brought 为情态动词完成被动式, 表对过去诱因的谨慎推测
+- **读法**：主句抓“13 世纪末已陷入衰落”, because 从句顺读原因, 逗号后遇 a situation 直接按“而这一局面可能被一连串干旱推向了危机顶点”顺接
+- **隐意**：用 probably 和 may have been 双重限定语气, 表明历史学界对衰落主因尚无定论, 但暗示生态承压与气候干旱叠加才是压垮王国的最后一根稻草
+- **译文**：到 13 世纪末, 马蓬古布韦王国已步入衰落, 原因很可能是人口过剩给当地资源造成了过大压力, 而一连串的干旱或许将这一局面推向了危机临界点

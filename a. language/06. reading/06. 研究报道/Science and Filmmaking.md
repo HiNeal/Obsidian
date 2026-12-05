@@ -67,3 +67,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> They recognized that one of the difficulties of creating lifelike characters in the computer world is that, in CGI, the characters’ skin is opaque (two-dimensional) whereas real skin is in fact translucent (three-dimensional), that is to say, it is semi-transparent.
+
+- **主干**：They + recognized + [that one of the difficulties ... is that [skin is opaque] whereas [real skin is translucent]]
+- **语法**：双层 that 从句嵌套(recognized 后接宾语从句, is 后接表语从句); 表语从句内部用 whereas 构成直接对比, 插入语 in CGI 限定语境, 句尾 that is to say 引导同位解释
+- **读法**：看到 recognized that 先稳住主从关系, 遇到 is that 再切入真正解释的内容, 后半句抓住 opaque whereas translucent 这一组核心反义词顺读到底
+- **隐意**：借助 whereas 和 in fact 制造电脑模拟的二维不透明与真实皮肤三维半透明之间的核心落差, 点出早期 CGI 失真的病根
+- **译文**：他们意识到, 在电脑世界里打造逼真角色的难点之一在于, 电脑合成图像中角色的皮肤是不透明的(二维的), 而真实皮肤实际上是半透明的(三维的), 也就是说, 光线可以部分穿透皮肤
+
+> This means that the way light is reflected by the garment can be calculated far more realistically than if the scientists just made a computer model of what they thought the interior of the fabric looked like.
+
+- **主干**：This + means + [that [the way light is reflected by the garment] + can be calculated + far more realistically + [than if ...]]
+- **语法**：that 宾语从句内部嵌套比较状语 than if(表与虚拟假设情况对比); 句尾 what 引导宾语从句作 of 宾语, 其中 they thought 为插入语, 真正主语是 the interior of the fabric
+- **读法**：先抓主干 This means that [the way ...] can be calculated more realistically; 遇到 than if 当作“比假设……要好得多”顺推, 见 what they thought 自动把 they thought 当插入语跳过, 直接把 what 连到 looked like 读完
+- **隐意**：通过 far more realistically 与虚拟假设 just made a computer model of what they thought 对比, 暗指实测扫描远胜凭空建模
+- **译文**：这意味着, 人们可以更逼真地计算衣物反射光线的方式, 远胜于科学家仅凭自己对织物内部结构的想象去建立电脑模型
+
+> It is hoped that if online shoppers can view items which have been presented through the use of computerized tomography graphics, they will have a much better understanding of what the material the item is made of is really like.
+
+- **主干**：It + is hoped + [that [if online shoppers can view items ...] they + will have + a much better understanding of [what [the material the item is made of] is really like]]
+- **语法**：It is hoped that 为形式主语结构; that 从句内先置 if 条件句(内含 which 定语从句); 句尾 of 后接 what 宾语从句, 其主语 the material 后紧跟省略 that 的定语从句 the item is made of, 造成 is made of 与 is really like 双动词紧挨
+- **读法**：It is hoped that 直接按“人们希望”起头, 顺读 if 条件句; 撞到 what the material the item is made of is really like 时, 把 the item is made of 打包成后置定语贴在 material 上, 再接 is really like 就能一次读通
+- **隐意**：It is hoped 与 if、much better 共同构成谨慎的展望语气, 说明该技术应用于网购仍处于预期阶段
+- **译文**：人们希望, 如果网购消费者能看到用计算机断层扫描图像呈现的商品, 就能更清楚地了解商品所用面料究竟是什么质感

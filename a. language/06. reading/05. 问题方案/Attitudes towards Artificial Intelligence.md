@@ -73,7 +73,6 @@ We don't need to understand the ==intricate== inner workings of AI systems, but 
 | intricate  | /ˈɪntrɪkət/ | adj. 错综复杂的 | adj. having a lot of different parts and small details that fit together | in-(向内, 进入), **tric(纠缠, 障碍)**, -ate(…的)<br><br>线条纷繁交错、错综复杂的 | a highly **intricate** network | adj. complex, complicated, convoluted, tangled, entangled, ravelled, twisted, knotty | 1 |
 | implement                           | /ˈɪmplɪment/ /ˈɪmplɪmənt/ | v. **使生效, 贯彻, 执行, 实施**<br><br>n. 工具, 器具(常指简单的户外用具) | v. to make something that has been officially decided start to happen or be used<br>n. a tool or an instrument, often one that is quite simple and that is used outdoors | im-(向内, 进入), **ple(满, 全)**, -ment(行为, 物)<br><br>用来落实方案的工具 | **implement** comprehensive electoral reforms      | n. tool, utensil, instrument, device, apparatus, contrivance, gadget, contraption<br>v. execute, apply, put into effect/action, put into practice, carry out, carry through, perform, enact | 4   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -271,3 +270,29 @@ Subjective depictions of Al in sci-fi films make people change their opinions ab
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文电影只让参与者态度更极端, 人们用证据支持 existing attitudes, 并没有改变看法, 与题干 change their opinions 矛盾, 应判 NO; 我判成 NOT GIVEN
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Yet for all these technological advances, we still seem to deeply lack confidence in AI predictions.
+
+- **主干**：Yet + [for all these technological advances], we + still seem to deeply lack + confidence in AI predictions
+- **语法**：for all + 名词短语不是“为了所有”, 而是固定让步介词短语, 相当于 despite / in spite of; 与句首 Yet 和句中 still 共同强化转折语气
+- **读法**：句首见到 Yet for all 立刻翻译成“然而尽管有所有这些……”, 顺势切入主干 we still seem to deeply lack confidence
+- **隐意**：用 Yet + for all + still 三重让步转折, 突出“技术高度先进”与“人类深度不信任”之间的强烈悖论
+- **译文**：然而, 尽管取得了所有这些技术进步, 我们似乎仍然对人工智能的预测极度缺乏信心
+
+> Machine learning is not foolproof, in part because the humans who design it aren't.
+
+- **主干**：Machine learning + is not + foolproof, [in part because [the humans who design it] + aren't (foolproof)]
+- **语法**：because 引导原因状语从句, 内部含定语从句 who design it 修饰 humans; 句末 aren't 为承前省略, 完整形式为 aren't foolproof
+- **读法**：顺读完前半句“机器学习并非万无一失”, 看到 in part because 后把 the humans who design it 打包为主语, 撞到句末 aren't 顺手补出前文的 foolproof 即可
+- **隐意**：不写 but, 借“设计它的人类本身也并非万无一失”反讽前文人们宁愿轻信人类专家却排斥 AI 的双标心理
+- **译文**：机器学习并非万无一失, 部分原因在于设计它的人类本身也并非如此
+
+> It was found that, regardless of whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future polarised the participants' attitudes.
+
+- **主干**：It + was found + [that, [regardless of whether ...], [simply watching a cinematic vision ...] + polarised + the participants' attitudes]
+- **语法**：It was found that 形式主语句型引出实验结论; that 从句内部先插入让步状语 regardless of whether...(其中 the film 后省去 that 引出定语从句 they watched), 随后才是动名词短语 simply watching... 作主语, 谓语为 polarised
+- **读法**：见到 It was found that 后先按“无论他们看的电影把 AI 描绘成正面还是负面”顺读完插入让步块, 逗后紧抓动名词主语 simply watching 和动词 polarised 锁定核心发现
+- **隐意**：用 regardless of whether ... positive or negative 与 simply watching 形成反差: 影响态度的并非影片本身是褒是贬, 而是观看行为本身就足以放大固有偏见
+- **译文**：研究发现, 无论受试者观看的电影是将人工智能描绘为正面还是负面形象, 仅仅是观看一段关于我们技术未来的影视呈现, 就让参与者的态度走向了两极分化

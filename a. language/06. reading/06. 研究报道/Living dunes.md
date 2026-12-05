@@ -80,3 +80,29 @@ G What really surprised the scientists, however, was that they were able to take
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Even the smallest, speediest dunes only travel about 100 metres over the course of a year, while the bigger ones, which weigh something in the order of 10,000 tonnes, barely move one metre in that time.
+
+- **主干**：[Even the smallest, speediest dunes] + only travel + about 100 metres (...), while + [the bigger ones, (which weigh ...)] + barely move + one metre (...)
+- **语法**：while 连接前后两个分句构成直接对比; 后半句主语 the bigger ones 与谓语 barely move 之间插入非限制性定语从句 which weigh something in the order of 10,000 tonnes; in the order of 表示“大约/在……量级”
+- **读法**：前半句顺读小沙丘一年只走百米, 见 while 立刻切换对比频道, 记住主语 the bigger ones, 跨过双逗号里的重量说明, 直接落到 barely move one metre
+- **隐意**：靠 smallest, speediest + only 100 metres 与 bigger + barely one metre 的双重限定, 强调沙丘移动速度整体极慢却又体量惊人
+- **译文**：即使是最小、移动最快的沙丘, 一年也只行进约 100 米, 而那些重达约一万吨的较大沙丘, 在同样的时间里几乎连一米都移动不了
+
+> Rather than tumbling randomly, the sand grains flow in synchrony and set each other vibrating like the membrane on a gigantic loudspeaker.
+
+- **主干**：[Rather than tumbling randomly], the sand grains + flow in synchrony and set each other vibrating + [like the membrane on a gigantic loudspeaker]
+- **语法**：句首 Rather than + 动名词 tumbling randomly 提前作对比状语; 主句包含并列谓语 flow ... and set ..., 其中 set each other vibrating 为“set + 宾语 + 现在分词”使役结构, 表示“使彼此持续振动”
+- **读法**：句首见 Rather than 先按“不是杂乱滚落, 而是……”立起预期, 接着顺读主语 the sand grains 和两个动作 flow 与 set each other vibrating, 最后用 like 比喻把物理画面补全
+- **隐意**：用 tumbling randomly ↔ flow in synchrony 的对比, 揭示沙丘“唱歌”的关键并非杂乱滑落, 而是高度同步的集体共振
+- **译文**：沙粒并非杂乱无章地滚落, 而是同步流动, 使彼此像巨型扬声器的振膜一样振动起来
+
+> What really surprised the scientists, however, was that they were able to take samples of the singing sand back to France and replicate the sound at ENS, proving that it’s the sand, not the dune shape, that causes the sound.
+
+- **主干**：[What really surprised the scientists], however, + was + [that they were able to take samples ... and replicate the sound ...], [proving that it's the sand, not the dune shape, that causes the sound]
+- **语法**：句首融合关系 What(= the thing that) 引导主语从句; was 后接 that 引导表语从句; 逗号后现在分词短语 proving that ... 作结果状语, 其内部嵌套强调句 it's the sand, not the dune shape, that causes the sound
+- **读法**：句首见 What 按“真正令科学家惊讶的是”顺读, 撞到 was that 切入具体事实(把沙子带回法国并复现声音), 最后把 proving that ... 当结论句顺读, 抓住强调核心“是沙子本身而非沙丘形状”
+- **隐意**：靠 not the dune shape 与 it's the sand 形成排他性反差, 纠正“沙丘外形决定发声”的直觉误解
+- **译文**：然而, 真正令科学家惊讶的是, 他们竟然能把会“唱歌”的沙子样本带回法国, 并在巴黎高等师范学院复现这种声音, 从而证明发声的原因在于沙子本身, 而非沙丘的形状

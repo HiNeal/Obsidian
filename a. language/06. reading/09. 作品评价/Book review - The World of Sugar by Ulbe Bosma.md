@@ -85,7 +85,6 @@ This is a wonderfully rich book, a model of global history, the history of produ
 | tragedy               | /ˈtrædʒədi/ | n. **悲惨的事, 不幸, 灾难, 惨案**; 悲剧, 悲剧作品 | n. a very sad event or situation, especially one that involves death<br>a serious play with a sad ending, especially one in which the main character dies; plays of this type | **trag(山羊)**, **ed(歌)**, -y(名词后缀)<br><br>结局悲惨的悲剧 | a classic Shakespearean **tragedy**                   | n. disaster, tragic drama, calamity, catastrophe, cataclysm, devastation, misfortune, misadventure | 1   |
 | involve                     | /ɪnˈvɒlv/ | v. **包含, 需要, 有…的部分(或结果)**; 牵涉, 牵连, 影响; 使参与, 使加入; 表明(某人参与了犯罪等) | v. if a situation, an event or an activity involves something, that thing is an important or necessary part or result of it<br>if a situation, an event or an activity involves somebody/something, they take part in it or are affected by it<br>to make somebody take part in something<br>to say or do something to show that somebody took part in something, especially a crime | in-(向内, 进入), **volv(滚, 转)**, e(连接字母)<br><br>把人卷进事情里 | **involve** transitions across various sectors       | v. require, entail, include, implicate, necessitate, demand, call for, mean | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -226,3 +225,28 @@ The invention of high-fructose corn syrup was a positive development.
 > 常见陷阱: 事实矛盾
 > 直接原因: 题目是糖的发明是乐观的发展,被我审题错误为糖的发明取得了乐观的发展
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Where once only tiny quantities of sugar could be produced, now new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical.
+
+- **主干**：[Where once only tiny quantities... could be produced] + [now new techniques, varieties, fertilisers, irrigation systems and much more] + have turned + gleaming white sugar + into a ubiquitous chemical
+- **语法**：Where 引导对比状语从句(不是地点, 而是“在过去……的地方/情况下”), 与主句 now 形成今昔对照; 主句并列 5 项主语共同驱动 have turned A into B 结构
+- **读法**：句首 Where once 按“曾经只……”顺读, 过逗号遇 now 自动切进对比面, 把一长串并列主语打包成“新手段”, 顺手抓动词 have turned... into...
+- **隐意**：不写 but, 靠 Where once ↔ now、tiny quantities ↔ ubiquitous chemical、gleaming white sugar ↔ chemical 制造今昔与质感的双重反差, 暗含对糖业工业化泛滥的警惕
+- **译文**：曾经只能少量生产的糖, 如今在新技术、新品种、化肥、灌溉系统及更多手段的推动下, 已从晶莹洁白的糖变成了无处不在的化学物质
+
+> But as the consumption of sugar has increased, so has the harm it does, whether to people's teeth or weight.
+
+- **主干**：[As the consumption of sugar has increased] + so has + the harm [it does] + [whether to people's teeth or weight]
+- **语法**：as..., so + 助动词 + 主语 构成对应倒装结构, 强调“随着前者增加, 后者也随之增加”; the harm 后省略关系代词 that(the harm [that] it does); 句尾 whether... or... 补充说明伤害的范围
+- **读法**：见 as... 增加, 过逗号看到 so has 直接按“……也同样增加了”顺译, 别被倒装卡住; the harm it does 连读成“它造成的危害”
+- **译文**：然而, 随着糖消费量的增长, 它所造成的危害也随之加剧, 无论是对人们的牙齿还是体重
+
+> Bosma avoids outbursts of emotion, celebratory or critical, even if they might have made his analysis of the multiple tragedies involving sugar all the more powerful.
+
+- **主干**：Bosma + avoids + outbursts of emotion [celebratory or critical] + [even if they might have made his analysis... all the more powerful]
+- **语法**：celebratory or critical 作后置定语修饰 outbursts of emotion; even if 引导虚拟让步从句, might have made 表与事实相反的过去推测; all the more powerful 为比较级强化结构(“更加有力”)
+- **读法**：先抓主干 Bosma avoids outbursts of emotion, 把逗号里的 celebratory or critical 当补充说明顺口带过, 见 even if 往后按“即便那本可以让他的分析更有力”读完
+- **隐意**：看似称赞博斯马克制冷静, 实则用 even if might have made 点出“若情绪化本会更有冲击力”, 衬托作者选择客观叙事的难得与克制
+- **译文**：博斯马避免了情绪化的宣泄, 无论是赞颂还是批判, 尽管这类情绪本可以让他在剖析与糖相关的多重悲剧时更具感染力

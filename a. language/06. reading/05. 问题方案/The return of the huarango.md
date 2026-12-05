@@ -65,7 +65,6 @@ But even if Whaley can convince the local people to fall in love with the huaran
 | biodiversity       | /ˌbaɪəʊdaɪˈvɜːsəti/ | n. 生物多样性(大量各种生物的共存以维持生态环境平衡) | n. the existence of a large number of different kinds of animals and plants which make a balanced environment | **bi(o)(生命, 生物)**, di-(两, 双), **vers(转)**, -ity(情况, 性质)<br><br>生物种类丰富多彩的多样性 | threats to global **biodiversity**              |  | 0   |
 | expanse                | /ɪkˈspæns/ | n. 一大片, 广阔, 宽广, 浩瀚(尤指陆地或海洋) | n. a wide and open area of something, especially land or water | ex-(出, 向外), **pans(扩展, 扩大)**, e(连接字母)<br><br>一眼望不到边的广阔 | a vast **expanse** of desert                    | n. area, stretch, sweep, tract, swathe, plain, field, belt | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -124,3 +123,29 @@ Farmer Alberto Benevides is now making a good profit from growing huarangos.
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文 Benevides 的农场 doesn't yet provide him with enough to live on, 否定了 making a good profit; 他在卖有机产品, 我据此判成 TRUE
 > 破局法则: 核对原词
+
+# 语法拆解
+
+> They stretch down 50–80 metres and, as well as sucking up water for the tree, they bring it into the higher subsoil, creating a water source for other plant life.
+
+- **主干**：They + stretch down + 50–80 metres and [as well as sucking up water for the tree] they + bring + it + [into the higher subsoil], [creating a water source for other plant life]
+- **语法**：and 连接两个并列分句, 第 2 个分句前插入介词短语 as well as sucking up water for the tree 表递进补充; 句尾现在分词短语 creating ... 作结果状语, 说明前文动作带来的生态后果
+- **读法**：先读完第 1 动作 stretch down 50–80 metres, 遇到 and, as well as ... 当作顺带补充的括号快速滑过, 抓回主干 they bring it into ..., 最后把 creating ... 按“从而造就了……”自然顺译
+- **隐意**：as well as 把“自给”推向“利他”, 暗含这种树并非独自耗水, 而是整个荒漠生态的“抽水机”
+- **译文**：它们的根系能向下延伸 50 至 80 米, 除了为自身吸收水分外, 还将水带到较浅层的底土中, 为其他植物创造水源
+
+> 'Of the forests that were here 1,000 years ago, 99 per cent have already gone,' says botanist Oliver Whaley from Kew Gardens in London, who, together with ethnobotanist Dr William Milliken, is running a pioneering project to protect and restore the rapidly disappearing habitat.
+
+- **主干**：[Of the forests that were here 1,000 years ago] 99 per cent + have already gone, says + botanist Oliver Whaley [who, together with ethnobotanist Dr William Milliken, is running a pioneering project ...]
+- **语法**：引号内将部分整体短语 Of the forests ... 前置强调范围, 真正主语为 99 per cent; 引语外主句倒装 says botanist Oliver Whaley, 随后 who 引导非限制性定语从句, 中间插入 together with ... 伴随成分, 故从句谓语仍用单数 is running
+- **读法**：先抓引号内的“在千年前的森林里, 99% 已消失”, 见到 says 切出说话人, 遇到 who 后跨过逗号夹着的 together with ..., 直接把 who 连到 is running 读清他正在做的事
+- **隐意**：不写 but, 靠 1,000 years ago ↔ 99 per cent have already gone 制造触目惊心的历史消逝反差
+- **译文**：“一千年前曾生长在这里的森林, 如今已有 99% 消失不见,”来自伦敦邱园的植物学家奥利弗·惠利说, 他正与民族植物学家威廉·米利肯博士共同开展一项开创性项目, 以保护并恢复这片迅速消逝的栖息地
+
+> 'If we can do it here, in the most fragile system on Earth, then that's a real message of hope for lots of places, including Africa, where there is drought and they just can't afford to wait for rain.'
+
+- **主干**：[If we can do it here, in the most fragile system on Earth], then that + 's + a real message of hope [for lots of places, including Africa, where ...]
+- **语法**：If ... then ... 构成条件主从句, here 后用逗号插入同位语 in the most fragile system on Earth 补充说明地点特征; 句尾 including Africa 后接 where 引导的非限制性定语从句, 内含 and 连接的并列分句
+- **读法**：顺着 If we can do it here 读下来, 把 in the most fragile system on Earth 当作对 here 的加重注解, 见到 then 落到主句 that's a real message of hope, 末尾 where 从句直接按“那里干旱频发且等不起下雨”顺读
+- **隐意**：借 in the most fragile system on Earth 构造“最难处尚且可行, 别处更不在话下”的强推论语气
+- **译文**：“如果我们能在这里, 在地球上最脆弱的生态系统中做到这一点, 那对包括非洲在内的许多地方来说都是真正的希望讯号, 那里正饱受干旱折磨, 根本等不起下雨”

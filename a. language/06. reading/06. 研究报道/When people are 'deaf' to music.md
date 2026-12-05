@@ -70,3 +70,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> As would be expected, amusics perform significantly worse at singing and tapping a rhythm along with a melody than do non-amusics.
+
+- **主干**：[As would be expected], + amusics + perform + significantly worse + [at singing and tapping a rhythm along with a melody] + [than do non-amusics]
+- **语法**：As would be expected 为 as 引导的非限制性定语从句, 指代整个主句内容; 主句比较状语从句采用倒装 than do non-amusics, 助动词 do 替代前文 perform 并置于主语之前
+- **读法**：句首 As would be expected 按“不出所料”一带而过, 抓主干 amusics perform significantly worse at A and B, 句尾 than do non-amusics 直接顺读为“比非失乐症患者差得多”
+- **隐意**：用 As would be expected 与 significantly worse 强化失乐症患者在音乐表现上的直观短板, 为后文反驳“这未必算病”做铺垫
+- **译文**：不出所料, 与非失乐症患者相比, 失乐症患者在唱歌以及跟着旋律打节拍方面的表现要差得多
+
+> Just because we recognize that basic musical ability is something that the vast majority of people have, this doesn't mean that the lack of it is abnormal.
+
+- **主干**：[Just because we recognize that ...] + this + doesn't mean + [that the lack of it is abnormal]
+- **语法**：Just because ..., this doesn't mean that ... 是典型的因果否定句式, 用来驳斥“因为 A 所以必然 B”的逻辑滑坡; 前半句 recognize 后嵌套 that 宾语从句及修饰 something 的 that 定语从句
+- **读法**：句首见 Just because 立刻预判后面必有“并不意味着”, 先把“绝大多数人都有基本乐感”整块吃下, 再用 this doesn't mean that 干脆利落地翻盘
+- **隐意**：直接戳破把“少数”等同于“异常/病态”的隐性偏见, 体现作者站在神经生物学立场上的质疑态度
+- **译文**：仅仅因为我们承认基本音乐能力是绝大多数人都具备的, 这并不意味着缺乏这种能力就是不正常的
+
+> If no disadvantages can be found of having amusia, then it is no more a disability than having poor fashion sense or bad handwriting.
+
+- **主干**：[If no disadvantages [of having amusia] can be found], + then + it + is + no more a disability + [than having poor fashion sense or bad handwriting]
+- **语法**：if 条件句主语 no disadvantages 的后置定语 of having amusia 被谓语 can be found 隔开后置(避免头重脚轻); 主句使用 no more A than B 结构, 意为“A 和 B 一样都不是……”
+- **读法**：遇到 no disadvantages can be found of having amusia 时, 把 of having amusia 自动挂回 disadvantages; 进主句见 no more A than B 切记不要译成“不比……多”, 直接按“算不上残疾, 就像……也不算残疾一样”顺读
+- **隐意**：把失乐症与“穿衣品位差”和“字写得丑”并列类比, 借 no more ... than 彻底消解将其定性为“残疾”的合理性
+- **译文**：如果找不到患失乐症会带来任何不利之处, 那么它就算不上一种残疾, 就像缺乏时尚品位或字写得难看也不算残疾一样

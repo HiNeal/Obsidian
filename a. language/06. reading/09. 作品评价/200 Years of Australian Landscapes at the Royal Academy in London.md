@@ -75,7 +75,6 @@ F Meanwhile, Australian critic Mendelssohn also points out that London is increa
 | destination     | /ˌdestɪˈneɪʃn/ | n. **目的地, 终点**<br><br>adj. 作为目的地的(旅馆, 商店, 饭店等) | n. a place to which somebody/something is going or being sent<br>adj. a hotel, store, etc. that people will make a special trip to visit | de-(一再等加强意义), **stin(站立)**, -ation(行为, 结果)<br><br>旅途要到达的目的地 | reach one's final holiday **destination**    | n. journey's end, end of the line, landing place, point of disembarkation, terminus, station, stop, stopping place | 3   |
 | periphery          | /pəˈrɪfəri/ | n. **边缘, 周围, 外围**; 次要部分, 次要活动, 边缘 | n. the outer edge of a particular area<br>the less important part of something, for example of a particular activity or of a social or political group | peri-(四周, 近), **pher(带, 携带)**, -y(名词后缀)<br><br>边缘的外围 | the **periphery** of society                    | n. edge, outer edge, margin, fringe, boundary, border, perimeter, circumference | 2 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -233,3 +232,28 @@ Including Aboriginal art in the exhibition \_\_\_\_\_\_\_\_
 > 常见陷阱: 主体混淆
 > 直接原因: E 段 Aboriginal art started in and on the landscape, 原住民艺术最早起源于土地, 对应 C historical importance of the land; 我选了 F, 那是第 37 题的答案
 > 破局法则: 不见原词向下归纳
+
+# 语法拆解
+
+> Included in the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to the greats of the 20th century, culminating with the current generation of Australian artists.
+
+- **主干**：[Included in the exhibition] + are + a range of artists and styles + [dating... and progressing..., culminating...]
+- **语法**：表语提前引发的完全倒装(Included in the exhibition 置于句首, 真正主语 a range of artists and styles 后置); 后面连用三个现在分词短语(dating... and progressing..., culminating...)按时间线补充说明展品跨度
+- **读法**：句首见 Included in... 别当主语, 顺着 are 往后找真正的主语 a range of artists and styles, 后面三个 -ing 短语按“从……一路发展到……最终收尾于……”顺次挂上去
+- **译文**：展览囊括了众多艺术家与流派, 从殖民艺术早期起步, 历经表现主义和现代主义直至 20 世纪大师, 最终收尾于当代澳大利亚艺术家
+
+> What Mendelssohn found surprising about this exhibition was that the underlying rules for the selection of works seemed to have been so conservative.
+
+- **主干**：[What Mendelssohn found surprising about this exhibition] + was + [that the underlying rules... seemed to have been so conservative]
+- **语法**：融合关系 what(= the thing that) 引导主语从句; was 后接 that 引导表语从句; 从句中 seemed to have been 用不定式完成体表示对过去选品标准的委婉推测
+- **读法**：句首 What 块一口气读到主句动词 was 断开, 后面 that 块直接当表语吃掉, 抓核心词 underlying rules 和 conservative
+- **隐意**：seemed 和 conservative 叠加出克制的批评语气, 表面只说“令人意外地保守”, 实则暗指英国策展方仍带着殖民宗主国视角看待澳洲艺术
+- **译文**：门德尔松对这场展览感到意外的是, 其作品遴选的潜在标准似乎显得过于保守
+
+> So while it may seem narrow for Britain to reduce Australian art to the genre of landscape, there can be little denying that British landscape painting is still relevant to a current generation of Australian practitioners, however indirectly.
+
+- **主干**：[While it may seem narrow...] + there can be little denying + [that British landscape painting is still relevant...] + [however indirectly]
+- **语法**：while 引导让步状语从句, 内嵌形式主语 it may seem narrow for... to...; 主句 there can be little denying that... 用“几乎无可否认”构成强势肯定; 句尾 however indirectly 为省略的让步状语(= however indirectly it may be relevant)
+- **读法**：见 while 先收下“虽然看似狭隘”, 过逗号抓主句 there can be little denying that 直接翻译为“无可否认……”, 句尾 however indirectly 顺手补一句“不管多么间接”
+- **隐意**：先退一步承认英国把澳洲艺术窄化为风景画看似狭隘, 再用 little denying 强硬拉回, 尾部的 however indirectly 又留出余地, 语气绵里藏针
+- **译文**：因此, 尽管英国将澳大利亚艺术简化为风景画这一流派看似狭隘, 但无可否认, 英国风景画对当代澳大利亚艺术从业者依然具有关联性, 无论这种联系多么间接

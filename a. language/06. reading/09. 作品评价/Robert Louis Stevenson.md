@@ -99,3 +99,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Lastly, the high adventure of Stevenson’s own lifestyle has sometimes obscured his output, his life a greater story than any he could devise.
+
+- **主干**：[The high adventure of Stevenson’s own lifestyle] + has sometimes obscured + his output + [his life (being) a greater story than any (that) he could devise]
+- **语法**：逗号后 his life a greater story than any he could devise 是典型的独立主格结构(省略了系动词 being), 用来解释前句为何“生活方式掩盖了作品”; any 后省略关系代词 that(= any story that he could devise)
+- **读法**：先读完主干 lifestyle has obscured his output, 逗号后见“名词 + 名词短语”自动补上“因为/由于他的人生本身就是一个比……更精彩的故事”, 不必回头
+- **隐意**：不写 because 或 but, 只靠独立主格并置, 含蓄点出史蒂文森的人生传奇反倒成了他文学成就的阴影
+- **译文**：最后, 史蒂文森本人极具冒险色彩的生活方式有时掩盖了他的文学作品, 因为他的人生本身就是比他所能构思的任何故事都更精彩的大戏
+
+> The influence on the novelist Chesterton would also repay detailed study, for it was through him that Stevenson has managed to cross the ages, emerging as an influence on the modernist movement and our own contemporary Latin American school of “magical realism”.
+
+- **主干**：[The influence on the novelist Chesterton] + would also repay + detailed study, for + it was [through him] that + Stevenson + has managed to cross + the ages + [emerging as...]
+- **语法**：for 引导原因并列句; 内部嵌入 it was through him that... 强调句型, 突出切斯特顿的桥梁作用; 句尾现在分词短语 emerging as... 作结果状语, 说明跨越时代后的具体影响
+- **读法**：前半句抓 influence would repay study, 过 for 看到 it was... that 直接抓重点 through him(正是通过他), 句尾 emerging as 顺译为“从而成为……的一股影响力量”
+- **隐意**：用 would also repay detailed study 委婉指出学界长期忽略了这一传承脉络, 并借跨时代的现代主义与魔幻现实主义抬高史蒂文森的文学地位
+- **译文**：他对小说家切斯特顿的影响也值得深入研究, 因为正是通过切斯特顿, 史蒂文森才得以跨越时代, 进而成为现代主义运动乃至当代拉丁美洲“魔幻现实主义”流派的一股影响力量
+
+> However, this is not the same thing at all as inherent talent; by way of comparison one may take the example of the two great Russian composers Shostakovich and Prokofiev, of whom the former had learned more precise skills of execution but the latter’s intrinsic genius was greater, and so it seems to be with Scott and Stevenson.
+
+- **主干**：This + is not + the same thing as inherent talent; one + may take + the example of [Shostakovich and Prokofiev, of whom the former... but the latter’s...], and + so it seems to be with Scott and Stevenson
+- **语法**：分号后用 of whom 引导非限制性定语从句, 以 the former... but the latter's... 对两位俄国作曲家展开对比; 句尾 and so it seems to be with... 将类比正式拉回司各特与史蒂文森
+- **读法**：前半句记牢核心判断“技艺不等于天赋”; 过分号把俄国作曲家当参照物, 紧盯 of whom 后的 the former(技艺精)与 the latter's(天才高), 句尾 so it seems to be with 一键对应到司各特和史蒂文森
+- **隐意**：明面上承认司各特技艺精湛, 实则借普罗科菲耶夫的“内在天才”暗捧史蒂文森天分更高, 用类比完成巧妙翻案
+- **译文**：然而, 这与与生俱来的天赋完全不是一回事; 作为类比, 人们可以举出肖斯塔科维奇和普罗科菲耶夫这两位伟大的俄罗斯作曲家, 前者习得了更精湛的执行技艺, 而后者的内在天才更为卓越, 司各特与史蒂文森之间似乎也是如此

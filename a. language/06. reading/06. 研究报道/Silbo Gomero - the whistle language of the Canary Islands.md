@@ -61,7 +61,6 @@ But with modern communication technology now widely available, researchers say w
 | declare                    | /dɪˈkleə(r)/ | v. **公布, 宣布, 宣告**; 表明, 宣称, 断言; 亮明身份, 表明意愿; 申报(收益); 申报(应纳税物品) | v. to say something officially or publicly<br>to state something clearly and definitely<br>to say clearly and openly who you are or what you intend to do<br>to tell the tax authorities how much money you have earned<br>to tell customs officers (= at the border of a country) that you are carrying goods on which you should pay tax | de-(一再等加强意义), **clar(清楚, 明白)**, e(连接字母)<br><br>当众宣布、断言 | **declare** national state of emergency            | v. proclaim, assert, show to be, announce, make known, state, communicate, reveal | 0   |
 | preserve                  | /prɪˈzɜːv/ | v. **保护, 维护, 保留**; 维持…的原状, 保存, 保养; 防止…腐坏, 保鲜; 使继续存活, 保护, 保全<br><br>n. (某人或群体活动, 工作等的)专门领域; 果酱; 腌菜, 泡菜; (动植物)保护区, 自然保护区; 私人渔猎场(或保留地) | v. to keep a particular quality, feature, etc.; to make sure that something is kept<br>to keep something in its original state in good condition<br>to prevent something, especially food, from decaying (= being destroyed by natural processes) by treating it in a particular way<br>to keep somebody/something alive, or safe from harm or danger<br>n. an activity, a job, an interest, etc. that is thought to be suitable for one particular person or group of people<br>a type of jam made by boiling fruit with a large amount of sugar<br>a type of pickle made by cooking vegetables with salt or vinegar<br>a piece of land that is a protected area for animals, plants, etc.<br>an area of private land or water where animals and fish are kept for people to hunt | pre-(先于, 预先), **serv(保持, 留心)**, e(连接字母)<br><br>把东西保存下来、保留 | well-**preserved** plant specimens              | v. conserve, continue, guard, protect, maintain, care for, take care of, look after<br>n. jam, domain, sanctuary, jelly, marmalade, conserve, confection, area | 3   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -149,3 +148,29 @@ There is precise data available regarding all of the whistle languages in  exist
 > 常见陷阱: 细节错配
 > 直接原因: 原文 The local authorities are trying to get an award from the organisation, 空格填 award; assistance 原文没有
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> This 'language', known as 'Silbo' or 'Silbo Gomero' – from the Spanish word for 'whistle' – is now shedding light on the language-processing abilities of the human brain, according to scientists.
+
+- **主干**：This 'language' + [known as 'Silbo' or 'Silbo Gomero' – from the Spanish word for 'whistle' –] + is now shedding light on + the language-processing abilities of the human brain
+- **语法**：主语 This 'language' 与谓语 is now shedding light on 之间被长插入语隔开, 插入语由过去分词短语 known as ... 和破折号补充说明构成, 句尾 according to scientists 为消息来源状语
+- **读法**：读到 This 'language' 后见逗号和破折号, 把中间解释名称和词源的块先打包, 眼光直接向右寻找主句谓语 is now shedding light on 接上主干
+- **隐意**：给 language 加上引号, 暗含它在传统定义上并非标准语言, 却偏偏能揭示人类大脑的语言处理机制
+- **译文**：据科学家称, 这种被称为 Silbo 或 Silbo Gomero(源自西班牙语中的“口哨”一词)的“语言”, 如今正帮助人们揭示人类大脑处理语言的能力
+
+> Researchers say that Silbo activates parts of the brain normally associated with spoken language, suggesting that the brain is remarkably flexible in its ability to interpret sounds as language.
+
+- **主干**：Researchers + say + [that Silbo activates parts of the brain [normally associated with spoken language]], + [suggesting that the brain is remarkably flexible ...]
+- **语法**：say 后接 that 宾语从句; 过去分词短语 normally associated with spoken language 作后置定语修饰 parts of the brain; 句尾现在分词 suggesting 引导结果状语, 引出研究推论
+- **读法**：顺读 Researchers say that Silbo activates parts of the brain, 看到 normally associated with 自动当作“通常与……相关的”补在后面, 逗号后见 suggesting 直接顺译为“这表明……”
+- **隐意**：口哨声激活了原本对应口语的脑区, 借 suggesting 和 remarkably flexible 隐含反差: 大脑识别语言并不拘泥于传统语音形式
+- **译文**：研究人员表示, 戈梅拉哨语会激活大脑中通常与口语相关的区域, 这表明大脑在将声音解读为语言方面具有惊人的灵活性
+
+> There are thought to be as many as 70 whistled languages still in use, though only 12 have been described and studied scientifically.
+
+- **主干**：There + are thought to be + [as many as 70 whistled languages still in use], + [though only 12 have been described and studied scientifically]
+- **语法**：There are thought to be 是 There be 句型与被动报道动词 think 的提升结构(= It is thought that there are ...); still in use 为后置定语; though 引导让步状语从句
+- **读法**：句首 There are thought to be 整块当作“据认为有”往下读, 抓住数量词 as many as 70, 见到 though 立刻切换转折视角对接 only 12
+- **隐意**：不写 but, 用 as many as 70 与 only 12 形成强烈数量反差, 暗指绝大多数哨语仍缺乏科学研究, 存在未被记录就消失的风险
+- **译文**：据估计, 目前仍在使用的哨语多达 70 种, 尽管其中只有 12 种得到过科学描述和研究

@@ -297,3 +297,29 @@ A particularly enjoyable part of the chapter was Barr's account of how foundatio
 > 常见陷阱: 未作答(时间不足)
 > 直接原因: discusses not only how caissons work, but also the dangers involved, dangers 对应 associated risks; 没有作答
 > 破局法则: 应急抢分
+
+# 语法拆解
+
+> While less technical than the research paper on which the chapter is based, it is probably more technical than would be preferred by a general audience.
+
+- **主干**：[While (it is) less technical than the research paper...] + it + is + probably more technical + [than would be preferred by a general audience]
+- **语法**：While 引导的让步从句省略了主语和系动词(= While it is less technical); on which 引导定语从句修饰 the research paper; 主句比较结构 than 后省略了作主语的关系词(= than what would be preferred)
+- **读法**：句首 While less technical 直接补上“虽然没那么学术”, 跳过定语从句 on which..., 过逗号抓主句 it is probably more technical than... 就能一眼看清“夹在论文与大众之间”的评价
+- **隐意**：两头都贴着边界走(不如论文专业, 又比大众想看的专业), 委婉点出该章定位尴尬、对普通读者门槛仍偏高
+- **译文**：尽管本章不像其所依托的研究论文那样晦涩专业, 但对普通读者而言, 其专业程度恐怕仍偏高了一些
+
+> Rather, Barr argues that while deeper bedrock does increase foundation costs, these costs were neither prohibitively high nor were they large compared to the overall cost of building a skyscraper.
+
+- **主干**：Barr + argues + [that (while deeper bedrock does increase...) these costs were neither prohibitively high nor were they large...]
+- **语法**：while 从句中 does increase 用助动词 does 强调事实让步; 主句用 neither... nor... 连接两个并列分句, nor 后触发部分倒装(were they large), 句尾 compared to... 作比较状语
+- **读法**：抓 Barr argues that 后的大框架: 先收下 while 的让步“确实会增加成本”, 再紧盯 neither... nor... 两个否定落点(既不高到让人望而却步, 也不算大)
+- **隐意**：先用 does increase 主动承认基岩深确实加钱, 再用 neither... nor 双重否定把“基岩限制论”彻底推翻, 反驳极具说服力
+- **译文**：相反, 巴尔认为, 尽管更深的基岩确实会增加地基成本, 但这些费用既未高到令人望而却步, 与建造摩天大楼的总成本相比也并不算大
+
+> He uses data to assess the viability of these two explanations and finds that supply and demand factors explain much of the development of the 1920s; though it enabled the boom, cheap credit was not, he argues, the primary cause.
+
+- **主干**：He + uses... and finds + [that supply and demand factors explain...]; [though it enabled the boom] + cheap credit + was not + [he argues] + the primary cause
+- **语法**：分号连接两个独立分句; 后半句先用 though 引导让步, 主句中 he argues 作为插入语劈开了系动词否定式 was not 与表语 the primary cause
+- **读法**：前半句抓 finds that supply and demand factors explain...; 过分号先吃掉 though 让步, 看到 cheap credit was not 时跳过插入语 he argues, 直接连上 the primary cause
+- **隐意**：前半句说供需是主因, 后半句先承认廉价信贷促成了繁荣(enabled), 再用插入语缓冲后否定其主因地位, 精准区分“必要条件”与“根本原因”
+- **译文**：他用数据评估了这两种解释的可行性, 发现供需因素解释了 20 世纪 20 年代的大部分建设热潮; 他认为, 廉价信贷虽然促成了这场繁荣, 但并非主要原因

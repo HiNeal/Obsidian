@@ -57,7 +57,6 @@ The good news, however, is that positive emotions, such as hope, are ==contagiou
 | induce                   | /ɪnˈdjuːs/ | v. **劝说, 诱使**; 使发生, 造成, 导致; 催产, 催生 | v. to persuade or influence somebody to do something<br>to cause something<br>to make a woman start giving birth to her baby by giving her special drugs; to make a baby start being born by giving the mother special drugs | in-(向内, 进入), **duc(引, 导)**, e(连接字母)<br><br>引导对方去做、诱使 | **induce** deep sleep                          | v. persuade, bring about, convince, prevail upon, get, make, prompt, move | 3   |
 | conscientious          | /ˌkɒnʃiˈenʃəs/ | adj. 勤勉认真的, 一丝不苟的 | adj. taking care to do things carefully and correctly | con-(共同), **sci(知)**, -ent(…的), -ious(…的)<br><br>凭良知做事、认真尽责的 | a **conscientious** objector                      | adj. diligent, industrious, punctilious, painstaking, sedulous, assiduous, dedicated, careful | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -212,3 +211,29 @@ The more we read about a stressful public event on social media, the less able w
 > 常见陷阱: 事实矛盾
 > 直接原因: 第 11 段压力事件后人们会 become very aware of 媒体警示信息, 压力暂时 enhances 吸收负面报道的可能, 与题干 less able to take the information in 相反, 应判 NO; 我判成 NOT GIVEN
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only as long as it conveyed bad news.
+
+- **主干**：We + found + [that perceived threat acted as a trigger for a stress reaction (that made the task ... easier)] - [but only as long as it conveyed bad news]
+- **语法**：第一个 that 引导 found 的宾语从句, 第二个 that 引导定语从句修饰 a stress reaction; 破折号后 but only as long as 引导条件限定从句, 对前文的 easier 作出急转收窄
+- **读法**：一路顺读 We found that ... acted as a trigger for a stress reaction, 见第二个 that 接着读该反应的效果 made the task ... easier, 撞到破折号和 but only as long as 立刻打折修正理解
+- **隐意**：前半句看似说明压力让信息处理“更容易”, 破折号后立刻反转限定为“仅限于坏消息”, 制造先扬后抑的认知落差
+- **译文**：我们发现, 感知到的威胁会触发一种压力反应, 使消防员处理信息变得更容易——但前提是这些信息传达的是坏消息
+
+> In other words, a pre-programmed physiological reaction, which evolution has equipped us with to help us avoid famished predators, is now being triggered by an online post.
+
+- **主干**：[A pre-programmed physiological reaction, (which evolution has equipped us with ...)] + is now being triggered + by an online post
+- **语法**：主语 a pre-programmed physiological reaction 与谓语 is now being triggered 之间嵌入非限制性定语从句 which evolution has equipped us with to help us avoid famished predators(with 的宾语为关系代词 which); 谓语用现在进行时被动语态强调当下持续发生的现象
+- **读法**：记住主语 a pre-programmed physiological reaction 后, 把双逗号内的 which 定语从句当“进化赋予它的原初用途”顺读过去, 直到撞见 is now being triggered 接回主干落脚
+- **隐意**：不写 but, 靠 avoid famished predators ↔ an online post 形成荒诞的古今反差, 暗示人类古老的生存机制在数字时代被过度误触
+- **译文**：换句话说, 一种原本由进化赋予我们、用以躲避饥饿捕食者的预设生理反应, 如今正被一条网络帖子所触发
+
+> The fact that stress increases the likelihood that we will focus more on alarming messages, together with the fact that it spreads extremely rapidly, can create collective fear that is not always justified.
+
+- **主干**：[The fact that stress increases the likelihood (that ...)], (together with the fact that it spreads extremely rapidly), + can create + [collective fear (that is not always justified)]
+- **语法**：主语核心是 The fact, 后接嵌套两层的同位语从句(that stress increases the likelihood + that we will focus more on alarming messages); 双逗号内 together with the fact that ... 为伴随附加结构(不改变主语单数属性); 句尾 that is not always justified 为定语从句修饰 collective fear
+- **读法**：见 The fact that 先吃掉第一个事实(压力让人更关注警报), 见 together with the fact that 再吃掉第二个事实(压力极速传播), 直到撞到情态动词 can create 才一举收束主干
+- **隐意**：句尾 not always justified 以委婉否定点出集体恐慌往往脱离实际风险、带有非理性放大成分
+- **译文**：压力会增加我们更关注警示信息的可能性, 再加上它传播得极其迅速, 这两个事实叠加在一起, 就可能引发并非总有充分依据的集体恐慌

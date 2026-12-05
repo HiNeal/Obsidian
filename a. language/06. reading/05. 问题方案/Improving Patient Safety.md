@@ -93,3 +93,28 @@ Innovation
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> For packaging design of over-the-counter medicines, which do not have to be dispensed by a pharmacist but can be bought directly from a sales assistant, characteristics such as attractiveness and distinguishability are important and so these are usually commissioned from an external design team.
+
+- **主干**：[For packaging design of over-the-counter medicines, [which ...]], characteristics [such as ...] + are + important and so these + are usually commissioned + from an external design team
+- **语法**：句首长介词短语 For... 中嵌入非限制性定语从句 which..., 把真正的主语 characteristics 推迟到句子中段; 从句内用 do not have to... but can... 界定非处方药的购买方式
+- **读法**：看到 For packaging design of over-the-counter medicines 先定话题, 中间 which 从句当作括号里的术语解释顺读, 直到撞上 characteristics 才抓到主句主语
+- **译文**：对于非处方药的包装设计而言——这类药品无需药剂师调配, 可直接向店员购买——吸引力和辨识度等特征至关重要, 因此通常会委托外部设计团队完成
+
+> There is scope for improving what is currently available, according to Richard Mawle, a freelance product designer who feels it is not just children who are blocked by child-proof closures.
+
+- **主干**：There is + scope for improving [what is currently available], [according to Richard Mawle, a freelance product designer [who feels it is not just children who are blocked ...]]
+- **语法**：what is currently available 为融合关系从句(= the designs that are currently available)作 improving 的宾语; who 定语从句中嵌套强调句 it is not just children who..., 突出“被挡住的不只是儿童”
+- **读法**：前半句把 what is currently available 直接读作“现有设计”, 后半句遇到 it is not just children who 立刻重读“不只是儿童”, 顺势接上“被儿童安全盖难住”
+- **隐意**：借 child-proof closures 却挡住非儿童群体(后文指老年人)的讽刺对照, 暗指现有安全包装设计顾此失彼
+- **译文**：自由产品设计师理查德·莫尔认为, 现有设计仍有改进空间, 他觉得被儿童安全瓶盖难住的并不只是儿童
+
+> For example, why are company details towards the beginning of a leaflet when what might be more vital for the patient is that the medicine should not be taken with alcohol?
+
+- **主干**：why + are + company details + towards the beginning of a leaflet, [when [what might be more vital for the patient] + is + [that the medicine should not be taken with alcohol]]
+- **语法**：when 在此处表“既然/明明却”的强烈对比; 从句内主语为融合关系从句 what might be more vital for the patient(= the thing that...), 系动词 is 后接 that 表语从句, 构成“主语从句 + is + 表语从句”的双重名词性结构
+- **读法**：前半句读出反问“公司信息为何排在开头”, 见 when 转为“而明明……”, 看到 what 吃掉第 1 个动词 might be, 撞到第 2 个动词 is 断开, 再接 that 里的核心禁忌
+- **隐意**：用反问句配合 when 制造“次要的公司信息排前面 ↔ 救命的用药禁忌被挤到后面”的尖锐讽刺, 批评说明书本末倒置
+- **译文**：例如, 当对患者可能更性命攸关的信息是“该药不可与酒精同服”时, 为什么公司详情却排在说明书开头呢?

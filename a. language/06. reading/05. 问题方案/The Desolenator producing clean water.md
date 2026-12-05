@@ -77,7 +77,6 @@ G  The company itself is based at Imperial College London, although Janssen, it
 | viable          | /ˈvaɪəbl/ | adj. **可实施的, 切实可行的**; 可生存的, 能独立发展的, 能独立生存的, 可生长发育的 | adj. that can be done; that will be successful<br>capable of developing and surviving independently | **vi(生命)**, -able(可…的)<br><br>能走得通的路、可行的 | a **viable** company                               | adj. workable, feasible, practicable, practical, applicable, usable, manageable, operable | 1 |
 | executive           | /ɪɡˈzekjətɪv/ | n. **(公司或机构的)经理, 主管领导, 管理人员**; (统称公司或机构的)行政领导, 领导层; (政府的)行政部门<br><br>adj. 经营管理的, 经理的, 决策的; 有执行权的, 实施的, 行政的; 高级的, 供重要人物使用的 | n. a person who has an important job as a manager of a company or an organization<br>a group of people who run a company or an organization<br>the part of a government responsible for putting laws into effect<br>adj. connected with managing a business or an organization, and with making plans and decisions<br>having or using the power to put important laws and decisions into effect<br>expensive; for the use of somebody who is considered important | ex-(出, 向外), **ecut(跟随, 执行)**, -ive(人, …的)<br><br>负责执行决策的 | a senior corporate **executive**                | adj. administrative, decision-making, directorial, directing, controlling, managerial, law-making, regulating<br>n. chief, administration, head, principal, senior official, senior manager, senior administrator, director | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -177,3 +176,29 @@ The energy required to operate the Desolenator comes from sunlight. The device c
 > 常见陷阱: 细节错配
 > 直接原因: a ___ of water flows over a solar panel 对应原文 flows as a thin film, 要填 film; pipe 是上一句 water is fed into a pipe 里的原词
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use.
+
+- **主干**：[Travelling around Thailand in the 1990s], William Janssen + was impressed with + [the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed ... and then used to heat water ...]
+- **语法**：句首现在分词短语 Travelling around ... 作时间状语, 逻辑主语与主句主语 William Janssen 一致; that 引导限制性定语从句修饰 systems; 逗号后 where 引导非限制性定语从句, 相当于 in which, 解释该系统的运作原理
+- **读法**：先扫完句首时间背景, 立住主干 William Janssen was impressed with systems; 后面两个从句层层展开: that 交代位置 (on many homes), where 顺读原理 (吸收阳光 → 加热生活用水)
+- **隐意**：用 basic rooftop solar heating systems 铺垫灵感的朴素出身, 为下句将其改造成净水装置的巧思埋伏笔
+- **译文**：20 世纪 90 年代在泰国旅行时, 威廉·杨森对许多家庭屋顶上简易的太阳能加热系统印象深刻, 在这套系统中, 太阳能先由集热板吸收, 再用来加热生活用水.
+
+> Its main selling point is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight.
+
+- **主干**：Its main selling point + is + [that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight]
+- **语法**：that 引导表语从句说明主语 Its main selling point; 从句中先插入 unlike ... 介词对比块, 再落到核心谓语 doesn't require; 冒号后用省略句 just sunlight 精准点题, 强化聚焦效果
+- **读法**：主干抓 Its main selling point is that ..., 顺手扫掉 unlike 对比块, 抓否定核心 doesn't require power supply, 见冒号直接重读“只需要阳光”
+- **隐意**：用 unlike standard desalination techniques 和冒号后的极简短语 just sunlight 形成繁简对比, 突出其脱离电网的颠覆性优势
+- **译文**：它最大的卖点在于, 与标准海水淡化技术不同, 它不需要发电供电, 只需要阳光.
+
+> The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US.
+
+- **主干**：The device + is aimed at + [a wide variety of users] - [from homeowners ... who do not have a constant supply of water to people living off the grid in rural parts of the US]
+- **语法**：破折号后用 from A to B 结构具象展开 a wide variety of users; A (homeowners) 后接 who 引导的定语从句, B (people) 后接现在分词短语 living off the grid ... 作后置定语, 两种后置修饰形成平衡呼应
+- **读法**：先抓主干 The device is aimed at a wide variety of users, 见破折号直接按“从……到……”顺读两类典型人群, 把 who 从句和 living 分词各自贴回前面的名词
+- **隐意**：用发展中国家缺水家庭与美国乡村离网居民并置, 暗示该设备既面向人道刚需也兼顾发达国家的利基市场
+- **译文**：该设备面向广泛的用户群体, 从发展中国家缺乏稳定供水的家庭, 到美国乡村脱离公共电网生活的居民皆涵盖其中.

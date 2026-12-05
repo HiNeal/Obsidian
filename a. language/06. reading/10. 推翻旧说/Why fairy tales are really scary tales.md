@@ -74,7 +74,6 @@ Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's find
 | constant                 | /ˈkɒnstənt/ | adj. 连续发生的, 不断的, 重复的; **不变的, 固定的, 恒定的**<br><br>n. 常数, 常量 | adj. happening all the time or repeatedly<br>that does not change<br>n. a number or quantity that does not vary | con-(与, 共同), **stan(t)(站立)**<br><br>持续的、不变的 | remain **constant** over time                            | adj. continual, consistent, faithful, continuous, persistent, sustained, abiding, round-the-clock<br>n. unchanging factor, unchanging state of affairs, unchanging situation, given | 3   |
 | resistance       | /rɪˈzɪstəns/ | n. 反对, 抵制, 抗拒; 抵抗, 反抗; **抗力, 抵抗力**; 阻力; 电阻 | n. dislike of or opposition to a plan, an idea, etc.; the act of refusing to obey<br>the act of using force to oppose somebody/something<br>the power not to be affected by something<br>a force that stops something moving or makes it move more slowly<br>the opposition of a substance or device to the flow of an electrical current | re-(反对, 相反), **sist(立)**, -ance(性质, 状态)<br><br>抵挡压力的抵抗 | mount fierce armed **resistance**                   | n. opposition to, opposition, ability to fight off, underground, hostility to, aversion to, refusal to accept, unwillingness to accept | 0 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -222,3 +221,37 @@ Tehrani used techniques from evolutionary biology to find out if \_\_\_\_\_\_\_\
 > 常见陷阱: 原词被否
 > 直接原因: 第 9 段 Zipes: Even if they're gruesome, they won't stick unless they matter, gruesome 在让步语境里; 重点是只有有意义的特征才会流传, 对应 D; 我选了 B
 > 破局法则: 核对原词
+
+# 语法拆解
+
+> Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal in disguise, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf.
+
+- **主干**：Folklorists + believe + [that what happens in a story is more central than the characters] – [that visiting a relative, only to be met by a scary animal in disguise, is more fundamental than whether ...]
+- **语法**：believe 后接两个并列 that 宾语从句, 破折号后是对前句的具象展开; 前句用融合关系 what(= the thing that) 作从句主语; 后句用动名词短语 visiting a relative 作主语, only to be met 表出乎意料的坏结果, than 后接 whether 引导的名词性从句作比较对象
+- **读法**：先抓 Folklorists believe that 搭好大框架, 读完第一个比较句遇破折号直接把后半段当“也就是说”顺读; 见 visiting 一路吃掉插入的 only to 结构, 撞到 is more fundamental 断开, 最后把 than whether 当“比……这件事更根本”一气扫完
+- **隐意**：句首用 Folklorists believe 将观点限定为民俗学界的传统共识, 为下文推翻旧说埋下靶子
+- **译文**：民俗学家认为, 故事中发生的情节比角色更核心, 也就是说, 去探望亲戚却意外撞上伪装的凶猛动物这一情节, 比来访者是一个小女孩还是三个兄弟姐妹, 或者那只动物是老虎还是狼更为根本
+
+> Neither did his analysis support the theory that the central section of a story is the most conserved part.
+
+- **主干**：Neither + did + his analysis + support + the theory + [that the central section of a story is the most conserved part]
+- **语法**：否定副词 Neither 置于句首触发部分倒装(助动词 did 提至主语 his analysis 之前), 承接上文表“也同样不支持”; that 引导同位语从句, 直接说明 theory 的具体内容, that 在从句中不作成分
+- **读法**：句首见 Neither did 直接按“他的分析也同样不支持”顺读, 还原语序但不必回头; 碰到 the theory that 时把 that 读成冒号“即”, 后面按完整陈述句顺推
+- **隐意**：借 Neither 承接前文接连否决学界旧说, 语气克制却层层递进地强化反驳力度
+- **译文**：他的分析也同样不支持“故事的中间部分是最稳定不变的部分”这一理论
+
+> The answer, it would appear, is fear – blood-thirsty and gruesome aspects of the story, such as the eating of the grandmother by the wolf, turned out to be the best preserved of all.
+
+- **主干**：The answer + is + fear – [blood-thirsty and gruesome aspects of the story, such as ...] + turned out to be + the best preserved of all
+- **语法**：主系表之间插入 it would appear 作学术缓和语; 破折号引出完整解释句, 其长主语与谓语 turned out to be 之间被 such as 举例短语隔开
+- **读法**：读到 The answer 遇到双逗号先跳过 it would appear 直连 is fear 抓住核心结论; 破折号后见 aspects of the story 先记住“这些血腥惊悚的元素”, 略过 such as 举例直奔谓语 turned out to be
+- **隐意**：不写 but, 靠 it would appear 的谨慎推测口吻与 turned out to be 的意外反转感, 暗指童话最耐留存的竟是恐惧而非教化
+- **译文**：答案似乎是恐惧, 故事中血腥惊悚的元素, 比如狼吃掉外婆这一情节, 结果竟是所有内容中保存得最完好的
+
+> Maybe being swallowed whole by a wolf, then cut out of its stomach alive is so gripping that it helps the story remain popular, no matter how badly it's told.
+
+- **主干**：[being swallowed whole by a wolf, then cut out of its stomach alive] + is + so gripping + [that it helps the story remain popular], [no matter how badly it's told]
+- **语法**：两个被动动名词短语并列作单一主语(后半段省略共享的 being), 谓语用单数 is; whole 与 alive 作主语补足语交代动作发生时的状态; 主句用 so ... that 引出结果, 句末用 no matter how 引导让步状语从句
+- **读法**：句首见 Maybe being swallowed 一路按“先被整吞再被活着剖出”整体打包成一件事, 撞到系动词 is 断开; 后面顺着 so gripping that 读出结果, 再把 no matter how 当“不管讲得多糟”收尾
+- **隐意**：用 Maybe 保留推测余地, 同时借 no matter how badly it's told 反向衬托惊悚情节本身的强大传播力
+- **译文**：也许先被狼整个吞下, 又从狼肚子里活着被剖出来的情节实在太扣人心弦, 以至于不管讲故事的人讲得多糟糕, 都能让故事持续流行

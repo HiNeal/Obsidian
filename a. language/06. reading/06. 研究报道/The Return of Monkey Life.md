@@ -133,3 +133,29 @@ Howler monkeys have a more rapid rate of \_\_\_\_\_\_\_\_ than either capuchin o
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: A 段写明在 Hacienda La Pacifica 附近修建了泛美公路(after the Pan-American Highway was built nearby), 且周围土地被砍伐开垦; transport link 是 Pan-American Highway 的抽象概括, 我错选了 C。
 > 破局法则: 不见原词向下归纳: 将抽象词 transport link 还原为具体的 highway/road, 锁定 A 段的 Pan-American Highway。
+
+# 语法拆解
+
+> In younger forests, trees put most of their limited energy into growing wood, leaves and fruit, so they produce much lower levels of toxin than do well-established, old-growth trees.
+
+- **主干**：trees + put + most of their limited energy + into growing wood, leaves and fruit, + so + they + produce + much lower levels of toxin + [than do well-established, old-growth trees]
+- **语法**：so 连接因果并列句; 后半句比较状语从句采用部分倒装 than do well-established, old-growth trees, 用助动词 do 替代前文 produce, 并将主语后置以保持句尾平衡
+- **读法**：前半句顺读“幼林把有限能量投入生长”, 见 so 顺推结果“产生的毒素少得多”, 遇到 than do 直接当作“比老龄林所产生的(少得多)”即可, 不必回头找动词
+- **隐意**：次生幼林原本常被视为受损环境, 但句中通过 much lower levels of toxin 与老龄林对比, 暗含“受干扰的年轻森林反而更利于吼猴觅食”的反常识结论
+- **译文**：在较年轻的森林里, 树木把大部分有限的能量都用来生长木质、树叶和果实, 因此它们产生的毒素水平远低于成熟的老龄树
+
+> Also crucial is the fact that the leaves howlers eat hold plenty of water, so the monkeys can survive away from open streams and water-holes.
+
+- **主干**：Also crucial + is + [the fact that [the leaves [howlers eat]] + hold + plenty of water], + so + the monkeys + can survive + away from open streams and water-holes
+- **语法**：句首 Also crucial is the fact 为表语前置的完全倒装(= The fact ... is also crucial); fact 后接 that 同位语从句; 同位语从句主语 the leaves 后紧跟省略 that 的定语从句 howlers eat, 形成 eat 与 hold 两个动词紧邻
+- **读法**：见 Also crucial is 直接按“同样关键的是”顺读, 进入 that 从句后把 the leaves howlers eat 打包成“吼猴吃的树叶”, 紧接动词 hold 读完前半句, 再顺读 so 引出的生存优势
+- **隐意**：倒装把 crucial 顶到句首突出重要性, 为后文解释吼猴为何能在长期干旱中胜过其他猴类埋下关键伏笔
+- **译文**：同样关键的一个事实是, 吼猴所吃的树叶富含水分, 因此它们可以远离露天溪流和水坑存活下来
+
+> This strange habitat seems to support about as many monkeys as would a same-sized patch of wild forest.
+
+- **主干**：This strange habitat + seems to support + about as many monkeys + [as would a same-sized patch of wild forest]
+- **语法**：as many ... as 构成同级比较; 比较从句采用倒装并省略实义动词 support(as would a same-sized patch of wild forest = as a same-sized patch of wild forest would support), 情态动词 would 表推测对比
+- **读法**：先顺读主干 This strange habitat seems to support about as many monkeys, 遇到 as would 直接理解为“和同等面积的野生森林所能养活的一样多”
+- **隐意**：用 strange habitat 与 wild forest 的同等承载力制造反差, 暗示人类改造的种植园并非必然是野生动物的荒漠
+- **译文**：这片奇特的栖息地似乎能养活数量大致相当于同等面积野生森林的猴子

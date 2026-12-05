@@ -51,7 +51,6 @@ A chance discovery in New Zealand has challenged the country’s recorded histor
 | implausible                     | /ɪmˈplɔːzəbl/ | adj. 似乎不合情理的, 不像真实的 | adj. not seeming reasonable or likely to be true | im-(无, 不, 非), **plaus(鼓, 掌)**, -ible(可…的)<br><br>不合情理的、难以置信的 | highly **implausible** explanation                       | adj. unlikely, not likely, improbable, questionable, doubtful, debatable, hard to believe, unconvincing | 0   |
 | drastic                            | /ˈdræstɪk/ | adj. 极端的, 急剧的, 严厉的, 猛烈的 | adj. extreme in a way that has a sudden, serious or violent effect on something | **dra(做, 行动)**, -stic(…的)<br><br>极端的、激烈的                                                                                                                       | take **drastic** remedial measures immediately           | adj. extreme, serious, forceful, desperate, dire, radical, far-reaching, momentous | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -130,3 +129,29 @@ Dr Watt recommended **\_\_\_\_\_\_\_\_** to establish the skull’s age.
 > 常见陷阱: 细节错配
 > 直接原因: found elsewhere by ___ 对应原文 a team of archaeologists working in the Solomon Islands in 1979 did discover the remains of European vessels, by 后面要填人; 我填了被发现的 ships
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Tobin stepped out onto a broad shoulder of river sand, where he noticed what he initially took to be a whitish rock, lit by the sun.
+
+- **主干**：Tobin + stepped out + [onto a broad shoulder of river sand], [where he noticed (what he initially took to be a whitish rock, lit by the sun)]
+- **语法**：主句 stepped out 后接 where 引导的非限制性定语从句; 从句动词 noticed 的宾语是融合关系代词 what 引导的名词性从句(what 作 took 的前置宾语, 构成 take A to be B 结构); 句尾过去分词短语 lit by the sun 作后置定语修饰 rock
+- **读法**：先读主干 Tobin stepped out ..., 见 where 顺接“在那里他注意到”, 遇到 what 按“一个他起初以为是泛白石头的东西”一口气吃下, 最后把 lit by the sun 当画面补光收尾
+- **隐意**：initially took to be 提前埋下认知反转伏笔, 暗示这块“泛白的石头”很快会显露出惊人真相
+- **译文**：托宾走上一片宽阔的河滩沙地, 在那里他注意到一样起初被他当成泛白石头的东西, 正沐浴在阳光下
+
+> Cutting through the bewildering complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years.
+
+- **主干**：[Cutting through the bewildering complexity of the scientific analysis] + was + a single line [reading: conventional radiocarbon age approximately 296 years]
+- **语法**：现在分词短语 Cutting through the bewildering complexity of the scientific analysis 前置引发完全倒装, 系动词 was 之后才是真正主语 a single line reading: ..., 其中 reading 为现在分词作后置定语表示“上面写着”
+- **读法**：句首见 Cutting through ... was 立刻按倒装顺读“划破令人眼花缭乱的科学分析的”, 紧接 was 亮出真正主语“是一行字, 上面写着……”
+- **隐意**：不写 but, 靠 bewildering complexity ↔ a single line 制造繁复科学分析与一锤定音结论之间的强烈戏剧张力
+- **译文**：划破这番令人眼花缭乱的科学分析的, 是一行醒目的结论: 常规放射性碳测年约为 296 年
+
+> The fascinating question, however, was how a skull of this race, let alone this gender, had reached these remote islands in the South Pacific at such a time, long before the arrival of the explorer Captain Cook in 1769, and perhaps even before the very first European landfall-the fleeting visit of the Dutch explorer Tasman in 1642-neither of whom had women among their crews.
+
+- **主干**：The fascinating question + was + [how a skull (of this race, let alone this gender) had reached these remote islands ... long before ... and perhaps even before ..., neither of whom had women among their crews]
+- **语法**：主系表骨架为 The fascinating question was + how 引导的表语从句; 从句主语内插入递进短语 let alone this gender, 句尾叠加两个 before 时间状语及破折号同位语, 最后由 neither of whom 引导非限制性定语从句回指 Cook 与 Tasman 两人
+- **读法**：先抓核心骨架“最引人入胜的问题是: 这样一具头骨是如何到达这些偏远岛屿的”, 中间 let alone 当语气加码快扫, 后面两个 before 依次按时间往前推, 见到 neither of whom 直接顺译“而这两人船上都没有女性”
+- **隐意**：借助 let alone 与 neither of whom 层层加码排除可能性, 将头骨之谜推向“颠覆已知历史”的高潮
+- **译文**：然而, 最引人入胜的问题在于, 一具属于这一人种、更不用说这一性别的头骨, 究竟是如何在那个年代抵达南太平洋这些偏远岛屿的——那远早于 1769 年探险家库克船长的到来, 甚至可能早于欧洲人的首次登陆, 即 1642 年荷兰探险家塔斯曼的短暂造访, 而这两人的船员中都没有女性

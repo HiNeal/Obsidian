@@ -49,7 +49,6 @@
 | arbitrary           | /ˈɑːbɪtrəri/ /ˈɑːbɪtri/ | adj. **任意的, 武断的, 随心所欲的**; 专横的, 专制的 | adj. not seeming to be based on a reason, system or plan and sometimes seeming unfair<br>using power without limits and without considering other people | **arbitr(判断)**, -ary(…的)<br><br>随心所欲、任意妄为的 | an **arbitrary** decision                             | adj. capricious, unmotivated, despotic, whimsical, random, chance, erratic, unpredictable | 5   |
 | utterance     | /ˈʌtərəns/ | n. 用言语的表达, 说话; **话语, 言论** | n. the act of expressing something in words<br>something that you say | **utter(说出)**, -ance(性质, 状态)<br><br>说出口的一句话 | record everyday verbal **utterances**                 | n. remark, voicing, comment, word, expression, statement, observation, declaration | 4 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -174,3 +173,28 @@ Alison Wray \_\_\_\_\_\_\_\_
 > 常见陷阱: 主体混淆
 > 直接原因: Alison Wray 认为 proto-language 由 messages 而不是 words 组成, 没有独立的词, 对应 G; E 是 Bickerton 的观点
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> In contrast, Morten Christiansen and Simon Kirby's book, Language Evolution (2000), which they conceived as 'a definitive book on the subject', failed to mention music in any of its 17 chapters.
+
+- **主干**：[Morten Christiansen and Simon Kirby's book] + failed to mention + music + in any of its 17 chapters
+- **语法**：主语 Morten Christiansen and Simon Kirby's book 后接书名同位语 Language Evolution (2000), 再接 which 非限定性定语从句, 两层修饰把主语与谓语 failed to mention 拉开
+- **读法**：读出主语 book 后, 把书名和 which 从句当背景贴签顺读过去, 紧盯动词 failed to mention 落定主干, 瞬间读出反差
+- **隐意**：不写 but, 靠 'a definitive book on the subject' (号称该领域的权威著作) 与 failed to mention music in any of its 17 chapters 形成强烈反讽, 揭露学界对音乐的盲区
+- **译文**：相比之下, 莫滕·克里斯蒂安森和西蒙·柯比合著于 2000 年的《语言演化》一书, 虽被作者定位为“该主题的权威之作”, 却在全书 17 个章节中只字未提音乐
+
+> But Bickerton's idea that the precursor of modern language consisted of words strung together with limited, if any, grammar is, I believe, fundamentally mistaken.
+
+- **主干**：[Bickerton's idea that...] + is + fundamentally mistaken
+- **语法**：主语 Bickerton's idea 与系动词 is 被超长 that 同位语从句隔开; 从句中过去分词短语 strung together... 作后置定语修饰 words, 内部又嵌入省略条件短语 if any (“即便有的话”); is 后还插入了观点插入语 I believe
+- **读法**：见 Bickerton's idea that... 立刻知道核心谓语还在后面, 一口气顺读完同位语从句, 撞见孤立的 is 立刻与句首 idea 接通, 跳过 I believe 直抓 fundamentally mistaken
+- **隐意**：if any 轻描淡写地压缩了“语法”的存在感, 精准概括了对手假说的极端之处, 为后文全盘否定铺路
+- **译文**：但比克顿认为现代语言的前身是由词汇串联而成、几乎没有(即便有也十分有限)语法的观点, 在我看来是根本错误的
+
+> By this she means that the precursor to language was a communication system composed of 'messages' rather than words; each message was uniquely associated with an arbitrary meaning, as are the utterances of language today.
+
+- **主干**：she + means + [that the precursor was a communication system composed of 'messages']; each message + was associated with + an arbitrary meaning, [as are the utterances today]
+- **语法**：that 宾语从句中过去分词短语 composed of... 作后置定语修饰 communication system; 分号后第二分句末尾为 as 引导的方式状语从句倒装 (as + 系动词 are + 主语 the utterances), 表示“正如……一样”
+- **读法**：前半句顺读 she means that... was a system composed of...; 分号后读完 each message was associated with..., 见 as are 立刻反应为“正如今天的语言表达也是如此”
+- **译文**：她的意思是, 语言的前身是一个由“整条信息”而非单个词汇构成的沟通系统; 每条信息都唯一对应着一个约定俗成的含义, 正如今天语言中的话语一样

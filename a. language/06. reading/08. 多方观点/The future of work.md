@@ -91,7 +91,6 @@ He adds: 'If there is going to be change to jobs as a result of AI and robotics 
 | subsistence | /səbˈsɪstəns/ | n. 勉强维持生活 | n. the state of having just enough money or food to stay alive | sub-(在下, 向下), **sist(立)**, -ence(性质, 状态)<br><br>只够勉强维持生存 | traditional **subsistence** hunting practices   | n. survival, maintenance, existence, living, life, sustenance, nourishment, diet | 1   |
 | pronounced          | /prəˈnaʊnst/ | adj. 显著的, 显而易见的, 表达明确的 | adj. very obvious, easy to notice or strongly expressed | pro-(向前, 前进), **nounc(说)**, -ed(…的)<br><br>发音清楚、明显的 | show a **pronounced** regional accent                 | adj. noticeable, marked, strong, conspicuous, striking, distinct, decided, definite | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -231,3 +230,29 @@ It is important to be aware of the range of problems that Al causes. \_\_\_\_\_\
 > 常见陷阱: 主体混淆
 > 直接原因: 意识到 AI 带来了一些问题很重要, 对应第 4 段 Pachidi: these enhancements are not without consequences; 我选了 Ewan McGaughey
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> In cases like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions.
+
+- **主干**：[a short-sighted view] + begins to creep into + working practices + [whereby workers learn... and become dependent...]
+- **语法**：Pachidi believes 为双逗号插入语; 主句为 a short-sighted view begins to creep into working practices; 高阶关系副词 whereby (= by which / in which) 引导定语从句修饰 working practices, 说明“借由这种工作实践, 员工……”
+- **读法**：跳过插入语 Pachidi believes, 抓住“短视观念悄然渗入工作实践”, 遇 whereby 按“借此 / 在其中”直接顺读员工的两个并列动作 learn 和 become
+- **隐意**：用 creep into (悄然渗入) 与 algorithm's eyes 暗示算法并非大张旗鼓地接管, 而是在潜移默化中窄化员工视野、消解独立判断力
+- **译文**：帕奇迪认为, 在类似情况下, 一种短视的观念开始悄然渗入工作实践中, 员工借此通过“算法的视角”去学习, 并逐渐依赖它的指令
+
+> Alternative explorations – where experimentation and human instinct lead to progress and new ideas – are effectively discouraged.
+
+- **主干**：Alternative explorations + are effectively discouraged
+- **语法**：主语 Alternative explorations 与谓语 are effectively discouraged 之间由双破折号插入 where 引导的定语从句, 对 explorations 的内涵进行展开说明
+- **读法**：读完主语 Alternative explorations 遇破折号先作补充说明顺读, 跨过第二个破折号立刻接回被动谓语 are effectively discouraged
+- **隐意**：effectively discouraged (实质上遭到压制) 与前文算法带来的高效形成隐性反差, 暗示过度依赖算法正扼杀人类本能与创新试错的空间
+- **译文**：另辟蹊径的探索——即通过实验和人类直觉带来进步与新想法的过程——在实质上遭到了抑制
+
+> Instead, he envisages a multistage employment life: one where retraining happens across the life course, and where multiple jobs and no job happen by choice at different stages.
+
+- **主干**：he + envisages + a multistage employment life: [one (where retraining happens..., and where multiple jobs and no job happen...)]
+- **语法**：冒号后 one 作 a multistage employment life 的同位语, 后接由 and 连接的两个并列 where 定语从句, 分别刻画多阶段职业生涯的两个核心特征
+- **读法**：先抓冒号前主干“他设想了一种多阶段的职业生涯”, 冒号后把 one 还原为“这种生涯”, 顺着两个 where 从句并行读完两种状态
+- **隐意**：用 by choice (出于自主选择) 扭转人们对“换多份工作”或“阶段性无业”的负面焦虑, 描绘一种更主动灵活的未来工作图景
+- **译文**：相反, 他设想了一种多阶段的职业生涯: 在这种生涯中, 再培训贯穿整个人生历程, 而在不同阶段从事多份工作或暂时不工作都是出于自主选择

@@ -88,3 +88,29 @@ G The Rutgers study suggests that flowers may have actually evolved to exploit t
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Yet the flaw in this argument is that the showy flowers which humans seem to find most visually attractive are generally found on those plants which yield no edible products.
+
+- **主干**：[The flaw in this argument] + is + [that the showy flowers (...) are generally found on those plants (...)]
+- **语法**：that 引导表语从句解释 flaw 的具体内容; 从句内部嵌套两个限制性定语从句, 分别修饰 showy flowers 和 those plants, 形成“表象吸引”与“实际无食用价值”的结构对仗
+- **读法**：先抓主干 the flaw ... is that, 进从句后把 which humans seem to find most visually attractive 打包成 showy flowers 的定语, 撞到谓语 are generally found 落脚, 最后顺手接上修饰 plants 的定语从句
+- **隐意**：不写 but, 靠 showy / most visually attractive ↔ yield no edible products 构成隐性反差, 直接击破前文的进化假说
+- **译文**：然而, 这一论点的漏洞在于, 人类认为视觉上最具吸引力的艳丽花朵, 通常长在那些并不产出可食用果实的植物上
+
+> The idea that flowering plants, with no known food or other basic survival value to man, have co-evolved with us by exploiting an emotional niche instead, is very much like the scenario presented for the evolution of dogs.
+
+- **主干**：[The idea that flowering plants (...) have co-evolved with us by exploiting an emotional niche instead] + is + very much like [the scenario presented for the evolution of dogs]
+- **语法**：that 引导同位语从句解释 The idea; 从句主语 flowering plants 与谓语 have co-evolved 之间插入介词短语 with no known food or other basic survival value to man 作定语/让步背景; 句尾过去分词短语 presented for the evolution of dogs 作后置定语修饰 scenario
+- **读法**：见 The idea that 做好长主语心理准备, 跳过双逗号间的 with 插入语, 吃掉从句谓语 have co-evolved ... instead, 直到撞见真正的全句系动词 is 才断开主干
+- **隐意**：靠 no known food or other basic survival value ↔ exploiting an emotional niche 制造隐性反差, 暗示植物绕过物质生存价值、走情绪路线实现协同进化
+- **译文**：开花植物虽然对人类并无已知的食物或其他基本生存价值, 却通过开发情绪生态位与我们协同进化, 这一观点非常类似于有关狗的进化假说
+
+> If this is true, then there is a very real sense in which, when you next give flowers, they are using you just as much as you are using them.
+
+- **主干**：[If this is true], then there is + a very real sense + [in which, (when you next give flowers), they are using you just as much as you are using them]
+- **语法**：in which 引导定语从句修饰 a very real sense; 从句内部先插入时间状语从句 when you next give flowers 延缓主干; 尾句用 just as much as 同等程度比较, 反转人与花的主被动关系
+- **读法**：先顺读条件句和 there is a very real sense, 见 in which 准备读具体含义, 顺手把双逗号里的 when 从句当时间背景吞掉, 直接落到核心结论 they are using you just as much as you are using them
+- **隐意**：借 they are using you ↔ you are using them 的镜像倒置, 打破“人类单方面利用花朵”的常识, 暗指花朵也在反向驯化人类
+- **译文**：如果这是真的, 那么在某种非常现实的意义上, 当你下次送花时, 花朵利用你的程度一点也不亚于你利用它们的程度

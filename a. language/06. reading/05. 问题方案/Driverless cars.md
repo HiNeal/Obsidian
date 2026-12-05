@@ -77,7 +77,6 @@ It's clear that there are many challenges that need to be addressed but, through
 | telepresence   | /ˈteliprezns/ | n. 遥现, 远程呈现(利用计算机技术虚拟在场, 以操作机器或参加会议等) | n. the use of computers to make it seem as if you are in a different place, for example so that you can operate machines or take part in a meeting | **tel(e)(远)**, **pres(在场)**, -ence(性质, 状态)<br><br>人远在别处却身临其境 | **telepresence** and virtual reality                                                                              |  | 1 |
 | deliver              | /dɪˈlɪvə(r)/ | v. 传送, 交付, 运送, 投递; 传送, 传递; 发表, 表演, 宣布; **履行诺言, 不负所望, 兑现**; 送某人去某地, 移交, 托付 | v. to take goods, letters, etc. to the person or people they have been sent to<br>to give or send information or ideas to somebody<br>to give a speech, talk, performance, etc. or to make an official statement<br>to do what you promised to do or what you are expected to do; to produce or provide what people expect you to<br>to take somebody somewhere; to give somebody into somebody else's care or control | de-(脱离, 取消, 除去), **liver(自由)**<br><br>把东西送到人手里 | **deliver** packages directly to residents   | v. bring, hand over, save, utter, pronounce, administer, bowl, provide | 3   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -184,3 +183,28 @@ According to the University of Michigan Transportation Research Institute, there
 > 常见陷阱: 无中生有
 > 直接原因: C 和 D 才是作者提到的益处: 释放驾驶时间做别的事, 老人和残障者出行更自主; 我选了 D 但漏选 C, 多选了 E, 减少污染符合常识但原文没提
 > 破局法则: 常识归零
+
+# 语法拆解
+
+> If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, rather than making a compromise across all their requirements.
+
+- **主干**：[If we move to a model [where ...]], drivers + will have + the freedom [to select one ...], [rather than making a compromise ...]
+- **语法**：where 引导定语从句修饰抽象名词 model, 内部用 not to... but to... 对比两种消费方式; 主句宾语 the freedom 后接不定式定语, 末尾 rather than 引出对照动作
+- **读法**：前半句抓住 model where 顺读“转向一种不再买车而是按需购买用车权的模式”, 逗号后主句抓住 drivers will have the freedom to select, 最后把 rather than 当成“而不必”自然收尾
+- **隐意**：借 a particular journey ↔ all their requirements 的对比, 点出传统私家车“买一辆车应付所有场景”的隐性痛点
+- **译文**：如果我们转向一种消费者不再倾向于拥有单一车辆、而是通过出行服务商购买多种车辆使用权的模式, 驾驶者就能自由挑选最契合某次特定行程的车型, 而不必在所有需求之间妥协
+
+> These include the technical difficulties in ensuring that the vehicle works reliably in the infinite range of traffic, weather and road situations it might encounter; the regulatory challenges in understanding how liability and enforcement might change when drivers are no longer essential for vehicle operation; and the societal changes that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape.
+
+- **主干**：These + include + [the technical difficulties ...]; [the regulatory challenges ...]; and [the societal changes ...]
+- **语法**：两个分号切分出 include 的三个并列长宾语(技术难题、监管挑战、社会变革); 第一块含省略 that 的定语从句 it might encounter, 第二块含 how 宾语从句与 when 时间从句, 第三块用 for communities to trust... 不定式复合结构表目的
+- **读法**：见分号先切三刀, 分别抓出三大核心词 technical difficulties / regulatory challenges / societal changes, 再把每块后面的 in.../that... 当作具体解释顺着往下读
+- **译文**：这些障碍包括: 确保车辆在可能遇到的无穷无尽的交通、天气和路况下可靠运行的技术难题; 理解当驾驶者不再是车辆运行必需角色时责任划分与执法方式将如何变化的监管挑战; 以及让社区信任并接受自动驾驶汽车成为出行版图中有价值一环所需的社会变革
+
+> Mobility will change in such potentially significant ways and in association with so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete predictions about the future.
+
+- **主干**：Mobility + will change + [in such ... ways and in association with so many ... developments, such as ...], [that it is hard to make concrete predictions about the future]
+- **语法**：such... and so... that... 引导结果状语从句; 两个并列介词短语(in such... ways 和 in association with so many... developments)共享同一个结果从句 that it is hard..., 中间插入 such as... 举例拉长了距离
+- **读法**：看到 such 和 so many 就预判后面必有 that 表“以至于”, 遇到 such as 举例快速扫过, 撞到 that 立刻接通结果“很难对未来做出具体预测”
+- **隐意**：用 potentially significant 和 hard to make concrete predictions 保持克制谨慎的学术语气, 暗示变革幅度大到超出当下预测能力
+- **译文**：出行方式将以如此潜在而深远的方式发生改变, 且与远程呈现、虚拟现实等众多其他技术发展相互交织, 以至于很难对未来做出具体预测

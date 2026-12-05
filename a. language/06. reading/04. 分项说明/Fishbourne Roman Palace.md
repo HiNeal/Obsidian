@@ -116,3 +116,29 @@ In the 2nd and 3rd centuries colour was added to the \_\_\_\_\_\_\_\_ of the pal
 > 常见陷阱: 细节错配
 > 直接原因: A 段原词为 black-and-white mosaic floors, 题目允许最多两词 (NO MORE THAN TWO WORDS), 只填 floors 漏掉了核心限定词 mosaic, 应填 mosaic floors
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> However, it was not until 1960 that the archaeologist Barry Cunliffe of Oxford University first systematically excavated the site, after workmen had accidentally uncovered a wall while they were laying a water main.
+
+- **主干**：it was not until 1960 that + [the archaeologist Barry Cunliffe of Oxford University] + first systematically excavated + the site + [after workmen had accidentally uncovered a wall ...]
+- **语法**：it was not until ... that ... 强调句型, 把否定词 not 与时间状语 until 1960 捆绑前置, 意为“直到……才……”; 句尾 after 从句用过去完成时 had uncovered, 点明“意外发现”早于“系统发掘”
+- **读法**：看到 it was not until ... that 先译成“直到 1960 年才”, 跳过强调框架直接抓 that 后的主谓宾 Barry Cunliffe excavated the site, 尾部 after 从句顺译为前提背景
+- **隐意**：与前句 Local people had long believed 形成隐性反差, 民间传说由来已久, 真正科学发掘却晚至 1960 年且源于一次施工巧合
+- **译文**：然而, 直到 1960 年, 牛津大学考古学家巴里·坎利夫才首次对该遗址进行了系统发掘, 起因是工人们在铺设自来水主管道时意外挖出了一堵墙
+
+> However, Dr Miles Russell of Bournemouth University re-interpreted the ground plan and the collection of objects found, and has suggested that, given the extremely close parallels with the imperial palace of Domitian in Rome, its construction may more plausibly date to after 92 AD.
+
+- **主干**：[Dr Miles Russell of Bournemouth University] + re-interpreted + [the ground plan and the collection of objects found] + and has suggested + [that its construction may more plausibly date to after 92 AD]
+- **语法**：宾语从句 that 后插入 given ... 介词短语作条件/依据状语(= 考虑到……), 隔开连词 that 与从句主语 its construction; objects found 为过去分词后置定语
+- **读法**：读到 has suggested that 后遇逗号立刻识别 given ... 是插入依据, 顺读为“考虑到……”, 接着抓回真正主干 its construction may date to after 92 AD
+- **隐意**：用 may more plausibly 和 has suggested 体现学术谨慎语气, 并非彻底否定 73–75 AD 旧说, 而是基于罗马皇宫相似性提出更合理的推后年代
+- **译文**：然而, 伯恩茅斯大学的迈尔斯·罗素博士重新解读了平面图及出土器物, 并指出鉴于该宫殿与罗马图密善皇宫极为相似, 其建造年代更可能晚于公元 92 年
+
+> Two inscriptions recording the presence of Lucullus have been found in Chichester, and the redating by Miles Russell suggests that, if the palace was designed for Lucullus, then it may have been in use for only a few years, as the Roman historian Suetonius records that Lucullus was executed by the Emperor Domitian in or shortly after 93 AD.
+
+- **主干**：[Two inscriptions recording the presence of Lucullus] + have been found + and + [the redating by Miles Russell] + suggests + [that ... it may have been in use for only a few years]
+- **语法**：recording ... 现在分词短语作 inscriptions 的后置定语; 后半句 that 宾语从句内嵌套 if ... then 条件句与 as 原因状语从句, may have been 表对过去情况的推测
+- **读法**：前半句跳过 recording ... 抓 have been found; 后半句 suggests that 后顺着“如果……那么可能只用了几年, 因为……”三层逻辑一路推进
+- **隐意**：将 92 年后建成与 93 年被处决并置, 暗含巨大反差: 耗时耗力建造的宏伟宫殿, 极可能刚投入使用没几年主人就遭处决
+- **译文**：奇切斯特发现了两处记载卢库鲁斯到访的铭文, 而迈尔斯·罗素的重新断代表明, 如果这座宫殿是为卢库鲁斯设计的, 那它可能仅使用了寥寥数年, 因为罗马历史学家苏埃托尼乌斯记载, 卢库鲁斯在公元 93 年或此后不久便被图密善皇帝处决

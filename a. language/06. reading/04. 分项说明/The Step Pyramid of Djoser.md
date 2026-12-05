@@ -76,7 +76,6 @@ Egyptologist Miroslav Verner writes, 'Few monuments hold a place in human histor
 | revolutionary  | /ˌrevəˈluːʃənəri/ | adj. 革命的; **革命性的, 大变革的, 巨变的**<br><br>n. (支持)改革者, (尤指)革命者, 革命支持者 | adj. connected with political revolution<br>involving a great or complete change<br>n. a person who starts or supports a revolution, especially a political one | re-(回, 再次), **volut(滚, 转)**, -ion(行为, 结果), -ary(…的)<br><br>像天翻地覆般彻底改变的 | a **revolutionary** advance                                                                                       | adj. rebellious, thoroughgoing, new, rebel, insurgent, rioting, mutinous, mutinying<br>n. rebel, insurgent, revolutionist, Bolshevik, mutineer, insurrectionary, agitator, subversive | 1 |
 | follow                       | /ˈfɒləʊ/ | v. 跟随, 跟着; 跟踪, 追踪; (时间或顺序上)在…后发生, 因…而发生; 在…后做; **接受, 遵循, 听从(忠告, 指示等)** | v. to come or go after or behind somebody/something<br>to come or go after or behind somebody in order to watch where they go and what they do<br>to come after something/somebody else in time or order; to happen as a result of something else<br>to do something after something else<br>to accept advice, instructions, etc. and do what you have been told or shown to do | 紧跟在后面                                                                                                    | **follow** strict laboratory safety guidelines       | v. come behind, take the place of, accompany, shadow, act in accordance with, result, understand, imitate | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -171,3 +170,29 @@ Paragraph E \_\_\_\_\_\_\_\_
 > 常见陷阱: 以偏概全
 > 直接原因: E 段整段写 burial chamber, tunnels 和 stone vessels 等金字塔内部空间和出土物, 对应 i The areas and artefacts within the pyramid itself; iv 的 certainty 对比并不在这一段
 > 破局法则: 抓首尾主干剥离例子
+
+# 语法拆解
+
+> However, there is no question that, as far as Egypt is concerned, it began with one monument to one king designed by one brilliant architect: the Step Pyramid of Djoser at Saqqara.
+
+- **主干**：there is + no question + [that, as far as ..., it + began with + one monument ... [designed by ...]: the Step Pyramid ...]
+- **语法**：there is no question that 引出同位语从句解释 question; as far as Egypt is concerned 插入从句主干前限定范围; designed by... 过去分词作后置定语, 冒号后为同位语点名; 连用三个 one 构成排比强调
+- **读法**：见到 there is no question that 先按“毫无疑问”顺读, 跳过 as far as 插入语直奔 it began with, 顺着三个 one 一气读到冒号后的专有名词揭晓答案
+- **隐意**：用 as far as Egypt is concerned 与三个 one 形成对照: 尽管前文争议不断, 但在埃及范围内源头无可争议且高度聚焦
+- **译文**：然而, 毫无疑问, 就埃及而言, 它始于由一位杰出建筑师为一位国王设计的一座纪念建筑: 位于萨卡拉的左塞尔阶梯金字塔
+
+> For reasons which remain unclear, Djoser's main official, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid.
+
+- **主干**：[For reasons which ...], Djoser's main official + [whose name ...] + conceived of + building a ... tomb + [by stacking ..., progressively making ..., to form ...]
+- **语法**：句首 For reasons which... 作原因状语; whose name was Imhotep 为非限制性定语从句隔开主语与谓语 conceived of; 后接 by doing 方式状语 + progressively making... 伴随分词 + to form 结果不定式 + now known as 过去分词后置定语, 四层修饰逐级推进
+- **读法**：跳过句首原因块和双逗号间的 whose 介绍, 紧抓 main official conceived of building a tomb, 后面把 by stacking、making、to form 按“通过堆叠、逐层缩小、从而形成”的时间/动作顺序一口气顺读到底
+- **隐意**：For reasons which remain unclear 先交代历史留白, 暗示这一建筑革命的原始动机至今成谜
+- **译文**：出于尚不清楚的原因, 左塞尔的首席大臣伊姆霍特普构想出为国王建造一座更高大、更宏伟陵墓的方案, 做法是将石板层层堆叠并逐层缩小, 从而形成如今被称为阶梯金字塔的形状
+
+> Djoser's grave goods, and even his body, were stolen at some point in the past and all archaeologists found were a small number of his valuables overlooked by the thieves.
+
+- **主干**：Djoser's grave goods [, and even his body,] + were stolen + ... and + [all archaeologists found] + were + a small number of his valuables + [overlooked by the thieves]
+- **语法**：and 连接两个并列分句; 后一分句中 all archaeologists found 省去关系代词 that, 整块作主语(= all that archaeologists found), 谓语是 were; 句末 overlooked by the thieves 过去分词作后置定语修饰 valuables
+- **读法**：前半句正常读完, 遇到 and all archaeologists found 立刻识别为“考古学家找到的全部东西”, 撞到第二个动词 were 断开接表语, 最后把 overlooked 顺译为“被盗贼遗漏的”
+- **隐意**：不写 but, 靠 even his body 与 all ... were a small number 形成强烈落差, 暗指盗墓之彻底与考古所获之寥寥
+- **译文**：左塞尔的陪葬品, 甚至连他的遗体, 都在过去某个时候被盗走了, 考古学家找到的只是少数被盗贼遗漏的珍宝

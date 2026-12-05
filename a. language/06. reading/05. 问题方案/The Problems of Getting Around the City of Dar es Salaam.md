@@ -83,7 +83,6 @@ The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an internati
 | operator         | /ˈɒpəreɪtə(r)/ | n. 操作人员, 技工; **(某企业的)经营者, 专业公司**; 电话员, 接线员; 投机取巧者, 善于钻营的人, 骗子; 算子 | n. a person who operates equipment or a machine<br>a person or company that runs a particular business<br>a person who works on the phone switchboard of a large company or organization, especially at a telephone exchange<br>a person who shows skill at getting what they want, especially when this involves behaving in a dishonest way<br>a symbol or function which represents an operation in mathematics | **oper(工作)**, -ator(人)<br><br>操控机器或接线的人 | local tour **operators**                      | n. machinist, contractor, manipulator, mechanic, operative, engineer, driver, worker | 1 |
 | transformational | /ˌtrænsfəˈmeɪʃənl/ | adj. 变革性的, 变化巨大的 | adj. connected with a complete change in somebody/something, especially a positive change | trans-(转变), **form(形状, 形式)**, -ation(行为, 结果), -al(…的)<br><br>改变形态的 | a **transformational** infrastructure project            |  | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -172,3 +171,29 @@ The majority of the present residential development in Dar es Salaam is unplanne
 > 常见陷阱: 细节错配
 > 直接原因: 原文 runs on bus lanes separated from other traffic, traffic 是 other traffic 里的词, 空格 designated ___ 要填 lanes
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Dar es Salaam's reliance on four arterial roads into the city is a legacy of the colonial government that planned the city at the start of the 20th century to cater for a population of 35,000.
+
+- **主干**：[Dar es Salaam's reliance on four arterial roads into the city] + is + [a legacy of the colonial government that planned the city ... to cater for a population of 35,000]
+- **语法**：名词化长主语 Dar es Salaam's reliance on ... 配系表结构 is a legacy of ...; that 引导定语从句修饰 colonial government; 句尾不定式 to cater for ... 作目的状语
+- **读法**：主语块压缩成“对四条主干道的依赖”, 主干立住 is a legacy of colonial government, 后面的 that 从句与 to cater for 顺着时间线读完“20 世纪初为 3.5 万人规划的”
+- **隐意**：不写 but, 仅亮出当年规划目标 35,000 人, 就与前文即将突破千万的超大城市体量形成荒诞反差, 一针见血点出交通瘫痪的历史病根
+- **译文**：达累斯萨拉姆对四条进城主干道的依赖, 是殖民政府留下的历史遗留问题, 当年殖民政府在 20 世纪初规划这座城市时, 仅是为了满足 3.5 万人口的需求.
+
+> But Dar es Salaam is pinning its hopes on a solution that could offer a different model for Africa's megacities, giving them an alternative to a future controlled by the private car.
+
+- **主干**：Dar es Salaam + is pinning + its hopes + on [a solution that could offer a different model for Africa's megacities], [giving them an alternative to a future controlled by the private car]
+- **语法**：that 引导定语从句修饰 a solution; 逗号后现在分词短语 giving them ... 作伴随/结果状语; 句尾过去分词短语 controlled by the private car 作后置定语修饰 a future
+- **读法**：主干抓 Dar es Salaam is pinning its hopes on a solution, 顺读 that 从句交代作用 (提供新模式), 见 giving 顺读进一步价值 (提供免受私家车支配的替代未来)
+- **隐意**：用 a future controlled by the private car 暗讽私家车主导的畸形发展路径, 赋予该方案“替非洲超大城市探路”的示范意味
+- **译文**：但达累斯萨拉姆正把希望寄托在一个能为非洲超大城市提供不同模式的方案上, 为它们在“被私家车支配的未来”之外提供另一种选择.
+
+> A shortage of buses after a serious flood at the main depot during the rainy season means the system is carrying 200,000 people a day – half the expected capacity.
+
+- **主干**：[A shortage of buses after a serious flood at the main depot during the rainy season] + means + [(that) the system is carrying 200,000 people a day – half the expected capacity]
+- **语法**：主语 A shortage of buses 后连叠三个介词短语 (after ... at ... during ...) 交代背景, 真正谓语为 means (后省略宾语从句引导词 that); 破折号后名词短语 half the expected capacity 作同位语补充评价 200,000 people a day
+- **读法**：句首见连续介词短语别恋战, 抓住核心名词 A shortage of buses 一路找谓语 means, 后面顺读“导致日客运量只有 20 万, 仅为预期运力的一半”
+- **隐意**：先报看似庞大的 20 万人次, 再用破折号后的 half the expected capacity 瞬间泼冷水, 凸显洪水导致运力腰斩的严峻现实
+- **译文**：雨季期间主车场遭遇严重洪灾导致公交车短缺, 这意味着该系统目前每天仅运载 20 万人次, 只有预期运力的一半.

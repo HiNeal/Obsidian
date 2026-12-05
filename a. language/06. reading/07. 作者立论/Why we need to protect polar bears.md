@@ -83,7 +83,6 @@ If climate change were to lead to their ==extinction==, this would mean not only
 | breakthrough               | /ˈbreɪkθruː/ | n. **重大进展, 突破**<br><br>adj. 突破性的 | n. an important development that may lead to an agreement or achievement<br>adj. in which a performer or type of product is successful for the first time, when it is likely to be even more successful in the future | **break(打破)**, **through(穿过)**<br><br>冲破阻碍、取得突破 | major scientific **breakthrough**                 | n. advance, development, step forward, leap forward, quantum leap, step in the right direction, success, discovery | 0   |
 | majestic                 | /məˈdʒestɪk/ | adj. 雄伟的, 威严的, 壮观的 | adj. impressive because of size or beauty | **maj(大)**, -est(最…), -ic(…的)<br><br>雄伟庄严的 | a truly **majestic** creature                     | adj. exalted, stately, august, great, awesome, elevated, sublime, lofty | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -142,3 +141,29 @@ The study done by Liu and his colleagues compared different groups of polar bear
 > 常见陷阱: 主体混淆
 > 直接原因: 原文 Liu 等人是把北极熊的基因结构和较温暖气候的近亲棕熊 brown bears 比较, 题干 different groups of polar bears 把比较对象换成了北极熊内部, 应判 FALSE
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> This process results in about six months of fasting, where the female bears have to keep themselves and their cubs alive, depleting their own calcium and calorie reserves.
+
+- **主干**：This process + results in + about six months of fasting, [where the female bears have to keep ... alive, depleting ...]
+- **语法**：where 并非指具体地点, 而是修饰抽象过程 fasting, 引导非限制性定语从句说明“在禁食期间”; 句尾 depleting ... 为现在分词短语作伴随与结果状语, 逻辑主语为 female bears
+- **读法**：主干只看 This process results in about six months of fasting; 见到 where 按“在此期间”往右顺读, 末尾 depleting ... 直接顺译为“同时不断消耗自身的……”
+- **隐意**：一边要 keep themselves and their cubs alive 一边 depleting their own ... reserves, 为下句“骨骼却依然强健”的医学悖论蓄足张力
+- **译文**：这一过程会导致长达约六个月的禁食期, 在此期间雌性北极熊必须维持自己和幼崽的生命, 从而不断消耗自身的钙质和热量储备
+
+> The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors taken into consideration.
+
+- **主干**：[The medical benefits of the polar bear for humanity] + certainly have + their importance ..., but these + should not be + [the only factors taken into consideration]
+- **语法**：certainly ... but ... 构成先让步后转折的经典立论骨架; 句尾 taken into consideration 为过去分词短语作后置定语修饰 factors, 含被动意味
+- **读法**：主干前半句抓 The medical benefits ... certainly have their importance, 遇到 but 立刻把重心移到后半句 these should not be the only factors, 结尾 taken into consideration 当“被纳入考量的”顺收
+- **隐意**：先肯定北极熊的医学价值再以 should not be the only factors 话锋一转, 暗示保护动物不能只算功利账, 由此引出下文对北极熊智慧与情感的论述
+- **译文**：北极熊对人类的医学价值在我们的保护工作中固然重要, 但这些不应成为唯一被纳入考量的因素
+
+> If climate change were to lead to their extinction, this would mean not only the loss of potential breakthroughs in human medicine, but more importantly, the disappearance of an intelligent, majestic animal.
+
+- **主干**：[If climate change were to lead to their extinction], this + would mean + [not only the loss of ..., but more importantly, the disappearance of ...]
+- **语法**：If ... were to ..., this would mean ... 为与将来事实可能相反的虚拟条件句, 表达警示性假设; 宾语用 not only ..., but more importantly, ... 递进并列两个抽象名词短语 the loss of ... 和 the disappearance of ...
+- **读法**：句首见 If ... were to 马上按“倘若……真的导致……”起调, 主句锁定 this would mean, 后面顺着 not only ... 和 but more importantly ... 依次落实两层后果
+- **隐意**：用 more importantly 将“智慧而威严的生灵消失”置于“人类医学突破丧失”之上, 升华全文从人类中心主义走向生命本身价值的立意
+- **译文**：倘若气候变化真的导致它们灭绝, 这不仅意味着人类医学潜在突破的丧失, 更重要的是, 意味着一种充满智慧且威严的动物的消失

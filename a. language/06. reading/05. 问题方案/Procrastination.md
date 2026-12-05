@@ -45,7 +45,6 @@ F     Finding better ways of managing our emotions is one route out of the ==
 | vicious                   | /ˈvɪʃəs/ | adj. 狂暴的, 残酷的; 凶猛危险的; 充满仇恨的, 严厉的; **恶劣的, 严重的** | adj. violent and cruel<br>aggressive and dangerous<br>full of hate and anger<br>very bad or severe | **vic(恶习)**, -ious(…的)<br><br>残忍凶狠的 | **vicious** personal criticism                        | adj. brutal, malicious, ferocious, savage, violent, dangerous, ruthless, remorseless | 3   |
 | compassion                 | /kəmˈpæʃn/ | n. 同情, 怜悯, 爱心 | n. a strong feeling of sympathy for people or animals who are suffering and a desire to help them | com-(与, 共同), **pass(忍受; 走, 通过)**, -ion(行为, 结果)<br><br>同情、怜悯 | show **compassion** for others                    | n. pity, sympathy, feeling, fellow feeling, empathy, understanding, care, concern | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -154,3 +153,29 @@ Procrastination is only a short-term measure for managing emotions. It's often f
 > 常见陷阱: 无中生有
 > 直接原因: D 段对 22,000 名员工的调查只提到拖延者 less annual income 和 less employment stability, 对应 A 和 C; B 工作质量更差、E 同事关系更差原文没有, 我选了这两项
 > 破局法则: 常识归零
+
+# 语法拆解
+
+> Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently.
+
+- **主干**：[Research involving brain imaging] + has found + [that areas of the brain linked to detection of threats and emotion regulation are actually different in people ... compared to those ...]
+- **语法**：主语 Research 后接现在分词 involving ... 作后置定语; found 后的 that 宾语从句中, 主语 areas of the brain 后接过去分词 linked to ... 作后置定语, 谓语为 are different; 句尾 compared to those who ... 中 those 回指 people, 避免重复
+- **读法**：主句抓 Research has found; 进 that 从句后, 把 areas of the brain 到 emotion regulation 打包成一整块主语, 撞到 are 立刻立骨架, 见 compared to 知道后面是对照组
+- **隐意**：用 brain imaging 和 actually different 赋予拖延以生理依据, 暗中反驳“拖延只是懒惰”的刻板印象
+- **译文**：脑成像研究发现, 与不常拖延的人相比, 长期拖延者大脑中与威胁识别和情绪调节相关的区域实际上存在差异.
+
+> But the behaviour that procrastination was most closely linked with was using fraudulent excuses to get deadline extensions.
+
+- **主干**：[the behaviour that procrastination was most closely linked with] + was + [using fraudulent excuses to get deadline extensions]
+- **语法**：主语 the behaviour 后紧跟 that 引导的定语从句 (that 作介词 with 的宾语); 真正的主句谓语是第 2 个 was, 后接动名词短语 using ... 作表语
+- **读法**：看到 the behaviour that ... 时先忍住不落主谓, 吃掉从句动词 was ... linked with, 撞到第 2 个 was 才断开, 后面顺读“就是用假借口换延期”
+- **隐意**：借 most closely linked with 强调拖延不仅导致成绩变差, 甚至会滑向撒谎骗延期的学术不端行为
+- **译文**：但与拖延关联最紧密的行为, 却是用虚假借口来换取截止日期的延长.
+
+> In one study of over 700 people, I found people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics.
+
+- **主干**：[In one study of over 700 people], I + found + [(that) people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics]
+- **语法**：found 后省略了宾语从句引导词 that; 从句主语 people 后接形容词短语 prone to procrastination 作后置定语; 句尾 after accounting for ... 在科研语境中意为“在排除/控制了……干扰因素之后”
+- **读法**：见 found people 立刻补出省略的 that, 把 prone to procrastination 顺手贴回 people, 抓核心结果 had a 63% greater risk, 句尾 after accounting for 按“排除……影响后”顺读
+- **隐意**：借 after accounting for ... 堵住“可能是性格或人口特征导致的”质疑, 强化拖延与心脏健康风险之间的独立关联
+- **译文**：在一项涵盖 700 多人的研究中, 我发现在排除其他人格特质和人口学因素后, 容易拖延的人患心脏健康问题的风险要高出 63%.

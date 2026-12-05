@@ -84,7 +84,7 @@ const { hoverElement, pointerHitsText, pointerOnText, wordCellOf } = require("./
 const { libraryKind } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
-const { markScoreHighlight, markTable } = require("./tables");
+const { markTable } = require("./tables");
 const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
@@ -136,7 +136,6 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupDoubleClickHighlight();
     this.setupAudioSeek();
     this.setupReadingWords();
-    this.setupScoreCellEditorHighlight();
     this.setupHighlightVisibility();
     this.registerMarkdownPostProcessor(async (el, ctx) => {
       if (!isInScope(ctx.sourcePath)) return;
@@ -208,7 +207,6 @@ class HighlightDecomposePlugin extends Plugin {
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
           markTable(t, path, this.tableSound?.settings || {});
-          markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
         });
@@ -1281,7 +1279,7 @@ module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSen
 "hd/tables": function (module, exports, require) {
 const { isChunkHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
-const { BASE_FILE, SLOT_DISPLAY, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
+const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
 const { senseLeadRanges } = require("./reading");
@@ -1442,62 +1440,6 @@ function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
     slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true);
     slot(cells[plan.zh], plan.en >= 0 ? slotLines(cells[plan.en], "en") : null);
     if (plan.third >= 0) slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], "synonym") : null);
-  }
-}
-
-// 词头高亮由评分生成: 末列「评分」≥ 1 的词条, 词头文字在渲染层套 .hd-score-mark, 源码里不再写 ==。
-const SCORE_HEADER = "评分";
-const NON_HEAD = ".audio-playback-btn, .hd-promote, button, .cm-editor, .hd-cell-phonetic";
-
-function scoreOf(cell) {
-  const text = (cell && cell.textContent || "").trim();
-  return /^\d+$/.test(text) ? Number(text) : 0;
-}
-
-function unwrapScoreMark(cell) {
-  for (const mark of cell.querySelectorAll(".hd-score-mark")) mark.replaceWith(...mark.childNodes);
-  cell.normalize();
-}
-
-// 词头 = 第一个换行(<br>)之前的内联内容, 按钮、音标等不算。
-function wrapScoreMark(cell) {
-  const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
-  if (host.querySelector(":scope > .hd-score-mark")) return;
-  const nodes = [];
-  for (const node of Array.from(host.childNodes)) {
-    if (node.nodeName === "BR") break;
-    if (node.nodeType === 1 && node.matches(NON_HEAD)) continue;
-    if (node.nodeType === 1 && node.matches(".hd-br-space")) break;
-    if (node.nodeType === 3 && !node.textContent.trim()) continue;
-    nodes.push(node);
-  }
-  if (!nodes.length) return;
-  const mark = document.createElement("span");
-  mark.className = "hd-score-mark";
-  nodes[0].before(mark);
-  mark.append(...nodes);
-}
-
-function markScoreHighlight(table) {
-  const headerRow = table.querySelector("thead tr, tr");
-  if (!headerRow) return;
-  const scoreCol = Array.from(headerRow.cells).map(headerText).indexOf(SCORE_HEADER);
-  if (scoreCol < 0) return;
-  const wordCol = wordColumnIndex(table);
-  for (const row of table.querySelectorAll("tbody tr")) {
-    const cell = row.cells[wordCol];
-    if (!cell || cell.tagName !== "TD") continue;
-    const scored = scoreOf(row.cells[scoreCol]) >= 1;
-    cell.classList.toggle("hd-scored", scored);
-    if (cell.querySelector(".cm-editor")) continue;
-    // 短语模式下高亮落在显示的短语上, 不包住隐藏的词头。
-    const phrase = cell.querySelector(`.${SLOT_DISPLAY}`);
-    if (phrase) {
-      phrase.classList.toggle("hd-score-mark", scored);
-      continue;
-    }
-    if (scored) wrapScoreMark(cell);
-    else unwrapScoreMark(cell);
   }
 }
 
@@ -1669,7 +1611,7 @@ function markMeaningLeads(table, leads = true) {
   }
 }
 
-module.exports = { markBaseExampleTable, markTable, markScoreHighlight, markMeaningLeads, contextCardColumn };
+module.exports = { markBaseExampleTable, markTable, markMeaningLeads, contextCardColumn };
 
 },
 "hd/columns": function (module, exports, require) {
@@ -2076,7 +2018,7 @@ module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slo
 "hd/features/promote": function (module, exports, require) {
 const { PROMOTE_CELL_SELECTOR } = require("../dom");
 
-// 词头格右侧动作区(耳机所在)的悬浮状态。H 高亮按钮已移除: 词头高亮由评分 ≥ 1 在渲染层生成, 不再写笔记。
+// 词头格右侧动作区(耳机所在)的悬浮状态。
 class PromoteMethods {
   setupPromoteButton() {
     this.lastMouse = null;
@@ -2169,52 +2111,6 @@ class TableSessionMethods {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
     const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
     markTable(table, path, this.tableSound?.settings || {});
-  }
-
-  // 编辑评分 ≥ 1 的词头单元格时, 用 CodeMirror 行内装饰只高亮词头文字本身, 宽度与非编辑态一致。
-  setupScoreCellEditorHighlight() {
-    const { Decoration, ViewPlugin } = require("@codemirror/view");
-    this.registerEditorExtension(ViewPlugin.fromClass(class {
-      constructor(view) {
-        this.scored = false;
-        this.decorations = Decoration.none;
-        this.refresh(view);
-        if (!view.dom.isConnected) {
-          this.raf = requestAnimationFrame(() => {
-            this.raf = null;
-            if (view.dom.isConnected && this.isScored(view) !== this.scored) view.dispatch({});
-          });
-        }
-      }
-      destroy() {
-        if (this.raf) cancelAnimationFrame(this.raf);
-      }
-      isScored(view) {
-        return Boolean(view.dom.closest("td.hd-scored"));
-      }
-      refresh(view) {
-        this.scored = this.isScored(view);
-        if (!this.scored || !view.state.doc.length) {
-          this.decorations = Decoration.none;
-          return;
-        }
-        const line = view.state.doc.line(1);
-        const br = line.text.search(/<br\b/i);
-        const head = br >= 0 ? line.text.slice(0, br) : line.text;
-        const start = head.length - head.trimStart().length;
-        const end = head.trimEnd().length;
-        this.decorations = end > start
-          ? Decoration.set([Decoration.mark({ class: "hd-score-mark" }).range(line.from + start, line.from + end)])
-          : Decoration.none;
-      }
-      update(update) {
-        if (update.docChanged || update.focusChanged || update.geometryChanged || this.isScored(update.view) !== this.scored) {
-          this.refresh(update.view);
-        }
-      }
-    }, {
-      decorations: instance => instance.decorations,
-    }));
   }
 }
 

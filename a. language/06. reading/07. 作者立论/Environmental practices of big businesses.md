@@ -65,7 +65,6 @@ To me, the conclusion that the public has the ultimate responsibility for the be
 | empowering                   | /ɪmˈpaʊərɪŋ/ | v. 授权, 给(某人)…的权力; **增加(某人)自主权, 使控制局势** | v. to give somebody the power or authority to do something<br>to give somebody more control over their own life or the situation they are in | em-(使成为), **power(力量)**, -ing(…的)<br><br>给予自主权、赋予力量 | **empowering** women and girls                    |  | 0   |
 | moralistic             | /ˌmɒrəˈlɪstɪk/ | adj. 是非观念坚定的, 道学的, 说教的 | adj. having or showing very fixed ideas about what is right and wrong, especially when this causes you to judge other people’s behaviour | **mor(习俗, 道德)**, -al(…的), -istic(…的)<br><br>说教的、爱说教的 | a **moralistic** tone                             |  | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -140,3 +139,29 @@ The public have successfully influenced businesses in the past.
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文 In the past, businesses have changed when the public came to expect and require different behavior, 对应题干 successfully influenced businesses, 应判 YES; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, provided that they do so by legal means.
+
+- **主干**：It + ignores + the fact [that businesses are not charities but profit-making companies], and [that publicly owned companies ... are under obligation ... to maximize profits, (provided that ...)]
+- **语法**：the fact 后接两个由 and 连接的并列同位语从句 that ... and that ...; 第一层内嵌 not A but B 对比; 第二层末用 provided that(= on condition that) 引出前提条件状语从句
+- **读法**：抓住 It ignores the fact 准备接两层解释: 先顺读第一个 that(企业不是慈善机构而是盈利公司), 见到 and that 立刻平行接第二层(上市公司对股东负有盈利义务), 最后把 provided that 按“前提是”收尾
+- **隐意**：用冷峻的法律与商业逻辑反驳单纯的道德指责, 暗示企业逐利是制度使然而非单纯“品行不端”
+- **译文**：这种指责忽视了一个事实: 企业并非慈善机构而是盈利公司, 而且拥有股东的上市公司只要手段合法, 就有义务为股东实现利润最大化
+
+> In the long run, it is the public, either directly or through its politicians, that has the power to make such destructive policies unprofitable and illegal, and to make sustainable environmental policies profitable.
+
+- **主干**：[In the long run], it is + the public [either directly or through its politicians] + that + has + the power [to make ... and to make ...]
+- **语法**：强调句结构 it is the public ... that has ..., 中间插入选择状语 either directly or through its politicians; power 后接两个并列不定式 to make ... and to make ... 作后置定语, 内部均采用 make + 宾语 + 宾补结构
+- **读法**：见 it is the public 先预期后面会有 that 呼应, 跳过两逗号间的插入方式块, 抓住 that has the power 后顺读两个对称的 to make 动作即可
+- **隐意**：借强调句把责任与权力同时交回公众手中, 形成 destructive ↔ sustainable、unprofitable ↔ profitable 的镜像对照
+- **译文**：从长远来看, 正是公众(无论是直接发声还是通过其选出的政客)才拥有权力, 让这类破坏性政策无利可图且触犯法律, 同时让可持续的环境政策有利可图
+
+> But I think we have to recognize that, throughout human history, in all politically complex human societies, government regulation has arisen precisely because it was found that not only did moral principles need to be made explicit, they also needed to be enforced.
+
+- **主干**：[But I think] we + have to recognize + [that (throughout ..., in all ...) government regulation has arisen precisely because it was found that (not only did moral principles need ..., they also needed ...)]
+- **语法**：多层从句叠加: recognize that 后先插两个状语块(throughout ..., in all ...), 再进主句 government regulation has arisen; precisely because 后再嵌 it was found that, 其内部用 not only 置于句首触发部分倒装 did moral principles need, 后接 also 呼应
+- **读法**：进 recognize that 后先把两个时空状语顺过去, 抓住主干“政府监管之所以出现”, 见到 precisely because 顺读原因块, 遇 not only did 顺势翻成“不仅道德原则需要明确下来, 而且还需要强制执行”
+- **隐意**：用 precisely because 强调法律监管诞生的必然性, 暗指仅靠企业自觉遵守道德原则在历史上从未奏效
+- **译文**：但我认为我们必须承认, 纵观人类历史, 在所有政治结构复杂的人类社会中, 政府监管之所以应运而生, 正是因为人们发现道德原则不仅需要明确界定, 还需要强制执行

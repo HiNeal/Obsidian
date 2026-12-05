@@ -77,3 +77,29 @@ Which invention made it possible to weave materials faster? \_\_\_\_\_\_\_\_
 > 常见陷阱: 细节错配
 > 直接原因: C 段明确写 While the invention of the flying shuttle and later the power loom made it possible to weave materials faster, 加快织布速度的发明是 flying shuttle; wheel 在 D、E 段是用于纺纱(spinning)的轮子, 与题干 weave materials faster 对应不上。
 > 破局法则: 核对三点: 先锁定题干动作 weave materials faster, 回原文 C 段区分织布(weave)与纺纱(spin), 再取发明名称 flying shuttle。
+
+# 语法拆解
+
+> But it was the invention of the Spinning Jenny by James Hargreaves that is credited with moving the textile industry from homes to factories.
+
+- **主干**：[It was + the invention of the Spinning Jenny by James Hargreaves + that] + is credited with + moving the textile industry from homes to factories
+- **语法**：强调句 It was ... that ... 锁定核心主语 the invention of the Spinning Jenny; 后半句用 be credited with doing(被归功于……)衔接历史功绩, 避免平铺直叙
+- **读法**：见 It was ... that 直接拿掉框架, 把中间的 the invention 接上后面的 is credited with 顺读, 立刻抓出“是谁促成了从家庭作坊到工厂的转移”
+- **隐意**：承接前句罗列的多项纺织发明, 用强调句把珍妮纺纱机单独拎出来定性为改变生产模式的关键转折点
+- **译文**：但真正被归功于将纺织业从家庭作坊推向工厂的, 却是詹姆斯·哈格里夫斯发明的珍妮纺纱机
+
+> The expense involved in transporting raw materials to numerous locations, waiting for finished textiles to be made by hand, and then the finished goods to be picked up and transported back to the merchant was also an incentive to search for alternatives.
+
+- **主干**：The expense [involved in transporting ..., waiting for ..., and then the finished goods to be picked up ...] + was + also an incentive to search for alternatives
+- **语法**：超长主语结构; 过去分词短语 involved in ... 后置修饰主语 The expense, 内部用三段并列动作(transporting / waiting for ... to be made / the finished goods to be picked up ...)铺陈手工外包的繁琐流程, 直到末尾才出现真正谓语 was
+- **读法**：抓住句首 The expense 后, 把 involved in 引导的三串并列流程打包当成“这些环节里的开销”, 一路扫到单数动词 was 落地
+- **隐意**：用三段冗长并列在句法上模拟手工生产链条的拖沓低效, 为后文机械化替代铺垫必然性
+- **译文**：将原料运往各处、等待手工织成成品、再将成品收回并运回商贩手中所产生的开销, 也是促使人们寻找替代方案的动因
+
+> This allowed one spinner to produce eight threads in the same amount of time that it previously took to produce one.
+
+- **主干**：This + allowed + one spinner + to produce eight threads [in the same amount of time that it previously took to produce one]
+- **语法**：in the same amount of time 后接 that 定语从句, 从句内部是 it takes (time) to do 的形式主语句型, 关系词 that 充当 took 缺失的时间宾语; 句尾 one 指代单数可数名词 thread
+- **读法**：先吃下主干“让一名纺纱工纺出八根线”, 见 in the same amount of time that 顺译为“在过去纺一根线所需的同样时间里”
+- **隐意**：不用 but 或倍数字眼, 直接靠 one ↔ eight、previously ↔ 现在的并置对比, 直观凸显八倍效率跃升
+- **译文**：这让一名纺纱工在过去纺一根线所需的同样时间里, 就能纺出八根线

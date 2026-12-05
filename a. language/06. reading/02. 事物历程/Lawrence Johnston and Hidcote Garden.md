@@ -183,3 +183,29 @@ Instead, they contain a fascinating combination of the exotic, such as stories o
 > 常见陷阱: 原词被否
 > 直接原因: G 段 I do not believe the fashionable guess that Johnston was informed by books on contemporary design by Britain's Thomas Mawson, Mawson 的影响处在 I do not believe 的否定语境里, 作者明确否认, 应判 NO; 我只看到 Mawson 与 informed by 判成 YES
 > 破局法则: 核对原词
+
+# 语法拆解
+
+> He knew that for the gardens to be a commercial success, he needed to extend areas of most interest to the general public, so he introduced new plants and a Mediterranean Bank where Johnston had planted nothing of the sort, while retaining the superb structure of avenues and evergreen rooms.
+
+- **主干**：He + knew + [that ... he needed to extend...], so + he + introduced + [new plants and a Mediterranean Bank where...], [while retaining the superb structure...]
+- **语法**：knew that 宾语从句内将不定式目的状语 for the gardens to be a commercial success 提前; so 引出结果, 其中 where 引导地点状语从句, nothing of the sort 表“完全没有这类东西”; while retaining 为现在分词状语表伴随与平衡
+- **读法**：按因果链从左往右拆: 他知道(为了商业成功)需要扩建, 所以引入新植物(在原主人没种过的地方), 同时保留原有格局
+- **隐意**：靠 where Johnston had planted nothing of the sort 与 while retaining 形成隐性张力: 托马斯既大改了原貌, 又保留了骨架
+- **译文**：他明白, 要让花园在商业上取得成功, 就必须扩建最受大众欢迎的区域, 于是他在约翰斯顿从未种过此类植物的地方引入了新植物和地中海坡地, 同时保留了林荫道与常绿植物空间的精妙格局
+
+> It is this mix of glamour and the everyday that makes the diaries so fascinating.
+
+- **主干**：It is + [this mix of glamour and the everyday] + that + makes + the diaries + so fascinating
+- **语法**：典型强调句 It is + 被强调主语(this mix of glamour and the everyday) + that + 谓语(makes...); the everyday 为“the + 形容词”作抽象名词, 指“日常琐事”
+- **读法**：句首见 It is... that... 直接跳过框架, 把被强调部分当真主语顺读: “正是这种华丽与日常的交融, 让日记如此迷人”
+- **隐意**：glamour(名流光环)与 the everyday(柴米除草)并置, 靠词汇对立点出日记迷人的真正原因
+- **译文**：正是这种名流风采与日常琐事的交融, 让这些日记如此引人入胜
+
+> I do not believe the fashionable guess that Johnston was informed by books on contemporary design by Britain’s Thomas Mawson, an altogether less innovative mind.
+
+- **主干**：I + do not believe + [the fashionable guess that Johnston was informed by books...], [an altogether less innovative mind]
+- **语法**：the fashionable guess 后接同位语从句 that Johnston was informed by..., 具体说明猜测的内容; 句末 an altogether less innovative mind 为 Thomas Mawson 的同位语, 补充作者的犀利评价
+- **读法**：先读主干 I do not believe the fashionable guess, 见到 that 按“也就是……”顺读猜测内容, 末尾逗号后当成对莫森的补刀评语
+- **隐意**：fashionable(流行的/时髦的)带有明显反讽色彩, 配合末尾 less innovative mind 暗贬这种猜测流于俗套且低估了约翰斯顿
+- **译文**：我不认同那种流行的猜测, 即约翰斯顿受到了英国人托马斯·莫森当代设计著作的启发——莫森的头脑远不如他有创造力

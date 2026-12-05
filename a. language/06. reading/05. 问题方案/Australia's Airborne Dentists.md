@@ -45,7 +45,6 @@
 | dweller | /ˈdwelə(r)/ | n. 居民, 居住者, 栖身者 | n. a person or an animal that lives in the particular place that is mentioned | **dwell(居住)**, -er(人)<br><br>长期住在某地的居民 | early cave **dwellers** |  | 0 |
 | initiative                    | /ɪˈnɪʃətɪv/ | n. **倡议, 新方案**; 主动性, 积极性, 自发性; 主动权, 首先行动的机会; (美国某些州的)公民立法提案程序 | n. a new plan for dealing with a particular problem or for achieving a particular purpose<br>the ability to decide and act on your own without waiting for somebody to tell you what to do<br>the power or opportunity to act and gain an advantage before other people do<br>(in some states of the US) a process by which ordinary people can suggest a new law by signing a petition | in-(向内, 进入), **it(行, 走)**, i(连接元音), -ative(…的)<br><br>先迈出第一步的主动 | a new **initiative**                                     | n. enterprise, advantage, plan, inventiveness, resourcefulness, capability, imagination, imaginativeness | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -143,3 +142,28 @@
 > 常见陷阱: 细节错配
 > 直接原因: D 段 This includes drills, dentists' chairs, portable X-ray machines, and computers for keeping track of patients' treatments, 空格是用于追踪治疗记录的 computers; 我填了并列项里已有的 drills
 > 破局法则: 并列双锚点
+
+# 语法拆解
+
+> Hundreds of kilometres from major cities and many hours by road from the closest hospital or clinic, some rural Australians do not have easy access to doctors, nurses and dentists.
+
+- **主干**：[Hundreds of kilometres from ... and many hours ... from ...], some rural Australians + do not have + easy access to doctors, nurses and dentists
+- **语法**：句首由两个并列度量名词短语(Hundreds of kilometres... and many hours...)省略 being 构成无动词状语, 交代空间与时间上的遥远距离, 顺带交代主句原因
+- **读法**：句首看到距离和时间短语没有谓语, 直接当成背景条件“离……几百公里、走公路要……小时”顺读, 遇逗号后直接抓主语 some rural Australians
+- **隐意**：不写 because, 靠句首的极端距离与车程数字自然引出“就医困难”的因果逻辑
+- **译文**：距离大城市数百公里, 开车到最近的医院或诊所也要好几个小时, 一些澳大利亚乡村居民难以方便地看上医生、护士和牙医
+
+> These include providing care to disparate communities with no established dental facilities, and dealing with higher incidences of other diseases which are linked to, or caused by poor dental health.
+
+- **主干**：These + include + [providing care to ...], and [dealing with higher incidences of other diseases [which ...]]
+- **语法**：include 后接两个并列动名词短语(providing... and dealing...)作宾语; 定语从句中 linked to 与 caused by 共享同一宾语 poor dental health, 避免重复
+- **读法**：抓住 include 找并列宾语, 先读完 providing 一块, 看到 and dealing 知道进入第二项挑战; 尾部的 linked to, or caused by 并列成“与……相关或由……引起”一气读完
+- **译文**：这些挑战包括向没有固定牙科设施的分散社区提供护理, 以及应对与口腔健康不良有关或由此引发的其他疾病更高的发病率
+
+> As a result, it is particularly important that people living in areas without fluoridated water pay special attention to regular brushing of their teeth with fluoridated toothpaste.
+
+- **主干**：it + is + particularly important + [that [people living in areas without fluoridated water] + pay + special attention to ...]
+- **语法**：形式主语 it 替代后置的 that 主语从句; important 触发虚拟语气, 从句谓语用动词原形 pay(省略 should); people 与 pay 之间被分词短语 living in areas without fluoridated water 隔开
+- **读法**：见 it is important that 直接顺读为“格外重要的是……”, 遇到 people 后跳过 living in... 修饰块, 直奔动词原形 pay 抓出从句核心动作
+- **隐意**：用 particularly important 强化紧迫语气, 暗示在无法给饮用水加氟的现实限制下, 个人刷牙是唯一的补救防线
+- **译文**：因此, 生活在无含氟饮用水地区的人们格外需要重视定期使用含氟牙膏刷牙

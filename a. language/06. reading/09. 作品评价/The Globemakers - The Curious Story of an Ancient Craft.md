@@ -79,7 +79,6 @@ Bellerby's father finally did receive his eightieth birthday present, ==albeit==
 | blueprint        | /ˈbluːprɪnt/ | n. (建筑, 机器等的)蓝图; **行动方案, 计划蓝图**; (生物细胞的)模型, 型板 | n. a photographic print of a plan for a building or a machine, with white lines on a blue background<br>a plan which shows what can be achieved and how it can be achieved<br>the pattern in every living cell, which decides how the plant, animal or person will develop and what it will look like | **blue(蓝色)**, **print(印制, 印刷)**<br><br>画在纸上的蓝图规划 | a tactical **blueprint** for operations             | n. plan, model, design, draft, diagram, drawing, scale drawing, outline | 0 |
 | moribund                  | /ˈmɒrɪbʌnd/ | adj. **行将灭亡的, 即将倒闭的, 濒于崩溃的**; 垂死的, 濒临死亡的 | adj. no longer effective and about to come to an end completely<br>in a very bad condition; dying | **mori(死)**, -bund(…的, 倾向于…的)<br><br>垂死的、奄奄一息的                                                                                           | a **moribund** industry                           | adj. dying, declining, expiring, on one's deathbed, near death, near the end, at death's door, breathing one's last | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -259,3 +258,29 @@ Bellerby assumed he would have few problems locating a well-made globe.
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 第 7 段首句说这本书既是赞歌也是 lament, 之后写找不到有技艺的工匠, 许多人已退休或去世, 对应 D 惋惜许多制作技艺的流失; 我选了 C
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> What seemed simple enough to start with triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined.
+
+- **主干**：[What seemed simple enough to start with] + triggered + an almost obsessive, decade-long journey + [marked by a series of obstacles that would have deterred anyone less determined]
+- **语法**：融合关系 What seemed simple enough to start with 作主语从句; 主句谓语为 triggered; 过去分词短语 marked by... 作定语修饰 journey; that would have deterred... 用虚拟语气假设“换作意志稍弱者早被劝退”, anyone less determined 为形容词后置修饰不定代词
+- **读法**：句首 What 块读到动词 triggered 断开, 主干 instantly 锁定“起初看似简单的事引发了长达十年的执念之旅”, 后面 marked by 和 that 从句顺着补充旅途有多艰难
+- **隐意**：不写 but, 靠 simple enough to start with ↔ almost obsessive, decade-long journey 与 obstacles 制造强烈反差, 衬托贝勒比近乎偏执的毅力
+- **译文**：起初看似足够简单的一件事, 却引发了一场近乎偏执、长达十年的旅程, 沿途布满了一系列足以令任何意志稍弱者望而却步的障碍
+
+> Finding just the right way to prise the globes from the mould – a high-end air compressor finally did the trick – and locating the right paper and inks with which to make the gores (the sections of flat sheet mapping that are pasted onto the spherical globe) without the ink seeping out to create a mushy, unreadable mess took months and an alarming chunk out of his bank balance.
+
+- **主干**：[Finding just the right way... and locating the right paper and inks...] + took + months and an alarming chunk out of his bank balance
+- **语法**：超长并列动名词短语(Finding... and locating...)作主语, 中间先后被破折号插入句和圆括号释义打断, 并嵌套 with which to make(介词+关系词+不定式)与 without + 名词 + doing 复合结构, 直到最后才出现真正谓语 took
+- **读法**：句首见 Finding... 就准备找它的谓语, 遇到破折号和括号里的解释直接降调略过, 顺着 and locating... 一路往前扫, 撞到真正动词 took 时整句瞬间清晰
+- **隐意**：用长达五十余词的繁复主语在形式上直接模拟出制作地球仪的冗长折磨, 最后用 took months and an alarming chunk 一击收尾, 极具画面感
+- **译文**：摸索出把地球仪从模具中撬出来的恰当方法(最终一台高端空气压缩机解决了难题), 以及寻找合适的纸张和油墨来制作球面分片地图(即粘贴到球体表面的平面地图切片)且不让油墨晕染成一团模糊难辨的糊状物, 这些工作耗费了数月时间, 也从他的银行存款中挖走了令人心惊的一大笔钱
+
+> He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly out of date.
+
+- **主干**：He + was + the Nuremberg entrepreneur [who created the Erdapfel..., only to find that Columbus had stumbled upon the Americas..., rendering his masterpiece instantly out of date]
+- **语法**：who 引导定语从句修饰 entrepreneur; the world's oldest surviving globe 为同位语, beautifully finished... 为过去分词后置定语; only to find 为结果不定式, 专门引出事与愿违的意外结局; 句尾 rendering... out of date 为现在分词作结果状语
+- **读法**：前半句顺着 who created the Erdapfel 吃掉地球仪的辉煌背景, 见 only to find 立刻切换为“结果却尴尬地发现”, 句尾 rendering 顺手收束结果“使其瞬间过时”
+- **隐意**：不写 but, 靠 beautifully finished 的极致匠心与 only to find / instantly out of date 形成戏剧性反讽, 凸显历史巧合的残酷
+- **译文**：他是那位纽伦堡企业家, 在 1492 年打造出了现存最古老的地球仪“地球苹果”, 并由一间画师及其他工匠组成的工作室精工润色, 结果却发现探险家克里斯托弗·哥伦布竟在同年无意间发现了美洲大陆, 使他的杰作瞬间过时

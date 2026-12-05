@@ -91,3 +91,29 @@
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: C 段 Particles in seawater can reflect, scatter and absorb certain frequencies of sound, just as certain wavelengths of light may be reflected, scattered and absorbed, just as 引出声与光的相似之处; A 段虽然出现 light, 讲的是光无法穿透海水, 没有声与光的比较; 我看到 light 选了 A
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> Until the twentieth century, however, no instruments were available for the study of Earth's oceans: light, which can travel trillions of kilometres through the vast vacuum of space, cannot penetrate very far in seawater.
+
+- **主干**：[Until the twentieth century], no instruments + were + available + [for the study of Earth's oceans]: light + [which can travel...] + cannot penetrate + very far + [in seawater]
+- **语法**：冒号后解释前半句“没有仪器”的物理原因; 非限制性定语从句 which can travel... 插在主语 light 与谓语 cannot penetrate 之间, 拉开主谓距离
+- **读法**：读到冒号后抓住主语 light, 遇到逗号加 which 先当插入补充吃掉“能在太空中传播数万亿公里”, 再立刻接回主干谓语 cannot penetrate
+- **隐意**：不写 but, 靠 trillions of kilometres in space ↔ cannot penetrate very far in seawater 制造强烈反差, 解释为何人类对海底了解不如月球
+- **译文**：然而直到 20 世纪, 人类仍没有可用于研究地球海洋的仪器: 能够在广袤太空真空中传播数万亿公里的光线, 在海水中却无法穿透很远
+
+> What these investigators demonstrated was that water is an excellent medium for sound, transmitting it almost five times faster than its speed in air.
+
+- **主干**：[What these investigators demonstrated] + was + [that water is an excellent medium for sound], [transmitting it almost five times faster than its speed in air]
+- **语法**：融合关系 what 引导主语从句(= the thing that these investigators demonstrated), 后接系动词 was 和 that 表语从句; 逗号后 transmitting... 为现在分词短语作伴随/解释状语, 包含倍数比较 five times faster than
+- **读法**：句首见 What 按“……的事情”顺读, 吃掉动词 demonstrated, 撞到 was 断开, 后面顺接 that 结论以及逗号后的补充说明
+- **隐意**：""
+- **译文**：这些研究者所证实的是, 水是极佳的声音传播介质, 其传声速度几乎是空气中的五倍
+
+> In 1943, Maurice Ewing and J. L. Worzel conducted an experiment to test the theory that low-frequency waves, which are less vulnerable than higher frequencies to scattering and absorption, should be able to travel great distances, if the sound source is placed correctly.
+
+- **主干**：[In 1943], Maurice Ewing and J. L. Worzel + conducted + an experiment + [to test the theory that low-frequency waves, which..., should be able to travel great distances, if...]
+- **语法**：to test the theory 表实验目的; the theory 后接同位语从句 that low-frequency waves... should be able to..., 从句内部又被非限制性定语从句 which are less vulnerable... 隔开主谓, 句末接 if 条件状语从句
+- **读法**：主干极短“两人做实验验证理论”; 进到 that 理论内容后, 抓主语 low-frequency waves, 跨过两逗号间的 which 插入块, 直奔谓语 should be able to travel, 最后补上 if 前提
+- **隐意**：should be able to 与句末 if 条件句体现科学假设的严谨限定语气, 说明远距离传播并非无条件成立
+- **译文**：1943 年, 莫里斯·尤因与 J. L. 沃策尔进行了一项实验, 以验证这一理论: 只要声源放置得当, 比高频波更不易受散射和吸收影响的低频波, 应当能够传播极远的距离

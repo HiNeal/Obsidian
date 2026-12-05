@@ -57,7 +57,6 @@
 | overwhelming      | /ˌəʊvəˈwelmɪŋ/ | adj. 巨大的, 压倒性的, 无法抗拒的 | adj. very great or very strong; so powerful that you cannot resist it or decide how to react | over-(超过, 过分, 过度), **whelm(压倒)**, -ing(…的)<br><br>压倒一切、压得人喘不过气的 | an **overwhelming** gravitational pull             | adj. very large, very strong, profuse, enormous, immense, inordinate, massive, huge | 0   |
 | consensus         | /kənˈsensəs/ | n. 一致的意见, 共识 | n. an opinion that all members of a group agree with | con-(与, 共同), **sens(感觉)**, -us(名词词尾)<br><br>大家意见汇成一致的共识 | reach a broad public **consensus**                    | n. agreement, general opinion/view, harmony, concord, like-mindedness, concurrence, consent, common consent | 3   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -124,3 +123,29 @@
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文 Froggatt's peers rebuked him, eminent scientists branded his views 'decidedly pessimistic', rebuked 就是被批评, 应判 TRUE; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> Common practice was to release these introduced agents into new environments, the expectation being that they would destroy resident pests.
+
+- **主干**：Common practice + was + [to release these introduced agents into new environments], [the expectation being that ...]
+- **语法**：不定式短语 to release... 作表语说明具体做法; 逗号后 the expectation being that... 是独立主格结构(自带逻辑主语 the expectation + 现在分词 being), 内部再套 that 表语从句, 交代当时人们的预期
+- **读法**：先读完前半句“常见做法是把外来物种放进新环境”, 看到逗号后的 the expectation being that 顺读为“当时的期望是……”, 不必回头重拼
+- **隐意**：用 the expectation being 这种客观抽离的措辞, 暗含“这只是当时的美好预期, 实际结果未必如此”的伏笔
+- **译文**：当时的常见做法是将这些引进物种释放到新环境中, 期望它们能消灭当地害虫
+
+> This was that earthbound cane toads were expected to eat the mostly flying adult beetles in order to eliminate the soil-dwelling beetle larvae that ate the roots of the cane sugar plants.
+
+- **主干**：This + was + [that earthbound cane toads + were expected to eat + the mostly flying adult beetles + [in order to eliminate ...]]
+- **语法**：that 引导表语从句解释前文提到的“致命缺陷”; 从句内用 in order to 引出目的状语, 末尾再用 that 定语从句修饰 soil-dwelling beetle larvae
+- **读法**：见 This was that 顺读为“这个缺陷就是……”, 抓住主干 earthbound cane toads were expected to eat mostly flying adult beetles, 后半段按“为了消灭……的幼虫”一路顺下
+- **隐意**：不写 but, 仅凭 earthbound(地上爬的) ↔ mostly flying(天上飞的) 两个定语并置, 直接点破整个计划的荒谬反差
+- **译文**：这一缺陷在于, 人们指望只能在地表活动的蔗蟾去捕食大多在空中飞行的成虫甲虫, 以此消灭栖居土壤中、啃食甘蔗根部的甲虫幼虫
+
+> The error was that there was little or no testing of these biological agents before they were introduced to see what unplanned effects they might have on the environment.
+
+- **主干**：The error + was + [that there was little or no testing of these biological agents [before ... [to see what ...]]]
+- **语法**：that 引导表语从句; before 引导时间状语从句; to see 作目的状语(逻辑上修饰 testing, 即“测试是为了看……”); what unplanned effects... 为宾语从句, what 作限定词修饰 effects 并前置
+- **读法**：顺着“错误在于……几乎没有测试”往下读, 遇 before 先记时间节点, 见 to see what 顺译为“以查明它们可能产生怎样的意外影响”
+- **隐意**：用 little or no 强限定语气和 unplanned effects 点出决策的草率, 暗示连最基本的风险验证都省了
+- **译文**：错误在于, 在引入这些生物防治物种之前几乎没有或完全没有进行测试, 以查明它们可能对环境造成怎样的意外影响

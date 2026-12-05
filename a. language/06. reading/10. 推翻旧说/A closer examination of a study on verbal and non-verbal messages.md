@@ -169,3 +169,29 @@ Albert Mehrabian and his colleagues carried out an influential study comparing t
 > 常见陷阱: 无中生有
 > 直接原因: To be fair 段列举了三类教材作者对该研究的不同处理方式, 是在呈现不同解读, 并非为研究辩护; 我选了 A
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> The findings of a study on verbal and non-verbal messages in communication by Albert Mehrabian and his colleagues at UCLA in 1967 have been quoted so frequently that they are now often regarded as a self-evident truth.
+
+- **主干**：[The findings of a study...] + have been quoted so frequently + [that they are now often regarded as a self-evident truth]
+- **语法**：主语 The findings 后连挂六层介词短语后置定语, 把谓语 have been quoted 推到句尾; so... that... 引导结果状语从句
+- **读法**：抓住句首核心词 The findings, 中间一连串 of/on/in/by/at/in 介词短语一口气按定语掠过, 撞见动词 have been quoted 才落定主干, 再顺读 so... that... 结果
+- **隐意**：不写 but, 靠 quoted so frequently 与 regarded as a self-evident truth 暗讽“重复千遍就被当成真理”, 为后文推翻该研究埋下伏笔
+- **译文**：1967 年加州大学洛杉矶分校的阿尔伯特·梅拉比安及其同事开展了一项关于沟通中言语与非言语信息的研究, 其结论被引用得如此频繁, 以至于如今常被视作不言自明的真理
+
+> Critics have also pointed out that the 7–38–55 formula is flawed since it was pieced together from two different experiments, neither of which involved all three channels (verbal, vocal, and facial).
+
+- **主干**：Critics + have pointed out + [that the formula is flawed since it was pieced together from two experiments, neither of which involved all three channels]
+- **语法**：that 引导宾语从句; since 引导原因状语从句; 句末 neither of which 引导非限定性定语从句, which 指代 two different experiments, 表达“两者皆无”的全部否定
+- **读法**：顺读 Critics pointed out that... is flawed, 见 since 切入原因, 逗号后见 neither of which 直接译成“而这两项实验都没有……”顺接到底
+- **隐意**：用 pieced together (拼凑) 和 neither of which 揭示该公式在实验设计上的硬伤, 语气带着明确的学术质疑
+- **译文**：批评者还指出, 7-38-55 公式存在缺陷, 因为它是由两项不同的实验拼凑而成的, 而这两项实验均未同时涵盖言语、声音和面部表情这三种渠道
+
+> There is a certain mystique about non-verbal communication, and the continued references to this research sustain it, encouraging people to believe in the overwhelming importance of the non-verbal message compared with the verbal one.
+
+- **主干**：There + is + a certain mystique, and [the continued references] + sustain + it, [encouraging people to believe...]
+- **语法**：and 连接两个并列分句; 逗号后现在分词短语 encouraging... 作结果状语; 句末过去分词短语 compared with the verbal one 作比较状语, one 指代前文的 message
+- **读法**：先读完两个并列主干 There is a mystique... and references sustain it, 见逗号加 encouraging 顺译为“从而促使人们相信……”, 句尾 compared with 补出对比对象
+- **隐意**：用 mystique (神秘光环) 和 sustain 暗示非言语沟通的重要性是被反复引用人为放大出来的
+- **译文**：非言语沟通带有某种神秘色彩, 而对该研究的持续引用维系了这种神秘感, 促使人们相信与言语信息相比, 非言语信息具有压倒性的重要性

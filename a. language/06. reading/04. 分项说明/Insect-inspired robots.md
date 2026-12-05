@@ -66,3 +66,36 @@ F International experts believe there are tremendous opportunities in biorobotic
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Using the most basic of equipment and brains tinier than a pin-head, insects constantly solve complex problems of movement, vision and navigation – processing data that would challenge a super-computer.
+
+- **主干**：[Using the most basic of equipment and brains tinier than a pin-head] + insects + constantly solve + [complex problems of movement, vision and navigation] + [processing data that would challenge a super-computer]
+- **语法**：句首 Using ... 现在分词短语作方式/伴随状语, 内部 brains tinier than a pin-head 为形容词短语后置修饰 brains; 破折号后 processing ... 作补充伴随状语, would challenge 用虚拟语气强调数据之难
+- **读法**：先顺读 Using ... 把昆虫的“寒酸配置”拎出来, 紧接着抓主句 insects solve complex problems, 破折号后的 processing ... 直接补充程度
+- **隐意**：不写 but, 靠 most basic / tinier than a pin-head 与 complex / challenge a super-computer 的强烈反差, 凸显昆虫神经系统的惊人效率
+- **译文**：凭借最简陋的器官和比针头还小的大脑, 昆虫不断解决着运动、视觉和导航方面的复杂难题, 所处理的数据甚至足以难倒超级计算机
+
+> How they do it is driving one of the most exciting new fields of technology – biomimetics and biorobotics, the imitation of insect systems to control man-made machines.
+
+- **主干**：[How they do it] + is driving + [one of the most exciting new fields of technology]
+- **语法**：How they do it 为主语从句, 整块作单数主语配动词 is driving; 破折号后 biomimetics and biorobotics 是 new fields 的同位语, 逗号后 the imitation ... 再作同位语解释前者
+- **读法**：句首见 How they do it 顺译为“它们如何做到这一点”, 撞到 is driving 断开主谓, 破折号及逗号后的两层同位语当定义顺读
+- **译文**：它们如何做到这一点, 正推动着当今最激动人心的新技术领域之一——仿生学与仿生机器人技术, 即模仿昆虫系统来控制人造机器
+
+> Rather than integrate all the information it receives in its brain, the ant actually performs a number of complex calculations in different organs.
+
+- **主干**：[Rather than integrate all the information it receives in its brain] + the ant + actually performs + [a number of complex calculations] + in different organs
+- **语法**：Rather than + 动词原形 integrate 置句首作对比状语, 意为“并非……而是……”; it receives 为省略 that 的定语从句修饰 information; in its brain 与 in different organs 构成空间对比
+- **读法**：句首见 Rather than 先按“不是……”, 吃掉 integrate ... in its brain, 进主句看到 actually 顺势转折为“实际上在不同器官里分工计算”
+- **隐意**：用 Rather than ... actually 打破“计算都在大脑完成”的常规直觉, 暗指生物采用的是分布式而非集中式处理
+- **译文**：这种蚂蚁并非在大脑中整合它接收到的所有信息, 而是实际上在不同器官里分别执行多项复杂计算
+
+> Michelson says that the flapping-wing design gives the craft unusually high lift compared with a fixed-wing flyer, enabling it to fly slowly or hover in the thin Martian air – whereas a fixed-wing craft would have to move at more than 400 km/h and could not stop to explore.
+
+- **主干**：Michelson + says + [that the flapping-wing design gives the craft unusually high lift ...] + [enabling it to fly slowly or hover ...] + [whereas a fixed-wing craft would have to move ... and could not stop to explore]
+- **语法**：compared with ... 过去分词短语作比较状语; enabling ... 现在分词作自然结果状语; 破折号后 whereas 引导对比从句, would have to / could not 表在火星稀薄大气下的必然局限
+- **读法**：主句抓 design gives high lift, 逗号后 enabling 顺译为“使其能够……”, 破折号后 whereas 直接翻成“相比之下固定翼飞行器就得……”
+- **隐意**：通过 fly slowly or hover 与 move at more than 400 km/h / could not stop 的直接对照, 点出扑翼设计在火星探测中不可替代的实用优势
+- **译文**：米歇尔森表示, 与固定翼飞行器相比, 扑翼设计能为飞行器提供极高的升力, 使其得以在稀薄的火星大气中低速飞行或悬停——而固定翼飞行器则必须以超过每小时 400 公里的速度飞行, 无法停下来探测

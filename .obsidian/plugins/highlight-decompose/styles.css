@@ -348,12 +348,6 @@ table > tbody > tr:last-child > td.hd-visible-last .table-cell-wrapper {
   position: relative;
 }
 
-/* 评分 ≥ 1 的词头: 渲染层高亮, 样式与 Obsidian 原生 ==高亮== 一致; 源码里词头不再写 == 。 */
-.hd-score-mark {
-  background-color: var(--text-highlight-bg);
-  color: var(--text-normal);
-}
-
 /* 单词表三列显示（设置 → 单词表）: 来源格原文隐藏, 显示层放来源格的内容; 靶心词紫色高亮。
    编辑中的单元格保持原样, 不打断编辑。 */
 td:not(:has(.cm-editor)) > .table-cell-wrapper > .hd-slot-source,
@@ -882,7 +876,7 @@ body .hd-tooltip.hd-tooltip :is(.hd-card-context, .hd-meaning, .hd-zh-block) { c
 .hd-sense-lead,
 .hd-sense-lead mark:is(.hd-context-sense, .hd-tested-sense),
 body .hd-tooltip.hd-tooltip .hd-sense-lead,
-body .hd-tooltip.hd-tooltip .hd-sense-lead mark:is(.hd-context-sense, .hd-tested-sense) { color: var(--hd-sense-lead); font-weight: 600; }
+body .hd-tooltip.hd-tooltip .hd-sense-lead mark:is(.hd-context-sense, .hd-tested-sense) { color: var(--hd-sense-lead); }
 /* 顶行里的 .hd-card-context 是单词本身, 不需要块与块之间的上边距 */
 body .hd-tooltip.hd-tooltip .hd-table-card-topline > .hd-card-context { margin: 0; }
 /* 释义、记忆、同义词、英意正文统一 13px, 内部子元素一律继承 */

@@ -76,3 +76,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Only several decades later did a tuatara specimen reach the British Museum, where it was eventually classified as just another type of lizard.
+
+- **主干**：[Only several decades later] + did + a tuatara specimen + reach + the British Museum, [where it was eventually classified as just another type of lizard]
+- **语法**：Only 修饰时间状语置于句首引发部分倒装, 助动词 did 提前至主语之前, 实义动词 reach 还原为原形; where 引导非限制性定语从句说明标本送达后的归类结果
+- **读法**：见句首 Only ... did 直接把 did 吞进后面的动词 reach 里按“直到几十年后才送达”顺读, 再跟 where 看它在博物馆里的命运
+- **隐意**：用 Only several decades later 与 just another type of lizard 呼应前文“被博物学家忽视”, 凸显西方学界最初严重低估了喙头蜥的演化独特性
+- **译文**：直到几十年后, 一具喙头蜥标本才被送到大英博物馆, 在那里它最终只是被归类为又一种普通的蜥蜴
+
+> But what he did not realise was that New Zealand has two species of rat, both introduced, both with an appetite for tuatara: the ship's rat came with European explorers and settlers; but the kiore rat had already been in the country for hundreds of years, brought by Polynesians from the Pacific Islands.
+
+- **主干**：[What he did not realise] + was + [that New Zealand has two species of rat, both introduced, both with an appetite for tuatara]: [the ship's rat came ...; but the kiore rat had already been ...]
+- **语法**：融合关系 what 引导主语从句, that 引导表语从句; 两个并列的 both 结构作 two species of rat 的同位补充; 冒号后分号隔开两种鼠的来源, 句尾过去分词 brought by ... 作伴随/原因补充说明
+- **读法**：句首见 what he did not realise 按“他没有意识到的是”顺读到 was that 切入核心事实, 两个 both 当成并列标签扫过, 冒号后直接对照两种鼠的抵达时间
+- **隐意**：借“早来数百年的太平洋鼠”纠正前文冈瑟“所有老鼠都是近期引入”的误判, 为后文重估生态灭绝史埋下伏笔
+- **译文**：但他没有意识到的是, 新西兰其实有两种老鼠, 都是外来物种, 也都嗜食喙头蜥: 黑家鼠随欧洲探险者和定居者而来, 而太平洋鼠早在数百年前就由波利尼西亚人从太平洋岛屿带到了这片土地
+
+> Just as we no longer tolerate extinction, in the future we may no longer accept a mainland devoid of the biological wonders of our past such as tuatara.
+
+- **主干**：[Just as we no longer tolerate extinction], [in the future] we + may no longer accept + a mainland [devoid of the biological wonders of our past such as tuatara]
+- **语法**：Just as 引导方式类比从句, 将当下共识投射到未来标准; 形容词短语 devoid of ...(缺乏/没有……的)后置修饰名词 a mainland
+- **读法**：见 Just as ... 先顺读“正如我们如今不再容忍灭绝”, 紧接主句把 a mainland devoid of ... 顺译为“一片失去了昔日生物奇观的大陆”
+- **隐意**：借助 Just as 制造保护理念的递进跃升——从消极的“阻止灭绝”迈向积极的“生态复原”
+- **译文**：正如我们如今不再容忍物种灭绝一样, 未来我们或许也将不再接受一片失去了喙头蜥等昔日生物奇观的新西兰本土

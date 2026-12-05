@@ -84,7 +84,6 @@ F     Ogilvie hopes to start finding answers to these questions over the next
 | institution          | /ˌɪnstɪˈtjuːʃn/ | n. **(大学, 银行等规模大的)机构**; 慈善机构, 社会福利机构; **(由来已久的)风俗习惯, 制度**; 建立, 设立, 制定; (某地或某工作领域)出名的人 | n. a large important organization that has a particular purpose, for example a university or bank<br>a hospital, prison or other building where people are made to stay and are cared for<br>a custom or system that has existed for a long time among a particular group of people<br>the act of starting or introducing something such as a system or a law<br>a person who is well known because they have been in a particular place or job for a long time | in-(向内, 进入), **stitut(站立, 设立)**, -ion(行为, 结果)<br><br>确立下来的机构、制度 | higher education **institutions**              | n. organization, home, installation, practice, establishment, institute, foundation, centre | 0   |
 | oversee               | /ˌəʊvəˈsiː/ | v. 监督, 监视 | v. to watch somebody/something and make sure that a job or an activity is done correctly | over-(在上), **see(看)**<br><br>从上面看着、监督 | **oversee** implementation of judicial reforms       | v. supervise, superintend, be in charge of, be responsible for, run, look after, keep an eye on, inspect | 4 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -191,3 +190,28 @@ There was also Juliana Schweickherdt, who came to the notice of the weavers' gui
 > 常见陷阱: 细节错配
 > 直接原因: 原文 not only prevented people from using their skills, but also held back even the simplest industrial innovation; 空格与 stop skilled people from working 并列, 要填另一项 innovation, 不能重复 skills
 > 破局法则: 并列双锚点
+
+# 语法拆解
+
+> Ogilvie, who discovered the inventories in the archives of two German communities 30 years ago, believes they may hold the answer to a conundrum that has long puzzled economists: the lack of evidence for a causal link between education and a country's economic growth.
+
+- **主干**：Ogilvie + (who discovered...) + believes + [they may hold the answer to a conundrum (...): the lack of evidence...]
+- **语法**：主语 Ogilvie 与谓语 believes 之间插入长非限制性定语从句 who discovered...; 宾语从句中 conundrum 后接 that 定语从句, 冒号后名词短语 the lack of evidence... 作 conundrum 的同位语解释谜题内容
+- **读法**：看到 Ogilvie 后先跳过两个逗号间的 who 从句直接抓 believes, 读到冒号时把它当成“也就是”引出谜题的具体内容
+- **隐意**：用 may hold 保持学术克制, 同时用 long puzzled economists 突出该历史档案突破常规研究的重大价值
+- **译文**：三十年前在两个德国社区档案馆中发现这些清单的奥格尔维认为, 它们或许能解开一个长期困扰经济学家的谜题: 缺乏证明教育与国家经济增长存在因果关系的证据。
+
+> 'Modern cross-country analyses have also struggled to find evidence that education causes economic growth, even though there is plenty of evidence that growth increases education,' she adds.
+
+- **主干**：[Modern cross-country analyses] + have also struggled to find + evidence [that education causes economic growth], [even though there is plenty of evidence that growth increases education]
+- **语法**：主句和 even though 让步状语从句中各自包含一个 evidence that... 同位语从句, 分别说明“教育促增长”与“增长促教育”两种相反的因果方向
+- **读法**：先抓住前半句 struggled to find evidence that..., 见到 even though 立刻切换视角, 对照后半句反向因果 growth increases education
+- **隐意**：借 struggled to find 与 plenty of 的鲜明对照, 揭示学界常把“相关性”误读为“教育推动增长”的因果倒置陷阱
+- **译文**：“现代跨国分析同样很难找到教育推动经济增长的证据, 尽管有大量证据表明经济增长能促进教育发展,”她补充道。
+
+> In the handwritten inventories that Ogilvie is analysing are the belongings of women and men at marriage, remarriage and death.
+
+- **主干**：[In the handwritten inventories that Ogilvie is analysing] + are + [the belongings of women and men at marriage, remarriage and death]
+- **语法**：表地点的介词短语 In the handwritten inventories(内含 that 定语从句)前置引发全部倒装, 真正主语 the belongings of women and men... 移至系动词 are 之后
+- **读法**：句首是介词短语 In... 且后面紧跟系动词 are, 立刻意识到这是全部倒装, 顺读作“在……清单中, 记录着……”
+- **译文**：在奥格尔维正在分析的手写清单中, 记录着男女在结婚、再婚和去世时的个人财物。

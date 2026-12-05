@@ -77,3 +77,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Does that class of people acknowledged to be musical experts just have more of the same basic skills we are all endowed with, or do they have a set of abilities — or neural structures — that are totally different from those of the rest of us?
+
+- **主干**：Does + [that class of people (acknowledged...)] + have + [more of the same basic skills (we are all endowed with)], or do + they + have + [a set of abilities (that are totally different from those...)]
+- **语法**：or 连接两个并列选择疑问句; 前半句中过去分词短语 acknowledged to be musical experts 作后置定语修饰 class of people, 末尾 we are all endowed with 为省略关系代词 that/which 的定语从句修饰 basic skills; 后半句破折号补充 neural structures, 代词 those 特指前文的 abilities/neural structures 避免重复
+- **读法**：抓核心选择问“音乐专家只是拥有更多相同的基础技能, 还是拥有截然不同的能力”, 把 acknowledged... 和 we are all endowed with 都当作贴在名词后的修饰块顺读
+- **隐意**：用“量变 (more of the same)”与“质变 (totally different)”的二元发问奠定全文基调, 引出后天苦练与先天禀赋的核心争议
+- **译文**：被公认为音乐专家的那类人, 究竟只是比我们多掌握了一些人人都具备的基础技能, 还是拥有一套与我们其余人截然不同的能力或神经结构?
+
+> Several years later, it was found that the students who achieved the highest performance ratings had practised the most, irrespective of which talent group they had been assigned to, suggesting that practice does not merely correlate with achievement, but causes it.
+
+- **主干**：it + was found + [that the students (who achieved...) + had practised + the most] + [irrespective of...] + [suggesting that practice does not merely correlate with..., but causes it]
+- **语法**：主句为形式主语结构 it was found that..., that 从句内主语 the students 带定语从句 who achieved..., 谓语为过去完成时 had practised; 逗号后 irrespective of + 宾语从句作让步状语; 结尾现在分词 suggesting that... 作结果状语, 内部用 not merely A, but B 强调因果而非仅仅相关
+- **读法**：主干“研究发现表现最好的学生练得最多”, 遇 irrespective of 按“不管当初被分在哪个天赋组”顺读, 见 suggesting 立刻接出“这表明练习不仅是相关, 而是直接导致成就”
+- **隐意**：irrespective of which talent group 与 not merely correlate... but causes it 双重发力, 直接推翻“老师眼中的天赋决定成就”的预设
+- **译文**：几年后研究发现, 无论当初被分在哪个天赋组, 获得最高演奏评分的学生都是练习最多的, 这表明练习不仅仅与成就相关, 而是直接造就了成就
+
+> Although people differ in how long it takes them to consolidate information neurally, it remains true that increased practice leads to a greater number of neural traces, which create stronger memory representation.
+
+- **主干**：[Although people differ in (how long it takes them to consolidate...)] + it + remains true + [that increased practice + leads to + a greater number of neural traces (which create...)]
+- **语法**：Although 引导让步状语从句, 介词 in 后接 how long 宾语从句 (内部嵌套形式主语 it takes them to consolidate...); 主句为形式主语结构 it remains true that..., 结尾 which 引导非限制性定语从句修饰 neural traces
+- **读法**：前半句抓住“尽管人们在神经巩固所需时间上各不相同”, 进主句把 it remains true that 当作“事实依然是”, 一气顺读“练习增加→神经痕迹增多→记忆表征更强”的因果链
+- **隐意**：先承认个体神经巩固速度有差异 (Although...), 随即用 it remains true 稳稳收口, 守住“刻意练习决定记忆表征强度”的核心论点
+- **译文**：尽管人们在神经网络中巩固信息所需的时间各不相同, 但一个不争的事实是: 增加练习会产生更多的神经痕迹, 进而形成更牢固的记忆表征

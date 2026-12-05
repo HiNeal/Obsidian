@@ -62,7 +62,6 @@ H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold ga
 | dedicate                      | /ˈdedɪkeɪt/ | v. **献身, 把(时间, 努力等)奉献给**; 把(书, 音乐作品, 演出, 所获奖项等)献给; 为…举行奉献典礼, 为(建筑物等)举行落成典礼 | v. to give a lot of your time and effort to a particular activity or purpose because you think it is important<br>to say at the beginning of a book, a piece of music or a performance, or when receiving an award, that you are doing it for somebody, as a way of thanking them or showing respect<br>to hold an official ceremony to say that a building or an object has a special purpose or is special to the memory of a particular person | de-(一再等加强意义), **dic(说, 言词)**, -ate(做, 使)<br><br>献出、奉献给 | **dedicate** oneself to public service                   | v. devote, inscribe, commit, pledge, bind, obligate, give, give over | 3   |
 | obsession                   | /əbˈseʃn/ | n. **痴迷, 着魔, 困扰**; 使人痴迷的人(或物) | n. the state in which a person’s mind is completely filled with thoughts of one particular thing or person in a way that is not reasonable or normal<br>a person or thing that somebody thinks about too much | ob-(对着, 朝向, 在前), **sess(坐)**, -ion(行为, 结果)<br><br>念念不忘的执念 | a growing **obsession**                              | n. fixation, ruling/consuming passion, passion, mania, idée fixe, compulsion, preoccupation, enthusiasm | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -190,3 +189,28 @@ The researchers started by testing Gareyev's \_\_\_\_\_\_\_\_; for example, he w
 > 常见陷阱: 细节错配
 > 直接原因: deal with ___ input 对应原文 process visual images, 空格修饰 input, 要填形容词 visual; 我填了 images
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Not only must the positions of each piece on every board be memorised, they must be recalled faithfully when needed, updated with each player's moves, and then reliably stored again, so the brain can move on to the next board.
+
+- **主干**：[Not only] + must + [the positions of each piece on every board] + be memorised, + they + must be recalled, updated, and stored again + [so the brain can move on to the next board]
+- **语法**：否定副词 Not only 置于句首触发部分倒装, 情态动词 must 提前至主语 the positions of each piece on every board 之前; 后半句省略 but also, 用三个并列过去分词 recalled、updated、stored 共享 must be 构成连续动作链
+- **读法**：句首见 Not only must 立刻反应是倒装, 吃掉主语 the positions ... 再接动词 be memorised; 逗号后顺着三个并行动作 recalled / updated / stored 一气读到 so 引出的目的
+- **隐意**：通过一连串层层递进的被动动作(memorised → recalled → updated → stored), 烘托同时下多盘盲棋近乎极限的脑力负荷
+- **译文**：不仅每个棋盘上每枚棋子的位置都必须牢记于心, 而且在需要时必须准确回想起来, 随着每位棋手的走法不断更新, 然后再可靠地重新存回记忆, 这样大脑才能转向下一个棋盘
+
+> With Gareyev lying down in the machine, Rissman looked at how well connected the various regions of the chess player's brain were.
+
+- **主干**：[With Gareyev lying down in the machine], + Rissman + looked at + [how well connected [the various regions of the chess player's brain] were]
+- **语法**：句首 With + 宾语 Gareyev + 现在分词 lying down 构成伴随状语; 主句动词 looked at 后接 how 引导的宾语从句, 副词短语 well connected 被 how 牵引提前至主语之前, 形成 how + 表语 + 主语 + 系动词 were 的语序
+- **读法**：With 开头整块当作“当加列耶夫躺在仪器里时”背景带过; 遇到 looked at how well connected 先记下“连接得有多紧密”, 再把后面的长主语 the various regions ... 补进来看完 were
+- **译文**：当加列耶夫躺在扫描仪器中时, 里斯曼观察了这位棋手大脑各个区域之间的连接紧密程度
+
+> Though the results are tentative and as yet unpublished, the scans found much greater than average communication between parts of Gareyev's brain that make up what is called the frontoparietal control network.
+
+- **主干**：[Though the results are tentative and as yet unpublished], + the scans + found + [much greater than average communication between parts of Gareyev's brain [that make up what is called the frontoparietal control network]]
+- **语法**：Though 引导让步状语从句; 主句宾语 communication 前用形容词短语 much greater than average 作前置修饰; that 引导定语从句修饰 parts of Gareyev's brain, 从句内部又嵌套融合关系 what is called ... 作 make up 的宾语
+- **读法**：先顺读让步句“尽管结果初步且未发表”, 进主句抓主干 the scans found communication between parts, 见 that make up what is called 直接顺读为“这些脑区构成了所谓的……”
+- **隐意**：先用 tentative and as yet unpublished 主动降调表学术审慎, 再抛出远高于常人的脑区连接度, 形成“结论尚早却已显惊人”的张力
+- **译文**：尽管这些结果尚属初步且还未发表, 但扫描显示, 加列耶夫大脑中构成所谓“额顶控制网络”的各区域之间的信息交流远高于平均水平

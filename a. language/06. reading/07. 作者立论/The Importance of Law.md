@@ -50,7 +50,6 @@
 | disaffection          | /ˌdɪsəˈfekʃn/ | n. 不满 | n. the feeling of being no longer satisfied with your situation, organization, belief, etc. and therefore not supporting it | dis-(分开, 分离), af-(到, 朝, 向), **fect(做)**, -ion(行为, 结果)<br><br>对当权者心存不满的情绪 | growing social **disaffection**              | n. dissatisfaction, disgruntlement, discontent, restlessness, frustration, alienation, estrangement, disloyalty | 0 |
 | clarity               | /ˈklærəti/ | n. **清晰, 清楚, 明确**; 清晰的思维(或理解)能力; (画面, 物质或声音的)清晰, 清楚, 清澈 | n. the quality of being expressed clearly<br>the ability to think about or understand something clearly<br>if a picture, substance or sound has clarity, you can see or hear it very clearly, or see through it easily | **clar(清楚, 明白)**, -ity(性质, 状态)<br><br>水一样透明、看得清楚的程度 | greater **clarity** of thought               | n. lucidity, sharpness, limpidity, lucidness, clearness, perspicuity, intelligibility, comprehensibility | 0 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -97,3 +96,29 @@
 | writing | drafting |
 
 # 错题记录
+
+# 语法拆解
+
+> The universal standard of whether something is socially tolerated is progressively becoming whether it is legal, rather than something that has always been considered acceptable.
+
+- **主干**：[The universal standard of whether ...] + is progressively becoming + [whether it is legal], rather than [something that ...]
+- **语法**：主语中心词 standard 后接 of whether ... 介词宾语从句, 表语同样是 whether ... 名词性从句, 构成“是否 A 变成是否 B”的对称框架; rather than 引出被替代的旧标准, 其后接 that 定语从句
+- **读法**：把 of whether ... 整块打包贴在 standard 上, 见到 is progressively becoming 切开主表, 后面 whether it is legal 为新标准, rather than 后顺读为被取代的旧标准
+- **隐意**：progressively becoming 搭配 rather than, 隐含社会评判标准正从“约定俗成的习惯”向“成文法律”悄然迁移的趋势
+- **译文**：衡量某事是否为社会所容忍的普遍标准, 正逐渐变成它是否合法, 而不是它是否一向被认为可以接受
+
+> In a system with so much law, lawyers do a great deal not just to vindicate the rights of citizens and organisations but also to help develop the law through legal arguments, some of which are adapted by judges to become laws.
+
+- **主干**：[In a system ...] + lawyers + do + a great deal + [not just to ... but also to ..., some of which ...]
+- **语法**：not just to ... but also to ... 并列不定式作目的状语, 递进呈现律师的双重作用; 句尾 some of which 引导非限制性定语从句, which 指代前面的 legal arguments
+- **读法**：跳过句首介词短语, 抓住主干 lawyers do a great deal, 随后把 not just to ... 和 but also to ... 当两项并列目的顺读; 见 some of which 直接译作“其中一些”衔接后半句
+- **隐意**：用 not just ... but also ... 打破公众“律师只是帮人打官司维权”的狭隘印象, 暗指律师也是法律演进的推动者
+- **译文**：在法律如此繁多的体系中, 律师承担了大量工作, 不仅要维护公民和组织的权利, 还要通过法律辩论推动法律发展, 其中部分论点会被法官采纳并最终成为法律
+
+> But, in general, it is no more just to say that lawyers are bad because they make a living from people’s problems than it is to make the same accusation in respect of nurses or IT consultants.
+
+- **主干**：it + is no more just + [to say that ...] + than + it + is + [to make the same accusation ...]
+- **语法**：形式主语 it 搭配 no more A than B 比较否定结构, 意为“说 A 与说 B 同样不公道”; 两端均为不定式真正主语 to say ... 与 to make ..., 形成类比反驳
+- **读法**：见到 it is no more just to ... than it is to ..., 立刻在大脑里套用“前者和后者同样不公道”的模具, 直接把前后两个不定式塞进去比对即可
+- **隐意**：借“护士和 IT 顾问也靠解决他人麻烦谋生却不受指责”的常识, 反衬公众对律师的道德指责属于双重标准
+- **译文**：但总体而言, 仅凭律师靠解决人们的麻烦谋生就说他们不好, 这与对护士或 IT 顾问提出同样指责一样有失公允

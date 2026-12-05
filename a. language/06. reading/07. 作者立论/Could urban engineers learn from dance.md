@@ -54,7 +54,6 @@ Observing the choreographer Wayne McGregor, cognitive scientist David Kirsh desc
 | outcome                        | /ˈaʊtkʌm/ | n. 结果, 效果 | n. the result or effect of an action or event | out-(出, 外, 远), **come(来)**<br><br>事情发展到最后的结果 | desired **outcome** of the experiment           | n. result, end result, consequence, net result, upshot, effect, after-effect, aftermath | 0   |
 | expertise            | /ˌekspɜːˈtiːz/ | n. 专门知识, 专门技能, 专长 | n. expert knowledge or skill in a particular subject, activity or job | ex-(出, 向外), **per(试验, 尝试)**, t(连接字母), -ise(性质, 状态)<br><br>深入钻研得来的专长 | demonstrate high scientific **expertise**      | n. skill, skilfulness, expertness, prowess, proficiency, competence, knowledge, command | 3   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -169,3 +168,29 @@ An unintended effect is to create psychological difficulties in crossing the roa
 > 常见陷阱: 未作答(时间不足)
 > 直接原因: transport 定位 E 段 decrease opportunities for healthy transport, 空格修饰 transport 填 healthy; 没有作答
 > 破局法则: 应急抢分
+
+# 语法拆解
+
+> That is not to suggest everyone should dance their way to work, however healthy and happy it might make us, but rather that the techniques used by choreographers to experiment with and design movement in dance could provide engineers with tools to stimulate new ideas in city-making.
+
+- **主干**：That + is + not to suggest [...] + but rather + [that the techniques (used by choreographers ...) could provide engineers with tools (to stimulate ...)]
+- **语法**：not to suggest A ... but rather that B 构成“不是说……而是说……”的对比表语结构; 中间插入 however healthy and happy it might make us 作让步状语; that 从句内 used by choreographers ... 作过去分词后置定语, 其中 experiment with 和 design 共享宾语 movement
+- **读法**：见 That is not to suggest 先排除字面意思, 跳过两逗号间的 however 让步块, 盯紧 but rather that 后的真主干: the techniques ... could provide engineers with tools
+- **隐意**：先用轻巧的让步句消解读者对“边跳舞边上班”的字面误解, 再顺势推出核心立论, 增强说服力
+- **译文**：这并不是要建议每个人都跳着舞去上班(尽管这可能会让我们既健康又快乐), 而是指编舞者在舞蹈中用来试验和设计动作的技巧, 能够为工程师提供在城市营造中激发新思路的工具
+
+> What seems entirely predictable and controllable on screen has unexpected results when translated into reality.
+
+- **主干**：[What seems entirely predictable and controllable on screen] + has + unexpected results + [when translated into reality]
+- **语法**：句首 What 为融合关系(= the thing that)引导主语从句; 句末 when translated into reality 为省略了主语和 be 动词的状语从句(= when it is translated into reality)
+- **读法**：句首见 What 按“在屏幕上看似完全可预测且可控的东西”顺读, 撞到第二个动词 has 断开接主干结果, 末段 when translated 按“一旦落到现实中”自然收束
+- **隐意**：不写 but, 靠 on screen ↔ reality、predictable and controllable ↔ unexpected 构成尖锐隐性反差, 讽刺过度依赖电脑模型的盲区
+- **译文**：在屏幕上看似完全可预测且可控的设计, 一旦转化为现实, 往往会产生意想不到的结果
+
+> If their designers had had the tools to think with their bodies — like dancers — and imagine how these barriers would feel, there might have been a better solution.
+
+- **主干**：[If their designers had had the tools to think ... and imagine ...], there + might have been + a better solution
+- **语法**：与过去事实相反的虚拟条件句: 从句用过去完成时 had had(前一个 had 为助动词, 后一个为实义动词“拥有”), 主句用 might have been; 破折号内 like dancers 为插入比喻, and 并列连接两个不定式 to think 和 [to] imagine
+- **读法**：见到 If ... had had 立刻切换虚拟语气频道(“要是当初有的话”), 跳过破折号插入语, 顺读并列动作 think ... and imagine ..., 到主句 there might have been 落定反事实推论
+- **隐意**：借过去虚拟语气暗含对既有工程设计缺陷的惋惜与批评, 指出缺乏“身体感知”才是病根
+- **译文**：如果这些护栏的设计者当初拥有像舞者那样用身体去思考的工具, 并能设身处地想象这些障碍物带给人的感受, 或许就会有更好的解决方案

@@ -71,7 +71,6 @@ The sisters collected French Impressionist paintings ==at a time== when such art
 | lasting                       | /ˈlɑːstɪŋ/ | adj. 继续存在的, 持久的, 耐久的 | adj. continuing to exist or to have an effect for a long time | **last(持续)**, -ing(…的)<br><br>历时长久、保持很久的 | a **lasting** legacy                                     | adj. enduring, long-lasting, long-lived, lifelong, abiding, continuing, remaining, long-term | 0   |
 | legacy                  | /ˈleɡəsi/ | n. 遗产, 遗赠财物; **遗留影响, 后遗症**<br><br>adj. (计算机系统或产品)已停产的, 老化的, 老式的; 具有传承意义的, 影响深远的 | n. money or property that is given to you by somebody when they die<br>a situation that exists now because of events, actions, etc. that took place in the past<br>adj. used to describe a computer system or product that is no longer available to buy but is still used because it would be too difficult or expensive to replace it<br>created to be remembered and to have an effect that continues into the future | **leg(读, 言; 收, 选择)**, -acy(性质, 状态)<br><br>留给后人的遗产 | leave a lasting economic **legacy**                  | n. bequest, consequence, inheritance, heritage, bequeathal, bestowal, benefaction, endowment | 3 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -147,3 +146,29 @@ Hugh Blaker opposed the Davies sisters' decision to buy art by French Impression
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文 had a hand in the decision 是习语, 意为参与了这个决定, 与题干 opposed 相反, 应判 FALSE; 我不确定这个习语, 判成 NOT GIVEN
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> While it was long assumed that these men were largely responsible for the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process.
+
+- **主干**：[While it was long assumed that these men were largely responsible ...], + it + has recently been accepted + [that Gwendoline and Margaret retained a far more active role in the process]
+- **语法**：While 引导让步状语从句, 前后两个分句镜像使用形式主语 it + 被动语态 + that 真正主语从句(it was long assumed that ... 与 it has recently been accepted that ...), 形成规整的今昔观点对照
+- **读法**：句首见 While 按“尽管”起调, 遇到 it was long assumed that 直接译为“长期以来人们认为……”; 逗号后见 it has recently been accepted that 对应译为“但近来人们已认可……”
+- **隐意**：借 was long assumed(过去长期臆断)与 has recently been accepted(近期学界认可)的时态及动词对立, 纠正了长期以来低估两位女性收藏家自主性的偏见
+- **译文**：尽管长期以来人们都认为姐妹俩藏品的风格主要由这些男性顾问决定, 但近来学界已普遍认可, 格温多琳和玛格丽特在整个过程中其实保持着积极得多的主导作用
+
+> Quite simply, high quality Old Master works were, if not beyond their means, then beyond what they were willing to pay for them.
+
+- **主干**：[High quality Old Master works] + were + [if not beyond their means, then beyond what they were willing to pay for them]
+- **语法**：系动词 were 后插入 if not A, then B 递进/修正结构(if not beyond their means, then beyond ...), 宾语为 what 引导的名词性从句 what they were willing to pay for them
+- **读法**：主干先读 high quality Old Master works were, 见 if not ... then ... 按“即便不算是……, 也超出了……”顺读, 最后把 what they were willing to pay 译成“她们愿意支付的价格”
+- **隐意**：用 if not ... then ... 做出精准让步与界定: 她们未必真的买不起古典大师画作, 只是不愿为之付出如此高昂的溢价, 暗含理性的消费尺度
+- **译文**：说白了, 高品质的古典大师画作即便不超出她们的财力, 也超出了她们愿意为此支付的价格
+
+> The sisters collected French Impressionist paintings at a time when such art was routinely ignored by individuals and institutions alike.
+
+- **主干**：The sisters + collected + French Impressionist paintings + [at a time when such art was routinely ignored by individuals and institutions alike]
+- **语法**：at a time when ... 为时间状语嵌套定语从句, 交代她们收藏行为的时代背景; 句尾 individuals and institutions alike 用 alike 后置强调“无论个人还是机构皆如此”
+- **读法**：前半句顺读主干“姐妹俩收藏了法国印象派画作”, 见 at a time when 按“正值这样一个时期: 当时……”顺下, 尾部的 alike 顺读作“无一例外”
+- **隐意**：不写 but, 靠 collected ↔ routinely ignored by individuals and institutions alike 的强烈反差, 侧面烘托姐妹俩超越时代眼光的先驱精神
+- **译文**：姐妹俩收藏法国印象派画作之时, 这类艺术作品无论在个人藏家还是公共机构眼中都普遍受到冷落

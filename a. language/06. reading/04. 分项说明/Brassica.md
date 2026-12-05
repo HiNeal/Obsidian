@@ -119,3 +119,29 @@
 > 常见陷阱: 细节错配
 > 直接原因: 原文 oilseed rape has become important in research being carried out in the area of plant breeding, used for ___ on plant breeding 对应 research; 我填了后面的 area, 回填 used for area 不通
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> The ease with which wild cabbage can be adapted by selective breeding was demonstrated in 1860, when researchers at Cirencester Agricultural College in the UK used simple selection experiments to produce broccoli and other cabbage-like species from wild cabbages found on the English coast.
+
+- **主干**：[The ease with which wild cabbage can be adapted by selective breeding] + was demonstrated + in 1860, + [when researchers ... used simple selection experiments to produce ...]
+- **语法**：介词 + 关系代词 with which 引导定语从句修饰 The ease(还原为 can be adapted with ease), 整块构成超长主语直到 was demonstrated 才出谓语; 逗号后 when 引导非限制性定语从句展开 1860 年的实验, 句尾 found on the English coast 为过去分词后置定语修饰 wild cabbages
+- **读法**：句首见 The ease with which ... 直接读成“野生甘蓝被选择性育种改造的容易程度”, 撞到 was demonstrated 断开; 见 , when 顺读作“当时研究者们……”, 句尾 found on ... 顺译为“产自英国海岸的”
+- **隐意**：""
+- **译文**：1860 年的一场实验证明了通过选择性育种改造野生甘蓝是多么容易: 当时英国赛伦塞斯特农学院的研究人员利用简单的选育实验, 从英国海岸生长的野生甘蓝中培育出了西兰花及其他类似卷心菜的品种
+
+> However, kales are not well suited to the continental climates of northern Europe, where headed cabbages, in which the leaves are tightly packed together in the form of a ball, were found to be better at tolerating cold conditions.
+
+- **主干**：Kales + are not well suited to + the continental climates of northern Europe, + [where headed cabbages (, in which the leaves are tightly packed ...,) were found to be better at tolerating cold conditions]
+- **语法**：双重嵌套定语从句: where 引导非限制性定语从句修饰 northern Europe, 该从句的主语 headed cabbages 刚出现, 就被 in which 引导的另一层非限制性定语从句拦腰截断, 直到 were found to be ... 才接回谓语
+- **读法**：先读主干“羽衣甘蓝不适应北欧大陆性气候”; 见 where headed cabbages 记下主语“结球甘蓝”, 把夹在两个逗号间的 in which ... 当作结构说明快速读完, 立刻接上 were found to be better at ...
+- **隐意**：借 not well suited ↔ better at tolerating cold conditions 交代地理气候如何驱动物种替代: 羽衣甘蓝耐不住北欧大陆性气候, 结球甘蓝由此胜出
+- **译文**：然而, 羽衣甘蓝并不太适应北欧的大陆性气候, 在那里, 叶片紧密包裹成球状的结球甘蓝被发现更能耐受寒冷环境
+
+> This last is a clue to their common ancestry: it is the chemicals in mustard oils, which were evolved to protect the Brassicas from attack by insects, that give them their distinctive smell and taste.
+
+- **主干**：This last + is + a clue to their common ancestry: + it is + [the chemicals in mustard oils (, which were evolved to protect ...)] + that give + them their distinctive smell and taste
+- **语法**：This last 回指前句末尾最后一项(mustard); 冒号后是 it is ... that ... 强调句, 被强调主语 the chemicals in mustard oils 与 that 之间被非限制性定语从句 which were evolved to ... 隔开
+- **读法**：冒号前先认出 This last 指前文最后提到的芥菜; 冒号后见 it is ... 立刻预判后文必有 that, 把中间的 , which were evolved to ..., 当作进化原因的插话打包, 撞见 that give 接回主干
+- **隐意**：""
+- **译文**：最后提到的这种植物正是它们拥有共同祖先的线索: 正是芥子油中的化学物质——它们最初进化出来是为了保护芸薹属植物免受昆虫侵害——赋予了这些植物独特的气味与风味

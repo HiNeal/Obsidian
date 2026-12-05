@@ -48,7 +48,6 @@
 | prose       | /prəʊz/ | n. 散文 | n. writing that is not poetry | 不分行的平实文字 | written in readable **prose**                                         |  | 1 |
 | respectively | /rɪˈspektɪvli/ | adv. 分别, 各自, 顺序为, 依次为 | adv. in the same order as the people or things already mentioned | re-(回, 向后), **spect(看)**, -ive(…的), -ly(…地)<br><br>各自、分别 | published in two years **respectively** |  | 3 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -131,3 +130,29 @@
 > 常见陷阱: 主体混淆
 > 直接原因: G 段 After her death, her husband, Murry, took on the task of editing and publishing her works, 空格 Mansfield's ___ 要填身份词 husband; 我填了 Poems
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would take up professionally.
+
+- **主干**：Mansfield + recommenced + playing the cello, + [an occupation that (she believed, during her time at Queen's,) she would take up professionally]
+- **语法**：an occupation ... 作前面 playing the cello 的同位语; 定语从句 that she believed, during her time at Queen's, she would take up professionally 中, she believed 是嵌套主句, 夹入时间插入语 during her time at Queen's, 关系代词 that 实际作从句 take up 的宾语
+- **读法**：主句读完 playing the cello 后, 见 an occupation that 顺读作“一项职业”; 遇到 she believed, during her time at Queen's 当插入背景打包, 接着直接读出“她会以之为职业”
+- **隐意**：特意用 she believed, during her time at Queen's 限定时间与主观想法, 不写 but 却暗含“她当时以为自己会走职业大提琴手路线, 后来人生却转向了文学写作”的隐性反差
+- **译文**：曼斯菲尔德重新开始拉大提琴, 在女王学院就读期间, 她一度相信自己会将此作为职业
+
+> After finishing her schooling in England, she returned to her New Zealand home in 1906, only then beginning to write short stories in a serious way.
+
+- **主干**：[After finishing her schooling in England], + she + returned to + her New Zealand home in 1906, + [only then beginning to write short stories in a serious way]
+- **语法**：句首 After finishing ... 为时间状语; 主句后逗号接 only then beginning to write ... 为现在分词作结果/伴随状语, only then 强调时间上的滞后与转折点
+- **读法**：先顺读背景 After finishing ... 和主干 she returned ... in 1906; 见逗号后 only then beginning 顺译作“直到那时才开始……”
+- **隐意**：不写 but, 靠 only then 暗指她在英国求学及此前的岁月里并未真正严肃地投入短篇小说创作, 回到新西兰的 1906 年才是起点
+- **译文**：在英国完成学业后, 她于 1906 年回到新西兰家中, 直到那时才开始认真创作短篇小说
+
+> There she wrote eight stories including Miss Brill and The Daughters of the Late Colonel, the latter of which she pronounced to be “…the only story that satisfies me to any extent”.
+
+- **主干**：There she + wrote + eight stories (including A and B), + [the latter of which she pronounced to be “...the only story that satisfies me to any extent”]
+- **语法**：the latter of which 引导非限制性定语从句, 精准回指前文两部作品中的后一部(The Daughters of the Late Colonel); 从句中 the latter of which 作动词 pronounced 的宾语, 构成 pronounce X to be Y 结构, 引号内含 that 引导的定语从句
+- **读法**：主句顺读她写了八篇故事并列举两篇; 见 the latter of which 立刻锁定第二篇作品, 顺读作“对于后者, 她宣称它是……”
+- **隐意**：借 the only story 和 to any extent 的双重限定语气, 透露出曼斯菲尔德对自身创作极为苛刻的完美主义标准
+- **译文**：在那里, 她创作了八篇小说, 包括《布里尔小姐》和《已故上校的女儿们》, 她称后者是“……唯一在某种程度上令我满意的故事”

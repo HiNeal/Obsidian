@@ -80,7 +80,6 @@ Today, the US frozen food industry has a ==turnover== of over $67 billion annual
 | cafeteria        | /ˌkæfəˈtɪəriə/ | n. 自助餐厅, 自助食堂 | n. a restaurant where you choose and pay for your meal before you carry it to a table. Cafeterias are often found in factories, colleges, hospitals, etc. | cafet(咖啡), -eria(场所)<br><br>自己拿餐盘挑菜的自助食堂 | lunch at the hospital **cafeteria**           | n. self-service restaurant, canteen, cafe, restaurant, buffet | 0   |
 | represent                 | /ˌreprɪˈzent/ | v. 代表; 作为…的代言人, 维护…的利益; 代表…参赛; 象征, 是…的象征, 代表; **是, 等于, 相当于** | v. to be a member of a group of people and act or speak for them at an event, a meeting, etc.<br>to act or speak officially for somebody and defend their interests<br>to take part in a sports event for a particular country, city, etc.<br>to be a symbol of something<br>to be something | re-(再次, 重新), pre-(先于, 预先), **sent(存在, 本质)**<br><br>替人站出来代表 | **represent** abstract concepts                | v. symbolize, stand for, depict, describe as, constitute, be a typical sample of, play for, be elected by | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -157,3 +156,29 @@ Swanson Foods developed a new style of container for the launch of the TV Dinner
 > 常见陷阱: 事实矛盾
 > 直接原因: 第 10 段 TV Dinner 装在 segmented aluminum tray 里, 而且是航空公司用过的同一种托盘, 与题干 a new style of container 矛盾, 应判 FALSE; 我判成 NOT GIVEN
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> This preserved their nutritional value—if not their aesthetic appeal.
+
+- **主干**：This + preserved + their nutritional value — [if not their aesthetic appeal]
+- **语法**：破折号后 if not 为让步/转折省略结构(= even if it did not preserve), 直接否定后面的名词短语 their aesthetic appeal
+- **读法**：先读完主干“这保留了营养价值”, 见到破折号加 if not 直接转译为“即使没保住……/尽管谈不上……”
+- **隐意**：不写 but, 靠破折号加 if not 制造轻巧反差, 既肯定营养保留, 又调侃卖相不佳
+- **译文**：这种方法保留了土豆的营养价值——尽管没能保住它们的美观卖相
+
+> In the early 1800s, ship owners from Boston, USA, had enormous blocks of Arctic ice towed all over the Atlantic for the purpose of food preservation.
+
+- **主干**：[In the early 1800s], [ship owners from Boston, USA] + had + [enormous blocks of Arctic ice] + towed + [all over the Atlantic...]
+- **语法**：核心为使役结构 have + 宾语(enormous blocks of Arctic ice) + 过去分词(towed), 表示“让冰块被拖运”, 而非过去完成时或“拥有”
+- **读法**：看到 had 后紧跟超长名词短语, 先别急着译成“有”, 往后扫到过去分词 towed 立刻按“让人把……拖运到……”顺读
+- **隐意**：enormous blocks 和 all over the Atlantic 凸显当时跨洋运冰的巨大成本与折腾, 暗衬后文人造冰的革命性
+- **译文**：19 世纪初, 美国波士顿的船东为了保存食物, 雇人将巨大的北极冰块拖运到大西洋各地
+
+> He developed quick-freezing techniques that reduced the damage that crystals caused, as well as the technique of freezing the product in the package it was to be sold in.
+
+- **主干**：He + developed + [quick-freezing techniques that...] + as well as + [the technique of freezing the product in the package it was to be sold in]
+- **语法**：developed 后由 as well as 连接两个并列宾语; 前一宾语嵌套两层 that 定语从句(that reduced... 和 that crystals caused); 后一宾语结尾 it was to be sold in 为省略关系词 that 的定语从句, 介词 in 悬尾, be to be sold 表“预定将要被售卖”
+- **读法**：先抓 He developed A as well as B; 读到 the package 后面紧跟主谓 it was to be sold in, 直接顺读成“装在它即将用来售卖的包装里”
+- **隐意**：""
+- **译文**：他研发了能够减少冰晶破坏的速冻技术, 以及把产品直接放在待售包装中进行冷冻的技术

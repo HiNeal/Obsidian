@@ -85,3 +85,37 @@ Like this. Only they are bigger. And there are lots of trees.
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> After thousands of interactions with young people often barely old enough to talk, Piaget began to suspect that behind their cute and seemingly irrational utterances were thought processes that had their own kind of order and their own special logic.
+
+- **主干**：Piaget + began to suspect + [that behind their cute and seemingly irrational utterances were thought processes (that had their own kind of order and their own special logic)]
+- **语法**：宾语从句 that 内部发生完全倒装: 地点介词短语 behind their cute and seemingly irrational utterances 提前, 真正主语 thought processes 后置在系动词 were 之后, 以便自然衔接其后的定语从句 that had ...
+- **读法**：主句抓 Piaget began to suspect that; 进从句见介词短语 behind ... 紧跟动词 were, 立刻识别为倒装, 顺读作“在……背后存在着……”, 再顺接最后的定语从句
+- **隐意**：不写 but, 靠 seemingly irrational ↔ own kind of order / special logic 制造表象与本质的强烈反差, seemingly 一词提前暗示“只是表面显得不合逻辑”
+- **译文**：在与常常刚学会说话的幼童进行了数千次互动后, 皮亚杰开始怀疑, 在他们可爱而看似毫无逻辑的话语背后, 隐藏着自成秩序、独具逻辑的思维过程
+
+> He has been revered by generations of teachers inspired by the belief that children are not empty vessels to be filled with knowledge (as traditional pedagogical theory had it) but active builders of knowledge—little scientists who are constantly creating and testing their own hypotheses about the world.
+
+- **主干**：He + has been revered + by generations of teachers + [inspired by the belief that children are not empty vessels ... but active builders of knowledge—little scientists who ...]
+- **语法**：过去分词短语 inspired by the belief 作后置定语修饰 teachers; belief 后接同位语从句 that ..., 内部采用 not A ... but B 对照结构, 中间插入括号评注 (as traditional pedagogical theory had it), 破折号后 little scientists who ... 作 active builders 的同位语展开解释
+- **读法**：主句先抓 He has been revered by generations of teachers; 见 inspired by the belief that 顺读信念内容, 抓住 not empty vessels ... but active builders 骨架, 括号略读, 破折号当“也就是”顺下
+- **隐意**：借括号中的 traditional pedagogical theory had it 划清“传统灌输观”与“皮亚杰建构观”的界限, 突出其教育理念的颠覆性
+- **译文**：他深受一代代教师的敬仰, 这些教师都受到这一信念的启发: 儿童并非等待被灌输知识的空容器(如传统教育理论所认为的那样), 而是知识的主动建构者——是不断提出并检验自己关于世界假设的小科学家
+
+> What Piaget was after was a theory that the wind dialogue demonstrated coherence, ingenuity and the practice of a kind of explanatory principle (in this case by referring to body actions) that stands young children in very good stead when they don’t know enough or don’t have enough skill to handle the kind of explanation that grown-ups prefer.
+
+- **主干**：[What Piaget was after] + was + a theory + [that the wind dialogue demonstrated coherence, ingenuity and the practice of a kind of explanatory principle (that stands young children in very good stead when ...)]
+- **语法**：融合关系 What Piaget was after 整块作主语(= the thing that Piaget was after); 表语 a theory 后接同位语从句 that ..., 从句内部再嵌套两层定语从句(that stands young children in very good stead 修饰 explanatory principle; that grown-ups prefer 修饰 explanation)以及 when 引导的时间状语从句
+- **读法**：句首见 What 按“皮亚杰所追求的”顺读, 吃掉第一个 was, 撞到第二个 was 断开进主干; 之后遇到每个 that 都按“也就是/这种原则能……”逐层向后展开, 括号当举例快扫
+- **隐意**：通过 when they don’t know enough ... 和 grown-ups prefer 的对比, 隐晦表达儿童的解释策略并非低劣, 而是在自身认知边界内非常管用的务实机制
+- **译文**：皮亚杰所追求的是一种理论, 用来说明关于风的对话展现了连贯性、巧思以及对某种解释原则的运用(在此例中是借助身体动作来类比), 当幼童知识不足或缺乏能力驾驭成年人偏好的那种解释方式时, 这种原则对他们非常管用
+
+> But for those, like me, who still see Piaget as the giant in the field of cognitive theory, the difference between what the baby brings and what the adult has is so immense that the new discoveries do not significantly reduce the gap, but only increase the mystery.
+
+- **主干**：[For those (like me) who still see Piaget as the giant ...], + [the difference between what the baby brings and what the adult has] + is + so immense + [that the new discoveries do not significantly reduce the gap, but only increase the mystery]
+- **语法**：句首状语 for those ... who ... 中间插入 , like me, 表明作者立场; 主语 the difference between A and B 包含两个并列的 what 名词性从句(what the baby brings 与 what the adult has); 后半句为 so ... that ... 结果状语从句, 内含 not ... but only ... 转折结构
+- **读法**：先读立意背景 for those (like me) who ...; 进主干抓 the difference between A and B is so immense, 见 that 后顺读结果“以至于新发现并未缩小差距, 反而加深了谜团”
+- **隐意**：用 , like me, 直接亮明作者站队皮亚杰的个人立场, 并以 not significantly reduce the gap, but only increase the mystery 反击“新实验推翻了皮亚杰”的流行观点
+- **译文**：但对于像我这样仍将皮亚杰视为认知理论领域巨人的人来说, 婴儿与生俱来的认知与成年人所拥有的知识之间差距如此巨大, 以至于这些新发现并未显著缩小这一鸿沟, 反而徒增了其中的神秘感

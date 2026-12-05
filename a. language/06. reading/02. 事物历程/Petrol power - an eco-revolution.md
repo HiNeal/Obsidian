@@ -88,3 +88,29 @@ F Over time, the concentration of food production in the world's best locations 
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> While the convenience of modern methods of transportation is obvious, few people grasp their historical significance in terms of their beneficial impact on large cities and the health of residents.
+
+- **主干**：[While the convenience of modern methods of transportation is obvious], few people + grasp + [their historical significance in terms of...]
+- **语法**：句首 While 引导让步状语从句(= 虽然); 主句用 few people 构成隐性否定(“很少有人意识到”), 避免使用 not 却表达强烈否定
+- **读法**：句首见 While 紧跟正面常识 obvious, 立刻预判后半句要转折, 见到 few people 直接译为“很少有人真正理解……”
+- **隐意**：不写 but, 靠 While + obvious ↔ few people grasp 制造“表面显而易见 ↔ 深层意义被忽视”的经典议论文转折
+- **译文**：尽管现代交通方式的便利显而易见, 但很少有人理解它们在改善大城市面貌与居民健康方面的深远历史意义
+
+> The ability to deliver perishable goods, such as meat and dairy products, from locations that benefited from better soil and climate, put many farms located near cities out of business.
+
+- **主干**：[The ability to deliver perishable goods, such as..., from locations that...] + put + [many farms located near cities] + out of business
+- **语法**：超长主语 The ability to deliver... 中插入了 such as 举例块和 from locations that... 定语从句, 直到 put 才出现主句谓语(put... out of business); 宾语 many farms 后接过去分词短语 located near cities 作后置定语
+- **读法**：抓住开头 The ability 之后耐心一路跳过 to deliver... / such as... / from locations that..., 直到撞见真谓语 put... out of business 瞬间闭合主干
+- **隐意**：承接前文 Paradoxically, 揭示铁路进步竟意外击垮近郊农场、切断马粪销路, 反而加剧城市马粪危机的反常因果
+- **译文**：能够将肉类和乳制品等易腐商品从土壤与气候更优越的地区运送过来, 这一能力导致许多位于城市周边的农场纷纷倒闭
+
+> So, while the trains, cars and trucks of the early 20th century were noisy and polluting by today's standards, they were regarded as a significant improvement on what had gone before.
+
+- **主干**：So, [while the trains, cars and trucks... were noisy and polluting by today's standards], they + were regarded as + [a significant improvement on what had gone before]
+- **语法**：while 引导让步状语从句, by today's standards 限定评判视角; 主句结尾 what had gone before 为融合关系 what 引导的宾语从句(= the things that had existed before), 作介词 on 的宾语
+- **读法**：先顺读 while 让步块“按今天标准来看又吵又污染”, 接着抓主干“它们被视为重大进步”, 句末 on what had gone before 直接译成“相比此前的状况”
+- **隐意**：by today's standards ↔ what had gone before 制造时代坐标系切换, 隐含“不能脱离历史语境苛责早期燃油交通”的辩护立场
+- **译文**：因此, 尽管以今天的标准来看, 20 世纪初的火车、汽车和卡车既嘈杂又污染环境, 但在当时它们却被视为相较于以往状况的重大进步

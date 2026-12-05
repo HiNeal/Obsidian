@@ -88,7 +88,6 @@ The fact that geoglyphs can disappear easily, along with their associated ritual
 | import                                   | /ˈɪmpɔːt/ /ɪmˈpɔːt/ | n. 进口品, 输入的产品(或服务); (产品, 劳务的)进口, 输入, 引进; 重要性; 意思, 含意<br><br>v. **进口, 输入, 引进**; 传入; 导入, 输入, 移入 | n. a product or service that is brought into one country from another<br>the act of bringing a product or service into one country from another<br>importance<br>the meaning of something, especially when it is not immediately clear<br>v. to bring a product or service into one country from another<br>to bring an idea into one country or region from another<br>to get data from another program, changing its form so that the program you are using can read it | im-(向内, 进入), **port(携带, 运送)**<br><br>把货物运进本国 | luxury goods **imported** from overseas              | v. buy from abroad, bring from abroad, bring in, buy in, ship in, source from abroad<br>n. imported commodity, importation, importance, meaning, foreign commodity, non-domestic commodity, importing, introduction | 0   |
 | gesture                  | /ˈdʒestʃə(r)/ | n. 手势, 姿势, 示意动作; **(表明感情或意图的)姿态, 表示**<br><br>v. 做手势, 用手势表示, 用动作示意 | n. a movement that you make with your hands, your head or your face to show a particular meaning<br>something that you do or say to show a particular feeling or intention<br>v. to move your hands, head, face, etc. as a way of expressing what you mean or want | **gest(做, 管理; 携带, 承担)**, -ure(行为, 结果)<br><br>用手势比划出的动作 | make a polite welcoming **gesture**                   | n. signal, action, signalling, sign, signing, motion, motioning, wave<br>v. signal, make a gesture, make a sign, give a sign, sign, motion, wave, indicate | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -180,3 +179,29 @@ The fame of the Uffington White Horse is due to its size.
 > 常见陷阱: 细节错配
 > 直接原因: a representation of a Welsh goddess called ___ 要填女神名 Rhiannon; 我填的 carving 是雕刻本身, 回填后 called carving 不通
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> More controversial is the date of the enigmatic Long Man of Wilmington in Sussex.
+
+- **主干**：More controversial + is + [the date of the enigmatic Long Man of Wilmington in Sussex]
+- **语法**：表语前置引起的完全倒装结构(正常语序为 The date of ... is more controversial), 将比较级表语 More controversial 提到句首承接上文的白马年代话题
+- **读法**：句首见到“形容词比较级 + is + 名词”, 直接按“更有争议的是……”顺读, 不必回看调整语序
+- **隐意**：不写 but, 靠句首 More controversial 与前文刚刚重新测年的白马形成递进对比, 暗示威明顿长人的年代谜团更深
+- **译文**：更具争议性的是萨塞克斯郡神秘的威明顿长人的建造年代
+
+> The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must stretch back over millennia.
+
+- **主干**：[The fact that any ancient hill figures survive at all in England today] + is + testament to ... + [which, in one case at least, must stretch back over millennia]
+- **语法**：The fact that... 同位语从句整块作主语, 直到系动词 is 才出现谓语; any ... at all 强化“哪怕有任何一处留存”的语气; 句末 which 引导定语从句修饰 local customs and beliefs, 中间插入 in one case at least 限定范围
+- **读法**：见到 The fact that 一口气吃掉整个从句直到撞上动词 is 断开, 读到 which 后把 in one case at least 当作括号备注顺带读过, 直奔 must stretch back
+- **隐意**：用 any ... at all 与 must stretch back over millennia 形成反差: 既然草地会迅速覆盖地画, 如今竟还有遗存, 反证了当地习俗传承之惊人韧性
+- **译文**：如今英格兰竟然还有古老的山坡地画留存下来, 这一事实本身就证明了当地习俗和信仰的力量与延续性, 至少在某一案例中, 这种传统必然延续了数千年
+
+> Nevertheless, there are certain areas of the Vale of the White Horse, the valley containing and named after the enigmatic creature, from which an adequate impression may be gained.
+
+- **主干**：Nevertheless, there are + certain areas of the Vale of the White Horse + [the valley containing and named after ...] + [from which an adequate impression may be gained]
+- **语法**：there are 存在句作主干; 双逗号间的 the valley containing and named after... 是 the Vale of the White Horse 的同位语, 内部并列了现在分词 containing(主动) 与过去分词 named after(被动); from which 引导定语从句跨越同位语修饰前面的 certain areas
+- **读法**：读完 there are certain areas of the Vale 后, 把双逗号间的 the valley... 当作地名注释快速扫过, 遇到 from which 立刻回扣 areas, 按“从这些区域可以……”顺读
+- **隐意**：用 Nevertheless 承接前文“近看极难辨认”, 说明虽需俯瞰, 但地面仍有特定视角可窥全貌
+- **译文**：尽管如此, 在白马谷(即包含并得名于这一神秘图案的山谷)的某些区域, 人们仍能获得对它相当清晰的观感

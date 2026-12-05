@@ -42,3 +42,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> No sooner had one investigator found a relationship which appeared to be significant, than another discovered the opposite effect.
+
+- **主干**：No sooner + had + one investigator + found + [a relationship which appeared to be significant], than + another + discovered + the opposite effect
+- **语法**：否定副词短语 No sooner 置于句首引发部分倒装(had 提前至主语 one investigator 之前), 与后半句 than 构成固定搭配“一……就……” ; which appeared to be significant 修饰 relationship
+- **读法**：句首见 No sooner had 立马按“刚一……”起手, 顺读完前半句, 见到 than 自动转接“紧接着另一个人就……”
+- **隐意**：用“刚……就……”的紧迫节奏放大教育研究界结论朝令夕改、互相打架的荒诞感
+- **译文**：一位研究者刚发现某种看似显著的关联, 另一位研究者紧接着就得出了截然相反的结论
+
+> As the 1930s came to an end, it was partly the emergence of totalitarian regimes in Europe which led to a shift in interest in the United States away from attentiveness, with its emphasis on the authority of the teacher, and towards a scrutiny of authoritarianism itself.
+
+- **主干**：[As the 1930s came to an end], it was + [partly the emergence of totalitarian regimes in Europe] + which + led to + [a shift in interest... away from attentiveness, with..., and towards a scrutiny of authoritarianism itself]
+- **语法**：主句为强调句 it was ... which led to ... (强调原因 partly the emergence of totalitarian regimes in Europe); a shift in interest 后接由 away from A and towards B 构成的转向结构, 中间插入 with its emphasis... 补充解释 attentiveness 的实质
+- **读法**：先吃掉时间状语 As..., 见到 it was... which 直接提炼主干“正是极权政权的出现导致了兴趣转向”, 再把转向拆成“从 A(强调教师权威)转向 B(审视威权主义本身)”
+- **隐意**：partly 体现学术写作的谨慎归因, 而 away from authority ↔ towards scrutiny of authoritarianism 暗点政治气候如何重塑美国教育研究风向
+- **译文**：随着 20 世纪 30 年代接近尾声, 在某种程度上正是欧洲极权政权的出现, 促使美国的研究兴趣从强调教师权威的“专注度”转向了对威权主义本身的审视
+
+> Partly because of the disappointing results of the teacher-effectiveness research, and partly because of the general neglect in earlier work of the variables of actual classroom behavior, the decade 1960–70 produced a large number of studies of classroom processes, based on observation of teachers at work.
+
+- **主干**：[Partly because of... and partly because of...], the decade 1960–70 + produced + [a large number of studies of classroom processes], [based on observation of teachers at work]
+- **语法**：句首用两个并列原因状语 Partly because of... and partly because of... 蓄势, 其中第二个原因嵌套多重 of 修饰(neglect [in earlier work] of the variables of actual classroom behavior); 主句以无灵主语 the decade 1960–70 配动词 produced, 句末 based on... 作后置定语修饰 studies
+- **读法**：遇到句首两个 Partly because of... 别急着翻找主语, 按“部分由于 A, 部分由于 B”一路顺读, 到 the decade 1960–70 produced 才正式落到结果上
+- **隐意**：借 disappointing results 与 general neglect 双重归因, 暗指 60 年代课堂过程研究的兴起是对此前空泛研究的纠偏
+- **译文**：部分由于教师效能研究的结果令人失望, 部分由于早期研究普遍忽视了实际课堂行为的变量, 1960 至 1970 年这十年间涌现出大量基于观察教师实际授课的课堂过程研究

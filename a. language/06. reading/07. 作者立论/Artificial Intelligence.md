@@ -77,7 +77,6 @@ There are some crucial lessons here for everyone aiming to boost investments in 
 | amplify               | /ˈæmplɪfaɪ/ | v. **放大, 增强(声音等)**; 阐发, 充实(故事, 事情, 陈述等) | v. to increase something in strength, especially sound<br>to add details to a story, statement, etc. | **ampl(i)(宽, 大)**, -ify(…化, 做…)<br><br>把声音放大出去 | **amplify** weak electrical signals                  | v. louden, expand, make louder, turn up, increase, boost, step up, raise | 2 |
 | automate       | /ˈɔːtəmeɪt/ | v. 使自动化 | v. to use machines and computers instead of people to do a job or task | auto-(自己, 自动), **mat(动, 思)**, e(连接字母)<br><br>让机器自己动起来 | can be easily **automated**                                                                                              |  | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -203,3 +202,29 @@ Nowadays, the need to protect AI systems is always taken into account when they 
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文 AI security 是 an often overlooked topic, 与题干 always taken into account 矛盾, 应判 NO; 我判成 NOT GIVEN
 > 破局法则: 查绝对词
+
+# 语法拆解
+
+> This is the philosophy that, given enough data, machine learning algorithms can solve all of humanity's problems.
+
+- **主干**：This + is + the philosophy [that, (given enough data), machine learning algorithms can solve all of humanity's problems]
+- **语法**：that 引导同位语从句解释 philosophy 的具体内容; 过去分词短语 given enough data (= if they are given enough data) 作为条件状语插在 that 与从句主语之间, 拆开了引导词和主语
+- **读法**：读到 philosophy that 准备接解释内容, 看到两逗号夹住的 given enough data 当条件块“只要给够数据”顺读过去, 紧接着抓从句主干 machine learning algorithms can solve ...
+- **隐意**：用 all of humanity's problems 这种极端全称搭配 philosophy 一词, 暗讽“AI 万能论”过于天真且脱离现实
+- **译文**：这种理念认为, 只要拥有足够的数据, 机器学习算法就能解决全人类的所有问题
+
+> But what many politicians do not understand is that simply adding a neural network to a problem will not automatically mean that you'll find a solution.
+
+- **主干**：[What many politicians do not understand] + is + [that (simply adding a neural network to a problem) will not automatically mean (that you'll find a solution)]
+- **语法**：句首 what 引导主语从句(融合关系, 等于 the thing that); 表语从句 that 内部又嵌套动名词短语 simply adding ... 作主语, mean 后再接一层宾语从句 that you'll find ..., 形成三层嵌套
+- **读法**：句首见 what 先按“很多政客不明白的是”顺读, 撞到 is that 切入核心论断, 把 simply adding ... 整块当主语推向动词 will not automatically mean
+- **隐意**：simply 和 automatically 构成隐性批驳, 暗示政客把复杂问题想得过于机械和廉价
+- **译文**：但许多政客不明白的是, 仅仅给一个问题套上神经网络, 并不会自动意味着就能找到解决方案
+
+> All solutions come with a cost and not everything that can be automated should be.
+
+- **主干**：All solutions + come with + a cost + and + [not everything (that can be automated)] + should be [automated]
+- **语法**：not everything 构成部分否定(= 并非所有事物都……); that can be automated 作定语从句修饰 everything; 句末 should be 后省略了前文出现过的过去分词 automated, 避免重复
+- **读法**：and 后见 not everything 按“并非所有……”顺读, 吃掉定语从句 that can be automated, 撞到 should be 直接补全“都应该被自动化”收尾
+- **隐意**：不写 but, 靠 can(技术可行性) ↔ should(价值正当性) 制造强烈反差, 点出全篇核心警示
+- **译文**：所有解决方案都有代价, 而且并非所有能够自动化的事情都应该自动化

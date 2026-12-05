@@ -94,3 +94,29 @@ H Nevertheless, I ==confess== to being an optimist. My glass is generally half f
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Perhaps more important than the basic facts of risk are the varied perception of it.
+
+- **主干**：[Perhaps more important than the basic facts of risk] + are + [the varied perception of it]
+- **语法**：完全倒装句: 表语比较级结构 Perhaps more important than the basic facts of risk 提到句首以突出强调, 主语 the varied perception of it 置于系动词 are 之后(还原为 The varied perception of it is/are perhaps more important than ...)
+- **读法**：句首见形容词比较级 more important than ... 且后面紧跟系动词 are, 立刻识别为表语前置倒装, 按“或许比风险基本事实更重要的是……”顺读引出真正主语
+- **隐意**：把“对风险的多样认知”置于“风险本身的基本事实”之上, 暗示人类面对风险时主观心理往往压倒客观数据
+- **译文**：或许比风险本身的基本事实更重要的, 是人们对风险千差万别的认知
+
+> Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the mounting evidence showing the profound risks of not making change at the very core.
+
+- **主干**：[Such a period of change in the outside world] + is filled with + danger, [Grove notes], [precisely because it is so easy for executives to try to disregard ... or misinterpret the mounting evidence (showing ...)]
+- **语法**：Grove notes 为插入语标明观点来源; precisely because 引出原因从句, 内部用形式主语结构 it is so easy for executives to ...; 末尾现在分词短语 showing ... 作 evidence 的后置定语, 内含否定动名词 not making change
+- **读法**：先抓主干“外部世界的这类变革期充满危险”, 滑过插入语 Grove notes, 见 precisely because 顺读原因: 高管太容易忽视它或误读证据→这些证据表明核心不改的深层风险
+- **隐意**：用 so easy 揭示高管们在危机面前的惯性与盲视, 暗示真正的危险并非变化本身, 而是管理层拒绝直面变化
+- **译文**：格罗夫指出, 外部世界的这类变革期之所以充满危险, 正是因为高管们太容易试图对其视而不见, 或误读那些越来越多、揭示着不在核心层面求变所带来深重风险的证据
+
+> The distinction Cole cites is instructive here: one reason management and staff may not act is that they tend to focus on the potential gains of risking change (which they characterize as small), rather than on the catastrophic losses that risking change could prevent.
+
+- **主干**：[The distinction (Cole cites)] + is + instructive here: [one reason (management and staff may not act)] + is + [that they tend to focus on (the potential gains ...) rather than on (the catastrophic losses ...)]
+- **语法**：The distinction 后省略了关系代词 that(Cole cites 作定语从句); 冒号后展开解释, one reason 后同样省略关系副词 why; 表语从句内部用 rather than on ... 与前面的 on ... 构成介词短语平行对比, 括号内非限制性定语从句补充说明 gains 的主观定性
+- **读法**：冒号前快速读懂“科尔指出的这一区别很有启发”; 冒号后抓主干 one reason ... is that they tend to focus on A, 跳过括号补充, 见到 rather than on B 立刻做对照收尾
+- **隐意**：用 potential gains(且被主观矮化为 small) ↔ catastrophic losses 揭示组织不作为的心理偏差: 看轻收益却漏算了不改的惨痛代价
+- **译文**：科尔指出的这一区别在此颇具启发意义: 管理层和员工之所以可能按兵不动, 原因之一在于他们往往只盯着冒险求变可能带来的潜在收益(而且将其定性为微不足道), 而忽视了冒险求变所能避免的灾难性损失

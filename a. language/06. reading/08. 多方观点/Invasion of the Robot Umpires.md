@@ -293,3 +293,29 @@ In the past, \_\_\_\_\_\_\_\_ over strike calls were not uncommon, but today eve
 > 常见陷阱: 以偏概全
 > 直接原因: 末段引用 Noë 和 Russo, Russo 说 accuracy is not the answer, 目的是说明精确不等于乐趣, 对应 C; 原文并没有说人们对体育有不现实的期望, 我选了 B
 > 破局法则: 抓首尾主干剥离例子
+
+# 语法拆解
+
+> According to Sword, ABS was part of a larger project to make baseball more exciting since executives are terrified of losing younger fans, as has been the case with horse racing and boxing.
+
+- **主干**：[According to Sword], ABS + was + part of a larger project ..., [since executives are terrified of losing younger fans, as has been the case with ...]
+- **语法**：since 引导原因状语从句说明项目动机; 句尾 as has been the case with ... 中 as 为关系代词充当主语, 指代前面“失去年轻粉丝”这一整件事, 意为“正如在……上已经发生的那样”
+- **读法**：主干先看 ABS was part of a larger project to make baseball more exciting; 见 since 顺读原因, 末尾碰到 as has been the case with 直接套译“正如……所经历的那样”收尾
+- **隐意**：用 terrified 与赛马、拳击的类比, 暗点棒球联盟引入机器人裁判并非单纯追求判罚精准, 而是出于对这项运动衰落的深层焦虑
+- **译文**：据索德称, 自动好坏球系统是一个旨在让棒球更具观赏性的大型项目的一部分, 因为联盟高管非常害怕失去年轻球迷, 正如赛马和拳击运动所经历的那样
+
+> This type of baseball essentially hasn't existed since the 1960s, when the hundred-mile-an-hour fastball, which is difficult to hit and control, entered the game.
+
+- **主干**：This type of baseball + essentially hasn't existed + since the 1960s, [when the hundred-mile-an-hour fastball, which is ..., entered the game]
+- **语法**：when 引导非限制性定语从句补充说明 the 1960s; 从句主语 the hundred-mile-an-hour fastball 后紧跟 which 引导的非限制性定语从句, 将从句主语与谓语 entered 隔开
+- **读法**：主干读完 This type of baseball ... hasn't existed since the 1960s 后, 见 when 顺着时间往下走; 遇到 fastball 后先跨过双逗号间的 which 从句, 立刻接回谓语 entered the game
+- **隐意**：essentially hasn't existed since the 1960s 暗含一种怀旧与批评基调: 现代高速快球虽技术升级, 却反而扼杀了棒球原本的精彩对抗
+- **译文**：这种风格的棒球自 20 世纪 60 年代以来基本上已不复存在, 当时既难以击中又难以控制的时速百英里快球开始进入这项运动
+
+> Any rule that existed, they talked about changing—from changing the bats to changing the geometry of the field.
+
+- **主干**：[Any rule that existed (前置宾语)], they + talked about changing + [—from changing ... to changing ...]
+- **语法**：宾语前置结构: 原句正常语序为 they talked about changing any rule that existed, 作者把 changing 的宾语 Any rule that existed 提前至句首以强调改革讨论范围之广; 破折号后用 from ... to ... 举例具象化
+- **读法**：句首见名词块 Any rule that existed 后紧跟新主语 they, 立刻意识到这是宾语前置, 顺着读到 changing 时把句首那块自然塞回 changing 后面理解即可
+- **隐意**：宾语前置把“几乎无所不改的激进程度”顶到最前, 为下句“唯独选定机器人裁判”铺垫出强烈对比
+- **译文**：凡是现存的规则, 他们都讨论过要加以修改——从更换球棒到改变球场的几何布局

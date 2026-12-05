@@ -68,7 +68,6 @@ Finally, on the question of science fiction, Richardson pointed out that in mode
 | dystopian             | /dɪsˈtəʊpiən/ /dɪsˈtɒpɪk/ | adj. 反乌托邦的 | adj. typical of or featuring an imaginary place or state in which everything is extremely bad or unpleasant | dys-(坏, 不良), **top(o)(地方, 位置)**, -ian(…的)<br><br>理想崩坏后的黑暗社会 | lead to **dystopian** societies              | adj. nightmarish, terrifying, gloomy, hellish, Orwellian, dystopic, despotic, tyrannical | 1 |
 | envisage                  | /ɪnˈvɪzɪdʒ/ | v. 想象, 设想, 展望 | v. to imagine what will happen in the future | en-(进入, 包围), **vis(看)**, -age(总称, 费用)<br><br>展望、想象未来 | **envisage** a sustainable future                 | v. foresee, intend, imagine, predict, forecast, foretell, anticipate, expect | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -191,3 +190,29 @@ Rees and Wolpert share an opinion about the extent of \_\_\_\_\_\_\_\_
 > 常见陷阱: 无中生有
 > 直接原因: Rees 和 Wolpert 都认为机器的感知和识别能力 so far 还比不上人类, 对应 B advances made in machine intelligence so far; 题干没有谈到机器人探索太空, 我选了 A
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Richardson believes that our fear of machines becoming too advanced has more to do with human nature than anything intrinsic to the machines themselves.
+
+- **主干**：Richardson + believes + [that our fear (of machines becoming too advanced) + has more to do with + human nature + than anything (intrinsic to the machines themselves)]
+- **语法**：that 宾语从句的主语是 our fear, 后接 of + 动名词复合结构 (machines becoming too advanced) 作后置定语; 谓语用固定比较结构 have more to do with A than B, 其中 intrinsic to... 作后置定语修饰 anything
+- **读法**：进 that 从句后把 our fear of machines becoming too advanced 整体作主语, 抓住 has more to do with A than B 的对比骨架一路读完
+- **隐意**：借 more to do with human nature than... 拆穿表象: 人类对机器的恐惧实则是自我投射, 而非机器本身有多危险
+- **译文**：理查森认为, 我们对机器变得过于先进的恐惧, 更多与人性有关, 而非机器本身固有的任何特质
+
+> I think we should ensure that robots remain as no more than "idiot savants" lacking the capacity to outwit us, even though they may greatly surpass us in the ability to calculate and process information.
+
+- **主干**：I + think + [we should ensure that robots + remain as + no more than "idiot savants" (lacking...)] + [even though they may greatly surpass us...]
+- **语法**：ensure 后接 that 宾语从句, no more than 限定“仅仅是”, 现在分词短语 lacking... 作后置定语修饰 idiot savants; 逗号后 even though 引导让步状语从句形成对比
+- **读法**：先抓主句“确保机器人仅停留在……”, 遇 lacking 直接翻译为“缺乏……的”, 见 even though 切入让步对比块
+- **隐意**：用“白痴学者 (idiot savants)”限定机器人定位, 暗含防备心态: 允许它们算力碾压人类, 绝不允许它们拥有谋略与自主性
+- **译文**：我认为我们应该确保机器人仅仅停留在“白痴学者”的层面, 缺乏智胜我们的能力, 尽管它们在计算和信息处理能力上可能大大超越我们
+
+> In answer to the fourth question, 'What can science fiction tell us about robotics?', Rees replied, 'I sometimes advise students that it's better to read first-rate science fiction than second-rate science - more stimulating, and perhaps no more likely to be wrong.'
+
+- **主干**：Rees + replied + ['I sometimes advise students that it's better to read first-rate science fiction than second-rate science']
+- **语法**：引语内为形式主语结构 it's better to A than B; 破折号后省略主谓 (it is), 保留并列比较级形容词短语作补充说明, no more likely to... 意为“并不比对方更可能……”
+- **读法**：先抓引语主干“读一流科幻胜过读二流科学”, 遇破折号自动补出“前者更……且并不更可能出错”顺读下去
+- **隐意**：破折号后的 perhaps no more likely to be wrong 绵里藏针, 暗讽二流科学著作既无趣, 在准确性上也并不比一流科幻高明
+- **译文**：在回答第四个问题“科幻小说能告诉我们关于机器人技术的什么信息”时, 里斯答道: “我有时建议学生, 读一流的科幻小说比读二流的科学著作更好——更具启发性, 而且出错的可能性也许并不更高。”

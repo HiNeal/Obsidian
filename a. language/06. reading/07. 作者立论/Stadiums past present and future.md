@@ -112,7 +112,6 @@ Sporting arenas have always been central to the life and culture of cities. In e
 | acquire                       | /əˈkwaɪə(r)/ | v. **(通过努力, 能力, 行为表现)获得, 得到**; 购得, 获得, 得到 | v. to gain something by your own efforts, ability or behaviour<br>to obtain something by buying or being given it | ac-(到, 朝, 向), **quir(寻找, 询问)**, e(连接字母)<br><br>把东西一点点收入囊中 | **acquire** academic knowledge                 | v. obtain, come by, come to have, get, receive, gain, earn, win | 0   |
 | sustainable             | /səˈsteɪnəbl/ | adj. (对自然资源和能源的利用)不破坏生态平衡的, 合理利用的; **可持续的** | adj. involving the use of natural products and energy in a way that does not harm the environment<br>that can continue or be continued for a long time | sus-(在下, 从下支撑), **tain(持, 守)**, -able(可…的)<br><br>能够长久维持下去的 | foster **sustainable** economic development          |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -196,3 +195,29 @@ Sporting arenas have always been central to the life and culture of cities. In e
 > 常见陷阱: 无中生有
 > 直接原因: D 段两个负面特征是失去灵活性 less versatile 和 situated in suburban areas, not as accessible (less convenient locations); 我选对了 D, 漏选 C, 多选了 E, 材料不耐用原文没有
 > 破局法则: 跨段分散扫描
+
+# 语法拆解
+
+> Stadiums are among the oldest forms of urban architecture: vast stadiums where the public could watch sporting events were at the centre of western city life as far back as the ancient Greek and Roman Empires, well before the construction of the great medieval cathedrals and the grand 19th- and 20th-century railway stations which dominated urban skylines in later eras.
+
+- **主干**：Stadiums + are + among the oldest forms of urban architecture: [vast stadiums where ...] + were + at the centre of western city life + [as far back as ..., well before ...]
+- **语法**：冒号后展开解释; where 引导定语从句嵌入主语 vast stadiums 之后; as far back as 引出时间起点, well before 叠加对比更晚时期且末尾再接 which 定语从句修饰大教堂与火车站
+- **读法**：冒号前先收主干, 冒号后见 vast stadiums 紧跟 where 从句先打包作主语, 撞到 were 才进入谓语; well before 后把两类地标建筑整体按“……之前”顺读到底
+- **隐意**：借 well before 将体育场置于中世纪大教堂与近现代火车站之前, 暗抬体育场的历史辈分与城市核心地位
+- **译文**：体育场是最古老的城市建筑形式之一: 早在古希腊和古罗马帝国时期, 供公众观看体育赛事的宏大体育场就已处于西方城市生活的中心, 这远早于后来主导城市天际线的宏伟中世纪大教堂及 19、20 世纪的大型火车站的兴建
+
+> With the growing interest in conservation during the 19th century, it was converted back into an arena for the staging of bullfights, thereby returning the structure to its original use as a venue for public spectacles.
+
+- **主干**：[With the growing interest ...] + it + was converted back into + an arena + [thereby returning ...]
+- **语法**：With 短语前置交代时代背景与动因; 主句用被动语态 was converted back into 体现改造动作; thereby returning ... 为现在分词短语作结果状语, 逻辑主语即前面整件事
+- **读法**：句首 With 短语先当背景略过, 快速定位主干 it was converted back into an arena; 见到 thereby returning 直接顺译为“从而使其重归……”
+- **隐意**：converted back 与 returning ... to its original use 前后呼应, 暗示体育场历经千年变迁后功能闭环回归原点
+- **译文**：随着 19 世纪人们对古迹保护的兴趣日益浓厚, 它被改建回举办斗牛比赛的竞技场, 从而使这座建筑重归其作为公共奇观场所的最初用途
+
+> The phenomenon of stadiums as power stations has arisen from the idea that energy problems can be overcome by integrating interconnected buildings by means of a smart grid, which is an electricity supply network that uses digital communications technology to detect and react to local changes in usage, without significant energy losses.
+
+- **主干**：[The phenomenon of stadiums as power stations] + has arisen from + [the idea that ... smart grid, which is ... that uses ...]
+- **语法**：the idea 后接 that 同位语从句解释“何种理念”; 末尾逗号加 which 引导非限制性定语从句解释 smart grid, 其内部再嵌套 that 限制性定语从句说明其运作方式
+- **读法**：主干只看到 has arisen from the idea; 随后按层拆解: that 讲理念内容, which 解释什么是智能电网, 第二层 that 说明它怎么运作, 一路往右推进无需回看
+- **隐意**：without significant energy losses 隐含对传统电网能耗损耗的对比, 突出智能电网的技术优势
+- **译文**：体育场化身发电站这一现象源于一种理念, 即可以通过智能电网整合互联建筑来克服能源问题; 所谓智能电网, 是一种利用数字通信技术监测并响应局部用电变化、且不会造成显著能源损耗的供电网络

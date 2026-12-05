@@ -85,7 +85,6 @@ The readers of Yong's book must be prepared for a ==decidedly== ==unglamorous== 
 | manipulate         | /məˈnɪpjuleɪt/ | v. (暗中)控制, 操纵, 影响; **(熟练地)操作, 使用, 改变**; 正骨, 治疗脱臼 | v. to control or influence somebody/something, often in a dishonest way so that they do not realize it<br>to control, use or change something with skill<br>to move a person’s bones or joints into the correct position | **man(i)(手)**, **pul(一把, 充满)**, -ate(做, 使)<br><br>用手摆弄、操纵 | **manipulate** public opinion through media          | v. operate, massage, exploit, falsify, handle, work, control, use | 3 |
 | neonatal             | /ˌniːəʊˈneɪtl/ | adj. 新生儿的 | adj. connected with a child that has just been born | neo-(新), **nat(出生; 漂, 游)**, -al(…的)<br><br>与新生儿相关的 | **neonatal** intensive care                       |  | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -201,3 +200,29 @@ Yong's book contains more case studies than are necessary.
 > 常见陷阱: 无中生有
 > 直接原因: 原文只说部分案例 less appealing, 没有评价案例数量是否过多, 应判 NOT GIVEN; 我判成 NO
 > 破局法则: 常识归零
+
+# 语法拆解
+
+> What is amazing is that while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher – about 39 trillion.
+
+- **主干**：[What is amazing] + is + [that (while the number of human cells is about 30 trillion) the number of microbial ones is higher – about 39 trillion]
+- **语法**：融合关系 What is amazing 作主语从句; is 后接 that 引导表语从句, 内嵌 while 对比从句; ones 替代前文复数名词 cells 避免重复, 破折号后给出具体数字作同位补充
+- **读法**：句首 What is amazing 顺读为“令人惊奇的是”, 过 is that 后抓 while 两侧的核心对比: human cells 约 30 万亿, microbial ones 更高约 39 万亿
+- **隐意**：靠 while 串联 30 trillion 与 39 trillion 的数量反差, 颠覆“人体主要由人类细胞构成”的直觉认知
+- **译文**：令人惊奇的是, 虽然普通人身上的人类细胞数量约为 30 万亿个, 但微生物细胞的数量还要更高, 约为 39 万亿个
+
+> It wasn't until nearly two hundred years later that the research of French biologist Louis Pasteur indicated that some microbes caused disease.
+
+- **主干**：It wasn't until [nearly two hundred years later] that + [the research of French biologist Louis Pasteur] + indicated + [that some microbes caused disease]
+- **语法**：It wasn't until... that... 构成“直到……才……”的强调句型, 将时间状语 nearly two hundred years later 提前突出漫长间隔; that 引导的被强调主干中再嵌套宾语从句 indicated that...
+- **读法**：句首见 It wasn't until 直接按“直到……才”预设节奏, 吃掉时间块 nearly two hundred years later, 过 that 直接找真正动作 indicated that...
+- **隐意**：借 nearly two hundred years later 凸显人类从“看见微生物”到“发现其致病”之间的巨大时间差, 顺势铺垫后文“细菌坏名声其实来得很晚”的观点
+- **译文**：直到将近两百年后, 法国生物学家路易·巴斯德的研究才表明, 某些微生物会导致疾病
+
+> Among the less appealing case studies is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium.
+
+- **主干**：[Among the less appealing case studies] + is + one [about a fungus (that is wiping out... and that can be halted...)]
+- **语法**：介词短语 Among the less appealing case studies 提前引发完全倒装, 真正主语为 one(= one case study); 后面由 and 连接两个并列定语从句(that is wiping out... and that can be halted...), 共同修饰 a fungus
+- **读法**：句首见 Among... 预判倒装, 顺着 is 找到主语 one about a fungus, 后面把两个并列 that 当作关于这种真菌的“一毁一救”两条信息顺读下去
+- **隐意**：不写 but, 靠 wiping out entire populations ↔ halted by a rare microbial bacterium 制造“毁灭与拯救”的隐性反差, 呼应后文微生物世界的奇妙
+- **译文**：在那些不太讨喜的案例研究中, 有一个关于某种真菌的例子: 它正在成群消灭蛙类种群, 却能被一种罕见的微生物细菌遏制住

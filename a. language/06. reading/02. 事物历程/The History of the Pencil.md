@@ -121,3 +121,28 @@ the sticks are put into \_\_\_\_\_\_\_\_ in a wooden plank and another plank is 
 > 常见陷阱: 细节错配
 > 直接原因: 原文先说 Several long parallel grooves are cut into the planks, 再说 the sticks are inserted into these, these 指代 grooves, 题干问插进哪里填 grooves; 我只看到 planks 填了 wood
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Around 1560, an Italian couple named Simonio and Lyndiana Bernacotti made what are probably the first blueprints for the modern, wood-encased pencil.
+
+- **主干**：an Italian couple [named ...] + made + [what are probably the first blueprints for the modern, wood-encased pencil]
+- **语法**：过去分词 named ... 后置修饰主语; 融合关系代词 what(= the things that)引导宾语从句作 made 的宾语, 且因指代复数概念 blueprints, 从句谓语用复数 are
+- **读法**：主语跳过 named ... 人名, 见 made what are 直接按“做出了可能是首批……的东西”顺读, 不把 what 误读成疑问词
+- **隐意**：probably 一词留出历史考证的谨慎余地, 表明现存史料无法百分百确认其为最早设计
+- **译文**：大约在 1560 年, 一对名叫西蒙尼奥和林迪亚娜·贝尔纳科蒂的意大利夫妇绘制出了可能是最早的现代木制铅笔蓝图
+
+> Shortly thereafter, a superior technique to that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day.
+
+- **主干**：[a superior technique to that of the Bernacottis] + was adopted: [two wooden halves were carved, a graphite stick (was) inserted, and the halves (were) then glued together] — [essentially the same method in use to this day]
+- **语法**：superior to 的比较对象 that 指代前文单数名词 technique; 冒号后三段被动并列省去了后两处助动词 was/were 以加快工序节奏; 破折号后名词短语作整段工艺的同位语
+- **读法**：遇 a superior technique to that of 把 that 瞬间还原为“贝尔纳科蒂夫妇的技术”; 冒号后顺着“刻木片、放笔芯、粘合”三步读完, 破折号直接定性“至今仍在用”
+- **隐意**：结尾 to this day 暗含四百多年来铅笔核心木壳封装工艺的惊人稳定性与生命力
+- **译文**：此后不久, 一种优于贝尔纳科蒂夫妇的工艺被采用: 将木头刻成两半, 放入石墨条, 再把两半粘合起来——这基本上就是沿用至今的方法
+
+> The amount of clay added to the mixture depends on how hard the pencil is intended to be — higher proportions of clay will make the pencil harder — and the amount of time spent grinding the mixture determines the quality of the core.
+
+- **主干**：The amount of clay [added to the mixture] + depends on + [how hard the pencil is intended to be] — ... — and + the amount of time [spent grinding the mixture] + determines + the quality of the core
+- **语法**：两个并列分句各自用过去分词短语 added to ... 与 spent grinding ... 后置限定主语; 前半句由 how hard 引导宾语从句接在 depends on 后, 破折号插入语即时补充正相关规律
+- **读法**：见两个 The amount of ... 抓住对称骨架: “黏土量决定硬度”与“研磨时间决定品质”, 中间双破折号当作顺手补充的括号注释扫过
+- **译文**：混合物中加入的黏土量取决于铅笔预期要达到的硬度——黏土比例越高铅笔就越硬——而研磨混合物所花的时间则决定了笔芯的品质

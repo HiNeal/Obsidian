@@ -67,7 +67,6 @@
 | delight                      | /dɪˈlaɪt/ | n. 高兴, 愉快, 快乐; 令人高兴的事, 乐事, 乐趣<br><br>v. **使高兴, 使愉快, 使快乐** | n. a feeling of great pleasure<br>something that gives you great pleasure<br>v. to give somebody a lot of pleasure and joy | de-(加强), **light(诱惑, 愉悦)**<br><br>让人高兴得不得了 | bring great pleasure and **delight**                  | v. please greatly, take great pleasure, charm, enchant, captivate, entrance, bewitch, thrill<br>n. pleasure, happiness, joy, joyfulness, glee, gladness, gratification, relish | 0   |
 | inventiveness         | /ɪnˈventɪvnəs/ | n. 创造力, 创意 | n. the ability to think of new and interesting ideas; the fact of showing this ability | in-(向内, 进入), **ven(t)(来)**, -ive(…的), -ness(性质, 状态)<br><br>善于想出新花样的劲头 | human **inventiveness** and creativity       | n. creativity, originality, innovation, invention, imagination, imaginativeness, creative power, creative talent | 0 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -178,3 +177,29 @@
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文 The black market trade in exotic carnivorous plants is strong, 黑市交易即非法出售, strong 对应 a lot, 应判 TRUE; 我判成 FALSE
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> He noted that a leaf took more than a week to reopen after closing, and reasoned that the interlocking spines along the margin of the leaf allowed tiny insects to escape, saving the plant the expense of digesting an insufficient meal.
+
+- **主干**：He + noted [that a leaf took more than a week to reopen...] + and reasoned [that the interlocking spines... allowed tiny insects to escape], [saving the plant the expense...]
+- **语法**：and 连接并列谓语 noted 和 reasoned, 各自带一个 that 宾语从句; 句尾现在分词短语 saving... 作结果状语, 其中 save sb sth 为双宾语结构(帮植物省去……的消耗)
+- **读法**：抓住主语 He 的两个并列动作 noted that... 和 reasoned that... 顺读下去, 遇到句尾逗号加 saving 顺译为“从而省去……”
+- **隐意**：用 allow... to escape 写出反直觉的演化设计: 放走小虫不是捕蝇草的漏洞, 而是精打细算的节能策略
+- **译文**：他注意到一片叶子闭合后需要一周多才能重新张开, 并推断叶片边缘相互交错的刺是为了让微小昆虫逃脱, 从而省去植物消化一顿不够格大餐的消耗。
+
+> Gotelli suspects that only under special conditions are the benefits of being carnivorous greater than the costs.
+
+- **主干**：Gotelli + suspects + [that only under special conditions + are + the benefits of being carnivorous + greater than the costs]
+- **语法**：that 宾语从句内部由 only + 介词短语(only under special conditions)前置触发部分倒装, 助动词/系动词 are 提到主语 the benefits of being carnivorous 之前
+- **读法**：看到 that 后出现 only under special conditions, 马上预判后面会倒装, 跨过 are 直接抓真正主语 the benefits, 再接回表语 greater than the costs
+- **隐意**：suspects 与 only under special conditions 双重限定, 暗示食肉习性绝非普遍优势, 多数环境下反而得不偿失
+- **译文**：戈特利怀疑, 只有在特殊条件下, 食肉带来的收益才会大于成本。
+
+> Unfortunately, the adaptations that enable carnivorous plants to survive in harsh habitats also make them extremely sensitive to environmental changes.
+
+- **主干**：[The adaptations that enable carnivorous plants to survive in harsh habitats] + also make + them + extremely sensitive to environmental changes
+- **语法**：主语 the adaptations 后接 that 限制性定语从句, 动词 make 带复合宾语 them + 形容词短语 extremely sensitive to... 作宾补
+- **读法**：把 the adaptations that... habitats 打包成完整主语块, 撞到核心动词 also make 后顺读“使它们变得极其敏感”
+- **隐意**：不写 but, 靠 Unfortunately、also 以及 survive in harsh habitats ↔ extremely sensitive 制造隐性反差, 点出特化适应的“双刃剑”代价
+- **译文**：不幸的是, 让食肉植物得以在严酷栖息地存活的适应特征, 同时也让它们对环境变化极其敏感。

@@ -54,7 +54,6 @@ The project has already caught the attention of government ministers, who are ke
 | detriment           | /ˈdetrɪmənt/ | n. 伤害, 损害, 造成伤害(或损害)的事物 | n. the act of causing harm or damage; something that causes harm or damage | de-(下降, 降低), **tri(擦, 磨)**, -ment(行为, 物)<br><br>对身体造成的损害 | severe **detriment** to health                        | n. harm, damage, injury, hurt, impairment, loss, prejudice, disadvantage | 5   |
 | richness                           | /ˈrɪtʃnəs/ | n. 丰富, 富饶, 浓烈 | n. the state of being rich in something, such as colour, minerals or interesting qualities | **rich(丰富)**, -ness(性质, 状态)<br><br>丰富、醇厚 | the **richness** of literature                           |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -195,3 +194,29 @@ Tsimpli and her team wanted to know if there is a connection between poor academ
 > 常见陷阱: 正确项伪装(熟词僻义)
 > 直接原因: that ship has sailed 是习语, 意为已经来不及了, 前文是 not suggesting that English be withdrawn, 对应 D 取消英语作教学语言已经太晚; C 的英语教学成效有限原文没提
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> Some arrive speaking fluent Hindi, the dominant language in Delhi (and the official language of government), but many arrive speaking any number of India's 22 officially recognised languages, let alone the hundreds of regional languages in a country of more than 1.3 billion people.
+
+- **主干**：Some + arrive (speaking fluent Hindi, ...) + but + many + arrive (speaking any number of ...), [let alone the hundreds of regional languages ...]
+- **语法**：arrive 后接现在分词短语 speaking ... 作伴随状语, 修饰到达时的状态; the dominant language ... 为 Hindi 的同位语; 句尾 let alone 引出递进对比(“更不用说”), 强化语言多样性的悬殊程度
+- **读法**：先按 Some arrive speaking ... 和 but many arrive speaking ... 的对称骨架顺读, 把双逗号和括号里的同位语快速略读为 Hindi 的注脚, 见到 let alone 顺势把规模再推高一层
+- **隐意**：借 fluent Hindi ↔ any number of 22 officially recognised languages ↔ hundreds of regional languages 三级递进, 暗示德里外来人口的语言背景高度碎片化
+- **译文**：有些人来到这里时就能说一口流利的印地语——德里占主导地位的语言(也是政府官方语言), 但更多人到来时说的是印度 22 种官方认可语言中的任意几种, 更不用说这个拥有逾 13 亿人口的国家里数以百计的地方方言了
+
+> The overriding aim of the four-year project, called 'Multilingualism and Multiliteracy', is to find out why in a country where multilingualism is so common (more than 255 million people in India speak at least two languages, and nearly 90 million speak three or more languages), the many benefits of speaking more than one language, observed in schools in Europe for instance, do not apply to many of India's schoolchildren.
+
+- **主干**：[The overriding aim of the four-year project, (called ...)] + is + [to find out why (in a country where ...), the many benefits (...), (observed ...), do not apply to many of India's schoolchildren]
+- **语法**：主干系表结构 The overriding aim ... is to find out why ...; 主语后插入过去分词短语 called ... 作非限制性定语; why 引导的宾语从句中先置入带定语从句和括号数据的长状语 in a country where ..., 真正主语 the many benefits ... 后又插入过去分词短语 observed ..., 直到句尾才落到谓语 do not apply
+- **读法**：先拎出骨架 The overriding aim ... is to find out why, 进 why 从句后把 in a country where ... 连同括号整块当大背景压住, 抓住核心主语 the many benefits, 跳过 observed in schools in Europe for instance 插入语, 直奔结尾谓语 do not apply
+- **隐意**：不写 but, 靠 multilingualism is so common ↔ the many benefits ... do not apply 制造强烈反差, 点出印度多语教育的核心悖论
+- **译文**：这项名为“多语制与多语读写能力”的四年期项目的首要目标, 是弄清为何在印度这样一个多语现象极为普遍的国家(超过 2.55 亿人至少会说两种语言, 近 9000 万人会说三种或以上语言), 在欧洲学校等地观察到的掌握多种语言的诸多益处, 却并未惠及印度的许多学童
+
+> While the preliminary results show there is no difference in general intelligence among boys and girls from slum areas versus those from urban poor backgrounds, an unanticipated finding has been that children from slum backgrounds do not seem to lag behind children from other urban poor backgrounds – and in some cases outperform them (e.g. in numeracy and literacy tasks).
+
+- **主干**：[While the preliminary results show ...], an unanticipated finding + has been + [that children from slum backgrounds do not seem to lag behind ... – and in some cases outperform them]
+- **语法**：While 引导让步状语从句(“虽然……”), 内含省略 that 的宾语从句; 主句为系表结构 an unanticipated finding has been that ..., 表语从句内部用破折号接 and in some cases outperform them 形成程度递进
+- **读法**：句首见 While 先存“虽然初步结果显示智力无差异”, 读到主句 an unanticipated finding has been that 立刻锁定核心反转, 顺读 do not seem to lag behind 后借破折号顺势拉高到 outperform them
+- **隐意**：借 unanticipated 和破折号后的 outperform 制造双重反转, 打破“贫民窟儿童学业必然垫底”的刻板印象
+- **译文**：虽然初步结果显示贫民窟的男孩女孩与其他城市贫困背景的儿童在一般智力上并无差异, 但一个出人意料的发现是, 贫民窟背景的儿童似乎并不落后于其他城市贫困儿童——而且在某些情况下(如算术和读写任务中)甚至表现更优

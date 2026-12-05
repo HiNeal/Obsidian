@@ -194,3 +194,28 @@ The windows on City & South London trains were at eye level.
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文窗户 tiny windows just below the roof, 在车顶下方, 与题干 at eye level 直接矛盾, 应判 FALSE; 我判成 NOT GIVEN
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Amongst the most vocal advocates for a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London.
+
+- **主干**：[Amongst the most vocal advocates for a solution to London's traffic problems] + was + Charles Pearson, [who worked as a solicitor for the City of London]
+- **语法**：表语介词短语 Amongst ... 置于句首引发完全倒装, 真正主语是系动词 was 后的 Charles Pearson, 其后接 who 非限制性定语从句补充身份
+- **读法**：句首见 Amongst ... 介词长块先别急着找主语, 一直扫到动词 was 后面才迎来真正主角 Charles Pearson, 接着顺读他的职业背景
+- **译文**：在最积极呼吁解决伦敦交通问题的倡导者中, 有一位名叫查尔斯·皮尔逊的人, 他当时担任伦敦金融城的事务律师
+
+> Originally scheduled to be completed in 21 months, the construction of the underground line took three years.
+
+- **主干**：[Originally scheduled to be completed in 21 months], the construction of the underground line + took + three years
+- **语法**：过去分词短语 Originally scheduled to be completed ... 置于句首作让步状语, 逻辑主语与主句主语 the construction 一致, 省去了 Although it was
+- **读法**：句首见 Originally scheduled ... 直接在脑中补出“原计划……”, 立刻预判后文会出现实际工期的落差, 顺读到 took three years 收尾
+- **隐意**：全句不写 but 或 however, 仅靠 Originally scheduled (21 months) ↔ took (three years) 制造工期严重超时的隐性反差
+- **译文**：这条地铁线路原计划在 21 个月内完工, 实际修建却耗费了三年时间
+
+> It wasn't until the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, that the world's first deep-level electric railway, the City & South London, became possible.
+
+- **主干**：[It wasn't until + the development of ... and a means of ... + that] + the world's first deep-level electric railway [the City & South London] + became + possible
+- **语法**：It wasn't until ... that ... 强调句型, 专门凸显“直到……才”的时间与技术前提; 强调部分内含两个并列技术条件, 主干主语后用双逗号插入同位语点出线路名称
+- **读法**：见 It wasn't until 先顺译“直到有了……和……”, 撞到 that 立刻接上“……才成为可能”, 把中间的 the City & South London 当括号说明快速掠过
+- **隐意**：强调深层电气地铁并非一蹴而就, 而是严格受制于可靠电动机与供电传输两大技术瓶颈的突破
+- **译文**：直到可靠的电动机以及将电力从发电机传输至行驶列车的技术问世后, 世界上第一条深层电气化地铁——城市与南伦敦铁路——才成为可能

@@ -257,3 +257,29 @@ The traditional view of scientific discovery is that breakthroughs happen when a
 > 常见陷阱: 正确项伪装(近义换词)
 > 直接原因: 原文 Post-it note 的发明是 Art Fry 想给赞美诗本做临时书签时的巧合, 反驳天才大脑, 强调偶然性, 对应 luck; 我选了 compromise
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of trial and error, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left.
+
+- **主干**：[Setting aside such greats], we + suggest + [that innovation is more a process of trial and error, where...]
+- **语法**：句首现在分词短语 Setting aside... 作状语, 破折号内为 whose 引导的非限定性定语从句; 主句 suggest 后接 that 宾语从句, 句末 where 修饰抽象地点 a process of trial and error 引导定语从句
+- **读法**：跳过破折号里的 whose 致敬语, 直奔主句 we suggest that innovation is more a process, 见 where 按“在这个过程中……”顺译到底
+- **隐意**：先礼貌地将达尔文和爱因斯坦搁置一旁 (Setting aside... duly celebrated), 实则借此避开“天才特例”, 顺势将创新拉回试错演化的常态
+- **译文**：暂且抛开达尔文和爱因斯坦这样贡献卓著、理应备受赞誉的伟人不谈, 我们认为创新更像是一个不断试错的过程, 在这个过程中, 前进两步有时会伴随着后退一步, 甚至向左或向右偏离一步或多步
+
+> These successes are all the more noteworthy given the fact that Nicholson was wrong about the presence of proto-elements: they do not actually exist.
+
+- **主干**：These successes + are + all the more noteworthy + [given the fact that Nicholson was wrong...]
+- **语法**：all the more + 形容词表示“愈发……/更加……”; given the fact that... 引导同位语从句充当背景/让步条件; 冒号后直白补述前文内容
+- **读法**：先抓主干 These successes are all the more noteworthy, 见 given the fact that 顺译为“考虑到……这一事实”, 冒号后顺读补充事实
+- **隐意**：不写 but, 靠 successes ↔ wrong 和 do not actually exist 制造强烈反差, 暗示错误的前提也能催生出有价值的科学成果
+- **译文**：考虑到尼科尔森关于“原元素”存在的判断其实是错误的——它们根本不存在——这些成功就显得愈发引人注目了
+
+> In particular, the provenance of the raw material on which the Law of Effect operates is not as clearly known as that of the genetic mutations on which the Law of Natural Selection operates.
+
+- **主干**：[the provenance of the raw material (on which...)] + is not as clearly known as + [that of the genetic mutations (on which...)]
+- **语法**：主语 the provenance 与表语 not as clearly known 被长后置定语隔开; 前后对称使用两个“介词 + which”定语从句 (on which... operates); 比较级后半段用 that 远距离回指 the provenance 避免重复
+- **读法**：紧盯核心主语 the provenance, 见 on which 直接按“效果律所作用的原料”顺读, 撞见 is not as clearly known as 后, 把 that 立刻还原为“来源”并套入对称的第二个 on which 从句
+- **隐意**：通过对比自然选择与效果律, 坦承人类创新理论目前仍存在关键知识盲区, 语气严谨克制
+- **译文**：具体而言, 效果律所作用的原始材料的来源, 并不像自然选择定律所作用的基因突变的来源那样清晰明了

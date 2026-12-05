@@ -140,3 +140,28 @@ Warships were designed so that they were \_\_\_\_\_\_\_\_and moved quickly. They
 > 常见陷阱: 主体混淆
 > 直接原因: 原文 a bronze battering ram, 撞角本身是青铜的; timber hulls 是被撞击的敌船船壳, 我把攻击对象当成了撞角的材质填了 hull
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> The Romans were not traditionally sailors but mostly land-based people, who learned to build ships from the people that they conquered, namely the Greeks and the Egyptians.
+
+- **主干**：The Romans + were + [not traditionally sailors but mostly land-based people] + [who learned to build ships from the people that they conquered ...]
+- **语法**：not ... but ... 连接两个并列表语; who 引导非限制性定语从句补充说明 land-based people; 从句内套 that they conquered 限制性定语从句, 句尾 namely 引出具体同位语
+- **读法**：主干先抓“罗马人传统上不是航海者, 而是陆地民族”, 逗号后 who 顺译为“他们向被征服民族学会了造船, 即希腊人和埃及人”
+- **隐意**：暗含历史反讽与务实特质: 罗马人虽以陆军起家, 却善于吸收被征服者的航海技术, 为后文称霸地中海埋下伏笔
+- **译文**：罗马人传统上并非航海民族, 而是以陆地生活为主, 他们是从被自己征服的民族——即希腊人和埃及人——那里学会了造船
+
+> It is worth noting that contrary to popular perception, rowers were not slaves but mostly Roman citizens enrolled in the military.
+
+- **主干**：It + is worth noting + [that ... rowers were not slaves but mostly Roman citizens enrolled in the military]
+- **语法**：It is worth noting that ... 形式主语结构强调易被忽视的事实; contrary to popular perception 插入宾语从句开头作状语; not ... but ... 纠偏; enrolled in the military 过去分词短语作后置定语
+- **读法**：It is worth noting that 顺译为“值得注意的是”, 紧接着把 contrary to popular perception 读作“与普遍认知相反”, 再落地到“桨手不是奴隶而是入伍公民”
+- **隐意**：直接破除大众对古罗马战舰“奴隶划桨”的刻板印象, 强调罗马海军的专业兵源属性
+- **译文**：值得注意的是, 与普遍认知相反, 桨手并非奴隶, 而大多是应征入伍的罗马公民
+
+> They usually had two huge side rudders located off the stern and controlled by a small tiller bar connected to a system of cables.
+
+- **主干**：They + usually had + [two huge side rudders] + [located off the stern and controlled by a small tiller bar connected to a system of cables]
+- **语法**：三层过去分词后置定语链式嵌套: located off the stern 与 controlled by ... 并列修饰 side rudders, 而 connected to ... 又修饰前面的 a small tiller bar
+- **读法**：先定主干“通常装有两个巨大的侧舵”, 随后按空间与传动顺序顺推: 位于船尾外侧 → 由一根小舵柄控制 → 舵柄又连着一套缆绳系统
+- **译文**：它们通常在船尾外侧装有两个巨大的侧舵, 由一根连接着缆绳系统的小舵柄来操控

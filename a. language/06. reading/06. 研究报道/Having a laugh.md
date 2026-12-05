@@ -71,7 +71,6 @@ Cheng and Wang then replicated these results in a second study, during which the
 | imply                         | /ɪmˈplaɪ/ | v. **含有…的意思, 暗示, 暗指**; 说明, 表明; 必然包含, 使有必要 | v. to suggest that something is true or that you feel or think something, without saying so directly<br>to make it seem likely that something is true or exists<br>to make something necessary in order to be successful | im-(向内, 进入), **ply(折, 折叠)**<br><br>话里暗含意思 | **imply** a connection                         | v. insinuate, involve, suggest, hint, intimate, implicate, say indirectly, indicate | 0   |
 | energising                    | /ˈenədʒaɪzɪŋ/ | v. 使充满热情; **给(某人)增添能量(或精力, 活力, 干劲)**; 为…提供电力(或能量), 使通电 | v. to make somebody enthusiastic about something<br>to give somebody more energy, strength, etc.<br>to supply power or energy to a machine, an atom, etc. | en-(进入, 包围), **erg(o)(工作)**, -ise(…化, 使成), -ing(…的)<br><br>振奋人心的、提神的 | an **energising** effect on mood                  |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -264,3 +263,27 @@ Cheng and Wang's conclusions were in line with established notions regarding tas
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文传统观点认为应避免 humour 这类干扰因素, Cheng 和 Wang 则指出幽默更重要的是 energizing, 两者相反, 与题干 in line with 矛盾, 应判 NO; 我判成 YES
 > 破局法则: 核对观点
+
+# 语法拆解
+
+> In their study, 48 male college students were randomly assigned to groups of four, with each group composed of two low-status members, who had just joined their college fraternity group, and two high-status members, older students who had been active in the fraternity for at least two years.
+
+- **主干**：[48 male college students] + were randomly assigned to + groups of four + [with each group composed of two low-status members (...) and two high-status members (...)]
+- **语法**：主干之后接 with + 宾语(each group) + 过去分词短语(composed of ...) 构成独立主格/复合结构作伴随状语; of 后并列两个名词短语, 分别附带非限制性定语从句和“同位语 + 限制性定语从句”解释成员背景
+- **读法**：先吃主干 48 male college students were randomly assigned to groups of four, 见到 with each group composed of 自动切换为“分组构成说明”模式, 按 two low-status members 与 and two high-status members 两大并列块顺读即可
+- **译文**：在他们的研究中, 48 名男大学生被随机分成四人一组, 每组由两名刚加入大学兄弟会的低地位成员和两名已在兄弟会活跃至少两年的高年级高地位成员组成
+
+> However, high-status individuals were rated as high-status whether they produced their natural dominant laugh or tried to do a submissive one.
+
+- **主干**：High-status individuals + were rated as + high-status + [whether they produced their natural dominant laugh or tried to do a submissive one]
+- **语法**：whether ... or ... 引导让步状语从句(“无论……还是……”); 从句后半段用泛指动词 do 替代前文的 produce, 用代词 one 替代 laugh, 避免重复
+- **读法**：先抓主干 high-status individuals were rated as high-status, 见 whether ... or ... 按“不管……还是……”顺读两种笑声情况, 把 do a submissive one 直接还原为“发出顺从的笑声”
+- **隐意**：靠 natural dominant laugh ↔ tried to do a submissive one 的对比, 暗示高地位者的社会标签具有极强惯性, 即使刻意示弱也难以动摇他人对其高地位的判断
+- **译文**：然而, 高地位个体无论发出的是自己自然的主导型笑声, 还是刻意尝试顺从型笑声, 都会被评定为高地位
+
+> Again, participants who watched the humorous video spent significantly more time working on this tedious task and completed more questions correctly than did the students in either of the other groups.
+
+- **主干**：[Participants who watched the humorous video] + spent significantly more time (...) and completed more questions correctly + [than did the students in either of the other groups]
+- **语法**：主语 participants 后接限制性定语从句 who watched the humorous video; 谓语为并列结构 spent ... and completed ...; 句尾 than 引导比较从句并采用倒装与助动词替代(than did the students...), 其中 did 整体指代前文的 spent time and completed questions
+- **读法**：主语后先打包 who 定语从句, 顺次吃掉并列谓语 spent ... and completed ..., 撞到 than did the students 不必回头, 把 did 直接按“那样做”顺读完即可
+- **译文**：同样地, 观看幽默视频的参与者在这项枯燥任务上花费的时间显著多于另外两组中的任何一组学生, 并且正确完成的题目也更多

@@ -156,3 +156,29 @@ There is the least amount of game hunted under \_\_\_\_\_\_\_\_; yield is also \
 > 常见陷阱: 细节错配
 > 直接原因: Rio Capim 是研究地点, 书的内容是 information it contains about the non-timber forest products (I 段), 题干问的是书的信息内容, 不是地点
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Its blend of hard science and local knowledge on the use and trade of 35 native forest species has been so well received (and well used) that no less a dignitary than Brazil’s environment minister, Marina Silva, has written the foreword.
+
+- **主干**：[Its blend of hard science and local knowledge ...] + has been so well received + [that [no less a dignitary than Brazil’s environment minister] + has written + the foreword]
+- **语法**：长名词短语作主语(核心词是 blend, 后接双层 of/on 介词短语); 谓语为 so ... that 结果状语从句; that 从句主语使用 no less a dignitary than ... 强调结构, 意为“竟是……这样级别的显要人物”
+- **读法**：句首长主语先锁定核心词 Its blend, 跳过中间修饰直奔 has been so well received, 见 that 顺读结果, 把 no less a dignitary than 按“就连……这样的大人物都”一眼读过
+- **隐意**：通过 no less a dignitary than 强调连巴西环境部长都亲自作序, 与全书面向贫苦农民的草根定位形成反差, 侧面印证其极高权威性与实用价值
+- **译文**：该书将硬核科学与关于 35 种本土森林物种利用及贸易的当地知识融为一体, 大受欢迎(且广为使用), 以至于连巴西环境部长玛丽娜·席尔瓦这样的显要人物都亲自为它写了序言
+
+> On the contrary, argues Shanley, they are critical for subsistence, something that is often ignored in much of the current research on NTFPs, which tends to focus on their commercial potential.
+
+- **主干**：they + are + critical for subsistence, + [something that is often ignored in much of the current research, [which tends to focus on their commercial potential]]
+- **语法**：argues Shanley 为主谓倒装的插入语; 逗号后 something that ... 作前面整句内容的总结性同位语; 句尾 which 引导非限制性定语从句修饰 current research on NTFPs
+- **读法**：顺读 On the contrary, they are critical for subsistence(把 argues Shanley 当插入语一笔带过), 见 something that 按“而这一点正是……”顺推, 句尾 which 顺译为“而这类研究往往只关注……”
+- **隐意**：用 critical for subsistence 与 focus on their commercial potential 构成隐性对立, 暗批现有研究只盯着商业变现, 忽略了当地人的基本生计
+- **译文**：恰恰相反, 尚利指出, 这些野生果树对当地人的生计至关重要, 而在目前大量关于非木材林产品的研究中这一点却常被忽视, 因为这些研究往往只关注它们的商业潜力
+
+> This, the Bible and a publication on medicinal plants co-authored by Shanley and designed for people with minimal literacy skills are about the only books you will see along this stretch of the Rio Capim.
+
+- **主干**：[This, the Bible and a publication ... [co-authored by Shanley and designed for people with minimal literacy skills]] + are + about the only books [you will see ...]
+- **语法**：三项并列作主语(This、the Bible 和 a publication ...), 第三项后挂接两个并列过去分词短语 co-authored by ... and designed for ... 作后置定语, 拉长主谓距离; books 后省略关系代词 that 接定语从句 you will see ...
+- **读法**：先数清三个并列主语 This / the Bible / a publication, 遇到 co-authored 和 designed 知道它们只是第三本书的标签, 耐心往后找到总动词 are 就能瞬间切开主干
+- **隐意**：将这本水果书与《圣经》并列为当地几乎仅见的读物, 不写形容词赞美, 却以极简对比凸显它在当地不可替代的文化与实用地位
+- **译文**：这本书、《圣经》, 以及一本由尚利合著、专为识字水平极低的人群编写的药用植物读物, 几乎是你在卡皮姆河这一带能见到的仅有的书籍

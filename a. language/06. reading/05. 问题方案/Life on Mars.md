@@ -56,3 +56,28 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> It is just possible that, contrary to photographic evidence, Mars may be more promising than it appears.
+
+- **主干**：It + is + just possible + [that, [contrary to photographic evidence], Mars + may be + more promising than it appears]
+- **语法**：形式主语 It 替代后置的 that 主语从句; 插入语 contrary to photographic evidence 置于 that 与从句主语 Mars 之间, 制造预期反转; 结尾 than it appears 为比较状语从句
+- **读法**：见 It is just possible that 顺读为“完全有可能……”, 跳过两逗号之间的插入语“与照片证据相反”, 直接抓从句主干 Mars may be more promising
+- **隐意**：不写 but, 靠 contrary to photographic evidence 与 more promising than it appears 双重反差打破“火星荒凉无望”的固有印象, 同时用 just possible 和 may 保持谨慎留白
+- **译文**：与照片所呈现的证据相反, 火星完全有可能比看上去更具希望
+
+> It comes as no surprise to learn, therefore, that some scientists believe the same process which turned Earth's atmosphere from mostly carbon dioxide into breathable air could be repeated on Mars, but by using technology rather than by letting nature and evolution take its natural course.
+
+- **主干**：It + comes as no surprise to learn + [that some scientists believe [the same process [which turned ... into ...] + could be repeated on Mars, but by using ... rather than by letting ...]]
+- **语法**：It comes as no surprise to learn that... 为固定形式主语结构; believe 后的宾语从句省略 that, 其主语 the same process 与谓语 could be repeated 之间被长定语从句 which turned... into... 隔开; 结尾用 but by... rather than by... 对比两种实现路径
+- **读法**：开头打包读作“因此得知……并不令人意外”, 遇到 the same process 先吃掉 which 修饰块“把地球大气从二氧化碳变成可呼吸空气的同一过程”, 撞到 could be repeated 接通谓语, 最后按“不过是通过技术而非听任自然演化”顺收
+- **译文**：因此, 得知一些科学家相信那个曾把地球大气从以二氧化碳为主变为可呼吸空气的过程可以在火星上重演——只不过是通过技术手段而非听任自然与演化自行其是——也就不足为奇了
+
+> Three terraforming methods have been suggested, with the first already under development, albeit for a different purpose.
+
+- **主干**：Three terraforming methods + have been suggested, [with the first already under development], [albeit for a different purpose]
+- **语法**：with + 宾语(the first) + 介词短语(already under development) 构成 with 复合结构作伴随补充; albeit(= although it is) 引导省略主谓的让步短语, 简洁精炼
+- **读法**：主句读完“已提出三种地球化改造方案”, 遇 with 顺读“其中第一种已在研发中”, 见 albeit 立刻转折“尽管初衷不同”
+- **隐意**：用 albeit for a different purpose 点出“无心插柳”的现实限定——该技术并非专为改造火星立项, 只是有望借用
+- **译文**：人们已提出三种地球化改造方案, 其中第一种已在研发之中, 尽管最初是出于不同目的

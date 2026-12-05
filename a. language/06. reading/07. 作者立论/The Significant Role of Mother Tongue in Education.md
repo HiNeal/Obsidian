@@ -63,3 +63,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> More than 150 research studies conducted during the past 25 years strongly support what Goethe, the famous eighteenth-century German philosopher, once said: the person who knows only one language does not truly know that language.
+
+- **主干**：[More than 150 research studies conducted ...] + strongly support + [what Goethe ... once said]: [the person who ... does not truly know that language]
+- **语法**：conducted during the past 25 years 为过去分词短语作后置定语修饰 studies; what 引导宾语从句作 support 的宾语, 内部插入同位语 the famous eighteenth-century German philosopher 解释 Goethe; 冒号后点明名言内容
+- **读法**：主语块吃到 conducted ... 完毕, 撞到 strongly support 进入谓语; 见 what Goethe 跳过双逗号间的同位语直奔 once said, 冒号后顺读名言本体
+- **隐意**：用 More than 150 research studies 与 25 years 叠加强证据背书, 借歌德悖论式名言暗批“单语主义”的认知局限
+- **译文**：过去 25 年间开展的 150 多项研究有力地印证了 18 世纪德国著名哲学家歌德曾说过的话: 只懂一门语言的人, 并不真正懂得那门语言
+
+> One of the most strongly established findings of educational research, however, is that well-implemented bilingual programs can promote literacy and subject-matter knowledge in a minority language without any negative effects on children's development in the majority language.
+
+- **主干**：[One of the most strongly established findings ...] + is + [that well-implemented bilingual programs can promote ... without any negative effects ...]
+- **语法**：One of the most strongly established findings ... 为长主语, however 插在主系之间打断节奏表转折; is 后接 that 表语从句; without any negative effects 介词短语作伴随状语直接反驳前文担忧
+- **读法**：先收主语核心 One of the ... findings, 见 however 提醒自己语义即将反转, 穿过 is that 后重点盯住主干 bilingual programs can promote ... 和收尾的 without any negative effects
+- **隐意**：One of the most strongly established 强化结论的权威性与定论感, 与前文家长和教育者的“怀疑”形成强烈反差
+- **译文**：然而, 教育研究中最确凿的发现之一是, 实施得当的双语项目能够在促进少数族裔语言读写能力和学科知识的同时, 不会对儿童主流语言的发展产生任何负面影响
+
+> Many people marvel at how quickly bilingual children seem to “pick up” conversational skills in the majority language at school (although it takes much longer for them to catch up with native speakers in academic language skills).
+
+- **主干**：Many people + marvel at + [how quickly bilingual children seem to “pick up” ...] + [(although it takes much longer for them to catch up ...)]
+- **语法**：marvel at 后接 how 引导的感叹式宾语从句; 括号内用 although 让步状语从句补充限制条件, 其中 it takes much longer for sb to do sth 为固定句型
+- **读法**：主干先读 Many people marvel at how quickly ..., 看到括号里的 although 立刻降调当作“但其实……”的限定补充来读, 对比 conversational skills 与 academic language skills
+- **隐意**：seem to 与引号 “pick up” 暗含“表面看似轻松实则流于口语表层”的保留态度, 括号内的 although 直接戳破日常交流与学术语言的巨大落差
+- **译文**：许多人惊叹于双语儿童在学校里似乎能如此迅速地“习得”主流语言的日常会话技能 (尽管他们在学术语言技能上要花长得多的时间才能赶上母语者)

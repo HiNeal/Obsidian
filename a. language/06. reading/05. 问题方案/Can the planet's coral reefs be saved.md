@@ -66,7 +66,6 @@ F    Research in these ==fields== is being conducted in laboratories around th
 | field                            | /fiːld/ | n. 田, 地, 牧场; (作某种用途的)场地; (覆盖…的或有…的)大片地方; 运动场; 守队<br><br>v. 使参加竞选, 使参加比赛; 担任守场员, 任守方; 接守, 接防; 处理, 应付(问题或意见) | n. an area of land in the country used for growing crops or keeping animals in, usually surrounded by a fence, etc.<br>an area of land used for the purpose mentioned<br>a large area of land covered with the thing mentioned; an area from which the thing mentioned is obtained<br>an area of land used for playing a sport on<br>the team that is trying to catch the ball rather than hit it<br>v. to provide a candidate, speaker, team, etc. to represent you in an election, a competition, etc.<br>to be the person or the team that catches the ball and throws it back after somebody has hit it<br>to catch the ball and throw it back<br>to receive and deal with questions or comments | 一块田地、专业领域                                                                                                        | cultivate lush green **fields**                 | n. meadow, sports field, area, sphere, scope, competitors, pasture, paddock<br>v. catch, return, put in the team, deploy, deal with, stop, retrieve, throw back<br>adj. practical, mobile, hands-on, applied, actual, active, experiential, empirical | 0   |
 | ecological               | /ˌiːkəˈlɒdʒɪkl/ | adj. **生态的, 生态学的**; 关注生态环境的, 主张生态保护的 | adj. connected with the relation of plants and living creatures to each other and to their environment<br>interested in and concerned about the ecology of a place | **eco(家, 环境)**, -logical(…学的)<br><br>与生物环境相互依存相关的 | maintain the **ecological** balance             |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -166,3 +165,27 @@ Increases in the warmth of the sea water can remove the \_\_\_\_\_\_\_\_ from co
 > 常见陷阱: 细节错配
 > 直接原因: D 段 rising ocean temperatures trigger bleaching events that strip reefs of their colour, remove 同义 strip ... of, 应填 colour/color; 我填了 animals
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> These polyps are transparent but get their brilliant tones of pink, orange, blue, green, etc. from algae that live within them, which in turn get protection, while their photosynthesising of the sun’s rays provides nutrients for the polyps.
+
+- **主干**：These polyps + are transparent but get + their brilliant tones + from algae [that live within them], [which in turn get protection], [while their photosynthesising ... + provides + nutrients for the polyps]
+- **语法**：两层定语从句先后修饰 algae(限制性 that 说明位置, 非限制性 which in turn 说明回报); while 引导并列对比分句, 其中 their photosynthesising of the sun's rays 是动名词短语作主语
+- **读法**：先抓住前半句“珊瑚虫透明但从体内藻类获得色彩”, 遇 which in turn 顺读为“藻类反过来获得保护”, 见 while 再接“同时它们的光合作用提供养分”, 形成双向互利链条
+- **译文**：这些珊瑚虫本身是透明的, 但它们从体内的藻类那里获得了粉、橙、蓝、绿等绚丽色彩; 藻类反过来得到庇护, 同时其对阳光的光合作用又为珊瑚虫提供养分
+
+> This comfortable symbiotic relationship has led to the growth of coral reefs that cover 0.1% of the planet’s ocean bed while providing homes for more than 25% of marine species, including fish, molluscs, sponges and shellfish.
+
+- **主干**：This comfortable symbiotic relationship + has led to + the growth of coral reefs [that cover 0.1% ... while providing homes for more than 25% ...]
+- **语法**：that 引导定语从句修饰 coral reefs; 从句内 while providing... 为“连词 + 现在分词”省略结构(省去主语 they 和 are), 突出两项数据之间的强烈对比
+- **读法**：顺读至 coral reefs 后, 直接把 that 后面的 0.1% 和 while 后面的 more than 25% 打包对照, 结尾 including 举例一带而过
+- **隐意**：不写 but, 用 0.1% ↔ more than 25% 的悬殊比例配合 while, 制造“占地极小却生态价值极高”的隐性反差
+- **译文**：这种舒适的共生关系促成了珊瑚礁的生长, 它们仅覆盖地球海底面积的 0.1%, 却为超过 25% 的海洋物种提供了栖息地, 包括鱼类、软体动物、海绵和贝类
+
+> ‘The crucial point is that the progress we make in making coral better able to survive in a warming world can be shown to the public and encourage them to believe that we can do something to save the planet’s reefs,’ said Pearce-Kelly.
+
+- **主干**：The crucial point + is + [that [the progress we make in making coral ...] + can be shown to the public and encourage them to believe [that ...]]
+- **语法**：that 引导表语从句, 其内部主语 the progress 后紧跟省略 that 的定语从句 we make in making coral better able to survive in a warming world, 把主语和谓语 can be shown 隔得很远; make + 宾语 coral + 形容词补语 better able to survive 构成复合宾语
+- **读法**：看到 that the progress 后别急着找动词, 先把 we make in making... world 整块压成定语“我们在让珊瑚更适应变暖世界方面取得的进展”, 直到撞上 can be shown 才接通谓语
+- **译文**：皮尔斯-凯利说道: “关键在于, 我们在让珊瑚更适应变暖世界方面取得的进展可以展示给公众, 并鼓励他们相信, 我们能够采取行动拯救地球的珊瑚礁。”

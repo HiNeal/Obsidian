@@ -53,7 +53,6 @@ It is likely that dreaming has served multiple purposes since the first complex 
 | predator            | /ˈpredətə(r)/ | n. **捕食者, 捕食性动物**; 弱肉强食的人(或机构), 剥削者, 掠夺者 | n. an animal that kills and eats other animals<br>a person or an organization that uses weaker people for their own advantage | **pred(掠夺)**, -ator(人, 物)<br><br>追捕猎物的捕食者 | protect young from apex **predators**           |  | 1   |
 | vibration                | /vaɪˈbreɪʃn/ | n. **震动, 颤动, 抖动, (感情的)共鸣**; 情绪, 气氛, 氛围 | n. a continuous shaking movement or feeling<br>a mood or an atmosphere produced by a particular person, thing or place | **vibr(o)(振动)**, -ation(行为, 结果)<br><br>物体快速震动的振动 | detect subtle acoustic **vibrations**                | n. quiver, reverberation, quivering, shake, shaking, shaking movement, quaver, quavering | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -132,3 +131,29 @@ Scheel believes more research into octopuses' dreams should be carried out.
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文 Scheel 认为研究只基于一只动物, 还需要 brain imaging, 对应题干 more research should be carried out; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> Intriguingly, REM sleep activity was high in brain regions involved in processing visual information, especially images related to physical activities such as flying, which suggests that this may possibly be what the pigeons were dreaming about.
+
+- **主干**：REM sleep activity + was + high + [in brain regions involved in...], [which suggests that this may possibly be what the pigeons were dreaming about]
+- **语法**：主句后连续嵌套两层过去分词后置定语(involved in... 修饰 regions, related to... 修饰 images); 逗号后非限制性定语从句 which 指代前面整件事, 内部再套融合关系 what 作表语
+- **读法**：先拿稳主干 REM sleep activity was high in brain regions, 后面两层分词一路按“涉及……、尤其与……有关”顺推, 见 which 直接转译“这表明……”
+- **隐意**：suggests 与 may possibly 叠用构成强限定语气, 体现科学家对动物梦境内容的谨慎推论
+- **译文**：耐人寻味的是, 鸽子大脑中负责处理视觉信息的区域在快速眼动睡眠期间非常活跃, 尤其是与飞行等身体活动相关的图像, 这表明鸽子梦到的很可能正是这些画面。
+
+> It seems impossible to know what it is like to be a rat or a pigeon, let alone imagine their dreamscapes.
+
+- **主干**：It + seems + impossible + [to know (what it is like to be a rat or a pigeon), let alone imagine their dreamscapes]
+- **语法**：形式主语 It 对应真正主语不定式 to know...; know 的宾语从句内部再嵌一层形式主语 what it is like to be...; 句尾 let alone 引出并列不定式 imagine, 表递进否定“更不用说”
+- **读法**：见 It seems impossible to know 直接顺读“似乎不可能知道……”, 遇到 let alone 自动接上“更别提想象……”
+- **隐意**：用 impossible + let alone 两级递进, 强调跨物种共情与还原动物主观梦境的根本障碍
+- **译文**：我们似乎不可能知道身为一只老鼠或一只鸽子是什么感觉, 更不用说想象它们的梦境世界了。
+
+> Costello, as the octopus was called, thrashed around, extended his mantle as if trying to make himself look bigger, and squirted ink as though he were being attacked by a predator.
+
+- **主干**：Costello + (as the octopus was called) + thrashed around, extended his mantle [as if trying...], and squirted ink [as though he were being attacked...]
+- **语法**：主语 Costello 后插非限制性方式从句 as the octopus was called; 三个并列谓语 thrashed, extended, squirted; 两个虚拟方式状语从句中, as if trying 省略了 he were, as though he were being attacked 用过去进行时被动虚拟表与现实相反
+- **读法**：跳过插入语 as the octopus was called, 顺着三个动作 thrashed、extended、squirted 往前推, 两个 as if/as though 都直接读作“仿佛……”
+- **隐意**：连用 as if 与 as though 虚拟语气, 既生动还原章鱼的剧烈反应, 又暗留余地说明这只是外界推测而非实证
+- **译文**：这只名叫科斯特洛的章鱼剧烈翻腾, 撑开外套膜仿佛想让自己显得更庞大, 还喷出墨汁, 就像正遭到捕食者攻击一样。

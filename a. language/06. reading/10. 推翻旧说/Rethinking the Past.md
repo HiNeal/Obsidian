@@ -73,7 +73,6 @@ It seems that the more we find out about past societies, the more our preconcept
 | patriarchy            | /ˈpeɪtriɑːki/ | n. 男性统治的社会(或制度, 国家), 男权政治, 父权制 | n. a society, system or country that is ruled or controlled by men | **patr(i)(父祖)**, **arch(y)(为首)**, -y(…的, 人, 物)<br><br>家长居于首位、男性统治的家族 | challenge the **patriarchy**                 |  | 1 |
 | inevitable         | /ɪnˈevɪtəbl/ | adj. **不可避免的, 不能防止的**; 总会发生的, 照例必有的, 惯常的; 必然发生的事, 不可避免的事 | adj. that you cannot avoid or prevent<br>happening so often that you always expect it<br>something that is certain to happen | in-(无, 不, 非), **evit(避免)**, -able(可…的)<br><br>注定会发生、躲不开的 | an **inevitable** natural disaster            | adj. unavoidable, inescapable, bound to happen, sure to happen, inexorable, unpreventable, assured, certain | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -247,3 +246,29 @@ The means used to publicise the findings from the Rising Star cave system added 
 > 常见陷阱: 正确项伪装(句式改写)
 > 直接原因: 原文 The dispute has only been heightened by the way the results were released, released 对应 publicise, heightened 对应 added to the controversy, 应判 YES; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> One is the growing evidence that many supposedly 'advanced' behaviours, such as architecture and art, can be traced much further back in time than we thought, often to hominin species that existed before modern humans.
+
+- **主干**：One + is + [the growing evidence that many behaviours can be traced further back..., to hominin species that...]
+- **语法**：the growing evidence 后接 that 引导的同位语从句; 从句内部谓语 can be traced 与介词 to 被副词短语 much further back in time than we thought, often 远距离拉开; 句末 that existed... 修饰 hominin species
+- **读法**：抓主干 One is the evidence that..., 进入从句后盯住 can be traced, 一路顺读时间跨度, 直到撞见 to hominin species 才把“追溯到……”的搭配闭合
+- **隐意**：用 supposedly 和单引号标出 'advanced', 暗含对现代人“唯我独尊、自诩高级”这一傲慢前提的反讽
+- **译文**：其一是越来越多的证据表明, 许多所谓“高级”的行为——例如建筑与艺术——可以追溯到比我们想象中早得多的年代, 往往能追溯至早于现代人存在的古人类物种
+
+> Nevertheless, in the Rising Star cave system in South Africa where the H. naledi remains were found, researchers have found what seem to be etchings – resembling rudimentary artwork – on the cave walls, though these have yet to be firmly dated.
+
+- **主干**：researchers + have found + [what seem to be etchings] + on the cave walls, [though these have yet to be firmly dated]
+- **语法**：句首地点状语嵌套 where 定语从句; 主句宾语为融合关系 what 引导的名词性从句 (what seem to be etchings = things that seem to be etchings); 破折号内现在分词短语作后置修饰; 句末 though 引导让步状语从句, have yet to 表示“尚未”
+- **读法**：句首地点块先扫过, 抓主干 researchers have found + what seem to be etchings, 破折号顺带补出外观, 句末 though 压低确定性
+- **隐意**：what seem to be 与句末 though these have yet to be firmly dated 构成双重学术限定, 提醒读者该发现虽震撼但尚无定论
+- **译文**：然而, 在南非发现纳莱迪人遗骸的升星洞穴系统中, 研究人员在洞壁上发现了疑似刻痕的痕迹——形似原始艺术品——尽管这些刻痕的年代尚未最终确定
+
+> Palaeoanthropologists got fixated on brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes.
+
+- **主干**：Palaeoanthropologists + got fixated on + brain size + [because it was what they could see]: [if what you have is skeletons], [all you know] + are + their shapes and sizes
+- **语法**：冒号前后连续出现两处融合关系 what (what they could see / what you have, 均相当于 the thing that); 句末 all you know about brains 省略关系代词 that 充当主语
+- **读法**：前半句把 what they could see 读成“他们能看见的东西”; 冒号后见 if what you have 直接读成“如果你手头只有骨架”, 再抓主干 all you know are their shapes and sizes
+- **隐意**：不写 but, 借“只能看见骨架就只盯着脑容量”的因果链, 犀利点破古人类学界受限于化石证据而产生的观测偏差
+- **译文**：古人类学家之所以执着于脑容量, 是因为那是他们唯一能看到的东西: 如果你手头只有骨骼化石, 那么你对大脑的全部了解就只剩下它们的形状和大小

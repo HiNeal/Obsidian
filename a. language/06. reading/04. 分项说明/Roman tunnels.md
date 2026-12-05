@@ -63,7 +63,6 @@ Roman tunnel projects were carefully planned and carried out. The length of time
 | harbor                       | /ˈhɑːbə(r)/ | n. **(海)港, 港口, 港湾**<br><br>v. 窝藏, 庇护(罪犯等); 怀有, 心怀(尤指负面感情或想法); 包含, 藏有 | n. an area of water on the coast, protected from the open sea by strong walls, where ships can shelter<br>v. to hide and protect somebody who is hiding from the police<br>to keep feelings or thoughts, especially negative ones, in your mind for a long time<br>to contain something and allow it to develop | **har(军队, 队伍)**, -bor(保护, 庇护所)<br><br>船只躲避风浪的庇护地                                                                                                                                    | enter the sheltered **harbor**                    | n. port, refuge, dock, haven, marina, dockyard, boatyard, mooring<br>v. shelter, bear, conceal, hide, shield, protect, give asylum to, give sanctuary to | 1 |
 | visible                       | /ˈvɪzəbl/ | adj. **看得见的, 可见的**; 明显的, 能注意到的 | adj. that can be seen<br>that is obvious enough to be noticed | **vis(看)**, -ible(可…的)<br><br>眼睛能看见的、可见的 | **visible** to the naked eye                      | adj. perceptible, perceivable, seeable, observable, noticeable, easily seen, detectable, discernible | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -147,3 +146,29 @@ The information about a problem that occurred during the construction of the Sal
 > 常见陷阱: 细节错配
 > 直接原因: 原文问题记录在 428-meter tunnel 侧面的 inscription 上, 题干改成 an ancient book, 载体对不上, 应判 FALSE; 我判成 TRUE
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> The 5.6-kilometer-long Claudius tunnel, built in 41 CE to drain the Fucine Lake in central Italy, had shafts that were up to 122 meters deep, took 11 years to build and involved approximately 30,000 workers.
+
+- **主干**：[The 5.6-kilometer-long Claudius tunnel] + had shafts ... + took 11 years to build + and involved approximately 30,000 workers
+- **语法**：主语与谓语之间插入过去分词短语 built in 41 CE to drain ... 作非限制性后置定语; 主句由三个并列谓语动词 had、took 和 involved 撑起, 构成排比式工程数据陈述
+- **读法**：抓住主语 Claudius tunnel 后, 把双逗号内的建造年份与目的顺读完, 再一口气串起三个并列谓语 had / took / involved
+- **隐意**：通过 5.6 公里、122 米深、11 年工期和 3 万名工人四组数字连珠炮式并列, 直观烘托出罗马水利隧道工程的浩大与艰巨
+- **译文**：全长 5.6 公里的克劳狄乌斯隧道建于公元 41 年, 用于排干意大利中部的富奇诺湖, 它拥有深达 122 米的竖井, 耗时 11 年建成, 动用了约 3 万名工人
+
+> An inscription written on the side of a 428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral link between both corridors corrected the initial error.
+
+- **主干**：[An inscription written on the side of a 428-meter tunnel, built by ...] + describes + [how the two teams ... missed each other] + and + [how the later construction ... corrected the initial error]
+- **语法**：主语 An inscription 后连跟两层过去分词后置定语: written on ... 修饰 inscription, 逗号后 built by ... 修饰 tunnel, 将主语与谓语 describes 拉开 23 词; 谓语后接两个并列 how 宾语从句
+- **读法**：句首抓主语 An inscription, 耐心顺读两层背景修饰直奔真正谓语 describes, 后面按“如何擦肩而过”和“后来如何靠横向通道纠偏”两段顺译
+- **隐意**：借真实铭文印证前文“对向开挖易产生偏差”的论点, 既暴露了古代测量的局限, 也侧面展现罗马工程师的现场补救能力
+- **译文**：在今阿尔及利亚境内的萨尔达渡槽系统中, 一条由罗马人修建的 428 米隧道侧壁上留有铭文, 记载了两支施工队如何在山体中彼此错开, 以及后来如何在两条坑道之间开凿横向连接道以纠正最初的偏差
+
+> Progress through hard rock could be very slow, and it was not uncommon for tunnels to take years, if not decades, to be built.
+
+- **主干**：[Progress through hard rock] + could be + very slow + and + it + was not uncommon + [for tunnels to take years, if not decades, to be built]
+- **语法**：not uncommon 为双重否定表肯定(= 屡见不鲜); it 为形式主语, 真正主语为 for tunnels to take ... to be built 不定式复合结构; if not decades 为省略条件插入语(= 甚至几十年)
+- **读法**：前半句直读“在坚硬岩石中推进很慢”, 后半句把 not uncommon 翻成“很常见”, 碰到 if not decades 顺势递进为“动辄数年, 甚至数十年”
+- **隐意**：用 not uncommon 和 if not decades 两个克制表达叠加, 反而强化出硬岩开凿耗时极长的惊人现实
+- **译文**：在坚硬岩石中的掘进速度可能非常缓慢, 一条隧道耗时数年甚至数十年才建成并不罕见

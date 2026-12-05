@@ -104,7 +104,6 @@ The ==tantalising== question left, in the end, is that of what it all meant. Wou
 | accurate                     | /ˈækjərət/ | adj. 正确无误的; **精确的, 准确的**; 准确的(掷, 射, 击等) | adj. correct and true in every detail<br>able to give completely correct information or to do something in an exact way<br>an accurate throw, shot, weapon, etc. hits or reaches the thing that it was aimed at | ac-(到, 朝, 向), **cur(关心, 注意)**, -ate(…的)<br><br>精确无误的 | precise and **accurate**                          | adj. correct, factual, well aimed, precise, exact, right, errorless, error-free | 0   |
 | treat                   | /triːt/ | v. 以…态度对待, 以…方式对待; 把…看作, 把…视为; 处理, 讨论; 医疗, 医治, 治疗; (利用化学物质或反应)处理, 保护, 保存<br><br>n. **乐事, 乐趣, 款待** | v. to behave in a particular way towards somebody/something<br>to consider something in a particular way<br>to deal with or discuss something in a particular way<br>to give medical care or attention to a person, an illness, an injury, etc.<br>to use a chemical substance or process to clean, protect, preserve, etc. something<br>n. something very pleasant that somebody can enjoy, especially something that you give somebody or do for them | 用心招待、款待 | receive a delicious holiday **treat**         | v. behave towards, regard, attend to, cure, prime, buy, regale with, negotiate<br>n. celebration, present, pleasure, entertainment, amusement, diversion, surprise, party | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -283,3 +282,29 @@ The inclusion of Charles's account is a positive aspect of the book.
 > 常见陷阱: 无中生有
 > 直接原因: 第 6 段 doesn't quite hit the mark 是指书没有回答六周逃亡是否持久影响了查理二世的性格, 对应 D; C 的欺骗手段原文是他的生存技能, 不是书遗漏的内容
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> One of the joys of Spencer's book, a result not least of its use of Charles II's own narrative as well as those of his supporters, is just how close the reader gets to the action.
+
+- **主干**：[One of the joys of Spencer's book] + is + [just how close the reader gets to the action]
+- **语法**：主语 One of the joys 与系动词 is 被同位语短语 a result not least of... 隔开; not least of 表示“尤其归功于”; those 指代前文的单数/复数概念 narratives 避免重复; how close... 引导表语从句
+- **读法**：读完 One of the joys of Spencer's book 见到逗号后的 a result..., 知道是同位语先挂起, 直奔第二个逗号后的 is, 再顺读 how close... 表语从句
+- **隐意**：not least 看似低调限定, 实则强调亲历者一手叙述是本书最核心的亮点
+- **译文**：斯宾塞这本书的一大乐趣——尤其得益于它运用了查理二世本人及其支持者的叙述——在于读者能如此近距离地置身于事件现场
+
+> Charles's adventures after losing the Battle of Worcester hide the uncomfortable truth that whilst almost everyone in England had been appalled by the execution of his father, they had not welcomed the arrival of his son with the Scots army, but had instead firmly bolted their doors.
+
+- **主干**：[Charles's adventures] + hide + [the uncomfortable truth that they had not welcomed..., but had instead bolted their doors]
+- **语法**：the uncomfortable truth 后接 that 引导的同位语从句; 从句内部先由 whilst 引出让步背景, 再由 had not welcomed... but had instead firmly bolted... 构成否定转折并列谓语
+- **读法**：抓住主句 Charles's adventures hide the uncomfortable truth, 见 that 后把 whilst... 当背景顺读, 重点落到 they had not welcomed... but had instead bolted... 的转折动作上
+- **隐意**：adventures 与 hide the uncomfortable truth 形成反差, 表面传奇逃亡背后掩盖的是民众对他的冷遇与防备
+- **译文**：查理在伍斯特战役战败后的逃亡历险掩盖了一个令人难堪的真相: 尽管英格兰几乎所有人都对他父亲被处决感到震惊, 但他们并未欢迎他率领苏格兰军队到来, 反而紧闭门户
+
+> Would Charles II have been a different king had these six weeks never happened?
+
+- **主干**：Would + Charles II + have been + a different king + [if these six weeks had never happened]
+- **语法**：与过去事实相反的虚拟语气条件句; 后半句省略连词 if 并将助动词 had 提前至主语前形成倒装, 完整形式为 if these six weeks had never happened
+- **读法**：前半句读出 Would... have been 的虚拟语气信号, 紧接着看到 had 开头且无问号分隔, 立刻在脑中补回 if 顺译为“如果这六周从未发生过”
+- **隐意**：用反事实设问暗示这六周的逃亡经历深刻塑造了查理二世后来的性格与执政方式
+- **译文**：如果这六周从未发生过, 查理二世会成为一位不一样的国王吗?

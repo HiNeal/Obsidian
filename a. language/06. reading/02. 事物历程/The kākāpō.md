@@ -88,7 +88,6 @@ Today, kākāpō management continues to be guided by the kākāpō Recovery Pla
 | accommodate                  | /əˈkɒmədeɪt/ | v. 提供住宿(或膳宿, 座位等); **容纳, 提供空间**; 考虑到, 顾及; 帮忙, 给…提供方便; 顺应, 适应(新情况) | v. to provide somebody with a room or place to sleep, live or sit<br>to provide enough space for somebody/something<br>to consider something such as somebody’s opinion or a fact and be influenced by it when you are deciding what to do or explaining something<br>to help somebody by doing what they want<br>to change your behaviour so that you can deal with a new situation better | ac-(到, 朝, 向), com-(与, 共同), **mod(方式, 模式)**, -ate(做, 使)<br><br>把人安置进房间 | **accommodate** large groups                             | v. lodge, hold, help, adjust, provide, house, put up, billet | 3   |
 | stakeholder         | /ˈsteɪkhəʊldə(r)/ | n. **(某组织, 工程, 体系等的)参与人, 参与方, 利益相关者**; 赌金保管人 | n. a person or company that is involved in a particular organization, project, system, etc., especially because they have invested money in it<br>a person who holds all the bets placed on a game or race and who pays the money to the winner | **stake(股本, 赌注, 利害关系)**, **hold(持有)**, -er(人)<br><br>押着赌注、共担利益的利益相关者 | consult key project **stakeholders**                |  | 4 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -185,3 +184,28 @@ Adult male kakapo bring food back to nesting females.
 > 常见陷阱: 细节错配
 > 直接原因: current goal 对应末段 today 的目标, 空格是 involvement of ___, 原文 ensure stakeholders continue to be fully engaged; 我填了 birds, 回填后语义虽通但原文没有
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> The female kākāpō has to spend long periods away from the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators.
+
+- **主干**：The female kākāpō + has to spend + long periods [away from the nest] + searching for food, [which leaves the unattended eggs and chicks particularly vulnerable to predators]
+- **语法**：spend + 时间 + (in) doing 结构中间插入了地点状语 away from the nest; 非限制性定语从句 which 指代前文整件事, 内部用 leave + 宾语 + 形容词宾补(particularly vulnerable)表达“使……处于某种状态”
+- **读法**：先抓前半句“雌鸟不得不长时间离巢觅食”, 见逗号后的 which leaves 顺译为“这使得无人看管的蛋和雏鸟极易遭受捕食者攻击”
+- **隐意**：呼应前句雄鸟不参与育雏的事实, 揭示该物种繁殖期“单亲独撑”带来的致命生态短板
+- **译文**：雌性鸮鹦鹉不得不长时间离巢觅食, 这使得无人看管的蛋和雏鸟极易成为捕食者的目标
+
+> With them came the Polynesian dog and rat, which also preyed on kākāpō.
+
+- **主干**：[With them] + came + the Polynesian dog and rat, [which also preyed on kākāpō]
+- **语法**：介词短语 With them 置于句首触发完全倒装, 谓语 came 提前至主语 the Polynesian dog and rat 之前, 紧承前句的早期定居者; 句尾 which 引导非限制性定语从句说明后果
+- **读法**：见 With them came 直接按“随他们一同到来的是……”顺读, 顺势把倒装在后的主语读出来, 再接 which 交代危害
+- **译文**：随他们一同到来的是波利尼西亚犬和老鼠, 它们也捕食鸮鹦鹉
+
+> Six were caught, but there were no females amongst them and all but one died within a few months of captivity.
+
+- **主干**：Six + were caught, but + there were + no females [amongst them] + and + [all but one] + died [within a few months of captivity]
+- **语法**：并列复合句中 all but one 是固定短语, 此处 but 作介词意为“除了”(等价于 except), 整块指“除了一只以外全部”, 切忌按连词“但是”拆分
+- **读法**：读到 all but one 时一口气当成“除了一只全军覆没”理解, 接上 died 立刻得出“圈养几个月内死了五只、仅剩一只”的惨淡结果
+- **隐意**：用“抓到六只、无一雌性、死掉五只”三重递进打击, 侧面渲染当时野外寻觅与保护鸮鹦鹉的极度艰难
+- **译文**：当时捕获了六只, 但其中没有雌性, 而且除了一只以外, 其余都在圈养几个月内相继死去

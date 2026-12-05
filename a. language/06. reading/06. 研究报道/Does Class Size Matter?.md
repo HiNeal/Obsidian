@@ -79,3 +79,29 @@
 # 同义改写
 
 # 错题记录
+
+# 语法拆解
+
+> Of all the ideas for improving education, few are as simple or attractive as reducing the number of pupils per teacher.
+
+- **主干**：[Of all the ideas for improving education], few + are + as simple or attractive as [reducing the number of pupils per teacher]
+- **语法**：介词短语 Of all the ideas... 前置限定范围; few 表否定, 搭配 as... as... 构成“几乎没有像……一样……”的否定比较级, 实质表达最高级含义
+- **读法**：句首 Of all... 先框定范围, 遇到 few are as... as 直接按“几乎没有什么能比……更……”顺读过去
+- **隐意**：用 simple 和 attractive 铺垫表面吸引力, 为后文揭示小班化改革背后昂贵且复杂的现实埋下反差伏笔
+- **译文**：在所有改善教育的构想中, 几乎没有什么像降低师生比这样简单又具吸引力。
+
+> Nor does he accept that the benefits accumulate, with participants widening the gap with their peers in larger classes year by year.
+
+- **主干**：Nor does + he + accept + [that the benefits accumulate], [with participants widening the gap... year by year]
+- **语法**：否定副词 Nor 置于句首触发部分倒装(Nor does he accept); 逗号后 with + 宾语(participants) + 现在分词(widening...) 构成 with 复合结构, 补充说明 benefits accumulate 的具体表现
+- **读法**：见 Nor does he accept 立即还原为“他也不认可……”, 遇到 with participants widening 直接顺读作“即参与者逐年拉大差距”
+- **隐意**：用 Nor 衔接前一句批评, 层层拆解支持者的论据, 凸显学者对 STAR 项目长期累积效应的强烈质疑
+- **译文**：他也不认可这些益处会不断累积, 即小班学生会逐年拉大与大班同龄人的差距。
+
+> The largest public class size reduction programme so far, California's, stands more as a warning than as worthy of emulation.
+
+- **主干**：[The largest public class size reduction programme so far, California's] + stands + more as a warning than as worthy of emulation
+- **语法**：主语后用逗号插入同位语 California's 指代该州项目; more as A than as B 为比较结构, 意为“与其说是 B, 不如说是 A”
+- **读法**：把 California's 当作主语的简短补注一口带过, 抓住核心骨架 stands more as a warning than as worthy of emulation 顺读即可
+- **隐意**：以 largest 与 warning 的反差收束, 暗讽规模最大的政策反而成了反面教材
+- **译文**：迄今规模最大的公立学校缩班项目——加州的方案——与其说值得效仿, 不如说更像一记警钟。

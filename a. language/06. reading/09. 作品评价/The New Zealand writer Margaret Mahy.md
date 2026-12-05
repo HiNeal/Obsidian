@@ -106,3 +106,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> As with all journalists, she is generous to a fault with her time and attention; and, as always — despite her careful consideration of questions and thoughtful answers — I'm reminded she isn't truly comfortable making herself or her life the heart of any conversation.
+
+- **主干**：she + is + generous to a fault; I + am reminded + [she isn't truly comfortable making herself or her life the heart of any conversation]
+- **语法**：分号连接两个并列分句; 后半句破折号内为 despite 引导的让步插入语; I'm reminded 后省略 that 引导宾语从句; comfortable 后接动名词 making, 内含 make A B 宾补结构
+- **读法**：前半句顺读到底; 分号后先跳过破折号里的 despite 插入语, 直抓 I'm reminded (that) she isn't truly comfortable, 再顺读 making A B 补出内容
+- **隐意**：generous to a fault 与 isn't truly comfortable 构成反差, 表面热情配合采访, 实则不愿成为话题中心
+- **译文**：就像对待所有记者一样, 她毫不吝惜自己的时间和精力; 但一如既往, 尽管她认真思索问题并给出周到的回答, 我仍能察觉到, 她其实并不习惯让自己或自己的生活成为任何谈话的核心
+
+> Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero's powers having been resolved.
+
+- **主干**：Another common feature + is + [that they leave the reader feeling absolutely complete, (with) the moral questions having been resolved]
+- **语法**：that 引导表语从句, 内嵌 while 让步状语从句; 句末为独立主格结构 (名词短语 the moral questions + 现在分词后置定语 resulting from... + 完成被动分词 having been resolved), 作伴随/原因说明, 表示道德难题已经先一步得到解决
+- **读法**：见 is that 准备读表语从句, 顺手把 while... 压成让步背景, 抓住主干 they leave the reader feeling complete, 逗号后把独立主格顺译为“随着……已经解决”
+- **隐意**：while 串联 predictable 与 feeling absolutely complete, 暗示结局虽可预料却不流于俗套, 反而带来圆满感
+- **译文**：另一个共同特点是, 尽管她故事的结局通常可以预料, 但读完后读者会感到无比圆满, 因为主人公的超能力所引发的道德难题都已迎刃而解
+
+> So, doubtless out of need to build a market — she's not ignorant of her popularity — but also out of genuine care for that other dynamic part of the author-reader relationship, Mahy has, until recently, kept up a punishing schedule of public appearances.
+
+- **主干**：[out of need..., but also out of genuine care...], Mahy + has kept up + a punishing schedule of public appearances
+- **语法**：句首由两个并列介词短语 out of... but also out of... 作原因状语, 第一个后插入破折号补充说明; 主句谓语 has kept up 被时间状语 until recently 劈开
+- **读法**：开头的两个 out of... 都是原因铺垫, 破折号直接略读, 直到撞见人名 Mahy 才进入主句, 把被隔开的 has 与 kept up 拼回完整谓语
+- **隐意**：out of need to build a market 与 out of genuine care 并置, 点出她并非不食人间烟火, 而是兼顾商业现实与读者情谊
+- **译文**：因此, 无疑既出于开拓市场的需要——她并非不清楚自己的人气——也出于对作者与读者关系中另一重要纽带的真诚关切, 直到最近, 马希一直保持着高强度的公开露面日程

@@ -68,3 +68,37 @@ D But acceptance of this ==intimate connection== between memory and perception, 
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> This idea of unconscious inference for perception preceded, by several years, the psychoanalyst Freud's notion of the unconscious, which was also initially treated with derision because it undermined the notion of humans as pre-eminently rational beings who could be held responsible for their actions and awarded blame or praise accordingly.
+
+- **主干**：[This idea of unconscious inference for perception] + preceded + [the psychoanalyst Freud's notion of the unconscious], [which was also ... because it undermined ... who could be held ... and awarded ...]
+- **语法**：by several years 插入谓语 preceded 与宾语 notion 之间制造动宾分隔; which 引导非限制性定语从句修饰 Freud's notion, 内嵌 because 原因状语从句, 再套 who 定语从句修饰 rational beings, 从句内用 and 连接两个被动谓语 be held responsible 和 awarded
+- **读法**：见到 preceded 后先跨过双逗号间的 by several years 找到宾语 Freud's notion; 之后按链条一层层往右拆: which 讲它遭嘲笑, because 讲原因, who 解释何为理性存在, 毫不回头
+- **隐意**：initially treated with derision 暗指科学界对颠覆“人类绝对理性”观点的本能抵触, 为后文大众同样难以接受知觉理论埋下伏笔
+- **译文**：这种关于知觉的“无意识推论”观点比精神分析学家弗洛伊德的“无意识”概念早了数年, 后者最初同样遭到嘲笑, 因为它动摇了“人类是高度理性的存在、能为自身行为负责并据此受到责备或赞扬”的观念
+
+> Crucially, perception of the present depends on rich, though of course not always correct or appropriate, knowledge from the past.
+
+- **主干**：[perception of the present] + depends on + rich [, though ... appropriate,] knowledge from the past
+- **语法**：though of course not always correct or appropriate 为省略了主语和系动词的让步插入语, 硬生生插在形容词 rich 与中心名词 knowledge 之间, 造成修饰语与名词分离
+- **读法**：读到 depends on rich 后遇到逗号先暂停, 把 though ... appropriate 括起来当“尽管未必总是准确恰当”的旁白, 迅速越过逗号接回名词 knowledge from the past
+- **隐意**：不靠转折大句, 仅凭一句插入语就点出过往经验的双刃剑属性: 既丰富又可能失准或不合时宜
+- **译文**：至关重要的是, 对当下的知觉依赖于来自过去的丰富知识, 尽管这些知识当然并非总是正确或恰当
+
+> Despite the fact that state-of-the-art brain imaging shows that perception animates parts of the brain associated with both present information and memory, most research on memory and perception is still undertaken as if these were separate processes.
+
+- **主干**：[Despite the fact that ... shows that ... associated with ...] + [most research on memory and perception] + is still undertaken + [as if these were separate processes]
+- **语法**：Despite the fact that 引导让步状语, 内嵌 shows that 宾语从句及过去分词短语 associated with ... 作后置定语; 主句末尾 as if these were separate processes 用虚拟语气, 表明事实并非如此
+- **读法**：句首 Despite the fact that 一整段先当作“尽管脑成像已证明知觉同时激活当下信息与记忆脑区”, 逗号后立刻落到主干 most research ... is still undertaken, 结尾 as if ... 直接译成“仿佛它们是互不相干的过程”
+- **隐意**：state-of-the-art 与 still undertaken as if 形成尖锐反差, 暗讽脑科学研究范式严重滞后于成像技术证据
+- **译文**：尽管最先进的脑成像技术表明, 知觉会同时激活大脑中与当下信息和记忆相关的区域, 但大多数关于记忆与知觉的研究仍在进行得仿佛两者是彼此独立的过程一样
+
+> The unsettling truth from brain science is that even people with no visual impairment see what, at some level, they expect to see, and often miss things as they really are.
+
+- **主干**：[The unsettling truth from brain science] + is + [that even people with no visual impairment + see + [what ... they expect to see], and often miss + [things as they really are]]
+- **语法**：is 后接 that 表语从句; 从句内 see 的宾语是融合关系代词 what 引导的从句, 且中间插入限定短语 at some level; and 连接第二个谓语 miss, 末尾 as they really are 意为“事物本来的样子”
+- **读法**：主干先收 The unsettling truth ... is that, 从句里抓住两个并列动作 see [what ... they expect to see] 和 miss [things as they really are], 括号跳过 at some level 即可一眼读通
+- **隐意**：无 but 却靠 expect to see ↔ as they really are 与 even people with no visual impairment 制造强烈认知反差: 视力健全者也会被预期蒙蔽双眼
+- **译文**：脑科学揭示的令人不安的真相是, 即使没有视觉障碍的人, 看到的也在某种程度上是他们预期看到的东西, 却往往错过了事物本来的面貌

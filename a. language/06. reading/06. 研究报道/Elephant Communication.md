@@ -91,3 +91,28 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> This revolution has made a stunning revelation: elephants are capable of communicating with one another over long distances by means of low-frequency sounds, also known as infrasound, which are too deep for humans to hear.
+
+- **主干**：This revolution + has made + a stunning revelation: [elephants + are capable of communicating... by means of low-frequency sounds (also known as infrasound), which are too deep for humans to hear]
+- **语法**：冒号后解释 revelation 内容; low-frequency sounds 后先插过去分词短语 also known as infrasound, 再接非限制性定语从句 which are too deep for humans to hear(从复数 are 可知 which 指代 sounds 而非 infrasound), 内部用 too... for sb to do 表“太……以致无法……”
+- **读法**：顺着冒号后的完整句往下读, 把 also known as infrasound 当括号略过, 见到 which are 直接挂回前文的 low-frequency sounds
+- **隐意**：用 stunning revelation 与 too deep for humans to hear 制造反差, 暗示人类感官局限曾让我们长期忽视大象的远程交流
+- **译文**：这场科学变革带来了一项惊人发现: 大象能够借助低频声波(又称次声波)进行远距离交流, 而这种声波频率太低, 人类根本听不见。
+
+> First, their massive bodies, which enable them to give out low-frequency sounds almost as powerful as the sound a jet makes during take-off, serve as ideal frames for receiving ground vibrations and transmitting them to the inner ear.
+
+- **主干**：[Their massive bodies] + (which enable them to give out...) + serve as + [ideal frames for receiving ground vibrations and transmitting them to the inner ear]
+- **语法**：主语 their massive bodies 与谓语 serve as 被长非限制性定语从句 which enable... 隔开; 从句内部包含 as powerful as 比较结构, 且 the sound 后省略了关系代词 that(a jet makes during take-off 修饰 the sound)
+- **读法**：见到 First, their massive bodies 后, 把逗号间的 which 从句打包成背景说明, 耐心等动词 serve as 出现再合拢主干
+- **隐意**：不写 but, 靠 massive bodies 既能发出强声波又能接收地面振动, 暗含大象庞大体型是声学收发一体结构的巧妙设计
+- **译文**：首先, 它们庞大的身躯不仅能发出几乎与喷气式飞机起飞时同样强劲的低频声波, 还是接收地面振动并将其传导至内耳的理想结构。
+
+> Both trunk and feet contain two types of nerve endings that are sensitive to pressure—one detects infrasonic vibration and the other responds to vibrations of slightly higher frequencies.
+
+- **主干**：[Both trunk and feet] + contain + [two types of nerve endings that are sensitive to pressure] — [one detects... and the other responds to...]
+- **语法**：主句中 two types of nerve endings 后接 that 定语从句; 破折号后用 one... and the other... 两个并列分句具体拆解前文的 two types
+- **读法**：先读完破折号前的主句抓住 two types of nerve endings, 见破折号直接顺着 one... and the other... 分别对号入座
+- **译文**：象鼻和象足都含有两种对压力敏感的神经末梢——一种探测次声振动, 另一种则对频率稍高的振动做出反应。

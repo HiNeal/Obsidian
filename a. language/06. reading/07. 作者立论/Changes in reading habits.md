@@ -108,7 +108,6 @@ There's an old rule in neuroscience that does not ==alter== with age: use it or 
 | redress    | /rɪˈdres/ | v. **纠正, 矫正, 改正**<br><br>n. 赔款, 损失赔偿 | v. to correct something that is unfair or wrong<br>n. payment, etc. that you should get for something wrong that has happened to you or harm that you have suffered | re-(再次, 重新), **dress(整理)**<br><br>把错误纠正过来、补偿 | **redress** the imbalance | v. rectify, even up, correct, put/set/make right, right, put to rights, compensate for, sort out<br>n. compensation, reparation, restitution, recompense, repayment, damages, indemnity, indemnification | 1 |
 | entrenched                     | /ɪnˈtrentʃt/ | v. 使处于牢固地位, 牢固确立 | v. to establish something very strongly so that it is very difficult to change | en-(进入, 包围), **trench(战壕)**, -ed(…的)<br><br>根深蒂固、扎下根的 | habits become deeply **entrenched**                      |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -235,3 +234,29 @@ Some age groups are more likely to lose their complex reading skills than others
 > 常见陷阱: 事实矛盾
 > 直接原因: 原文 The subtle atrophy of critical analysis and empathy affects us all equally, 对所有人影响一样, 与题干 some age groups are more likely 矛盾, 应判 NO; 我判成 NOT GIVEN
 > 破局法则: 查绝对词
+
+# 语法拆解
+
+> As MIT scholar Sherry Turkle has written, we do not err as a society when we innovate but when we ignore what we disrupt or diminish while innovating.
+
+- **主干**：[As ... written], we + do not err + [when we innovate] + but + [when we ignore (what we disrupt or diminish while innovating)]
+- **语法**：not when A but when B 构成并列时间状语对比; 第二个 when 从句中 what we disrupt or diminish 为融合关系作 ignore 的宾语; while innovating 为省略了主语和 be 动词的状语从句(= while we are innovating)
+- **读法**：跳过开头引用块 As ... written, 抓住 not ... when we innovate 立刻预判后文必有 but when, 读到 ignore what 按“忽视我们所破坏或削弱的东西”顺读到底
+- **隐意**：将“创新本身”与“创新时的盲区”剥离, 暗示技术进步无罪, 真正的风险在于社会对副作用的漠视
+- **译文**：正如麻省理工学院学者雪莉·特克尔所写, 作为一个社会, 我们犯错并不在于创新本身, 而在于忽视了我们在创新过程中所破坏或削弱的东西
+
+> If the dominant medium advantages processes that are fast, multi-task oriented and well-suited for large volumes of information, like the current digital medium, so will the reading circuit.
+
+- **主干**：[If the dominant medium advantages processes (that are ... , like the current digital medium)], so will + the reading circuit
+- **语法**：优势名词 advantage 活用为及物动词, 意为“有利于”; 句末 so will the reading circuit 为倒装替代结构, will 替代前文的 advantages + 宾语, 意为“阅读神经回路也会如此”
+- **读法**：从句里把 processes 后面的长定语从句和 like 示例打包成“快餐式处理方式”, 读到逗号后的 so will 立刻接回前文动词“阅读回路也会偏向这类方式”
+- **隐意**：用条件句与倒装呼应暗示大脑神经回路的被动塑形: 媒介的偏好会直接重塑人的认知习惯
+- **译文**：如果主导媒介偏向于快速、多任务导向且适合处理海量信息的认知过程(就像当下的数字媒介一样), 那么阅读神经回路也会随之偏向这些过程
+
+> We should be less concerned with students' 'cognitive impatience', however, than by what may underlie it: the potential inability of large numbers of students to read with a level of critical analysis sufficient to comprehend the complexity of thought and argument found in more demanding texts.
+
+- **主干**：We + should be less concerned with + [students' 'cognitive impatience'] + than by + [what may underlie it: the potential inability ... to read ...]
+- **语法**：less concerned with A ... than by B 构成比较结构, 中间插入 however 制造转折; what may underlie it 为融合关系作 by 的宾语; 冒号后用长名词短语解释 what, 内部嵌套形容词短语 sufficient to ... 和过去分词 found in ... 作后置定语
+- **读法**：见 less concerned with 就盯住后面的 than by 找真正重点; 冒号后按“无法以足够高的批判分析水平去阅读→从而理解→高难度文本中的复杂思想”一路向右剥洋葱
+- **隐意**：通过 less ... than 把担忧重心从表层的“缺乏耐心”转向深层的“批判性理解能力丧失”, 语气由表及里递进
+- **译文**：然而, 我们与其担心学生的“认知急躁”, 不如担心其背后可能隐藏的问题: 大量学生或许已无法以足够的批判性分析水平去阅读, 从而理解高难度文本中复杂的思想与论证

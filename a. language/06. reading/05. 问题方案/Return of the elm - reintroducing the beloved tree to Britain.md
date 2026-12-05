@@ -74,7 +74,6 @@ G   All of this raises questions of social acceptance, acknowledges Russell. '
 | horticultural | /ˌhɔːtɪˈkʌltʃərəl/ | adj. 园艺学的, 园艺的 | adj. connected with the study or practice of growing flowers, fruit and vegetables | **hort(花园)**, i(连接元音), **cult(耕作, 培养)**, -ur(行为, 状态), -al(…的)<br><br>与园圃栽培和花木种植有关的 | local **horticultural** society              |  | 1 |
 | analogue      | /ˈænəlɒɡ/ | adj. 模拟的; 指针式的<br><br>n. **相似物, 类似事情** | adj. using a continuously changing range of physical quantities to measure or store data<br>showing the time using hands on a dial and not with a display of numbers<br>n. a thing that is similar to another thing | ana-(相似, 类似), **log(u)(说, 言; 学)**, e(连接字母)<br><br>用连续变化的量来模拟 | a suitable horticultural **analogue**             |  | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -153,3 +152,37 @@ For hundreds of years, the only tree that was more popular in Britain than elm w
 > 常见陷阱: 细节错配
 > 直接原因: D 段 elm was used to build the keel of the 19th-century sailing ship Cutty Sark, 题干问的是船的哪个部件, 应填 keel; 我填了 ship
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Yet mature specimens have been identified, in counties such as Cambridgeshire, that are hundreds of years old, and have mysteriously escaped the epidemic.
+
+- **主干**：[mature specimens] + have been identified, [in counties such as Cambridgeshire], [that are hundreds of years old, and have mysteriously escaped the epidemic]
+- **语法**：分隔定语从句: 先行词 mature specimens 与其定语从句 that are ... and have ... 被谓语 have been identified 和地点插入语 in counties such as Cambridgeshire 隔开, 避免头重脚轻
+- **读法**：先读完主干 mature specimens have been identified, 跳过逗号间的地点插入语, 见 that 不要错找 Cambridgeshire 当先行词, 直接回扣句首的 mature specimens 顺读两个特征
+- **隐意**：句首 Yet 承接前文“长到一定粗细就被甲虫盯上”, 再用 hundreds of years old 和 mysteriously 制造强烈悬念, 暗示这些幸存老树藏着抗病密码
+- **译文**：然而, 在剑桥郡等地人们发现了一些树龄高达数百年的成熟榆树样本, 它们神秘地逃过了这场瘟疫.
+
+> Not only was elm common in European forests, it became a key component of birch, ash and hazel woodlands.
+
+- **主干**：Not only + was + elm + common [in European forests], it + became + [a key component of birch, ash and hazel woodlands]
+- **语法**：Not only 置于句首引起部分倒装, be 动词 was 提前至主语 elm 之前; 后半句省略了常规搭配的 but also, 直接用逗号连接递进分句
+- **读法**：句首见 Not only + 动词, 立刻意识到是倒装, 顺读成“榆树不仅……, 而且还成了……”
+- **隐意**：用“不仅常见, 还是关键组成”层层拔高榆树在欧洲林地中的生态分量, 为后文“为何值得重引”做铺垫
+- **译文**：榆树不仅在欧洲森林中十分常见, 还成为了桦树、白蜡树和榛树林地的关键组成部分.
+
+> Given how ingrained elm is in British culture, it's unsurprising the tree has many advocates.
+
+- **主干**：[Given how ingrained elm is in British culture], it + is + unsurprising + [(that) the tree has many advocates]
+- **语法**：Given 作介词表“考虑到”, 后接 how 引导的感叹式名词性从句 (how + 形容词 ingrained 提前, 主谓 elm is 正常语序); 主句 it 为形式主语, 真正主语为省略 that 的 the tree has many advocates
+- **读法**：句首见 Given how + 形容词, 按“考虑到……有多么……”顺读, 进主句见 it's unsurprising 直接接“……也就不足为奇了”
+- **隐意**：以 unsurprising 定调, 暗示榆树拥护者众多并非一时兴起, 而是源于深厚的文化情结
+- **译文**：考虑到榆树在英国文化中根深蒂固的地位, 这种树拥有众多拥护者也就不足为奇了.
+
+> Any prospect of the elm returning relies heavily on trees being either resistant to, or tolerant of, the disease.
+
+- **主干**：[Any prospect of the elm returning] + relies heavily on + [trees being either resistant to, or tolerant of, the disease]
+- **语法**：主语与宾语均含带逻辑主语的动名词结构: of the elm returning (榆树回归的) 与 on trees being ... (树木处于……状态); resistant to 与 tolerant of 两个不同介词搭配共享同一宾语 the disease
+- **读法**：把 Any prospect of the elm returning 打包为“榆树回归的任何前景”, 谓语抓 relies on, 后面顺读两个并列条件 (resistant to / tolerant of), 最后统一接宾语 the disease
+- **隐意**：用 heavily 和 either ... or ... 划出硬门槛: 只要树木本身不具备抗性或耐受性, 回归就无从谈起
+- **译文**：榆树回归的任何前景, 都高度依赖于树木要么能抵抗这种病害, 要么能耐受它.

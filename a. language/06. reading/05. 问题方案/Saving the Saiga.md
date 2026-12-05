@@ -104,7 +104,6 @@ So, how many saiga are there now? By 2000, the global saiga population had hit a
 | census           | /ˈsensəs/ | n. (官方的)统计, 人口普查, 人口调查 | n. the process of officially counting something, especially a country’s population, and recording various facts | **cens(评估, 判断)**, us(连接成分)<br><br>统计人口的全面普查 | conduct annual village **censuses** |  | 1 |
 | exceed                         | /ɪkˈsiːd/ | v. **超过(数目或数量)**; 超越(法律, 命令等)的限制; 优于预期, 出乎意料 | v. to be greater than a particular number or amount<br>to do more than the law or an order, etc. allows you to do<br>to be better than expected | ex-(出, 向外), **ceed(行走; 退让)**<br><br>超过界线、超出限度 | rates that **exceed** normal limits             | v. be more than, surpass, be greater than, be over, run over, go over, go beyond, overshoot | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -192,3 +191,37 @@ The Altyn Dala Conservation Initiative was formed for the benefit of a number of
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文 Altyn Dala Conservation Initiative 保护草原生态系统和 the many species they support, 对应题干 a number of different animals; 我判成 FALSE
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> This country is estimated to be home to well over 90% of the global saiga population, with Russia, Mongolia and Uzbekistan accounting for the rest.
+
+- **主干**：This country + is estimated to be + [home to well over 90% of the global saiga population], [with Russia, Mongolia and Uzbekistan accounting for the rest]
+- **语法**：主句采用 be estimated to be ... 的被动报道结构; 句尾 with + 名词短语 + 现在分词 accounting for ... 构成 with 独立主格/伴随状语, 补充其余份额的分布
+- **读法**：先抓主干 This country is estimated to be home to over 90%, 见逗号加 with 直接按“而俄罗斯、蒙古和乌兹别克斯坦则占其余部分”顺读
+- **隐意**：不写 but, 靠 single country / well over 90% 与其余三国只占 the rest 形成悬殊对比, 凸显种群高度集中所潜藏的灭绝脆弱性
+- **译文**：据估计, 该国栖息着全球 90% 以上的高鼻羚羊种群, 其余部分则分布在俄罗斯、蒙古和乌兹别克斯坦.
+
+> Poaching reached epidemic levels after misguided conservationists tried to relieve the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an alternative to those of rhinos.
+
+- **主干**：Poaching + reached + epidemic levels + [after misguided conservationists tried to relieve the pressure on threatened African rhinos by actively encouraging the use of saiga horns ... as an alternative to those of rhinos]
+- **语法**：after 引导时间兼原因状语从句; by actively encouraging ... 为方式状语; 句尾 those 指代前文复数名词 horns, 避免重复
+- **读法**：先立主干 Poaching reached epidemic levels, 见 after 顺着因果链往下读: 保护者想给犀牛减压 (relieve pressure) → 靠鼓励用羚羊角替代 (by encouraging ... as an alternative to those)
+- **隐意**：以 misguided conservationists 和 actively encouraging 构成辛辣反讽: 保护者本想救非洲犀牛, 却亲手把高鼻羚羊推向盗猎深渊
+- **译文**：在误入歧途的自然保护者试图通过积极鼓励传统医学用高鼻羚羊角替代犀牛角、以缓解濒危非洲犀牛的压力后, 盗猎行为达到了泛滥的程度.
+
+> Male saiga were almost wiped out, leading to a population crash from which the species has been struggling to recover ever since.
+
+- **主干**：Male saiga + were almost wiped out, [leading to a population crash from which the species has been struggling to recover ever since]
+- **语法**：现在分词短语 leading to ... 作结果状语, 逻辑主语为前面整件事; from which 引导定语从句修饰 population crash (对应固定搭配 recover from), 从句用现在完成进行时 has been struggling 强调持续至今的挣扎
+- **读法**：主干读完 Male saiga were almost wiped out, 见 leading to 顺读后果 population crash, 见 from which 直接按“该物种此后一直挣扎着从中恢复”顺接
+- **隐意**：用 ever since 和现在完成进行时拉长伤痛的时间跨度, 表明那场猎杀造成的种群断层至今未能彻底愈合
+- **译文**：雄性高鼻羚羊几乎被猎杀殆尽, 导致种群数量暴跌, 此后该物种一直艰难挣扎、难以恢复.
+
+> In 2015, an outbreak of haemorrhagic septicaemia, caused by the normally harmless bacterium Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks.
+
+- **主干**：[In 2015], [an outbreak of haemorrhagic septicaemia], [caused by the normally harmless bacterium Pasteurella multocida], + killed + [over 75% of the global adult saiga population] + [in just three weeks]
+- **语法**：主语 an outbreak of haemorrhagic septicaemia 与谓语 killed 之间插入了过去分词短语 caused by ... 作非限制性修饰语, 交代致病菌来源
+- **读法**：见逗号间的 caused by ... 先当括号注释顺手扫过, 立刻接回主干谓语 killed over 75% ... in just three weeks
+- **隐意**：不写 but, 仅凭 normally harmless ↔ killed over 75% ... in just three weeks 制造极强反差, 暗示某种外部诱因让温和细菌突然致命
+- **译文**：2015 年, 一场由通常无害的多杀性巴氏杆菌引发的出血性败血症暴发, 在短短三周内就杀死了全球超过 75% 的成年高鼻羚羊.

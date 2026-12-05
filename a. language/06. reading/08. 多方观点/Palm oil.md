@@ -105,7 +105,6 @@ There is even hope that oil palm plantations might not need to be such ==sterile
 | reptile             | /ˈreptaɪl/ | n. 爬行动物 | n. any animal that has cold blood and skin covered in scales, and that lays eggs. Snakes, crocodiles and tortoises are all reptiles. | **rept(爬行)**, -ile(…的, 物)<br><br>身披鳞甲、爬行的爬行动物 | conserve cold-blooded **reptiles**              |  | 3   |
 | mammal                     | /ˈmæml/ | n. 哺乳动物 | n. any animal that gives birth to live young, not eggs, and feeds its young on milk. Cows, humans and whales are all mammals. | **mamm(i)(乳房)**, -al(物)<br><br>用乳汁哺育幼崽的哺乳动物 | protect marine **mammals** like whales          |  | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -176,3 +175,29 @@ The \_\_\_\_\_\_\_\_is the best known of the animals suffering habitat loss as a
 > 常见陷阱: 细节错配
 > 直接原因: 空格在 The ___ is the best known of the animals 里, 要填具体物种; 原文 Endangered species - most famously the Sumatran orangutan, Endangered species 是类别词
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> How best to strike a utilitarian balance between these competing factors has become a serious bone of contention.
+
+- **主干**：[How best to strike a utilitarian balance between these competing factors] + has become + a serious bone of contention
+- **语法**：疑问副词 + 不定式短语 (How best to strike...) 整体作主语, 谓语用单数 has become; best 夹在 how 与 to 之间修饰“以何种最佳方式”
+- **读法**：句首见 How best to 整体打包成“如何最好地……”, 一路吃到介词短语末尾, 撞到 has become 切出主干谓语
+- **隐意**：competing factors 与 bone of contention 暗示减贫与环保之间存在根本利益冲突, 尚无共识
+- **译文**：如何在这些相互冲突的因素之间达成最实用的平衡, 已成为一个严重的争论焦点
+
+> That immensely high yield – which is predominantly what makes it so profitable – is potentially also an ecological benefit.
+
+- **主干**：[That immensely high yield] + is + potentially also an ecological benefit
+- **语法**：双破折号夹非限制性定语从句修饰 high yield, 从句内嵌融合关系 what (= the thing that) 作表语; 拿掉插入语后主系表瞬间贴合
+- **读法**：读到 That immensely high yield 遇破折号先跳过或压低声调顺读, 跨过第二个破折号立刻接住主系动词 is
+- **隐意**：不写 but, 靠 profitable (商业暴利) ↔ ecological benefit (生态效益) 打破“高利润必毁生态”的直觉预设, potentially 保留谨慎语气
+- **译文**：这种极高的产量——主要是它如此有利可图的原因——在潜在意义上也是一种生态效益
+
+> Only once these requirements are fully satisfied is the oil allowed to be sold as certified sustainable palm oil (CSPO).
+
+- **主干**：[Only once these requirements are fully satisfied] + is + the oil + allowed to be sold as CSPO
+- **语法**：Only + 时间状语从句 (once...) 置句首触发主句部分倒装, 助动词 is 提前至主语 the oil 之前; allowed to be sold 为被动不定式结构
+- **读法**：句首见 Only once 立刻预判后方主句会倒装, 读完从句动词 satisfied 后, 把紧跟的 is the oil allowed 顺手还原为 the oil is allowed 即可
+- **隐意**：Only once 与 fully satisfied 构成严格排他门槛, 暗示绝大多数未达全套标准的棕榈油仍被排除在可持续认证之外
+- **译文**：只有当这些要求得到完全满足时, 这种油才被允许作为认证可持续棕榈油 (CSPO) 出售

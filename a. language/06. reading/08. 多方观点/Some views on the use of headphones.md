@@ -55,7 +55,6 @@
 | fence               | /fens/ | n. **栅栏, 篱笆, 围栏**; (障碍赛马中的)障碍物; 买卖赃物者, 销赃犯<br><br>v. (用栅栏, 篱笆或围栏)围住, 隔开; 参加击剑运动; 搪塞, 支吾, 回避 | n. a structure made of wood or wire supported with posts that is put between two areas of land as a boundary, or around a garden, field, etc. to keep animals in, or to keep people and animals out<br>a structure that horses must jump over in a race or a competition<br>a criminal who buys and sells stolen goods<br>v. to surround or divide an area with a fence<br>to take part in the sport of fencing<br>to speak to somebody in a clever way in order to gain an advantage in the conversation | 由 defence 截短形成<br><br>围成一圈的栅栏                                                                                                                                   | erect a protective wooden **fence**           | n. barrier, receiver of stolen goods, paling, railing, rail, bar, hurdle, enclosure<br>v. enclose, confine, be evasive, receive stolen goods, surround, circumscribe, encircle, circle | 3 |
 | separation        | /ˌsepəˈreɪʃn/ | n. **分离, 分开, 分割, 隔离**; 离别; 分居 | n. the act of separating people or things; the state of being separate<br>a period of time that people spend apart from each other<br>a decision that a husband and wife make to live apart while they are still legally married | se-(分开, 分离), **par(准备)**, -ation(行为, 情况, 状态)<br><br>分开、分居 | a clear **separation** of powers                | n. disconnection, break-up, distinction, detachment, severance, uncoupling, dissociation, disassociation | 0 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -197,3 +196,29 @@ Dr Michael Bull believes that listening to music through headphones has changed 
 > 常见陷阱: 正确项伪装(近义换词)
 > 直接原因: D 段 Headphones have their own rules of good manners, we should respect their privacy, good manners 和 respect 对应 courtesy; 我选了 obstacles
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> To visit a typical modern office today is to walk into a room with possibly a dozen songs playing simultaneously but to hear none of them.
+
+- **主干**：[To visit a typical modern office today] + is + [to walk into a room (with... playing) but to hear none of them]
+- **语法**：不定式短语 To visit... 作主语, 系动词 is 后接由 but 连接的两个并列不定式表语 (to walk into... 和 to hear...); with + a dozen songs + playing 为 with 复合结构作后置定语修饰 room
+- **读法**：把句首 To visit... 读作“走进……就等于……”, 过 is 后按“走进房间(有十几首歌同时播放) + 却一首都听不见”两段顺读
+- **隐意**：a dozen songs playing simultaneously 与 hear none of them 形成强烈感官反差, 精准勾勒现代办公室里耳机隔绝出的“热闹中的静默”
+- **译文**：如今走进一间典型的现代办公室, 就如同踏入一个可能同时播放着十几首歌、却一首都听不见的房间
+
+> Lending strength to the argument for headphones at work is evidence that music relaxes our muscles, improves our mood, and may even moderately reduce blood pressure, heart rate and anxiety.
+
+- **主干**：[Lending strength to the argument...] + is + evidence + [that music relaxes..., improves..., and may reduce...]
+- **语法**：现在分词短语 Lending strength... 作表语前置引发主系表完全倒装, 真正主语是 is 之后的 evidence; evidence 后接 that 同位语从句解释具体证据, 从句内含三个并列谓语 (relaxes, improves, and may reduce)
+- **读法**：句首见现在分词短语且无逗号隔开、后面紧跟系动词 is, 立刻识别为表语前置倒装, 先读“为职场戴耳机论点提供支撑的是……证据”, 再顺读 that 展开的三项好处
+- **隐意**：""
+- **译文**：为支持在工作中使用耳机这一论点提供有力支撑的证据是: 音乐能放松我们的肌肉, 改善情绪, 甚至可能适度降低血压、心率和焦虑感
+
+> If music evolved as a social glue for the species, as a way to make groups and keep them together, headphones have done what writing and literacy did for language – they made music private.
+
+- **主干**：[If music evolved as a social glue...] + headphones + have done + [what writing and literacy did for language]
+- **语法**：If 引导条件/事实前提从句, 两个 as 短语同位并列; 主句宾语为融合关系 what (= the thing that) 引导的名词性从句, 用“文字对语言的作用”类比“耳机对音乐的作用”; 破折号后直白点破类比含义
+- **读法**：前半句读出“音乐原本是群体粘合剂”的前提, 进主句把 what writing and literacy did for language 打包理解为“文字对语言所做的事”, 顺破折号直接读出谜底
+- **隐意**：不写 but, 靠 social glue / keep groups together ↔ made music private 构成历史性逆转: 耳机彻底改写了音乐数万年来的群体社交属性
+- **译文**：如果说音乐最初是作为人类物种的社交粘合剂、作为凝聚群体的方式而演化出来的, 那么耳机对音乐所做的, 就如同文字和读写能力对语言所做的那样——它们让音乐变成了私密体验

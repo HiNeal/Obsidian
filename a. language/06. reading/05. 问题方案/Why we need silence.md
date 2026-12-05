@@ -71,7 +71,6 @@ G    Eric Pfeifer, a ==psychotherapy== researcher, also ==concedes== that some
 | attainable                        | /əˈteɪnəbl/ | adj. 可达到的, 可获得的 | adj. that you can achieve | at-(到, 朝, 向), **tain(触碰, 达到)**, -able(可…的)<br><br>可以实现的、能达到的 | set realistic and **attainable** goals                   | adj. achievable, obtainable, accessible, within reach, at hand, reachable, winnable, securable | 0   |
 | boredom                     | /ˈbɔːdəm/ | n. 厌烦, 厌倦, 无聊 | n. the state of feeling bored; the fact of being very boring | **bore(令人厌烦)**, -dom(性质, 状态)<br><br>厌烦、腻味 | relieve the **boredom**                           | n. weariness, tedium, ennui, lack of enthusiasm, lack of interest, lack of concern, apathy, uninterestedness | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -167,3 +166,29 @@ The trend towards creating quieter urban locations is likely to increase in the 
 > 常见陷阱: 主体混淆
 > 直接原因: 未来几年更安静的城市空间会更多, 对应 C 段 Nick Antonio 说 we will see much more of this in the future; 我选了 Justin Feinstein
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters in response to them.
+
+- **主干**：[To help ensure (that) loud or unexpected noises get the attention (that) they deserve], our internal chemistry + alters + [in response to them]
+- **语法**：句首不定式 To help ensure ... 作目的状语, ensure 后省略了引导词 that 的宾语从句, 该从句宾语 the attention 后又紧跟省略关系代词 that 的定语从句 they deserve, 形成双零引导词嵌套
+- **读法**：见 To help ensure 按“为了确保……”往下顺读, 把 loud or unexpected noises 当作从句主语, get the attention 后面紧贴 they deserve 直接译为“应得的注意”, 逗号后立刻落回真正主干 our internal chemistry alters
+- **隐意**：get the attention they deserve 暗指大脑对突兀声响的警觉反应本是进化赋予的“应有机制”, 而非身体出了故障
+- **译文**：为了确保响亮或突如其来的声音能获得应有的重视, 我们体内的化学机制会对其作出相应改变
+
+> A report from the European Environment Agency concluded that noise was an ongoing and widespread issue in Europe, with at least 1 in 5 people consistently exposed to levels considered harmful to health.
+
+- **主干**：A report [from the European Environment Agency] + concluded + [that noise was an ongoing and widespread issue in Europe], [with at least 1 in 5 people consistently exposed to levels considered harmful to health]
+- **语法**：主句 concluded 后接 that 宾语从句; 逗号后 with + 宾语(at least 1 in 5 people) + 过去分词短语(consistently exposed to levels ...) 构成独立主格/伴随状语, 末尾过去分词短语 considered harmful to health 作后置定语修饰 levels
+- **读法**：先吃主句“报告得出结论: 噪音是持续且普遍的问题”, 遇到 with 按“其中有……”顺势展开, 读到 exposed to levels 后把 considered harmful to health 直接理解为“被认为有害健康的水平”
+- **隐意**：at least 与 consistently 叠加限定, 强调这并非偶发困扰, 而是欧洲人群长期承受的普遍健康隐患
+- **译文**：欧洲环境署的一份报告得出结论称, 噪音在欧洲是一个持续且普遍的问题, 至少有五分之一的人长期暴露在被认为有害健康的噪音水平下
+
+> While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist.
+
+- **主干**：[While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects], these effects + are + benign and + do not detract from + the benefits [of the experience], [says Justin Feinstein, a clinical neuropsychologist]
+- **语法**：While 引导让步状语从句, 中间用现在分词短语 involving ... 补充解释 altered perception 的具体表现; 主句用并列谓语 are benign and do not detract 消解前文顾虑, 句尾接引语倒装 says ... 及同位语
+- **读法**：句首见 While 预判后文必有转折, 先快速扫过“有人会体验到感知变化(包括细微嗡鸣和视觉效果)”, 撞到主句主语 these effects 抓住核心判断“都是无害的且不减损益处”
+- **隐意**：先用 While 承认可能出现听觉或视觉异感, 再用 benign 与 do not detract 反转定调, 消除读者对漂浮舱副作用的担忧
+- **译文**：临床神经心理学家贾斯汀·范斯坦表示, 尽管有些人在漂浮舱内会出现感知变化, 包括细微的嗡鸣声和视觉效应, 但这些反应都是无害的, 并不会削弱这种体验带来的益处

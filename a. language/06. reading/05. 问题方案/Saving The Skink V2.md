@@ -150,3 +150,29 @@
 > 常见陷阱: 事实矛盾
 > 直接原因: H 段写 Captive management, however, is a last resort. The priority is to manage and protect skinks in the wild, 作者用 a last resort 是为了强调野外保护才是首要任务, 对应 D; 前一句明确提到圈养繁育已取得一些成功(had some success in breeding the Otago in captivity), 与 C 相反。
 > 破局法则: 核对观点: 结合紧邻后句 The priority is to manage and protect skinks in the wild 判断作者核心立场。
+
+# 语法拆解
+
+> Even if we had the answer to the eradication of predators, we haven't a clue to the habitat we should be recreating for the skinks, or if where they persist is best for conservation.
+
+- **主干**：[Even if we had the answer to the eradication of predators], we + haven't + a clue + [to the habitat (that) we should be recreating for the skinks, or if (where they persist) is best for conservation]
+- **语法**：Even if 引导虚拟让步条件句 (had 与现在事实相反); 主句 haven't a clue to 后接两个并列结构: 名词 the habitat (后接省略 that 的定语从句 we should be recreating) 以及 or 引出的 if 宾语从句, 且该从句内部又以 where they persist 作主语
+- **读法**：先吃掉 Even if 虚拟前提, 主句抓 haven't a clue to 后的两样未知: 一是该重建哪种栖息地, 二是“它们如今栖身的地方 (where they persist) 是否最利于保护”
+- **隐意**：即使解决天敌这一最大难题也仍束手无策, 借“退一步说”的让步语气暴露人类对石龙子栖息地认知的彻底空白
+- **译文**：即便我们找到了根除捕食者的办法, 我们也完全不知道该为石龙子重建怎样的栖息地, 也不知道它们目前残存的地方是否最适合开展保护.
+
+> The prediction that less than six years is all the Otagos and grands have left is supported by data from surveys conducted outside the protected area between 1984 and 2002.
+
+- **主干**：[The prediction that less than six years is all (that) the Otagos and grands have left] + is supported by + [data from surveys conducted outside the protected area between 1984 and 2002]
+- **语法**：that 引导同位语从句解释说明主语 The prediction, 从句内部 all 后省略了定语从句引导词 that (all the Otagos and grands have left); 主句谓语直到 is supported by 才出现; 句尾 conducted ... 为过去分词作后置定语修饰 surveys
+- **读法**：见 The prediction that 先做好长主语准备, 吃掉从句动词 is 和 have left, 撞到第 2 个 is (is supported by) 立刻断开立主干, 句尾 conducted 按“在……开展的”顺读
+- **隐意**：用数据来源 (data from surveys) 托底, 让“不足六年”这一惊人预言不再显得危言耸听
+- **译文**：奥塔哥石龙子和大石龙子剩下的时间已不足六年, 这一预测得到了 1984 年至 2002 年间保护区外调查数据的支持.
+
+> An added complication was that grands and Otagos have subtly different environmental preferences, both of which need catering for.
+
+- **主干**：An added complication + was + [that grands and Otagos have subtly different environmental preferences, both of which need catering for]
+- **语法**：that 引导表语从句说明主语 An added complication; 逗号后 both of which 引导非限制性定语从句指代两种偏好; need doing (need catering for) 为主动形式表被动意义, 等价于 need to be catered for
+- **读法**：主干抓 An added complication was that ..., 读完两种石龙子偏好不同后, 见 both of which 直接顺读成“而这两者都需要兼顾”
+- **隐意**：用 added complication 和 subtly different 暗示围栏选址的难处不止预算, 还得兼顾两种近亲物种的细微习性差异
+- **译文**：另一个棘手的问题是, 大石龙子和奥塔哥石龙子对环境有着微妙的不同偏好, 而这两者都需要得到兼顾.

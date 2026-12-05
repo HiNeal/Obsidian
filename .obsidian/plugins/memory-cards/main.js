@@ -1027,7 +1027,7 @@ module.exports = {
 
 },
 "score": function (module, exports, require) {
-// 评分: 单词、短语及 Base 词根词缀表末尾的「评分」列, 0–5 分。≥1 的词头在渲染层高亮, 源码词头不写 ==。
+// 评分: 单词、短语及 Base 词根词缀表末尾的「评分」列, 0–5 分。源码词头不写 ==。
 // 其余笔记没有评分列, 只能看分不能打分。
 // 纯文本函数, 不依赖 Obsidian, test.js 直接测; 写盘由 CardView 通过 vault.process 调用 rewriteRow。
 //
@@ -1082,7 +1082,7 @@ function rewriteHead(cell, highlighted, preserveBold = false) {
 }
 
 /**
- * 改写一行: 只改评分格, 词头不再写 == (高亮由 highlight-decompose 按评分 ≥ 1 在渲染层生成)。
+ * 改写一行: 只改评分格, 词头不写 ==。
  * 其余字符原样保留。
  * @returns 新行; 列数不够时返回 null (调用方据此放弃写盘)
  */

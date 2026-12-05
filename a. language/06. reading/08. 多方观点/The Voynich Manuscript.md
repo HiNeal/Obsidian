@@ -82,3 +82,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Catalogued as MS 408, the manuscript would attract little attention were it not for the fact that the drawings hint at esoteric knowledge, while the text seems to be some sort of code — one that no-one has been able to break.
+
+- **主干**：[Catalogued as MS 408] + the manuscript + would attract + little attention + [were it not for the fact (that...)]
+- **语法**：句首过去分词短语 Catalogued as MS 408 作状语; 主句为与事实相反的虚拟条件句, were it not for 省略 if 触发倒装 (= if it were not for), the fact 后接 that 同位语从句解释原因, 从句内 while 引导对比, 破折号后 one 作 code 的同位语并带定语从句
+- **读法**：过分词状语后先拿主干“手稿几乎不会引人注意”, 遇 were it not for 立刻反应为“若非因为……”, 顺着 that 读出插图与文字两大怪异之处
+- **隐意**：用双重否定虚拟结构 (would attract little attention were it not for...) 强调: 手稿外表平平无奇, 全靠神秘插图与无解密码才引发百年狂热
+- **译文**：这份编目为 MS 408 的手稿本不会引起什么注意, 若非其中的插图似乎暗示着某种秘传知识, 而文字看起来像某种密码——一种至今无人能破译的密码
+
+> Furthermore, Friedman discovered that some words and phrases appeared more often than expected in a standard language, casting doubt on claims that the manuscript concealed a real language, as encryption typically reduces word frequencies.
+
+- **主干**：Friedman + discovered + [that some words and phrases appeared more often than expected...] + [casting doubt on claims (that...)] + [as encryption typically reduces...]
+- **语法**：主句为 Friedman discovered that..., 从句中 than expected 为比较状语省略 (= than was expected); 逗号后 casting doubt on 为现在分词结果状语, claims 后接 that 同位语从句; 结尾 as 引导原因状语从句补充密码学常识
+- **读法**：先抓主句“弗里德曼发现某些词出现得比预期频繁”, 遇 casting doubt 顺译为“从而质疑了……的说法”, 最后用 as 补上“因为加密通常会……”的依据
+- **隐意**：用“词频反常偏高”与“加密通常会降低词频”的冲突, 暗指手稿背后可能根本不是经过加密的自然语言
+- **译文**：此外, 弗里德曼发现某些词句的出现频率高于标准语言的预期, 这令手稿隐藏着某种真实语言的说法受到质疑, 因为加密通常会降低词频
+
+> Using a system first published by the Italian mathematician Girolamo Cardano in 1150, in which a specially constructed grille is used to pick out symbols from a table, Rugg found he could rapidly generate text with many of the basic traits of the Voynich manuscript.
+
+- **主干**：[Using a system (first published..., in which...)] + Rugg + found + [he could rapidly generate text (with...)]
+- **语法**：句首超长现在分词方式状语 Using a system..., 内部嵌套过去分词后置定语 first published... 以及介词提前的非限制性定语从句 in which...; 直到逗号后才出现主句 Rugg found (that) he could rapidly generate...
+- **读法**：句首见 Using 先不要急着找主句动词, 把 system 后面的 published 和 in which 两层定语打包成“一种……的系统”, 撞到主语 Rugg found 立刻落定核心结论
+- **隐意**：用“仅靠12世纪的简易格栅工具就能快速生成类似特征的文本”的事实, 不动声色地动摇了“中世纪骗子不可能造假”的传统信念
+- **译文**：借助意大利数学家吉罗拉莫·卡尔达诺于 1150 年首次发表的一套系统——即用特制格栅从表格中挑选符号——拉格发现自己能迅速生成具备伏尼契手稿许多基本特征的文本

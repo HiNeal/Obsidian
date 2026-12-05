@@ -101,7 +101,6 @@ pouch on the mother's belly
 | expedition         | /ˌekspəˈdɪʃn/ | n. **远征, 探险, 考察**; 远征队, 探险队, 考察队; (短途的)旅行, 出行 | n. an organized journey with a particular purpose, especially to find out about a place that is not well known<br>the people who go on an expedition<br>a short trip that you make when you want or need something | ex-(出, 向外), **ped(i)(脚; 教育)**, -ition(行为, 结果)<br><br>远征探险的行动 | a space **expedition**                             | n. journey, trip, group, speed, voyage, tour, odyssey, undertaking | 4 |
 | definitive                | /dɪˈfɪnətɪv/ | adj. **最后的, 决定性的, 不可更改的**; 最佳的, 最完整可靠的 | adj. final; not able to be changed<br>considered to be the best of its kind and almost impossible to improve | de-(一再等加强意义), **fin(终结, 界限)**, -itive(…的)<br><br>终结争议、定下最终标准的 | provide clear **definitive** evidence        | adj. conclusive, decisive, authoritative, final, ultimate, unconditional, unqualified, absolute | 5 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -200,3 +199,29 @@ From 1930 to 1936, the only known living thylacines were all in captivity.
 > 常见陷阱: 正确项伪装(句式改写)
 > 直接原因: 原文分两处: 1930 最后一只野生被射杀, 1936 最后一只圈养个体死亡; 题干把两处合并成 only known living ... all in captivity, 要把两句合起来推出 TRUE; 我判成 NOT GIVEN
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time, probably an adaptation to compensate for long periods when hunting was unsuccessful and food scarce.
+
+- **主干**：it + was + exclusively carnivorous, and + its stomach + was + muscular [with an ability to distend] [so that ...], [probably an adaptation to compensate for long periods when ...]
+- **语法**：so that 引导目的状语从句; 逗号后 probably an adaptation ... 为名词同位语总结前文整个生理特征; 句尾 when 定语从句并列了两件事, 后半句 food scarce 省去了系动词 was
+- **读法**：先读完前半句“纯肉食、胃部肌肉发达且能扩张以便一次大吃一顿”, 见 probably an adaptation 直接接“这可能是为了弥补……的演化适应”, 末了自动给 food scarce 补上 was
+- **隐意**：probably 体现古生物研究的谨慎推测语气, 因为袋狼已灭绝, 生理功能成因无法直接实验验证
+- **译文**：就食性而言, 袋狼是纯肉食动物, 其胃部肌肉发达且具有扩张能力, 以便一次进食大量食物, 这很可能是为了弥补长期捕猎无果、食物匮乏而演化出的适应性特征
+
+> However, there seems to have been little public pressure to preserve the thylacine, nor was much concern expressed by scientists at the decline of this species in the decades that followed.
+
+- **主干**：there + seems to have been + little public pressure [to preserve the thylacine], nor + was + much concern + expressed [by scientists ...]
+- **语法**：前半句是 there be 句型套用 seem to have done(不定式完成式表回顾过去的推测); 后半句否定副词 nor 置于句首引发部分倒装, 助动词 was 提前至主语 much concern 之前
+- **读法**：见 there seems to have been little 直接按“当时似乎几乎没有……”读, 遇 nor was 顺译为“科学家也同样没有对……表达多少担忧”, 不必回看语序
+- **隐意**：用 little 与 nor 双重否定并举, 揭示袋狼走向灭绝不仅源于猎杀, 更源于当时公众与学界的集体漠视
+- **译文**：然而, 当时公众似乎几乎没有呼吁保护袋狼的压力, 在随后的几十年里, 科学家们对该物种数量锐减也同样没有表现出多少担忧
+
+> But it was not until 1929, with the species on the very edge of extinction, that Tasmania's Animals and Birds Protection Board passed a motion protecting thylacines only for the month of December, which was thought to be their prime breeding season.
+
+- **主干**：[It was not until 1929, with the species on the very edge of extinction, that] + Tasmania's Animals and Birds Protection Board + passed + a motion [protecting thylacines only for the month of December, which ...]
+- **语法**：It was not until ... that ... 强调句中间插入了 with 复合结构(with + 名词 + 介词短语)作伴随状语; 现在分词 protecting ... 后置修饰 motion; 句尾 which 指代 the month of December
+- **读法**：见 It was not until 1929 顺读“直到 1929 年”, 扫过双逗号插入的“物种已濒临灭绝”, 遇 that 立刻接上主句“保护委员会才通过了一项仅在十二月保护的动议”
+- **隐意**：借 not until 1929、on the very edge of extinction 与 only for the month of December 层层叠加, 暗讽官方保护措施来得既太晚又太吝啬
+- **译文**：但直到 1929 年, 在该物种已濒临灭绝边缘之际, 塔斯马尼亚动植物保护委员会才通过一项动议, 且仅在被认为是其主要繁殖季的十二月对袋狼实施保护

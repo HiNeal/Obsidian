@@ -18,7 +18,7 @@ src/
     columns.js      表格列的显示层处理 (隐藏拆解列、移动端释义等)
     tables.js       把上面两个组合成 markTable
     reading.js      阅读原文高亮与语境释义
-    marks.js        标记拆分工具; 词头高亮由评分 ≥ 1 在渲染层生成 (tables.js markScoreHighlight)
+    marks.js        标记拆分工具
     features/       挂在插件实例上的功能, 每个文件一组方法
       tableSession.js   表格重绘后重新应用显示层
       library.js        词库索引与重建

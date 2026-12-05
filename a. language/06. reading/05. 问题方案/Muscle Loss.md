@@ -105,3 +105,37 @@
 > 常见陷阱: 事实矛盾
 > 直接原因: F 段列举抗萎缩药物帮助卧床病人康复、脱离呼吸机、老人独立生活等多种益处, 对应 wide-ranging benefits; 我选的 H 段讲运动员和懒人可能滥用, 是负面后果, 方向相反
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Despite more than three decades of research into alternatives, the only way to stop such patients losing muscle is a long course of physiotherapy involving weight-bearing exercise, but this is of little use to the weakest and sickest—and in most cases, starts only after wasting has already set in.
+
+- **主干**：[Despite more than three decades of research into alternatives], [the only way to stop such patients losing muscle] + is + [a long course of physiotherapy involving weight-bearing exercise], but this + is + of little use to the weakest and sickest — and + starts + [only after wasting has already set in]
+- **语法**：Despite 引导让步介词短语; the only way to stop ... is ... 作主系表, 其中 involving ... 为现在分词作后置定语修饰 physiotherapy; 后半句 but 引出转折, be of little use = useless, 破折号后的 starts 与前面的 is 并列共用主语 this
+- **读法**：先吃掉 Despite 让步块, 主干抓 the only way is physiotherapy; 见 but 顺读两个并列痛点: 既没用 (is of little use), 又太晚 (starts only after)
+- **隐意**：先用 more than three decades of research 铺垫投入之久, 再用 the only way、little use、only after ... already set in 层层下压, 凸显现有疗法既被动又对最危重病人无效的窘境
+- **译文**：尽管三十多年来人们一直在研究替代方案, 但阻止这类患者肌肉流失的唯一方法仍是包含负重训练的长期物理治疗; 然而这对最虚弱、病情最重的患者几乎毫无用处, 而且在大多数情况下, 治疗往往在肌肉萎缩已经开始后才启动.
+
+> What he and others discovered was that, rather than being a passive side effect of disuse or disease, muscle wasting is an active process controlled by a complex genetic pathway.
+
+- **主干**：[What he and others discovered] + was + [that, rather than being a passive side effect of disuse or disease, muscle wasting is an active process controlled by a complex genetic pathway]
+- **语法**：句首融合关系 what(= the thing that, 整块作主语) + was + that 表语从句; 表语从句中插入 rather than being ... 对比块, 先否定旧认知再引出真主语 muscle wasting; 句尾 controlled by ... 为过去分词短语作后置定语修饰 process
+- **读法**：句首见 What 按“……的东西”顺读, 吃掉第 1 个动词 discovered, 撞到第 2 个动词 was 断开; that 后先扫掉 rather than 否定块, 直取 muscle wasting is an active process
+- **隐意**：用 passive side effect ↔ active process 形成强反差, 暗指既然是主动程序而非被动损耗, 人类就有望人为“关掉”它
+- **译文**：他和其他人发现, 肌肉萎缩并非废用或疾病带来的被动副作用, 而是一个由复杂基因通路调控的主动过程.
+
+> Knock out either, and muscle wasting all but stops.
+
+- **主干**：[Knock out either], and muscle wasting + all but stops
+- **语法**：“祈使句 + and + 陈述句”结构等价于条件句 If you knock out either, ...; all but 在肯定句中意为“几乎完全”, 并非“除了……之外全部”
+- **读法**：见到“动词原形开头的短句 + and + 结果句”, 直接在脑中转成“只要……, 就会……”; 遇 all but 直接译为“几乎”
+- **隐意**：极简句式配 all but stops 传递出极强的因果确定性, 暗示这两个基因就是止损的关键开关
+- **译文**：只要敲除其中任意一个基因, 肌肉萎缩就几乎完全停止.
+
+> By the time astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass and be too weak to walk, let alone put on a space suit and carry out repairs.
+
+- **主干**：[By the time astronauts reach the Red Planet], they + can expect + [to lose up to 25 per cent of their muscle mass and be too weak to walk, let alone put on a space suit and carry out repairs]
+- **语法**：By the time 引导时间状语从句; 主句中 expect 后接并列不定式 to lose ... and (to) be ...; too ... to ... 表“太……而不能……”; let alone 意为“更不用说”, 后接与 walk 并列的动词原形 put on ... and carry out ...
+- **读法**：先读完 By the time 时间节点, 主句顺着 expect 抓两个后果 (lose 与 be too weak), 见 let alone 直接按“更别提……”往后接动作清单
+- **隐意**：通过 walk → put on a space suit → carry out repairs 逐级加码, 突出火星任务若不解决肌肉流失将根本无法执行
+- **译文**：等宇航员抵达这颗红色星球时, 他们预计会流失多达 25% 的肌肉量, 虚弱到连路都走不了, 更不用说穿上宇航服进行维修了.

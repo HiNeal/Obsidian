@@ -291,3 +291,29 @@ If there is an over-reliance on ‘blockbuster’ exhibitions, \_\_\_\_\_\_\_\_
 > 常见陷阱: 细节错配
 > 直接原因: G 段 over-reliance on blockbusters 带来 off the rack feeling, 对应 A museum programme will lose its individuality; 我选了 G 建筑师声誉, 原文没有, 与 Q38 配反
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to generate additional funds via room hire.
+
+- **主干**：This last feature + might have seemed + excessive, yet + [how wise] + it + has proven + [as museums have come to place emphasis on... and on...]
+- **语法**：might have seemed 表对过去的推测让步; yet 后接 how 引导的感叹句(how wise it has proven, 正常语序为 it has proven how wise); as 引导原因状语从句, 内含 place emphasis on A, and on B 两个并列介词短语
+- **读法**：前半句收下“曾看似过度”, 过 yet 看到 how wise it has proven 直接顺译为“但它已被证明多么明智”, 后面 as 引出两个并列的 on... 说明明智的原因
+- **隐意**：先用 might have seemed excessive to some 摆出当年的质疑, 再用 yet how wise it has proven 强力反转, 凸显原建筑师的超前眼光
+- **译文**：最后这一设计在某些人看来或许曾显得过于铺张, 但多年来它却被证明极具远见, 因为博物馆如今越来越重视企业赞助, 以及通过出租场地创收的需求
+
+> Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture set apart from the everyday world.
+
+- **主干**：[Foremost among these] + are + [the huge expanse... and the surrounding moat] + [which creates a rather unwelcoming expression...]
+- **语法**：表语 Foremost among these 提前引发完全倒装, 真正主语为 the huge expanse... and the surrounding moat; which 引导非限制性定语从句, 句尾 set apart from... 为过去分词短语作后置定语修饰 temple of culture
+- **读法**：句首见 Foremost among these 预判倒装, 过 are 抓出两个核心意象“无窗外墙和护城河”, 后面 which 一口气交代它们营造出的“拒人千里之外”的气质
+- **隐意**：用 temple of culture set apart from the everyday world 点出老建筑高高在上的疏离感, 为后文“向公众开放转型”立好靶子
+- **译文**：其中最突出的, 是建筑外部大片无窗的墙面以及环绕四周的护城河, 这使博物馆呈现出一种颇为冷峻拒人的姿态, 仿佛一座与日常生活隔绝的文化圣殿
+
+> Here the institution’s energies are focused, not so much on the technical subtleties of how to design the galleries themselves, as on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment and public knowledge.
+
+- **主干**：The institution’s energies + are focused + [not so much on the technical subtleties...] + [as on presenting to the public a spectacular image...]
+- **语法**：not so much on A, as on B 构成“与其说在 A, 不如说在 B”的对比结构; B 部分中 presenting to the public + 长宾语(a spectacular image...) 因直接宾语过长而将介词短语 to the public 提前
+- **读法**：抓准主干 energies are focused, 看到 not so much on 就自动在后面找配对的 as on, 把两者核心词拎出来对比: 一边是 design the galleries, 另一边是 presenting a spectacular image
+- **隐意**：借 not so much... as... 暗讽改建后的博物馆重门面形象、轻展厅本身, 为紧接着那句“艺术去哪了”埋下伏笔
+- **译文**：在这里, 该机构的精力与其说是放在如何设计展厅本身的技术细节上, 不如说是放在向公众展示博物馆自身的宏大形象上——将其塑造成一个既热情亲民又高效运作的社交互动、大众娱乐与公共知识促进者

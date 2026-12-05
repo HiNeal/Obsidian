@@ -187,7 +187,7 @@ I saw [that the rabbit ate a carrot].
 > **When** the rabbit ate the carrot is obvious.（什么时候）
 > **How** the rabbit ate the carrot is obvious.（怎样）
 > **Who** ate the carrot is obvious.（谁）
-> **What** the rabbit ate is obvious.（什么）
+> **What** the rabbit ate is obvious.（什么; 注: `what` 在阅读中更常作融合关系词, 表"……的东西", 无"什么"义, 详见文末 `What的用法`）
 
 对应形式主语版本完全相同结构调整。注意：引导词后语序与陈述句一致, 和中文也基本一致。
 
@@ -581,4 +581,21 @@ I saw [that the rabbit ate a carrot].
 > *This is the way **in which** he solved the problem. (相当于 in this way)*
 > *This is the extent **to which** technology affects us. (相当于 to this extent)*
 > *Cheng and Wang replicated these results in a second study, **during which** they had participants complete long multiplication questions by hand. (相当于 during the study)*
+
+## What的用法（融合关系结构 vs 疑问从句）
+
+**融合关系结构(Fused Relative, 最常见, 无“什么”义)**: 本质上不是传统意义的“疑问词”, 而是把泛指先行词 `the thing(s)` 与关系词 `that / which` **融合**成一个词 `what`, 整块相当于一个**自带名词的名词短语(NP)**, 意思是“……的东西 / 事情”。因为指代具体事物, 后面动词按实际单复数配合。
+> ***What** is today a simple children's toy has a surprisingly rich history. (= The thing that is today a simple children's toy... 如今是一件简单儿童玩具的东西, 有着惊人丰富的历史)*
+> *I ate **what** she bought. (= the thing that she bought, 我吃了她买的东西)*
+> ***What** were once simple toys are now expensive antiques. (= The things that..., 指代复数事物时直接用复数动词 are)*
+
+**疑问从句(Interrogative, 表“什么”)**: 脑子里带着一个问号, 指代问题的答案, 常接在 `know / ask / wonder` 等词后; 通常视为单数, 且常可插入 `else`。
+> *I don't know **what** (else) she bought. (我不知道她买了什么)*
+
+**同族融合词**: 同一套融合逻辑还适用于 `whatever` (`anything that`, 任何……的东西)、`whoever` (`anyone who`, 任何……的人)、`where` (`the place where`, ……的地方)。
+> *This is **where** I live. (= the place where I live)*
+> *Give it to **whoever** wants it. (= anyone who wants it)*
+
+**阅读一眼切分法(数动词法, 无需回头看问号)**: 阅读正文句首见 `What`, 直接按“……的东西”往下读, 把 `What` 和它后面的**第 1 个动词**打包成主语, **撞见第 2 个动词立刻断开**。
+> *[What **is**(第1个动词, 打包) today a simple children's toy] **has**(第2个动词, 断开!) a surprisingly rich history.*
 

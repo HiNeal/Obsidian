@@ -212,3 +212,29 @@ One native bird in New Zealand that has managed to ==survive== the introduction 
 > 常见陷阱: 细节错配
 > 直接原因: G 段 they could be affected by an accumulative poison by consuming prey that has ingested poison, 空格 exposed to ___ in their prey 对应 poison; 我填了 pesticides
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Where other native birds suffered from predation by the Polynesian rat, the laughing owl turned the tables and adapted its diet to include the rodent.
+
+- **主干**：[Where other native birds suffered from predation by the Polynesian rat], + the laughing owl + turned the tables and adapted + its diet to include the rodent
+- **语法**：句首 Where 并非表地点, 而是引出对比状语从句(= whereas / 在……的情况下), 将“其他本土鸟类”与“笑鸮”并置对照; 主句含并列谓语 turned the tables and adapted ...
+- **读法**：句首见 Where 且后文谈一类对象遭遇困境, 立刻按“在其他本土鸟类……的地方/相比其他本土鸟类……”顺读, 进主句抓 turned the tables(扭转局势)顺下
+- **隐意**：不写 but, 靠 Where + suffered from predation ↔ turned the tables and adapted its diet to include the rodent 构成戏剧性反转, 凸显笑鸮从猎物变猎手的强悍适应力
+- **译文**：在其他本土鸟类饱受波利尼西亚鼠捕食之苦时, 笑鸮却反客为主, 调整食谱将这种啮齿动物纳入了猎物范围
+
+> However, the laughing owl was wiped out around the beginning of the 20th century, its demise caused by specimen collectors, habitat changes, and non-native predators including cats and stoats.
+
+- **主干**：The laughing owl + was wiped out + [around the beginning of the 20th century], + [its demise caused by specimen collectors, habitat changes, and non-native predators ...]
+- **语法**：主句后逗号接独立主格结构 its demise caused by ..., 由逻辑主语 its demise 加过去分词短语 caused by ... 构成, 省去 was, 紧凑补充灭绝的三大成因
+- **读法**：主句读完 was wiped out 和时间后, 见逗号后出现名词 its demise 加过去分词 caused by, 顺读作“其灭绝是由……造成的”, 不必回头找谓语
+- **隐意**：""
+- **译文**：然而, 笑鸮在 20 世纪初左右灭绝, 其消亡由标本采集者、栖息地变化以及猫和白鼬等外来捕食者共同导致
+
+> Scientists trying to establish a population of plovers on Motuora Island in New Zealand’s Hauraki Gulf were mystified as to why only two birds survived out of the 75 placed there.
+
+- **主干**：[Scientists trying to establish a population of plovers on Motuora Island ...] + were mystified + [as to why only two birds survived out of the 75 placed there]
+- **语法**：主语 Scientists 后接长串现在分词后置定语 trying to establish ... Hauraki Gulf, 直到 were mystified 才出现谓语; as to 引导 why 名词性从句作介词宾语, 从句末尾 placed there 为过去分词后置定语修饰 the 75
+- **读法**：句首见 Scientists trying to ... 直接打包成“试图在……建立种群的科学家们”, 一口气撞到谓语 were mystified 断开; 见 as to why 顺读作“对为什么……感到困惑”, 句尾 placed there 贴回 the 75 译为“投放于此的 75 只鸟”
+- **隐意**：""
+- **译文**：试图在新西兰豪拉基湾莫图奥拉岛建立鸻鸟种群的科学家们困惑不解, 为何投放在那里的 75 只鸟中最终只有 2 只存活了下来

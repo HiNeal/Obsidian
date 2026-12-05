@@ -50,7 +50,6 @@ G    The evidence so far, however, ==indicates== that these consequences aren'
 | harmonious              | /hɑːˈməʊniəs/ | adj. **友好和睦的, 和谐的**; 协调的, 和谐的; 和谐的, 谐调的 | adj. friendly, peaceful and without any arguments<br>arranged together in a way that is pleasant because each part goes well with the others<br>very pleasant when played or sung together | **harmon(和谐, 和声)**, -ious(…的)<br><br>悦耳的、协调一致的 | promote peaceful **harmonious** coexistence       | adj. tuneful, euphonious, friendly, congruous, melodious, melodic, sweet-sounding, pleasant-sounding | 1   |
 | coexistence       | /ˌkəʊɪɡˈzɪstəns/ | n. 共处, 共存 | n. the state of being together in the same place at the same time | co-(与, 共同), **exist(存在)**, -ence(性质, 状态)<br><br>不同物种在同一地方共存的状态 | harmonious **coexistence** with wildlife            |  | 0 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -142,3 +141,28 @@ In Namibia, livestock guard dogs have been used to protect domestic animals from
 > 常见陷阱: 主体混淆
 > 直接原因: 原文 compete with other carnivores for food, carnivores 是竞争对手, 被减少的资源是 food; 我填了竞争对象
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> For example, in Portugal, biologist Silvia Ribeiro has found that more than 90 per cent of the farmers participating in a programme to train and use guard dogs to protect their herds against attack from wolves rate the performance of the dogs as very good or excellent.
+
+- **主干**：biologist Silvia Ribeiro + has found + [that [more than 90 per cent of the farmers [participating in ...]] + rate + the performance of the dogs + as very good or excellent]
+- **语法**：has found 后接 that 宾语从句; 从句主语 more than 90 per cent of the farmers 与谓语 rate 之间被长达 15 词的修饰块隔开: participating in... 现在分词套两层目的不定式 to train and use... to protect...
+- **读法**：读到 that more than 90 per cent of the farmers 后, 见到 participating 立刻意识到定语开始, 一路顺读完“参与……项目来……保护……”的修饰链, 直到撞见真正动词 rate 才收束主谓
+- **译文**：例如, 在葡萄牙, 生物学家西尔维娅·里贝罗发现, 参与一项旨在训练和使用护卫犬来保护畜群免受狼群袭击的项目的农民中, 超过 90% 的人将护卫犬的表现评为很好或极佳
+
+> What's more, it is possible that livestock guard dogs merely displace predators to unprotected neighbouring properties, where their fate isn't recorded.
+
+- **主干**：it + is + possible + [that livestock guard dogs + merely displace + predators + to unprotected neighbouring properties, [where their fate isn't recorded]]
+- **语法**：it is possible that 为形式主语句型引出真正主语从句; where 引导非限制性定语从句修饰 unprotected neighbouring properties, 补充说明数据盲区
+- **读法**：先按“更有甚者, 有可能……”顺读主干, 抓住 merely displace 这一核心质疑, 逗后把 where 顺译为“而在那些地方……”
+- **隐意**：用 merely 压低护卫犬的真实保护成效, 配合 where their fate isn't recorded 暗指“杀戮减少”可能只是把问题转嫁到了统计盲区
+- **译文**：更有甚者, 牲畜护卫犬可能只是把捕食者赶到了邻近未受保护的农场上, 而它们在那里的命运并没有被记录下来
+
+> In 2015, researchers reported that in spite of the impact farmers obtaining guard dogs had on cheetahs, the number of jackals killed by dogs and people actually increased.
+
+- **主干**：researchers + reported + [that [in spite of the impact [farmers obtaining guard dogs had on cheetahs]], the number of jackals [killed by ...] + actually increased]
+- **语法**：reported 后接 that 宾语从句; 从句内部前置 in spite of 让步短语, 其宾语 the impact 后紧跟省略 that 的定语从句 farmers obtaining guard dogs had on cheetahs, 该定语从句的主语本身又是动名词/分词复合结构 farmers obtaining guard dogs; 从句主干为 the number of jackals [killed by...] actually increased
+- **读法**：遇到 in spite of the impact 后紧盯 had, 把夹在中间的 farmers obtaining guard dogs 整体打包为“农民养护卫犬(对猎豹)产生的影响”, 逗后抓真正主干 the number ... increased
+- **隐意**：用 in spite of 与 actually increased 构成意外反差: 护卫犬帮了猎豹, 却反而导致豺狼死亡数上升, 揭示生态干预的副作用
+- **译文**：2015 年, 研究人员报告称, 尽管农民引入护卫犬对猎豹产生了积极影响, 但被狗和人杀死的豺狼数量实际上却增加了

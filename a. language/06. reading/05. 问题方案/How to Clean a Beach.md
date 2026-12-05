@@ -119,3 +119,28 @@ When specialists have to decide how to react to an oil spill, they use a process
 > 常见陷阱: 细节错配
 > 直接原因: 原文 such practical realities as the cost incurred by a particular clean-up option, 题干 the ___ of each option 对应 cost; 我抓了修饰 option 的 clean-up, 回填 the clean-up of each option 语义不对
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> But the sea around the Prestige was too rough for the former, and much of the coast too exposed for booms to work, so there was little that could be done except watch the oil wash up onto the beaches.
+
+- **主干**：the sea ... + was + too rough for the former, and much of the coast + [was] + too exposed for booms to work, so there was + little [that could be done except watch ...]
+- **语法**：第二分句 much of the coast 后省略了与前句重复的系动词 was; 两个 too... for... 结构构成并列因果; little that could be done except watch 中 except 后省略了不定式符号 to(前文有 do 的变形 done 时, except 后常接动词原形)
+- **读法**：顺读两重限制“海域太汹涌、海岸太开阔”, 遇到 so there was little 直接按“于是几乎无计可施, 只能眼看……”一气读完
+- **隐意**：用 watch the oil wash up(眼睁睁看着油污冲上岸) 传递出面对自然条件的彻底无力感
+- **译文**：但“威望号”周边海域风浪太大, 前一种方法行不通, 而大部分海岸又过于开阔, 围油栏也派不上用场, 因此人们几乎无计可施, 只能眼睁睁看着油污冲上海滩
+
+> When oil arrives onshore, the question becomes how best to save affected plants and animals, while minimizing damage to the surrounding ecosystem, without running up a huge bill.
+
+- **主干**：[When oil arrives onshore], the question + becomes + [how best to save ..., while minimizing ..., without running up a huge bill]
+- **语法**：how best to save 为“疑问词 + 不定式”作表语; 后面串联两个伴随限制条件——while minimizing(连词 + 现在分词)和 without running up(介词 + 动名词), 形成三方平衡的难题结构
+- **读法**：抓住 the question becomes how best to save“问题变成如何最好地拯救”, 再把 while 和 without 当成两道附加紧箍咒“同时把破坏降到最低、又不花天价账单”顺读
+- **隐意**：三个条件(救生物、保生态、省钱)并列出现, 暗含清理决策本质上是在互相冲突的目标之间走钢丝
+- **译文**：当油污冲上岸后, 问题就变成了如何在把对周边生态系统的破坏降到最低、同时又不产生巨额费用的前提下, 最大限度地拯救受影响的动植物
+
+> A possibility was to move oily rocks down the beach into the surf since this accelerates the natural cleaning process, as can 'flushing'—i.e. pumping seawater over the shore and sifting the oil out of the run-off.
+
+- **主干**：A possibility + was + [to move oily rocks ...], [since this accelerates the natural cleaning process], [as can 'flushing' — i.e. ...]
+- **语法**：as can 'flushing' 是 as 引导的方式状语从句倒装结构(助动词 can 提前, 省略与前文重复的 accelerate the natural cleaning process); 破折号后 i.e. 引出两个并列动名词短语解释 flushing
+- **读法**：读完 since 原因从句后, 遇到 as can 'flushing' 直接理解为“正如‘冲洗法’也能加速这一过程一样”, 破折号后的 i.e. 当作专业术语的即时注释顺读
+- **译文**：一种可行办法是把沾满油污的岩石沿滩移入碎浪区, 因为这能加速自然清洁过程, 正如“冲洗法”——即把海水抽到岸上冲刷再从径流中滤出油污——也能起到同样作用

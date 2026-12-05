@@ -83,3 +83,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> Forty years ago, the research psychologist Dr Paul Ekman was addressing a group of young psychiatrists in training when he was asked a question, the answer to which has kept him busy ever since.
+
+- **主干**：Dr Paul Ekman + was addressing + a group of young psychiatrists + [when he was asked a question, [the answer to which has kept him busy ever since]]
+- **语法**：was doing ... when ... 表示“正在做某事, 突然发生另一件事”; 句尾 the answer to which 引导非限制性定语从句, 以“名词 + 介词 + 关系代词”回指 a question, 并作从句主语
+- **读法**：先顺读前半句“正在给年轻精神科医生讲课”, 见 when 按“就在这时”切入被提问; 遇到 the answer to which 直接顺读为“而这个问题的答案”接上 has kept him busy
+- **隐意**：一个看似随口提出的培训问题却让研究者忙碌了整整四十年, 借 ever since 凸显该问题的分量与持久影响
+- **译文**：四十年前, 研究心理学家保罗·埃克曼博士正在给一群受训的年轻精神科医生讲课, 席间有人向他提了一个问题, 而寻找这个问题的答案此后一直让他忙个不停
+
+> He has held workshops for defence and prosecution lawyers, health professionals, even jealous spouses, all of them wanting to know exactly when someone is not being 100 percent candid.
+
+- **主干**：He + has held + workshops + [for defence and prosecution lawyers, health professionals, even jealous spouses], + [all of them wanting to know ...]
+- **语法**：主句列举三类受众并用 even 递进; 逗号后 all of them wanting to know ... 为独立主格结构(逻辑主语 all of them + 现在分词 wanting), 作伴随/原因状语说明他们参加工作坊的共同动机
+- **读法**：顺着 held workshops for 把三类人名一口气读完, 见逗号后的 all of them wanting 无需回头, 直接按“他们全都想知道……”往下顺接 when 从句
+- **隐意**：从专业人士一路滑向甚至包含嫉妒的配偶, 借 even 制造庄重职业与私人猜忌的微妙反差, 暗指识破谎言的需求无处不在
+- **译文**：他曾为辩护律师、检察官、医疗专业人员, 甚至心怀猜忌的配偶举办过工作坊, 他们全都想知道对方究竟在什么时候没有百分百说实话
+
+> In the worst-case scenario, he was concerned about unfair convictions—that one day someone not properly trained in his techniques might be sitting on a jury and wrongly find someone guilty of a crime simply on the basis of a television programme.
+
+- **主干**：he + was concerned about + unfair convictions + [—that [someone not properly trained in his techniques] + might be sitting on a jury and wrongly find + someone + guilty of a crime]
+- **语法**：破折号后 that 引导同位语从句, 具体展开 unfair convictions 的内容; 从句主语 someone 后接过去分词短语 not properly trained in his techniques 作后置定语; 谓语为并列结构 might be sitting ... and wrongly find sb guilty of sth
+- **读法**：先抓主干 he was concerned about unfair convictions, 见破折号后的 that 按“也就是说”展开; 遇到 someone not properly trained 自动打包成“没受过正规训练的人”, 再顺读两个并列动作 sitting 和 wrongly find guilty
+- **隐意**：用 simply on the basis of a television programme 的轻率与 wrongly find someone guilty of a crime 的严重后果形成反差, 表达学者对科普娱乐化误导司法的深层忧虑
+- **译文**：在最坏的情况下, 他担心会出现冤假错案——总有一天, 某个未受过他这套技术正规训练的人可能会坐进陪审团, 仅仅凭着一部电视剧就错判他人有罪

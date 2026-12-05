@@ -72,7 +72,6 @@ I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose fami
 | plate                          | /pleɪt/ | n. 盘子, 碟子; 一盘所盛之量, 一盘; 一道主菜; **(金属)板条, 板**; (刻有名字等的)金属牌子<br><br>v. 电镀(尤指镀金或镀银); 为…加设护板, (用金属板等)覆盖; 摆盘 | n. a flat, usually round, dish that you put food on<br>the amount of food that you can put on a plate<br>a whole main course of a meal, served on one plate<br>a thin flat piece of metal, used especially to join or make something stronger<br>a flat piece of metal with some information on it, for example somebody’s name<br>v. to cover a metal with a thin layer of another metal, especially gold or silver<br>to cover something with sheets of metal or another hard substance<br>to serve food on a plate | **plat(平, 扁平)**, e(连接字母)<br><br>盛放食物的浅盘 | shifting tectonic **plates**                  | n. dish, plateful, panel, plaque, picture, platter, bowl, salver<br>v. cover, coat, overlay, laminate, veneer, electroplate, anodize, galvanize | 0   |
 | spectator                | /spekˈteɪtə(r)/ | n. (尤指体育比赛的)观看者, 观众 | n. a person who is watching an event, especially a sports event | **spect(看)**, -ator(人)<br><br>站在场边观看的观众 | cheering **spectators** in the stadium                | n. onlooker, watcher, looker-on, fly on the wall, viewer, observer, witness, eyewitness | 5 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -139,3 +138,28 @@ I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose fami
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 原文卢米埃尔的 Cinématographe 把摄像机、印片机和放映机合在一个盒子里, 既能拍摄又能放映, 对应题干 make and show movies, 应判 TRUE; 我判成 FALSE
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> Ask most people when the movies began and they will point to the 1890s, but many historians trace the story back to 1824.
+
+- **主干**：[Ask most people when the movies began] + and + they will point to the 1890s, but + many historians + trace + the story + back to 1824
+- **语法**：“祈使句 + and + 陈述句”结构等价于条件句 If you ask ..., they will ...; when 引导宾语从句作 Ask 的直接宾语
+- **读法**：句首见动词原形 Ask 别当命令句读, 扫到后面的 and they will 立刻切换为“如果你问大多数人……他们就会……”, 随后顺着 but 抓住真正的历史起点
+- **隐意**：借大众常识(1890 年代)与史学家视角(1824 年)的时间落差, 开篇即推翻“电影诞生于 19 世纪末”的刻板印象
+- **译文**：如果问大多数人电影始于何时, 他们会指向 19 世纪 90 年代, 但许多历史学家会把这段故事追溯到 1824 年
+
+> Around the inner surface of the drum ran a strip of paper carrying a sequence of drawings or paintings, each showing a slightly different stage of an action.
+
+- **主干**：[Around the inner surface of the drum] + ran + a strip of paper [carrying a sequence of drawings or paintings], [each showing a slightly different stage of an action]
+- **语法**：地点状语提前引发完全倒装(ran 在主语 a strip of paper 之前); 现在分词 carrying 后置修饰 paper; 逗号后 each showing ... 为独立主格结构, 补充说明每幅画的细微差异
+- **读法**：见介词短语 Around ... 开头后紧跟动词 ran, 直接把后面名词 a strip of paper 认作主语; 遇 each showing 当作“其中每一幅都展示着……”顺译
+- **译文**：圆筒内壁环绕着一条纸带, 上面绘有一系列图画, 每一幅都展示着同一个动作略有不同的阶段
+
+> True motion pictures, in which real movement is recorded and then replayed, could only come about once a camera existed that could take photographs fast enough.
+
+- **主干**：True motion pictures [in which real movement is recorded and then replayed] + could only come about + [once a camera existed that could take photographs fast enough]
+- **语法**：in which 引导非限制性定语从句界定“真正的动态影像”; once 引导条件时间从句, 其中定语从句 that could take photographs fast enough 被后置到谓语 existed 之后(定语从句外置), 避免主语头重脚轻
+- **读法**：先跳过两逗号间对 True motion pictures 的定义, 抓住核心“只有当……才得以诞生”; 读到 a camera existed that 时把 that 迅速拉回修饰 camera
+- **隐意**：用 True motion pictures 与前文 animations 暗中切割, 强调“真实录制再回放”才是现代电影与早期视觉魔术的本质分水岭
+- **译文**：真正能够记录并回放真实运动的电影, 只有当一种拍照速度足够快的摄影机问世后才得以诞生

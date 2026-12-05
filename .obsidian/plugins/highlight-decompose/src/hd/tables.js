@@ -1,6 +1,6 @@
 const { isChunkHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
-const { BASE_FILE, SLOT_DISPLAY, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
+const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
 const { senseLeadRanges } = require("./reading");
@@ -161,62 +161,6 @@ function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
     slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true);
     slot(cells[plan.zh], plan.en >= 0 ? slotLines(cells[plan.en], "en") : null);
     if (plan.third >= 0) slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], "synonym") : null);
-  }
-}
-
-// 词头高亮由评分生成: 末列「评分」≥ 1 的词条, 词头文字在渲染层套 .hd-score-mark, 源码里不再写 ==。
-const SCORE_HEADER = "评分";
-const NON_HEAD = ".audio-playback-btn, .hd-promote, button, .cm-editor, .hd-cell-phonetic";
-
-function scoreOf(cell) {
-  const text = (cell && cell.textContent || "").trim();
-  return /^\d+$/.test(text) ? Number(text) : 0;
-}
-
-function unwrapScoreMark(cell) {
-  for (const mark of cell.querySelectorAll(".hd-score-mark")) mark.replaceWith(...mark.childNodes);
-  cell.normalize();
-}
-
-// 词头 = 第一个换行(<br>)之前的内联内容, 按钮、音标等不算。
-function wrapScoreMark(cell) {
-  const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
-  if (host.querySelector(":scope > .hd-score-mark")) return;
-  const nodes = [];
-  for (const node of Array.from(host.childNodes)) {
-    if (node.nodeName === "BR") break;
-    if (node.nodeType === 1 && node.matches(NON_HEAD)) continue;
-    if (node.nodeType === 1 && node.matches(".hd-br-space")) break;
-    if (node.nodeType === 3 && !node.textContent.trim()) continue;
-    nodes.push(node);
-  }
-  if (!nodes.length) return;
-  const mark = document.createElement("span");
-  mark.className = "hd-score-mark";
-  nodes[0].before(mark);
-  mark.append(...nodes);
-}
-
-function markScoreHighlight(table) {
-  const headerRow = table.querySelector("thead tr, tr");
-  if (!headerRow) return;
-  const scoreCol = Array.from(headerRow.cells).map(headerText).indexOf(SCORE_HEADER);
-  if (scoreCol < 0) return;
-  const wordCol = wordColumnIndex(table);
-  for (const row of table.querySelectorAll("tbody tr")) {
-    const cell = row.cells[wordCol];
-    if (!cell || cell.tagName !== "TD") continue;
-    const scored = scoreOf(row.cells[scoreCol]) >= 1;
-    cell.classList.toggle("hd-scored", scored);
-    if (cell.querySelector(".cm-editor")) continue;
-    // 短语模式下高亮落在显示的短语上, 不包住隐藏的词头。
-    const phrase = cell.querySelector(`.${SLOT_DISPLAY}`);
-    if (phrase) {
-      phrase.classList.toggle("hd-score-mark", scored);
-      continue;
-    }
-    if (scored) wrapScoreMark(cell);
-    else unwrapScoreMark(cell);
   }
 }
 
@@ -388,4 +332,4 @@ function markMeaningLeads(table, leads = true) {
   }
 }
 
-module.exports = { markBaseExampleTable, markTable, markScoreHighlight, markMeaningLeads, contextCardColumn };
+module.exports = { markBaseExampleTable, markTable, markMeaningLeads, contextCardColumn };

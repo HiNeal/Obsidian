@@ -74,7 +74,6 @@ Rocha and his colleagues believe that maximising bat ==populations== can help to
 | quantify               | /ˈkwɒntɪfaɪ/ | v. 以数量表述, 量化 | v. to describe or express something as an amount or a number | **quant(量, 数量)**, -ify(…化, 做…)<br><br>把事物换算成数量 | **quantify** the results                       |  | 1   |
 | regeneration  | /rɪˌdʒenəˈreɪʃn/ | n. 复兴(使地区, 机构等重新发展和强大的过程); **(动植物组织的)再生** | n. the process of making an area, institution, etc. develop and grow strong again<br>the process of growing again | re-(再次, 重新), **gener(族, 种类; 出生, 产生)**, -ation(行为, 结果)<br><br>重新长出新枝叶的过程 | the process of **regeneration**              |  | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -130,3 +129,29 @@ Rocha and his colleagues believe that maximising bat ==populations== can help to
 > 常见陷阱: 细节错配
 > 直接原因: they provide food rich in ___ 对应原文 When food is scarce, bats become a crucial source of protein; scarce 是条件从句里的词, 空格要填营养成分 protein
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> And a key reason for this destruction is that insect pests are destroying vast quantities of what is grown by local subsistence farmers, leading them to clear forest to create new paddy fields.
+
+- **主干**：A key reason [for this destruction] + is + [that insect pests are destroying vast quantities of (what is grown by local subsistence farmers)], [leading them to clear forest to create new paddy fields]
+- **语法**：主句 is 后接 that 引导的表语从句, 从句中介词 of 的宾语是融合关系代词 what 引导的名词性从句 what is grown by local subsistence farmers; 句尾现在分词短语 leading them to clear ... 作结果状语, 点明“虫害 → 毁林”的因果链
+- **读法**：先吃主干“造成破坏的一个关键原因是害虫正毁掉大量作物”, 见 of what is grown 直接按“……所种植的东西”顺读, 逗号后见 leading them to 按“从而迫使他们去……”自然收尾
+- **隐意**：""
+- **译文**：造成这种破坏的一个关键原因在于, 害虫正毁掉当地自给农户种植的大量农作物, 迫使他们砍伐森林以开辟新的稻田
+
+> The recordings revealed that bat activity over rice fields was much higher than it was in continuous forest - seven times higher over rice fields which were on flat ground, and sixteen times higher over fields on the sides of hills - leaving no doubt that the animals are preferentially foraging in these man-made ecosystems.
+
+- **主干**：The recordings + revealed + [that bat activity over rice fields was much higher than it was in continuous forest - seven times higher ..., and sixteen times higher ... -], [leaving no doubt that the animals are preferentially foraging in these man-made ecosystems]
+- **语法**：主句 revealed 后接 that 宾语从句, 内含比较结构 much higher than it was ...; 两个破折号之间用并列省略结构(seven times higher ..., and sixteen times higher ...)细分数据; 句尾现在分词短语 leaving no doubt that ... 作结果状语并内置 that 同位语从句
+- **读法**：先读主干“录音显示稻田上空的蝙蝠活动远高于连片森林”, 破折号内的数据拆解当作括号里的量化佐证快读, 跳出破折号直连 leaving no doubt that“毫无疑问地表明……”
+- **隐意**：数据从 7 倍跃升至 16 倍再接 leaving no doubt, 用无可辩驳的量化证据强化“蝙蝠主动偏好农田”的论断
+- **译文**：录音显示, 稻田上空的蝙蝠活动远比连片森林中频繁——平地稻田上空高出七倍, 丘陵山坡稻田上空更是高出十六倍——这毫无疑问地表明, 蝙蝠正优先选择在这些人工生态系统中觅食
+
+> While the animal is often associated with spreading disease, Rocha and his team found evidence that Malagasy bats feed not just on crop pests but also on mosquitoes - carriers of malaria, Rift Valley fever virus and elephantiasis - as well as blackflies, which spread river blindness.
+
+- **主干**：[While the animal is often associated with spreading disease], Rocha and his team + found + evidence [that Malagasy bats feed not just on crop pests but also on mosquitoes - carriers of ... - as well as blackflies, which spread river blindness]
+- **语法**：句首 While 引导让步状语从句; 主句宾语 evidence 后接 that 同位语从句说明证据内容, 内部用 not just ... but also ... as well as ... 串联三类猎物, 破折号内为 mosquitoes 的同位语, 句尾 which 引导非限制性定语从句修饰 blackflies
+- **读法**：见 While 先收“尽管人们常把蝙蝠与传播疾病联系在一起”, 主干直抓“团队发现证据表明蝙蝠不仅吃农田害虫, 还吃蚊子和黑蝇”, 破折号和末尾 which 顺手读作蚊蝇传播的疾病清单即可
+- **隐意**：用 While 打破“蝙蝠传播疾病”的刻板印象, 反手揭示它们其实在捕食多种致命传染病的真正媒介
+- **译文**：尽管人们常把这种动物与传播疾病联系在一起, 但罗查及其团队发现证据表明, 马达加斯加的蝙蝠不仅捕食农作物害虫, 还捕食传播疟疾、裂谷热病毒和象皮病的蚊子, 以及传播河盲症的黑蝇

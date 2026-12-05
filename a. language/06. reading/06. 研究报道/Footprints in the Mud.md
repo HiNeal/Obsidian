@@ -132,3 +132,29 @@ Thirdly, the hole could still exist but have been \_\_\_\_\_\_\_\_.
 > 常见陷阱: 细节错配
 > 直接原因: 题干以 Thirdly 引出第三种可能, 对应 I 段 There is a third possibility... has been misdated; 我误把前文 H 段第二种可能里海洋陨石坑被吞没的 swallowed up 填了进来
 > 破局法则: 核对三点
+
+# 语法拆解
+
+> Everybody knows that the dinosaurs became extinct as a result of a large asteroid; something big hit the Earth 65 million years ago and, when the dust had fallen, so had the great reptiles.
+
+- **主干**：Everybody + knows + [that the dinosaurs became extinct ...]; something big + hit + the Earth + and + [so had the great reptiles (fallen)]
+- **语法**：分号前后为“总述观点; 具象展开”关系; 句尾 so + 助动词 had + 主语 the great reptiles 构成倒装省略结构, 省去与前文重复的过去分词 fallen, 同时一语双关(尘埃落定 / 巨兽倒下灭绝)
+- **读法**：分号前一眼扫完主干, 分号后顺读 something big hit the Earth, 遇到双逗号内的 when 从句先存为时间节点, 见到 so had + 名词立刻回扣前面的动词 fallen 理解成“巨型爬行动物也随之倒下”
+- **隐意**：借 fallen 的双关把自然现象(dust had fallen)与物种灭绝(the great reptiles had fallen)并置, 凸显小行星撞击的毁灭速度之快
+- **译文**：人人都知道恐龙因一颗大型小行星而灭绝: 6500 万年前一个庞然大物撞击了地球, 当尘埃落定之时, 这些巨型爬行动物也随之覆灭
+
+> There is thus a nice, if ironic, symmetry in the idea that a similar impact brought about the dinosaurs' rise.
+
+- **主干**：There is + a nice, (if ironic), symmetry + [in the idea that a similar impact brought about the dinosaurs' rise]
+- **语法**：双逗号内的 if ironic 为缩略让步状语(= even if it is ironic), 嵌在修饰语 nice 与核心名词 symmetry 之间; that 引导同位语从句解释 the idea 的内容
+- **读法**：见 There is a nice, if ironic, symmetry 把 if ironic 直接按“尽管颇具讽刺意味”顺读, 接着把 in the idea that 后面整块当作该想法的具体内容一口气读完
+- **隐意**：靠 ironic 点破宿命般的反差: 既终结恐龙时代又开启恐龙时代的, 竟是同一种小行星撞击事件
+- **译文**：因此, “类似的撞击促成了恐龙的崛起”这一观点便呈现出一种巧妙却又颇具讽刺意味的对称性
+
+> And the size of the prints is as good an indication of the size of the beasts as are the skeletons themselves.
+
+- **主干**：[The size of the prints] + is + as good an indication (of the size of the beasts) + [as are the skeletons themselves]
+- **语法**：主干采用 as + 形容词 + a/an + 单数名词 + as 同等比较结构(as good an indication ... as); 第二个 as 引导比较从句并采用部分倒装(as are the skeletons themselves), 省略了重复的表语 good indications
+- **读法**：见到 as good an indication 先锁定“同样好的指标”, 读完修饰它的 of the size of the beasts, 撞到第二个 as 后把倒装的 are the skeletons themselves 顺读为“和骨骼本身一样”
+- **隐意**：用脚印与骨骼的同等效力暗中为下文“研究脚印而非骨骼”提供方法论合法性
+- **译文**：而且, 脚印的大小与骨骼本身一样, 都是衡量这些巨兽体型的可靠指标

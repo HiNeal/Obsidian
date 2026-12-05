@@ -90,7 +90,6 @@ H    Norway's mountains are probably still hiding a lot of history -and prehis
 | extract                                    | /ˈekstrækt/ /ɪkˈstrækt/ | n. 摘录, 选录, 选曲, 节录; 提取物, 浓缩物, 精, 汁<br><br>v. 提取, 提炼; 索取, 设法得到(对方不愿提供的信息, 钱财等); 选取, 摘录, 选录; **(用力)取出, 拔出**; 获得, 得到(某种感觉或品质) | n. a short passage from a book, piece of music, etc. that gives you an idea of what the whole thing is like<br>a substance that has been obtained from something else using a particular process<br>v. to remove or obtain a substance from something, for example by using an industrial or a chemical process<br>to obtain information, money, etc., often by taking it from somebody who is unwilling to give it<br>to choose information, etc. from a book, a computer, etc. to be used for a particular purpose<br>to take or pull something out, especially when this needs force or effort<br>to get a particular feeling or quality from a situation | ex-(出, 向外), **tract(拖, 引)**<br><br>从整体中取出来的部分 | a short **extract**                            | v. take out, wrest, squeeze out, excerpt, derive, draw out, bring out, pull out<br>n. excerpt, decoction, passage, abstract, citation, selection, quotation, cutting | 0   |
 | retreat      | /rɪˈtriːt/ | n. 撤退, 退却; 逃避, 退避, 躲避; (由于批评或环境过于恶劣)改变决定, 退缩; 僻静处, 隐居处; 静修期间(或活动)<br><br>v. 退却, 撤退; **离开, 离去, 退去, 后退**; 隐退, 逃避, 躲避; (由于批评或环境过于恶劣)改变主意, 退缩; 跌价 | n. a movement away from a place or an enemy because of danger or defeat<br>an act of trying to escape from a particular situation to one that you think is safer or more pleasant<br>an act of changing a decision because of criticism or because a situation has become too difficult<br>a quiet, private place that you go to in order to get away from your usual life<br>a period of time when somebody stops their usual activities and goes to a quiet place for prayer and thought; an organized event when people can do this<br>v. to move away from a place or an enemy because you are in danger or because you have been defeated<br>to move away or back<br>to escape to a place that is quieter or safer<br>to change your mind about something because of criticism or because a situation has become too difficult<br>to lose value | re-(回, 向后), **treat(拉, 处理)**<br><br>向后退、撤退 | order an orderly tactical **retreat**               | v. withdraw, go out, change one's decision, back down, retire, draw back, pull back, pull out<br>n. withdrawal, climbdown, refuge, seclusion, pulling back, flight, backdown, retraction | 1 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -163,3 +162,27 @@ H    Norway's mountains are probably still hiding a lot of history -and prehis
 > 常见陷阱: 无中生有
 > 直接原因: A 对, C 漏选: 原文新发现表明大量货物走陆路 overland routes, 对应 Vikings did not rely on ships alone; 我多选了 B, the greatest growth 原文没有比较依据
 > 破局法则: 查绝对词
+
+# 语法拆解
+
+> That ice is found amid fields of frost-weathered boulders, fallen rocks, and exposed bedrock that for nine months of the year is buried beneath snow.
+
+- **主干**：That ice + is found + [amid fields of..., fallen rocks, and exposed bedrock (that ... is buried beneath snow)]
+- **语法**：主干为被动结构 That ice is found amid..., 末尾 exposed bedrock 后接 that 定语从句, 且时间状语 for nine months of the year 插在关系词 that 与谓语 is buried 之间
+- **读法**：先顺读主干 That ice is found amid... 并略过三个并列地貌名词, 遇到 that 后先跳过插入的时间状语, 直接把 that 和 is buried 连起来读
+- **译文**：那些冰层分布于冻融风化的巨石、碎石和裸露基岩之间, 而这些基岩一年中有九个月都被大雪掩埋。
+
+> Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks leading up to the Viking Age.
+
+- **主干**：Barrett's team + radiocarbon-dated 153 of the artefacts + and compared + those dates + to [the timing of major environmental changes (...) and major social and economic shifts (...)]
+- **语法**：and 连接两个并列谓语 radiocarbon-dated 和 compared... to...; 介词 to 后挂两个并列宾语(the timing of major environmental changes 和 major social and economic shifts), 各自用破折号插入 such as 举例块
+- **读法**：遇到破折号先做心理降级当括号跳读, 把主线 compared those dates to A and B 串通, 再回头扫一眼破折号里的具体例子
+- **译文**：巴雷特的团队对其中 153 件文物进行了放射性碳测年, 并将这些年代与该地区重大环境变化(如变冷或变暖时期)以及重大社会经济转型(如农业定居点扩张和维京时代前夕国际贸易网络的延伸)的时间点作了比对。
+
+> What was surprising, according to Barrett, was the timing of these periods.
+
+- **主干**：[What was surprising] + (according to Barrett) + was + the timing of these periods
+- **语法**：融合关系 what(= the thing that)引导主语从句 What was surprising; 插入语 according to Barrett 隔开主语从句与主句系动词 was
+- **读法**：句首见 What 按“令人惊讶的是”顺读, 跨过逗号里的插入语 according to Barrett, 立刻落到主句动词 was 上
+- **隐意**：用 What was surprising 突出真正出乎意料的不是文物本身, 而是这些活动期出现的时间点
+- **译文**：据巴雷特称, 真正令人惊讶的是这些时期出现的时间点。

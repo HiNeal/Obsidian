@@ -170,3 +170,29 @@ Moore thought the Mayan sculpture was similar in certain respects to other stone
 > 常见陷阱: 细节错配
 > 直接原因: 题干 drawings of ___ 对应原文 sketches of the miners, sketches 就是 drawings 的同义词, 空格要填画的对象 miners; 我填了 sketches
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> After leaving school, Moore hoped to become a sculptor, but instead he complied with his father's wish that he train as a schoolteacher.
+
+- **主干**：Moore + hoped to become + a sculptor, + but instead he + complied with + [his father's wish that he train as a schoolteacher]
+- **语法**：that he train as a schoolteacher 为 wish 的同位语从句, 说明愿望的具体内容; 从句动词用原形 train(省略了 should), 是表示愿望/要求类名词后的虚拟语气
+- **读法**：前半句顺读 Moore 的愿望, 见 but instead 切到现实妥协; 读到 wish that 时把 that 后面当成“愿望的具体内容”, 遇到 he train 别误判为拼写错误, 理解为“(应该)接受培训”
+- **隐意**：用 hoped to ... but instead complied with ... 直接点出理想与父命的妥协, 暗含他早年艺术之路的被迫延迟
+- **译文**：中学毕业后, 摩尔原本希望成为一名雕塑家, 但最终还是顺从了父亲的意愿, 接受了中小学教师培训
+
+> Moore became fascinated with this stone sculpture, which he thought had a power and originality that no other stone sculpture possessed.
+
+- **主干**：Moore + became fascinated with + this stone sculpture, + [which (he thought) had a power and originality that no other stone sculpture possessed]
+- **语法**：which 引导非限制性定语从句修饰 this stone sculpture, 内部夹入插入语 he thought, 使 which 直接作从句主语配动词 had; 其后又嵌套限制性定语从句 that no other stone sculpture possessed 修饰 power and originality
+- **读法**：主句读完 stone sculpture 后, 见 which he thought 直接把 he thought 拎出当“他认为”, 让 which 无缝接上 had, 最后把 that no other ... 当“其他石雕所不具备的”贴回 power and originality
+- **隐意**：借 he thought 限定“这是摩尔本人的主观判断”, 同时用 no other 极端比较突出这件玛雅雕塑对他审美转向的决定性冲击
+- **译文**：摩尔迷上了这件石雕, 他认为它拥有其他任何石雕都不具备的力量感与独创性
+
+> Critics who had begun to think that Moore had become less revolutionary were proven wrong by the appearance, in 1950, of the first of Moore's series of standing figures in bronze, with their harsh and angular pierced forms and distinct impression of menace.
+
+- **主干**：[Critics who had begun to think that Moore had become less revolutionary] + were proven wrong + [by the appearance (in 1950) of the first of Moore's series of standing figures in bronze, with ...]
+- **语法**：主语 Critics 后紧跟两层嵌套从句(who had begun to think + that Moore had become less revolutionary), 把真正谓语 were proven wrong 推到很后面; 介词短语 by the appearance of ... 中间被时间插入语 , in 1950, 割裂, 句尾 with 短语补充雕像的视觉特征
+- **读法**：句首见 Critics who ... 直接打包成“那些开始觉得……的评论家”, 一口气撞到谓语 were proven wrong 断开; 后半句跳过 , in 1950, 让 appearance 直接连上 of the first of ..., 最后顺读 with 的外貌描写
+- **隐意**：靠 Critics 的误判(less revolutionary)与雕像本身 harsh / angular / menace 的尖锐压迫感形成强烈打脸反差
+- **译文**：那些原本开始认为摩尔不再那么具有革新精神的评论家们很快就被证明错了——1950 年, 摩尔的首件青铜立像系列作品问世, 其冷峻、棱角分明的镂空造型散发着鲜明的压迫感

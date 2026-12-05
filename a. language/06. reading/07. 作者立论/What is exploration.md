@@ -71,7 +71,6 @@ I had best declare my own bias. As a writer, I am interested in the exploration 
 | route                       | /ruːt/ | n. **路线, 路途**; (公共汽车和列车等的)常规路线, 固定线路; 途径, 渠道; (用于美国干线公路号码前)<br><br>v. 按某路线发送 | n. a way that you follow to get from one place to another<br>a fixed way along which a bus, train, etc. regularly travels or goods are regularly sent<br>a particular way of achieving something<br>used before the number of a main road in the US<br>v. to send somebody/something by a particular route | 从一地到另一地的路线                                                          | follow a scenic coastal **route**            | n. way, course, road, path, avenue, direction, circuit, round<br>v. direct, send, convey, dispatch, forward | 0   |
 | insight                     | /ˈɪnsaɪt/ | n. 洞悉, 了解; **洞察力, 领悟** | n. an understanding of what something is like<br>the ability to see and understand the truth about people or situations | **in(在…里面)**, **sight(看见; 视野)**<br><br>看透事物本质的洞察力 | provide valuable **insight**                      | n. intuition, understanding of, perception, awareness, discernment, understanding, comprehension, apprehension | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -179,3 +178,29 @@ He did not consider learning about oneself an essential part of exploration. \_\
 > 常见陷阱: 主体混淆
 > 直接原因: did not consider learning about oneself essential 对应第 5 段 Wilfred Thesiger: exploration meant bringing back information regardless of any great self-discovery; 我选了 Chris Bonington
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> The traveller who has for weeks or months seen himself only as a puny and irrelevant alien crawling laboriously over a country in which he has no roots and no background, suddenly encounters his other self, a relatively solid figure, with a place in the minds of certain people.
+
+- **主干**：[The traveller who has ... seen himself only as ... crawling ... in which ...] + suddenly encounters + his other self [, a relatively solid figure, with ...]
+- **语法**：主语 The traveller 后接极长定语从句 who has ... seen himself only as ..., 其中 alien 后叠套现在分词短语 crawling ... 和介词加关系代词定语从句 in which ...; 直到 suddenly encounters 才出现主句谓语, 宾语 his other self 后接同位语 a relatively solid figure 及其介词定语 with a place ...
+- **读法**：见 The traveller who ... 先把整段“在异乡漂泊数周的渺小异客”全部打包压成主语, 死盯逗号后的主句谓语 suddenly encounters, 后面把 his other self 与同位语并列顺读即可
+- **隐意**：不写 but, 靠 puny and irrelevant alien ↔ relatively solid figure、no roots ↔ a place in the minds 制造归来一瞬间的身份落差与存在感反转
+- **译文**：那位数周乃至数月以来一直只把自己视作渺小、无关紧要的异乡客, 在一片毫无根基与背景的土地上艰难跋涉的旅行者, 突然遇见了另一个自己——一个相对立体的形象, 在某些人的心中占有一席之地
+
+> They each set their own particular criteria; the common factor in their approach being that they all had, unlike many of us who simply enjoy travel or discovering new things, both a very definite objective from the outset and also a desire to record their findings.
+
+- **主干**：They each + set + their own particular criteria; [the common factor ... being that] they all + had [, unlike many of us who ...,] + [both a very definite objective ... and also a desire to record ...]
+- **语法**：分号后并非完整主谓句, 而是“名词 + being + 表语从句”构成的独立主格结构作补充说明; that 从句内部插入对比状语 unlike many of us who ..., 将动词 had 与其并列宾语 both ... and also ... 拆开
+- **读法**：分号前先收主干, 分号后把 the common factor ... being that 当作“共同点在于”顺接下去; 见到 they all had 立刻跳过双逗号间的 unlike ... 从句, 直接对接后面的 both ... and also ... 宾语
+- **隐意**：借 unlike many of us 划清真正探险家与普通旅行爱好者的界线: 前者有明确目标与记录使命, 后者止于兴之所至
+- **译文**：他们各自设定了独特的标准; 其共同之处在于, 与我们当中许多单纯喜欢旅行或发现新事物的人不同, 他们从一开始就既有非常明确的目标, 又有记录自身发现的意愿
+
+> However, this is to disregard the role the human mind has in conveying remote places; and this is what interests me: how a fresh interpretation, even of a well-travelled route, can give its readers new insights.
+
+- **主干**：this + is to disregard + [the role (that) the human mind has ...]; and this + is + [what interests me]: [how a fresh interpretation ... can give its readers new insights]
+- **语法**：主干 is to disregard 用不定式作表语表“这种看法无异于忽视……”, role 后省略关系代词 that 接定语从句 the human mind has; 分号后 what interests me 为融合关系代词作表语, 冒号后用 how 名词性从句具体展开, 其中插入 even of a well-travelled route 强调范围
+- **读法**：分号前把 this is to disregard 译作“这等于忽视了……”, role 后补出“的”衔接 the human mind has; 分号后见 this is what interests me 冒号一落, 跳过插入语 even of ... 直接把 how a fresh interpretation ... can give ... 顺读完
+- **隐意**：even of a well-travelled route 暗含作者核心立场: 真正的探索不必奔赴无人之境, 对老路线的新诠释同样属于探险
+- **译文**：然而, 这等于忽视了人类心智在传达遥远之地时所起的作用; 而这正是令我着迷之处: 一种全新的诠释——即便针对的是一条人迹熙攘的老路线——如何能够带给读者新的洞见

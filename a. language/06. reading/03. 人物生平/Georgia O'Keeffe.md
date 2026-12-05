@@ -142,3 +142,29 @@ The last two decades of the artist's life were ==relatively== ==unproductive== a
 | paintings | pictures |
 
 # 错题记录
+
+# 语法拆解
+
+> Enlarging the tiniest details to fill an entire metre-wide canvas emphasized their shapes and lines and made them appear abstract.
+
+- **主干**：[Enlarging the tiniest details to fill an entire metre-wide canvas] + emphasized + their shapes and lines + and made + them appear abstract
+- **语法**：动名词短语 Enlarging ... canvas 整块作主语, 内部含目的不定式 to fill ...; 后接并列谓语 emphasized ... and made ..., 其中 made them appear abstract 为使役动词 + 宾语 + 省 to 不定式补语
+- **读法**：句首见 Enlarging 当“把……放大这件事”往下顺读, 吞掉 to fill ... canvas, 撞到真正谓语 emphasized 断开, 再顺读并列谓语 made ... appear abstract
+- **隐意**：不写 but, 靠 tiniest details ↔ entire metre-wide canvas 的尺度反差, 点出“极度放大反而让写实细节显得抽象”的艺术效果
+- **译文**：将最微小的细节放大到填满整幅一米宽的画布, 突出了它们的形状与线条, 并使其呈现出抽象感
+
+> However, it was the region's spectacular landscape, with its unusual geological formations, vivid colours, clarity of light, and exotic vegetation, that held the artist's imagination for more than four decades.
+
+- **主干**：it was + [the region's spectacular landscape, with ...] + that held + the artist's imagination
+- **语法**：it was ... that ... 强调句强调主语 the region's spectacular landscape; 中间插入长串 with 介词短语作伴随修饰, 把被强调部分和 that 远远隔开
+- **读法**：见 it was ... 立刻预判后文必有 that, 遇到逗号后的 with ... 当作补充细节整体跳过打包, 直到撞见 that held 才接回主干
+- **隐意**：前段刚说她最初受骨头启发, 这里用 However + 强调句把焦点扭转到“真正留住她想象力四十多年的其实是当地景观”, 暗含主次对比
+- **译文**：然而, 正是该地区壮丽的自然景观——及其奇特的地质构造、鲜明的色彩、澄澈的光线和奇异的植被——在四十多年里牢牢抓住了这位艺术家的想象力
+
+> When in 1965 she successfully translated one of her cloud motifs to a monumental canvas measuring 6 metres in length (with the help of assistants), it was an enormous challenge and a special feat for an artist nearing eighty years of age.
+
+- **主干**：[When in 1965 she translated one of her cloud motifs to a monumental canvas (measuring 6 metres in length)] + it + was + an enormous challenge and a special feat + [for an artist nearing eighty years of age]
+- **语法**：When 引导时间状语从句且将 in 1965 提前; 句中两处现在分词后置定语 measuring 6 metres in length 和 nearing eighty years of age 分别修饰 canvas 与 artist; 括号 (with the help of assistants) 为补充限定插入语
+- **读法**：先按时间背景顺读 When 从句, 见 measuring 当“长达……”贴在 canvas 后; 进主句抓 it was an enormous challenge and a special feat, 最后见 nearing 当“年近……”贴在 artist 后
+- **隐意**：不写 but, 靠 monumental canvas measuring 6 metres ↔ nearing eighty years of age 制造强烈反差, 而括号 (with the help of assistants) 客观限定了“并非全凭一己之力”, 保留学术严谨度
+- **译文**：1965 年, 当她在助手的协助下成功将自己的一幅云朵主题画作搬上一块长达 6 米的巨幅画布时, 这对一位年近八旬的艺术家而言, 既是一项巨大挑战, 也是非凡壮举

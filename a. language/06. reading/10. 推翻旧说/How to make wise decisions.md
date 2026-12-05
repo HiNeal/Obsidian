@@ -81,7 +81,6 @@ We might associate wisdom with intelligence or particular personality traits, bu
 | likelihood          | /ˈlaɪklihʊd/ | n. 可能, 可能性 | n. the chance of something happening; how likely something is to happen | **like(相似)**, -ly(…的, …地), -hood(性质, 状态)<br><br>可能发生的程度 | increase the **likelihood** of illness             | n. probability, chance, prospect, possibility, likeliness, odds, feasibility, plausibility | 0 |
 | retaliate         | /rɪˈtælieɪt/ | v. 报复, 反击, 复仇 | v. to do something harmful to somebody because they have harmed you first | re-(回, 向后), **tali(同样)**, -ate(做, 使)<br><br>以牙还牙、回敬报复 | **retaliate** against the attack                | v. fight back, have/get/take one's revenge, strike back, hit back, respond, react, reply, reciprocate | 1   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -158,3 +157,28 @@ Grossman also believes that it is better to regard scenarios with \_\_\_\_\_\_\_
 > 常见陷阱: 正确项伪装(近义换词)
 > 直接原因: 原文 observer viewpoint 下 we focus more on interpersonal and moral ideals, such as justice and impartiality, 两个例子概括为 fairness; 我选了 range
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn't an exceptional trait possessed by a small handful of bearded philosophers after all – in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context.
+
+- **主干**：[empirical research] + suggests + [that it isn't an exceptional trait] – [the latest studies] + suggest + [that most of us have the ability, given the right context]
+- **语法**：the + 形容词 (the truly wise) 表示一类人; 现在分词 examining wisdom 修饰 research, 过去分词 possessed by... 修饰 trait; 句末 given 为介词化的过去分词, 引导条件状语“只要有……”
+- **读法**：Although 让步块顺读过去, 抓主干 research suggests that it isn't a trait; 破折号后直奔 most of us have the ability, 句末 given 顺译为“只要情境合适”
+- **隐意**：用 a small handful of bearded philosophers 戏谑刻板印象, 借 after all 与 given the right context 将智慧拉下神坛, 强调其普适性但有条件限制
+- **译文**：尽管真正充满智慧的人看似凤毛麟角, 但关于智慧的实证研究表明, 它终究并非少数蓄须哲学家才拥有的非凡特质——事实上, 最新研究表明, 只要情境合适, 我们大多数人都有能力做出明智的决定
+
+> It seems that it's not so much that some people simply possess wisdom and others lack it, but that our ability to reason wisely depends on a variety of external factors.
+
+- **主干**：It + seems + [that it's not so much (that some possess wisdom...), but (that our ability depends on external factors)]
+- **语法**：It seems that 引导表语/主语结构, 内部套用 not so much A but B (“与其说是 A, 倒不如说是 B”) 框架, 其中 A 和 B 均由 that 引导的名词性从句充当
+- **读法**：见到 not so much that 立刻预期后文会有 but that, 把前一块读成“与其说……”, 撞到 but that 顺切为“倒不如说……”
+- **隐意**：否定“智慧是天生的静态特质”这一旧观念, 强调智慧是受外部情境驱动的动态能力
+- **译文**：看来, 与其说有些人天生拥有智慧而另一些人缺乏智慧, 倒不如说我们明智推理的能力取决于各种外部因素
+
+> Participants in the group assigned to the 'distant observer' role displayed more wisdom-related reasoning (intellectual humility and recognition of change) than did participants in the control group.
+
+- **主干**：[Participants assigned to the role] + displayed + more wisdom-related reasoning + [than did participants in the control group]
+- **语法**：主语 Participants 后接介词短语 in the group 和过去分词短语 assigned to... 两层后置定语; 比较状语从句 than did participants... 使用部分倒装, 助动词 did 替代前文实义动词 displayed 避免重复
+- **读法**：抓主语 Participants, 把 in the group assigned to... 当身份标签一口气读完, 撞见动词 displayed 落定主干, 见 than did 顺译为“比对照组参与者表现得更多”
+- **译文**：被分配到“旁观者”角色组的参与者, 比对照组参与者表现出更多与智慧相关的推理能力(即认知谦逊以及对变化的觉察)

@@ -86,7 +86,6 @@ But Kudla didn't want to ==reveal== which species were in his team's sights, bec
 | drought                        | /draʊt/ | n. **久旱, 旱灾**; 长期缺乏 | n. a long period of time when there is little or no rain<br>a long period of time when there is a lack of something that is needed or wanted | **droug(≈ dry 干燥)**, -ht(状态后缀)<br><br>长期无雨、土地干裂 | areas prone to severe **drought**             | n. dry spell, dry period, lack of rain, shortage of water | 0   |
 | reveal                        | /rɪˈviːl/ | v. **揭示, 显示, 透露**; 显出, 露出, 展示<br><br>n. 谜底揭晓的时刻, 真相大白的时候 | v. to make something known to somebody<br>to show something that previously could not be seen<br>n. the moment when a previously secret piece of information is made known, such as the winner of a prize, or the solution to a mystery in a film or TV drama | re-(去除, 相反), **veal(面纱, 遮盖)**<br><br>把遮挡去掉、显露出来 | **reveal** hidden structures                      | v. divulge, confess, show, bring to light, disclose, tell, let out, let slip | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -189,3 +188,29 @@ It is not advisable for the future direction of certain research to be made publ
 > 常见陷阱: 主体混淆
 > 直接原因: not advisable to be made public 对应 E 段 Kudla didn't want to reveal which species, 是保密, 不是 Jones 的观点; 我选了 Jones
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> This approach relies on the revolutionary CRISPR genome editing technique, in which changes are deliberately made to the DNA of a living cell, allowing genetic material to be added, removed or altered.
+
+- **主干**：This approach + relies on + the revolutionary CRISPR genome editing technique, [in which changes are deliberately made to the DNA of a living cell], [allowing genetic material to be added, removed or altered]
+- **语法**：主句 relies on 宾语 technique 后接“介词 + 关系代词” in which 引导的非限制性定语从句说明技术原理; 句尾现在分词短语 allowing ... to be added, removed or altered 作结果状语, 内部含不定式被动结构
+- **读法**：先定主干“这种方法依赖 CRISPR 基因编辑技术”, 见 in which 按“在其中”顺读操作过程, 见 allowing 按“从而使遗传物质能够被……”一路读到底
+- **隐意**：deliberately 暗含与前文古代“靠自然突变漫长筛选”的对比, 突出基因编辑的主动与精准
+- **译文**：这种方法依赖革命性的 CRISPR 基因编辑技术, 通过有意改变活细胞的 DNA, 使遗传物质得以添加、删除或修改
+
+> By comparing the genomes of modern plants to those of their wild relatives, biologists have been working out what genetic changes occurred as plants were domesticated.
+
+- **主干**：[By comparing the genomes of modern plants to those of their wild relatives], biologists + have been working out + [what genetic changes occurred as plants were domesticated]
+- **语法**：句首 By comparing A to B 作方式状语, 代词 those 指代前文复数名词 genomes 避免重复; 主句谓语 have been working out 后接 what 引导的宾语从句, 其内部再嵌套 as 引导的时间状语从句
+- **读法**：先收句首“通过将现代植物基因组与野生近缘种的基因组对比”, 主干直奔 biologists have been working out, 见 what 顺译为“弄清发生了哪些基因变化”, 末尾 as 从句顺接“在植物被驯化时”
+- **隐意**：""
+- **译文**：通过将现代植物的基因组与其野生近缘种的基因组进行对比, 生物学家一直在弄清植物在驯化过程中发生了哪些基因变化
+
+> While the historical domestication of tomatoes reduced levels of the red pigment lycopene - thought to have potential health benefits - the team in Brazil managed to boost it instead.
+
+- **主干**：[While the historical domestication of tomatoes reduced levels of the red pigment lycopene - thought to have potential health benefits -] the team [in Brazil] + managed to boost + it + instead
+- **语法**：While 引导对比状语从句, 破折号之间插入过去分词短语 thought to have potential health benefits 作后置定语修饰 lycopene; 主句以 managed to boost it instead 与从句 reduced 形成直接对照
+- **读法**：句首见 While 按“尽管/然而历史驯化降低了番茄红素水平”往下读, 破折号内的 thought to ... 当插入注解一带而过, 落到主句直抓核心反差“巴西团队反而成功提升了它”
+- **隐意**：用 While ... reduced ↔ managed to boost ... instead 点破传统驯化“丢了营养”, 而现代基因编辑成功逆转了这一损失
+- **译文**：历史上对番茄的驯化降低了红色素番茄红素(被认为具有潜在健康益处)的含量, 而巴西团队却成功将其含量提升了起来

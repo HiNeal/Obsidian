@@ -73,7 +73,6 @@ H  The new findings are the ==culmination== of twelve years of research involvi
 | scalpel     | /ˈskælpəl/ | n. 解剖刀, 手术刀 | n. a small sharp knife used by doctors in medical operations | **scalp(刮, 切)**, -el(小)<br><br>手术中划开皮肤的解剖刀 | sterile surgical **scalpels**                                         |  | 1 |
 | collaborator                   | /kəˈlæbəreɪtə(r)/ | n. **合作者, 协作者, 合著者**; 通敌者 | n. a person who works with another person to create or produce something such as a book<br>a person who helps the enemy in a war, when they have taken control of the person’s country | col-(与, 共同), **labor(工作)**, -ator(人)<br><br>与人并肩合作的伙伴 | close **collaborators** and colleagues                   | n. co-worker, quisling, fellow worker, associate, colleague, partner, co-partner, confederate | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -149,3 +148,29 @@ If ash trees come into leaf before oak trees, the weather in \_\_\_\_\_\_\_\_wil
 > 常见陷阱: 细节错配
 > 直接原因: ash before oak 对应 a cold spring, 接下来 a colder summer is likely to be a rain-soaked one, 空格 weather in ___ 只填 summer; 我多填了 colder
 > 破局法则: 回填通读
+
+# 语法拆解
+
+> Researchers have revealed that molecules called phytochromes - used by plants to detect light during the day-actually change their function in darkness to become cellular temperature gauges that measure the heat of the night.
+
+- **主干**：Researchers + have revealed + [that molecules (called phytochromes - used by plants to detect light during the day -) actually change their function in darkness to become cellular temperature gauges (that measure the heat of the night)]
+- **语法**：revealed 后接 that 引导宾语从句; 从句主语 molecules 后连跟两层过去分词修饰(called phytochromes 与破折号内的 used by plants to detect light during the day), 直到 actually change 才出现从句谓语; 句尾 that measure the heat of the night 为定语从句修饰 cellular temperature gauges
+- **读法**：先抓 Researchers have revealed that, 进从句记住主语 molecules called phytochromes, 把破折号里说明白天功能的过去分词短语快速顺读过去, 撞到 actually change 立刻接通核心谓语并一路读到夜间测温功能
+- **隐意**：不写 but, 靠 detect light during the day ↔ change their function in darkness / measure the heat of the night 制造昼夜功能切换的隐性反差
+- **译文**：研究人员揭示, 一种被称为光敏色素的分子——白天被植物用来感应光线——在黑暗中实际上会改变功能, 变成测量夜间温度的细胞温度计
+
+> Farmers and gardeners have known for hundreds of years how responsive plants are to temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year.
+
+- **主干**：Farmers and gardeners + have known (for hundreds of years) + [how responsive plants are to temperature]: [warm winters cause many trees and flowers to bud early, (something humans have long used to predict ...)]
+- **语法**：主干 Farmers and gardeners have known ... how responsive plants are to temperature 中, 状语 for hundreds of years 插在动词 have known 与 how 引导的感叹式宾语从句之间; 冒号后给出具体例证, 逗号后 something 充当前面整个分句的同位语, 后接省略关系代词 that 的定语从句 humans have long used ...
+- **读法**：先顺读 Farmers and gardeners have known for hundreds of years, 见 how responsive plants are 按“植物对温度有多敏感”直接作宾语读完, 冒号后顺读暖冬早发芽的例子, 见到逗号加 something 直接理解为“这件事正是人类长久以来用来……的依据”
+- **隐意**：借 for hundreds of years 与下文 latest research 形成隐性对比, 暗示人类早已掌握经验现象, 如今才真正揭开背后的分子机制
+- **译文**：几百年来, 农民和园丁们早就知道植物对温度有多敏感: 暖冬会使许多树木和花卉提早发芽, 而这一现象长久以来一直被人类用来预测来年的天气与收成时间
+
+> With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.
+
+- **主干**：[With weather and temperatures set to become ever more unpredictable ...], researchers + say + [the discovery (that this light-sensing molecule also functions as the internal thermometer in plant cells) could help us breed tougher crops]
+- **语法**：句首 With + 名词(weather and temperatures) + 形容词短语(set to become ...) 构成 with 复合结构作背景状语; 主句 researchers say 后省略 that 引导宾语从句, 从句主语 the discovery 后紧跟 that 引导的同位语从句解释发现内容, 直到 could help 才落到宾语从句的谓语
+- **读法**：句首见 With ... set to become 直接按“随着天气和温度注定变得越来越难以预测”顺读作大背景, 进入 researchers say 后盯紧 the discovery, 一口气吃掉 that 同位语从句, 撞到 could help 立刻收束全句核心结论
+- **隐意**：靠 set to become ever more unpredictable 铺垫气候危机的紧迫背景, 从而凸显该基础科学发现的现实农业价值
+- **译文**：随着气候变化使天气和温度注定变得越来越难以预测, 研究人员表示, “这种感光分子同时充当植物细胞内部温度计”的发现, 可能有助于我们培育出抗逆性更强的农作物

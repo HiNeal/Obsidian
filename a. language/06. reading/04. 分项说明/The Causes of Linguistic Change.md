@@ -85,3 +85,29 @@
 | --- | --- |
 
 # 错题记录
+
+# 语法拆解
+
+> These, combined with a knowledge of the mechanism of speech production, can often give us a very good idea of the pronunciation of an earlier age, though absolute certainty is never possible.
+
+- **主干**：These + [combined with ...] + can often give + us + a very good idea ..., though + absolute certainty + is + never possible
+- **语法**：过去分词短语 combined with... 作插入语隔开主语 These 与谓语 can often give; 句末 though 引出让步状语从句限定前文结论
+- **读法**：看到 These 后跳过双逗号间的 combined with 补充块, 直接接 can often give 抓主干, 读到 though 时顺势转入限定条件
+- **隐意**：前文用 very good idea 肯定证据价值, 后文用 though + never possible 及时收口, 体现学术表达的审慎限定语气
+- **译文**：这些证据结合对语音产生机制的了解, 往往能让我们对早期时代的发音有相当清晰的认识, 尽管绝对的确定性永远不可能实现
+
+> But if a large and closely knit group of people adopt a new language, then the modifications they make in it may persist among their descendants, even if the latter no longer speak the original language that caused the changes.
+
+- **主干**：If ... adopt + a new language, then + [the modifications they make in it] + may persist + among their descendants, even if + the latter + no longer speak + [the original language that ...]
+- **语法**：主干是 if ... then ... 条件句套 even if 让步句; the modifications 后省去关系代词 that 引出定语从句 they make in it; the latter 指代 descendants, 原句末 that caused the changes 修饰 original language
+- **读法**：先按“如果……那么……”顺读主条件句, 遇到 the modifications they make 立刻补出“他们所做的改动”作主语, 撞到 may persist 断开, 最后把 even if 当作“哪怕……”顺接下去
+- **隐意**：用 even if 制造“语言已消亡但口音仍延续”的反差, 强调语言接触影响的持久性
+- **译文**：但如果一个庞大而紧密的群体采用了新语言, 那么他们对新语言所做的改动可能会在后代中延续下来, 即使后者不再说引发这些变化的原始语言
+
+> For some of these random variations to be selected at the expense of others, there must be further forces at work.
+
+- **主干**：[For some of these random variations to be selected ...] + there must be + further forces + [at work]
+- **语法**：For + 逻辑主语 + to be selected 是带逻辑主语的被动不定式短语, 置于句首作目的/条件状语; 主句为 there must be 存在句, at work 作后置定语修饰 further forces
+- **读法**：句首见 For + 名词 + to do 先按“要想让……被……”顺读, 逗后直奔 there must be 抓真正主句, 把 at work 顺译为“在起作用”
+- **隐意**：用 must be 表达必然推断: 既然前面说随机偏差会相互抵消, 那么一旦出现定向筛选, 背后必然有外部推力
+- **译文**：要想让其中某些随机变异以牺牲其他变异为代价被筛选出来, 必然还有其他力量在起作用

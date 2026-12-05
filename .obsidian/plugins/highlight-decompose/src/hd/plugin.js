@@ -22,7 +22,7 @@ const { hoverElement, pointerHitsText, pointerOnText, wordCellOf } = require("./
 const { libraryKind } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
-const { markScoreHighlight, markTable } = require("./tables");
+const { markTable } = require("./tables");
 const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
@@ -74,7 +74,6 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupDoubleClickHighlight();
     this.setupAudioSeek();
     this.setupReadingWords();
-    this.setupScoreCellEditorHighlight();
     this.setupHighlightVisibility();
     this.registerMarkdownPostProcessor(async (el, ctx) => {
       if (!isInScope(ctx.sourcePath)) return;
@@ -146,7 +145,6 @@ class HighlightDecomposePlugin extends Plugin {
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
           markTable(t, path, this.tableSound?.settings || {});
-          markScoreHighlight(t);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
           if (live && t.offsetHeight !== before) resized = true;
         });

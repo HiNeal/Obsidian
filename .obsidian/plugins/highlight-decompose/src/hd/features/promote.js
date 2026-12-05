@@ -1,6 +1,6 @@
 const { PROMOTE_CELL_SELECTOR } = require("../dom");
 
-// 词头格右侧动作区(耳机所在)的悬浮状态。H 高亮按钮已移除: 词头高亮由评分 ≥ 1 在渲染层生成, 不再写笔记。
+// 词头格右侧动作区(耳机所在)的悬浮状态。
 class PromoteMethods {
   setupPromoteButton() {
     this.lastMouse = null;

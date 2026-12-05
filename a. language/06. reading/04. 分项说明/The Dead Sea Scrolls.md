@@ -85,7 +85,6 @@ In 2017, researchers from the University of Haifa ==restored== and ==deciphered=
 | name                                   | /neɪm/ | n. 名字, 名称; 名誉, 名声, 名气; 有…名称的, 以…著名的, 有…名声的; 名人<br><br>v. 命名, 给…取名; **说出…的名称, 叫出…的名字**; 确定, 说定, 准确陈述; 任命, 委任 | n. a word or words that a particular person, animal, place or thing is known by<br>a reputation that somebody/something has; the opinion that people have about somebody/something<br>having a name or a reputation of the kind mentioned, especially one that is known by a lot of people<br>a famous person<br>v. to give a name to somebody/something<br>to say the name of somebody/something<br>to state something exactly<br>to choose somebody for a job or position | 名字、名声 | **name** key historical figures correctly                | n. title, celebrity, reputation, denomination, designation, honorific, tag, epithet<br>v. call, identify, choose, give a name to, dub, label, style, term | 0   |
 | detail                       | /ˈdiːteɪl/ | n. 细微之处, 枝节, 琐事; 详情, 细节; 具体情况, (关于某事物的)资料, 消息; (照片, 绘画等的)细部, 局部, 次要部分; 特遣队, 小分队, 支队<br><br>v. **详细列举, 详细说明, 详述**; 派遣, 选派, 分遣; 彻底清洗(汽车) | n. a small individual fact or item; a less important fact or item<br>the small facts or features of something, when you consider them all together<br>information about something<br>a small part of a picture or painting; the smaller or less important parts of a picture, pattern, etc. when you consider them all together<br>a group of soldiers given special duties<br>v. to give a list of facts or all the available information about something<br>to give an official order to somebody, especially a soldier, to do a particular task<br>to clean a car carefully and completely | de-(脱离, 取消, 除去), **tail(剪, 切)**<br><br>细节中的一个小部分 | provide further **details**                    | n. particular, unimportant point, triviality, precision, task, feature, characteristic, respect<br>v. present, identify, assign, describe, set out, set forth, draw up, delineate | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -174,3 +173,29 @@ The scroll that was pieced together in 2017 contains information about annual oc
 > 常见陷阱: 正确项伪装(抽象替换)
 > 直接原因: 题干 annual occasions 对应原文 two yearly religious events, 卷轴内容包含 364 天历法和每年两次宗教活动, 应判 TRUE; 我判成 FALSE
 > 破局法则: 还原细节
+
+# 语法拆解
+
+> In late 1946 or early 1947, three Bedouin teenagers were tending their goats and sheep near the ancient settlement of Qumran, located on the northwest shore of the Dead Sea in what is now known as the West Bank.
+
+- **主干**：three Bedouin teenagers + were tending + their goats and sheep + [near ..., located ... in [what is now known as the West Bank]]
+- **语法**：located on... 是过去分词短语作后置定语修饰 Qumran; in 后接融合关系 what(= the place that) 引出的名词性从句作介词宾语
+- **读法**：主干在 Qumran 处已完整, 见到 located 顺读为“它位于……”, 见到 in what 按“在如今被称为……的地方”直接往下滑
+- **隐意**：now known as 暗含古今地名变迁: 古代聚落遗址与现代政治地理名称形成时间错位
+- **译文**：1946 年底或 1947 年初, 三名贝都因少年在古老的库姆兰聚落附近放牧山羊和绵羊, 该地位于死海西北岸, 即如今被称为约旦河西岸的地区
+
+> The majority of the texts on the Dead Sea Scrolls are in Hebrew, with some fragments written in an ancient version of its alphabet thought to have fallen out of use in the fifth century BCE.
+
+- **主干**：[The majority of the texts ...] + are + in Hebrew, [with some fragments written in ... [thought to have fallen out of use ...]]
+- **语法**：with + some fragments + written in... 为 with 复合结构作伴随补充; 内部再嵌套过去分词短语 thought to have fallen... 修饰 ancient version, 其中完成式不定式 to have fallen 表示“停用”发生在“被认为”之前
+- **读法**：读完 are in Hebrew 后把 with 块当“其中有些残片是用……写成的”顺接, 遇到 thought to have fallen 直接顺译为“据信早在公元前 5 世纪就已停用”
+- **隐意**：用 thought to 留出学术审慎空间, 暗示该古字母的消亡年代并非绝对定论
+- **译文**：死海古卷上的大部分文本都是希伯来语写成的, 其中一些残片使用的是该字母表的一个古老版本, 据信这一版本在公元前 5 世纪就已停止使用
+
+> Known as the Copper Scroll, this curious document features letters chiselled onto metal - perhaps, as some have theorized, to better withstand the passage of time.
+
+- **主干**：[Known as the Copper Scroll], this curious document + features + letters + [chiselled onto metal] - [perhaps, as some have theorized, to better withstand ...]
+- **语法**：Known as... 为过去分词短语前置作状语; chiselled onto metal 作后置定语修饰 letters; 破折号后插入 as some have theorized, 分裂不定式 to better withstand 作目的状语
+- **读法**：句首 Known as 先顺读为“被称为……”, 主干抓住 document features letters, 遇到 chiselled 顺译“刻在金属上”, 破折号后跳过插入语直奔 to better withstand 抓目的
+- **隐意**：用 perhaps 与 as some have theorized 双重限定, 表明“为了耐受时间流逝”只是学者推测而非确证动机
+- **译文**：这份奇特的文献被称为《铜卷》, 其特点是文字直接凿刻在金属上, 正如一些人推测的那样, 这或许是为了更好地经受住时间的流逝

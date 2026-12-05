@@ -83,3 +83,29 @@
 # 同义改写
 
 # 错题记录
+
+# 语法拆解
+
+> Adults write for children, and thus adult perceptions of what children are and of what they could and should become are woven into the literature.
+
+- **主干**：Adults + write for + children, and thus + [adult perceptions (of what children are and of what they could and should become)] + are woven into + the literature
+- **语法**：and thus 连接因果分句; 后半句主语 adult perceptions 后接两个并列的 of + what 融合关系从句作后置定语, 把主语和被动谓语 are woven into 拉得很远
+- **读法**：and thus 后抓核心主语 adult perceptions, 顺读两个 of what 块(“孩子是什么样”与“孩子能成为且应成为什么样”), 撞到复数谓语 are woven into 立刻收束主干
+- **隐意**：用 are woven into 隐喻儿童文学并非纯粹反映儿童视角, 而是不可避免地渗入了成人的预设与规训
+- **译文**：是成人在为儿童写作, 因此成人对儿童现状以及对儿童能够且应该成为什么样的人的看法, 便自然而然地织入了儿童文学之中
+
+> Furthermore, some of those who study children’s literature (and those who write certain kinds of children’s books) are less interested in literary values than in the kinds of lessons it can teach- either in terms of creating better children or in terms of serving a particular curriculum.
+
+- **主干**：[Some of those who study children’s literature (and ...)] + are less interested in + literary values + than in + [the kinds of lessons it can teach]
+- **语法**：主语 some of those 后跟定语从句 who study ... 及括号内的并列同类群体; 主干核心为 less interested in A than in B; 破折号后用 either ... or ... 具体拆解 lessons 的两种功利取向
+- **读法**：先跳过括号补充, 把 some of those who study ... 当一个主语块直奔 are less interested in, 见到 than in 抓真正偏向的对象, 破折号后当补充说明顺读
+- **隐意**：用 less interested in literary values than in ... 委婉指出学界和创作者对儿童文学审美价值的轻视与工具化倾向
+- **译文**：此外, 一些儿童文学研究者(以及撰写特定类型童书的作者)对文学价值的兴趣, 不如对其所能传授的教益来得大——无论是为了培养更优秀的孩子, 还是为了服务于某套特定课程
+
+> As David Lewis (2001) has perceptively noted, what children think of reading is not usually the same as what adults think, whether teachers or parents.
+
+- **主干**：[As ... noted], [what children think of reading] + is not usually the same as + [what adults think], [whether teachers or parents]
+- **语法**：主句前后对称使用两个融合关系 what 从句作主语和比较对象; 句末 whether teachers or parents 为省略了主语和系动词的让步状语(= whether they are teachers or parents)
+- **读法**：跳过开头引语 As ... noted, 见 what children think 顺读到 is not usually the same as 断开, 再接第二个 what adults think, 句末 whether 块按“不论是老师还是家长”收尾
+- **隐意**：借学者之口委婉打破成人的权威预设, 暗示无论家长还是老师都未必真正理解儿童的阅读体验
+- **译文**：正如大卫·刘易斯(2001)敏锐指出的那样, 儿童对阅读的看法通常与成人(无论是老师还是家长)并不相同

@@ -153,3 +153,28 @@ The number of locations requiring action to adapt to flooding has grown in recen
 > 常见陷阱: 主体混淆
 > 直接原因: 需要适应洪水的地方变多, 对应 D 段 Elizabeth English 说 this technology is becoming necessary in places that didn't previously need it; 我选了 Tol
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> Even if we stopped all CO2 emissions tomorrow, we would continue to see the impact of the CO2 already released since industrial times, with scientists forecasting that global warming would continue for around 40 years.
+
+- **主干**：[Even if we stopped ...], we + would continue to see + the impact of the CO2 [already released ...], [with scientists forecasting that ...]
+- **语法**：Even if + 过去式 stopped + 主句 would continue 构成对未来的虚拟假设条件句; already released since industrial times 过去分词作后置定语修饰 CO2; 句末 with + scientists + forecasting that... 作伴随补充说明
+- **读法**：先按“哪怕明天就停止……我们仍会继续看到……”顺读虚拟主干, 见到 already released 顺译修饰 CO2, 最后把 with scientists forecasting 译作“科学家预测……”顺接到底
+- **隐意**：用 Even if ... tomorrow 设下最极端乐观的前提, 反衬气候变暖的惯性之强与“只减排不够、必须适应”的紧迫性
+- **译文**：即使我们明天就停止所有二氧化碳排放, 我们仍将继续看到工业时代以来已排放二氧化碳所造成的影响, 科学家预测全球变暖还将持续约 40 年
+
+> It's much cheaper than permanently elevating houses, English explains - about a third of what it would cost to completely replace a building's foundations.
+
+- **主干**：It + is + much cheaper than [permanently elevating houses] [, English explains] - about a third of [what it would cost to completely replace ...]
+- **语法**：主句比较结构 much cheaper than + 动名词短语 permanently elevating houses; English explains 插入句中; 破折号后用融合关系 what(= the amount that) 嵌套形式主语 it 句型(what it would cost to...), 具体量化 cheaper 的程度
+- **读法**：主干先抓“比永久抬高房屋便宜得多”, 跳过 English explains 后, 见到 a third of what it would cost 直接按“大约是完全更换地基所需费用的三分之一”顺读
+- **译文**：英格利希解释说, 这比永久性地抬高房屋便宜得多, 大约只相当于完全更换建筑地基所需费用的三分之一
+
+> Spotts says one of these streets, in the Winnetka neighbourhood of San Fernando Valley, can now be seen as a pale crescent, the only cool spot on an otherwise red thermal image, from the International Space Station.
+
+- **主干**：Spotts + says + [one of these streets [, in the Winnetka ...] + can now be seen + as a pale crescent [, the only cool spot ...] + from the International Space Station]
+- **语法**：says 后省去 that 引出宾语从句; 从句主语 one of these streets 与谓语 can now be seen 被地点插入语 in the Winnetka neighbourhood... 隔开; a pale crescent 后接同位语 the only cool spot on an otherwise red thermal image; 句末状语 from the International Space Station 远距离修饰 can be seen
+- **读法**：读到 one of these streets 后跨过双逗号地点插入语直奔 can now be seen as a pale crescent, 再把 the only cool spot... 当作补充特写顺读, 最后把 from the International Space Station 挂回“从国际空间站就能看到”
+- **隐意**：不写 but, 靠 the only cool spot 与 otherwise red(其余各处一片通红) 形成鲜明视觉反差, 凸显降温涂层的显著成效
+- **译文**：斯波茨说, 圣费尔南多谷温内特卡社区的其中一条街道, 如今甚至从国际空间站都能看清它呈现为一弯浅色新月, 是原本一片通红的热成像图上唯一的清凉点

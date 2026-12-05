@@ -75,7 +75,6 @@ F Spending four years to produce a single piece of cloth is hardly ==practical==
 | convert                                    | /kənˈvɜːt/ /ˈkɒnvɜːt/ | v. **(使)转变, 转换, 转化**; 可转变为, 可变换成; (使)改变(宗教或信仰), (使)皈依, 归附; 改变(观点, 习惯等); (在持球过对方球门线触地或达阵后)获得附加分<br><br>n. 改变宗教(或信仰, 观点)的人, 皈依者 | v. to change or make something change from one form, purpose, system, etc. to another<br>to be able to be changed from one form, purpose, or system to another<br>to change your religion or beliefs; to make somebody change their religion or beliefs<br>to change an opinion, a habit, etc.<br>to score extra points after a try or a touchdown<br>n. a person who has changed their religion, beliefs or opinions | con-(与, 共同), **vert(转)**<br><br>把一样东西转变成另一样 | **convert** solar energy into electricity         | v. change, change into, adapt, proselytize, turn, transform, metamorphose, transfigure<br>n. proselyte, neophyte, new believer | 0   |
 | content                                    | /ˈkɒntent/ /kənˈtent/ | n. 所容纳之物, 所含之物, 内容; (书的)目录, 目次; (书, 讲话, 节目等的)主题, 主要内容; 含量, 容量; (网站或其他数字媒介上的)内容<br><br>adj. **满意, 满足**; 愿意<br><br>v. 满足, 满意, 知足; 使满意, 使满足<br><br>n. 满意, 满足 | n. the things that are contained in something<br>the different sections that are contained in a book<br>the subject matter of a book, speech, programme, etc.<br>the amount of a substance that is contained in something else<br>the information or other material contained on a website or other digital media<br>adj. happy and satisfied with what you have<br>willing to do something<br>v. to accept and be satisfied with something and not try to have or do something better<br>to make somebody feel happy or satisfied<br>n. a feeling of being happy or satisfied | con-(与, 共同), **tent(伸)**<br><br>心满意足、知足的 | review course **content**                      | adj. contented, satisfied, pleased, gratified, fulfilled, happy, cheerful, cheery<br>v. soothe, pacify, placate, appease, please, mollify, make happy, satisfy<br>n. contentment, amount, proportion, subject matter, things inside, chapters, contentedness, satisfaction | 0   |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -146,3 +145,29 @@ Spider silk compares favourably to materials known for their strength. \_\_\_\_\
 > 常见陷阱: 主体混淆
 > 直接原因: B 段 Simon Peers 说蜘蛛丝 very elastic and strong compared with steel or Kevlar, 对应题干与以强度著称的材料相比更优越, 应选 A; 我选了 B Nicholas Godley
 > 破局法则: 人名指代
+
+# 语法拆解
+
+> It is also especially ductile, able to stretch up to 140 percent of its length without breaking and to retain its strength below –40 °C, giving it toughness equal to that of leading commercial fibres.
+
+- **主干**：It + is + also especially ductile, [able to stretch ... and to retain ...], [giving it toughness equal to that of leading commercial fibres]
+- **语法**：主系表结构 It is also especially ductile 后接形容词短语 able to stretch ... and to retain ... 作补充说明, 内部用 and 并列两个不定式; 句尾现在分词短语 giving it toughness ... 作结果状语, 其中 that of 指代前文不可数名词 toughness
+- **读法**：先抓定性“它还特别富有延展性”, 紧接 able to 顺读两项具体本领(拉长不断、低温保强), 最后见 giving it 按“从而赋予它媲美顶尖商业纤维的韧性”自然收尾
+- **隐意**：""
+- **译文**：它还具有极佳的延展性, 能够拉伸至原长的 140% 而不断裂, 并在零下 40 摄氏度以下保持强度, 从而拥有可与顶尖商业纤维媲美的韧性
+
+> Unlike silkworms—easy to raise in captivity—spiders have a habit of biting off each other's heads when housed together.
+
+- **主干**：[Unlike silkworms—easy to raise in captivity—] spiders + have + a habit [of biting off each other's heads when housed together]
+- **语法**：句首介词短语 Unlike silkworms 引入对比, 破折号内插入形容词短语 easy to raise in captivity 补充说明 silkworms; 句尾 when housed together 为时间状语从句的省略形式, 省去了与主句一致的主语和 be 动词(when they are housed together)
+- **读法**：见 Unlike silkworms 先立对比靶子, 破折号内顺带记下“容易圈养”, 随即转入主句 spiders have a habit of ..., 末尾 when housed together 直接按“群养时”顺译
+- **隐意**：不写 but, 靠 easy to raise in captivity ↔ biting off each other's heads 直观解释为何蛛丝极难规模化量产
+- **译文**：与容易人工圈养的家蚕不同, 蜘蛛一旦被关在一起, 就有咬掉彼此脑袋的习性
+
+> Spending four years to produce a single piece of cloth is hardly practical for scientists or companies hoping to exploit spider silk in biomedicine or as a Kevlar alternative.
+
+- **主干**：[Spending four years to produce a single piece of cloth] + is + hardly practical [for scientists or companies hoping to exploit spider silk ...]
+- **语法**：动名词短语 Spending four years to produce a single piece of cloth 整块作主语, 谓语用单数 is; 句尾现在分词短语 hoping to exploit ... 作后置定语修饰 scientists or companies
+- **读法**：把句首动名词整块吃成主语“花四年做一块布”, 撞到系动词 is 立刻接表语 hardly practical, 后面 for ... hoping to ... 按“对希望把蛛丝用于……的人而言”顺读到底
+- **隐意**：hardly practical 以委婉否定表达出商业化落地的现实困境: 艺术品级的成功无法直接照搬到工业应用
+- **译文**：对于希望将蛛丝应用于生物医学或作为凯夫拉替代品的科学家和企业而言, 花费四年时间只织出一块布显然不切实际

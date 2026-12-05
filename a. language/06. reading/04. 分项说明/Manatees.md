@@ -71,7 +71,6 @@ The two subspecies of West Indian manatee are listed as Endangered by the IUCN. 
 | consumption       | /kənˈsʌmpʃn/ | n. **(能量, 食物或材料的)消耗, 消耗量**; 消费; 肺病, 肺痨, 肺结核 | n. the act of using energy, food or materials; the amount used<br>the act of buying and using products<br>a serious disease of the lungs | con-(与, 共同), **sumpt(总; 拿, 取)**, -ion(行为, 结果)<br><br>把东西吃进去、用掉 | energy **consumption** per capita               | n. eating, using up, tuberculosis, devouring, ingestion, swallowing, gobbling (up), drinking | 0 |
 | chief                     | /tʃiːf/ | adj. **最重要的, 首要的, 主要的**; 最高级别的, 为首的, 首席的; 最高级别的, 为首的<br><br>n. (公司或机构的)首领, 头目, 最高领导人; 首领, 酋长, 族长 | adj. most important<br>highest in rank<br>of the highest rank<br>n. a person with a high rank or the highest rank in a company or an organization<br>a leader of a people or community | 站在队伍最前头的首领 | **chief** executive officer                          | n. leader, chieftain, head, headman, ruler, overlord, master, commander<br>adj. head, main, leading, principal, premier, highest, foremost, supreme | 2 |
 
-
 # 短语
 
 | 短语 | 释义 | 语块 | 评分 |
@@ -134,3 +133,28 @@ The risk to manatees from entanglement and plastic consumption increased signifi
 > 常见陷阱: 无中生有
 > 直接原因: 原文只给出 2009-2020 间 700 多例缠绕和误食塑料的案例数, 没有说风险 increased significantly, 趋势是我自己脑补的, 应判 NOT GIVEN
 > 破局法则: 常识归零
+
+# 语法拆解
+
+> They do have pelvic bones, however - a leftover from their evolution from a four-legged to a fully aquatic animal.
+
+- **主干**：They + do have + pelvic bones + [a leftover from their evolution ...]
+- **语法**：助动词 do 置于实义动词 have 前表强调(= 确实有); however 插入句尾表转折; 破折号后名词短语 a leftover ... 作 pelvic bones 的同位语, from ... to ... 并列修饰 evolution
+- **读法**：主干读出“但它们确实长有骨盆”, 破折号后直接把 a leftover ... 当解释说明顺译出来
+- **隐意**：与前句 no back limbs 形成转折对比, 用 do 强调看似无用的残存骨盆正是海牛由陆生四足动物演化而来的证据
+- **译文**：不过, 它们确实长有骨盆——这是它们从四足动物演化为完全水生动物的遗留痕迹
+
+> Due to manatees' abrasive aquatic plant diet, these teeth get worn down and they eventually fall out, so they continually grow new teeth that get pushed forward to replace the ones they lose.
+
+- **主干**：[Due to manatees' abrasive aquatic plant diet] + these teeth + get worn down + and + they + eventually fall out + so + they + continually grow + [new teeth that get pushed forward to replace the ones they lose]
+- **语法**：get + 过去分词(get worn down / get pushed forward)表动态被动; 后半句 that 引导定语从句修饰 new teeth, 句尾 the ones 代指前面掉落的旧牙, 后接省略 that 的定语从句 they lose
+- **读法**：按因果链从左往右顺推: 因为水生植物粗糙 → 牙齿磨平脱落 → 于是不断长出新牙向前推移, 顶替掉失的旧牙(注意第二个 they 指 teeth, 第三个 they 指 manatees)
+- **译文**：由于海牛以粗糙的水生植物为食, 这些牙齿会逐渐磨损并最终脱落, 因此它们会不断长出新牙, 向前推移以替代脱落的旧牙
+
+> It is estimated that 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather.
+
+- **主干**：It + is estimated + [that 140,000 Amazonian manatees were killed ...] + [with the latter used to make leather]
+- **语法**：It is estimated that ... 形式主语结构引出估算数据; 句尾 with + 宾语(the latter) + 过去分词(used) 构成 with 独立主格/复合结构作补充说明, the latter 特指前面并列项中最后一项 skin
+- **读法**：It is estimated that 顺译为“据估计”, 抓住 14 万头海牛在 1935 至 1954 年间被猎杀, 尾部 with the latter used ... 直接补译为“其中海牛皮被用来制革”
+- **隐意**：短短二十年间多达 14 万头被猎杀, 虽未直接评价, 却用具体数字冷峻点出商业捕猎对亚马孙海牛种群的毁灭性打击
+- **译文**：据估计, 1935 年至 1954 年间共有 14 万头亚马孙海牛因肉、脂肪和皮而被猎杀, 其中皮被用来制作皮革
