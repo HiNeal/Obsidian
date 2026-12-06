@@ -640,6 +640,7 @@ function parseTables(content, path) {
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));
     const phCol = isMeaning ? -1 : header.indexOf("音标");
     const synCol = header.indexOf("同义词");
+    const exCol = header.indexOf("例句");
     let j = i + 2;
     for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
       const cells = splitCells(lines[j]);
@@ -677,7 +678,8 @@ function parseTables(content, path) {
         }
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}),
+      const examples = exCol >= 0 ? (cells[exCol] || "").trim() : "";
+      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }
@@ -955,6 +957,73 @@ function frontContextSense(meaning) {
   const front = reorderLine(lines[hit]);
   const rest = lines.filter((_, i) => i !== hit).map(reorderLine);
   return [front, ...rest].join("<br>");
+}
+
+function normContextPos(pos) {
+  const p = (pos || "").toLowerCase().trim();
+  return p === "vt." || p === "vi." ? "v." : p;
+}
+
+// 与 frontContextSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
+// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+function frontContextEnglish(meaning, enText, examplesText = "") {
+  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText };
+  const zhGroups = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean).map(line => {
+    const pos = line.match(/^([a-z]+\.)\s+/i)?.[1] ?? "";
+    const body = pos ? line.slice(pos.length).trim() : line;
+    const flags = splitSenses(body).map(s => SENSE_MARK.test(s));
+    return { pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
+  });
+  const hitZh = zhGroups.findIndex(g => g.hasMark);
+  if (hitZh < 0) return { en: enText, examples: examplesText };
+
+  const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
+  const hasEx = Boolean(examplesText && examplesText.trim());
+  const exLines = hasEx ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
+  const exPosLead = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
+  const enGroups = [];
+  enLines.forEach((line, idx) => {
+    const pm = line.match(EN_POS);
+    const exRaw = hasEx ? (exLines[idx] || "").replace(exPosLead, "").trim() : "";
+    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw };
+    if (pm || !enGroups.length) {
+      enGroups.push({ pos: pm ? pm[1] : "", normPos: normContextPos(pm ? pm[1] : ""), items: [item] });
+    } else {
+      enGroups[enGroups.length - 1].items.push(item);
+    }
+  });
+  if (!enGroups.length) return { en: enText, examples: examplesText };
+
+  const pairPosMatch = zhGroups.length === enGroups.length
+    && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
+  let hitEn = pairPosMatch ? hitZh : enGroups.findIndex(g => g.normPos && g.normPos === zhGroups[hitZh].pos);
+  if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
+
+  const reorderItems = (group, flags) => {
+    if (!flags || !flags.some(Boolean)) return group.items;
+    const marked = group.items.filter((_, k) => Boolean(flags[k]));
+    const rest = group.items.filter((_, k) => !flags[k]);
+    return [...marked, ...rest];
+  };
+
+  const reorderedGroups = enGroups.map((g, idx) => {
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === g.normPos));
+    return { ...g, items: reorderItems(g, zg?.flags) };
+  });
+  const ordered = hitEn >= 0
+    ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
+    : reorderedGroups;
+
+  const outEn = [];
+  const outEx = [];
+  for (const g of ordered) {
+    g.items.forEach((item, idx) => {
+      const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
+      outEn.push(prefix + item.enBody);
+      if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+    });
+  }
+  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "" };
 }
 
 function surfaceForm(text) {
@@ -1284,7 +1353,7 @@ function unwrapCardMarks(root) {
   root.querySelectorAll("mark, .cm-highlight").forEach(mark => mark.replaceWith(...mark.childNodes));
 }
 
-module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, frontContextSense, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
+module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, frontContextSense, frontContextEnglish, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
 
 },
 "hd/tables": function (module, exports, require) {
@@ -1309,7 +1378,7 @@ function markBaseExampleTable(table) {
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
   // Overview tables remain untouched. Read only the current row's third cell.
-  const visibleHeaders = headers.filter(name => name !== "评分" && name !== "同义词");
+  const visibleHeaders = headers.filter(name => name !== "评分" && name !== "同义词" && name !== "例句");
   if (visibleHeaders.length !== 3 || headers[1] !== "释义" || headers[2] !== "例子") return;
   table.classList.add("hd-base-examples-table");
   markHiddenColumns(table, [2]);
@@ -1812,8 +1881,8 @@ function markBaseTable(table) {
 
 // 词表末尾的「评分」列 (0–5, memory-cards 写入) 只给插件读, 显示层一律隐藏。
 const SCORE_HEADER = "评分";
-// 「同义词」列同样只在悬浮卡片显示, 与评分列一起隐藏。
-const HIDDEN_HEADERS = [SCORE_HEADER, "同义词"];
+// 「同义词」「例句」列同样只在悬浮卡片显示, 与评分列一起隐藏。
+const HIDDEN_HEADERS = [SCORE_HEADER, "同义词", "例句"];
 
 // Which columns a table hides behind the card, by header; null = not handled.
 // 判断表型时不把评分列算进列数, 否则 `X | 释义 | 评分` 不再被识别成两列释义表。
@@ -2426,7 +2495,7 @@ const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind, libraryPriority } = require("../library");
-const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
+const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
 const { contextCardColumn } = require("../tables");
 
@@ -2579,6 +2648,7 @@ class TooltipMethods {
         groups.push(current); holders.push([]);
       } else if (el.classList.contains("hd-en-body") && current) {
         for (const row of el.children) {
+          if (row.classList.contains("hd-en-examples")) continue;
           const sub = row.classList.contains("hd-en-sub");
           current.rows.push(sub ? "sub" : "main");
           holders[holders.length - 1].push(sub ? row.lastElementChild : row);
@@ -2612,29 +2682,42 @@ class TooltipMethods {
 
   // 牛津英文释义：`v. 主项<br>&emsp;• 子项<br>主项<br>n. 主项`，不编号。
   // 整块是两列网格：左列词性，右列释义；所有词性的主项共用右列左对齐，子项圆点再缩进一级。
-  renderEnglishBlock(enText, container, gloss = null) {
+  // 若有「例句」列（与英意按 <br> 逐行一一对应），每条义项正下方紧跟对应例句。
+  renderEnglishBlock(enText, container, gloss = null, examplesText = "") {
     const box = container.createDiv({ cls: "hd-en-block" });
     let body = null;
     const group = (pos) => {
       box.createDiv({ cls: "hd-en-pos-tag", text: pos });
       body = box.createDiv({ cls: "hd-en-body" });
     };
-    for (const raw of enText.split(/<br\s*\/?>/i)) {
-      const line = raw.replace(/&emsp;|&nbsp;/g, " ").trim();
-      if (!line) continue;
+    const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
+    const exLines = examplesText ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
+    const appendExamples = (idx) => {
+      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
+      if (!rawEx || rawEx === "-" || rawEx === "—") return;
+      const items = rawEx.split(/;\s+/).map(s => s.trim()).filter(Boolean);
+      if (!items.length) return;
+      const exBox = body.createDiv({ cls: "hd-en-examples" });
+      for (const item of items) exBox.createDiv({ cls: "hd-en-example", text: item });
+    };
+    enLines.forEach((line, idx) => {
       const sub = line.match(/^•\s*(.+)$/);
       if (sub) {
         if (!body) group("");
         const item = body.createDiv({ cls: "hd-en-sub" });
         item.createSpan({ cls: "hd-en-bullet", text: "•" });
         item.createSpan({ text: sub[1] });
-        continue;
+        appendExamples(idx);
+        return;
       }
       const pos = line.match(EN_POS);
       if (pos || !body) group(pos ? pos[1] : "");
       const text = pos ? pos[2] || "" : line;
-      if (text) body.createDiv({ cls: "hd-en-main", text });
-    }
+      if (text) {
+        body.createDiv({ cls: "hd-en-main", text });
+        appendExamples(idx);
+      }
+    });
     if (gloss) this.highlightEnglishSense(box, gloss);
   }
 
@@ -2736,6 +2819,8 @@ class TooltipMethods {
     if (!decomp.trim()) return null;
     const synColumn = headers.indexOf("同义词");
     const syn = synColumn >= 0 && row.cells[synColumn] ? cellMarkdown(row.cells[synColumn]).trim() : "";
+    const exColumn = headers.indexOf("例句");
+    const examples = exColumn >= 0 && row.cells[exColumn] ? cellMarkdown(row.cells[exColumn]).trim() : "";
     const phColumn = headers.indexOf("音标");
     const phBlock = decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).find((part) => /^\/[^/]+\/$/.test(part.trim()));
     // 单词表的音标写在单词格第二行(`word<br>/音标/`), 页面上隐藏, 只在卡片显示。
@@ -2744,7 +2829,7 @@ class TooltipMethods {
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
     const wordIdx = isChunkHeader(headers[0]) ? 1 : 0;
     const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || isPhraseCategoryHeader(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
-    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
+    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}) };
   }
 
   appendEntrySources(entry, path) {
@@ -2997,7 +3082,8 @@ class TooltipMethods {
     }
     this.appendSynonyms(entry.syn);
     if (enBlock) {
-      this.renderEnglishBlock(enBlock, this.tip, annotation?.reference ? null : annotation?.gloss);
+      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "" };
+      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples);
     }
     if (el.matches("tr.hd-row")) this.appendQuestionTypes(el);
     if (!this.tip.textContent.trim()) return this.hide();
@@ -5998,6 +6084,7 @@ class TableMethods {
     // 评分列在显示层隐藏, 耳机不能挂到它上面
     if (names.includes("评分")) hidden.add(names.indexOf("评分"));
     if (names.includes("同义词")) hidden.add(names.indexOf("同义词"));
+    if (names.includes("例句")) hidden.add(names.indexOf("例句"));
     if (names.some((n) => /拆解|英意/.test(n)) && hasChunk && names.includes("音标")) hidden.add(names.indexOf("音标"));
     if ((names[1] === "短语" || isChunkHeader(names[1])) && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
     if (names[1] === "释义" && !meaningVisible) hidden.add(1);

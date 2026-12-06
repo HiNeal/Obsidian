@@ -207,6 +207,7 @@ class TableMethods {
     // 评分列在显示层隐藏, 耳机不能挂到它上面
     if (names.includes("评分")) hidden.add(names.indexOf("评分"));
     if (names.includes("同义词")) hidden.add(names.indexOf("同义词"));
+    if (names.includes("例句")) hidden.add(names.indexOf("例句"));
     if (names.some((n) => /拆解|英意/.test(n)) && hasChunk && names.includes("音标")) hidden.add(names.indexOf("音标"));
     if ((names[1] === "短语" || isChunkHeader(names[1])) && names.includes("释义") && !meaningVisible) hidden.add(names.indexOf("释义"));
     if (names[1] === "释义" && !meaningVisible) hidden.add(1);

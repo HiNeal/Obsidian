@@ -184,8 +184,8 @@ function markBaseTable(table) {
 
 // 词表末尾的「评分」列 (0–5, memory-cards 写入) 只给插件读, 显示层一律隐藏。
 const SCORE_HEADER = "评分";
-// 「同义词」列同样只在悬浮卡片显示, 与评分列一起隐藏。
-const HIDDEN_HEADERS = [SCORE_HEADER, "同义词"];
+// 「同义词」「例句」列同样只在悬浮卡片显示, 与评分列一起隐藏。
+const HIDDEN_HEADERS = [SCORE_HEADER, "同义词", "例句"];
 
 // Which columns a table hides behind the card, by header; null = not handled.
 // 判断表型时不把评分列算进列数, 否则 `X | 释义 | 评分` 不再被识别成两列释义表。

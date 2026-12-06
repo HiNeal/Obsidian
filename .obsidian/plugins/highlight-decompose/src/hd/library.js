@@ -86,6 +86,7 @@ function parseTables(content, path) {
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));
     const phCol = isMeaning ? -1 : header.indexOf("音标");
     const synCol = header.indexOf("同义词");
+    const exCol = header.indexOf("例句");
     let j = i + 2;
     for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
       const cells = splitCells(lines[j]);
@@ -123,7 +124,8 @@ function parseTables(content, path) {
         }
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}),
+      const examples = exCol >= 0 ? (cells[exCol] || "").trim() : "";
+      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }

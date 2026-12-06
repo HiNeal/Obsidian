@@ -90,6 +90,7 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const phrase = phraseCol === word ? -1 : phraseCol;
   const memory = names.indexOf("记忆");
   const examples = names.indexOf("例子");
+  const sentences = names.indexOf("例句");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   // 短语/词块/表达及阅读短语分类表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
@@ -97,7 +98,7 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
   const headingWord = names[word] === "逻辑";
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic, headingWord }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, sentences, synonyms, phonetic, headingWord }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -199,6 +200,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
               synonyms: "",
               phrase: "",
               examples: "",
+              sentences: "",
               h1,
               source: "",
               line: i,
@@ -239,6 +241,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         synonyms: cols.synonyms >= 0 ? parseMeaning(row[cols.synonyms] || "") : "",
         phrase: cols.phrase >= 0 ? multiline(row[cols.phrase] || "").replace(/==/g, "").trim() : "",
         examples: cols.examples >= 0 ? multiline(row[cols.examples] || "").replace(/==/g, "").trim() : "",
+        sentences: cols.sentences >= 0 ? multiline(row[cols.sentences] || "").replace(/==/g, "").trim() : "",
         h1,
         source: head.source,
         line: i,

@@ -161,6 +161,73 @@ function frontContextSense(meaning) {
   return [front, ...rest].join("<br>");
 }
 
+function normContextPos(pos) {
+  const p = (pos || "").toLowerCase().trim();
+  return p === "vt." || p === "vi." ? "v." : p;
+}
+
+// 与 frontContextSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
+// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+function frontContextEnglish(meaning, enText, examplesText = "") {
+  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText };
+  const zhGroups = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean).map(line => {
+    const pos = line.match(/^([a-z]+\.)\s+/i)?.[1] ?? "";
+    const body = pos ? line.slice(pos.length).trim() : line;
+    const flags = splitSenses(body).map(s => SENSE_MARK.test(s));
+    return { pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
+  });
+  const hitZh = zhGroups.findIndex(g => g.hasMark);
+  if (hitZh < 0) return { en: enText, examples: examplesText };
+
+  const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
+  const hasEx = Boolean(examplesText && examplesText.trim());
+  const exLines = hasEx ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
+  const exPosLead = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
+  const enGroups = [];
+  enLines.forEach((line, idx) => {
+    const pm = line.match(EN_POS);
+    const exRaw = hasEx ? (exLines[idx] || "").replace(exPosLead, "").trim() : "";
+    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw };
+    if (pm || !enGroups.length) {
+      enGroups.push({ pos: pm ? pm[1] : "", normPos: normContextPos(pm ? pm[1] : ""), items: [item] });
+    } else {
+      enGroups[enGroups.length - 1].items.push(item);
+    }
+  });
+  if (!enGroups.length) return { en: enText, examples: examplesText };
+
+  const pairPosMatch = zhGroups.length === enGroups.length
+    && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
+  let hitEn = pairPosMatch ? hitZh : enGroups.findIndex(g => g.normPos && g.normPos === zhGroups[hitZh].pos);
+  if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
+
+  const reorderItems = (group, flags) => {
+    if (!flags || !flags.some(Boolean)) return group.items;
+    const marked = group.items.filter((_, k) => Boolean(flags[k]));
+    const rest = group.items.filter((_, k) => !flags[k]);
+    return [...marked, ...rest];
+  };
+
+  const reorderedGroups = enGroups.map((g, idx) => {
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === g.normPos));
+    return { ...g, items: reorderItems(g, zg?.flags) };
+  });
+  const ordered = hitEn >= 0
+    ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
+    : reorderedGroups;
+
+  const outEn = [];
+  const outEx = [];
+  for (const g of ordered) {
+    g.items.forEach((item, idx) => {
+      const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
+      outEn.push(prefix + item.enBody);
+      if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+    });
+  }
+  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "" };
+}
+
 function surfaceForm(text) {
   return String(text).replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
 }
@@ -488,4 +555,4 @@ function unwrapCardMarks(root) {
   root.querySelectorAll("mark, .cm-highlight").forEach(mark => mark.replaceWith(...mark.childNodes));
 }
 
-module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, frontContextSense, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };
+module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSenseId, englishSenseTarget, appendInline, EN_POS, readingNotePath, senseContext, chunkMatchesContext, senseLeadRanges, appendMeaningInline, frontContextSense, frontContextEnglish, surfaceForm, sourceHighlights, bindReadingSenses, readingDocRanges, highlightsForDoc, readingSenseMatches, nearestSense, highlightReadingSense, unwrapCardMarks };

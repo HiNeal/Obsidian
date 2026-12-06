@@ -55,7 +55,7 @@ class DetailSheet {
     addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
     addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
     addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
-    addSection("英意", "mc-peek-en", this.card.english, englishHtml);
+    addSection("英意", "mc-peek-en", this.card.english, (text) => englishHtml(text, this.card.sentences, this.card.meaning));
 
     window.addEventListener("keydown", this.onKeyDown, true);
   }

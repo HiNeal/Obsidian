@@ -795,6 +795,55 @@ async function checkArticleRefresh() {
   }
 }
 
+function checkExampleColumn() {
+  const { parseTables } = require("./src/hd/library");
+  const { TooltipMethods } = require("./src/hd/features/tooltip");
+  const { hiddenColumnsFor } = require("./src/hd/columns");
+  const md = "| 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| deed | /diːd/ | n. 行为; 契约 | n. an act<br>a legal document | mem | good **deed** | n. act | n. do a good deed; evil deeds<br>- | 0 |\n";
+  const entries = parseTables(md, "02. word/test.md");
+  check("parseTables 提取例句列", entries[0]?.examples, "n. do a good deed; evil deeds<br>-");
+
+  const node = (options = {}) => ({
+    cls: options.cls, children: options.text ? [options.text] : [],
+    classList: { contains: (c) => String(options.cls || "").split(/\s+/).includes(c) },
+    createDiv(opts) { const child = node(opts); this.children.push(child); return child; },
+    createSpan(opts) { const child = node(opts); this.children.push(child); return child; },
+    createEl(_, opts) { const child = node(opts); this.children.push(child); return child; },
+    get textContent() { return this.children.map(c => typeof c === "string" ? c : c.textContent).join(""); },
+  });
+  const container = node();
+  TooltipMethods.prototype.renderEnglishBlock.call(
+    { highlightEnglishSense() {} },
+    "n. an act<br>a legal document",
+    container,
+    null,
+    "n. do a good deed; evil deeds<br>-"
+  );
+  const body = container.children[0].children[1];
+  check("英意后紧跟对应例句与下一条释义", body.children.map(c => c.cls), ["hd-en-main", "hd-en-examples", "hd-en-main"]);
+  check("同义项多条例句拆成独立条目", body.children[1].children.map(c => c.textContent), ["do a good deed", "evil deeds"]);
+  const h = (textContent) => ({ textContent, querySelector: () => null });
+  check("例句列参与 hiddenColumnsFor 忽略", hiddenColumnsFor([h("单词"), h("释义"), h("例句"), h("评分")]), [1]);
+
+  const { frontContextEnglish } = require("./src/hd/reading");
+  const singleRes = frontContextEnglish(
+    "adj. 地震的; **影响深远的**",
+    "adj. connected with earthquakes<br>having a very great effect",
+    "adj. seismic waves<br>a seismic shift"
+  );
+  check("单词性加粗义项重排英意", singleRes.en, "adj. having a very great effect<br>connected with earthquakes");
+  check("单词性加粗义项重排例句", singleRes.examples, "adj. a seismic shift<br>seismic waves");
+
+  const multiRes = frontContextEnglish(
+    "v. 转让<br>n. 行为; **契约**",
+    "v. transfer property<br>n. an act<br>a legal document",
+    "v. He deeded the house.<br>n. do a good deed<br>The deeds are missing."
+  );
+  check("多词性加粗义项重排英意并重挂词性前缀", multiRes.en, "n. a legal document<br>an act<br>v. transfer property");
+  check("多词性加粗义项重排例句并重挂词性前缀", multiRes.examples, "n. The deeds are missing.<br>do a good deed<br>v. He deeded the house.");
+}
+checkExampleColumn();
+
 checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);

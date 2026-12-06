@@ -3,7 +3,7 @@ const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind, libraryPriority } = require("../library");
-const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
+const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
 const { contextCardColumn } = require("../tables");
 
@@ -156,6 +156,7 @@ class TooltipMethods {
         groups.push(current); holders.push([]);
       } else if (el.classList.contains("hd-en-body") && current) {
         for (const row of el.children) {
+          if (row.classList.contains("hd-en-examples")) continue;
           const sub = row.classList.contains("hd-en-sub");
           current.rows.push(sub ? "sub" : "main");
           holders[holders.length - 1].push(sub ? row.lastElementChild : row);
@@ -189,29 +190,42 @@ class TooltipMethods {
 
   // 牛津英文释义：`v. 主项<br>&emsp;• 子项<br>主项<br>n. 主项`，不编号。
   // 整块是两列网格：左列词性，右列释义；所有词性的主项共用右列左对齐，子项圆点再缩进一级。
-  renderEnglishBlock(enText, container, gloss = null) {
+  // 若有「例句」列（与英意按 <br> 逐行一一对应），每条义项正下方紧跟对应例句。
+  renderEnglishBlock(enText, container, gloss = null, examplesText = "") {
     const box = container.createDiv({ cls: "hd-en-block" });
     let body = null;
     const group = (pos) => {
       box.createDiv({ cls: "hd-en-pos-tag", text: pos });
       body = box.createDiv({ cls: "hd-en-body" });
     };
-    for (const raw of enText.split(/<br\s*\/?>/i)) {
-      const line = raw.replace(/&emsp;|&nbsp;/g, " ").trim();
-      if (!line) continue;
+    const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
+    const exLines = examplesText ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
+    const appendExamples = (idx) => {
+      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
+      if (!rawEx || rawEx === "-" || rawEx === "—") return;
+      const items = rawEx.split(/;\s+/).map(s => s.trim()).filter(Boolean);
+      if (!items.length) return;
+      const exBox = body.createDiv({ cls: "hd-en-examples" });
+      for (const item of items) exBox.createDiv({ cls: "hd-en-example", text: item });
+    };
+    enLines.forEach((line, idx) => {
       const sub = line.match(/^•\s*(.+)$/);
       if (sub) {
         if (!body) group("");
         const item = body.createDiv({ cls: "hd-en-sub" });
         item.createSpan({ cls: "hd-en-bullet", text: "•" });
         item.createSpan({ text: sub[1] });
-        continue;
+        appendExamples(idx);
+        return;
       }
       const pos = line.match(EN_POS);
       if (pos || !body) group(pos ? pos[1] : "");
       const text = pos ? pos[2] || "" : line;
-      if (text) body.createDiv({ cls: "hd-en-main", text });
-    }
+      if (text) {
+        body.createDiv({ cls: "hd-en-main", text });
+        appendExamples(idx);
+      }
+    });
     if (gloss) this.highlightEnglishSense(box, gloss);
   }
 
@@ -313,6 +327,8 @@ class TooltipMethods {
     if (!decomp.trim()) return null;
     const synColumn = headers.indexOf("同义词");
     const syn = synColumn >= 0 && row.cells[synColumn] ? cellMarkdown(row.cells[synColumn]).trim() : "";
+    const exColumn = headers.indexOf("例句");
+    const examples = exColumn >= 0 && row.cells[exColumn] ? cellMarkdown(row.cells[exColumn]).trim() : "";
     const phColumn = headers.indexOf("音标");
     const phBlock = decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).find((part) => /^\/[^/]+\/$/.test(part.trim()));
     // 单词表的音标写在单词格第二行(`word<br>/音标/`), 页面上隐藏, 只在卡片显示。
@@ -321,7 +337,7 @@ class TooltipMethods {
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
     const wordIdx = isChunkHeader(headers[0]) ? 1 : 0;
     const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || isPhraseCategoryHeader(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
-    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
+    return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}) };
   }
 
   appendEntrySources(entry, path) {
@@ -574,7 +590,8 @@ class TooltipMethods {
     }
     this.appendSynonyms(entry.syn);
     if (enBlock) {
-      this.renderEnglishBlock(enBlock, this.tip, annotation?.reference ? null : annotation?.gloss);
+      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "" };
+      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples);
     }
     if (el.matches("tr.hd-row")) this.appendQuestionTypes(el);
     if (!this.tip.textContent.trim()) return this.hide();

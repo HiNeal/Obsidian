@@ -187,17 +187,104 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
 /**
  * 英意 → HTML: 两栏网格, 左栏词性(只有该词性的第一条主义项才有, 其余留空), 右栏义项文字,
  * 这样同一词性下的多条主义项文字起点对齐; 「•」子义项在右栏缩进一档。输入是 parseMeaning() 之后的文本。
+ * 若提供例句 (按行与英意一一对应), 每条义项正下方紧跟对应例句。
  */
-const EN_POS = /^((?:n|v|adj|adv|prep|conj|pron|int|det|num|abbr|exclam)\.)\s+/;
-function englishHtml(text) {
-  const rows = text.split("\n").map((l) => l.trim()).filter(Boolean).map((line) => {
-    if (/^•/.test(line)) {
-      return `<span class="mc-en-pos"></span><div class="mc-en is-sub">${escapeHtml(line.replace(/^•\s*/, ""))}</div>`;
-    }
+const EN_POS = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
+
+function normPosTag(pos) {
+  const p = (pos || "").toLowerCase().trim();
+  return p === "vt." || p === "vi." ? "v." : p;
+}
+
+/**
+ * 与 frontBestSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
+ * 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+ */
+function frontBestEnglish(meaning, english, sentences = "") {
+  if (!meaning || !english || !SENSE_MARK.test(meaning)) return { english, sentences };
+  const zhGroups = meaning.split("\n").map((l) => l.trim()).filter(Boolean).map((line) => {
+    const pos = line.match(POS_RE)?.[1] ?? "";
+    const body = pos ? line.slice(pos.length).trim() : line;
+    const flags = splitSenses(body).map((s) => SENSE_MARK.test(s));
+    return { pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
+  });
+  const hitZh = zhGroups.findIndex((g) => g.hasMark);
+  if (hitZh < 0) return { english, sentences };
+
+  const enLines = english.split("\n").map((l) => l.trim()).filter(Boolean);
+  const hasEx = Boolean(sentences && sentences.trim());
+  const exLines = hasEx ? sentences.split("\n").map((l) => l.trim()) : [];
+  const enGroups = [];
+  enLines.forEach((line, idx) => {
     const m = line.match(EN_POS);
-    const pos = m ? escapeHtml(m[1]) : "";
-    const body = escapeHtml(m ? line.slice(m[0].length) : line);
-    return `<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${body}</div>`;
+    const exRaw = hasEx ? (exLines[idx] || "").replace(EN_POS, "").trim() : "";
+    const item = { enBody: m ? line.slice(m[0].length) : line, exBody: exRaw };
+    if (m || !enGroups.length) {
+      enGroups.push({ pos: m ? m[1] : "", normPos: normPosTag(m ? m[1] : ""), items: [item] });
+    } else {
+      enGroups[enGroups.length - 1].items.push(item);
+    }
+  });
+  if (!enGroups.length) return { english, sentences };
+
+  const pairPosMatch = zhGroups.length === enGroups.length
+    && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
+  let hitEn = pairPosMatch ? hitZh : enGroups.findIndex((g) => g.normPos && g.normPos === zhGroups[hitZh].pos);
+  if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
+
+  const reorderItems = (group, flags) => {
+    if (!flags || !flags.some(Boolean)) return group.items;
+    const marked = group.items.filter((_, k) => Boolean(flags[k]));
+    const rest = group.items.filter((_, k) => !flags[k]);
+    return [...marked, ...rest];
+  };
+
+  const reorderedGroups = enGroups.map((g, idx) => {
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find((z) => z.pos && z.pos === g.normPos));
+    return { ...g, items: reorderItems(g, zg?.flags) };
+  });
+  const ordered = hitEn >= 0
+    ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
+    : reorderedGroups;
+
+  const outEn = [];
+  const outEx = [];
+  for (const g of ordered) {
+    g.items.forEach((item, idx) => {
+      const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
+      outEn.push(prefix + item.enBody);
+      if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+    });
+  }
+  return { english: outEn.join("\n"), sentences: hasEx ? outEx.join("\n") : "" };
+}
+
+function englishHtml(text, sentences = "", meaning = "") {
+  if (meaning) {
+    const ordered = frontBestEnglish(meaning, text, sentences);
+    text = ordered.english;
+    sentences = ordered.sentences;
+  }
+  const exLines = sentences ? sentences.split("\n").map((l) => l.trim()) : [];
+  const rows = [];
+  const enLines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  enLines.forEach((line, idx) => {
+    if (/^•/.test(line)) {
+      rows.push(`<span class="mc-en-pos"></span><div class="mc-en is-sub">${escapeHtml(line.replace(/^•\s*/, ""))}</div>`);
+    } else {
+      const m = line.match(EN_POS);
+      const pos = m ? escapeHtml(m[1]) : "";
+      const body = escapeHtml(m ? line.slice(m[0].length) : line);
+      rows.push(`<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${body}</div>`);
+    }
+    const rawEx = (exLines[idx] || "").replace(EN_POS, "").trim();
+    if (rawEx && rawEx !== "-" && rawEx !== "—") {
+      const items = rawEx.split(/;\s+/).map((s) => s.trim()).filter(Boolean);
+      if (items.length) {
+        const exHtml = items.map((s) => `<div class="mc-en-ex-item">${escapeHtml(s)}</div>`).join("");
+        rows.push(`<span class="mc-en-pos"></span><div class="mc-en-ex">${exHtml}</div>`);
+      }
+    }
   });
   return `<div class="mc-en-grid">${rows.join("")}</div>`;
 }
@@ -323,5 +410,5 @@ const folderOf = (path) => (path || "").split("/").slice(0, -1).join(" / ");
 
 module.exports = {
   splitRow, isSeparator, isTableLine, stripComments, brToNewline, stripTags, decodeEntities,
-  escapeHtml, isPhonetic, plain, multiline, frontBestSense, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
+  escapeHtml, isPhonetic, plain, multiline, frontBestSense, frontBestEnglish, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
 };

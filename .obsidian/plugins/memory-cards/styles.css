@@ -590,6 +590,15 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 /* 子项: 圆点悬挂缩进, 折行文字与圆点后的文字对齐 (与悬浮卡片 .hd-en-sub 同一写法) */
 .mc-en.is-sub { display: flex; padding-left: 1em; }
 .mc-en.is-sub::before { content: "•"; flex: none; width: 0.9em; color: var(--mc-ink-3); }
+.mc-en-ex {
+  margin: 2px 0 4px;
+  padding-left: 8px;
+  border-left: 2px solid var(--mc-hair);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--mc-ink-3);
+}
+.mc-en-ex-item + .mc-en-ex-item { margin-top: 2px; }
 .mc-peek .is-hidden { display: none; }
 
 /* 听写遮挡 */

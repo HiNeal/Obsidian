@@ -432,6 +432,7 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const phrase = phraseCol === word ? -1 : phraseCol;
   const memory = names.indexOf("记忆");
   const examples = names.indexOf("例子");
+  const sentences = names.indexOf("例句");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
   // 短语/词块/表达及阅读短语分类表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
@@ -439,7 +440,7 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
   const headingWord = names[word] === "逻辑";
   return meaning >= 0
-    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, synonyms, phonetic, headingWord }
+    ? { word, meaning, score, paired: false, plainMeaning, english, phrase, memory, examples, sentences, synonyms, phonetic, headingWord }
     : { word, meaning: original, score, paired: true, plainMeaning: false };
 }
 
@@ -541,6 +542,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
               synonyms: "",
               phrase: "",
               examples: "",
+              sentences: "",
               h1,
               source: "",
               line: i,
@@ -581,6 +583,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         synonyms: cols.synonyms >= 0 ? parseMeaning(row[cols.synonyms] || "") : "",
         phrase: cols.phrase >= 0 ? multiline(row[cols.phrase] || "").replace(/==/g, "").trim() : "",
         examples: cols.examples >= 0 ? multiline(row[cols.examples] || "").replace(/==/g, "").trim() : "",
+        sentences: cols.sentences >= 0 ? multiline(row[cols.sentences] || "").replace(/==/g, "").trim() : "",
         h1,
         source: head.source,
         line: i,
@@ -893,17 +896,104 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
 /**
  * 英意 → HTML: 两栏网格, 左栏词性(只有该词性的第一条主义项才有, 其余留空), 右栏义项文字,
  * 这样同一词性下的多条主义项文字起点对齐; 「•」子义项在右栏缩进一档。输入是 parseMeaning() 之后的文本。
+ * 若提供例句 (按行与英意一一对应), 每条义项正下方紧跟对应例句。
  */
-const EN_POS = /^((?:n|v|adj|adv|prep|conj|pron|int|det|num|abbr|exclam)\.)\s+/;
-function englishHtml(text) {
-  const rows = text.split("\n").map((l) => l.trim()).filter(Boolean).map((line) => {
-    if (/^•/.test(line)) {
-      return `<span class="mc-en-pos"></span><div class="mc-en is-sub">${escapeHtml(line.replace(/^•\s*/, ""))}</div>`;
-    }
+const EN_POS = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
+
+function normPosTag(pos) {
+  const p = (pos || "").toLowerCase().trim();
+  return p === "vt." || p === "vi." ? "v." : p;
+}
+
+/**
+ * 与 frontBestSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
+ * 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+ */
+function frontBestEnglish(meaning, english, sentences = "") {
+  if (!meaning || !english || !SENSE_MARK.test(meaning)) return { english, sentences };
+  const zhGroups = meaning.split("\n").map((l) => l.trim()).filter(Boolean).map((line) => {
+    const pos = line.match(POS_RE)?.[1] ?? "";
+    const body = pos ? line.slice(pos.length).trim() : line;
+    const flags = splitSenses(body).map((s) => SENSE_MARK.test(s));
+    return { pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
+  });
+  const hitZh = zhGroups.findIndex((g) => g.hasMark);
+  if (hitZh < 0) return { english, sentences };
+
+  const enLines = english.split("\n").map((l) => l.trim()).filter(Boolean);
+  const hasEx = Boolean(sentences && sentences.trim());
+  const exLines = hasEx ? sentences.split("\n").map((l) => l.trim()) : [];
+  const enGroups = [];
+  enLines.forEach((line, idx) => {
     const m = line.match(EN_POS);
-    const pos = m ? escapeHtml(m[1]) : "";
-    const body = escapeHtml(m ? line.slice(m[0].length) : line);
-    return `<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${body}</div>`;
+    const exRaw = hasEx ? (exLines[idx] || "").replace(EN_POS, "").trim() : "";
+    const item = { enBody: m ? line.slice(m[0].length) : line, exBody: exRaw };
+    if (m || !enGroups.length) {
+      enGroups.push({ pos: m ? m[1] : "", normPos: normPosTag(m ? m[1] : ""), items: [item] });
+    } else {
+      enGroups[enGroups.length - 1].items.push(item);
+    }
+  });
+  if (!enGroups.length) return { english, sentences };
+
+  const pairPosMatch = zhGroups.length === enGroups.length
+    && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
+  let hitEn = pairPosMatch ? hitZh : enGroups.findIndex((g) => g.normPos && g.normPos === zhGroups[hitZh].pos);
+  if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
+
+  const reorderItems = (group, flags) => {
+    if (!flags || !flags.some(Boolean)) return group.items;
+    const marked = group.items.filter((_, k) => Boolean(flags[k]));
+    const rest = group.items.filter((_, k) => !flags[k]);
+    return [...marked, ...rest];
+  };
+
+  const reorderedGroups = enGroups.map((g, idx) => {
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find((z) => z.pos && z.pos === g.normPos));
+    return { ...g, items: reorderItems(g, zg?.flags) };
+  });
+  const ordered = hitEn >= 0
+    ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
+    : reorderedGroups;
+
+  const outEn = [];
+  const outEx = [];
+  for (const g of ordered) {
+    g.items.forEach((item, idx) => {
+      const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
+      outEn.push(prefix + item.enBody);
+      if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+    });
+  }
+  return { english: outEn.join("\n"), sentences: hasEx ? outEx.join("\n") : "" };
+}
+
+function englishHtml(text, sentences = "", meaning = "") {
+  if (meaning) {
+    const ordered = frontBestEnglish(meaning, text, sentences);
+    text = ordered.english;
+    sentences = ordered.sentences;
+  }
+  const exLines = sentences ? sentences.split("\n").map((l) => l.trim()) : [];
+  const rows = [];
+  const enLines = text.split("\n").map((l) => l.trim()).filter(Boolean);
+  enLines.forEach((line, idx) => {
+    if (/^•/.test(line)) {
+      rows.push(`<span class="mc-en-pos"></span><div class="mc-en is-sub">${escapeHtml(line.replace(/^•\s*/, ""))}</div>`);
+    } else {
+      const m = line.match(EN_POS);
+      const pos = m ? escapeHtml(m[1]) : "";
+      const body = escapeHtml(m ? line.slice(m[0].length) : line);
+      rows.push(`<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${body}</div>`);
+    }
+    const rawEx = (exLines[idx] || "").replace(EN_POS, "").trim();
+    if (rawEx && rawEx !== "-" && rawEx !== "—") {
+      const items = rawEx.split(/;\s+/).map((s) => s.trim()).filter(Boolean);
+      if (items.length) {
+        const exHtml = items.map((s) => `<div class="mc-en-ex-item">${escapeHtml(s)}</div>`).join("");
+        rows.push(`<span class="mc-en-pos"></span><div class="mc-en-ex">${exHtml}</div>`);
+      }
+    }
   });
   return `<div class="mc-en-grid">${rows.join("")}</div>`;
 }
@@ -1029,7 +1119,7 @@ const folderOf = (path) => (path || "").split("/").slice(0, -1).join(" / ");
 
 module.exports = {
   splitRow, isSeparator, isTableLine, stripComments, brToNewline, stripTags, decodeEntities,
-  escapeHtml, isPhonetic, plain, multiline, frontBestSense, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
+  escapeHtml, isPhonetic, plain, multiline, frontBestSense, frontBestEnglish, meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml, splitMemory, splitParts, memoryPart, toSlug, slugVariants, baseName, folderOf, spellKey,
 };
 
 },
@@ -3335,7 +3425,7 @@ class DetailSheet {
     addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
     addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
     addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
-    addSection("英意", "mc-peek-en", this.card.english, englishHtml);
+    addSection("英意", "mc-peek-en", this.card.english, (text) => englishHtml(text, this.card.sentences, this.card.meaning));
 
     window.addEventListener("keydown", this.onKeyDown, true);
   }
@@ -3627,7 +3717,7 @@ class CardFace {
     fill(this.peekExamples, card.examples, phraseHtml);
     fill(this.peekMemory, card.memory, memoryHtml);
     fill(this.peekSyn, card.synonyms, englishHtml);
-    fill(this.peekEn, card.english, englishHtml);
+    fill(this.peekEn, card.english, (text) => englishHtml(text, card.sentences, card.meaning));
     this.peekBody.scrollTop = 0;
   }
 

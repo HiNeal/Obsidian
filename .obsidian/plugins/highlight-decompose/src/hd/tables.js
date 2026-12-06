@@ -19,7 +19,7 @@ function markBaseExampleTable(table) {
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
   // Overview tables remain untouched. Read only the current row's third cell.
-  const visibleHeaders = headers.filter(name => name !== "评分" && name !== "同义词");
+  const visibleHeaders = headers.filter(name => name !== "评分" && name !== "同义词" && name !== "例句");
   if (visibleHeaders.length !== 3 || headers[1] !== "释义" || headers[2] !== "例子") return;
   table.classList.add("hd-base-examples-table");
   markHiddenColumns(table, [2]);

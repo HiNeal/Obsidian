@@ -270,7 +270,7 @@ class CardFace {
     fill(this.peekExamples, card.examples, phraseHtml);
     fill(this.peekMemory, card.memory, memoryHtml);
     fill(this.peekSyn, card.synonyms, englishHtml);
-    fill(this.peekEn, card.english, englishHtml);
+    fill(this.peekEn, card.english, (text) => englishHtml(text, card.sentences, card.meaning));
     this.peekBody.scrollTop = 0;
   }
 

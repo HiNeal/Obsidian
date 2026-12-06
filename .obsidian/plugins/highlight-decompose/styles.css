@@ -163,8 +163,22 @@ body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .c
 }
 
 .hd-en-main + .hd-en-main,
-.hd-en-sub + .hd-en-main {
-  margin-top: 3px;
+.hd-en-sub + .hd-en-main,
+.hd-en-examples + .hd-en-main {
+  margin-top: 4px;
+}
+
+.hd-en-examples {
+  margin: 2px 0 4px;
+  padding-left: 8px;
+  border-left: 2px solid var(--background-modifier-border);
+  color: var(--text-faint);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hd-en-example + .hd-en-example {
+  margin-top: 2px;
 }
 
 /* 子项：圆点悬挂缩进，折行文字与圆点后的文字对齐 */
@@ -923,6 +937,15 @@ body .hd-tooltip.hd-tooltip .hd-en-block { column-gap: 0.5em; row-gap: 6px; }
 body .hd-tooltip.hd-tooltip .hd-en-block::before { content: "英意"; grid-column: 1 / -1; margin-bottom: 0; }
 body .hd-tooltip.hd-tooltip :is(.hd-en-pos-tag, .hd-en-bullet) { color: var(--hd-peek-ink-3); font-weight: 400; padding: 0; }
 body .hd-tooltip.hd-tooltip .hd-en-bullet { width: 0.9em; }
+body .hd-tooltip.hd-tooltip .hd-en-examples {
+  margin: 3px 0 5px;
+  padding-left: 8px;
+  border-left: 2px solid var(--hd-peek-hair);
+  color: var(--hd-peek-ink-3);
+  font-size: 12px;
+  line-height: 1.5;
+}
+body .hd-tooltip.hd-tooltip .hd-en-example + .hd-en-example { margin-top: 2px; }
 
 /* 编辑表格单元格时, Baseline 主题会给 .table-cell-wrapper 加悬停灰底(--background-modifier-hover), 去掉。 */
 body div:is(.markdown-preview-view, .is-live-preview, .markdown-source-view) table .table-cell-wrapper:is(:active, :focus, :focus-within) {

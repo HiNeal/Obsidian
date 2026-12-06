@@ -790,4 +790,32 @@ test("删除卡片时先弹出确认弹窗, 取消不删、确认后才删除", 
   }
 });
 
+test("单词表: 解析例句列并在英意网格交错展示", () => {
+  const md = [
+    "| 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |",
+    "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    "| deed | /diːd/ | n. 行为; 契约<br><br>v. 转让 | n. an act<br>a legal document<br>v. transfer property | mem | good **deed** | n. act | n. do a good deed; evil deeds<br>-<br>v. He deeded the house. | 1 |",
+  ].join("\n");
+  const cards = parseDeck(md);
+  assert.strictEqual(cards.length, 1);
+  assert.strictEqual(cards[0].examples, "");
+  assert.strictEqual(cards[0].sentences, "n. do a good deed; evil deeds\n-\nv. He deeded the house.");
+  const html = englishHtml(cards[0].english, cards[0].sentences);
+  assert.ok(html.includes('<div class="mc-en is-main">an act</div><span class="mc-en-pos"></span><div class="mc-en-ex"><div class="mc-en-ex-item">do a good deed</div><div class="mc-en-ex-item">evil deeds</div></div>'));
+  assert.ok(html.includes('<div class="mc-en is-main">a legal document</div><span class="mc-en-pos is-main">v.</span>'));
+  assert.ok(html.includes('<div class="mc-en is-main">transfer property</div><span class="mc-en-pos"></span><div class="mc-en-ex"><div class="mc-en-ex-item">He deeded the house.</div></div>'));
+
+  const reorderedHtml = englishHtml(
+    cards[0].english,
+    "n. do a good deed; evil deeds\nThe deeds are missing.\nv. He deeded the house.",
+    "v. 转让\n\nn. 行为; **契约**"
+  );
+  const posA = reorderedHtml.indexOf("a legal document");
+  const posB = reorderedHtml.indexOf("The deeds are missing.");
+  const posC = reorderedHtml.indexOf("an act");
+  const posD = reorderedHtml.indexOf("do a good deed");
+  const posE = reorderedHtml.indexOf("He deeded the house.");
+  assert.ok(posA > 0 && posB > posA && posC > posB && posD > posC && posE > posD, "加粗义项与对应例句应排在英意首位");
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);
