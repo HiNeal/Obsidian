@@ -387,6 +387,22 @@ test("释义 HTML: 词性单独成列、转义、最佳释义加粗、空行分�
   assert.strictEqual(frontBestSense("n. 甲; 乙\n\nv. 丙; 丁\nadj. 戊; **己**(补充); 庚"), "adj. **己**(补充); 戊; 庚\nn. 甲; 乙\n\nv. 丙; 丁");
   assert.strictEqual(frontBestSense("n. 甲\n\nv. 乙; ==丙=="), "v. **丙**; 乙\n\nn. 甲");
   assert.strictEqual(frontBestSense("n. 甲; 乙"), "n. 甲; 乙");
+  // parseDeck → meaningHtml 端到端: 释义列保留 **...** 供提前与加粗, 记忆/英意/同义词列仍剥离 **。
+  const [ctxCard] = parseDeck([
+    "| 单词 | 释义 | 记忆 | 英意 | 同义词 | 评分 |",
+    "| --- | --- | --- | --- | --- | --- |",
+    "| cause | n. 原因; 理由<br><br>v. **使发生, 造成**<br><br>conj. 因为 | **caus(原因)** | v. **make** happen | v. **lead** to | 0 |",
+  ].join("\n"));
+  assert.strictEqual(ctxCard.meaning, "n. 原因; 理由\n\nv. **使发生, 造成**\n\nconj. 因为");
+  assert.strictEqual(ctxCard.memory, "caus(原因)");
+  assert.strictEqual(ctxCard.english, "v. make happen");
+  assert.strictEqual(ctxCard.synonyms, "v. lead to");
+  assert.strictEqual(
+    meaningHtml(ctxCard.meaning),
+    '<div class="mc-sense"><span class="mc-pos">v.</span><span class="mc-def"><strong class="mc-best"><span class="mc-sense-lead">使发生</span>, 造成</strong></span></div>'
+    + '<div class="mc-sense is-gap"><span class="mc-pos">n.</span><span class="mc-def"><span class="mc-sense-lead">原因</span>; <span class="mc-sense-lead">理由</span></span></div>'
+    + '<div class="mc-sense is-gap"><span class="mc-pos">conj.</span><span class="mc-def"><span class="mc-sense-lead">因为</span></span></div>',
+  );
   assert.strictEqual(
     meaningHtml("comb. 表示“水”, 液态"),
     '<div class="mc-sense"><span class="mc-pos">comb.</span><span class="mc-def"><span class="mc-sense-lead">表示“水”</span>, 液态</span></div>',
@@ -649,6 +665,129 @@ test("语块显示: 默认悬浮卡片, 非法值忽略, 保存后可读回", ()
   const broken = new PrefsStore(plugin, { topLine: "nope" });
   assert.strictEqual(broken.topLine, "word");
   clearTimeout(broken.timer);
+});
+
+test("删除卡片时先弹出确认弹窗, 取消不删、确认后才删除", () => {
+  const Module = require("module");
+  const originalLoad = Module._load;
+  const origWindow = global.window;
+  const makeEl = (tag = "div") => {
+    const listeners = new Map();
+    const el = {
+      tagName: tag.toUpperCase(),
+      classes: new Set(),
+      attrs: {},
+      children: [],
+      textContent: "",
+      scrollTop: 0,
+      addClass(c) { c.split(/\s+/).filter(Boolean).forEach(x => this.classes.add(x)); },
+      toggleClass(c, on) { if (on) this.classes.add(c); else this.classes.delete(c); },
+      setAttr(k, v) { this.attrs[k] = v; },
+      empty() { this.children = []; },
+      remove() { this.removed = true; },
+      focus() { this.focused = true; },
+      addEventListener(type, fn) { (listeners.get(type) || listeners.set(type, []).get(type)).push(fn); },
+      dispatch(type, evt = {}) { (listeners.get(type) || []).forEach(fn => fn(evt)); },
+      createEl(t, opts = {}) {
+        const child = makeEl(t);
+        if (typeof opts === "string") child.addClass(opts);
+        else {
+          if (opts.cls) child.addClass(opts.cls);
+          if (opts.text) child.textContent = opts.text;
+          if (opts.attr) Object.assign(child.attrs, opts.attr);
+        }
+        this.children.push(child);
+        return child;
+      },
+      createDiv(opts) { return this.createEl("div", opts); },
+      createSpan(opts) { return this.createEl("span", opts); },
+      appendChild(child) { this.children.push(child); return child; },
+      findAll(pred) {
+        const out = [];
+        const walk = (node) => {
+          if (pred(node)) out.push(node);
+          node.children.forEach(walk);
+        };
+        walk(this);
+        return out;
+      },
+      querySelector(sel) {
+        if (sel === ".mc-confirm-btn.is-danger") {
+          return this.findAll(n => n.classes.has("mc-confirm-btn") && n.classes.has("is-danger"))[0] || null;
+        }
+        return null;
+      },
+    };
+    return el;
+  };
+  const winListeners = [];
+  global.window = {
+    addEventListener(type, fn) { winListeners.push([type, fn]); },
+    removeEventListener(type, fn) {
+      const idx = winListeners.findIndex(([t, f]) => t === type && f === fn);
+      if (idx >= 0) winListeners.splice(idx, 1);
+    },
+  };
+  let CardView;
+  try {
+    Module._load = function(name) {
+      if (name === "obsidian") return { ItemView: class {}, TFile: class {}, Notice: class {}, Platform: { isMobile: false } };
+      return originalLoad.apply(this, arguments);
+    };
+    delete require.cache[require.resolve("./src/view/CardView")];
+    CardView = require("./src/view/CardView").CardView;
+  } finally {
+    Module._load = originalLoad;
+  }
+  try {
+    const card = { word: "outcry", grid: false };
+    let removedCards = [];
+    let focusCount = 0;
+    const view = Object.assign(Object.create(CardView.prototype), {
+      app: {},
+      deckPath: "a. language/02. word/example.md",
+      contentEl: makeEl("div"),
+      session: { card },
+      loading: false,
+      deleting: false,
+      transitioning: false,
+      closed: false,
+      autoplay: { stop() {} },
+      player: { stop() {} },
+      clearReveal() {},
+      face: { dismissPeek() {} },
+      renderChrome() {},
+      focusDict() { focusCount++; },
+      removeCurrentRow(c) { removedCards.push(c); return Promise.resolve(); },
+    });
+
+    // 1. 触发删除仅弹出确认框，不直接删除
+    view.deleteCurrentCard();
+    assert.strictEqual(removedCards.length, 0);
+    assert.ok(view.contentEl.mcSheet && view.contentEl.mcSheet.isOpen);
+    const msg = view.contentEl.mcSheet.body.findAll(n => n.classes.has("mc-confirm-msg"))[0];
+    assert.ok(msg && msg.textContent.includes("outcry"));
+    const btns1 = view.contentEl.mcSheet.body.findAll(n => n.classes.has("mc-confirm-btn"));
+    assert.strictEqual(btns1.length, 2);
+    assert.strictEqual(btns1[0].textContent, "取消");
+    assert.strictEqual(btns1[1].textContent, "确认");
+
+    // 2. 点击取消不删除，并恢复听写焦点
+    btns1[0].dispatch("click");
+    assert.strictEqual(removedCards.length, 0);
+    assert.strictEqual(view.contentEl.mcSheet, null);
+    assert.strictEqual(focusCount, 1);
+
+    // 3. 再次触发并点击确认删除
+    view.deleteCurrentCard();
+    const btns2 = view.contentEl.mcSheet.body.findAll(n => n.classes.has("mc-confirm-btn"));
+    assert.ok(btns2[1].classes.has("is-danger"));
+    btns2[1].dispatch("click");
+    assert.strictEqual(view.contentEl.mcSheet, null);
+    assert.deepStrictEqual(removedCards, [card]);
+  } finally {
+    global.window = origWindow;
+  }
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
+  "lastDeck": "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md",
   "recent": [
+    "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md",
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
     "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
     "a. language/02. word/a. 雅思词汇真经/02-植物研究.md",
     "a. language/06. reading/20. 未整理阅读/Elephant Communication.md",
-    "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md",
-    "a. language/11. passages/How to fix your entire life in 1 day.md"
+    "a. language/03. phrase/b. 高级英语搭配/01. What is a collocation.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -284,14 +284,6 @@
         "occurrence": 0
       },
       "order": "loop"
-    },
-    "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md": {
-      "progress": 0,
-      "bookmark": {
-        "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "trample",
-        "occurrence": 0
-      }
     },
     "a. language/05. listening/02. Part One/Accommodation Options.md": {
       "progress": 12
@@ -834,6 +826,24 @@
         "tableKey": "[\"短语\",\"短语\",1]",
         "word": "blond hair",
         "occurrence": 0
+      }
+    },
+    "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md": {
+      "progress": 51,
+      "bookmark": {
+        "tableKey": "[\"短语\",\"短语\",1]",
+        "word": "come through",
+        "occurrence": 0
+      },
+      "tableProgress": {
+        "[\"单词\",\"单词\",1]": 0
+      },
+      "tableBookmarks": {
+        "[\"单词\",\"单词\",1]": {
+          "tableKey": "[\"单词\",\"单词\",1]",
+          "word": "trample",
+          "occurrence": 0
+        }
       }
     }
   },

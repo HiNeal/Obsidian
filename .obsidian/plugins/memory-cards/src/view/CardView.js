@@ -13,7 +13,7 @@ const { StudySession } = require("../session");
 const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
-const { OrderSheet, SettingsSheet, RoundSheet, ScopeSheet } = require("../ui/sheets");
+const { OrderSheet, SettingsSheet, RoundSheet, DeleteConfirmSheet } = require("../ui/sheets");
 const { DetailSheet } = require("../ui/detailSheet");
 const { CardFace } = require("./cardFace");
 const { ProgressBar } = require("./progress");
@@ -105,11 +105,6 @@ class CardView extends ItemView {
 
   async onOpen() {
     this.ensureBuilt();
-    this.scopeButton = this.addAction("mc-cards", "学习范围", () => {
-      if (this.tables.length) new ScopeSheet(this.app, this).open();
-    });
-    this.scopeButton.addClass("mc-scope-action");
-    this.scopeButton.removeAttribute("aria-label");
     this.addAction("mc-note", "返回笔记", () => this.backToNote()).removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
     this.deleteButton = this.addAction("trash-2", "删除当前卡片及笔记整行 (⌘⌫)", () => this.deleteCurrentCard());
     this.deleteButton.addClass("mc-delete-action");
@@ -363,12 +358,6 @@ class CardView extends ItemView {
 
   renderChrome() {
     const prefs = this.prefs;
-    const scope = this.tables.find(t => t.key === this.tableKey);
-    const name = this.tableKey == null ? "整篇笔记" : (scope?.label || "表格已移除");
-    if (this.scopeButton) {
-      this.scopeButton.dataset.scope = name;
-      this.scopeButton.setAttribute("aria-disabled", String(!this.tables.length));
-    }
     if (this.deleteButton) {
       const disabled = !this.session.card || Boolean(this.session.card.grid) || this.deleting || this.loading;
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
@@ -727,6 +716,24 @@ class CardView extends ItemView {
   deleteCurrentCard() {
     const card = this.session.card;
     if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
+    this.autoplay.stop();
+    this.player.stop();
+    const sheet = new DeleteConfirmSheet(this.app, this, {
+      card,
+      onConfirm: () => this.confirmDeleteCard(card),
+    });
+    sheet.onClosed = () => {
+      if (!sheet.confirmed && !this.closed) this.focusDict();
+    };
+    sheet.open();
+  }
+
+  confirmDeleteCard(card) {
+    if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
+    if (this.session.card !== card) {
+      new Notice("当前卡片已变更, 请重新选择后删除", 3500);
+      return;
+    }
     this.deleting = true;
     this.autoplay.stop();
     this.player.stop();

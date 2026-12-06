@@ -6,11 +6,14 @@
 // 遮罩只盖住这个标签页, 弹窗相对它居中, 分栏或缩放时跟着走; 没有宿主时退回整个窗口。
 
 class Sheet {
-  /** @param {{ title: string, host?: HTMLElement }} opts */
-  constructor(app, { title, host = null }) {
+  /** @param {{ title: string, host?: HTMLElement, closeLabel?: string, showClose?: boolean, sheetClass?: string }} opts */
+  constructor(app, { title, host = null, closeLabel = "完成", showClose = true, sheetClass = "" }) {
     this.app = app;
     this.sheetTitle = title;
     this.host = host;
+    this.closeLabel = closeLabel;
+    this.showClose = showClose;
+    this.sheetClass = sheetClass;
     this.isOpen = false;
     this.onKeyDown = (e) => {
       if (e.key !== "Escape") return;
@@ -34,14 +37,19 @@ class Sheet {
     }
     const backdrop = this.containerEl.createDiv("mc-sheet-backdrop");
     backdrop.addEventListener("click", () => this.close());
-    this.modalEl = this.containerEl.createDiv({ cls: "mc-sheet", attr: { role: "dialog", "aria-modal": "true" } });
+    this.modalEl = this.containerEl.createDiv({
+      cls: `mc-sheet${this.sheetClass ? ` ${this.sheetClass}` : ""}`,
+      attr: { role: "dialog", "aria-modal": "true" },
+    });
     this.contentEl = this.modalEl;
     window.addEventListener("keydown", this.onKeyDown, true);
 
     const header = this.contentEl.createDiv("mc-sheet-header");
     header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
-    const done = header.createEl("button", { cls: "mc-sheet-close", text: "完成", attr: { type: "button" } });
-    done.addEventListener("click", () => this.close());
+    if (this.showClose) {
+      const done = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
+      done.addEventListener("click", () => this.close());
+    }
 
     this.body = this.contentEl.createDiv("mc-sheet-body");
     this.onOpen();
@@ -85,10 +93,11 @@ class Sheet {
    * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧标「当前」。
    * trailing: 控件元素 (开关等); onClick 存在时整行可点。
    */
-  row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false }) {
+  row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false, danger = false }) {
     const row = group.createDiv("mc-row");
     row.toggleClass("is-disabled", disabled);
     row.toggleClass("is-selected", selected);
+    row.toggleClass("is-danger", danger);
     const text = row.createDiv("mc-row-text");
     text.createDiv({ cls: "mc-row-title", text: title });
     if (desc) text.createDiv({ cls: "mc-row-desc", text: desc });

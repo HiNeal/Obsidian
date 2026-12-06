@@ -1165,6 +1165,51 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .theme-dark .mc-row-current { color: #b9aaf0; }
 .mc-row.is-selected .mc-row-title { color: var(--mc-accent-deep); font-weight: 600; }
 .theme-dark .mc-row.is-selected .mc-row-title { color: #b9aaf0; }
+.mc-row.is-danger .mc-row-title { color: var(--text-error); font-weight: 600; }
+
+/* ---------- 删除确认弹窗 ---------- */
+
+.mc-sheet.mc-confirm-sheet {
+  width: min(320px, calc(100% - 32px));
+}
+.mc-sheet.mc-confirm-sheet .mc-sheet-header {
+  justify-content: center;
+  padding: 20px 20px 6px;
+}
+.mc-sheet.mc-confirm-sheet .mc-sheet-body {
+  padding: 4px 18px 18px;
+}
+.mc-confirm-msg {
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--mc-ink-2);
+  word-break: break-word;
+}
+.mc-confirm-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 18px;
+}
+.mc-sheet button.mc-confirm-btn {
+  height: 38px;
+  border: none;
+  border-radius: 12px;
+  background: var(--mc-surface);
+  box-shadow: 0 0 0 1px var(--mc-edge);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mc-ink);
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+.mc-sheet button.mc-confirm-btn:hover { background: var(--mc-surface-2); }
+.mc-sheet button.mc-confirm-btn:active { opacity: 0.75; }
+.mc-sheet button.mc-confirm-btn:focus-visible { box-shadow: 0 0 0 2px var(--mc-accent); outline: none; }
+.mc-sheet button.mc-confirm-btn.is-danger {
+  color: var(--text-error);
+}
 
 /* ---------- 开关 ---------- */
 
@@ -1298,8 +1343,10 @@ body.is-mobile .mc-sheet .mc-field input.mc-range::-webkit-slider-thumb {
   .mc-view *, .mc-sheet, .mc-sheet * { animation-duration: 1ms !important; transition-duration: 1ms !important; }
 }
 
-/* 第一列表头右侧的单表学习入口。 */
-th.mc-table-host { position: relative; padding-right: 40px !important; }
+/* 第一列表头右侧的单表学习入口（仅桌面端悬停显示）。 */
+@media (hover: hover) {
+  body:not(.is-mobile) th.mc-table-host { position: relative; padding-right: 40px !important; }
+}
 button.mc-table-study {
   position: absolute;
   top: 50%;
@@ -1318,12 +1365,17 @@ button.mc-table-study {
   color: var(--text-muted);
   box-shadow: none;
   opacity: 0;
+  pointer-events: none;
   transition: opacity 120ms ease;
 }
 .mc-table-host:hover > .mc-table-study,
 .mc-table-host:focus-within > .mc-table-study,
-button.mc-table-study:focus-visible { opacity: 1; }
+button.mc-table-study:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
 button.mc-table-study:hover { color: var(--text-accent); }
 button.mc-table-study svg { width: 17px; height: 17px; }
-@media (hover: none) { button.mc-table-study { opacity: 1; } }
+body.is-mobile button.mc-table-study { display: none; }
+@media (hover: none) { button.mc-table-study { display: none; } }
 .mc-view { position: relative; }

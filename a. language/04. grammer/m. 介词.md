@@ -75,7 +75,8 @@
 | 话题 | 想起; 谈及 | think **of** something important |
 | 从属 | 部分 **of** 整体：说的是"部分属于哪个整体"（the roof **of** the house：房子的屋顶） | the roof **of** the house<br><br>isolated groups **of** people<br><br>30% **of** energy consumption |
 | 集合 | 一群 **of** 其中的成员：说的是"一群东西里有哪些成员"（a flock **of** birds：一群鸟） | dense foliage **of** tough, dark green oval leaves |
-| 计量 | 单位/容器 **of** 内容：说的是"以什么容器或份量来衡量某物"（a plate **of** rice：一盘米饭） | a plate **of** rice<br><br>a lot **of** apples |
+| 计量 | 单位/容器/形态 **of** 内容：说的是"以什么容器、份量或形态来切分/衡量某物"（a plate **of** rice：一盘米饭；pieces **of** wood：一块块木头） | a plate **of** rice<br><br>a lot **of** apples<br><br>flat pieces **of** wood |
+| 构成 | 成品/整体 **of** 材料/成分：说的是"由什么材料制成或由什么成分组成"（made **of** wood：由木头制成） | dolls constructed **of** flat pieces of wood<br><br>a table made **of** wood |
 | 属性 | 属性/指标 **of** 事物：说的是"某事物的特征或指标"（the ratio **of** energy：能量的比率） | the ratio **of** energy<br><br>the speed **of** light |
 | 状态 | 状态/趋势 **of** 事物：说的是"某事物处于什么状态或局面"（the dominance **of** canning：罐装占主导地位） | the dominance **of** canning<br><br>the rise **of** AI |
 

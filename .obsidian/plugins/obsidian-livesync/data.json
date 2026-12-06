@@ -64,7 +64,7 @@
   "ignoreVersionCheck": false,
   "lastReadUpdates": 0,
   "deleteMetadataOfDeletedFiles": false,
-  "syncIgnoreRegEx": "^a\\.\\slanguage/20\\.\\sresource/17\\.\\sdictionary/|^a\\.\\slanguage/20\\.\\sresource/18\\.\\sdict-index/|^a\\.\\slanguage/20\\.\\sresource/20\\.\\scommon/",
+  "syncIgnoreRegEx": "^a\\.\\slanguage/20\\.\\sresource/",
   "syncOnlyRegEx": "",
   "customChunkSize": 0,
   "readChunksOnline": true,

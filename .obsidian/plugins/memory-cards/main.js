@@ -455,14 +455,13 @@ function parseHeadCell(raw) {
   };
 }
 
-function parseMeaning(raw) {
-  return multiline(raw)
+function parseMeaning(raw, { keepBold = false } = {}) {
+  const text = multiline(raw)
     .split("\n").map((l) => l.trim())
     .filter((l) => !isPhonetic(l)) // 听力集中表把音标写在释义末尾, 卡面不显示音标
     .join("\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .replace(/\*\*/g, "")
-    .trim();
+    .replace(/\n{3,}/g, "\n\n");
+  return (keepBold ? text : text.replace(/\*\*/g, "")).trim();
 }
 
 /**
@@ -568,7 +567,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         score,
         focus: score >= 1 ? 1 : 0,
         phonetic: head.phonetic || (cols.phonetic >= 0 ? plain(row[cols.phonetic] || "").trim() : ""),
-        meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell),
+        meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell, { keepBold: true }),
         paired: cols.paired,
         plainMeaning: Boolean(cols.plainMeaning),
         table,
@@ -1822,7 +1821,39 @@ class ScopeSheet extends Sheet {
   }
 }
 
-module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet };
+/** 删除确认弹窗: 极简提示 + 左右「取消 / 确认」两个按钮。 */
+class DeleteConfirmSheet extends Sheet {
+  constructor(app, view, { card, onConfirm }) {
+    super(app, { title: "删除卡片", host: view.contentEl, showClose: false, sheetClass: "mc-confirm-sheet" });
+    this.view = view;
+    this.card = card;
+    this.onConfirm = onConfirm;
+    this.confirmed = false;
+  }
+
+  onOpen() {
+    setTimeout(() => {
+      if (!this.isOpen) return;
+      const confirmBtn = this.body.querySelector(".mc-confirm-btn.is-danger");
+      if (confirmBtn) confirmBtn.focus();
+    }, 30);
+  }
+
+  build(body) {
+    body.createDiv({ cls: "mc-confirm-msg", text: `确定删除「${this.card.word}」及笔记对应整行？` });
+    const actions = body.createDiv("mc-confirm-actions");
+    const cancelBtn = actions.createEl("button", { cls: "mc-confirm-btn", text: "取消", attr: { type: "button" } });
+    cancelBtn.addEventListener("click", () => this.close());
+    const confirmBtn = actions.createEl("button", { cls: "mc-confirm-btn is-danger", text: "确认", attr: { type: "button" } });
+    confirmBtn.addEventListener("click", () => {
+      this.confirmed = true;
+      this.close();
+      this.onConfirm();
+    });
+  }
+}
+
+module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet, DeleteConfirmSheet };
 
 },
 "ui/sheet": function (module, exports, require) {
@@ -1834,11 +1865,14 @@ module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet 
 // 遮罩只盖住这个标签页, 弹窗相对它居中, 分栏或缩放时跟着走; 没有宿主时退回整个窗口。
 
 class Sheet {
-  /** @param {{ title: string, host?: HTMLElement }} opts */
-  constructor(app, { title, host = null }) {
+  /** @param {{ title: string, host?: HTMLElement, closeLabel?: string, showClose?: boolean, sheetClass?: string }} opts */
+  constructor(app, { title, host = null, closeLabel = "完成", showClose = true, sheetClass = "" }) {
     this.app = app;
     this.sheetTitle = title;
     this.host = host;
+    this.closeLabel = closeLabel;
+    this.showClose = showClose;
+    this.sheetClass = sheetClass;
     this.isOpen = false;
     this.onKeyDown = (e) => {
       if (e.key !== "Escape") return;
@@ -1862,14 +1896,19 @@ class Sheet {
     }
     const backdrop = this.containerEl.createDiv("mc-sheet-backdrop");
     backdrop.addEventListener("click", () => this.close());
-    this.modalEl = this.containerEl.createDiv({ cls: "mc-sheet", attr: { role: "dialog", "aria-modal": "true" } });
+    this.modalEl = this.containerEl.createDiv({
+      cls: `mc-sheet${this.sheetClass ? ` ${this.sheetClass}` : ""}`,
+      attr: { role: "dialog", "aria-modal": "true" },
+    });
     this.contentEl = this.modalEl;
     window.addEventListener("keydown", this.onKeyDown, true);
 
     const header = this.contentEl.createDiv("mc-sheet-header");
     header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
-    const done = header.createEl("button", { cls: "mc-sheet-close", text: "完成", attr: { type: "button" } });
-    done.addEventListener("click", () => this.close());
+    if (this.showClose) {
+      const done = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
+      done.addEventListener("click", () => this.close());
+    }
 
     this.body = this.contentEl.createDiv("mc-sheet-body");
     this.onOpen();
@@ -1913,10 +1952,11 @@ class Sheet {
    * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧标「当前」。
    * trailing: 控件元素 (开关等); onClick 存在时整行可点。
    */
-  row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false }) {
+  row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false, danger = false }) {
     const row = group.createDiv("mc-row");
     row.toggleClass("is-disabled", disabled);
     row.toggleClass("is-selected", selected);
+    row.toggleClass("is-danger", danger);
     const text = row.createDiv("mc-row-text");
     text.createDiv({ cls: "mc-row-title", text: title });
     if (desc) text.createDiv({ cls: "mc-row-desc", text: desc });
@@ -2014,7 +2054,7 @@ module.exports = { paintRange, toggle, rangeField };
 
 },
 "noteTables": function (module, exports, require) {
-const { setIcon } = require("obsidian");
+const { Platform, setIcon } = require("obsidian");
 const { DECK_ROOTS } = require("./constants");
 const { scanTableScopes } = require("./tableScopes");
 
@@ -2036,8 +2076,9 @@ function hasTableMutation(records) {
   return false;
 }
 
-// 单表入口挂在第一列表头, 按钮不参与编辑, 不修改笔记源码。
+// 单表入口挂在第一列表头, 按钮不参与编辑, 不修改笔记源码; 移动端无悬停不注入。
 function registerNoteTables(plugin) {
+  if (Platform?.isMobile) return;
   const contexts = new WeakMap();
   const cache = new WeakMap();
   const observed = new WeakSet();
@@ -2207,7 +2248,7 @@ const { StudySession } = require("../session");
 const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
-const { OrderSheet, SettingsSheet, RoundSheet, ScopeSheet } = require("../ui/sheets");
+const { OrderSheet, SettingsSheet, RoundSheet, DeleteConfirmSheet } = require("../ui/sheets");
 const { DetailSheet } = require("../ui/detailSheet");
 const { CardFace } = require("./cardFace");
 const { ProgressBar } = require("./progress");
@@ -2299,11 +2340,6 @@ class CardView extends ItemView {
 
   async onOpen() {
     this.ensureBuilt();
-    this.scopeButton = this.addAction("mc-cards", "学习范围", () => {
-      if (this.tables.length) new ScopeSheet(this.app, this).open();
-    });
-    this.scopeButton.addClass("mc-scope-action");
-    this.scopeButton.removeAttribute("aria-label");
     this.addAction("mc-note", "返回笔记", () => this.backToNote()).removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
     this.deleteButton = this.addAction("trash-2", "删除当前卡片及笔记整行 (⌘⌫)", () => this.deleteCurrentCard());
     this.deleteButton.addClass("mc-delete-action");
@@ -2557,12 +2593,6 @@ class CardView extends ItemView {
 
   renderChrome() {
     const prefs = this.prefs;
-    const scope = this.tables.find(t => t.key === this.tableKey);
-    const name = this.tableKey == null ? "整篇笔记" : (scope?.label || "表格已移除");
-    if (this.scopeButton) {
-      this.scopeButton.dataset.scope = name;
-      this.scopeButton.setAttribute("aria-disabled", String(!this.tables.length));
-    }
     if (this.deleteButton) {
       const disabled = !this.session.card || Boolean(this.session.card.grid) || this.deleting || this.loading;
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
@@ -2921,6 +2951,24 @@ class CardView extends ItemView {
   deleteCurrentCard() {
     const card = this.session.card;
     if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
+    this.autoplay.stop();
+    this.player.stop();
+    const sheet = new DeleteConfirmSheet(this.app, this, {
+      card,
+      onConfirm: () => this.confirmDeleteCard(card),
+    });
+    sheet.onClosed = () => {
+      if (!sheet.confirmed && !this.closed) this.focusDict();
+    };
+    sheet.open();
+  }
+
+  confirmDeleteCard(card) {
+    if (!card || card.grid || this.loading || this.deleting || this.transitioning || this.closed) return;
+    if (this.session.card !== card) {
+      new Notice("当前卡片已变更, 请重新选择后删除", 3500);
+      return;
+    }
     this.deleting = true;
     this.autoplay.stop();
     this.player.stop();

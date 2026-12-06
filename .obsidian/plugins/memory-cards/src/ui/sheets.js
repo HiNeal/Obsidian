@@ -200,4 +200,36 @@ class ScopeSheet extends Sheet {
   }
 }
 
-module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet };
+/** 删除确认弹窗: 极简提示 + 左右「取消 / 确认」两个按钮。 */
+class DeleteConfirmSheet extends Sheet {
+  constructor(app, view, { card, onConfirm }) {
+    super(app, { title: "删除卡片", host: view.contentEl, showClose: false, sheetClass: "mc-confirm-sheet" });
+    this.view = view;
+    this.card = card;
+    this.onConfirm = onConfirm;
+    this.confirmed = false;
+  }
+
+  onOpen() {
+    setTimeout(() => {
+      if (!this.isOpen) return;
+      const confirmBtn = this.body.querySelector(".mc-confirm-btn.is-danger");
+      if (confirmBtn) confirmBtn.focus();
+    }, 30);
+  }
+
+  build(body) {
+    body.createDiv({ cls: "mc-confirm-msg", text: `确定删除「${this.card.word}」及笔记对应整行？` });
+    const actions = body.createDiv("mc-confirm-actions");
+    const cancelBtn = actions.createEl("button", { cls: "mc-confirm-btn", text: "取消", attr: { type: "button" } });
+    cancelBtn.addEventListener("click", () => this.close());
+    const confirmBtn = actions.createEl("button", { cls: "mc-confirm-btn is-danger", text: "确认", attr: { type: "button" } });
+    confirmBtn.addEventListener("click", () => {
+      this.confirmed = true;
+      this.close();
+      this.onConfirm();
+    });
+  }
+}
+
+module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet, DeleteConfirmSheet };

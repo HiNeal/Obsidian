@@ -1,4 +1,4 @@
-const { setIcon } = require("obsidian");
+const { Platform, setIcon } = require("obsidian");
 const { DECK_ROOTS } = require("./constants");
 const { scanTableScopes } = require("./tableScopes");
 
@@ -20,8 +20,9 @@ function hasTableMutation(records) {
   return false;
 }
 
-// 单表入口挂在第一列表头, 按钮不参与编辑, 不修改笔记源码。
+// 单表入口挂在第一列表头, 按钮不参与编辑, 不修改笔记源码; 移动端无悬停不注入。
 function registerNoteTables(plugin) {
+  if (Platform?.isMobile) return;
   const contexts = new WeakMap();
   const cache = new WeakMap();
   const observed = new WeakSet();

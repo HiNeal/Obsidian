@@ -113,14 +113,13 @@ function parseHeadCell(raw) {
   };
 }
 
-function parseMeaning(raw) {
-  return multiline(raw)
+function parseMeaning(raw, { keepBold = false } = {}) {
+  const text = multiline(raw)
     .split("\n").map((l) => l.trim())
     .filter((l) => !isPhonetic(l)) // 听力集中表把音标写在释义末尾, 卡面不显示音标
     .join("\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .replace(/\*\*/g, "")
-    .trim();
+    .replace(/\n{3,}/g, "\n\n");
+  return (keepBold ? text : text.replace(/\*\*/g, "")).trim();
 }
 
 /**
@@ -226,7 +225,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         score,
         focus: score >= 1 ? 1 : 0,
         phonetic: head.phonetic || (cols.phonetic >= 0 ? plain(row[cols.phonetic] || "").trim() : ""),
-        meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell),
+        meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell, { keepBold: true }),
         paired: cols.paired,
         plainMeaning: Boolean(cols.plainMeaning),
         table,
