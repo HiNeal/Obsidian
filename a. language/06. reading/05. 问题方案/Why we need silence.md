@@ -73,24 +73,33 @@ G    Eric Pfeifer, a ==psychotherapy== researcher, also ==concedes== that some
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| ban on ... | 对 ... 的禁令 | Some solutions are more specific: Washington DC's **ban on** petrol-powered leaf blowers came into effect recently, while in New York City, legislation has been approved to fine people who modify their vehicles to make them noisier. 'People are seeing the benefits of these more quiet environments in their cities,' Antonio says. 'I expect we will see much more of this in the future.' | 1 |
+| fight or flight | 战斗或逃跑反应 | Our blood pressure goes up, muscles tense and glands release hormones that prepare us for **fight or flight**. | 1 |
 | response to ... | 对 ... 的回应 | To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters in **response to** them. | 0 |
 | overall wellbeing | 整体身心健康 | Participants reported decreases in muscle tension, pain and symptoms of their conditions after a single, 1-hour float, alongside an increase in feelings of relaxation and **overall wellbeing**. | 1 |
-| (be) attuned to ... | 适应 ... 的 | A Humans are finely **attuned to** noise, and for good reason. | 0 |
-| fight or flight | 战斗或逃跑反应 | Our blood pressure goes up, muscles tense and glands release hormones that prepare us for **fight or flight**. | 1 |
-| (be) underestimated | 被低估 | B The World Health Organization has recently designated excessive noise as an '**underestimated** threat' to public health, and has said that people living in cities such as Mumbai, Tokyo and Buenos Aires are being exposed to far more than the recommended 40 decibels of noise at night. | 0 |
-| ban on ... | 对 ... 的禁令 | Some solutions are more specific: Washington DC's **ban on** petrol-powered leaf blowers came into effect recently, while in New York City, legislation has been approved to fine people who modify their vehicles to make them noisier. 'People are seeing the benefits of these more quiet environments in their cities,' Antonio says. 'I expect we will see much more of this in the future.' | 1 |
-| (be) beneficial to ... | 对 ... 有益的 | D Researchers are also seeking to understand what aspects of silent experiences are most **beneficial to** our health. | 0 |
-| make sense of ... | 理解 ... | While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist. 'When you don't have external sensory stimuli coming in, the brain tries to fill the void to **make sense of** this dark and silent world,' he explains. 'In these tanks, some people can even hear the sound of their eyes blinking,' says Feinstein. 'But it is the ability to focus on the breath that helps people reach a relaxed or meditative state.' | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | fill the void | 填补空白 | While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist. 'When you don't have external sensory stimuli coming in, the brain tries to **fill the void** to make sense of this dark and silent world,' he explains. 'In these tanks, some people can even hear the sound of their eyes blinking,' says Feinstein. 'But it is the ability to focus on the breath that helps people reach a relaxed or meditative state.' | 0 |
+| make sense of ... | 理解 ... | While some people experience altered perception in the tanks, involving subtle humming sounds and visual effects, these effects are benign and do not detract from the benefits of the experience, says Justin Feinstein, a clinical neuropsychologist. 'When you don't have external sensory stimuli coming in, the brain tries to fill the void to **make sense of** this dark and silent world,' he explains. 'In these tanks, some people can even hear the sound of their eyes blinking,' says Feinstein. 'But it is the ability to focus on the breath that helps people reach a relaxed or meditative state.' | 0 |
 | participate in ... | 参加 ... | To investigate, Feinstein's team had 48 people **participate in** either three 90-minute float sessions or three 90-minute periods of relaxing on a chair which reclined. | 0 |
+| (be) attuned to ... | 适应 ... 的 | A Humans are finely **attuned to** noise, and for good reason. | 0 |
+| (be) underestimated | 被低估 | B The World Health Organization has recently designated excessive noise as an '**underestimated** threat' to public health, and has said that people living in cities such as Mumbai, Tokyo and Buenos Aires are being exposed to far more than the recommended 40 decibels of noise at night. | 0 |
 | make a big difference | 产生很大影响 | Just finding those places in your daily life where you can find some silence … can **make a big difference**.' | 0 |
+| (be) beneficial to ... | 对 ... 有益的 | D Researchers are also seeking to understand what aspects of silent experiences are most **beneficial to** our health. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for good reason | 有充分理由 | A Humans are finely attuned to noise, and **for good reason**. | 0 |
-| from an evolutionary perspective | 从进化的角度来看 | **From an evolutionary perspective**, sounds give us vital information, helping us navigate the world and avoid danger. | 0 |
-| in response | 作为回应 | To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters **in response** to them. | 0 |
 | in the short term | 从短期来看 | **In the short term**, this is a good thing. | 0 |
 | to the same extent | 在同等程度上 | Not everyone will benefit from silence **to the same extent**, but Ben-Soussan says one characteristic is key: the person must need to want to engage in the experience. 'We see from animal models and human studies that volition and intentionality is important,' she says. 'When people do not want silence, it can be very distressing.' | 0 |
+| from an evolutionary perspective | 从进化的角度来看 | **From an evolutionary perspective**, sounds give us vital information, helping us navigate the world and avoid danger. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in response | 作为回应 | To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters **in response** to them. | 0 |
 | in response to ... | 作为对 ... 的回应 | To help ensure loud or unexpected noises get the attention they deserve, our internal chemistry alters **in response to** them. | 0 |
 
 # 同义改写

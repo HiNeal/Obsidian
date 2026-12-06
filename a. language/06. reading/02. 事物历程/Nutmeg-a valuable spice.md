@@ -86,22 +86,31 @@ Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New G
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the largest in the world | 全球规模最大 | Profits began to flow into the Netherlands, and the Dutch commercial fleet swiftly grew into one of **the largest in the world**. | 0 |
 | compromise settlement | 妥协性解决方案 | After decades of fighting for control of this tiny island, the Dutch and British arrived at a **compromise settlement**, the Treaty of Breda, in 1667. | 1 |
-| (be) native to ... | 原产于 ... 的 | The nutmeg tree, Myristica fragrans, is a large evergreen tree **native to** Southeast Asia. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
 | split into ... | 分裂成 ... | When the fruit is ripe, this husk **splits into** two halves along a ridge running the length of the fruit. | 0 |
+| spare no expense | 不惜花费 | Everybody wanted nutmeg, and many were willing to **spare no expense** to have it. | 3 |
+| (be) ruled by ... | 受 ... 统治 | The Banda Islands were **ruled by** local sultans who insisted on maintaining a neutral trading policy towards foreign powers. | 0 |
+| (be) native to ... | 原产于 ... 的 | The nutmeg tree, Myristica fragrans, is a large evergreen tree **native to** Southeast Asia. | 0 |
 | gain control of ... | 获得 ... 的控制权 | The Dutch quietly **gained control of** most of the shipping and trading of spices in Northern Europe. | 0 |
 | stop the spread of ... | 阻止 ... 的扩散 | Doctors were desperate for a way to **stop the spread of** this disease, and they decided nutmeg held the cure. | 0 |
 | (be) desperate for ... | 极度渴望 ... 的 | Doctors were **desperate for** a way to stop the spread of this disease, and they decided nutmeg held the cure. | 0 |
-| spare no expense | 不惜花费 | Everybody wanted nutmeg, and many were willing to **spare no expense** to have it. | 3 |
-| (be) ruled by ... | 受 ... 统治 | The Banda Islands were **ruled by** local sultans who insisted on maintaining a neutral trading policy towards foreign powers. | 0 |
-| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
 | (be) intent on doing ... | 一心要做 ... 的 | She **is intent on** winning the race. | 3 |
 | secure one's hold over ... | 巩固对 ... 的控制 | The king **secured his hold over** the province. | 4 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in danger of ... | 有 ... 危险的 | Always **in danger of** competition from neighbouring Spain, the Portuguese began subcontracting their spice distribution to Dutch traders. | 0 |
 | off the coast of ... | 在 ... 近海 | Then, in 1770, a Frenchman named Pierre Poivre successfully smuggled nutmeg plants to safety in Mauritius, an island **off the coast of** Africa. | 0 |
+| the largest in the world | 全球规模最大 | Profits began to flow into the Netherlands, and the Dutch commercial fleet swiftly grew into one of **the largest in the world**. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | the former AAA, the latter BBB | 前者 AAA, 后者 BBB | These are the sources of the two spices nutmeg and mace, **the former** being produced from the dried seed and **the latter** from the aril. | 0 |
 
 # 同义改写

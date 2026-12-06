@@ -396,6 +396,8 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .mc-pos { color: var(--mc-ink-3); white-space: nowrap; }
 .mc-def { min-width: 0; overflow-wrap: anywhere; }
 .mc-sense-lead { color: var(--mc-sense-lead); }
+.mc-best { font-weight: 700; color: var(--mc-ink); }
+.mc-best .mc-sense-lead { color: var(--mc-sense-lead); font-weight: 700; }
 .mc-exam {
   color: inherit;
   background: var(--mc-exam);

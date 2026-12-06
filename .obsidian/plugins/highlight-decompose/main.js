@@ -542,14 +542,17 @@ module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SE
 "shared/headers": function (module, exports, require) {
 // 意群列的表头: 现在写「语块」, 旧表头「意群」仍认 (两种表头在插件里等价)。
 const CHUNK_HEADERS = ["语块", "意群"];
+const PHRASE_CATEGORY_HEADERS = ["对象", "动作", "修饰", "关系", "句型"];
 
 const isChunkHeader = (name) => CHUNK_HEADERS.includes(name);
+const isPhraseCategoryHeader = (name) => PHRASE_CATEGORY_HEADERS.includes(name);
+const isPhraseHeadHeader = (name) => name === "短语" || name === "表达" || isPhraseCategoryHeader(name);
 
-module.exports = { CHUNK_HEADERS, isChunkHeader };
+module.exports = { CHUNK_HEADERS, PHRASE_CATEGORY_HEADERS, isChunkHeader, isPhraseCategoryHeader, isPhraseHeadHeader };
 
 },
 "hd/library": function (module, exports, require) {
-const { isChunkHeader } = require("../shared/headers");
+const { isChunkHeader, isPhraseCategoryHeader } = require("../shared/headers");
 const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
@@ -628,10 +631,10 @@ function parseTables(content, path) {
     const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
     const wordIdx = isChunkHeader(header[0]) ? 1 : 0; // 意群列在首列时词在第 2 列
     const decompCol = detailColumn(header) >= 0 ? detailColumn(header)
-      : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
+      : (libraryKind(path) || articleNotePath(path)) && (/单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) || isPhraseCategoryHeader(header[wordIdx])) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
     const isMeaning = header[decompCol] === "释义";
-    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
+    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || isPhraseCategoryHeader(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));
@@ -937,13 +940,21 @@ function frontContextSense(meaning) {
   const lines = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean);
   const hit = lines.findIndex(l => SENSE_MARK.test(l));
   if (hit < 0) return meaning;
-  const line = lines[hit];
-  const pos = line.match(/^([a-z]+\.\s+)/)?.[1] ?? "";
-  const senses = splitSenses(line.slice(pos.length));
-  const k = senses.findIndex(x => SENSE_MARK.test(x));
-  const best = senses[k].replace(/==(.+?)==/, "**$1**");
-  const front = pos + [best, ...senses.filter((_, i) => i !== k)].join("; ");
-  return [front, ...lines.filter((_, i) => i !== hit)].join("<br>");
+  const reorderLine = (line) => {
+    if (!SENSE_MARK.test(line)) return line;
+    const pos = line.match(/^([a-z]+\.\s+)/)?.[1] ?? "";
+    const senses = splitSenses(line.slice(pos.length));
+    const marked = [];
+    const rest = [];
+    for (const s of senses) {
+      if (SENSE_MARK.test(s)) marked.push(s.replace(/==(.+?)==/g, "**$1**"));
+      else rest.push(s);
+    }
+    return pos + [...marked, ...rest].join("; ");
+  };
+  const front = reorderLine(lines[hit]);
+  const rest = lines.filter((_, i) => i !== hit).map(reorderLine);
+  return [front, ...rest].join("<br>");
 }
 
 function surfaceForm(text) {
@@ -1277,7 +1288,7 @@ module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSen
 
 },
 "hd/tables": function (module, exports, require) {
-const { isChunkHeader } = require("../shared/headers");
+const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
 const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
@@ -1289,7 +1300,7 @@ const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 function displayPath(path, firstHeader) {
   if (!articleNotePath(path)) return path;
   if (firstHeader === "单词" || firstHeader === "答案词") return "02. word/__article__.md";
-  if (firstHeader === "短语" || firstHeader === "表达") return "03. phrase/__article__.md";
+  if (isPhraseHeadHeader(firstHeader)) return "03. phrase/__article__.md";
   return path;
 }
 
@@ -1346,7 +1357,7 @@ function markTable(table, path, settings = {}) {
     table.classList.add("hd-meaning-visible");
     const headers = Array.from(headerRow.querySelectorAll("th, td"));
     const wordCol = wordColumnIndex(table);
-    if (["短语", "表达"].includes(headerText(headers[wordCol] || {}))) {
+    if (isPhraseHeadHeader(headerText(headers[wordCol] || {}))) {
       table.classList.add("hd-phrase-library");
       for (const row of table.querySelectorAll("tbody tr")) {
         if (row.cells[wordCol]?.tagName !== "TD") continue;
@@ -1574,7 +1585,7 @@ function markMeaningLeads(table, leads = true) {
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
-  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) leads = false;
+  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "") || isPhraseHeadHeader(headers[wordColumnIndex(table)] || "")) leads = false;
   const meaningCol = headers.indexOf("释义");
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {
@@ -2410,7 +2421,7 @@ module.exports = { ReadingWordMethods };
 
 },
 "hd/features/tooltip": function (module, exports, require) {
-const { isChunkHeader } = require("../../shared/headers");
+const { isChunkHeader, isPhraseCategoryHeader } = require("../../shared/headers");
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
@@ -2732,7 +2743,7 @@ class TooltipMethods {
     const wordPh = wordLines.slice(1).find((s) => /^\/[^/]+\/$/.test(s)) || "";
     const ph = (phColumn >= 0 ? cellMarkdown(row.cells[phColumn]) : phBlock || wordPh).replace(/^\/|\/$/g, "").trim();
     const wordIdx = isChunkHeader(headers[0]) ? 1 : 0;
-    const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
+    const isPhrase = /短语|词块|^表达$/.test(headers[wordIdx] || "") || isPhraseCategoryHeader(headers[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     return { word: normalize(cellHeadword(wordCellOf(row))), decomp, ph, path, isMeaning: headers[column] === "释义", isPhrase, ...(syn ? { syn } : {}) };
   }
 
@@ -5778,7 +5789,7 @@ module.exports = { ResolveMethods };
 
 },
 "audio/features/tables": function (module, exports, require) {
-const { isChunkHeader, CHUNK_HEADERS } = require("../../shared/headers");
+const { isChunkHeader, isPhraseCategoryHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
 const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
@@ -5935,6 +5946,7 @@ class TableMethods {
       if (ownCells.length >= 2 && headerCell === ownCells[0]) {
         const secondClean = (ownCells[1].textContent || "").replace(/[\*_~`#]/g, "").trim();
         if (getAudioColumnLookup().get(secondClean) === "chunk") return "word";
+        if (isPhraseCategoryHeader(clean) && secondClean === "释义") return "word";
       }
     }
 

@@ -47,15 +47,21 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| Industrial Revolution | 工业革命 | The **Industrial Revolution** (1760–1850) began in England and spread throughout Europe and the Americas | 0 |
-| over the course of ... | 在 ... 期间 | spread throughout Europe and the Americas **over the course of** the next several decades | 0 |
-| be credited with ... | 被公认为促成了 ... | the invention of the Spinning Jenny by James Hargreaves that **is credited with** moving the textile industry from homes to factories | 0 |
 | raw goods | 原材料 | the production of cloth from **raw goods** was carried out as a secondary activity | 0 |
-| be frustrated by ... | 受挫于 ... | merchants wanting to meet the demand for textile goods **were often frustrated by** the huge gap between supply and demand | 0 |
 | supply and demand | 供给与需求 | the huge gap between **supply and demand** | 0 |
+| Industrial Revolution | 工业革命 | The **Industrial Revolution** (1760–1850) began in England and spread throughout Europe and the Americas | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | knock over | 打翻 | after he saw his wife’s spinning wheel **knocked over** and saw the spindle continue to spin | 0 |
+| be credited with ... | 被公认为促成了 ... | the invention of the Spinning Jenny by James Hargreaves that **is credited with** moving the textile industry from homes to factories | 0 |
+| be frustrated by ... | 受挫于 ... | merchants wanting to meet the demand for textile goods **were often frustrated by** the huge gap between supply and demand | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| over the course of ... | 在 ... 期间 | spread throughout Europe and the Americas **over the course of** the next several decades | 0 |
 
 # 同义改写
 

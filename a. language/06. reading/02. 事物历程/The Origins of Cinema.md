@@ -74,16 +74,25 @@ I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose fami
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| illusion of ... | ... 的错觉 | Projected in rapid succession, the pictures created a convincing **illusion of** motion. | 1 |
 | version of ... | ... 的版本 | D Meanwhile, in France, Charles Emile Reynaud had been working on an improved **version of** the Zoetrope. | 0 |
+| illusion of ... | ... 的错觉 | Projected in rapid succession, the pictures created a convincing **illusion of** motion. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| come about | 发生 | True motion pictures, in which real movement is recorded and then replayed, could only **come about** once a camera existed that could take photographs fast enough. | 0 |
 | trace back to ... | 追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
 | (be) traced back to ... | 可追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
-| come about | 发生 | True motion pictures, in which real movement is recorded and then replayed, could only **come about** once a camera existed that could take photographs fast enough. | 0 |
 | set the standard for ... | 为 ... 树立标准 | But although the motor itself did not last, the Kinetograph's film format and its method of advancing the film **set the standard for** the motion picture cameras that would be used for the next century. | 0 |
-| at regular intervals | 每隔固定时间或距离 | Cut into the wall of the drum, **at regular intervals**, were narrow vertical slits. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at a time | 每次 | The Kinetoscope's design, however, meant that only one person could watch **at a time**. | 1 |
+| at regular intervals | 每隔固定时间或距离 | Cut into the wall of the drum, **at regular intervals**, were narrow vertical slits. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in favour of ... | 支持 ... | The Kinetograph was heavy, fixed in one position and needed a great deal of light, and its bulky electric motor was soon abandoned **in favour of** a lightweight hand-crank mechanism. | 0 |
 
 # 同义改写

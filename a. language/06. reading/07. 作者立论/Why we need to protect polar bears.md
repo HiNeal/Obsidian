@@ -85,18 +85,27 @@ If climate change were to lead to their ==extinction==, this would mean not only
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
 | resort to ... | 诉诸 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
-| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
-| (be) perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
+| suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
 | miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
+| (be) perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
+| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
 | form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |
-| on multiple occasions | 多次 | The bear used a tree branch **on multiple occasions** to dislodge a piece of meat hung out of his reach. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | out of frustration | 出于挫败感 | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly **out of frustration** - when they have just missed out on a kill. | 0 |
+| on multiple occasions | 多次 | The bear used a tree branch **on multiple occasions** to dislodge a piece of meat hung out of his reach. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | despite ... | 尽管 ... | **Despite** this, their bones remain strong and dense. | 0 |
 | to the point where ... | 到了 ... 的地步 | Remarkably, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas **to the point where** they even swim together. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | provide AAA for BBB | 为 BBB 提供 AAA | The genome of the polar bear may also **provide the solution for** another condition, one that particularly affects our older generation: osteoporosis. | 0 |
 
 # 同义改写

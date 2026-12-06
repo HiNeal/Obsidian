@@ -55,13 +55,25 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| sophisticated processing | 复杂精密的处理 | researchers moved on to the temporal neocortex, which is where more **sophisticated processing** of musical cues was thought to take place | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| tapping a rhythm | 敲出节奏 | singing and **tapping a rhythm** along with a melody | 0 |
+| seem likely that ... | 似乎很可能 ... | it does not **seem likely that** it is being selected for | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| far apart | 相距很远 | two pitches that are **far apart** | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in an attempt to ... | 试图 ... | Recently research has been undertaken **in an attempt to** discover the cause of congenital amusia | 0 |
-| far apart | 相距很远 | two pitches that are **far apart** | 0 |
-| tapping a rhythm | 敲出节奏 | singing and **tapping a rhythm** along with a melody | 0 |
-| sophisticated processing | 复杂精密的处理 | researchers moved on to the temporal neocortex, which is where more **sophisticated processing** of musical cues was thought to take place | 0 |
-| seem likely that ... | 似乎很可能 ... | it does not **seem likely that** it is being selected for | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | no more AAA than BBB | 和 BBB 一样不算 AAA | If no disadvantages can be found of having amusia, then it is **no more** a disability **than** having poor fashion sense or bad handwriting. | 0 |
 
 # 同义改写

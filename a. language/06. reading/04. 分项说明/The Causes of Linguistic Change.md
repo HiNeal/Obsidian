@@ -66,18 +66,21 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a few generations | 几代人 | over any period of **a few generations** or more, we find that it is subject to change | 0 |
-| closely knit group of ... | 关系紧密的 ... 群体 | if a large and **closely knit group of** people adopt a new language | 0 |
-| take place | 发生 | a change that **takes place** in one social group may be imitated by speakers in another group | 0 |
-| spread changes | 传播变化 | besides **spreading changes** that have already taken place, fashion may actually cause changes in pronunciation | 0 |
-| catch on | 流行起来 | as soon as the new fashion has really **caught on** they must change to something else | 0 |
-| random variation | 随机变异 | some **random variations** to be selected at the expense of others | 0 |
-| the principle of ease | 省力原则 | One such force, which is often suggested, is known as **the principle of ease** | 0 |
 | speech organs | 发音器官 | take short cuts in the movements of our **speech organs** | 0 |
+| random variation | 随机变异 | some **random variations** to be selected at the expense of others | 0 |
+| a few generations | 几代人 | over any period of **a few generations** or more, we find that it is subject to change | 0 |
+| the principle of ease | 省力原则 | One such force, which is often suggested, is known as **the principle of ease** | 0 |
+| closely knit group of ... | 关系紧密的 ... 群体 | if a large and **closely knit group of** people adopt a new language | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| catch on | 流行起来 | as soon as the new fashion has really **caught on** they must change to something else | 0 |
+| take place | 发生 | a change that **takes place** in one social group may be imitated by speakers in another group | 0 |
 | call for ... | 需要 ... | to replace movements **calling for** great accuracy or energy by less demanding ones | 0 |
 | reduce effort | 省力 | we change our pronunciation in order to **reduce effort** | 0 |
+| spread changes | 传播变化 | besides **spreading changes** that have already taken place, fashion may actually cause changes in pronunciation | 0 |
 
 # 同义改写
 

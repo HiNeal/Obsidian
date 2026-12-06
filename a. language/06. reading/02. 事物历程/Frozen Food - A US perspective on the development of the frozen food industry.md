@@ -92,22 +92,31 @@ Today, the US frozen food industry has a ==turnover== of over $67 billion annual
 
 # 短语
 
-| 短语                       | 释义         | 语块                                                                                                                                                                           | 评分  |
-| ------------------------ | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | advantage of ...         | ... 的优势    | However, few consumers had freezers large enough or efficient enough to take **advantage of** the products.                                                                  | 1   |
 | an instant success       | 迅速取得的成功    | The product was **an instant success**.                                                                                                                                      | 1   |
-| (be) fascinated with ... | 对 ... 着迷的  | While he was there, he became **fascinated with** how the Inuit would quickly freeze fish in the Arctic air.                                                                 | 0   |
-| (be) responsible for ... | 对 ... 负责的  | Birdseye was **responsible for** several key innovations that made the frozen food industry possible.                                                                        | 0   |
-| take advantage of ...    | 利用 ...     | However, few consumers had freezers large enough or efficient enough to **take advantage of** the products.                                                                  | 0   |
+| unique means of ...      | ... 的独特方式  | Two thousand years ago, the inhabitants of South America's Andean mountains had a **unique means of** conserving potatoes for later consumption.                             | 1   |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | look for ...             | 寻找 ...     | 1950s families were also **looking for** convenience at mealtimes, so the moment was right for the arrival of the 'TV Dinner'.                                               | 0   |
 | (be) used by             | 被 ... 所使用  | This consisted of frozen turkey, potatoes and vegetables served in the same segmented aluminum tray that was **used by** airlines.                                           | 0   |
 | come through             | 通过         | The remaining $40 billion in frozen food sales **come through** restaurants, cafeterias, hospitals and schools, and that represents a third of the total food service sales. | 1   |
-| at some point            | 在某个时候      | **At some point** in history, humans discovered that ice preserved food.                                                                                                     | 1   |
-| unique means of ...      | ... 的独特方式  | Two thousand years ago, the inhabitants of South America's Andean mountains had a **unique means of** conserving potatoes for later consumption.                             | 1   |
+| take advantage of ...    | 利用 ...     | However, few consumers had freezers large enough or efficient enough to **take advantage of** the products.                                                                  | 0   |
+| (be) fascinated with ... | 对 ... 着迷的  | While he was there, he became **fascinated with** how the Inuit would quickly freeze fish in the Arctic air.                                                                 | 0   |
+| (be) responsible for ... | 对 ... 负责的  | Birdseye was **responsible for** several key innovations that made the frozen food industry possible.                                                                        | 0   |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at first                 | 起初         | They used a compressor to force a gas—ammonia **at first** and later Freon—through a condenser.                                                                              | 0   |
+| at some point            | 在某个时候      | **At some point** in history, humans discovered that ice preserved food.                                                                                                     | 1   |
 | as far back as ...       | 早在 ... 时   | There is evidence that winter ice was stored to preserve food in the summer **as far back as** 10,000 years ago.                                                             | 0   |
-| for the purposes of ...  | 为了 ... 的目的 | In the early 1800s, ship owners from Boston, USA, had enormous blocks of Arctic ice towed all over the Atlantic **for the purpose of** food preservation.                    | 0   |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | if not ...               | 即使算不上 ...  | **If not**, where are the limits?                                                                                                                                            | 0   |
+| for the purposes of ...  | 为了 ... 的目的 | In the early 1800s, ship owners from Boston, USA, had enormous blocks of Arctic ice towed all over the Atlantic **for the purpose of** food preservation.                    | 0   |
 
 # 同义改写
 

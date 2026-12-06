@@ -57,12 +57,18 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| outcome of ... | ... 的结果 | The **outcome of** relaxation, reflection and pausing at work won't be captured in minute-to-minute productivity metrics. | 1 |
 | service economy | 服务型经济 | One factor to consider is that countries like the USA have moved from a farming and manufacturing economy to a **service economy**, with an emphasis on jobs in offices that require higher levels of concentration, reflection and creativity. | 0 |
 | radio communication | 无线电通信 | This was an opportune invention for the Navy, which asked for a sound test and then enthusiastically adopted the headsets, later called headphones, and used them in World War I for naval **radio communication**. | 0 |
-| outcome of ... | ... 的结果 | The **outcome of** relaxation, reflection and pausing at work won't be captured in minute-to-minute productivity metrics. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | interact with ... | 与 ... 互动 | “You feel safe if you can feel people there, but you don't want to **interact with** them.” Headphones create shields for wearers, separating them from other people and their surroundings. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at work | 在工作的 | The outcome of relaxation, reflection and pausing **at work** won't be captured in minute-to-minute productivity metrics. | 0 |
 | anything but ... | 绝非 ... | In fact, it is now becoming quite common for people not to listen to **anything at all, but** just to wear headphones. | 0 |
 

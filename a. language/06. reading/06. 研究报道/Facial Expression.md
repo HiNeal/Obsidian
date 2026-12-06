@@ -56,16 +56,22 @@ H Expressions Ekman found to be universal included those indicating ==anger==, d
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| example of ... | ... 的例子 | Microexpressions are one **example of** this phenomenon. | 0 |
 | 10 degrees | 十度 | Studies conducted in the 1960s by Paul Ekman eventually supported Darwin’s belief to a large **degree**. | 0 |
 | starting point | 起点 | F Ekman’s work on facial expressions had its **starting point** in the work of psychologist Silvan Tomkins. | 0 |
-| (be) tied to ... | 与 ... 挂钩的 | However, because expressions are closely **tied to** emotion, they are more often involuntary. | 0 |
+| example of ... | ... 的例子 | Microexpressions are one **example of** this phenomenon. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | work on ... | 致力于 ... | F Ekman’s **work on** facial expressions had its starting point in the work of psychologist Silvan Tomkins. | 1 |
+| (be) tied to ... | 与 ... 挂钩的 | However, because expressions are closely **tied to** emotion, they are more often involuntary. | 0 |
 | correspond to ... | 对应于 ... | The study concluded that certain facial expressions **correspond to** particular emotions and can not be covered, regardless of cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream. | 0 |
-| to some extent | 在一定程度上 | Facial expressions and their significance in the perceiver can, **to some extent**, vary between cultures with evidence from descriptions in the works of Charles Darwin. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for certain | 确切地 | It can be nearly impossible to avoid expressions **for certain** emotions, even when it would be strongly desirable to do so; a person who is trying to avoid insulting an individual he or she finds highly unattractive might, nevertheless, show a brief expression of disgust before being able to reassume a neutral expression. | 0 |
+| to some extent | 在一定程度上 | Facial expressions and their significance in the perceiver can, **to some extent**, vary between cultures with evidence from descriptions in the works of Charles Darwin. | 0 |
 
 # 同义改写
 

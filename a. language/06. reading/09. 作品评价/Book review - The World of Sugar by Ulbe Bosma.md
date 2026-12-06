@@ -87,28 +87,40 @@ This is a wonderfully rich book, a model of global history, the history of produ
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | wide range | 广泛的范围 | The book provides a global labour history, investigating the **wide range** of labour regimes associated with growing sugar. | 0 |
-| trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
-| a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
-| matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
 | soft drink | 软饮料 | It is now widely consumed, having been adopted in the making of **soft drinks** and a large number of processed foods, and is regarded as a leading cause of obesity. | 0 |
-| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
-| give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
-| move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
-| (be) used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
-| come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
-| increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
-| (be) regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
+| trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
 | leading cause | 主要原因 | It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a **leading cause** of obesity. | 1 |
-| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
+| matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
+| a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
+| increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
+| alternative sources of ... | ... 的替代来源 | He shows that we could always have done without sugar and that today we have many **alternative sources of** sweetness. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
+| come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
+| (be) used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
 | play a role in ... | 在 ... 中发挥作用 | Yong's book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more **play a vital role in** maintaining our health. | 0 |
+| give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
+| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
+| (be) regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
 | from very early on | 从很早的时候起 | **From very early on**, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large. | 0 |
 | over the same time | 在同一段时间内 | **Over the same time**, there has been a massive increase in consumption. | 0 |
-| alternative sources of ... | ... 的替代来源 | He shows that we could always have done without sugar and that today we have many **alternative sources of** sweetness. | 1 |
 | towards the end of ... | 在 ... 接近结束时 | **Towards the end of** the 19th century, the British started to import beet sugar from continental Europe. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in accordance with ... | 按照 ... | Particular varieties of cane sugar and beet sugar spread very rapidly across the world, **in accordance with** local needs and demands. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | where once AAA, now BBB | 曾经 AAA 的地方, 如今 BBB | **Where once** only tiny quantities of sugar could be produced, **now** new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical. | 0 |
 
 # 同义改写

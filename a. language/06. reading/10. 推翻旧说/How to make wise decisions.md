@@ -83,21 +83,33 @@ We might associate wisdom with intelligence or particular personality traits, bu
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a small handful of ... | 少数 ... | Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn't an exceptional trait possessed by **a small handful of** bearded philosophers after all – in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context. | 0 |
 | contextual factors | 情境因素 | Understanding the role of such **contextual factors** offers unique insights into understanding wisdom in daily life, as well as how it can be enhanced and taught.' | 1 |
 | sensitivity to ... | 对 ... 的敏感度 | **Sensitivity to** the possibility of change in social relations is also key, along with compromise or integration of different attitudes and beliefs. | 0 |
 | expansive viewpoint | 开阔的视角 | Looking at problems from this more **expansive viewpoint** appears to foster cognitive processes related to wise decisions. | 0 |
-| (be) considered one of ... | 被视为 ... 之一 | Across cultures, wisdom has been **considered one of** the most revered human qualities. | 1 |
-| come up with ... | 想出 ... | **Coming up with** a definition of wisdom is challenging, but Grossmann and his colleagues have identified four key characteristics as part of a framework of wise reasoning. | 0 |
-| take a personal stake | 亲自投入并承担利害关系 | What are we to do, then, when confronted with situations like a disagreement with a spouse or negotiating a contract at work, that require us to **take a personal stake**? | 0 |
-| confront with ... | 使面对 ... | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
-| (be) confronted with ... | 面对 ... 的 | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | reflect on ... | 思考 ... | For example, in one experiment that took place during the peak of a recent economic recession, graduating college seniors were asked to **reflect on** their job prospects. | 0 |
-| in a given situation | 在某个特定情境中 | We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves **in a given situation** is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
+| come up with ... | 想出 ... | **Coming up with** a definition of wisdom is challenging, but Grossmann and his colleagues have identified four key characteristics as part of a framework of wise reasoning. | 0 |
+| confront with ... | 使面对 ... | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
+| take a personal stake | 亲自投入并承担利害关系 | What are we to do, then, when confronted with situations like a disagreement with a spouse or negotiating a contract at work, that require us to **take a personal stake**? | 0 |
+| (be) confronted with ... | 面对 ... 的 | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
+| (be) considered one of ... | 被视为 ... 之一 | Across cultures, wisdom has been **considered one of** the most revered human qualities. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at hand | 手头的 | One is intellectual humility or recognition of the limits of our own knowledge, and another is appreciation of perspectives wider than the issue **at hand**. | 0 |
+| in a given situation | 在某个特定情境中 | We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves **in a given situation** is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
+| a small handful of ... | 少数 ... | Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn't an exceptional trait possessed by **a small handful of** bearded philosophers after all – in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as a function of ... | 随 ... 而变化 | It seems that it's not so much that some people simply possess wisdom and others lack it, but that our ability to reason wisely depends on a variety of external factors. 'It is impossible to characterize thought processes attributed to wisdom without considering the role of contextual factors,' explains Grossmann. 'In other words, wisdom is not solely an "inner quality" but rather unfolds **as a function of** situations people happen to be in. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | place AAA on BBB | 把 AAA 放在 BBB 上 | For example, in one experiment that took **place during the peak of a recent economic recession**, graduating college seniors were asked to reflect on their job prospects. | 0 |
 | condition AAA to BBB | 使 AAA 形成 BBB 的习惯 | Couples in the 'other's eyes' **condition were significantly more likely to** rely on wise reasoning – recognizing others' perspectives and searching for a compromise – compared to the couples in the egocentric condition. | 1 |
 | associate AAA with BBB | 把 AAA 与 BBB 联系起来 | We might **associate wisdom with** intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves in a given situation is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |

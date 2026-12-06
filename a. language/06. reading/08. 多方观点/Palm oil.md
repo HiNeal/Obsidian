@@ -107,17 +107,26 @@ There is even hope that oil palm plantations might not need to be such ==sterile
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| seize the opportunity | 抓住机会 | Many farmers have **seized the opportunity** to maximise the planting of oil palm trees. | 0 |
-| (be) devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
 | developing countries | 发展中国家 | Is it desirable to have palm oil boycotted, replaced, eliminated from the global supply chain, given how many low-income people in **developing countries** depend on it for their livelihoods? | 0 |
-| eliminate from ... | 从 ... 中消除 | Is it desirable to have palm oil boycotted, replaced, **eliminated from** the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? | 1 |
-| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | get out of hand | 失去控制 | Of course, if you're cutting down virgin forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to **get out of hand**. | 0 |
+| eliminate from ... | 从 ... 中消除 | Is it desirable to have palm oil boycotted, replaced, **eliminated from** the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? | 1 |
+| (be) devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
+| seize the opportunity | 抓住机会 | Many farmers have **seized the opportunity** to maximise the planting of oil palm trees. | 0 |
 | (be) equivalent to ... | 相当于 ... 的 | Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, **equivalent to** roughly 21 percent of the world's total palm oil production. | 0 |
 | make all the difference | 起决定性作用 | New research at Ellwood's lab hints at one plant which might **make all the difference**. | 0 |
+| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as for ... | 至于 ... | **As for** the question of carbon emissions, the issue really depends on what oil palm trees are replacing. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | the more AAA, the more BBB | 越 AAA 就越 BBB | **The more** carbon a plant sequesters, **the more** it reduces the effect of climate change. | 0 |
 
 # 同义改写

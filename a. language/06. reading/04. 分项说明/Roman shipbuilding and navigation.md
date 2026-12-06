@@ -77,16 +77,19 @@ The time of travel along the many sailing routes could vary widely. ==Navigation
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | expose to ... | 使暴露于 ... | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
-| (be) exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
-| keep time with ... | 与 ... 合拍 | In order to assist them, music would be played on an instrument, and oars would then **keep time with** this. | 0 |
-| (be) intercepted by ... | 被 ... 拦截 | Large merchant ships would approach the destination port and, just like today, be **intercepted by** a number of towboats that would drag them to the quay. | 1 |
 | have ... in sight | 看得到 ... | In conditions of good visibility, seamen in the Mediterranean often **had the mainland or islands in sight**, which greatly facilitated navigation. | 0 |
-| in sight | 看得见的 | In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands **in sight**, which greatly facilitated navigation. | 0 |
-| (be) no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| keep time with ... | 与 ... 合拍 | In order to assist them, music would be played on an instrument, and oars would then **keep time with** this. | 0 |
+| (be) exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
 | (be) relative to ... | 相对于 ... 的 | They also estimated directions **relative to** the wind and swell. | 1 |
+| (be) no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| (be) intercepted by ... | 被 ... 拦截 | Large merchant ships would approach the destination port and, just like today, be **intercepted by** a number of towboats that would drag them to the quay. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in sight | 看得见的 | In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands **in sight**, which greatly facilitated navigation. | 0 |
 | by ancient standards | 按古代的标准衡量 | During the Empire, Rome was a huge city **by ancient standards** of about one million inhabitants. | 0 |
 
 # 同义改写

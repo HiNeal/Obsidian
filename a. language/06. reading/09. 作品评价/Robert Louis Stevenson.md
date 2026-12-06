@@ -70,28 +70,34 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| one of the few ... | 为数不多的 ... 之一 | **one of the few** writers familiar from his initials alone | 0 |
-| almost religious importance | 近乎宗教般的重要性 | a writer of **almost religious importance** | 0 |
-| be relied on to ... | 被指望去 ... | the critical pendulum can **be relied on to** swing back again | 0 |
-| swing back | 反弹 | the critical pendulum can be relied on to **swing back** again | 4 |
-| linguistic fireworks | 语言上的炫目表现 | a mere master of **linguistic fireworks** | 0 |
 | moral depth | 道德深度 | who lacked **moral depth** | 0 |
-| served to ... | 起到 ... 的作用 | and **served to** distract from the inadequacy of his ideas | 4 |
-| found favour | 受欢迎 | has often not **found favour** in the land of his birth | 4 |
-| collides with ... | 与 ... 相冲突 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
-| radical tradition | 激进的传统 | the strong **radical tradition** in Scotland | 5 |
-| stick in the throat | 令人难以接受 | Stevenson tends to **stick in the throat** even of those writers | 0 |
-| spit ... out | 排斥 ... | those writers who would like to **spit** him **out** | 0 |
-| determined critic | 坚决的批评者 | Galsworthy, who began as a **determined critic** | 0 |
-| cross the ages | 跨越时代 | it was through him that Stevenson has managed to **cross the ages** | 0 |
+| musty smell | 霉味 | they have the **musty smell** of the museum | 0 |
 | inherent talent | 与生俱来的天赋 | this is not the same thing at all as **inherent talent** | 0 |
 | intrinsic genius | 内在的天才 | the latter’s **intrinsic genius** was greater | 0 |
-| musty smell | 霉味 | they have the **musty smell** of the museum | 0 |
 | timeless quality | 永恒的特质 | gives his books a **timeless quality** | 0 |
+| radical tradition | 激进的传统 | the strong **radical tradition** in Scotland | 5 |
+| determined critic | 坚决的批评者 | Galsworthy, who began as a **determined critic** | 0 |
 | split personality | 人格分裂 | a man with a **split personality** | 0 |
 | critical interest | 评论界的兴趣 | a revival of **critical interest** in this great Scottish writer | 0 |
+| linguistic fireworks | 语言上的炫目表现 | a mere master of **linguistic fireworks** | 0 |
+| almost religious importance | 近乎宗教般的重要性 | a writer of **almost religious importance** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| swing back | 反弹 | the critical pendulum can be relied on to **swing back** again | 4 |
+| found favour | 受欢迎 | has often not **found favour** in the land of his birth | 4 |
+| spit ... out | 排斥 ... | those writers who would like to **spit** him **out** | 0 |
+| served to ... | 起到 ... 的作用 | and **served to** distract from the inadequacy of his ideas | 4 |
+| cross the ages | 跨越时代 | it was through him that Stevenson has managed to **cross the ages** | 0 |
+| collides with ... | 与 ... 相冲突 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
+| be relied on to ... | 被指望去 ... | the critical pendulum can **be relied on to** swing back again | 0 |
+| stick in the throat | 令人难以接受 | Stevenson tends to **stick in the throat** even of those writers | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| one of the few ... | 为数不多的 ... 之一 | **one of the few** writers familiar from his initials alone | 0 |
 
 # 同义改写
 

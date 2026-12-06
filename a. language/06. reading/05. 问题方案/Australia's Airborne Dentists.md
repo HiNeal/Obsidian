@@ -47,14 +47,20 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| specialise in ... | 专攻 ... | While dentists in town or city centres can **specialise in** certain types of treatment, RFDS dentists need to be 'all-rounders'. | 1 |
 | resistance to ... | 对 ... 的抵抗 | These illnesses can in turn lead to a lowered **resistance to** infection, including gum and other oral infections. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | put up with ... | 忍受 ... | Because of infrequent dentist visits, patients in these areas often need to **put up with** their dental problems before they can get treatment. | 0 |
 | (be) able to do | 能够做 ... 的 | They need to be **able to do** all kinds of dental procedures, as they don't have the ability to refer patients to more specialised dentists. | 0 |
 | take for granted | 视为理所当然 | Australians in very remote communities might not be aware of things that people in cities **take for granted**, such as the importance of daily tooth brushing. | 0 |
+| specialise in ... | 专攻 ... | While dentists in town or city centres can **specialise in** certain types of treatment, RFDS dentists need to be 'all-rounders'. | 1 |
 | take ... for granted | 把 ... 视为理所当然 | Australians in very remote communities might not be aware of things that people in cities **take for granted**, such as the importance of daily tooth brushing. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | a range of ... | 一系列 ... | As well as offering mobile dental clinics, the RFDS offers **a range of** preventative and educational services. | 0 |
 
 # 同义改写

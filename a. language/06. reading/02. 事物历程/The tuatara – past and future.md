@@ -66,7 +66,7 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | opposing sides | 对立双方 | **opposing sides** will doubtless be fiercely debated | 0 |
 

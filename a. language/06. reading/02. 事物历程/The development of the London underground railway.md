@@ -98,29 +98,38 @@ Although the ==technology== to create these tunnels existed, steam locomotives c
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | vocal advocates | 直言不讳的倡导者 | Amongst the most **vocal advocates** for a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
 | distance of ... | ... 的距离 | The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at Paddington to the edge of the City at Farringdon Street — a **distance of** almost 5 km. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| look out | 向外看 | The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to **look out** at the tunnel walls. | 0 |
+| run into ... | 驶入 ... | The GWR, aware that the new line would finally enable them to **run trains into** the heart of the City, invested almost £250,000 in the scheme. | 1 |
+| extend to ... | 延伸到 ... | The problem was partly that the existing underground lines formed a circuit around the centre of London and **extended to** the suburbs, but did not cross the capital's centre. | 1 |
+| result in ... | 导致 ... | Large deviations could happen, and they could **result in** one end of the tunnel not being usable. | 0 |
 | consist of ... | 由 ... 组成 | It **consisted of** a hollow drum, turned by means of a crank. | 1 |
 | (be) full of ... | 充满 ... 的 | The area within consisted of poorly built, overcrowded slums and the streets were **full of** horse-drawn traffic. | 0 |
 | advocate for ... | 倡导 ... | Amongst the most vocal **advocates for** a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
-| run into ... | 驶入 ... | The GWR, aware that the new line would finally enable them to **run trains into** the heart of the City, invested almost £250,000 in the scheme. | 1 |
-| (be) aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
 | (be) known as ... | 被称为 ... 的 | It was built just below street level using a technique **known as** 'cut and cover'. | 0 |
-| (be) laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
-| (be) fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
-| extend to ... | 延伸到 ... | The problem was partly that the existing underground lines formed a circuit around the centre of London and **extended to** the suburbs, but did not cross the capital's centre. | 1 |
 | (be) driven by ... | 由 ... 驱动 | The trains were made up of three carriages and **driven by** electric engines. | 0 |
+| (be) aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
 | (be) made up of ... | 由 ... 组成 | The trains were **made up of** three carriages and driven by electric engines. | 1 |
-| look out | 向外看 | The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to **look out** at the tunnel walls. | 0 |
-| result in ... | 导致 ... | Large deviations could happen, and they could **result in** one end of the tunnel not being usable. | 0 |
+| (be) fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
+| (be) laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in place | 已就位的 | By 1907, the heart of today's Underground system was **in place**. | 0 |
-| more and more ... | 越来越 ... | In addition, the expansion of the overground railway network resulted in **more and more** passengers arriving in the capital. | 0 |
-| not least because of ... | 尤其是因为 ... | The organisation had difficulty in raising the funding for such a radical and expensive scheme, **not least because of** the critical articles printed by the press. | 0 |
-| under the weight of ... | 在 ... 的重压下 | Objectors argued that the tunnels would collapse **under the weight of** traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines. | 0 |
 | on top of ... | 在 ... 上面 | A two-metre-deep layer of soil was laid **on top of** the tunnel and the road above rebuilt. | 0 |
+| more and more ... | 越来越 ... | In addition, the expansion of the overground railway network resulted in **more and more** passengers arriving in the capital. | 0 |
 | by the end of ... | 到 ... 结束时 | **By the end of** the Metropolitan's first year of operation, 9.5 million journeys had been made. | 0 |
+| under the weight of ... | 在 ... 的重压下 | Objectors argued that the tunnels would collapse **under the weight of** traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| not least because of ... | 尤其是因为 ... | The organisation had difficulty in raising the funding for such a radical and expensive scheme, **not least because of** the critical articles printed by the press. | 0 |
 
 # 同义改写
 

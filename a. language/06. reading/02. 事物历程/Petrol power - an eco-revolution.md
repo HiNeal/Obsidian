@@ -75,12 +75,15 @@ F Over time, the concentration of food production in the world's best locations 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| forest transition | 森林转型 | This so-called '**forest transition**' occurred in the context of a doubling of the French population and a dramatic increase in standards of living. | 0 |
+| a major contributor to ... | ... 的重要贡献者 | It could be argued that modern transportation technologies have been **a major contributor to** a wealthier, cleaner and more sustainable world. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | apart from | 除了 | In cities, **apart from** their overpowering stench, the manure piles were prime breeding grounds for house flies, perhaps three billion of which hatched each day in US cities in the early 20th century. | 0 |
-| forest transition | 森林转型 | This so-called '**forest transition**' occurred in the context of a doubling of the French population and a dramatic increase in standards of living. | 0 |
 | in the context of ... | 在 ... 的背景下 | This so-called 'forest transition' occurred **in the context of** a doubling of the French population and a dramatic increase in standards of living. | 0 |
-| a major contributor to ... | ... 的重要贡献者 | It could be argued that modern transportation technologies have been **a major contributor to** a wealthier, cleaner and more sustainable world. | 0 |
 
 # 同义改写
 

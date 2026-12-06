@@ -55,7 +55,7 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | home range | 活动范围 | Howlers are very adaptable feeders and need only a comparatively small **home range** | 3 |
 | a same-sized patch | 同样大小的一片区域 | This strange habitat seems to support about as many monkeys as would **a same-sized patch** of wild forest | 5 |

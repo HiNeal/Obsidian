@@ -70,24 +70,30 @@ Finally, on the question of science fiction, Richardson pointed out that in mode
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| consequence of ... | ... 的后果 | In her view, it stems from humans' tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat. 'One of the **consequences of** thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.' | 1 |
 | idiot savants | 整体智力受限但在某一方面具有特殊才能的人 | I think we should ensure that robots remain as no more than "**idiot savants**" lacking the capacity to outwit us, even though they may greatly surpass us in the ability to calculate and process information.' | 1 |
-| (be) mapped by ... | 由 ... 绘制出 | When asked 'Should robots be used to colonise other planets?', cosmology and astrophysics Professor Martin Rees said he believed the solar system would be **mapped by** robotic craft by the end of the century. 'The next step would be mining of asteroids, enabling fabrication of large structures in space without having to bring all the raw materials from Earth. | 1 |
-| (be) analogous to ... | 与 ... 类似的 | I think this is more realistic and benign than the "terraforming"* of planets.' He maintains that colonised planets 'should be preserved with a status that is **analogous to** Antarctica here on Earth.' | 0 |
-| gather resources nearer to home | 在离本土更近的地方收集资源 | Using robots to **gather resources nearer to home** would seem to be a better use of our robotic tools.' | 0 |
-| sense their environment | 感知周围环境 | In response to the second question, 'How soon will machine intelligence outstrip human intelligence?', Rees mentions robots that are advanced enough to beat humans at chess, but then goes on to say, 'Robots are still limited in their ability to **sense their environment**: they can't yet recognise and move the pieces on a real chessboard as cleverly as a child can. | 0 |
-| relate to ... | 与 ... 有关 | Later this century, however, their more advanced successors may **relate to** their surroundings, and to people, as adeptly as we do. | 1 |
-| (be) guilty about ... | 为 ... 感到内疚的 | Should we feel **guilty about** exploiting [sophisticated robots]? | 0 |
-| search for ... | 搜寻 ... | Machines can already navigate, remember and **search for** items with an ability that far outstrips humans. | 0 |
-| stem from ... | 由 ... 引起 | In her view, it **stems from** humans' tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat. 'One of the consequences of thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.' | 1 |
-| outweigh the damage | 超过所造成的损害 | Critically, the benefits of computers **outweigh the damage** that computer viruses cause. | 0 |
-| persist in ... | 坚持 ... | Richardson's response to this question was this: 'We need to ask why fears of artificial intelligence and robots **persist; none have in** fact risen up and challenged human supremacy.' She believes that as robots have never shown themselves to be a threat to humans, it seems unlikely that they ever will. | 0 |
-| in the near future | 在不久的将来 | Similarly, while there may be misuses of robotics **in the near future**, the benefits that they will bring are likely to outweigh these negative aspects.' | 0 |
+| consequence of ... | ... 的后果 | In her view, it stems from humans' tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat. 'One of the **consequences of** thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.' | 1 |
 | vivid spectrum of ... | ... 的多彩图景 | As his response, Wolpert commented, 'Science fiction has often been remarkable at predicting the future. ...Science fiction has painted a **vivid spectrum of** possible futures, from cute and helpful robots to dystopian robotic societies. | 1 |
-| the vast majority of ... | ... 的绝大多数 | **The vast majority of** Earth is currently inaccessible to us. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| relate to ... | 与 ... 有关 | Later this century, however, their more advanced successors may **relate to** their surroundings, and to people, as adeptly as we do. | 1 |
+| stem from ... | 由 ... 引起 | In her view, it **stems from** humans' tendency to personify inanimate objects: we create machines based on representations of ourselves, imagine that machines think and behave as we do, and therefore see them as an autonomous threat. 'One of the consequences of thinking that the problem lies with machines is that we tend to imagine they are greater and more powerful than they really are and subsequently they become so.' | 1 |
+| search for ... | 搜寻 ... | Machines can already navigate, remember and **search for** items with an ability that far outstrips humans. | 0 |
+| persist in ... | 坚持 ... | Richardson's response to this question was this: 'We need to ask why fears of artificial intelligence and robots **persist; none have in** fact risen up and challenged human supremacy.' She believes that as robots have never shown themselves to be a threat to humans, it seems unlikely that they ever will. | 0 |
+| (be) mapped by ... | 由 ... 绘制出 | When asked 'Should robots be used to colonise other planets?', cosmology and astrophysics Professor Martin Rees said he believed the solar system would be **mapped by** robotic craft by the end of the century. 'The next step would be mining of asteroids, enabling fabrication of large structures in space without having to bring all the raw materials from Earth. | 1 |
+| outweigh the damage | 超过所造成的损害 | Critically, the benefits of computers **outweigh the damage** that computer viruses cause. | 0 |
+| (be) analogous to ... | 与 ... 类似的 | I think this is more realistic and benign than the "terraforming"* of planets.' He maintains that colonised planets 'should be preserved with a status that is **analogous to** Antarctica here on Earth.' | 0 |
+| (be) guilty about ... | 为 ... 感到内疚的 | Should we feel **guilty about** exploiting [sophisticated robots]? | 0 |
+| sense their environment | 感知周围环境 | In response to the second question, 'How soon will machine intelligence outstrip human intelligence?', Rees mentions robots that are advanced enough to beat humans at chess, but then goes on to say, 'Robots are still limited in their ability to **sense their environment**: they can't yet recognise and move the pieces on a real chessboard as cleverly as a child can. | 0 |
+| gather resources nearer to home | 在离本土更近的地方收集资源 | Using robots to **gather resources nearer to home** would seem to be a better use of our robotic tools.' | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the near future | 在不久的将来 | Similarly, while there may be misuses of robotics **in the near future**, the benefits that they will bring are likely to outweigh these negative aspects.' | 0 |
 | in the spirit of ... | 本着 ... 的精神 | Meanwhile, for anthropology Professor Kathleen Richardson, the idea of 'colonisation' of other planets seemed morally dubious: 'I think whether we do something on Earth or on Mars we should always do it **in the spirit of** a genuine interest in "the Other", not to impose a particular model, but to meet "the Other".' | 0 |
+| the vast majority of ... | ... 的绝大多数 | **The vast majority of** Earth is currently inaccessible to us. | 0 |
 
 # 同义改写
 

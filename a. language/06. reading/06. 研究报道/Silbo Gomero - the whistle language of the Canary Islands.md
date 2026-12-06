@@ -63,22 +63,28 @@ But with modern communication technology now widely available, researchers say w
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the best known of ... | ... 当中最广为人知的 | It is also home to **the best known of** the world's whistle 'languages', a means of transmitting information over long distances which is perfectly adapted to the extreme terrain of the island. | 0 |
-| associate professor | 副教授 | 'Science has developed the idea of brain areas that are dedicated to language, and we are starting to understand the scope of signals that can be recognised as language,' says David Corina, co-author of a recent study and **associate professor** of psychology at the University of Washington in Seattle. | 1 |
-| the scope of signals | 信号的范围 | 'Science has developed the idea of brain areas that are dedicated to language, and we are starting to understand **the scope of signals** that can be recognised as language,' says David Corina, co-author of a recent study and associate professor of psychology at the University of Washington in Seattle. | 0 |
-| substitute for ... | ... 的替代品 | Silbo is a **substitute for** Spanish, with individual words recoded into whistles which have high- and low-frequency tones. | 1 |
 | novel means | 新颖的手段 | The silbadores of Gomera are traditionally shepherds and other isolated mountain folk, and their **novel means** of staying in touch allows them to communicate over distances of up to 10 kilometres. | 1 |
-| capacity for ... | ... 的能力 | 'Our results provide more evidence about the flexibility of human **capacity for** language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, independent of the modality of signal. | 0 |
 | temporal lobe | 颞叶 | Results showed the left **temporal lobe** of the brain, which is usually associated with spoken language, was engaged during the processing of Silbo. | 0 |
 | sign language | 手语 | The researchers found that other key regions in the brain's frontal lobe also responded to the whistles, including those activated in response to **sign language** among deaf people. | 1 |
+| capacity for ... | ... 的能力 | 'Our results provide more evidence about the flexibility of human **capacity for** language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, independent of the modality of signal. | 0 |
+| dwindling numbers | 不断减少的数量 | With **dwindling numbers** of Gomera islanders still fluent in the language, Canaries' authorities are taking steps to try to ensure its survival. | 1 |
+| substitute for ... | ... 的替代品 | Silbo is a **substitute for** Spanish, with individual words recoded into whistles which have high- and low-frequency tones. | 1 |
+| associate professor | 副教授 | 'Science has developed the idea of brain areas that are dedicated to language, and we are starting to understand the scope of signals that can be recognised as language,' says David Corina, co-author of a recent study and **associate professor** of psychology at the University of Washington in Seattle. | 1 |
+| the scope of signals | 信号的范围 | 'Science has developed the idea of brain areas that are dedicated to language, and we are starting to understand **the scope of signals** that can be recognised as language,' says David Corina, co-author of a recent study and associate professor of psychology at the University of Washington in Seattle. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | adapt for ... | 为 ... 而适应 | 'Our results provide more evidence about the flexibility of human capacity for language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely **adapted for** communicative purposes, independent of the modality of signal. | 1 |
-| (be) independent of ... | 不受 ... 影响的 | 'Our results provide more evidence about the flexibility of human capacity for language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, **independent of** the modality of signal. | 1 |
 | grab onto ... | 抓住 ... | They had nothing to **grab onto**, so multiple areas of their brains were activated.' | 1 |
 | (be) isolated from ... | 与 ... 隔绝的 | This form of communication is an adaptation found among cultures where people are often **isolated from** each other, according to Julien Meyer, a researcher at the Institute of Human Sciences in Lyon, France. 'They are mostly used in mountains or dense forests,' he says. 'Whistled languages are quite clearly defined and represent an original adaptation of the spoken language for the needs of isolated human groups.' | 0 |
-| dwindling numbers | 不断减少的数量 | With **dwindling numbers** of Gomera islanders still fluent in the language, Canaries' authorities are taking steps to try to ensure its survival. | 1 |
+| (be) independent of ... | 不受 ... 影响的 | 'Our results provide more evidence about the flexibility of human capacity for language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, **independent of** the modality of signal. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in a variety of forms | 以多种形式 | 'Our results provide more evidence about the flexibility of human capacity for language **in a variety of forms**,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, independent of the modality of signal. | 0 |
+| the best known of ... | ... 当中最广为人知的 | It is also home to **the best known of** the world's whistle 'languages', a means of transmitting information over long distances which is perfectly adapted to the extreme terrain of the island. | 0 |
 
 # 同义改写
 

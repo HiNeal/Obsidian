@@ -88,19 +88,28 @@ One native bird in New Zealand that has managed to ==survive== the introduction 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| lay ... up | 储存 ... | The female **lays up** to three white eggs, which she incubates for 20 to 30 days. | 1 |
-| end up | 最终成为 | Moreporks are clever hunters, and birds such as robins, grey warblers and fantails can **end up** as their prey. | 0 |
-| (be) considered to be ... | 被认为是 ... | Although moreporks are still **considered to be** relatively common, it is likely that numbers are in gradual decline due to predation and loss of habitat. | 1 |
-| (be) affected by ... | 受 ... 影响 | As moreporks are at the top of the food chain, they could be **affected by** an accumulative poison by consuming prey that has ingested poison. | 0 |
-| act as ... | 充当 ... | Moreporks were believed to **act as** messengers to the gods in the heavens, flying along spiritual paths in the sky. | 0 |
-| wipe out | 彻底消灭 | Next, in 1778, a volcanic eruption in the Banda region caused a tsunami that **wiped out** half the nutmeg groves. | 0 |
-| turn the tables | 扭转局面 | Where other native birds suffered from predation by the Polynesian rat, the laughing owl **turned the tables** and adapted its diet to include the rodent. | 0 |
-| as well as ... | 除 ... 之外还 | They can find suitable food in pine forest **as well as** native forest. | 0 |
-| at risk from ... | 面临 ... 风险的 | As the female is a hole-nester, she is vulnerable to predators such as stoats and possums during the breeding season, and eggs and chicks will also be **at risk from** rats. | 0 |
 | number of ... | ... 的数量 | A **number of** sayings referred to the bird’s alertness. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| end up | 最终成为 | Moreporks are clever hunters, and birds such as robins, grey warblers and fantails can **end up** as their prey. | 0 |
+| wipe out | 彻底消灭 | Next, in 1778, a volcanic eruption in the Banda region caused a tsunami that **wiped out** half the nutmeg groves. | 0 |
+| lay ... up | 储存 ... | The female **lays up** to three white eggs, which she incubates for 20 to 30 days. | 1 |
+| act as ... | 充当 ... | Moreporks were believed to **act as** messengers to the gods in the heavens, flying along spiritual paths in the sky. | 0 |
+| turn the tables | 扭转局面 | Where other native birds suffered from predation by the Polynesian rat, the laughing owl **turned the tables** and adapted its diet to include the rodent. | 0 |
+| (be) affected by ... | 受 ... 影响 | As moreporks are at the top of the food chain, they could be **affected by** an accumulative poison by consuming prey that has ingested poison. | 0 |
+| (be) considered to be ... | 被认为是 ... | Although moreporks are still **considered to be** relatively common, it is likely that numbers are in gradual decline due to predation and loss of habitat. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | a number of ... | 若干 ... | **A number of** sayings referred to the bird’s alertness. | 0 |
+| at risk from ... | 面临 ... 风险的 | As the female is a hole-nester, she is vulnerable to predators such as stoats and possums during the breeding season, and eggs and chicks will also be **at risk from** rats. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as well as ... | 除 ... 之外还 | They can find suitable food in pine forest **as well as** native forest. | 0 |
 
 # 同义改写
 

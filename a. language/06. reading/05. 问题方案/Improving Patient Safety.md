@@ -77,18 +77,25 @@ Innovation
 
 # 短语
 
-| 短语                         | 释义                     | 语块                                                              | 评分  |
-| -------------------------- | ---------------------- | --------------------------------------------------------------- | --- |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | private sector | 私营部门 | a designer in the **private sector** | 0 |
-| (be) commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
-| applying the house design | 套用公司内部的标准设计 | the company's design team **applying the house design** | 0 |
-| adequately address ... | 充分解决 ... | cannot **adequately address** the needs of the wide variety of patients | 0 |
 | lengthy debates | 冗长的辩论 | the basis for **lengthy debates** | 0 |
-| regulatory authorities | 监管机构 | many **regulatory authorities** do not have the resources | 0 |
-| a practical context | 实际应用场景 | the use of packaging in **a practical context** | 0 |
 | prohibitive size | 令人望而却步的尺寸 | due to its **prohibitive size** | 0 |
+| a practical context | 实际应用场景 | the use of packaging in **a practical context** | 0 |
+| regulatory authorities | 监管机构 | many **regulatory authorities** do not have the resources | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| adequately address ... | 充分解决 ... | cannot **adequately address** the needs of the wide variety of patients | 0 |
+| applying the house design | 套用公司内部的标准设计 | the company's design team **applying the house design** | 0 |
+| (be) commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | why ... when ... | 为什么 ..., 明明 ... | **why** are company details towards the beginning of a leaflet **when** what might be more vital for the patient is that the medicine should not be taken with alcohol | 0 |
 | what ... is that ... | ... 的关键在于 ... | **what** might be more vital for the patient **is that** the medicine should not be taken with alcohol | 0 |
+
 | 题目表达 | 原文表达 |
 | --- | --- |
 

@@ -73,25 +73,37 @@ Cheng and Wang then replicated these results in a second study, during which the
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| point to ... | 表明 ... | Theories focusing on the evolution of laughter **point to** it as an important adaptation for social communication. | 0 |
-| as expected | 正如预料的那样 | Analysis revealed that, **as expected**, high-status individuals produced more dominant laughs and fewer submissive laughs relative to the low-status individuals. | 0 |
-| when the context allows | 在情境允许时 | In line with predictions, laughers producing dominant laughs were perceived to be significantly higher in status than laughers producing submissive laughs. 'This was particularly true for low-status individuals, who were rated as significantly higher in status when displaying a dominant versus submissive laugh,' Oveis and colleagues note. 'Thus, by strategically displaying more dominant laughter **when the context allows**, low-status individuals may achieve higher status in the eyes of others.' However, high-status individuals were rated as high-status whether they produced their natural dominant laugh or tried to do a submissive one. | 0 |
 | neutral feelings | 中性情绪 | The students then were randomly assigned to watch a video clip eliciting either humour, contentment, or **neutral feelings**. | 0 |
+| significantly more time | 明显更多的时间 | Bean video ended up spending **significantly more time** working on the task, making twice as many predictions as the other two groups. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | pick up | 学会 | In doing so, he **picked up** on a quality of laughter that is now interesting researchers: a simple 'haha' communicates a remarkable amount of socially relevant information. | 1 |
-| pick up on ... | 注意到 ... | In doing so, he **picked up on** a quality of laughter that is now interesting researchers: a simple 'haha' communicates a remarkable amount of socially relevant information. | 0 |
+| cross out | 划掉 | First, the students performed a tedious task in which they had to **cross out** every instance of the letter 'e' over two pages of text. | 0 |
+| point to ... | 表明 ... | Theories focusing on the evolution of laughter **point to** it as an important adaptation for social communication. | 0 |
 | serve as ... | 充当 ... | Researchers have also found that different types of laughter **serve as** codes to complex human social hierarchies. | 0 |
+| quit the task | 停止执行任务 | Participants were allowed to **quit the task** at any point. | 0 |
+| pick up on ... | 注意到 ... | In doing so, he **picked up on** a quality of laughter that is now interesting researchers: a simple 'haha' communicates a remarkable amount of socially relevant information. | 0 |
+| (be) required in ... | 在 ... 中是必需的 | The students then completed a task **requiring persistence in** which they were asked to guess the potential performance of employees based on provided profiles, and were told that making 10 correct assessments in a row would lead to a win. | 0 |
 | (be) influenced by ... | 受 ... 影响的 | A team led by Christopher Oveis from the University of California, San Diego, found that high-status individuals had different laughs from low-status individuals, and that strangers' judgements of an individual's social status were **influenced by** the dominant or submissive quality of their laughter. | 0 |
 | (be) perceived to be ... | 被认为是 ... | In line with predictions, laughers producing dominant laughs were **perceived to be** significantly higher in status than laughers producing submissive laughs. 'This was particularly true for low-status individuals, who were rated as significantly higher in status when displaying a dominant versus submissive laugh,' Oveis and colleagues note. 'Thus, by strategically displaying more dominant laughter when the context allows, low-status individuals may achieve higher status in the eyes of others.' However, high-status individuals were rated as high-status whether they produced their natural dominant laugh or tried to do a submissive one. | 1 |
-| cross out | 划掉 | First, the students performed a tedious task in which they had to **cross out** every instance of the letter 'e' over two pages of text. | 0 |
-| (be) required in ... | 在 ... 中是必需的 | The students then completed a task **requiring persistence in** which they were asked to guess the potential performance of employees based on provided profiles, and were told that making 10 correct assessments in a row would lead to a win. | 0 |
-| quit the task | 停止执行任务 | Participants were allowed to **quit the task** at any point. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in a row | 连续地 | The students then completed a task requiring persistence in which they were asked to guess the potential performance of employees based on provided profiles, and were told that making 10 correct assessments **in a row** would lead to a win. | 1 |
-| significantly more time | 明显更多的时间 | Bean video ended up spending **significantly more time** working on the task, making twice as many predictions as the other two groups. | 0 |
-| as early as ... | 早在 ... 时 | Humans start developing a sense of humour **as early as** six weeks old, when babies begin to laugh and smile in response to stimuli. | 0 |
+| as expected | 正如预料的那样 | Analysis revealed that, **as expected**, high-status individuals produced more dominant laughs and fewer submissive laughs relative to the low-status individuals. | 0 |
 | In doing ... | 在做 ... 时 | **In doing** so, he picked up on a quality of laughter that is now interesting researchers: a simple 'haha' communicates a remarkable amount of socially relevant information. | 0 |
+| as early as ... | 早在 ... 时 | Humans start developing a sense of humour **as early as** six weeks old, when babies begin to laugh and smile in response to stimuli. | 0 |
 | a remarkable amount of ... | 相当大量的 ... | In doing so, he picked up on a quality of laughter that is now interesting researchers: a simple 'haha' communicates **a remarkable amount of** socially relevant information. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| when the context allows | 在情境允许时 | In line with predictions, laughers producing dominant laughs were perceived to be significantly higher in status than laughers producing submissive laughs. 'This was particularly true for low-status individuals, who were rated as significantly higher in status when displaying a dominant versus submissive laugh,' Oveis and colleagues note. 'Thus, by strategically displaying more dominant laughter **when the context allows**, low-status individuals may achieve higher status in the eyes of others.' However, high-status individuals were rated as high-status whether they produced their natural dominant laugh or tried to do a submissive one. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | provide AAA with BBB | 向 AAA 提供 BBB | Like other human emotions and expressions, laughter and humour **provide psychological scientists with** rich resources for studying human psychology, ranging from the development of language to the neuroscience of social perception. | 0 |
 | distract AAA from BBB | 使 AAA 从 BBB 分心 | 'Although humour has been found to help relieve stress and facilitate social relationships, the traditional view of task performance implies that individuals should avoid things such as humour that may **distract them from** the accomplicontentmentshment of task goals,' Cheng and Wang conclude. 'We suggest that humour is not only enjoyable but more importantly, energising.' | 0 |
 

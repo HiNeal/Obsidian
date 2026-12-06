@@ -114,23 +114,29 @@ Sporting arenas have always been central to the life and culture of cities. In e
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| blueprint for ... | ... 的蓝本 | There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have become a **blueprint for** many other stadiums in the world. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | cater to ... | 迎合 ... | This opens the space up to families and a wider cross-section of society, instead of **catering only to** sportspeople and supporters. | 1 |
+| bring together | 整合 | The stadium of today now **brings together** multiple functions, thus helping cities to create a sustainable future. | 0 |
+| contribute to ... | 促成 ... | These factors mean that they may not be as accessible to the general public, require more energy to run and **contribute to** urban heat. | 0 |
+| transform into ... | 转变成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 0 |
+| (be) central to ... | 对 ... 至关重要的 | Sporting arenas have always been **central to** the life and culture of cities. | 0 |
+| (be) intended for ... | 打算用于 ... 的 | There are many similarities between modern stadiums and the ancient amphitheatres **intended for** games. | 0 |
 | (be) regarded with ... | 被以 ... 的态度看待 | Today, however, stadiums are **regarded with** growing scepticism. | 1 |
 | (be) emblematic of ... | 象征 ... 的 | Even today, architects and planners are finding new ways to adapt the mono-functional sports arenas which became **emblematic of** modernisation during the 20th century. | 1 |
-| transform into ... | 转变成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 0 |
-| (be) transformed into ... | 被改造成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 1 |
-| return ... to its original use | 使 ... 恢复原来的用途 | With the growing interest in conservation during the 19th century, it was converted back into an arena for the staging of bullfights, thereby **returning the structure to its original use** as a venue for public spectacles. | 0 |
-| (be) converted back into ... | 被转换回 ... | With the growing interest in conservation during the 19th century, it was **converted back into** an arena for the staging of bullfights, thereby returning the structure to its original use as a venue for public spectacles. | 1 |
-| (be) intended for ... | 打算用于 ... 的 | There are many similarities between modern stadiums and the ancient amphitheatres **intended for** games. | 0 |
-| contribute to ... | 促成 ... | These factors mean that they may not be as accessible to the general public, require more energy to run and **contribute to** urban heat. | 0 |
 | (be) accessible to ... | 向 ... 开放的 | These factors mean that they may not be as **accessible to** the general public, require more energy to run and contribute to urban heat. | 0 |
-| serve a function beyond ... | 发挥超出 ... 的作用 | There's a growing trend for stadiums to be equipped with public spaces and services that **serve a function beyond** sport, such as hotels, retail outlets, conference centres, restaurants and bars, children's playgrounds and green space. | 0 |
+| (be) transformed into ... | 被改造成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 1 |
 | become a blueprint for ... | 成为 ... 的蓝本 | There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have **become a blueprint for** many other stadiums in the world. | 0 |
-| blueprint for ... | ... 的蓝本 | There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have become a **blueprint for** many other stadiums in the world. | 0 |
-| (be) central to ... | 对 ... 至关重要的 | Sporting arenas have always been **central to** the life and culture of cities. | 0 |
-| bring together | 整合 | The stadium of today now **brings together** multiple functions, thus helping cities to create a sustainable future. | 0 |
+| serve a function beyond ... | 发挥超出 ... 的作用 | There's a growing trend for stadiums to be equipped with public spaces and services that **serve a function beyond** sport, such as hotels, retail outlets, conference centres, restaurants and bars, children's playgrounds and green space. | 0 |
+| (be) converted back into ... | 被转换回 ... | With the growing interest in conservation during the 19th century, it was **converted back into** an arena for the staging of bullfights, thereby returning the structure to its original use as a venue for public spectacles. | 1 |
+| return ... to its original use | 使 ... 恢复原来的用途 | With the growing interest in conservation during the 19th century, it was converted back into an arena for the staging of bullfights, thereby **returning the structure to its original use** as a venue for public spectacles. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | open AAA up to BBB | 向 BBB 开放 AAA | This **opens the space up to** families and a wider cross-section of society, instead of catering only to sportspeople and supporters. | 0 |
 | supply AAA percent of BBB | 提供 BBB 的百分之 AAA | This reduces the annual output of carbon dioxide by 660 tons and **supplies up to 80 percent of** the surrounding area when the stadium is not in use. | 0 |
 

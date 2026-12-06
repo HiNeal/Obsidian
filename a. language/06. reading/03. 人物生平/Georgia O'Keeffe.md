@@ -99,17 +99,29 @@ The last two decades of the artist's life were ==relatively== ==unproductive== a
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| cattle breeders | 牛的繁育者 | Born in 1887 near Sun Prairie, Wisconsin to **cattle breeders** Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six siblings. | 1 |
-| while the second | 而第二个 | O'Keeffe eventually owned two homes in New Mexico - the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, **while the second**, used as her winter residence, was in the small town of Abiquiú. | 0 |
-| a wealth of ... | 丰富的 ... | While both locales provided **a wealth of** imagery for her paintings, one feature of the Abiquiú house - the large walled patio with its black door - was particularly inspirational. | 0 |
 | ups and downs | 起起落落 | These **ups and downs** presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure. | 1 |
-| (be) true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
+| cattle breeders | 牛的繁育者 | Born in 1887 near Sun Prairie, Wisconsin to **cattle breeders** Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six siblings. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | make one's way | 闯出自己的道路 | By the time she graduated from high school in 1905, she had determined to **make her way** as an artist. | 0 |
+| (be) true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a wealth of ... | 丰富的 ... | While both locales provided **a wealth of** imagery for her paintings, one feature of the Abiquiú house - the large walled patio with its black door - was particularly inspirational. | 0 |
 | over the course of ... | 在 ... 期间 | The ups and downs of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken **over the course of** twenty years (1917-37). | 0 |
-| contrast between AAA and BBB | AAA 与 BBB 之间的对比 | Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the **contrasts between convex and** concave surfaces, and solid and open spaces. | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| while the second | 而第二个 | O'Keeffe eventually owned two homes in New Mexico - the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, **while the second**, used as her winter residence, was in the small town of Abiquiú. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | derive AAA from BBB | 从 BBB 获得 AAA | O'Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who **derive inspiration from** these very American images. | 0 |
+| contrast between AAA and BBB | AAA 与 BBB 之间的对比 | Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the **contrasts between convex and** concave surfaces, and solid and open spaces. | 1 |
 
 # 同义改写
 

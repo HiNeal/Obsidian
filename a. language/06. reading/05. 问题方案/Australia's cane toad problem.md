@@ -59,14 +59,20 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | introduction of ... | ... 的引入 | The lesson that can be learned from the **introduction of** cane toads is important. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 0 |
 | (be) available at ... | 在 ... 可获得的 | Modern pesticides were not developed until the 1940s, so farmers had to use what was **available at** the time. | 0 |
 | (be) wrong to think that ... | 错误地认为 ... 的 | It is **wrong to think that** such an awful biological event could not be repeated. | 0 |
-| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 0 |
-| more than ... | 超过 ... | Average-sized adults are 10-15 cm long and weigh **more than** a kilo. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for ... use | 供 ... 使用 | A promising replacement **for copper and arsenic was the use** of biological control. | 0 |
+| more than ... | 超过 ... | Average-sized adults are 10-15 cm long and weigh **more than** a kilo. | 0 |
 
 # 同义改写
 

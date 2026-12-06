@@ -57,17 +57,23 @@ F    Greg Spotts from Los Angeles (LA) in the USA is chief sustainability offi
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | seep up | 向上渗出 | B In Miami Beach, Florida, USA, seawater isn't just breaching the island city's walls, it's **seeping up** through the ground, so the only way to save the city is to lift it up above sea level. | 1 |
+| adapt to ... | 适应 ... | Rather than fighting against it, one project is helping communities **adapt to** salt-affected soils. | 0 |
 | adjust to ... | 适应 ... | She knows that they're essential and that the job is far from over. 'We know that in 20, 30, 40 years, we'll need to go back in there and **adjust to** the changing environment,' she says. | 0 |
 | start out with ... | 以 ... 开始 | So, Wetlands International **started out with** a different approach, building semi-permeable dams, made from bamboo poles and brushwood, to mimic the role of mangrove roots and create favourable conditions for mangroves to grow back naturally. | 0 |
 | (be) vulnerable to ... | 易受 ... 伤害的 | E Bangladesh is especially **vulnerable to** climate change. | 0 |
-| adapt to ... | 适应 ... | Rather than fighting against it, one project is helping communities **adapt to** salt-affected soils. | 0 |
-| in the meantime | 在此期间 | **In the meantime**, ice caps would continue to melt and sea levels rise. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as much as ... | 和 ... 一样多 | Starting in the lowest and most vulnerable neighbourhoods, roads have been raised by **as much as** 61 centimetres. | 0 |
-| as part of ... | 作为 ... 的一部分 | The elevation work was carried out **as part of** Miami Beach's ambitious but much-needed stormwater-management programme. | 0 |
+| in the meantime | 在此期间 | **In the meantime**, ice caps would continue to melt and sea levels rise. | 1 |
 | the majority of ... | ... 的大多数 | But Susanna Tol of the not-for-profit organisation Wetlands International says that, while hugely popular, **the majority of** mangrove-planting projects fail. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as part of ... | 作为 ... 的一部分 | The elevation work was carried out **as part of** Miami Beach's ambitious but much-needed stormwater-management programme. | 0 |
 
 # 同义改写
 

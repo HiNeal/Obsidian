@@ -85,26 +85,35 @@ The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an internati
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| obsession with ... | 对 ... 的痴迷 | The ITDP regrets Africa's **obsession with** metros. 'With a metro, an international firm will often just parachute in its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stand by | 随时待命 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
+| swell by ... | 增长了 ... | Its population has increased eightfold since 1980 and **swells by** half a million people every year. | 1 |
+| queue for ... | 排队等候 ... | It is not unusual for cars and minibuses to **queue for** 20 minutes at a key intersection. | 0 |
+| refuse to ... | 拒绝 ... | He says it is not perfect, though, complaining that drivers often **refuse to** turn on the air conditioning to save fuel. | 1 |
+| look after ... | 照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
+| (be) due to ... | 由 ... 造成的 | Construction on both routes is **due to** start imminently. | 0 |
+| parachute in ... | 从外部直接引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
+| cut ... by two-thirds | 把 ... 削减三分之二 | He takes the bus every day and it has **cut his journey time by two-thirds**. | 0 |
+| (be) separate from ... | 与 ... 分开的 | The DART bus rapid transit (BRT) system runs on bus lanes **separated from** other traffic, mostly in the middle of the road to reduce stoppages. | 0 |
+| (be) transformational for ... | 对 ... 带来巨大变革的 | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will look after tickets, fare collection and IT …Bus rapid transit has been **transformational for** Dar es Salaam. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | four out of five | 每五个中有四个 | Today, **four out of five** of its people live in single-storey informal settlements on the spreading edges of the city, where the journey to and from the centre regularly takes over two hours. | 0 |
-| queue for ... | 排队等候 ... | It is not unusual for cars and minibuses to **queue for** 20 minutes at a key intersection. | 0 |
-| obsession with ... | 对 ... 的痴迷 | The ITDP regrets Africa's **obsession with** metros. 'With a metro, an international firm will often just parachute in its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 0 |
-| swell by ... | 增长了 ... | Its population has increased eightfold since 1980 and **swells by** half a million people every year. | 1 |
-| (be) separate from ... | 与 ... 分开的 | The DART bus rapid transit (BRT) system runs on bus lanes **separated from** other traffic, mostly in the middle of the road to reduce stoppages. | 0 |
-| cut ... by two-thirds | 把 ... 削减三分之二 | He takes the bus every day and it has **cut his journey time by two-thirds**. | 0 |
-| refuse to ... | 拒绝 ... | He says it is not perfect, though, complaining that drivers often **refuse to** turn on the air conditioning to save fuel. | 1 |
-| stand by | 随时待命 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
-| parachute in ... | 从外部直接引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
-| look after ... | 照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
-| (be) transformational for ... | 对 ... 带来巨大变革的 | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will look after tickets, fare collection and IT …Bus rapid transit has been **transformational for** Dar es Salaam. | 1 |
 | on the periphery | 在边缘地带 | Nearly all the expansion is happening **on the periphery**, and nearly all takes place informally without any agreed strategy. | 1 |
 | to high standards | 按高标准 | All phases are being planned **to high standards** and, once complete, a third of city residents will be within a short walk of the BRT network. | 0 |
-| in the context of ... | 在 ... 的背景下 | A single suburban rail line serves residents in a few areas to the south but is tiny **in the context of** the wider city. | 0 |
-| (be) due to ... | 由 ... 造成的 | Construction on both routes is **due to** start imminently. | 0 |
-| due to ... | 由于 ... | Construction on both routes is **due to** start imminently. | 0 |
 | within the space of ... | 在 ... 这段时间内 | Phase IV, towards Bagamoyo in the north, is in the preliminary design stage. 'Much of the city will have access to a world-class transport system **within the space of** a few years,' says Chris Kost, the Africa director of ITDP (the Institute for Transportation and Development Policy). | 0 |
 | within a short walk of ... | 距离 ... 步行不远 | All phases are being planned to high standards and, once complete, a third of city residents will be **within a short walk of** the BRT network. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| due to ... | 由于 ... | Construction on both routes is **due to** start imminently. | 0 |
+| in the context of ... | 在 ... 的背景下 | A single suburban rail line serves residents in a few areas to the south but is tiny **in the context of** the wider city. | 0 |
 
 # 同义改写
 

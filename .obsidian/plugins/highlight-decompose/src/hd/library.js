@@ -1,4 +1,4 @@
-const { isChunkHeader } = require("../shared/headers");
+const { isChunkHeader, isPhraseCategoryHeader } = require("../shared/headers");
 const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
@@ -77,10 +77,10 @@ function parseTables(content, path) {
     const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
     const wordIdx = isChunkHeader(header[0]) ? 1 : 0; // 意群列在首列时词在第 2 列
     const decompCol = detailColumn(header) >= 0 ? detailColumn(header)
-      : (libraryKind(path) || articleNotePath(path)) && /单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) ? header.indexOf("释义") : -1;
+      : (libraryKind(path) || articleNotePath(path)) && (/单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) || isPhraseCategoryHeader(header[wordIdx])) ? header.indexOf("释义") : -1;
     if (decompCol < 0) continue;
     const isMeaning = header[decompCol] === "释义";
-    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
+    const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || isPhraseCategoryHeader(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
     const memoryCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("记忆") : -1;
     const chunkCol = header.findIndex((h, i) => i !== wordIdx && (h === "短语" || isChunkHeader(h)));

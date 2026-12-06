@@ -48,32 +48,44 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| idea for ... | 对 ... 的构想 | Of all the **ideas for** improving education, few are as simple or attractive as reducing the number of pupils per teacher. | 1 |
 | low end | 低端 | Because drop-outs generally come from the **low end** of the achievement distribution, a reduction in the drop-out rate could be expected to pull down average test scores. | 0 |
-| achievement distribution | 成绩分布 | Because drop-outs generally come from the low end of the **achievement distribution**, a reduction in the drop-out rate could be expected to pull down average test scores. | 0 |
-| curricular materials | 课程教学材料 | Few teachers received any special training for working with small classes, and there were no new **curricular materials**. | 0 |
-| an array of ... | 一系列 ... | Jeremy Finn of New York University and Charles Achilles of Eastern Michigan University found evidence for '**an array of** benefits of small classes'. | 0 |
-| pilot study | 试点研究 | Wisconsin's Student Achievement Guarantee in Education (SAGE) was a five-year **pilot study** to do some of the groundwork for a major project. | 1 |
 | steep drop | 急剧下降 | These reveal that there were **steep drops** in pupil-teacher ratios between 1969 and 1997, but no significant gains in academic performance. | 0 |
+| pilot study | 试点研究 | Wisconsin's Student Achievement Guarantee in Education (SAGE) was a five-year **pilot study** to do some of the groundwork for a major project. | 1 |
+| idea for ... | 对 ... 的构想 | Of all the **ideas for** improving education, few are as simple or attractive as reducing the number of pupils per teacher. | 1 |
+| low end of ... | ... 的低端 | Because drop-outs generally come from the **low end of the achievement distribution**, a reduction in the drop-out rate could be expected to pull down average test scores. | 0 |
 | minuscule gains | 微小的收益 | But the California initiative shows that reductions made with too little forethought can yield **minuscule gains**. | 0 |
 | solid information | 可靠的信息 | Administrators need **solid information** before they can make sensible policy decisions. | 0 |
+| steep drop in ... | ... 的急剧下降 | These reveal that there were **steep drops in pupil-teacher ratios** between 1969 and 1997, but no significant gains in academic performance. | 0 |
+| competing proposals | 相互竞争的提案 | Unlike **competing proposals** for reform, class-size reductions rarely elicit huge outcries or involve structural change. | 0 |
+| curricular materials | 课程教学材料 | Few teachers received any special training for working with small classes, and there were no new **curricular materials**. | 0 |
+| achievement distribution | 成绩分布 | Because drop-outs generally come from the low end of the **achievement distribution**, a reduction in the drop-out rate could be expected to pull down average test scores. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | drop in | 顺道拜访 | These reveal that there were steep **drops in** pupil-teacher ratios between 1969 and 1997, but no significant gains in academic performance. | 1 |
 | pull down | 拉低 | Because drop-outs generally come from the low end of the achievement distribution, a reduction in the drop-out rate could be expected to **pull down** average test scores. | 0 |
-| (be) assigned to ... | 被分配到 ... | To ensure that teaching quality did not differ, teachers were randomly **assigned to** small and regular-size classrooms. | 0 |
 | ensure that | 确保 | To **ensure that** teaching quality did not differ, teachers were randomly assigned to small and regular-size classrooms. | 0 |
 | return to ... | 回到 ... | He argues that STAR does not prove that gains persist long after students **return to** regular classes. | 0 |
 | cave in to ... | 屈服于 ... | Hanushek and others have also shown that during the study too many children moved from regular to small classes, probably because school personnel **caved in to parent demands**. | 0 |
+| come out of ... | 从 ... 中出来 | Similarly, establishing special 'charter' schools involves privileging some schools over others, with the credits provided usually **coming out of** the budgets of struggling local schools. | 1 |
 | argue against ... | 反对 ... | STAR and SAGE have made it hard to **argue against** reducing class sizes. | 0 |
-| competing proposals | 相互竞争的提案 | Unlike **competing proposals** for reform, class-size reductions rarely elicit huge outcries or involve structural change. | 0 |
+| (be) assigned to ... | 被分配到 ... | To ensure that teaching quality did not differ, teachers were randomly **assigned to** small and regular-size classrooms. | 0 |
 | arouse the anger of ... | 引起 ... 的愤怒 | The testing of educators, by contrast, generally **arouses the anger of unions**. | 0 |
 | ensure a level playing field | 确保公平竞争的环境 | Another reason for discounting those data is the difficulty of **ensuring a level playing field**. | 0 |
-| steep drop in ... | ... 的急剧下降 | These reveal that there were **steep drops in pupil-teacher ratios** between 1969 and 1997, but no significant gains in academic performance. | 0 |
-| low end of ... | ... 的低端 | Because drop-outs generally come from the **low end of the achievement distribution**, a reduction in the drop-out rate could be expected to pull down average test scores. | 0 |
-| by contrast | 相比之下 | The testing of educators, **by contrast**, generally arouses the anger of unions. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| an array of ... | 一系列 ... | Jeremy Finn of New York University and Charles Achilles of Eastern Michigan University found evidence for '**an array of** benefits of small classes'. | 0 |
 | statistically significant | 统计上显著的 | Researchers found a **statistically significant** achievement advantage in reading, writing and mathematics for students in classes that had been reduced to 20. | 0 |
-| come out of ... | 从 ... 中出来 | Similarly, establishing special 'charter' schools involves privileging some schools over others, with the credits provided usually **coming out of** the budgets of struggling local schools. | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| by contrast | 相比之下 | The testing of educators, **by contrast**, generally arouses the anger of unions. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | assign AAA to BBB | 把 AAA 分配给 BBB | To ensure that teaching quality did not differ, teachers were randomly **assigned to** small and regular-size classrooms. | 1 |
 
 # 同义改写

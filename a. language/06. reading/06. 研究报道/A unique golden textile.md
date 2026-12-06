@@ -77,21 +77,30 @@ F Spending four years to produce a single piece of cloth is hardly ==practical==
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| properties of ... | ... 的特性 | C Researchers have long been intrigued by the unique **properties of** spider silk. | 1 |
-| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
-| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
 | melting point | 熔点 | Kevlar is resistant to wear, tear and heat and has virtually no **melting point**. | 0 |
+| properties of ... | ... 的特性 | C Researchers have long been intrigued by the unique **properties of** spider silk. | 1 |
+| tensile strength of ... | ... 的抗拉强度 | But the **tensile strength of** spider silk is even greater than Kevlar's aramid filaments and higher than that of high-grade steel. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| get closer to ... | 越来越接近 ... | "Every year we **get closer to** mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
+| (be) famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
+| have a habit of ... | 有做 ... 的习惯 | Unlike silkworms—easy to raise in captivity—spiders **have a habit of** biting off each other's heads when housed together. | 0 |
 | (be) resistant to ... | 抵抗 ... 的 | Kevlar is **resistant to** wear, tear and heat and has virtually no melting point. | 1 |
 | (be) intrigued by ... | 对 ... 感兴趣的 | C Researchers have long been **intrigued by** the unique properties of spider silk. | 0 |
-| have a habit of ... | 有做 ... 的习惯 | Unlike silkworms—easy to raise in captivity—spiders **have a habit of** biting off each other's heads when housed together. | 0 |
-| (be) famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
-| get closer to ... | 越来越接近 ... | "Every year we **get closer to** mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
 | (be) content with ... | 满足于 ... 的 | "Every year we get closer to mass production, but we're not there yet." For now, we must be **content with** one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
-| tensile strength of ... | ... 的抗拉强度 | But the **tensile strength of** spider silk is even greater than Kevlar's aramid filaments and higher than that of high-grade steel. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
 | partly successful | 只部分成功的 | Several groups have inserted spider genes into bacteria and even goats to make silk, but results have been only **partly successful**. | 0 |
 | on display at ... | 在 ... 展出 | A A rare textile made from the silk of more than a million wild spiders has been **on display at** the American Museum of Natural History in New York City. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
 
 # 同义改写
 

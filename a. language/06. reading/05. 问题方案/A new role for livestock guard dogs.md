@@ -52,12 +52,21 @@ G    The evidence so far, however, ==indicates== that these consequences aren'
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | extent of ... | ... 的程度 | The **extent of** this problem isn't known, but the consequences are clear in Namibia. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | chase away | 赶走 | If necessary, they will **chase away** predators, but often their mere presence is sufficient. 'Their initial training is to make them understand that livestock is going to be their life,' says Dan Macon, a shepherd with three guard dogs. 'A fluffy white puppy is fun to be around, but too much human affection makes it a great dog for guarding the front porch, rather than a great livestock guard dog.' | 0 |
 | take ... with a pinch of salt | 对 ... 持保留态度 | such self-reported results must be **taken with a pinch of salt** | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | including ... | 包括 ... | They have been found to spread diseases to wild animals, **including** endangered Ethiopian wolves. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | compete with AAA for BBB | 与 AAA 竞争 BBB | They may also **compete with other carnivores for** food. | 1 |
 
 # 同义改写

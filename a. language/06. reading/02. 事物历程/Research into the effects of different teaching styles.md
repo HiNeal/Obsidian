@@ -31,9 +31,12 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | little agreement about ... | 对 ... 几乎未达成一致意见 | First of all, there was **little agreement about** what constituted 'good' teaching or who the good teachers were. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | no sooner AAA than BBB | 刚一 AAA 就 BBB | No **sooner** had one investigator found a relationship which appeared to be significant, than another discovered the opposite effect. | 0 |
 
 # 同义改写

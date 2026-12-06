@@ -88,15 +88,24 @@ But Kudla didn't want to ==reveal== which species were in his team's sights, bec
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| desirable traits | 理想性状 | And sometimes the desirable mutations come with less **desirable traits**. | 1 |
 | licence for ... | ... 的许可 | But she adds that taking the work further would be expensive because of the need to pay for a **licence for** the CRISPR technology and get regulatory approval. | 1 |
+| desirable traits | 理想性状 | And sometimes the desirable mutations come with less **desirable traits**. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| pass down | 传下去 | * mutations: changes in an organism's genetic structure that can be **passed down** to later generations | 0 |
 | triple the size | 使大小增至原来的三倍 | For instance, they **tripled the size** of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per truss by editing another called MULTIFLORA. | 0 |
 | (be) similar to ... | 与 ... 相似的 | This fruit looks **similar to** the closely related Cape gooseberry (Physalis peruviana). | 1 |
-| pass down | 传下去 | * mutations: changes in an organism's genetic structure that can be **passed down** to later generations | 0 |
-| all over again | 重新来过 | Now two separate teams in Brazil and China have done it **all over again** in less than three years. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | even as ... | 就在 ... 的同时 | By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive **even as** the planet warms. | 0 |
+| all over again | 重新来过 | Now two separate teams in Brazil and China have done it **all over again** in less than three years. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | catapult AAA into BBB | 使 AAA 迅速进入 BBB | The three teams already have their eye on other plants that could be '**catapulted into** the mainstream', including foxtail, oat-grass and cowpea. | 1 |
 
 # 同义改写

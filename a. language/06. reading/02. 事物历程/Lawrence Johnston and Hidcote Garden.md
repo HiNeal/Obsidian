@@ -65,31 +65,43 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the National Trust | 国民信托组织(英国自然名胜古迹保护机构) | Today, **the National Trust** in the UK administers hundreds of public gardens, but sixty-odd years ago there was only one: Hidcote Manor near the English village of Chipping Campden. | 0 |
-| sixty-odd | 六十多 | Today, the National Trust in the UK administers hundreds of public gardens, but **sixty-odd** years ago there was only one: Hidcote Manor near the English village of Chipping Campden. | 0 |
-| public season | 公众开放季 | In 1949, Hidcote attracted a mere 600 visitors and took only £30 during its first **public season**. | 0 |
-| entrance tickets | 门票 | Nowadays, Hidcote is famous worldwide as a masterpiece of design and planting, attracting 150,000 visitors and raising nearly £1 million annually from **entrance tickets**. | 0 |
-| dwell on ... | 详述 ... | These documents are a rarity in other ways too, for they never **dwell on** the issues typically addressed in diaries—relationships, loves, and longings. | 0 |
-| be ranked beside ... | 与 ... 齐名 | At that time, Johnston may rightly **be ranked beside** Harold Nicolson and Vita Sackville-West, creators of Sissinghurst, his garden's only surviving equal. | 0 |
-| nothing of the sort | 完全没有这类东西, 根本没有这回事 | He knew that for the gardens to be a commercial success, he needed to extend areas of most interest to the general public, so he introduced new plants and a Mediterranean Bank where Johnston had planted **nothing of the sort**, while retaining the superb structure of avenues and evergreen rooms. | 0 |
-| hail AAA as BBB | 把 AAA 盛赞为 BBB | When the important designer Russell Page visited Hidcote in 1934, he **hailed the half-hardy plants in the summer house as** one of the highlights. | 0 |
 | summer house | 凉亭, 避暑小屋 | When the important designer Russell Page visited Hidcote in 1934, he hailed the half-hardy plants in the **summer house** as one of the highlights. | 0 |
+| public season | 公众开放季 | In 1949, Hidcote attracted a mere 600 visitors and took only £30 during its first **public season**. | 0 |
+| lengthy lists | 长长的清单, 冗长的名单 | At their heart, though, these are useful documents containing, for example, **lengthy lists** of those who might one day be of service around the estate, including local stonemasons and glaziers, or repairers of broken china from as far away as France. | 0 |
+| entrance tickets | 门票 | Nowadays, Hidcote is famous worldwide as a masterpiece of design and planting, attracting 150,000 visitors and raising nearly £1 million annually from **entrance tickets**. | 0 |
+| fashionable guess | 流行的猜测, 时兴的臆测 | I do not believe the **fashionable guess** that Johnston was informed by books on contemporary design by Britain’s Thomas Mawson, an altogether less innovative mind. | 0 |
+| the National Trust | 国民信托组织(英国自然名胜古迹保护机构) | Today, **the National Trust** in the UK administers hundreds of public gardens, but sixty-odd years ago there was only one: Hidcote Manor near the English village of Chipping Campden. | 0 |
+| nothing of the sort | 完全没有这类东西, 根本没有这回事 | He knew that for the gardens to be a commercial success, he needed to extend areas of most interest to the general public, so he introduced new plants and a Mediterranean Bank where Johnston had planted **nothing of the sort**, while retaining the superb structure of avenues and evergreen rooms. | 0 |
+| contemporary tastes | 当代审美, 现代口味 | Today, these may not be easy to source or appealing to **contemporary tastes**. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| dwell on ... | 详述 ... | These documents are a rarity in other ways too, for they never **dwell on** the issues typically addressed in diaries—relationships, loves, and longings. | 0 |
 | pull ... down | 拆除 ... | However, Thomas later removed these plants and **pulled the house down**, fearing that such relatively colourless exhibits would not capture the public's imagination. | 0 |
 | give lectures | 举办讲座, 讲课 | The present head gardener had started **giving lectures** about Hidcote's lost early designs, during which he appealed for memories from his audience. | 0 |
-| appeal for ... | 呼吁 ..., 公开征集 ... | The present head gardener had started giving lectures about Hidcote's lost early designs, during which he **appealed for** memories from his audience. | 0 |
-| even better still | 甚至更好的是, 更妙的是 | They contain invaluable notes regarding the selection of plants and, **even better still**, detailed sketches by Johnston himself showing how the different parts of the garden are related and how those relationships evolve over the seasons. | 0 |
-| at their heart | 在本质上, 归根结底 | **At their heart**, though, these are useful documents containing, for example, lengthy lists of those who might one day be of service around the estate, including local stonemasons and glaziers, or repairers of broken china from as far away as France. | 0 |
-| lengthy lists | 长长的清单, 冗长的名单 | At their heart, though, these are useful documents containing, for example, **lengthy lists** of those who might one day be of service around the estate, including local stonemasons and glaziers, or repairers of broken china from as far away as France. | 0 |
 | be of service | 派得上用场, 有帮助 | At their heart, though, these are useful documents containing, for example, lengthy lists of those who might one day **be of service** around the estate, including local stonemasons and glaziers, or repairers of broken china from as far away as France. | 0 |
+| appeal for ... | 呼吁 ..., 公开征集 ... | The present head gardener had started giving lectures about Hidcote's lost early designs, during which he **appealed for** memories from his audience. | 0 |
 | be seized by ... | 被 ... 抓住(机会等) | This remarkable chance has **been seized by** the Trust to fund crucial repair work on paths and the famous pool, as well as the reconstruction of the old summer house. | 0 |
-| contemporary tastes | 当代审美, 现代口味 | Today, these may not be easy to source or appealing to **contemporary tastes**. | 0 |
-| fashionable guess | 流行的猜测, 时兴的臆测 | I do not believe the **fashionable guess** that Johnston was informed by books on contemporary design by Britain’s Thomas Mawson, an altogether less innovative mind. | 0 |
-| be informed by ... | 受到 ... 的启发, 受 ... 影响 | I do not believe the fashionable guess that Johnston **was informed by** books on contemporary design by Britain’s Thomas Mawson, an altogether less innovative mind. | 0 |
 | contribute to ... | 促成 ... | Johnston’s own origins, the events of his life, and his individual design flair all **contribute to** making Hidcote so unique. | 0 |
+| be informed by ... | 受到 ... 的启发, 受 ... 影响 | I do not believe the fashionable guess that Johnston **was informed by** books on contemporary design by Britain’s Thomas Mawson, an altogether less innovative mind. | 0 |
+| be ranked beside ... | 与 ... 齐名 | At that time, Johnston may rightly **be ranked beside** Harold Nicolson and Vita Sackville-West, creators of Sissinghurst, his garden's only surviving equal. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| sixty-odd | 六十多 | Today, the National Trust in the UK administers hundreds of public gardens, but **sixty-odd** years ago there was only one: Hidcote Manor near the English village of Chipping Campden. | 0 |
+| at their heart | 在本质上, 归根结底 | **At their heart**, though, these are useful documents containing, for example, lengthy lists of those who might one day be of service around the estate, including local stonemasons and glaziers, or repairers of broken china from as far away as France. | 0 |
 | in some respects | 在某些方面 | **In some respects**, Winthrop feared her son's talents for expensive landscape gardening and never allowed him full access to the family's funds. | 0 |
+| even better still | 甚至更好的是, 更妙的是 | They contain invaluable notes regarding the selection of plants and, **even better still**, detailed sketches by Johnston himself showing how the different parts of the garden are related and how those relationships evolve over the seasons. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on the contrary | 恰恰相反 | **On the contrary**, Hidcote is still with us, a living legacy. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hail AAA as BBB | 把 AAA 盛赞为 BBB | When the important designer Russell Page visited Hidcote in 1934, he **hailed the half-hardy plants in the summer house as** one of the highlights. | 0 |
 
 # 同义改写
 

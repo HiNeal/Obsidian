@@ -65,19 +65,31 @@ Roman tunnel projects were carefully planned and carried out. The length of time
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | traces of ... | ... 的痕迹 | **Traces of** such tunnels used to mine gold can still be found at the Dolaucothi mines in Wales. | 1 |
-| not uncommon | 并不少见的 | Progress through hard rock could be very slow, and it was **not uncommon** for tunnels to take years, if not decades, to be built. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | pass on | 传递 | They later **passed on** their knowledge to the Romans, who also used the qanat method to construct water-supply tunnels for agriculture. | 1 |
-| (be) equipped with ... | 配备有 ... 的 | The shafts were **equipped with** handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid. | 0 |
 | pass over | 越过 | The Romans dug tunnels for their roads using the counter-excavation method, whenever they encountered obstacles such as hills or mountains that were too high for roads to **pass over**. | 1 |
-| (be) determined by ... | 由 ... 决定 | When the sole purpose of a tunnel was mineral extraction, construction required less planning, as the tunnel route was **determined by** the mineral vein. | 1 |
 | require less ... | 需要更少的 ... | When the sole purpose of a tunnel was mineral extraction, construction **required less** planning, as the tunnel route was determined by the mineral vein. | 0 |
-| progress through ... | 逐步经过 ... | **Progress through** hard rock could be very slow, and it was not uncommon for tunnels to take years, if not decades, to be built. | 1 |
 | advance through ... | 穿过 ... 前进 | Construction marks left on a Roman tunnel in Bologna show that the rate of **advance through** solid rock was 30 centimeters per day. | 1 |
+| progress through ... | 逐步经过 ... | **Progress through** hard rock could be very slow, and it was not uncommon for tunnels to take years, if not decades, to be built. | 1 |
+| (be) equipped with ... | 配备有 ... 的 | The shafts were **equipped with** handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid. | 0 |
+| (be) determined by ... | 由 ... 决定 | When the sole purpose of a tunnel was mineral extraction, construction required less planning, as the tunnel route was **determined by** the mineral vein. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in use | 在使用中的 | Remarkably, some qanats built by the Persians 2,700 years ago are still **in use** today. | 0 |
+| not uncommon | 并不少见的 | Progress through hard rock could be very slow, and it was **not uncommon** for tunnels to take years, if not decades, to be built. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | if not ... | 即使算不上 ... | **If not**, where are the limits? | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | not only AAA, but also BBB | 不仅 AAA 而且 BBB | This was because the mountain could be excavated **not only** from the tunnel mouths **but also** from shafts. | 0 |
 
 # 同义改写

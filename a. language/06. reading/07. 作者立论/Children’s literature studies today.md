@@ -53,32 +53,41 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| value of ... | ... 的价值 | How is the **value of** the imaginative encounter with the work of literature sustained and honored among such a welter of conflicting interests? | 0 |
-| description of ... | ... 的描述 | Young people’s accounts of what and how they read also enable a more sophisticated **description of** many of the complex processes involved in reading. | 0 |
-| commercial matrix | 商业框架 | promoted within a strong **commercial matrix** | 0 |
-| ideas of consumption | 消费理念 | significantly oriented to **ideas of consumption** | 0 |
-| revolutionary implications | 革命性的意义 | a number with **revolutionary implications** | 0 |
-| a welter of ... | 大量的 ... | among such **a welter of** conflicting interests | 0 |
 | valid point | 有道理的观点 | Lewis makes a further **valid point** when he adds | 0 |
-| accounts of ... | 对 ... 的叙述 | Young people’s **accounts of** what and how they read also enable a more sophisticated description of many of the complex processes involved in reading. | 0 |
+| value of ... | ... 的价值 | How is the **value of** the imaginative encounter with the work of literature sustained and honored among such a welter of conflicting interests? | 0 |
 | key component | 关键组成部分 | visualization is a **key component** of successful reading | 0 |
-| patterns of feelings | 情感模式 | Others respond to the **patterns of feelings** in the story, responding with an emotional connection. | 0 |
+| accounts of ... | 对 ... 的叙述 | Young people’s **accounts of** what and how they read also enable a more sophisticated description of many of the complex processes involved in reading. | 0 |
+| commercial matrix | 商业框架 | promoted within a strong **commercial matrix** | 0 |
 | a humbler approach | 更谦逊的做法 | **A humbler approach** would include asking why the game appeals to the player | 0 |
+| description of ... | ... 的描述 | Young people’s accounts of what and how they read also enable a more sophisticated **description of** many of the complex processes involved in reading. | 0 |
+| encounter with ... | 与 ... 的遭遇 | How is the value of the imaginative **encounter with** the work of literature sustained and honored among such a welter of conflicting interests? | 1 |
+| ideas of consumption | 消费理念 | significantly oriented to **ideas of consumption** | 0 |
+| patterns of feelings | 情感模式 | Others respond to the **patterns of feelings** in the story, responding with an emotional connection. | 0 |
+| revolutionary implications | 革命性的意义 | a number with **revolutionary implications** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | write of ... | 写到 ... | Furthermore, some of those who study children’s literature (and those who **write certain kinds of** children’s books) are less interested in literary values than in the kinds of lessons it can teach- either in terms of creating better children or in terms of serving a particular curriculum. | 0 |
 | allow for ... | 考虑到 ... | (In 2003, the internet search engine Google listed 7,920,000 sites relating to the Harry Potter novels; even **allowing for** duplication and dead ends, that is a number with revolutionary implications.) | 1 |
-| encounter with ... | 与 ... 的遭遇 | How is the value of the imaginative **encounter with** the work of literature sustained and honored among such a welter of conflicting interests? | 1 |
-| run the risk of ... | 冒 ... 的风险 | All descriptions of reading **runs the risk of** solipsism: i.e. this is how I read so this is what reading is for everyone. | 0 |
 | respond to ... | 对 ... 作出回应 | Others **respond to** the patterns of feelings in the story, responding with an emotional connection. | 0 |
-| (be) appealing to ... | 对 ... 有吸引力的 | A humbler approach would include asking why the game **appeals to** the player. | 0 |
 | oriented to ... | 以 ... 为导向 | significantly **oriented to** ideas of consumption | 0 |
 | take into account | 把 ... 考虑在内 | They failed to **take into account** that purpose-built street cafes could not operate in the hot sun without the protective awnings common in older buildings, and would need energy-consuming air conditioning instead, or that its giant car park would feel so unwelcoming that it would put people off getting out of their cars. | 1 |
-| negligibly literary | 几乎没有文学性的 | a message that is **negligibly literary** | 0 |
+| run the risk of ... | 冒 ... 的风险 | All descriptions of reading **runs the risk of** solipsism: i.e. this is how I read so this is what reading is for everyone. | 0 |
+| (be) appealing to ... | 对 ... 有吸引力的 | A humbler approach would include asking why the game **appeals to** the player. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at all | 丝毫 | Nothing grows **at all** in the Lower Ica Valley now. | 0 |
+| a welter of ... | 大量的 ... | among such **a welter of** conflicting interests | 0 |
+| negligibly literary | 几乎没有文学性的 | a message that is **negligibly literary** | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | if not ... | 即使算不上 ... | **If not**, where are the limits? | 0 |
-| when it comes to ... | 当谈到 ... 时 | Children’s insights are even more important **when it comes to** understanding the significance of print literature as one aspect of literary culture. | 0 |
 | in terms of ... | 就 ... 而言 | Barr identifies four primary immigrant enclaves and analyzes their locations **in terms of** the amenities available in the area. | 0 |
+| when it comes to ... | 当谈到 ... 时 | Children’s insights are even more important **when it comes to** understanding the significance of print literature as one aspect of literary culture. | 0 |
 
 # 同义改写
 

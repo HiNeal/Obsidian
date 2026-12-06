@@ -70,15 +70,24 @@ Conclusion
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| piece together | 拼凑起来 | Critics have also pointed out that the 7–38–55 formula is flawed since it was **pieced together** from two different experiments, neither of which involved all three channels (verbal, vocal, and facial). | 0 |
 | interpretation of ... | ... 的解读 | My concern is that **interpretations of** this study have gained such prominence in our pedagogical literature. | 1 |
-| look at ... | 查看 ... | However, a closer **look at** the study reveals several limitations. | 0 |
-| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
-| in contrast to ... | 与 ... 形成对比 | **In contrast to** the ambiguities of language, numbers seem to possess exactness. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | play down | 淡化 | Others try to **play down** the specific percentages, saying that an understanding of the general importance of non-verbal cues is more important. | 0 |
+| look at ... | 查看 ... | However, a closer **look at** the study reveals several limitations. | 0 |
+| piece together | 拼凑起来 | Critics have also pointed out that the 7–38–55 formula is flawed since it was **pieced together** from two different experiments, neither of which involved all three channels (verbal, vocal, and facial). | 0 |
 | place limits on ... | 对 ... 施加限制 | Nonetheless, other textbook authors simply use the numbers without **placing any limits on** their meaning. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in contrast to ... | 与 ... 形成对比 | **In contrast to** the ambiguities of language, numbers seem to possess exactness. | 0 |
 
 # 同义改写
 

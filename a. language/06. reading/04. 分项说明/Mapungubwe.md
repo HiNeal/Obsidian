@@ -99,20 +99,26 @@ G   The kingdom of Mapungubwe was already in decline by the late 13th century,
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| place stress on ... | 给 ... 施加压力 | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
-| (be) located in ... | 位于 ... 的 | **Located in** southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE | 0 |
-| (be) indicated by ... | 由 ... 表明的 | Occupation on the hill dates from the 11th century and the entire complex was surrounded by a wooden palisade, as **indicated by** postholes made in the rock. | 0 |
 | spread out | 散开 | The rest of the community lived in mud and thatch housing **spread out** below the hill, although there is one stone structure here. | 1 |
 | dotted around | 散布在各处的 | There were some grander residences **dotted around** the outskirts of Babandyanalo, and these probably belonged to male relatives of the king. | 1 |
-| (be) made from ... | 由 ... 制成的 | Other discoveries include small jewellery items **made from** locally sourced copper. | 0 |
 | (be) dated to ... | 被断定属于 ... 时期的 | These objects were all found at the royal burial site and **date to** c. | 0 |
+| (be) made from ... | 由 ... 制成的 | Other discoveries include small jewellery items **made from** locally sourced copper. | 0 |
+| place stress on ... | 给 ... 施加压力 | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
+| (be) located in ... | 位于 ... 的 | **Located in** southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE | 0 |
 | (be) opposed to ... | 反对 ... 的 | They are the first known indicators that gold had an intrinsic value of its own (as **opposed to** that of a currency) in southern Africa. | 0 |
-| at its heart | 在其核心 | The area controlled by the rulers of Mapungubwe had **at its heart** a large sandstone plateau, which was easily defended due to its inaccessibility. | 0 |
+| (be) indicated by ... | 由 ... 表明的 | Occupation on the hill dates from the 11th century and the entire complex was surrounded by a wooden palisade, as **indicated by** postholes made in the rock. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in decline | 在衰落中的 | G The kingdom of Mapungubwe was already **in decline** by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
-| as opposed to ... | 而不是 ... | They are the first known indicators that gold had an intrinsic value of its own (**as opposed to** that of a currency) in southern Africa. | 0 |
+| at its heart | 在其核心 | The area controlled by the rulers of Mapungubwe had **at its heart** a large sandstone plateau, which was easily defended due to its inaccessibility. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as with ... | 与 ... 一样 | Problem-solving ability has also been witnessed in wild polar bears, although not as obviously **as with** GoGo. | 0 |
+| as opposed to ... | 而不是 ... | They are the first known indicators that gold had an intrinsic value of its own (**as opposed to** that of a currency) in southern Africa. | 0 |
 
 # 同义改写
 

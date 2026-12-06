@@ -53,14 +53,17 @@ D But acceptance of this ==intimate connection== between memory and perception, 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| make sense of ... | 理解 ... | he had no knowledge to **make sense of** his perceptions | 0 |
-| block out ... | 挡住 ... | he would have to shut his eyes while skiing to **block out** what he now found was a terrifying sight | 0 |
-| intimate connection | 密切联系 | acceptance of this **intimate connection** between memory and perception | 0 |
-| separate processes | 独立的过程 | most research on memory and perception is still undertaken as if these were **separate processes** | 0 |
-| sticking out | 突出 | a convex shape with the nose **sticking out** | 0 |
 | visual impairment | 视觉障碍 | even people with no **visual impairment** see what, at some level, they expect to see | 0 |
+| separate processes | 独立的过程 | most research on memory and perception is still undertaken as if these were **separate processes** | 0 |
+| intimate connection | 密切联系 | acceptance of this **intimate connection** between memory and perception | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| sticking out | 突出 | a convex shape with the nose **sticking out** | 0 |
+| block out ... | 挡住 ... | he would have to shut his eyes while skiing to **block out** what he now found was a terrifying sight | 0 |
+| make sense of ... | 理解 ... | he had no knowledge to **make sense of** his perceptions | 0 |
 
 # 同义改写
 

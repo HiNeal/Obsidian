@@ -56,26 +56,38 @@ The project has already caught the attention of government ministers, who are ke
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a multitude of ... | 大量的 ... | Stop to listen and, above the din of rickshaws and buses, you'll hear **a multitude of** languages, as more than 20 million people go about their daily lives. | 0 |
-| that ship has sailed | 时机已过 | We are not suggesting that English be withdrawn – **that ship has sailed** – but we perhaps have to think more about learner needs. | 0 |
-| tailor to ... | 针对 ... 量身定制 | There is perhaps too much uniformity in teaching and less **tailoring to** the children's language abilities and needs,' says Tsimpli. | 1 |
-| born and raised | 在某地出生并长大 | Many were **born and raised** here, and many millions more have recently made India's capital their home, having moved from surrounding neighbourhoods, cities and states or across the country, often in the hope of gaining better jobs and a better life. | 0 |
+| little room for ... | 留给 ... 的少量余地 | It's possible that one of the causes of low performance is the lack of pupil-centred teaching methods; in many Indian primary schools the teacher dominates and there is **little room for** independent learning. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hold back | 阻碍 | Although the findings are at a preliminary stage, Tsimpli and her team have found that the medium of instruction used in schools, especially English, may **hold back** those children who have little familiarity with, or exposure to, the language before starting school and outside of school life. | 1 |
 | speak of ... | 谈到 ... | Some arrive speaking fluent Hindi, the dominant language in Delhi (and the official language of government), but many arrive **speaking any number of** India's 22 officially recognised languages, let alone the hundreds of regional languages in a country of more than 1.3 billion people. | 0 |
 | apply to ... | 适用于 ... | The overriding aim of the four-year project, called 'Multilingualism and Multiliteracy', is to find out why in a country where multilingualism is so common (more than 255 million people in India speak at least two languages, and nearly 90 million speak three or more languages), the many benefits of speaking more than one language, observed in schools in Europe for instance, do not **apply to** many of India's schoolchildren. | 0 |
-| differ from ... | 与 ... 不同 | Tsimpli and her colleagues are investigating whether these low learning outcomes could be caused by an Indian school system where the language that children are taught in often **differs from** the language used at home. | 0 |
-| collect data on ... | 收集关于 ... 的数据 | The research project, which focuses on 8 to 11-year-old schoolchildren in rural and urban areas, **collects data on** whether the schoolchildren live in slum* or non-slum areas. | 0 |
+| tailor to ... | 针对 ... 量身定制 | There is perhaps too much uniformity in teaching and less **tailoring to** the children's language abilities and needs,' says Tsimpli. | 1 |
 | intend to ... | 打算 ... | They **intend to** look not only at test results, but also at variables such as the standard of schooling, the environment and the teaching practices themselves. | 1 |
-| hold back | 阻碍 | Although the findings are at a preliminary stage, Tsimpli and her team have found that the medium of instruction used in schools, especially English, may **hold back** those children who have little familiarity with, or exposure to, the language before starting school and outside of school life. | 1 |
 | lag behind ... | 落后于 ... | While the preliminary results show there is no difference in general intelligence among boys and girls from slum areas versus those from urban poor backgrounds, an unanticipated finding has been that children from slum backgrounds do not seem to **lag behind** children from other urban poor backgrounds – and in some cases outperform them (e.g. in numeracy and literacy tasks). | 1 |
-| come into contact with ... | 与 ... 接触 | They are likely to mature faster and **come into closer contact with** the numeracy skills essential for day-to-day survival. | 1 |
+| born and raised | 在某地出生并长大 | Many were **born and raised** here, and many millions more have recently made India's capital their home, having moved from surrounding neighbourhoods, cities and states or across the country, often in the hope of gaining better jobs and a better life. | 0 |
+| differ from ... | 与 ... 不同 | Tsimpli and her colleagues are investigating whether these low learning outcomes could be caused by an Indian school system where the language that children are taught in often **differs from** the language used at home. | 0 |
 | (be) incomplete | 不完整 | * slum: a very densely populated area in which the infrastructure is **incomplete** and services inadequate or non-existent | 0 |
-| little room for ... | 留给 ... 的少量余地 | It's possible that one of the causes of low performance is the lack of pupil-centred teaching methods; in many Indian primary schools the teacher dominates and there is **little room for** independent learning. | 1 |
-| at a preliminary stage | 在初步阶段 | Although the findings are **at a preliminary stage**, Tsimpli and her team have found that the medium of instruction used in schools, especially English, may hold back those children who have little familiarity with, or exposure to, the language before starting school and outside of school life. | 0 |
+| collect data on ... | 收集关于 ... 的数据 | The research project, which focuses on 8 to 11-year-old schoolchildren in rural and urban areas, **collects data on** whether the schoolchildren live in slum* or non-slum areas. | 0 |
+| come into contact with ... | 与 ... 接触 | They are likely to mature faster and **come into closer contact with** the numeracy skills essential for day-to-day survival. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a multitude of ... | 大量的 ... | Stop to listen and, above the din of rickshaws and buses, you'll hear **a multitude of** languages, as more than 20 million people go about their daily lives. | 0 |
 | above the din of ... | 盖过 ... 的喧闹声 | Stop to listen and, **above the din of** rickshaws and buses, you'll hear a multitude of languages, as more than 20 million people go about their daily lives. | 0 |
+| at a preliminary stage | 在初步阶段 | Although the findings are **at a preliminary stage**, Tsimpli and her team have found that the medium of instruction used in schools, especially English, may hold back those children who have little familiarity with, or exposure to, the language before starting school and outside of school life. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | to the detriment of ... | 对 ... 不利 | It may be that these low learning outcomes are because of the way education is provided in India, with a huge focus on Hindi and English as the mediums of instruction, **to the potential detriment of** children unfamiliar with those languages,' explains Tsimpli. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | bridge AAA with BBB | 把 AAA 与 BBB 衔接起来 | The trick may be to **bridge school skills with** life skills and make use of the richness of a child's life experience to help them learn in the most effective ways possible,' says Tsimpli. | 1 |
+| that ship has sailed | 时机已过 | We are not suggesting that English be withdrawn – **that ship has sailed** – but we perhaps have to think more about learner needs. | 0 |
 
 # 同义改写
 

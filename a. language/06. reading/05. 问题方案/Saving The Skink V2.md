@@ -81,11 +81,17 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| habitat loss | 栖息地丧失 | Another potential threat is **habitat loss** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| cater for ... | 满足 ... | grands and Otagos have subtly different environmental preferences, both of which need **catering for** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | on the rise | 不断增加 | Parasite infections are also thought to be **on the rise** | 0 |
-| habitat loss | 栖息地丧失 | Another potential threat is **habitat loss** | 0 |
-| cater for ... | 满足 ... | grands and Otagos have subtly different environmental preferences, both of which need **catering for** | 0 |
 
 # 同义改写
 

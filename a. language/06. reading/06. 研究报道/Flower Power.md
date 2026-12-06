@@ -69,18 +69,24 @@ G The Rutgers study suggests that flowers may have actually evolved to exploit t
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| at the very least | 至少, 最起码 | which suggests that, **at the very least**, they service a compelling human need | 0 |
-| hand out ... | 分发 ... | flowers were also being **handed out** | 3 |
-| to a considerable extent | 在很大程度上 | closed up that space **to a considerable extent** | 5 |
-| measures of cognitive function | 认知功能指标 | improvements in other **measures of cognitive function** | 4 |
-| aesthetic preferences | 审美偏好 | our **aesthetic preferences** for fertile locations | 5 |
 | fertile locations | 土地肥沃的场所 | aesthetic preferences for **fertile locations** and growing things | 0 |
-| become hardwired to ... | 生来就具备 ... 的本能 | **become hardwired to** respond positively to flowers | 5 |
+| aesthetic preferences | 审美偏好 | our **aesthetic preferences** for fertile locations | 5 |
+| measures of cognitive function | 认知功能指标 | improvements in other **measures of cognitive function** | 4 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hand out ... | 分发 ... | flowers were also being **handed out** | 3 |
 | rear children | 抚养子女 | possibly a better place to **rear children** | 0 |
 | generally found | 普遍见于 | are **generally found** on those plants | 0 |
+| become hardwired to ... | 生来就具备 ... 的本能 | **become hardwired to** respond positively to flowers | 5 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as much as ... | 正如 ... 一样 | they are using you just **as much as** you are using them | 0 |
+| at the very least | 至少, 最起码 | which suggests that, **at the very least**, they service a compelling human need | 0 |
+| to a considerable extent | 在很大程度上 | closed up that space **to a considerable extent** | 5 |
 
 # 同义改写
 

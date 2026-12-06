@@ -105,13 +105,21 @@ function frontBestSense(text) {
   }
   const hit = lines.findIndex((l) => SENSE_MARK.test(l.line));
   if (hit < 0) return text;
+  const reorderLine = (line) => {
+    if (!SENSE_MARK.test(line)) return line;
+    const pos = line.match(POS_RE)?.[0] ?? "";
+    const senses = splitSenses(line.slice(pos.length));
+    const marked = [];
+    const rest = [];
+    for (const s of senses) {
+      if (SENSE_MARK.test(s)) marked.push(s.replace(/==(.+?)==/g, "**$1**"));
+      else rest.push(s);
+    }
+    return pos + [...marked, ...rest].join("; ");
+  };
   const { line, gap } = lines[hit];
-  const pos = line.match(POS_RE)?.[0] ?? "";
-  const senses = splitSenses(line.slice(pos.length));
-  const k = senses.findIndex((x) => SENSE_MARK.test(x));
-  const best = senses[k].replace(/==(.+?)==/, "**$1**");
-  const front = { line: pos + [best, ...senses.filter((_, i) => i !== k)].join("; "), gap: false };
-  const rest = lines.filter((_, i) => i !== hit);
+  const front = { line: reorderLine(line), gap: false };
+  const rest = lines.filter((_, i) => i !== hit).map((l) => ({ ...l, line: reorderLine(l.line) }));
   if (hit > 0) rest[0] = { ...rest[0], gap };
   return [front, ...rest].map((l, i) => (i && l.gap ? "\n" : "") + l.line).join("\n");
 }

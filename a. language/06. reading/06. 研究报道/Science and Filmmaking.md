@@ -55,11 +55,14 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| close up | 近距离地 | the effect is less convincing when seen **close up** | 0 |
 | special effects | 特效 | all the major **special-effects** studios had incorporated it into their digital rendering systems | 0 |
 | three-dimensional structure | 三维结构 | accurately record the **three-dimensional structure** of all the fibers | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| close up | 近距离地 | the effect is less convincing when seen **close up** | 0 |
 
 # 同义改写
 

@@ -73,23 +73,35 @@ I had best declare my own bias. As a writer, I am interested in the exploration 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | all sorts of professions | 各种各样的职业 | That, however, does not take away from the fact that we all have this enquiring instinct, even today; and that in **all sorts of professions** – whether artist, marine biologist or astronomer – borders of the unknown are being tested each day. | 0 |
-| a great many ... | 许许多多的 ... | I have done **a great many** expeditions and each one was unique. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | slump down | 瘫坐下来 | Long before the first caveman **slumped down** beside the fire and grunted news that there were plenty of wildebeest over yonder, our ancestors had learnt the value of sending out scouts to investigate the unknown. | 0 |
 | venture out | 冒险外出 | Over the years, we have come to think of explorers as a peculiar breed – different from the rest of us, different from those of us who are merely well travelled, even; and perhaps there is a type of person more suited to seeking out the new, a type of caveman more inclined to risk **venturing out**. | 1 |
 | delve into ... | 深入研究 ... | He is **delving into** matters we all recognise because they are common to humanity. | 1 |
-| (be) common to ... | 为 ... 所共有的 | He is delving into matters we all recognise because they are **common to** humanity. | 0 |
 | (be) left behind | 被抛在身后 | Explorer and travel writer Peter Fleming talks of the moment when the explorer returns to the existence he has **left behind** with his loved ones. | 0 |
 | think back to ... | 回想起 ... | We **think back to** a golden age, as if exploration peaked somehow in the 19th century – as if the process of discovery is now on the decline, though the truth is that we have named only one and a half million of this planet's species, and there may be more than 10 million – and that's not including bacteria. | 0 |
+| (be) common to ... | 为 ... 所共有的 | He is delving into matters we all recognise because they are **common to** humanity. | 0 |
 | (be) of interest to ... | 令 ... 感兴趣的 | But none of these things is **of the slightest interest to** anyone unless, through my books, I have found a new slant, explored a new idea. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on the decline | 在下降中的 | We think back to a golden age, as if exploration peaked somehow in the 19th century – as if the process of discovery is now **on the decline**, though the truth is that we have named only one and a half million of this planet's species, and there may be more than 10 million – and that's not including bacteria. | 0 |
 | from the outset | 从一开始 | They each set their own particular criteria; the common factor in their approach being that they all had, unlike many of us who simply enjoy travel or discovering new things, both a very definite objective **from the outset** and also a desire to record their findings. | 0 |
+| a great many ... | 许许多多的 ... | I have done **a great many** expeditions and each one was unique. | 0 |
 | of the slightest interest | 有一丝吸引力的 | But none of these things is **of the slightest interest** to anyone unless, through my books, I have found a new slant, explored a new idea. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| aside from ... | 除 ... 之外（可表示排除或补充） | **Aside from** the deep sea and deep underground, it is the era of specialists. | 0 |
 | on behalf of ... | 代表 ... | Then Robin Hanbury-Tenison, a campaigner **on behalf of** remote so-called tribal peoples, said, A traveller simply records information about some far-off world, and reports back; but an explorer changes the world. | 0 |
 | regardless of ... | 不管 ... | To him, exploration meant bringing back information from a remote place **regardless of** any great self-discovery. | 0 |
-| aside from ... | 除 ... 之外（可表示排除或补充） | **Aside from** the deep sea and deep underground, it is the era of specialists. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | bring AAA back from BBB | 使 AAA 从 BBB 中恢复 | To him, exploration meant **bringing back information from** a remote place regardless of any great self-discovery. | 0 |
 
 # 同义改写

@@ -75,22 +75,31 @@ H  The new findings are the ==culmination== of twelve years of research involvi
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| detach from ... | 从 ... 分离 | Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state and **detach themselves from** the plant's DNA - allowing genes to be expressed and plant growth to resume.’ Wigge believes phytochrome thermo-sensing evolved at a later stage, and co-opted the biological network already used for light-based growth during the downtime of night. | 1 |
-| (be) resilient to ... | 对 ... 有适应力的 | Scientists say the discovery could help breed crops that are more **resilient to** the temperatures expected to result from climate change | 1 |
-| (be) proportional to ... | 与 ... 成正比的 | B At night, these molecules change states, and the pace at which they change is 'directly **proportional to** temperature', say scientists, who compare phytochromes to mercury in a thermometer. | 1 |
-| (be) responsive to ... | 对 ... 反应灵敏的 | C Farmers and gardeners have known for hundreds of years how **responsive plants are to** temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year. | 1 |
-| yield to ... | 屈服于 ... | D With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural **yields will need to** double by 2050, but climate change is a major threat to achieving this. | 1 |
-| (be) sensitive to ... | 对 ... 敏感的 | Key crops such as wheat and rice are **sensitive to** high temperatures. | 0 |
-| bind to ... | 结合到 ... | E In their active state, phytochrome molecules **bind themselves to** DNA to restrict plant growth. | 1 |
-| transfer ... into the field | 把 ... 转用到田间 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us **transfer this new knowledge into the field**.' | 0 |
-| (be) well-positioned to do | 处境有利、可以做 ... 的 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely **well-positioned to do** this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.' | 1 |
 | major threat to ... | 对 ... 的重大威胁 | D With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural yields will need to double by 2050, but climate change is a **major threat to** achieving this. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| bind to ... | 结合到 ... | E In their active state, phytochrome molecules **bind themselves to** DNA to restrict plant growth. | 1 |
+| yield to ... | 屈服于 ... | D With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural **yields will need to** double by 2050, but climate change is a major threat to achieving this. | 1 |
 | revert to ... | 恢复到 ... | F ‘The lower the temperature, the slower the rate at which phytochromes **revert to** inactivity, so the molecules spend more time in their active, growth-suppressing state. | 1 |
-| in advance | 提前 | Other species, such as daffodils, have considerable temperature sensitivity, and can flower months **in advance** during a warm winter. | 1 |
-| instead of ... | 而不是 ... | **Instead of** a rapid deactivation following sundown, the molecules gradually change from their active to inactive state. | 0 |
+| detach from ... | 从 ... 分离 | Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state and **detach themselves from** the plant's DNA - allowing genes to be expressed and plant growth to resume.’ Wigge believes phytochrome thermo-sensing evolved at a later stage, and co-opted the biological network already used for light-based growth during the downtime of night. | 1 |
 | know only too well | 非常清楚 | As the British **know only too well**,a colder summer is likely to be a rain-soaked one. | 0 |
+| (be) resilient to ... | 对 ... 有适应力的 | Scientists say the discovery could help breed crops that are more **resilient to** the temperatures expected to result from climate change | 1 |
+| (be) sensitive to ... | 对 ... 敏感的 | Key crops such as wheat and rice are **sensitive to** high temperatures. | 0 |
+| (be) responsive to ... | 对 ... 反应灵敏的 | C Farmers and gardeners have known for hundreds of years how **responsive plants are to** temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year. | 1 |
+| (be) proportional to ... | 与 ... 成正比的 | B At night, these molecules change states, and the pace at which they change is 'directly **proportional to** temperature', say scientists, who compare phytochromes to mercury in a thermometer. | 1 |
+| (be) well-positioned to do | 处境有利、可以做 ... 的 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely **well-positioned to do** this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.' | 1 |
+| transfer ... into the field | 把 ... 转用到田间 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us **transfer this new knowledge into the field**.' | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in advance | 提前 | Other species, such as daffodils, have considerable temperature sensitivity, and can flower months **in advance** during a warm winter. | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| instead of ... | 而不是 ... | **Instead of** a rapid deactivation following sundown, the molecules gradually change from their active to inactive state. | 0 |
 
 # 同义改写
 

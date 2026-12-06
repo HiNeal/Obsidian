@@ -74,9 +74,12 @@ Like this. Only they are bigger. And there are lots of trees.
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | laid down | 规定 | Piaget was not an educator and never **laid down** rules about how to intervene in such situations. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | less well known | 较少为人所知的 | the greater part of Piaget’s work is **less well known** | 0 |
 
 # 同义改写

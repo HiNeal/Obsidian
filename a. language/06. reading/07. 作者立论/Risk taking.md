@@ -53,40 +53,49 @@ H Nevertheless, I ==confess== to being an optimist. My glass is generally half f
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| political calculations | 政治盘算 | they are present in the laboratory, in **political calculations**, everywhere. | 0 |
-| acting individually | 个人行动 | **Acting individually**, we often prefer to gain some benefit by accepting some danger. | 0 |
-| acting collectively | 集体行动 | **Acting collectively**, we make similar trade-offs. | 0 |
-| research community | 科研界 | When society must assess risks, and those risks can be clarified, at least in part, by science, technology or mathematics, the responsibility of the **research community** is to be clear and complete. | 0 |
-| pay full attention to ... | 充分关注 ... | Furthermore, too few people **pay full attention to** the best evidence, much less modify their behaviors as a result. | 0 |
-| best evidence | 最佳证据 | Furthermore, too few people pay full attention to the **best evidence**, much less modify their behaviors as a result. | 0 |
-| much less ... | 更不用说 ... | Furthermore, too few people pay full attention to the best evidence, **much less** modify their behaviors as a result. | 0 |
-| basic facts | 基本事实 | Perhaps more important than the **basic facts** of risk are the varied perception of it. | 0 |
-| varied perception | 多样的认知 | Perhaps more important than the basic facts of risk are the **varied perception** of it. | 0 |
-| minuscule likelihood | 微乎其微的可能性 | Hearing the prediction of 60% chance of rain, or recognizing the **minuscule likelihood** of becoming ill from a flu shot, most people understand the right responses: take your umbrella and get your flu shot. | 0 |
 | flu shot | 流感疫苗注射 | Hearing the prediction of 60% chance of rain, or recognizing the minuscule likelihood of becoming ill from a **flu shot**, most people understand the right responses: take your umbrella and get your flu shot. | 0 |
-| occasionally affect | 偶尔影响 | Irrational decisions **occasionally affect** us all. | 0 |
-| quite different scales | 相当不同的尺度 | In her book, The Universe and the Teacup, the science writer K. C. Cole reminds us that the risks of losing something and gaining something appear to be calculated in our minds according to **quite different scales**. | 0 |
-| perceived outcome | 感知到的结果 | But they will usually risk very little if the only **perceived outcome** is a possible gain | 0 |
 | status quo | 现状 | That psychological mechanism, a desire to maintain the **status quo**, helps explain the high hurdles that any rational risk assessment must confront. | 0 |
-| cope with ... | 应对 ... | Organizations face the same hurdles whenever they must **cope with** major shifts in policy. | 0 |
+| basic facts | 基本事实 | Perhaps more important than the **basic facts** of risk are the varied perception of it. | 0 |
 | major shifts | 重大转变 | Organizations face the same hurdles whenever they must cope with **major shifts** in policy. | 0 |
-| classic examination | 经典考察 | In his **classic examination** of the character of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a perceptive account of a crisis that took place during his tenure as Chairman of the Intel Corporation. | 0 |
-| perceptive account | 敏锐的叙述 | In his classic examination of the character of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a **perceptive account** of a crisis that took place during his tenure as Chairman of the Intel Corporation. | 0 |
-| was transformed by ... | 被 ... 彻底改变 | The business environment for Intel and its competitors **was transformed by** a flood of low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. | 0 |
-| mounting evidence | 不断增加的证据 | Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the **mounting evidence** showing the profound risks of not making change at the very core. | 0 |
-| at the very core | 在最核心之处 | Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the mounting evidence showing the profound risks of not making change **at the very core**. | 0 |
-| catastrophic losses | 灾难性的损失 | The distinction Cole cites is instructive here: one reason management and staff may not act is that they tend to focus on the potential gains of risking change (which they characterize as small), rather than on the **catastrophic losses** that risking change could prevent. | 0 |
-| ecological decay | 生态衰退 | Almost everyone, for instance, sees the signs of **ecological decay**. | 0 |
-| critical decision | 关键决策 | Lifset’s article, ‘Full Accounting’, describes newly developed techniques for clarifying which **critical decision** would have the highest pay-offs for the environment. | 0 |
-| leverage points | 杠杆点 | Once these ‘**leverage points**’ as he calls them, are located, many environmental organizations will be willing to risk the resources needed to prevent further deterioration. | 0 |
-| invest broadly | 广泛投资 | More complicated are decisions by nations to **invest broadly** in educational research. | 0 |
 | urgent needs | 迫切需求 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the **urgent needs** of the present take precedence over actions that would give rise to even more substantial gains in the future. | 0 |
+| best evidence | 最佳证据 | Furthermore, too few people pay full attention to the **best evidence**, much less modify their behaviors as a result. | 0 |
+| leverage points | 杠杆点 | Once these ‘**leverage points**’ as he calls them, are located, many environmental organizations will be willing to risk the resources needed to prevent further deterioration. | 0 |
+| ecological decay | 生态衰退 | Almost everyone, for instance, sees the signs of **ecological decay**. | 0 |
+| varied perception | 多样的认知 | Perhaps more important than the basic facts of risk are the **varied perception** of it. | 0 |
+| perceived outcome | 感知到的结果 | But they will usually risk very little if the only **perceived outcome** is a possible gain | 0 |
+| mounting evidence | 不断增加的证据 | Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the **mounting evidence** showing the profound risks of not making change at the very core. | 0 |
+| critical decision | 关键决策 | Lifset’s article, ‘Full Accounting’, describes newly developed techniques for clarifying which **critical decision** would have the highest pay-offs for the environment. | 0 |
+| substantial gains | 可观的收益 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present take precedence over actions that would give rise to even more **substantial gains** in the future. | 0 |
+| research community | 科研界 | When society must assess risks, and those risks can be clarified, at least in part, by science, technology or mathematics, the responsibility of the **research community** is to be clear and complete. | 0 |
+| perceptive account | 敏锐的叙述 | In his classic examination of the character of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a **perceptive account** of a crisis that took place during his tenure as Chairman of the Intel Corporation. | 0 |
+| classic examination | 经典考察 | In his **classic examination** of the character of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a perceptive account of a crisis that took place during his tenure as Chairman of the Intel Corporation. | 0 |
+| catastrophic losses | 灾难性的损失 | The distinction Cole cites is instructive here: one reason management and staff may not act is that they tend to focus on the potential gains of risking change (which they characterize as small), rather than on the **catastrophic losses** that risking change could prevent. | 0 |
+| minuscule likelihood | 微乎其微的可能性 | Hearing the prediction of 60% chance of rain, or recognizing the **minuscule likelihood** of becoming ill from a flu shot, most people understand the right responses: take your umbrella and get your flu shot. | 0 |
+| political calculations | 政治盘算 | they are present in the laboratory, in **political calculations**, everywhere. | 0 |
+| quite different scales | 相当不同的尺度 | In her book, The Universe and the Teacup, the science writer K. C. Cole reminds us that the risks of losing something and gaining something appear to be calculated in our minds according to **quite different scales**. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lies ahead | 位于前方 | Better consideration and decision making for what **lies ahead** is essential. | 0 |
+| cope with ... | 应对 ... | Organizations face the same hurdles whenever they must **cope with** major shifts in policy. | 0 |
+| invest broadly | 广泛投资 | More complicated are decisions by nations to **invest broadly** in educational research. | 0 |
 | take precedence | 优先 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present **take precedence** over actions that would give rise to even more substantial gains in the future. | 0 |
 | give rise to ... | 引起 ... | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present take precedence over actions that would **give rise to** even more substantial gains in the future. | 0 |
-| substantial gains | 可观的收益 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present take precedence over actions that would give rise to even more **substantial gains** in the future. | 0 |
-| lies ahead | 位于前方 | Better consideration and decision making for what **lies ahead** is essential. | 0 |
+| acting individually | 个人行动 | **Acting individually**, we often prefer to gain some benefit by accepting some danger. | 0 |
+| acting collectively | 集体行动 | **Acting collectively**, we make similar trade-offs. | 0 |
+| occasionally affect | 偶尔影响 | Irrational decisions **occasionally affect** us all. | 0 |
+| was transformed by ... | 被 ... 彻底改变 | The business environment for Intel and its competitors **was transformed by** a flood of low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. | 0 |
+| pay full attention to ... | 充分关注 ... | Furthermore, too few people **pay full attention to** the best evidence, much less modify their behaviors as a result. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at the very core | 在最核心之处 | Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the mounting evidence showing the profound risks of not making change **at the very core**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| much less ... | 更不用说 ... | Furthermore, too few people pay full attention to the best evidence, **much less** modify their behaviors as a result. | 0 |
 
 # 同义改写
 

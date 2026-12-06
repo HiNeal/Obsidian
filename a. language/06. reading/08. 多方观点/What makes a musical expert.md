@@ -57,19 +57,25 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| that class of people | 那类人 | does **that class of people** acknowledged to be musical experts | 0 |
-| neural structures | 神经结构 | a set of abilities — or **neural structures** — that are totally different | 0 |
 | much use | 很大用处 | haven't been of **much use** in sorting out the issues | 0 |
-| sorting out ... | 理清 ... | haven't been of much use in **sorting out** the issues | 0 |
-| starts out | 起初(是) | if it **starts out** larger in people who eventually acquire AP | 0 |
+| neural traces | 神经痕迹 | practice leads to a greater number of **neural traces** | 0 |
+| inborn traits | 天生特质 | that **inborn traits** may not be the only cause | 0 |
 | motor movement | 运动动作 | the areas of the brain involved in skilled **motor movement** | 0 |
 | lengthy periods | 漫长的时期 | experts in music require **lengthy periods** of instruction and practice | 0 |
+| neural structures | 神经结构 | a set of abilities — or **neural structures** — that are totally different | 0 |
+| that class of people | 那类人 | does **that class of people** acknowledged to be musical experts | 0 |
 | the emerging picture | 逐渐显现的整体情形 | **The emerging picture** from such studies is that ten thousand hours of practice is required | 0 |
-| neural traces | 神经痕迹 | practice leads to a greater number of **neural traces** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| starts out | 起初(是) | if it **starts out** larger in people who eventually acquire AP | 0 |
+| sorting out ... | 理清 ... | haven't been of much use in **sorting out** the issues | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | to say the least | 至少可以说 | Still, this is unusual, **to say the least** | 0 |
-| inborn traits | 天生特质 | that **inborn traits** may not be the only cause | 0 |
 
 # 同义改写
 

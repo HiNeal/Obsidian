@@ -81,23 +81,32 @@ Bellerby's father finally did receive his eightieth birthday present, ==albeit==
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| to start with | 起初 | What seemed simple enough **to start with** triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined. | 0 |
-| bust one's budget | 超出某人的预算 | Bellerby came across shoddy commercial versions designed for school classrooms and genuine antiques in auction houses that would have **bust his budget**. | 0 |
-| knowledge of ... | ... 的知识 | Even his trips to Morocco and India, where surely the **knowledge of** artisan cartographers* had been preserved, drew a blank. | 0 |
 | account of ... | ... 的描述 | Bellerby's **account of** the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history in general. | 1 |
+| knowledge of ... | ... 的知识 | Even his trips to Morocco and India, where surely the **knowledge of** artisan cartographers* had been preserved, drew a blank. | 0 |
 | celebration of ... | ... 的庆祝 | Although a **celebration of** the revival of an ancient craft, Bellerby's book is also a lament for the fading away of centuries-old traditions. | 0 |
 | admiration for ... | 对 ... 的钦佩 | But it is more than enough to stir up **admiration for** the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
-| end with ... | 以 ... 结束 | It **ended with** his establishing the world's only bespoke globemaking company. | 0 |
-| draw a blank | 一无所获 | Even his trips to Morocco and India, where surely the knowledge of artisan cartographers had been preserved, **drew a blank**. | 0 |
-| opt for ... | 选择 ... | Having decided to compromise and **opt for** two half-spherical pieces that could be fitted together, he was unable to discover anyone capable of casting moulds with sufficient accuracy to ensure that he would not be left with two half-spheres that were not quite the same circumference. | 1 |
-| (be) interspersed with ... | 夹杂着 ... 的 | Bellerby's account of the technical challenges of globe production is **interspersed with** a series of interludes on great globemakers of the past and cartographic history in general. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stir up | 激起 | But it is more than enough to **stir up** admiration for the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
 | fade away | 逐渐消失 | Although a celebration of the revival of an ancient craft, Bellerby's book is also a lament for the **fading away** of centuries-old traditions. | 0 |
 | pass away | 去世 | Although he finally located the right craftsmen, some simply dropping in, serendipitously, to his workshop (by now in more suitable premises than his back room), many of these have now retired or **passed away**. | 0 |
-| stir up | 激起 | But it is more than enough to **stir up** admiration for the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
+| opt for ... | 选择 ... | Having decided to compromise and **opt for** two half-spherical pieces that could be fitted together, he was unable to discover anyone capable of casting moulds with sufficient accuracy to ensure that he would not be left with two half-spheres that were not quite the same circumference. | 1 |
+| end with ... | 以 ... 结束 | It **ended with** his establishing the world's only bespoke globemaking company. | 0 |
+| draw a blank | 一无所获 | Even his trips to Morocco and India, where surely the knowledge of artisan cartographers had been preserved, **drew a blank**. | 0 |
+| bust one's budget | 超出某人的预算 | Bellerby came across shoddy commercial versions designed for school classrooms and genuine antiques in auction houses that would have **bust his budget**. | 0 |
+| (be) interspersed with ... | 夹杂着 ... 的 | Bellerby's account of the technical challenges of globe production is **interspersed with** a series of interludes on great globemakers of the past and cartographic history in general. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in general | 一般来说 | Bellerby's account of the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history **in general**. | 0 |
 | out of date | 过时的 | He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly **out of date**. | 0 |
+| to start with | 起初 | What seemed simple enough **to start with** triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | not one to do ... | 不是会做 ... 的人 | **Not one to** be easily thwarted, Bellerby decided to make his own good-quality globe. | 0 |
 
 # 同义改写

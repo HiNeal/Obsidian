@@ -79,23 +79,35 @@ It's clear that there are many challenges that need to be addressed but, through
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | cost savings | 成本节约 | The implementation of robotic car manufacture from the 1970s onwards led to significant **cost savings** and improvements in the reliability and flexibility of vehicle mass production. | 0 |
-| contributory factor | 促成因素 | One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a **contributory factor**, and it is the primary cause in the vast majority. | 1 |
-| rate of turnover | 更替率 | This faster **rate of turnover** may mean that vehicle production will not necessarily decrease. | 0 |
-| purchase access to ... | 购买 ... 的使用权 | If we move to a model where consumers are tending not to own a single vehicle but to **purchase access to** a range of vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, rather than making a compromise across all their requirements. | 0 |
 | hurdles to ... | 有待 ... 的障碍 | There are a number of **hurdles to** overcome in delivering automated vehicles to our roads. | 1 |
+| rate of turnover | 更替率 | This faster **rate of turnover** may mean that vehicle production will not necessarily decrease. | 0 |
 | societal changes | 社会变革 | These include the technical difficulties in ensuring that the vehicle works reliably in the infinite range of traffic, weather and road situations it might encounter; the regulatory challenges in understanding how liability and enforcement might change when drivers are no longer essential for vehicle operation; and the **societal changes** that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape. | 0 |
+| contributory factor | 促成因素 | One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a **contributory factor**, and it is the primary cause in the vast majority. | 1 |
 | association with ... | 与 ... 的联系 | Mobility will change in such potentially significant ways and in **association with** so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete predictions about the future. | 1 |
 | prediction about ... | 对 ... 的预测 | Mobility will change in such potentially significant ways and in association with so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete **predictions about** the future. | 0 |
-| (be) adapted to ... | 适应 ... 的 | The automotive sector is well used to **adapting to** automation in manufacturing. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | (be) met by ... | 被 ... 满足 | If a significant proportion of the population choose to use shared automated vehicles, mobility demand can be **met by** far fewer vehicles. | 0 |
-| (be) suited for ... | 适合于 ... 的 | If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best **suits their needs for** a particular journey, rather than making a compromise across all their requirements. | 0 |
 | (be) vital for ... | 对 ... 至关重要的 | However, one thing is certain: change is coming, and the need to be flexible in response to this will be **vital for** those involved in manufacturing the vehicles that will deliver future mobility. | 0 |
+| (be) adapted to ... | 适应 ... 的 | The automotive sector is well used to **adapting to** automation in manufacturing. | 0 |
+| (be) suited for ... | 适合于 ... 的 | If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best **suits their needs for** a particular journey, rather than making a compromise across all their requirements. | 0 |
+| purchase access to ... | 购买 ... 的使用权 | If we move to a model where consumers are tending not to own a single vehicle but to **purchase access to** a range of vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, rather than making a compromise across all their requirements. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on the horizon | 即将出现的 | A new challenge to vehicle production is now **on the horizon** and, again, it comes from automation. | 0 |
 | in the vast majority | 在绝大多数情况下 | One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a contributory factor, and it is the primary cause **in the vast majority**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in association with ... | 与 ... 相关联 | Mobility will change in such potentially significant ways and **in association with** so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete predictions about the future. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | reduce AAA by BBB | 把 AAA 减少 BBB | Modelling work by the University of Michigan Transportation Research Institute suggests automated vehicles might **reduce vehicle ownership by** 43 percent, but that vehicles' average annual mileage would double as a result. | 1 |
 
 # 同义改写

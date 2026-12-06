@@ -1,4 +1,4 @@
-const { isChunkHeader, CHUNK_HEADERS } = require("../../shared/headers");
+const { isChunkHeader, isPhraseCategoryHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
 const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
@@ -155,6 +155,7 @@ class TableMethods {
       if (ownCells.length >= 2 && headerCell === ownCells[0]) {
         const secondClean = (ownCells[1].textContent || "").replace(/[\*_~`#]/g, "").trim();
         if (getAudioColumnLookup().get(secondClean) === "chunk") return "word";
+        if (isPhraseCategoryHeader(clean) && secondClean === "释义") return "word";
       }
     }
 

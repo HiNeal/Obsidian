@@ -59,11 +59,14 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | water main | 总水管 | while they were laying a **water main** | 0 |
-| assembly hall | 礼堂 | In the north-east corner there was an **assembly hall**. | 0 |
 | ground plan | 平面图 | re-interpreted the **ground plan** and the collection of objects found | 0 |
+| assembly hall | 礼堂 | In the north-east corner there was an **assembly hall**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | with regard to ... | 关于 ... | **With regard to** who lived in Fishbourne Palace, there are a number of theories. | 0 |
 
 # 同义改写

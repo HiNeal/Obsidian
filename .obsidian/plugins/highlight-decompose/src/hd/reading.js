@@ -144,13 +144,21 @@ function frontContextSense(meaning) {
   const lines = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean);
   const hit = lines.findIndex(l => SENSE_MARK.test(l));
   if (hit < 0) return meaning;
-  const line = lines[hit];
-  const pos = line.match(/^([a-z]+\.\s+)/)?.[1] ?? "";
-  const senses = splitSenses(line.slice(pos.length));
-  const k = senses.findIndex(x => SENSE_MARK.test(x));
-  const best = senses[k].replace(/==(.+?)==/, "**$1**");
-  const front = pos + [best, ...senses.filter((_, i) => i !== k)].join("; ");
-  return [front, ...lines.filter((_, i) => i !== hit)].join("<br>");
+  const reorderLine = (line) => {
+    if (!SENSE_MARK.test(line)) return line;
+    const pos = line.match(/^([a-z]+\.\s+)/)?.[1] ?? "";
+    const senses = splitSenses(line.slice(pos.length));
+    const marked = [];
+    const rest = [];
+    for (const s of senses) {
+      if (SENSE_MARK.test(s)) marked.push(s.replace(/==(.+?)==/g, "**$1**"));
+      else rest.push(s);
+    }
+    return pos + [...marked, ...rest].join("; ");
+  };
+  const front = reorderLine(lines[hit]);
+  const rest = lines.filter((_, i) => i !== hit).map(reorderLine);
+  return [front, ...rest].join("<br>");
 }
 
 function surfaceForm(text) {

@@ -64,15 +64,18 @@ G What really surprised the scientists, however, was that they were able to take
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| oil installation | 石油设施 | However, their insidious creep can have serious consequences if there is an **oil installation** or a railway line in their path. | 0 |
 | land mass | 陆地 | About 47% of the world’s **land mass**, including Antarctica, most of Australia and large areas of Africa, is classified as arid or semi-arid desert. | 0 |
-| is classified as ... | 被归类为 ... | About 47% of the world’s land mass, including Antarctica, most of Australia and large areas of Africa, **is classified as** arid or semi-arid desert. | 0 |
 | linear dunes | 线状沙丘 | Although **linear dunes** are static, sand blowing off them can cause problems for desert villages, burying crops and buildings. | 0 |
 | sand avalanches | 沙崩 | Douady says the sound is caused by the way **sand avalanches** down the faces of particular dunes. | 0 |
-| are coated with ... | 表面覆有 ... | Crucially, the grains **are coated with** a special veneer, which Douady calls ‘desert glaze’, made from a precise combination of minerals from surrounding rocks including iron, aluminium, manganese, silicon and calcium. | 0 |
+| oil installation | 石油设施 | However, their insidious creep can have serious consequences if there is an **oil installation** or a railway line in their path. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | wear off | 磨损(逐渐消失) | The team found that after a month or so, the veneer **wore off** and the grains lost their ‘voice’. | 0 |
+| are coated with ... | 表面覆有 ... | Crucially, the grains **are coated with** a special veneer, which Douady calls ‘desert glaze’, made from a precise combination of minerals from surrounding rocks including iron, aluminium, manganese, silicon and calcium. | 0 |
+| is classified as ... | 被归类为 ... | About 47% of the world’s land mass, including Antarctica, most of Australia and large areas of Africa, **is classified as** arid or semi-arid desert. | 0 |
 
 # 同义改写
 

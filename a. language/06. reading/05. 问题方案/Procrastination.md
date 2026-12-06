@@ -47,30 +47,42 @@ F     Finding better ways of managing our emotions is one route out of the ==
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | way of ... | ... 的方式 | In the long run, however, procrastination isn't an effective **way of** managing emotions. | 0 |
-| a measure of ... | 一定程度的 ... | For every one-point increase on **a measure of** chronic procrastination, annual income decreased by US$15,000. | 0 |
 | study of ... | ... 的研究 | In one **study of** over 700 people, I found people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics. | 0 |
+| increase on a measure of ... | 在衡量 ... 的指标上有所提高 | For every one-point **increase on a measure of** chronic procrastination, annual income decreased by US$15,000. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | put off | 推迟 | A psychologist explains why we **put off** important tasks and how we can break this habit | 0 |
 | let down | 使失望 | We might be composing a message to a friend who we have to **let down**, or putting together an important report for college or work; we're doing our best to avoid doing the job at hand, but deep down we know that we should just be getting on with it. | 0 |
-| avoid doing | 避免做 ... | We might be composing a message to a friend who we have to let down, or putting together an important report for college or work; we're doing our best to **avoid doing** the job at hand, but deep down we know that we should just be getting on with it. | 0 |
-| (be) keen to do | 渴望做 ... 的 | This makes sense if we consider that people are more likely to put off starting or completing tasks that they are really not **keen to do**. | 0 |
-| make sense | 讲得通 | This **makes sense** if we consider that people are more likely to put off starting or completing tasks that they are really not keen to do. | 0 |
-| engage in ... | 从事 ... | If we **engage in** more enjoyable tasks instead, we get another mood boost. | 1 |
-| (be) engaged in ... | 全身心投入 ... 的 | If we **engage in** more enjoyable tasks instead, we get another mood boost. | 0 |
-| (be) linked with ... | 与 ... 相关联的 | But the behaviour that procrastination was most closely **linked with** was using fraudulent excuses to get deadline extensions. | 0 |
-| increase on a measure of ... | 在衡量 ... 的指标上有所提高 | For every one-point **increase on a measure of** chronic procrastination, annual income decreased by US$15,000. | 0 |
-| correlate with ... | 与 ... 相关 | E Procrastination also **correlates with** serious health and well-being problems. | 1 |
-| (be) prone to ... | 易于 ... 的 | In one study of over 700 people, I found people **prone to** procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics. | 1 |
 | fend off | 抵御 | There are a number of evidence-based strategies that can help us **fend off** distractions that can occupy our minds when we should be focusing on the thing we should be getting on with. | 1 |
-| (be) critical of ... | 对 ... 持批评态度的 | We should admit that we feel bad, but not be overly **critical of** ourselves. | 1 |
+| make sense | 讲得通 | This **makes sense** if we consider that people are more likely to put off starting or completing tasks that they are really not keen to do. | 0 |
+| avoid doing | 避免做 ... | We might be composing a message to a friend who we have to let down, or putting together an important report for college or work; we're doing our best to **avoid doing** the job at hand, but deep down we know that we should just be getting on with it. | 0 |
+| engage in ... | 从事 ... | If we **engage in** more enjoyable tasks instead, we get another mood boost. | 1 |
+| (be) keen to do | 渴望做 ... 的 | This makes sense if we consider that people are more likely to put off starting or completing tasks that they are really not **keen to do**. | 0 |
+| (be) prone to ... | 易于 ... 的 | In one study of over 700 people, I found people **prone to** procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics. | 1 |
 | take the edge off | 缓和 AAA | Doing this can **take the edge off** the negative feelings we have about ourselves when we procrastinate. | 1 |
 | get back on track | 重回正轨 | This can all make it easier to **get back on track**. | 0 |
-| from time to time | 偶尔 | We all do it **from time to time**. | 1 |
+| correlate with ... | 与 ... 相关 | E Procrastination also **correlates with** serious health and well-being problems. | 1 |
+| (be) engaged in ... | 全身心投入 ... 的 | If we **engage in** more enjoyable tasks instead, we get another mood boost. | 0 |
+| (be) linked with ... | 与 ... 相关联的 | But the behaviour that procrastination was most closely **linked with** was using fraudulent excuses to get deadline extensions. | 0 |
+| (be) critical of ... | 对 ... 持批评态度的 | We should admit that we feel bad, but not be overly **critical of** ourselves. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | deep down | 在内心深处 | We might be composing a message to a friend who we have to let down, or putting together an important report for college or work; we're doing our best to avoid doing the job at hand, but **deep down** we know that we should just be getting on with it. | 0 |
 | in the long run | 从长远来看 | **In the long run**, however, procrastination isn't an effective way of managing emotions. | 0 |
+| a measure of ... | 一定程度的 ... | For every one-point increase on **a measure of** chronic procrastination, annual income decreased by US$15,000. | 0 |
+| from time to time | 偶尔 | We all do it **from time to time**. | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | contrary to ... | 与 ... 相反 | B **Contrary to** popular belief, procrastination is not due to laziness or poor time management. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | from AAA to BBB | 从 AAA 到 BBB | We all do it **from time to** time. | 0 |
 | measure AAA by BBB | 尺寸为 AAA 乘 BBB(分别表示长和宽) | For every one-point increase on a **measure of chronic procrastination, annual income decreased by** US$15,000. | 1 |
 

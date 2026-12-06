@@ -67,16 +67,22 @@ To me, the conclusion that the public has the ultimate responsibility for the be
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| sense of justice | 正义感 | The environmental practices of big businesses are shaped by a fundamental fact that for many of us offends our **sense of justice**. | 1 |
 | legal means | 合法手段 | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, provided that they do so by **legal means**. | 1 |
+| sense of justice | 正义感 | The environmental practices of big businesses are shaped by a fundamental fact that for many of us offends our **sense of justice**. | 1 |
 | reduction in ... | ... 的减少 | My views may seem to ignore the belief that businesses should act in accordance with moral principles even if this leads to a **reduction in** their profits. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| make ... public | 公开 ... | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
 | (be) to blame for ... | 对 ... 负有责任的 | It is easy for the rest of us **to blame a business for** helping itself by hurting other people. | 1 |
-| provided that ... | 只要 ... | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, **provided that** they do so by legal means. | 0 |
 | exert pressure on ... | 对 ... 施压 | In turn, big businesses can **exert powerful pressure on** any suppliers that might ignore public or government pressure. | 0 |
 | cover the added costs | 支付额外费用 | I also believe that the public must accept the necessity for higher prices for products to **cover the added costs**, if any, of sound environmental practices. | 0 |
-| make ... public | 公开 ... | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| provided that ... | 只要 ... | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, **provided that** they do so by legal means. | 0 |
 
 # 同义改写
 

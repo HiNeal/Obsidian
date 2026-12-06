@@ -78,22 +78,31 @@ Egyptologist Miroslav Verner writes, 'Few monuments hold a place in human histor
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| comment on ... | 评论 ... | Historian Marc Van de Mieroop **comments on** this, writing 'Much experimentation was involved, which is especially clear in the construction of the pyramid in the center of the complex. | 0 |
-| hold interest for ... | 对 ... 有吸引力 | The pyramids are the most famous monuments of ancient Egypt and still **hold enormous interest for** people in the present day. | 1 |
 | argue for ... | 主张 ... | The evolution of the pyramid form has been written and **argued about for** centuries. | 0 |
-| owing to ... | 由于 ... | Djoser is thought to have reigned for 19 years, but some historians and scholars attribute a much longer time for his rule, **owing to** the number and size of the monuments he built. | 0 |
-| (be) ringed by ... | 被 ... 环绕的 | The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then **ringed by** a trench 750 meters long and 40 meters wide. | 0 |
-| (be) incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
-| (be) supposed to ... | 本应 ... 的 | There is no agreement among scholars and archaeologists on why the vessels were placed in the tomb of Djoser or what they were **supposed to** represent. | 0 |
-| (be) laid to rest | 被安葬 | The burial chamber of the tomb, where the king's body was **laid to rest**, was dug beneath the base of the pyramid, surrounded by a vast maze of long tunnels that had rooms off them to discourage robbers. | 0 |
-| in the present day | 在当今 | The pyramids are the most famous monuments of ancient Egypt and still hold enormous interest for people **in the present day**. | 1 |
+| comment on ... | 评论 ... | Historian Marc Van de Mieroop **comments on** this, writing 'Much experimentation was involved, which is especially clear in the construction of the pyramid in the center of the complex. | 0 |
 | conceive of ... | 设想 ... | For reasons which remain unclear, Djoser's main official, whose name was Imhotep, **conceived of** building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 1 |
-| for reasons which remain unclear | 由于至今尚不清楚的原因 | **For reasons which remain unclear**, Djoser's main official, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 0 |
-| as far as ... is concerned | 就 ... 而言 | However, there is no question that, **as far as Egypt is concerned**, it began with one monument to one king designed by one brilliant architect: the Step Pyramid of Djoser at Saqqara. | 0 |
-| a large number of ... | 大量的 ... | One of the most mysterious discoveries found inside the pyramid was **a large number of** stone vessels. | 0 |
+| (be) laid to rest | 被安葬 | The burial chamber of the tomb, where the king's body was **laid to rest**, was dug beneath the base of the pyramid, surrounded by a vast maze of long tunnels that had rooms off them to discourage robbers. | 0 |
+| (be) ringed by ... | 被 ... 环绕的 | The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then **ringed by** a trench 750 meters long and 40 meters wide. | 0 |
+| (be) supposed to ... | 本应 ... 的 | There is no agreement among scholars and archaeologists on why the vessels were placed in the tomb of Djoser or what they were **supposed to** represent. | 0 |
+| hold interest for ... | 对 ... 有吸引力 | The pyramids are the most famous monuments of ancient Egypt and still **hold enormous interest for** people in the present day. | 1 |
+| (be) incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | prior to ... | 在 ... 之前 | **Prior to** their introduction in Australia, there had been very few opponents and only one made his views public. | 0 |
+| in the present day | 在当今 | The pyramids are the most famous monuments of ancient Egypt and still hold enormous interest for people **in the present day**. | 1 |
+| a large number of ... | 大量的 ... | One of the most mysterious discoveries found inside the pyramid was **a large number of** stone vessels. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| owing to ... | 由于 ... | Djoser is thought to have reigned for 19 years, but some historians and scholars attribute a much longer time for his rule, **owing to** the number and size of the monuments he built. | 0 |
+| as far as ... is concerned | 就 ... 而言 | However, there is no question that, **as far as Egypt is concerned**, it began with one monument to one king designed by one brilliant architect: the Step Pyramid of Djoser at Saqqara. | 0 |
+| for reasons which remain unclear | 由于至今尚不清楚的原因 | **For reasons which remain unclear**, Djoser's main official, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | attribute AAA to BBB | 把 AAA 归因于 BBB | Djoser is thought to have reigned for 19 years, but some historians and scholars **attribute a much longer time for his rule, owing to** the number and size of the monuments he built. | 1 |
 | incorporate AAA into BBB | 把 AAA 纳入 BBB | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
 

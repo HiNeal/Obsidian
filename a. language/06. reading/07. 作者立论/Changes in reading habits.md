@@ -110,22 +110,31 @@ There's an old rule in neuroscience that does not ==alter== with age: use it or 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| acquisition of literacy | 读写能力的获得 | As work in neuroscience indicates, the **acquisition of literacy** necessitated a new circuit in our species' brain more than 6,000 years ago. | 1 |
 | human beings | 人类 | We know from research that the reading circuit is not given to **human beings** through a genetic blueprint like vision or language; it needs an environment to develop. | 1 |
-| multi-task oriented | 以多任务为导向的 | If the dominant medium advantages processes that are fast, **multi-task oriented** and well-suited for large volumes of information, like the current digital medium, so will the reading circuit. | 0 |
-| mechanism for ... | 做 ... 的机制 | That circuit evolved from a very simple **mechanism for** decoding basic information, like the number of goats in one's herd, to the present, highly elaborated reading brain. | 1 |
-| (be) characteristic of ... | 具有 ... 特征的 | Further, it will adapt to that environment's requirements – from different writing systems to the **characteristics of** whatever medium is used. | 0 |
 | demanding texts | 要求苛刻的文本 | We should be less concerned with students' 'cognitive impatience', however, than by what may underlie it: the potential inability of large numbers of students to read with a level of critical analysis sufficient to comprehend the complexity of thought and argument found in more **demanding texts**. | 1 |
+| mechanism for ... | 做 ... 的机制 | That circuit evolved from a very simple **mechanism for** decoding basic information, like the number of goats in one's herd, to the present, highly elaborated reading brain. | 1 |
 | reading comprehension | 阅读理解 | Multiple studies show that digital screen use may be causing a variety of troubling downstream effects on **reading comprehension** in older high school and college students. | 0 |
+| acquisition of literacy | 读写能力的获得 | As work in neuroscience indicates, the **acquisition of literacy** necessitated a new circuit in our species' brain more than 6,000 years ago. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | browse through ... | 浏览 ... | Ziming Liu from San Jose State University has conducted a series of studies which indicate that the 'new norm' in reading is skimming, involving word-spotting and **browsing through** the text. | 0 |
-| incentivize a retreat to ... | 促使退回到 ... | It **incentivizes a retreat to** the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas. | 0 |
-| use it or lose it | 用进废退 | There's an old rule in neuroscience that does not alter with age: **use it or lose it**. | 0 |
 | (be) applied to ... | 被应用于 ... | It is a very hopeful principle when **applied to** critical thought in the reading brain because it implies choice. | 0 |
+| (be) characteristic of ... | 具有 ... 特征的 | Further, it will adapt to that environment's requirements – from different writing systems to the **characteristics of** whatever medium is used. | 0 |
+| incentivize a retreat to ... | 促使退回到 ... | It **incentivizes a retreat to** the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | under threat | 受到威胁的 | Research surfacing in many parts of the world now cautions that each of these essential 'deep reading' processes may be **under threat** as we move into digital-based modes of reading. | 0 |
+| multi-task oriented | 以多任务为导向的 | If the dominant medium advantages processes that are fast, **multi-task oriented** and well-suited for large volumes of information, like the current digital medium, so will the reading circuit. | 0 |
 | in this hinge moment | 在这一关键转折时刻 | **In this hinge moment** between print and digital cultures, society needs to confront what is diminishing in the expert reading circuit, what our children and older students are not developing, and what we can do about it. | 1 |
 | in chronological order | 按时间先后顺序 | Results indicated that students who read on print were superior in their comprehension to screen-reading peers, particularly in their ability to sequence detail and reconstruct the plot **in chronological order**. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| use it or lose it | 用进废退 | There's an old rule in neuroscience that does not alter with age: **use it or lose it**. | 0 |
 
 # 同义改写
 

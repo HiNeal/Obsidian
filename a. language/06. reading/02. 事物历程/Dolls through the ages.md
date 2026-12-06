@@ -88,16 +88,24 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a trend of ... | ... 的潮流 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
-| trend of ... | ... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting a **trend of** creating realistic dolls. | 0 |
-| mass quantities | 大批量 | German, French, American, and Japanese factories churned out cheaply produced celluloid dolls in **mass quantities**. | 1 |
-| pour into ... | 倒入 ... | Then they would **pour melted wax into** the cast. | 1 |
-| fall out of favour | 不再受欢迎 | However, celluloid **fell out of favour** because of its extreme flammability and propensity to fade in bright light. | 5 |
-| until then | 在那之前 | **Until then**, most French dolls were representations of adults. | 0 |
-| in addition to ... | 除 ... 之外还 | **In addition to** wooden dolls, wax dolls grew in popularity in the 17th and 18th centuries. | 5 |
-| a variety of ... | 各种各样的 ... | People began to create **a variety of** new tools to aid survival, and in turn, populations increased in size. | 0 |
+| trend of ...       | ... 的趋势   | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting a **trend of** creating realistic dolls. | 0   |
+| mass quantities    | 大批量       | German, French, American, and Japanese factories churned out cheaply produced celluloid dolls in **mass quantities**. | 1   |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| pour into ...      | 倒入 ...    | Then they would **pour melted wax into** the cast.                                                                    | 1   |
+| fall out of favour | 不再受欢迎     | However, celluloid **fell out of favour** because of its extreme flammability and propensity to fade in bright light. | 5   |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| until then         | 在那之前      | **Until then**, most French dolls were representations of adults.                                                     | 0   |
+| a variety of ...   | 各种各样的 ... | People began to create **a variety of** new tools to aid survival, and in turn, populations increased in size.        | 0   |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in addition to ... | 除 ... 之外还 | **In addition to** wooden dolls, wax dolls grew in popularity in the 17th and 18th centuries.                         | 5   |
 
 # 同义改写
 

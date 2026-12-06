@@ -93,23 +93,32 @@ He adds: 'If there is going to be change to jobs as a result of AI and robotics 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| disruptive effect | 冲击性影响 | Automation – or 'embodied artificial intelligence' (AI) – is one aspect of the **disruptive effects** of technology on the labour market. 'Disembodied AI', like the algorithms running in our smartphones, is another. | 1 |
-| undertake tasks | 承担任务 | Algorithms are capable of learning from data to **undertake tasks** that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence. | 0 |
-| the extent to which ... | ... 的程度 | Another issue is **the extent to which** the technology influences or even controls the workforce. | 0 |
-| short-sighted view | 短视的看法 | In cases like this, Pachidi believes, a **short-sighted view** begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
-| major transitions | 重大转变 | Economist Professor Hamish Low believes that the future of work will involve **major transitions** across the whole life course for everyone: 'The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. | 0 |
+| call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
 | subject of ... | ... 的对象 | On the **subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 1 |
-| (be) attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
+| disruptive effect | 冲击性影响 | Automation – or 'embodied artificial intelligence' (AI) – is one aspect of the **disruptive effects** of technology on the labour market. 'Disembodied AI', like the algorithms running in our smartphones, is another. | 1 |
+| major transitions | 重大转变 | Economist Professor Hamish Low believes that the future of work will involve **major transitions** across the whole life course for everyone: 'The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. | 0 |
+| short-sighted view | 短视的看法 | In cases like this, Pachidi believes, a **short-sighted view** begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| the extent to which ... | ... 的程度 | Another issue is **the extent to which** the technology influences or even controls the workforce. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| undertake tasks | 承担任务 | Algorithms are capable of learning from data to **undertake tasks** that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence. | 0 |
 | reach a decision | 作出决定 | For over two years, Pachidi monitored a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and **reach a decision**. | 0 |
 | (be) founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
+| (be) attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
 | (be) carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
-| call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
-| creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in case ... | 以防 ... | **In cases** like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
 | on the subject of ... | 关于 ... | **On the subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
-| one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |
 
 # 同义改写
 

@@ -60,15 +60,21 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| (be) referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
-| (be) ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
-| smuggle ... out | 把 ... 偷运出去 | Because of this, there were occasions when supplies for use in pencils had to be **smuggled out** in secret. | 0 |
 | get rid of ... | 消除 ... | Although deposits of graphite existed in other parts of the world, they were not of the same exceptional purity and quality as Borrowdale graphite, and had to be crushed to a powder to **get rid of** the impurities. | 0 |
+| smuggle ... out | 把 ... 偷运出去 | Because of this, there were occasions when supplies for use in pencils had to be **smuggled out** in secret. | 0 |
+| (be) ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
 | (be) superior to ... | 优于 ... 的 | Shortly thereafter, a **superior technique to** that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day. | 0 |
-| particularly for ... | 尤其是对于 ... | In England, the government soon realised the value of the Borrowdale find, **particularly for** national defence purposes, because graphite proved ideal for lining the moulds used in the making of cannon balls. | 0 |
+| (be) referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for use in ... | 用于 ... 之中 | Because of this, there were occasions when supplies **for use in** pencils had to be smuggled out in secret. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| particularly for ... | 尤其是对于 ... | In England, the government soon realised the value of the Borrowdale find, **particularly for** national defence purposes, because graphite proved ideal for lining the moulds used in the making of cannon balls. | 0 |
 
 # 同义改写
 

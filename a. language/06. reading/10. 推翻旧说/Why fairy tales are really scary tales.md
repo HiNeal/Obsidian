@@ -76,20 +76,32 @@ Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's find
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
 | assumption about ... | 对 ... 的设想 | First he tested some **assumptions about** which aspects of the story alter least as it evolves, indicating their importance. | 0 |
-| swallow up | 吞没 | In some versions, the wolf **swallows up** the grandmother, while in others it locks her in a cupboard. | 1 |
-| get the better of ... | 胜过 ... | In some stories Red Riding Hood **gets the better of** the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue. | 0 |
-| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
-| alter over time | 随着时间推移而改变 | Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and **altered over time**. | 0 |
-| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | seek out | 寻觅 | Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and morals change, but the things that scare us, and the fact that we **seek out** entertainment that's designed to scare us – those are constant,' he says. | 0 |
-| in disguise | 经过伪装的 | Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal **in disguise**, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf. | 0 |
+| swallow up | 吞没 | In some versions, the wolf **swallows up** the grandmother, while in others it locks her in a cupboard. | 1 |
+| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
+| alter over time | 随着时间推移而改变 | Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and **altered over time**. | 0 |
+| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
+| get the better of ... | 胜过 ... | In some stories Red Riding Hood **gets the better of** the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue. | 0 |
 | take a variety of forms in ... | 在 ... 中采取多种形式 | People of every culture tell each other fairy tales but the same story often **takes a variety of forms in** different parts of the world. | 0 |
-| in the case of ... | 在 ... 的情况下 | The universal appeal of these tales is frequently attributed to the idea that they contain cautionary messages: **in the case of** Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says anthropologist Jamie Tehrani at Durham University in the UK. | 0 |
+| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in disguise | 经过伪装的 | Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal **in disguise**, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | because of ... | 因为 ... | Tehrani has an idea: 'In an oral context, a story won't survive **because of** one great teller. | 0 |
+| in the case of ... | 在 ... 的情况下 | The universal appeal of these tales is frequently attributed to the idea that they contain cautionary messages: **in the case of** Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says anthropologist Jamie Tehrani at Durham University in the UK. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | compare AAA to BBB | 把 AAA 比作 BBB | Tehrani has used the same approach to **compare related versions of fairy tales to** discover how they have evolved and which elements have survived longest. | 0 |
 
 # 同义改写

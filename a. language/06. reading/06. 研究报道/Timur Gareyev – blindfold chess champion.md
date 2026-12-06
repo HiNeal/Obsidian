@@ -64,24 +64,33 @@ H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold ga
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| not a far reach ... | 并非遥不可及的 | They now have their first results. 'The ability to play a game of chess with your eyes closed is **not a far reach** for most accomplished players,' said Jesse Rissman, who runs a memory lab at UCLA. 'But the thing that's so remarkable about Timur and a few other individuals is the number of games they can keep active at once. | 0 |
 | links to ... | 与 ... 的关联 | Initial results suggest that the areas of his brain that process visual images - such as chess boards - may have stronger **links to** other brain regions, and so be more powerful than normal. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | take on | 与 ... 对弈 | A Next month, a chess player named Timur Gareyev will **take on** nearly 50 opponents at once. | 1 |
+| work out | 弄清 | It helps you to allocate attention, keep rules in mind, and **work out** whether you should be responding or not,' said Rissman. | 1 |
+| call for ... | 需要 ... | D To the uninitiated, blindfold chess seems to **call for** superhuman skill. | 1 |
+| draw interest | 引起兴趣 | B But Gareyev's prowess has **drawn interest** from beyond the chess-playing community. | 0 |
 | set a high bar | 设定很高的标准 | Even by world record standards, it **sets a high bar** for human performance. | 0 |
 | get one's kicks | 获得刺激 | He has a fondness for bright clothes and unusual hairstyles, and he **gets his kicks** from the adventure sport of BASE jumping. | 0 |
-| draw interest | 引起兴趣 | B But Gareyev's prowess has **drawn interest** from beyond the chess-playing community. | 0 |
-| in for ... | 将要遭遇 ... 的 | In the hope of understanding how he and others like him can perform such mental feats, researchers at the University of California in Los Angeles (UCLA) called him **in for** tests. | 0 |
-| (be) obsessed with ... | 痴迷于 ... 的 | Tutored by his grandfather, he entered his first tournament aged eight and soon became **obsessed with** competitions. | 0 |
-| call for ... | 需要 ... | D To the uninitiated, blindfold chess seems to **call for** superhuman skill. | 1 |
 | run through ... | 推演 ... | The nature of the game is to **run through** possible moves in the mind to see how they play out. | 0 |
-| hold ... in mind | 在脑海中记住 ... | These assessed his ability to **hold numbers, pictures and words in mind**. | 0 |
-| work out | 弄清 | It helps you to allocate attention, keep rules in mind, and **work out** whether you should be responding or not,' said Rissman. | 1 |
-| (be) connected to ... | 与 ... 相连的 | The scans also suggest that Gareyev's visual network is more highly **connected to** other brain parts than usual. | 0 |
-| (be) worried about ... | 对 ... 感到担忧的 | He will need to win 80% to claim the title. 'I don't **worry too much about** the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
 | claim the title | 获得头衔 | He will need to win 80% to **claim the title**. 'I don't worry too much about the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
+| hold ... in mind | 在脑海中记住 ... | These assessed his ability to **hold numbers, pictures and words in mind**. | 0 |
+| (be) connected to ... | 与 ... 相连的 | The scans also suggest that Gareyev's visual network is more highly **connected to** other brain parts than usual. | 0 |
+| (be) obsessed with ... | 痴迷于 ... 的 | Tutored by his grandfather, he entered his first tournament aged eight and soon became **obsessed with** competitions. | 0 |
+| (be) worried about ... | 对 ... 感到担忧的 | He will need to win 80% to claim the title. 'I don't **worry too much about** the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in for ... | 将要遭遇 ... 的 | In the hope of understanding how he and others like him can perform such mental feats, researchers at the University of California in Los Angeles (UCLA) called him **in for** tests. | 0 |
 | supremely gifted | 天赋极高的 | Most people manage about seven. 'He was not exceptional on any of these standard tests,' said Rissman. 'We didn't find anything other than playing chess that he seems to be **supremely gifted** at.' But next came the brain scans. | 0 |
+| not a far reach ... | 并非遥不可及的 | They now have their first results. 'The ability to play a game of chess with your eyes closed is **not a far reach** for most accomplished players,' said Jesse Rissman, who runs a memory lab at UCLA. 'But the thing that's so remarkable about Timur and a few other individuals is the number of games they can keep active at once. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | other than ... | 除 ... 之外 | Most people manage about seven. 'He was not exceptional on any of these standard tests,' said Rissman. 'We didn't find anything **other than** playing chess that he seems to be supremely gifted at.' But next came the brain scans. | 0 |
 
 # 同义改写

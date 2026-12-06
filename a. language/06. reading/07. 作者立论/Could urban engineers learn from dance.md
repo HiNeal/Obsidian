@@ -56,23 +56,32 @@ Observing the choreographer Wayne McGregor, cognitive scientist David Kirsh desc
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | need for ... | 对 ... 的需求 | Transportation is estimated to account for 30% of energy consumption in most of the world's most developed nations, so lowering the **need for** energy-using vehicles is essential for decreasing the environmental impact of mobility. | 0 |
 | quantitative data | 量化数据 | Engineers are tasked with changing how we travel round cities through urban design, but the engineering industry still works on the assumptions that led to the creation of the energy-consuming transport systems we have now: the emphasis placed solely on efficiency, speed, and **quantitative data**. | 1 |
 | intimate knowledge | 透彻的了解 | Whereas medieval builders improvised and adapted construction through their **intimate knowledge** of materials and personal experience of the conditions on a site, building designs are now conceived and stored in media technologies that detach the designer from the physical and social realities they are creating. | 1 |
+| richer understanding of ... | ... 的更深理解 | In order to bring about fundamental changes to the ways we use our cities, engineering will need to develop a **richer understanding of** why people move in certain ways, and how this movement affects them. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| divide into ... | 分成 ... | On wide major roads, they often guide pedestrians to specific crossing points and slow down their progress across the road by using staggered access points to **divide the crossing into** two — one for each carriageway. | 0 |
 | simulate outcomes | 模拟结果 | Kirsh argues that by using the body to **simulate outcomes**, McGregor is able to imagine solutions that would not be possible using purely abstract thought. | 0 |
-| full scale | 全面 | A suggested method for transport engineers is to improvise design solutions and get instant feedback about how they would work from their own experience of them, or model designs at **full scale** in the way choreographers experiment with groups of dancers. | 0 |
+| translate into ... | 转化为 ... | What seems entirely predictable and controllable on screen has unexpected results when **translated into** reality. | 0 |
 | (be) needed for ... | 为 ... 所需的 | Transportation is estimated to account for 30% of energy consumption in most of the world's most developed nations, so lowering the **need for** energy-using vehicles is essential for decreasing the environmental impact of mobility. | 0 |
 | stimulate new ideas | 激发新想法 | That is not to suggest everyone should dance their way to work, however healthy and happy it might make us, but rather that the techniques used by choreographers to experiment with and design movement in dance could provide engineers with tools to **stimulate new ideas** in city-making. | 0 |
-| translate into ... | 转化为 ... | What seems entirely predictable and controllable on screen has unexpected results when **translated into** reality. | 0 |
-| (be) translated into ... | 被转化为 ... | What seems entirely predictable and controllable on screen has unexpected results when **translated into** reality. | 0 |
 | translated into reality | 变为现实的 | What seems entirely predictable and controllable on screen has unexpected results when **translated into reality**. | 0 |
-| divide into ... | 分成 ... | On wide major roads, they often guide pedestrians to specific crossing points and slow down their progress across the road by using staggered access points to **divide the crossing into** two — one for each carriageway. | 0 |
-| richer understanding of ... | ... 的更深理解 | In order to bring about fundamental changes to the ways we use our cities, engineering will need to develop a **richer understanding of** why people move in certain ways, and how this movement affects them. | 0 |
-| at full scale | 按实际尺寸 | A suggested method for transport engineers is to improvise design solutions and get instant feedback about how they would work from their own experience of them, or model designs **at full scale** in the way choreographers experiment with groups of dancers. | 0 |
+| (be) translated into ... | 被转化为 ... | What seems entirely predictable and controllable on screen has unexpected results when **translated into** reality. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | above all | 最重要的是 | **Above all**, perhaps, they might learn to design for emotional as well as functional effects. | 0 |
+| full scale | 全面 | A suggested method for transport engineers is to improvise design solutions and get instant feedback about how they would work from their own experience of them, or model designs at **full scale** in the way choreographers experiment with groups of dancers. | 0 |
 | some of ... | ... 中的一些 | Dance might hold **some of** the answers. | 0 |
+| at full scale | 按实际尺寸 | A suggested method for transport engineers is to improvise design solutions and get instant feedback about how they would work from their own experience of them, or model designs **at full scale** in the way choreographers experiment with groups of dancers. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | detach AAA from BBB | 使 AAA 脱离 BBB | Whereas medieval builders improvised and adapted construction through their intimate knowledge of materials and personal experience of the conditions on a site, building designs are now conceived and stored in media technologies that **detach the designer from** the physical and social realities they are creating. | 0 |
 
 # 同义改写

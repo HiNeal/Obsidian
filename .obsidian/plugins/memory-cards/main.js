@@ -434,8 +434,8 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const examples = names.indexOf("例子");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
-  // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
-  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
+  // 短语/词块/表达及阅读短语分类表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
+  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$|^(?:对象|动作|修饰|关系|句型)$/.test(names[word] || "");
   // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
   const headingWord = names[word] === "逻辑";
   return meaning >= 0
@@ -811,13 +811,21 @@ function frontBestSense(text) {
   }
   const hit = lines.findIndex((l) => SENSE_MARK.test(l.line));
   if (hit < 0) return text;
+  const reorderLine = (line) => {
+    if (!SENSE_MARK.test(line)) return line;
+    const pos = line.match(POS_RE)?.[0] ?? "";
+    const senses = splitSenses(line.slice(pos.length));
+    const marked = [];
+    const rest = [];
+    for (const s of senses) {
+      if (SENSE_MARK.test(s)) marked.push(s.replace(/==(.+?)==/g, "**$1**"));
+      else rest.push(s);
+    }
+    return pos + [...marked, ...rest].join("; ");
+  };
   const { line, gap } = lines[hit];
-  const pos = line.match(POS_RE)?.[0] ?? "";
-  const senses = splitSenses(line.slice(pos.length));
-  const k = senses.findIndex((x) => SENSE_MARK.test(x));
-  const best = senses[k].replace(/==(.+?)==/, "**$1**");
-  const front = { line: pos + [best, ...senses.filter((_, i) => i !== k)].join("; "), gap: false };
-  const rest = lines.filter((_, i) => i !== hit);
+  const front = { line: reorderLine(line), gap: false };
+  const rest = lines.filter((_, i) => i !== hit).map((l) => ({ ...l, line: reorderLine(l.line) }));
   if (hit > 0) rest[0] = { ...rest[0], gap };
   return [front, ...rest].map((l, i) => (i && l.gap ? "\n" : "") + l.line).join("\n");
 }

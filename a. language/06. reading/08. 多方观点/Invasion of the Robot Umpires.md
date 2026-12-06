@@ -71,28 +71,40 @@ I decided to email Alva Noë;, a professor at Berkeley University and a baseball
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | judgment call | 凭判断做出的决定 | Previously, calling a strike was a **judgment call** on the part of the umpire. | 1 |
 | vehicle for ... | ... 的载体 | But while all of these were ruled out as potential fixes, ABS was seen as a perfect **vehicle for** change. | 1 |
-| this is not the case | 并非如此 | **This is not the case** with ABS and the strike zone. | 0 |
-| look like ... | 看起来像 ... | The contraption **looked like** a large black pizza box with one glowing green eye; it was mounted above the press stand. | 0 |
-| call on ... | 呼吁 ... | Previously, calling a strike was a judgment **call on** the part of the umpire. | 1 |
-| tweak the dimensions of ... | 微调 ... 的尺寸 | In response, MLB decided to **tweak the dimensions of** the zone, and the following year the consensus was that ABS is profoundly consistent. | 0 |
-| compare with ... | 与 ... 比较 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
-| (be) compared with ... | 与 ... 相比的 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
-| (be) tasked with ... | 被委派负责 ... | The executive **tasked with** running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. | 0 |
-| (be) in charge of ... | 负责 ... | The executive tasked with running the experiment for MLB is Morgan Sword, who's **in charge of** baseball operations. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | rule out | 排除 | But while all of these were **ruled out** as potential fixes, ABS was seen as a perfect vehicle for change. | 0 |
+| kill time | 消磨时间 | We watch baseball to **kill time**, not to maximize it. | 0 |
+| call on ... | 呼吁 ... | Previously, calling a strike was a judgment **call on** the part of the umpire. | 1 |
+| look like ... | 看起来像 ... | The contraption **looked like** a large black pizza box with one glowing green eye; it was mounted above the press stand. | 0 |
+| deal with ... | 涉及 ... | But these applications **deal with** something physical: bases, lines, goals. | 0 |
+| compare with ... | 与 ... 比较 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
 | (be) changed with | 随 ... 而改变 | Over time, as baseball evolves, ABS can allow the zone to **change with** it." | 0 |
 | move away from ... | 远离 ... | "In the past twenty years, sports have **moved away from** judgment calls. | 0 |
-| deal with ... | 涉及 ... | But these applications **deal with** something physical: bases, lines, goals. | 0 |
+| (be) tasked with ... | 被委派负责 ... | The executive **tasked with** running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. | 0 |
+| (be) in charge of ... | 负责 ... | The executive tasked with running the experiment for MLB is Morgan Sword, who's **in charge of** baseball operations. | 1 |
+| (be) compared with ... | 与 ... 相比的 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
+| tweak the dimensions of ... | 微调 ... 的尺寸 | In response, MLB decided to **tweak the dimensions of** the zone, and the following year the consensus was that ABS is profoundly consistent. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | over time | 随着时间推移 | **Over time**, as baseball evolves, ABS can allow the zone to change with it." | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for example | 例如 | Tennis has Hawk-Eye (for line calls, **for example**). | 0 |
-| kill time | 消磨时间 | We watch baseball to **kill time**, not to maximize it. | 0 |
-| stretch from AAA to BBB | 从 AAA 延伸到 BBB | Even if the batter does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen inches wide, **stretching from the batter's knees to** the middle of his chest) is considered a strike. | 1 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | task AAA with BBB | 委派 AAA 承担 BBB | The executive **tasked with** running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. | 0 |
 | take AAA out of BBB | 把 AAA 从 BBB 中取出 | He later told me, "This is part of a movement to use algorithms to **take the hard choices of living out of** life." Perhaps he's right. | 0 |
+| this is not the case | 并非如此 | **This is not the case** with ABS and the strike zone. | 0 |
+| stretch from AAA to BBB | 从 AAA 延伸到 BBB | Even if the batter does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen inches wide, **stretching from the batter's knees to** the middle of his chest) is considered a strike. | 1 |
 
 # 同义改写
 

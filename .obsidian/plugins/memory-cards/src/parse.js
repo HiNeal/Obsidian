@@ -92,8 +92,8 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const examples = names.indexOf("例子");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
-  // 短语/词块/表达表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
-  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$/.test(names[word] || "");
+  // 短语/词块/表达及阅读短语分类表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
+  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$|^(?:对象|动作|修饰|关系|句型)$/.test(names[word] || "");
   // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
   const headingWord = names[word] === "逻辑";
   return meaning >= 0

@@ -106,28 +106,37 @@ So, how many saiga are there now? By 2000, the global saiga population had hit a
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a thing of the past | 过去的事 | Regrettably, such spectacular sights are **a thing of the past**. | 0 |
-| break-up of ... | ... 的瓦解 | In the ten years following the **break-up of** the former Soviet Union in 1991, over 95% of the global population was lost – one of the fastest examples of species loss ever recorded for a mammal. | 0 |
 | result of ... | ... 的结果 | Another threat to the survival of the saiga is loss of habitat, as a **result of** agricultural expansion and human settlement. | 0 |
+| break-up of ... | ... 的瓦解 | In the ten years following the **break-up of** the former Soviet Union in 1991, over 95% of the global population was lost – one of the fastest examples of species loss ever recorded for a mammal. | 0 |
 | outbreak of ... | ... 的爆发 | In 2015, an **outbreak of** haemorrhagic septicaemia, caused by the normally harmless bacterium Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks. | 0 |
+| a thing of the past | 过去的事 | Regrettably, such spectacular sights are **a thing of the past**. | 0 |
 | direction of travel | 前进方向 | The world's strangest-looking antelope remains critically endangered, but the **direction of travel** is positive. | 0 |
-| serve several purposes | 发挥多种作用 | The swollen nostrils of the nose **serve several purposes**: they filter out dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| warm up | 变暖 | Other seasonal adaptations include a heavy winter coat that the saiga sheds when the weather **warms up**. | 1 |
+| cope with ... | 应对 ... | Although well adapted to cold winters and hot summers, saiga struggle to **cope with** temperature extremes and unpredictable fluctuations in climate. | 1 |
 | (be) posed by ... | 由 ... 引起的 | Despite these superb adaptations to harsh conditions, the saiga has no defence against the threats **posed by** humans. | 0 |
 | (be) prized by ... | 被 ... 珍视的 | Male saiga are a particular target, because their horns are highly **prized by** traditional medicine practitioners. | 0 |
-| relieve the pressure on ... | 减轻 ... 的压力 | Poaching reached epidemic levels after misguided conservationists tried to **relieve the pressure on** threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an alternative to those of rhinos. | 0 |
 | spill over from ... | 从 ... 蔓延出来 | In 2017, 60% of the Mongolian saiga population – a subspecies found nowhere else in the world – was killed by a virus that **spilled over from** livestock. | 0 |
-| cope with ... | 应对 ... | Although well adapted to cold winters and hot summers, saiga struggle to **cope with** temperature extremes and unpredictable fluctuations in climate. | 1 |
-| (be) spearheaded by ... | 由 ... 带头 | Recent efforts to save the saiga have been **spearheaded by** the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working in partnership with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 1 |
 | (be) reserved for ... | 留给 ... 的 | In 2022 the United Nations recognised the initiative as a World Restoration Flagship project, an accolade **reserved for** the ten best examples of large-scale ecosystem restoration around the globe. | 0 |
-| warm up | 变暖 | Other seasonal adaptations include a heavy winter coat that the saiga sheds when the weather **warms up**. | 1 |
-| on an industrial scale | 以工业化规模 | The dramatic decline during this decade was due to illegal poaching **on an industrial scale**. | 0 |
-| in many years | 多年来 | Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga calves **in many years**. | 0 |
+| serve several purposes | 发挥多种作用 | The swollen nostrils of the nose **serve several purposes**: they filter out dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. | 0 |
+| (be) spearheaded by ... | 由 ... 带头 | Recent efforts to save the saiga have been **spearheaded by** the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working in partnership with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 1 |
+| relieve the pressure on ... | 减轻 ... 的压力 | Poaching reached epidemic levels after misguided conservationists tried to **relieve the pressure on** threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an alternative to those of rhinos. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as a whole | 从整体来看 | An aerial census two years ago recorded an estimated 842,000 saiga across Kazakhstan **as a whole**, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now exceeds 1.9 million. | 0 |
+| in many years | 多年来 | Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga calves **in many years**. | 0 |
 | well over ... | 远远超过 ... | This country is estimated to be home to **well over** 90% of the global saiga population, with Russia, Mongolia and Uzbekistan accounting for the rest. | 0 |
-| as an alternative to ... | 作为 ... 的替代选择 | Poaching reached epidemic levels after misguided conservationists tried to relieve the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine **as an alternative to** those of rhinos. | 0 |
+| on an industrial scale | 以工业化规模 | The dramatic decline during this decade was due to illegal poaching **on an industrial scale**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in partnership with ... | 与 ... 合作 | Recent efforts to save the saiga have been spearheaded by the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working **in partnership with** the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 0 |
+| as an alternative to ... | 作为 ... 的替代选择 | Poaching reached epidemic levels after misguided conservationists tried to relieve the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine **as an alternative to** those of rhinos. | 0 |
 
 # 同义改写
 

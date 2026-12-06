@@ -54,7 +54,7 @@ F International experts believe there are tremendous opportunities in biorobotic
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | practical method | 实用的方法 | wasps use a **practical method** | 0 |
 | desert challenge | 沙漠环境中的挑战 | Professor Robert Michelson had a different **desert challenge** – to design a flying robot that can not only navigate but also stay aloft and hover in the thin atmosphere of Mars. | 0 |

@@ -67,22 +67,34 @@ But even if Whaley can convince the local people to fall in love with the huaran
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | sense of pride | 自豪感 | He has already set up a huarango festival to reinstate a **sense of pride** in their eco-heritage, and has helped local schoolchildren plant thousands of trees. | 0 |
-| (be) suited to ... | 适合 ... 的 | This is why the huarango tree is so **suited to** life there: it has the longest roots of any tree in the world. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | suck up | 吸入 | They stretch down 50–80 metres and, as well as **sucking up** water for the tree, they bring it into the higher subsoil, creating a water source for other plant life. | 0 |
+| boil up | 煮沸 | So, he has been working with local families to attempt to create a sustainable income from the huarangos by turning their products into foodstuffs. '**Boil up** the beans and you get this thick brown syrup like molasses. | 0 |
+| break up | 割裂 ... | Some of these cut across the forests and **break up** the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 0 |
 | stretch down | 向下延伸 | They **stretch down** 50–80 metres and, as well as sucking up water for the tree, they bring it into the higher subsoil, creating a water source for other plant life. | 0 |
 | turn into ... | 变成 ... | So when the huarangos go, the land **turns into** a desert. | 0 |
-| get ... on board | 争取 ... 参与或支持 | In order to succeed, Whaley needs to **get the local people on board**, and that has meant overcoming local prejudices. | 0 |
-| boil up | 煮沸 | So, he has been working with local families to attempt to create a sustainable income from the huarangos by turning their products into foodstuffs. '**Boil up** the beans and you get this thick brown syrup like molasses. | 0 |
-| (be) packed full of ... | 塞满 ... 的 | You can also use it in drinks, soups or stews.' The pods can be ground into flour to make cakes, and the seeds roasted into a sweet, chocolatey 'coffee'. 'It's **packed full of** vitamins and minerals,' Whaley says. | 0 |
 | invest in ... | 投资 ... | His farm is relatively small and doesn't yet provide him with enough to live on, but he hopes this will change. 'The organic market is growing rapidly in Peru,' Benevides says. 'I am **investing in** the future.' | 0 |
-| break up | 割裂 ... | Some of these cut across the forests and **break up** the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 0 |
 | cut across ... | 横穿 ... | Some of these **cut across** the forests and break up the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 1 |
+| get ... on board | 争取 ... 参与或支持 | In order to succeed, Whaley needs to **get the local people on board**, and that has meant overcoming local prejudices. | 0 |
+| (be) suited to ... | 适合 ... 的 | This is why the huarango tree is so **suited to** life there: it has the longest roots of any tree in the world. | 0 |
 | (be) confined to ... | 局限于 ... 的 | Life has always been **confined to** corridors and islands here. | 0 |
+| (be) packed full of ... | 塞满 ... 的 | You can also use it in drinks, soups or stews.' The pods can be ground into flour to make cakes, and the seeds roasted into a sweet, chocolatey 'coffee'. 'It's **packed full of** vitamins and minerals,' Whaley says. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | over the centuries | 历经数百年 | But **over the centuries** huarango trees were gradually replaced with crops. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in the hope of ... | 希望 ... | **In the hope of** counteracting this, he's persuading farmers to let him plant forest corridors on their land. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | reduce AAA to BBB | 使 AAA 沦为 BBB | Desert habitats can **reduce down to** very little,' Whaley explains. 'It's not like a rainforest that needs to have this huge expanse. | 1 |
 | confine AAA to BBB | 把 AAA 限制在 BBB | Life has always been **confined to** corridors and islands here. | 1 |
 

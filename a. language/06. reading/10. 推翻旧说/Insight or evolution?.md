@@ -120,33 +120,42 @@ The time seems right for ==abandoning== the naive notions of ==intelligent== des
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| conventional wisdom | 普遍看法 | **Conventional wisdom** also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 1 |
-| place weight on ... | 重视 ... | Conventional wisdom also **places great weight on** insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
-| trial and error | 试错 | Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of **trial and error**, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. | 1 |
 | Nobel prize | 诺贝尔奖 | Niels Bohr, the **Nobel prize**-winning father of modern atomic theory, jumped off from this interesting idea to conceive his now-famous model of the atom. | 0 |
-| support for ... | 对 ... 的支持 | **Support for** this evolutionary view of behavioral innovation comes from many domains. | 0 |
-| fresh advances | 全新进展 | Plenty of other stories show that **fresh advances** can arise from error, misadventure, and also pure serendipity - a happy accident. | 1 |
-| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
-| laws of science | 科学定律 | Far more banal and mechanical forces may be at work; forces that are fundamentally connected to the **laws of science**. | 0 |
 | origin of ... | ... 的起源 | Of course, the **origin of** human innovation demands much further study. | 0 |
-| (be) unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
-| (be) limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
-| propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
-| jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
-| make of ... | 看待 ... | What are we to **make of** this story? | 1 |
-| result from ... | 由 ... 造成 | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
-| pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
-| arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
-| give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
+| fresh advances | 全新进展 | Plenty of other stories show that **fresh advances** can arise from error, misadventure, and also pure serendipity - a happy accident. | 1 |
 | claim that ... | ... 的断言 | Such examples give lie to the **claim that** ingenious, designing minds are responsible for human creativity and invention. | 0 |
-| (be) advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
-| refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
-| hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
-| (be) constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
-| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
+| trial and error | 试错 | Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of **trial and error**, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. | 1 |
+| laws of science | 科学定律 | Far more banal and mechanical forces may be at work; forces that are fundamentally connected to the **laws of science**. | 0 |
+| support for ... | 对 ... 的支持 | **Support for** this evolutionary view of behavioral innovation comes from many domains. | 0 |
+| conventional wisdom | 普遍看法 | **Conventional wisdom** also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 1 |
 | naive notions of ... | ... 的天真观念 | The time seems right for abandoning the **naive notions of** intelligent design and genius, and for scientifically exploring the true origins of creative behavior. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| make of ... | 看待 ... | What are we to **make of** this story? | 1 |
+| hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
+| arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
+| result from ... | 由 ... 造成 | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
+| give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
+| refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
+| jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
+| (be) unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
+| place weight on ... | 重视 ... | Conventional wisdom also **places great weight on** insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
+| (be) limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
+| pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
+| (be) advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
+| propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
+| (be) constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
+| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | as if ... | 仿佛 | Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, **as if** ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
 
 # 同义改写

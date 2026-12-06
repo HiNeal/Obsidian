@@ -87,25 +87,34 @@ In 2017, researchers from the University of Haifa ==restored== and ==deciphered=
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| scholarly debate | 学术争论 | The origin of the Dead Sea Scrolls, which were written around 2,000 years ago between 150 BCE and 70 CE, is still the subject of **scholarly debate** even today. | 1 |
-| passage of time | 时间的流逝 | Known as the Copper Scroll, this curious document features letters chiselled onto metal - perhaps, as some have theorized, to better withstand the **passage of time**. | 1 |
 | list of ... | ... 的清单 | One of the most intriguing manuscripts from Qumran, this is a sort of ancient treasure map that **lists dozens of** gold and silver caches. | 0 |
-| dozens of ... | 几十个 ... | One of the most intriguing manuscripts from Qumran, this is a sort of ancient treasure map that lists **dozens of** gold and silver caches. | 0 |
-| none of ... | ... 中没有一个 | **None of** these hoards have been recovered, possibly because the Romans pillaged Judea during the first century CE. | 0 |
-| to begin with | 起初 | According to various hypotheses, the treasure belonged to local people, or was rescued from the Second Temple before its destruction or never existed **to begin with**. | 0 |
-| a band of ... | 一群 ... | Deciphered from **a band of** coded text on parchment, the find provides insight into the community of people who wrote it and the 364-day calendar they would have used. | 0 |
+| passage of time | 时间的流逝 | Known as the Copper Scroll, this curious document features letters chiselled onto metal - perhaps, as some have theorized, to better withstand the **passage of time**. | 1 |
+| scholarly debate | 学术争论 | The origin of the Dead Sea Scrolls, which were written around 2,000 years ago between 150 BCE and 70 CE, is still the subject of **scholarly debate** even today. | 1 |
 | insight into ... | 对 ... 的深刻洞察 | Deciphered from a band of coded text on parchment, the find provides **insight into** the community of people who wrote it and the 364-day calendar they would have used. | 1 |
-| seven of which | 其中七个 | He and his companions later entered the cave and stumbled across a collection of large clay jars, **seven of which** contained scrolls with writing on them. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | fall out of use | 逐渐不再使用 | The majority of the texts on the Dead Sea Scrolls are in Hebrew, with some fragments written in an ancient version of its alphabet thought to have **fallen out of use** in the fifth century BCE. | 0 |
 | provide insight into ... | 提供对 ... 的深刻见解 | Deciphered from a band of coded text on parchment, the find **provides insight into** the community of people who wrote it and the 364-day calendar they would have used. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| none of ... | ... 中没有一个 | **None of** these hoards have been recovered, possibly because the Romans pillaged Judea during the first century CE. | 0 |
 | in existence | 存在的 | The only entire book of the Hebrew Bible preserved among the manuscripts from Qumran is Isaiah; this copy, dated to the first century BCE, is considered the earliest biblical manuscript still **in existence**. | 0 |
+| to begin with | 起初 | According to various hypotheses, the treasure belonged to local people, or was rescued from the Second Temple before its destruction or never existed **to begin with**. | 0 |
+| dozens of ... | 几十个 ... | One of the most intriguing manuscripts from Qumran, this is a sort of ancient treasure map that lists **dozens of** gold and silver caches. | 0 |
+| a band of ... | 一群 ... | Deciphered from **a band of** coded text on parchment, the find provides insight into the community of people who wrote it and the 364-day calendar they would have used. | 0 |
+| seven of which | 其中七个 | He and his companions later entered the cave and stumbled across a collection of large clay jars, **seven of which** contained scrolls with writing on them. | 0 |
 | for safekeeping | 为妥善保管 | Using an unconventional vocabulary and odd spelling, it describes 64 underground hiding places that supposedly contain riches buried **for safekeeping**. | 0 |
-| in addition | 此外 | **In addition**, several texts feature translations of the Hebrew Bible into Greek. | 0 |
 | on the side of ... | 在 ... 侧面 | One of these young shepherds tossed a rock into an opening **on the side of** a cliff and was surprised to hear a shattering sound. | 0 |
-| except for ... | 除 ... 之外（排除例外） | The Dead Sea Scrolls include fragments from every book of the Old Testament of the Bible **except for** the Book of Esther. | 0 |
 | out of a combination of ... | 由 ... 混合而成 | The only exception is the scroll numbered 3Q15, which was created **out of a combination of** copper and tin. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in addition | 此外 | **In addition**, several texts feature translations of the Hebrew Bible into Greek. | 0 |
+| except for ... | 除 ... 之外（排除例外） | The Dead Sea Scrolls include fragments from every book of the Old Testament of the Bible **except for** the Book of Esther. | 0 |
 
 # 同义改写
 

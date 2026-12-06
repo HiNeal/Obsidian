@@ -92,17 +92,23 @@ H    Norway's mountains are probably still hiding a lot of history -and prehis
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | approach to ... | 对 ... 的处理方式 | The unpredictability means that glacial archaeologists have to be systematic in their **approach to** fieldwork. | 0 |
-| venture into ... | 冒险进入 ... | But it turned out that hunters kept regularly **venturing into** the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | give up | 交出 | As the ice has vanished, it has been **giving up** the treasures it has preserved in cold storage for the last 6,000 years - items such as ancient arrows and skis from Viking Age* traders. | 0 |
 | race the clock | 争分夺秒 | With climate change shrinking ice cover around the world, glacial archaeologists need to **race the clock** to find newly revealed artefacts, preserve them, and study them. | 0 |
+| lead up to ... | 为 ... 做铺垫 | E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks **leading up to** the Viking Age. | 0 |
+| make up for ... | 弥补 ... | A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to **make up for** those losses. | 0 |
+| venture into ... | 冒险进入 ... | But it turned out that hunters kept regularly **venturing into** the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. | 0 |
 | associate with ... | 与 ... 联系 | Many of the artefacts are **associated with** hunting. | 0 |
 | (be) associated with ... | 与 ... 有关联的 | Many of the artefacts are **associated with** hunting. | 0 |
-| make up for ... | 弥补 ... | A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to **make up for** those losses. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | unless ... | 除非 ... | This is because **unless** they' re protected from the microorganisms that cause decay, they tend not to last long. | 0 |
-| lead up to ... | 为 ... 做铺垫 | E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks **leading up to** the Viking Age. | 0 |
 
 # 同义改写
 

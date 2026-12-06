@@ -69,13 +69,16 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| plot ideas | 情节构思 | talking through **plot ideas** and checking five successive drafts of each script | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | ever since | 从那以后 | the answer to which has kept him busy **ever since** | 0 |
-| in several respects | 在几个方面 | the series is unusual **in several respects** | 0 |
-| plot ideas | 情节构思 | talking through **plot ideas** and checking five successive drafts of each script | 0 |
-| on ethical grounds | 基于道德理由 | has always refused to use his skills in that way **on ethical grounds** | 0 |
 | in grave trouble | 陷入严重麻烦 | the liar would be **in grave trouble** if they were found out | 0 |
+| on ethical grounds | 基于道德理由 | has always refused to use his skills in that way **on ethical grounds** | 0 |
+| in several respects | 在几个方面 | the series is unusual **in several respects** | 0 |
 
 # 同义改写
 

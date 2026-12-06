@@ -68,13 +68,19 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| genuine meaning | 真实的含义 | Some scholars, such as Zandbergen, still suspect the text has **genuine meaning** | 0 |
+| wishful thinking | 一厢情愿的想法 | Newbold had fallen victim to **wishful thinking** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lose none of ... | 丝毫不减 ... | the manuscript has **lost none of** its fascination | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | ...-odd | ... 多 | containing **240-odd** pages of drawings and text of unknown age and authorship | 0 |
-| wishful thinking | 一厢情愿的想法 | Newbold had fallen victim to **wishful thinking** | 0 |
 | a host of ... | 大量的 ... | his “decoding” methods produced **a host of** possible interpretations | 0 |
-| genuine meaning | 真实的含义 | Some scholars, such as Zandbergen, still suspect the text has **genuine meaning** | 0 |
-| lose none of ... | 丝毫不减 ... | the manuscript has **lost none of** its fascination | 0 |
 
 # 同义改写
 

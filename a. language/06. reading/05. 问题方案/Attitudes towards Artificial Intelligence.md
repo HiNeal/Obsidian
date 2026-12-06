@@ -75,28 +75,40 @@ We don't need to understand the ==intricate== inner workings of AI systems, but 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| artificial intelligence | 人工智能 | A **Artificial intelligence** (AI) can already predict the future. | 0 |
-| attempt to ... | 试图 ... | Their **attempt to** promote this program to cancer doctors was a PR disaster. | 0 |
 | lack of ... | ... 的缺乏 | C This is just one example of people's **lack of** confidence in AI and their reluctance to accept what AI has to offer. | 0 |
 | confirmation bias | 确认偏误 | This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes,a deep-rooted human tendency known as"**confirmation bias**". | 1 |
+| artificial intelligence | 人工智能 | A **Artificial intelligence** (AI) can already predict the future. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| run deep | 根深蒂固 | Feelings about AI **run deep**. | 0 |
+| rely on ... | 依靠 ... | Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot **rely on** technology. | 0 |
+| stick to ... | 坚持 ... | Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and **stick to** their own expertise. | 1 |
 | prefer to ... | 宁愿 ... | Recent cases show that people don't like relying on AI and **prefer to** trust human experts, even if these experts are wrong. | 0 |
+| attempt to ... | 试图 ... | Their **attempt to** promote this program to cancer doctors was a PR disaster. | 0 |
+| (be) aware of ... | 意识到 ... 的 | Instead, they are acutely **aware of** instances where AI goes wrong. | 0 |
 | take the case of ... | 以 ... 为例 | B **Take the case of** Watson for Oncology, one of technology giant IBM's supercomputer programs. | 0 |
 | see much point in ... | 觉得 ... 很有意义 | On the one hand, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not **see much point in** Watson's recommendations. | 1 |
-| stick to ... | 坚持 ... | Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and **stick to** their own expertise. | 1 |
 | have experience of ... | 具有 ... 的经验 | Trust in other people is often based on our understanding of how others think and **having experience of** their reliability. | 0 |
-| (be) aware of ... | 意识到 ... 的 | Instead, they are acutely **aware of** instances where AI goes wrong. | 0 |
-| rely on ... | 依靠 ... | Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot **rely on** technology. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in part | 部分地 | Machine learning is not foolproof, **in part** because the humans who design it aren't. | 0 |
+| fairly new | 相当新的 | AI, on the other hand, is still **fairly new** and unfamiliar to most people. | 0 |
+| more pertinently | 更切中要害地说 | **More pertinently**, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage. | 0 |
 | in the first place | 最初 | To do that, we need to understand why people are so reluctant to trust AI **in the first place**. | 1 |
+| in a biased manner | 带有偏见地 | This suggests people use relevant evidence about AI **in a biased manner** to support their existing attitudes,a deep-rooted human tendency known as"confirmation bias". | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on the one hand | 一方面 | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations. | 0 |
 | on the other hand | 另一方面 | AI, **on the other hand**, is still fairly new and unfamiliar to most people. | 0 |
-| fairly new | 相当新的 | AI, on the other hand, is still **fairly new** and unfamiliar to most people. | 0 |
-| in part | 部分地 | Machine learning is not foolproof, **in part** because the humans who design it aren't. | 0 |
-| in a biased manner | 带有偏见地 | This suggests people use relevant evidence about AI **in a biased manner** to support their existing attitudes,a deep-rooted human tendency known as"confirmation bias". | 0 |
-| more pertinently | 更切中要害地说 | **More pertinently**, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage. | 0 |
-| run deep | 根深蒂固 | Feelings about AI **run deep**. | 0 |
 | in part because ... | 部分原因是 ... | Machine learning is not foolproof, **in part because** the humans who design it aren't. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on the one hand AAA, on the other hand BBB | 一方面 AAA, 另一方面 BBB | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations.<br>**On the other hand**, if Watson generated a recommendation that contradicted the experts' opinion, doctors would typically conclude that Watson wasn't competent. | 0 |
 
 # 同义改写

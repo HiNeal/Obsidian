@@ -77,13 +77,19 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| warning call | 警报叫声 | We now know that elephants can respond to **warning calls** in the air, but can they detect signals transmitted solely through the ground? | 0 |
+| seismic sound | 地震声波 | African elephants’ ability to detect **seismic sound** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | by means of ... | 通过 ... 的方式 | communicating over long distances **by means of** low-frequency sounds | 0 |
-| seismic sound | 地震声波 | African elephants’ ability to detect **seismic sound** | 0 |
 | in line with ... | 与 ... 成一直线 | sits behind the eyes **in line with** the auditory canal | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at the sight of ... | 一看到 ... | **At the sight of** a predator, older herd members clump together | 0 |
-| warning call | 警报叫声 | We now know that elephants can respond to **warning calls** in the air, but can they detect signals transmitted solely through the ground? | 0 |
 
 # 同义改写
 

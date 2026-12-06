@@ -65,19 +65,25 @@ The dinosaurs may have ==risen to power== in ==as little as 10,000 years==.
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| rise to power | 崛起 | The dinosaurs may have **risen to power** in as little as 10,000 years. | 0 |
-| as little as ... | 仅仅 ... | in **as little as 10,000 years** | 0 |
-| a similar impact | 类似的撞击 | **a similar impact** brought about the dinosaurs' rise | 0 |
-| realistically depict | 真实描绘 | turned into the monsters **realistically depicted** in modern books and movies | 0 |
-| rift valley | 裂谷 | a part of the world then full of **rift valleys** | 0 |
-| divide the labour | 分工 | By **dividing the labour** between them, the research team were able to study such tracks at 80 sites | 0 |
-| general sort | 大致类型 | they can be matched with a **general sort** of animal | 0 |
 | fern spike | 蕨类孢子尖峰 | a surprising abundance of fern spores in rocks just above the boundary layer – a phenomenon known as the ‘**fern spike**' | 0 |
+| rift valley | 裂谷 | a part of the world then full of **rift valleys** | 0 |
+| general sort | 大致类型 | they can be matched with a **general sort** of animal | 0 |
+| a similar impact | 类似的撞击 | **a similar impact** brought about the dinosaurs' rise | 0 |
 | volcanic eruption | 火山喷发 | if a piece of land is cleared by, say, a **volcanic eruption** | 0 |
 | ecological release | 生态释放 | the explanation for this may be a phenomenon called **ecological release** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | knock out | 淘汰 | could flourish only when the competition had been **knocked out** | 0 |
+| rise to power | 崛起 | The dinosaurs may have **risen to power** in as little as 10,000 years. | 0 |
+| divide the labour | 分工 | By **dividing the labour** between them, the research team were able to study such tracks at 80 sites | 0 |
+| realistically depict | 真实描绘 | turned into the monsters **realistically depicted** in modern books and movies | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as little as ... | 仅仅 ... | in **as little as 10,000 years** | 0 |
 
 # 同义改写
 

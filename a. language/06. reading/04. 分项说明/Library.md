@@ -28,11 +28,14 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| civic engagement | 公民参与 | Modern libraries also function as community hubs, offering public internet access, literacy programmes, and spaces for **civic engagement**. | 0 |
 | parent institutions | 上级机构 | They take many physical forms ranging from large purpose-built buildings to rooms in **parent institutions** and small temporary structures. | 0 |
 | popular misconception | 普遍的误解 | Despite a **popular misconception**, libraries have never confined themselves to the collection of books. | 0 |
-| civic engagement | 公民参与 | Modern libraries also function as community hubs, offering public internet access, literacy programmes, and spaces for **civic engagement**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | in conclusion | 总之 | **In conclusion**, while the format of materials has evolved, the core mission of libraries – to provide free and open access to knowledge – remains as relevant today as it was in ancient Alexandria. | 0 |
 
 # 同义改写

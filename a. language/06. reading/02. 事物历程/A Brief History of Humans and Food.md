@@ -70,27 +70,36 @@
 
 # 短语
 
-| 短语                         | 释义               | 语块                                                                                                                                                                                                                             | 评分  |
-| -------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --- |
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rise in ...               | ... 的上升   | Two years later, in 1812, two Englishmen, Bryan Donkin and John Hall, started the commercial canning of food, although the real **rise in** popularity of canning had to wait until the invention of the can opener in 1855. | 0   |
 | Brussels sprout            | 抱子甘蓝             | They give many of the plants we consume, such as coffee or **Brussels sprouts**, their bitter taste.                                                                                                                           | 0   |
 | dramatic changes           | 剧烈的变化            | This all began to change around 10,500 years ago with the advent of farming, which led to **dramatic changes** in human societies.                                                                                             | 0   |
-| share ... in common        | 共同具有 ...         | These four methods all **share one feature in common**—they make the food a more hostile environment for bacteria that can cause it to spoil.                                                                                  | 0   |
-| date back to ...           | 追溯到 ...          | The earliest mentions of icehouses, thick-walled buildings, half underground, **date back to** 1700 BC in northwest Iran.                                                                                                      | 0   |
-| maintain records of ...    | 记录 ...           | Around this time, writing became more sophisticated and allowed people to **maintain records of** the harvest and taxes.                                                                                                       | 0   |
-| combined with ...          | 与 ... 结合的        | This, **combined with** the seasonality of production, led them to discover methods of preserving food: smoking, drying, adding acid by fermentation, or adding salt.                                                          | 0   |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | slow down                  | 减速               | They also tend to **slow down** natural chemical reactions in the food that would cause decay.                                                                                                                                 | 0   |
-| rise in ...                | ... 的上升          | Two years later, in 1812, two Englishmen, Bryan Donkin and John Hall, started the commercial canning of food, although the real **rise in** popularity of canning had to wait until the invention of the can opener in 1855.   | 0   |
+| break down                 | 分解               | The energy expended in chewing to **break down** the tough material is replaced by energy from the fuel used in cooking the food, so the ratio of energy gained to energy expended by the body is greater when food is cooked. | 0   |
+| involved in ...            | 参与 ... 的         | * cartographer: someone **involved in** the science or practice of drawing maps                                                                                                                                                | 0   |
+| date back to ...           | 追溯到 ...          | The earliest mentions of icehouses, thick-walled buildings, half underground, **date back to** 1700 BC in northwest Iran.                                                                                                      | 0   |
+| combined with ...          | 与 ... 结合的        | This, **combined with** the seasonality of production, led them to discover methods of preserving food: smoking, drying, adding acid by fermentation, or adding salt.                                                          | 0   |
+| share ... in common        | 共同具有 ...         | These four methods all **share one feature in common**—they make the food a more hostile environment for bacteria that can cause it to spoil.                                                                                  | 0   |
 | cause damage to ...        | 对 ... 造成损害       | While on a fishing trip with the Inuit in the Canadian Arctic, Birdseye observed that rapid freezing creates smaller ice crystals and therefore **causes less damage to** food—a discovery he had not expected.                | 0   |
 | be referred to as ...      | 被称为 ...          | These toxic chemicals are **referred to as** "plant secondary compounds" because they are not directly involved in the plant's normal growth, development, and reproduction.                                                   | 0   |
-| involved in ...            | 参与 ... 的         | * cartographer: someone **involved in** the science or practice of drawing maps                                                                                                                                                | 0   |
-| break down                 | 分解               | The energy expended in chewing to **break down** the tough material is replaced by energy from the fuel used in cooking the food, so the ratio of energy gained to energy expended by the body is greater when food is cooked. | 0   |
-| the great majority of ...  | ... 的绝大部分        | All of us eat some raw food, such as fruit and vegetables, but **the great majority of** food we consume is cooked.                                                                                                            | 0   |
-| a wide range of ...        | 范围很广的 ...        | Appert's method had great advantages over older methods of food preservation: it could be applied to **a wide range of** foods, and the flavor and texture were similar to freshly cooked products.                            | 0   |
-| a wide variety of ...      | 种类繁多的 ...        | The advantages of frozen over canned food include the fact that the flavor and consistency are often identical to the fresh product, and freezing can be used to preserve **a wide variety of** foods.                         | 0   |
-| up to ...                  | 最多 ...           | An entire industry grew **up to** manufacture protective headgear.                                                                                                                                                             | 0   |
-| a variety of ...           | 各种各样的 ...        | People began to create **a variety of** new tools to aid survival, and in turn, populations increased in size.                                                                                                                 | 0   |
-| combine AAA with BBB       | 把 AAA 与 BBB 结合起来 | This, **combined with** the seasonality of production, led them to discover methods of preserving food: smoking, drying, adding acid by fermentation, or adding salt.                                                          | 1   |
+| maintain records of ...    | 记录 ...           | Around this time, writing became more sophisticated and allowed people to **maintain records of** the harvest and taxes.                                                                                                       | 0   |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| up to ...                 | 最多 ...    | An entire industry grew **up to** manufacture protective headgear.                                                                                                                                                           | 0   |
+| a variety of ...          | 各种各样的 ... | People began to create **a variety of** new tools to aid survival, and in turn, populations increased in size.                                                                                                               | 0   |
+| a wide range of ...       | 范围很广的 ... | Appert's method had great advantages over older methods of food preservation: it could be applied to **a wide range of** foods, and the flavor and texture were similar to freshly cooked products.                          | 0   |
+| a wide variety of ...     | 种类繁多的 ... | The advantages of frozen over canned food include the fact that the flavor and consistency are often identical to the fresh product, and freezing can be used to preserve **a wide variety of** foods.                       | 0   |
+| the great majority of ... | ... 的绝大部分 | All of us eat some raw food, such as fruit and vegetables, but **the great majority of** food we consume is cooked.                                                                                                          | 0   |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | too AAA to BBB             | 太 AAA 而不能 BBB    | Until this point, containers had been **too heavy to** be widely used, but Durand produced the first ones which were lightweight and resistant to damage.                                                                      | 0   |
+| combine AAA with BBB       | 把 AAA 与 BBB 结合起来 | This, **combined with** the seasonality of production, led them to discover methods of preserving food: smoking, drying, adding acid by fermentation, or adding salt.                                                          | 1   |
 | advantages of AAA over BBB | AAA 相对于 BBB 的优势  | The **advantages of frozen over** canned food include the fact that the flavor and consistency are often identical to the fresh product, and freezing can be used to preserve a wide variety of foods.                         | 1   |
 
 # 同义改写

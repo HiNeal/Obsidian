@@ -79,21 +79,30 @@ G  The company itself is based at Imperial College London, although Janssen, it
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
-| (be) absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
 | selling point | 卖点 | Its main **selling point** is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. | 0 |
-| live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
-| aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
-| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
-| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
-| depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
 | constant supply of ... | ... 的持续供应 | E The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a **constant supply of** water to people living off the grid in rural parts of the US. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
+| depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
+| live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
+| hook it up to ... | 把它连接到 ... | They would put the Desolena tor on their roof and **hook it up to** their municipal supply and they would get very reliable drinking water on a daily basis,' Janssen says. | 0 |
+| (be) absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
+| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
 | in operation | 在运转的 | The first commercial versions of the Desolenator are expected to be **in operation** in India early next year, after field tests are carried out. | 0 |
 | on a daily basis | 每天 | They would put the Desolena tor on their roof and hook it up to their municipal supply and they would get very reliable drinking water **on a daily basis**,' Janssen says. | 0 |
-| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
-| hook it up to ... | 把它连接到 ... | They would put the Desolena tor on their roof and **hook it up to** their municipal supply and they would get very reliable drinking water on a daily basis,' Janssen says. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
+| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
 
 # 同义改写
 

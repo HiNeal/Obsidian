@@ -1,4 +1,4 @@
-const { isChunkHeader } = require("../shared/headers");
+const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
 const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
@@ -10,7 +10,7 @@ const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 function displayPath(path, firstHeader) {
   if (!articleNotePath(path)) return path;
   if (firstHeader === "单词" || firstHeader === "答案词") return "02. word/__article__.md";
-  if (firstHeader === "短语" || firstHeader === "表达") return "03. phrase/__article__.md";
+  if (isPhraseHeadHeader(firstHeader)) return "03. phrase/__article__.md";
   return path;
 }
 
@@ -67,7 +67,7 @@ function markTable(table, path, settings = {}) {
     table.classList.add("hd-meaning-visible");
     const headers = Array.from(headerRow.querySelectorAll("th, td"));
     const wordCol = wordColumnIndex(table);
-    if (["短语", "表达"].includes(headerText(headers[wordCol] || {}))) {
+    if (isPhraseHeadHeader(headerText(headers[wordCol] || {}))) {
       table.classList.add("hd-phrase-library");
       for (const row of table.querySelectorAll("tbody tr")) {
         if (row.cells[wordCol]?.tagName !== "TD") continue;
@@ -295,7 +295,7 @@ function markMeaningLeads(table, leads = true) {
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
   const headers = Array.from(headerRow.querySelectorAll("th, td")).map(headerText);
-  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "")) leads = false;
+  if (/短语|词块|^表达$/.test(headers[wordColumnIndex(table)] || "") || isPhraseHeadHeader(headers[wordColumnIndex(table)] || "")) leads = false;
   const meaningCol = headers.indexOf("释义");
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {

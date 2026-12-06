@@ -58,38 +58,50 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| plea for ... | 对 ... 的恳求 | Shanley’s work on the book began a decade ago, with a **plea for** help from the Rural Workers’ Union of Paragominas, a Brazilian town whose prosperity is based on exploitation of timber. | 0 |
-| tracts of ... | 大片的 ... | A study of this and other **tracts of** forest selected by the communities enabled Shanley to identify three trees, found throughout the Amazon, whose fruit was much favoured by the caboclos. | 0 |
-| point of view | 视角 | “From a scientific **point of view**, hardly anything was known about these trees,” she says. | 0 |
-| a mass of ... | 大量的 ... | six years of field research yielded **a mass of** data on their flowering | 0 |
-| reaction to ... | 对 ... 的反应 | After three logging sales and a major fire in 1997, the researchers were also able to study the ecosystem’s **reaction to** logging and disturbance. | 0 |
-| nature of ... | ... 的性质 | The fire and logging also changed the **nature of** the caboclo diet. | 1 |
 | river boats | 河船 | they could sell them to passing **river boats** | 0 |
-| literacy skills | 读写能力 | people with poor **literacy skills** can understand much of the information | 0 |
 | hard science | 硬科学(以实验与数据为依据的自然科学) | Its blend of **hard science** and local knowledge | 0 |
+| plea for ... | 对 ... 的恳求 | Shanley’s work on the book began a decade ago, with a **plea for** help from the Rural Workers’ Union of Paragominas, a Brazilian town whose prosperity is based on exploitation of timber. | 0 |
+| point of view | 视角 | “From a scientific **point of view**, hardly anything was known about these trees,” she says. | 0 |
 | seminal paper | 开创性论文 | a **seminal paper**, Valuation of an Amazonian Rainforest | 0 |
+| nature of ... | ... 的性质 | The fire and logging also changed the **nature of** the caboclo diet. | 1 |
+| literacy skills | 读写能力 | people with poor **literacy skills** can understand much of the information | 0 |
+| reaction to ... | 对 ... 的反应 | After three logging sales and a major fire in 1997, the researchers were also able to study the ecosystem’s **reaction to** logging and disturbance. | 0 |
 | household consumption | 家庭消费量 | **Average annual household consumption** of forest fruit had fallen | 0 |
-| (be) present in ... | 在 ... 中出现的 | This was the view **presented in** a seminal paper, Valuation of an Amazonian Rainforest, published in Nature in 1989. | 1 |
-| (be) covered with ... | 被 ... 覆盖的 | His land, an hour’s walk from the Rio Capim, is almost entirely **covered with** primary forest. | 0 |
-| start from scratch | 从零开始 | The only way to find out, Shanley decided, was to **start from scratch** with a scientific study. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | find out | 查明 | The only way to **find out**, Shanley decided, was to start from scratch with a scientific study. | 0 |
-| made little sense | 几乎讲不通 | selling piquia trees to loggers for a few dollars **made little sense** | 0 |
-| following ... | 在 ... 之后 | In 1994, one household collected 3,654 uxi fruits; the **following** year, none at all. | 0 |
 | sold off | 卖掉 | communities downstream had already **sold off** large blocks of forest | 0 |
-| in the face of ... | 面对 ... | **In the face of** floods, climate-mitigation strategies have often been overlooked, says Yanira Pineda, a senior sustainability coordinator. | 0 |
-| had no measure of ... | 对 ... 无从衡量 | But, in the face of aggressive tactics from the logging companies, they **had no measure of** the trees’ financial worth. | 0 |
-| carried out | 被执行的 | Roman tunnel projects were carefully planned and **carried out**. | 0 |
-| weigh their catch | 称量他们的猎获物 | Shanley’s team persuaded local hunters to **weigh their catch**, noting the trees under which the animals were caught. | 0 |
-| getting a handle on | 摸清 | the team was **getting a handle on** which trees were worth keeping | 0 |
 | lie in ... | 在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
+| carried out | 被执行的 | Roman tunnel projects were carefully planned and **carried out**. | 0 |
+| made little sense | 几乎讲不通 | selling piquia trees to loggers for a few dollars **made little sense** | 0 |
+| weigh their catch | 称量他们的猎获物 | Shanley’s team persuaded local hunters to **weigh their catch**, noting the trees under which the animals were caught. | 0 |
+| start from scratch | 从零开始 | The only way to find out, Shanley decided, was to **start from scratch** with a scientific study. | 0 |
+| (be) present in ... | 在 ... 中出现的 | This was the view **presented in** a seminal paper, Valuation of an Amazonian Rainforest, published in Nature in 1989. | 1 |
+| getting a handle on | 摸清 | the team was **getting a handle on** which trees were worth keeping | 0 |
+| (be) covered with ... | 被 ... 覆盖的 | His land, an hour’s walk from the Rio Capim, is almost entirely **covered with** primary forest. | 0 |
+| had no measure of ... | 对 ... 无从衡量 | But, in the face of aggressive tactics from the logging companies, they **had no measure of** the trees’ financial worth. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | much of | 大部分的 | something that is often ignored in **much of** the current research | 0 |
-| well received | 受好评 | has been so **well received** (and well used) | 0 |
-| on the contrary | 恰恰相反 | **On the contrary**, argues Shanley, they are critical for subsistence, something that is often ignored in much of the current research on NTFPs, which tends to focus on their commercial potential. | 0 |
-| at the request of ... | 应 ... 的要求 | The second edition was produced **at the request of** politicians in western Amazonia. | 0 |
 | far from ... | 远非 ... | Whether it would work for the caboclos was **far from** clear. | 0 |
+| well received | 受好评 | has been so **well received** (and well used) | 0 |
+| tracts of ... | 大片的 ... | A study of this and other **tracts of** forest selected by the communities enabled Shanley to identify three trees, found throughout the Amazon, whose fruit was much favoured by the caboclos. | 0 |
+| a mass of ... | 大量的 ... | six years of field research yielded **a mass of** data on their flowering | 0 |
+| following ... | 在 ... 之后 | In 1994, one household collected 3,654 uxi fruits; the **following** year, none at all. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| on the contrary | 恰恰相反 | **On the contrary**, argues Shanley, they are critical for subsistence, something that is often ignored in much of the current research on NTFPs, which tends to focus on their commercial potential. | 0 |
+| in the face of ... | 面对 ... | **In the face of** floods, climate-mitigation strategies have often been overlooked, says Yanira Pineda, a senior sustainability coordinator. | 0 |
 | as a result of ... | 由于 ... | Another threat to the survival of the saiga is loss of habitat, **as a result of** agricultural expansion and human settlement. | 0 |
+| at the request of ... | 应 ... 的要求 | The second edition was produced **at the request of** politicians in western Amazonia. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | no less a AAA than BBB | 堂堂的 AAA, 正是 BBB | Its blend of hard science and local knowledge on the use and trade of 35 native forest species has been so well received (and well used) that **no less a dignitary than** Brazil’s environment minister, Marina Silva, has written the foreword. | 0 |
 
 # 同义改写

@@ -112,45 +112,57 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| place increasing emphasis on ... | 越来越重视 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to **place increasing emphasis on** corporate sponsorship, and on the need to generate additional funds via room hire. | 0 |
 | room hire | 场地出租 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to generate additional funds via **room hire**. | 0 |
 | Great Hall | 大礼堂 | Furthermore, the **Great Hall** has for forty years provided an area for children to roam at large before being escorted through the much less spatially accommodating galleries themselves. | 0 |
-| screen off | 遮挡住 | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
-| permanent collection | 永久藏品 | Entrance to the NGV **permanent collection** is now free, so the NGV needs something to keep the paying public coming back. | 1 |
-| a passing interest | 略微的兴趣 | As anyone with even **a passing interest** in cultural institutions will know, art museums are adapting to keep up with changes in society. | 1 |
-| temple of culture | 文化神殿 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a **temple of culture** set apart from the everyday world. | 0 |
-| screen off ... | 遮挡 ... | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 0 |
 | global sweep | 全球风潮 | But herein lies the conundrum posed by the NGV renovation and by the **global sweep** of new museum projects more generally. | 1 |
+| temple of culture | 文化神殿 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a **temple of culture** set apart from the everyday world. | 0 |
 | brand recognition | 品牌识别度 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant **brand recognition**. | 1 |
-| come to ... | 逐渐 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have **come to** place increasing emphasis on corporate sponsorship. | 0 |
-| generate additional funds | 筹措额外资金 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to **generate additional funds** via room hire. | 0 |
-| withstand the test of time | 经受住时间的考验 | At the same time, other aspects of the 1968 NGV have not **withstood the test of time** so well. | 0 |
-| open-ended | 开放式的 | Over time, this idea has been questioned, and has been superseded by the growing impetus towards the alternative model of the museum as a more **open-ended** and visitor-friendly forum that engages the public more effectively. | 0 |
-| (be) greeted by ... | 迎接我们的是 ... | We are **greeted by** a hugely expanded cloakroom screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
+| a passing interest | 略微的兴趣 | As anyone with even **a passing interest** in cultural institutions will know, art museums are adapting to keep up with changes in society. | 1 |
+| permanent collection | 永久藏品 | Entrance to the NGV **permanent collection** is now free, so the NGV needs something to keep the paying public coming back. | 1 |
+| conflicting priorities | 相互冲突的优先事项 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often **conflicting priorities**: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant brand recognition. | 1 |
+| newly developed spaces | 新开发的空间 | Do any of these **newly developed spaces** indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| screen off | 遮挡住 | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
 | lie in ... | 在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
-| take energy away from ... | 分散 ... 的精力 | More importantly perhaps, they clearly narrow the options for other worthy but less glamorous projects, and they **take energy away from** the curators’ potential to do further work on and around the permanent collection itself. | 0 |
+| come to ... | 逐渐 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have **come to** place increasing emphasis on corporate sponsorship. | 0 |
+| posed by ... | 由 ... 带来的 | But herein lies the conundrum **posed by** the NGV renovation and by the global sweep of new museum projects more generally. | 0 |
+| screen off ... | 遮挡 ... | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 0 |
+| cannot but ... | 不得不 ... | Overall, though, the prevalence of these ‘rental’ blockbusters **cannot but** help introduce a certain ‘off the rack’ feeling to the institution’s exhibition programme. | 0 |
 | keep up with ... | 跟上 ... | As anyone with even a passing interest in cultural institutions will know, art museums are adapting to **keep up with** changes in society. | 0 |
 | do credit to ... | 为 ... 增光 | Her results **do credit to** the school.<br>The essay **does credit to** her hard work. | 1 |
 | set apart from ... | 与 ... 隔开的 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture **set apart from** the everyday world. | 0 |
-| posed by ... | 由 ... 带来的 | But herein lies the conundrum **posed by** the NGV renovation and by the global sweep of new museum projects more generally. | 0 |
-| cannot but ... | 不得不 ... | Overall, though, the prevalence of these ‘rental’ blockbusters **cannot but** help introduce a certain ‘off the rack’ feeling to the institution’s exhibition programme. | 0 |
-| conflicting priorities | 相互冲突的优先事项 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often **conflicting priorities**: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant brand recognition. | 1 |
-| in the years to come | 在未来的岁月里 | In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement **in the years to come**. | 0 |
-| newly developed spaces | 新开发的空间 | Do any of these **newly developed spaces** indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? | 1 |
+| (be) greeted by ... | 迎接我们的是 ... | We are **greeted by** a hugely expanded cloakroom screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
+| generate additional funds | 筹措额外资金 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to **generate additional funds** via room hire. | 0 |
+| take energy away from ... | 分散 ... 的精力 | More importantly perhaps, they clearly narrow the options for other worthy but less glamorous projects, and they **take energy away from** the curators’ potential to do further work on and around the permanent collection itself. | 0 |
+| withstand the test of time | 经受住时间的考验 | At the same time, other aspects of the 1968 NGV have not **withstood the test of time** so well. | 0 |
+| place increasing emphasis on ... | 越来越重视 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to **place increasing emphasis on** corporate sponsorship, and on the need to generate additional funds via room hire. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | at large | 自由活动的 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and the world **at large**. | 0 |
-| with these considerations in mind | 考虑到这些因素 | **With these considerations in mind**, Mario Bellini’s redeveloped NGV opened in 2003 and his design reflects what the new, improved, twenty-first century global museum feels it should be emphasising to its visitors. | 0 |
-| at its most extreme | 在最极端的情况下 | **At its most extreme**, this results in the construction of new buildings that supplant the artworks inside them to become the major attractions themselves. | 0 |
+| open-ended | 开放式的 | Over time, this idea has been questioned, and has been superseded by the growing impetus towards the alternative model of the museum as a more **open-ended** and visitor-friendly forum that engages the public more effectively. | 0 |
 | off the rack | 现成的 | Overall, though, the prevalence of these ‘rental’ blockbusters cannot but help introduce a certain ‘**off the rack**’ feeling to the institution’s exhibition programme. | 0 |
-| in the light of ... | 根据 ... | A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second largest city, **in the light of** the aspirations embodied in the original building that served as its template. | 0 |
+| all too easily | 太容易地 | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
 | in ways that ... | 以 ... 所描述的方式 | We should not forget that it was also bold, entrepreneurial and innovative **in ways that** have done great credit to the vision and foresight of the architect, Roy Grounds. | 0 |
+| ... all too easily | 太容易 ... | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
+| at its most extreme | 在最极端的情况下 | **At its most extreme**, this results in the construction of new buildings that supplant the artworks inside them to become the major attractions themselves. | 0 |
+| in the years to come | 在未来的岁月里 | In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement **in the years to come**. | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | much less ... | 更不用说 ... | Furthermore, the Great Hall has for forty years provided an area for children to roam at large before being escorted through the **much less** spatially accommodating galleries themselves. | 0 |
 | apart from ... | 除 ... 之外（可表示排除或补充） | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture set **apart from** the everyday world. | 0 |
+| in the light of ... | 根据 ... | A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second largest city, **in the light of** the aspirations embodied in the original building that served as its template. | 0 |
+| with these considerations in mind | 考虑到这些因素 | **With these considerations in mind**, Mario Bellini’s redeveloped NGV opened in 2003 and his design reflects what the new, improved, twenty-first century global museum feels it should be emphasising to its visitors. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | what of ... | 那 ... 怎么样呢? | And **what of** the redesigned galleries themselves? | 0 |
 | not so much AAA, as BBB | 与其说是 AAA 倒不如说是 BBB | Here the institution’s energies are focused, **not so much** on the technical subtleties of how to design the galleries themselves, **as** on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment and public knowledge. | 0 |
-| ... all too easily | 太容易 ... | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
-| all too easily | 太容易地 | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
 | on the one hand AAA on the other BBB | 一方面 AAA 另一方面 BBB | **On the one hand** the price is high; **on the other** the quality is great. | 0 |
 
 # 同义改写

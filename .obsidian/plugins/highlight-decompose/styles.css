@@ -903,6 +903,8 @@ body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block) {
 }
 body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block) { color: var(--hd-peek-ink-2); font-size: 13px; }
 body .hd-tooltip.hd-tooltip :is(strong, b) { font-weight: 500; }
+body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) { font-weight: 700; color: var(--hd-peek-ink); }
+body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) .hd-sense-lead { color: var(--hd-sense-lead); font-weight: 700; }
 body .hd-tooltip.hd-tooltip .hd-anchor :is(strong, b) { color: var(--hd-peek-ink); }
 body .hd-tooltip.hd-tooltip .hd-syn-pos { color: var(--hd-peek-ink-3); }
 body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block)::before {

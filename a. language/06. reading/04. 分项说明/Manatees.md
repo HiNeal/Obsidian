@@ -73,18 +73,24 @@ The two subspecies of West Indian manatee are listed as Endangered by the IUCN. 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | fresh water | 淡水 | It moves between **fresh water** and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons. | 0 |
-| cause of ... | ... 的原因 | The chief **cause of** death in Florida manatees is boat strikes. | 1 |
 | boat strikes | 船只撞击 | The chief cause of death in Florida manatees is **boat strikes**. | 1 |
-| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
-| (be) restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
-| take refuge in ... | 在 ... 避难 | When the ambient water temperature drops below 20℃, it **takes refuge in** naturally and artificially warmed water, such as at the warm-water outfalls from powerplants. | 1 |
-| make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
-| (be) expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
-| undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
+| cause of ... | ... 的原因 | The chief **cause of** death in Florida manatees is boat strikes. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | make up | 构成 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
+| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
+| make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
+| take refuge in ... | 在 ... 避难 | When the ambient water temperature drops below 20℃, it **takes refuge in** naturally and artificially warmed water, such as at the warm-water outfalls from powerplants. | 1 |
+| (be) expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
+| (be) restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
+| undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | on average | 平均而言 | The West Indian manatee reaches about 3.5 metres long and weighs **on average** around 500 kilogrammes. | 0 |
 
 # 同义改写

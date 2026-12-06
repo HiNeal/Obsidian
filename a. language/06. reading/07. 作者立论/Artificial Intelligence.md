@@ -79,23 +79,35 @@ There are some crucial lessons here for everyone aiming to boost investments in 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| no shortage of ... | 不缺 ... | There seems to be **no shortage of** sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity. | 0 |
 | emergence of ... | ... 的出现 | While it is undeniable that AI has opened up a wealth of promising opportunities, it has also led to the **emergence of** a mindset that can be best described as 'AI solutionism'. | 1 |
-| pledge support to ... | 承诺支持 ... | We are now seeing governments **pledge support to** national AI initiatives and compete in a technological race to dominate the burgeoning machine-learning sector. | 0 |
-| a piece of ... | 一项 ... | The IBM Watson for Oncology programme was **a piece of** AI that was meant to help doctors treat cancer. | 0 |
-| (be) appropriate to ... | 适合 ... 的 | AI systems need a lot of data to function, but the public sector typically does not have the **appropriate data infrastructure to** support advanced machine learning. | 1 |
-| reap the benefits of ... | 获得 ... 的益处 | Above all, the public sector typically lacks the human talent with the right technological capabilities to fully **reap the benefits of** machine intelligence. | 0 |
-| (be) susceptible to ... | 易受 ... 影响的 | One of the many difficulties in deploying machine learning systems is that AI is extremely **susceptible to** adversarial attacks. | 0 |
+| rolling out of ... | ... 的推出 | Many researchers have warned against the **rolling out of** AI without appropriate security standards and defence mechanisms. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | roll out | 推出 | Many researchers have warned against the **rolling out** of AI without appropriate security standards and defence mechanisms. | 1 |
 | take the lead | 带头 | Most importantly, we need to be aware of the limitations of AI and where people still need to **take the lead**. | 0 |
 | take a step back | 暂时抽身 | Instead of painting an unrealistic picture of the power of AI, it is important to **take a step back** and separate the actual technological capabilities of AI from fantasy. | 0 |
 | come with a cost | 伴随代价 | All solutions **come with a cost** and not everything that can be automated should be. | 0 |
-| more often than not | 往往 | **More often than not**, data is spread across different government departments that each require special permissions to be accessed. | 1 |
+| pledge support to ... | 承诺支持 ... | We are now seeing governments **pledge support to** national AI initiatives and compete in a technological race to dominate the burgeoning machine-learning sector. | 0 |
+| (be) appropriate to ... | 适合 ... 的 | AI systems need a lot of data to function, but the public sector typically does not have the **appropriate data infrastructure to** support advanced machine learning. | 1 |
+| (be) susceptible to ... | 易受 ... 影响的 | One of the many difficulties in deploying machine learning systems is that AI is extremely **susceptible to** adversarial attacks. | 0 |
+| reap the benefits of ... | 获得 ... 的益处 | Above all, the public sector typically lacks the human talent with the right technological capabilities to fully **reap the benefits of** machine intelligence. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a piece of ... | 一项 ... | The IBM Watson for Oncology programme was **a piece of** AI that was meant to help doctors treat cancer. | 0 |
 | on a ... scale | 以 ... 的规模 | This form of machine learning is loosely modelled on the neuronal structure of the human brain, but **on a much smaller scale**. | 0 |
-| rolling out of ... | ... 的推出 | Many researchers have warned against the **rolling out of** AI without appropriate security standards and defence mechanisms. | 1 |
+| no shortage of ... | 不缺 ... | There seems to be **no shortage of** sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity. | 0 |
+| more often than not | 往往 | **More often than not**, data is spread across different government departments that each require special permissions to be accessed. | 1 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | for the sake of ... | 为了 ... | Using AI simply **for the sake of** AI may not always be productive or useful, and not every issue is best addressed by applying machine intelligence to it. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | warn AAA against BBB | 警告 AAA 不要 BBB | Many researchers have **warned against** the rolling out of AI without appropriate security standards and defence mechanisms. | 1 |
 
 # 同义改写

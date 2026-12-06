@@ -58,13 +58,22 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | muscle mass | 肌肉量 | they can expect to lose up to 25 per cent of their **muscle mass** and be too weak to walk | 3 |
-| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
 | closely related to ... | 与 ... 密切相关的 | The scientists found that this is **closely related to** his mother, who is a professional runner | 3 |
-| in view of ... | 鉴于 ... | The prospect of preventing atrophy is also of great interest to NASA, particularly **in view of** its much talked-about mission to Mars. | 3 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
 | by the time ... | 到 ... 的时候 | **By the time** astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass | 2 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in view of ... | 鉴于 ... | The prospect of preventing atrophy is also of great interest to NASA, particularly **in view of** its much talked-about mission to Mars. | 3 |
 
 # 同义改写
 

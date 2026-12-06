@@ -41,14 +41,20 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| drawn up | 拟定 | plans are slowly being **drawn up** for the first manned mission to Mars | 0 |
-| bitterly cold climate | 严寒的气候 | with its thin atmosphere and **bitterly cold climate** | 0 |
-| viciously cold | 极其寒冷的 | Today, Mars is a **viciously cold**, dry place. | 0 |
+| natural course | 自然进程 | by letting nature and evolution take its **natural course** | 0 |
 | daily rotation rate | 每日自转速率 | it has a **daily rotation rate** of 24 hours 37 minutes | 0 |
 | remarkable parallels | 显著的相似之处 | you would notice some **remarkable parallels** between the atmosphere on Earth then and Mars today. | 0 |
-| natural course | 自然进程 | by letting nature and evolution take its **natural course** | 0 |
+| bitterly cold climate | 严寒的气候 | with its thin atmosphere and **bitterly cold climate** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| drawn up | 拟定 | plans are slowly being **drawn up** for the first manned mission to Mars | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| viciously cold | 极其寒冷的 | Today, Mars is a **viciously cold**, dry place. | 0 |
 
 # 同义改写
 

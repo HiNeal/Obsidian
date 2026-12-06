@@ -47,7 +47,7 @@
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in the course of ... | 在 ... 期间 | **in the course of** the past hundred years or so, developments in areas as diverse as physics, genetics and computing have all contributed data to the search for the origins of Brassicas | 0 |
 | among the first to ... | 属于最早 ... 的一批 | They were **among the first to** have been cultivated in the eastern Mediterranean and Asia Minor, where they are thought to have originated. | 0 |

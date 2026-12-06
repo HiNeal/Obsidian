@@ -456,23 +456,32 @@ The more you play the game, the stronger this force becomes, and soon enough it 
 
 # 短语
 
-| 短语 | 释义 | 语块 | 评分 |
+| 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| blind spots | 盲点; (自己意识不到的)盲区 | actively questioning your own **blind spots** | 0 |
 | status games | 地位游戏; 身份地位的较量 | we create a superficial meaning out of **status games** | 0 |
-| talk down on ... | 贬低 ...; 居高临下地指责 ... | I'm not here to **talk down on** you | 0 |
-| as much as ... | 尽管 ...; 虽然 ... | **as much as** I think new years resolutions are stupid, it’s always wise to reflect on the life you hate | 0 |
-| set aside | **留出**; 搁置; 驳回 | you will want to bookmark, take notes on, and **set aside** time to think about | 0 |
-| run through ... | 贯穿 ...; 浏览 ...; 排练 ...; **回顾 ...** | let’s **run through** an example | 0 |
-| gravitational pull | 引力; 吸引力 | find a reason with a higher **gravitational pull** than the one tying you to your previous ways | 0 |
-| move the needle | 产生实质性影响; 取得明显进展 | habits that don’t **move the needle** toward your goal | 0 |
-| financially free | 财务自由的 | You say you want to “become **financially free**” | 0 |
-| lens of perception | 感知的视角; 认知的滤镜 | a goal is a projection into the future that acts as a **lens of perception** | 0 |
-| fight or flight | 战斗或逃跑反应 | when your body feels threatened, you go into **fight or flight** | 0 |
 | echo chambers | 回声室; 同温层 | you tend to get stuck in **echo chambers** and double down on claims that harm yourself and others | 0 |
-| double down | 加倍下注, 变本加厉; 更加坚持(己见) | you tend to get stuck in echo chambers and **double down** on claims that harm yourself and others | 0 |
 | little bubble | 小圈子; 狭小封闭的环境 | threaten your psychological safety within that **little bubble** | 0 |
+| fight or flight | 战斗或逃跑反应 | when your body feels threatened, you go into **fight or flight** | 0 |
 | ego development | 自我发展; 自我意识的发展 | Greuter’s stages of **ego development** | 0 |
+| spiritual beliefs | 精神信仰; 灵性信念 | Holding your **spiritual beliefs** with metaphorically not literally | 0 |
+| gravitational pull | 引力; 吸引力 | find a reason with a higher **gravitational pull** than the one tying you to your previous ways | 0 |
+| lens of perception | 感知的视角; 认知的滤镜 | a goal is a projection into the future that acts as a **lens of perception** | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| set aside | **留出**; 搁置; 驳回 | you will want to bookmark, take notes on, and **set aside** time to think about | 0 |
+| double down | 加倍下注, 变本加厉; 更加坚持(己见) | you tend to get stuck in echo chambers and **double down** on claims that harm yourself and others | 0 |
+| run through ... | 贯穿 ...; 浏览 ...; 排练 ...; **回顾 ...** | let’s **run through** an example | 0 |
+| move the needle | 产生实质性影响; 取得明显进展 | habits that don’t **move the needle** toward your goal | 0 |
+| talk down on ... | 贬低 ...; 居高临下地指责 ... | I'm not here to **talk down on** you | 0 |
 | have more to do with ... | 与 ... 更有关系 | your political views **have more to do with** where you grew up than objective truth | 0 |
 | earning your father’s approval | 赢得父亲的认可 | your ambitious career goals were really about **earning your father’s approval** | 0 |
-| blind spots | 盲点; (自己意识不到的)盲区 | actively questioning your own **blind spots** | 0 |
-| spiritual beliefs | 精神信仰; 灵性信念 | Holding your **spiritual beliefs** with metaphorically not literally | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| financially free | 财务自由的 | You say you want to “become **financially free**” | 0 |
+
+| 关系 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as much as ... | 尽管 ...; 虽然 ... | **as much as** I think new years resolutions are stupid, it’s always wise to reflect on the life you hate | 0 |
