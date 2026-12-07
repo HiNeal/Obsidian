@@ -245,15 +245,21 @@ class TooltipMethods {
 
   lookupLocal(text, path, context = "") {
     const keys = candidates(text);
-    const local = this.entriesFor(path).filter((e) => e.decomp);
+    const { list: local, byWord, byKey } = this.lookupIndexFor(path);
     // Prefer an actual headword over another entry's bold-example alias.
     // Otherwise sustainable can resolve to sustain, or negotiate to a phrase.
-    const exact = keys.flatMap(key => local.filter(e => e.word === key));
+    const exact = [];
+    for (const key of keys) {
+      const bucket = byWord.get(key);
+      if (bucket) exact.push(...bucket);
+    }
     if (exact.length) return exact.find(e => chunkMatchesContext(e, context)) || exact[0];
     const singleWord = !/\s/.test(normalize(text));
     for (const key of keys) {
+      const bucket = byKey.get(key);
+      if (!bucket) continue;
       // `harbour / harbor` 这类英美拼写词头仍算单词。
-      const hits = local.filter((e) => e.keys.has(key) && (!singleWord || !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))));
+      const hits = singleWord ? bucket.filter((e) => !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))) : bucket;
       if (hits.length) return hits.find((e) => chunkMatchesContext(e, context)) || hits[0];
     }
     return articleNotePath(path) ? articleFallback(local, text) : null;
@@ -263,11 +269,17 @@ class TooltipMethods {
     const source = listeningNotePath(path);
     if (!source) return null;
     const keys = candidates(text);
+    if (!this.entriesCache) this.entriesCache = new Map();
     const cacheKey = `listening:${this.libraryRevision}:${source}`;
     let rows = this.entriesCache.get(cacheKey);
     if (!rows) {
-      rows = [...this.fileEntries.values()].flat().filter(entry => listeningNotePath(entry.sourcePath) === source);
-      if (this.entriesCache.size > 20) this.entriesCache.clear();
+      rows = [];
+      for (const bucket of this.fileEntries.values()) {
+        for (const entry of bucket) {
+          if (entry.sourcePath && listeningNotePath(entry.sourcePath) === source) rows.push(entry);
+        }
+      }
+      if (this.entriesCache.size > 24) this.entriesCache.clear();
       this.entriesCache.set(cacheKey, rows);
     }
     const entries = rows.filter(entry => entry.decomp && keys.some(key => entry.keys.has(key)));
@@ -282,7 +294,8 @@ class TooltipMethods {
   lookupAnnotation(annotation, path) {
     const id = parseSenseId(annotation.gloss);
     const tagged = !annotation.reference && (id?.pos ? [null, id.pos + "."] : annotation.gloss.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+/));
-    const matches = this.entriesFor(path).filter(e => e.word === normalize(annotation.word) && e.decomp).map(entry => {
+    const bucket = this.lookupIndexFor(path).byWord.get(normalize(annotation.word)) || [];
+    const matches = bucket.map(entry => {
       const meaning = entry.decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(s => s.trim()).find(s => s && !/^\/[^/]+\/$/.test(s)) || "";
       const lines = meaning.split(/<br\s*\/?>/i).map(s => s.replace(/<[^>]*>|\*\*|==/g, "").trim()).filter(Boolean);
       const positions = lines.map(s => s.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/)?.[1]).filter(Boolean);

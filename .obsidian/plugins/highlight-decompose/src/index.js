@@ -12,6 +12,7 @@ const columns = require("./hd/columns");
 const tables = require("./hd/tables");
 const dom = require("./hd/dom");
 const marks = require("./hd/marks");
+const scoreWrite = require("./hd/scoreWrite");
 
 module.exports = HighlightDecomposePlugin;
 module.exports.TableSound = TableSoundPlugin;
@@ -48,6 +49,10 @@ module.exports.__test__ = {
   listeningNotePath: library.listeningNotePath,
   listeningMetadata: library.listeningMetadata,
   definitionOnly: columns.definitionOnly,
+  sortTableByScore: columns.sortTableByScore,
+  locateScoreRow: scoreWrite.locateScoreRow,
+  rewriteScoreLine: scoreWrite.rewriteScoreLine,
+  mutationHasExternalDomChange: audioDom.mutationHasExternalDomChange,
   markTable: tables.markTable,
   contextCardColumn: tables.contextCardColumn,
   cellMarkdown: dom.cellMarkdown,

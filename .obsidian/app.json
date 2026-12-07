@@ -11,7 +11,7 @@
   ],
   "alwaysUpdateLinks": true,
   "focusNewTab": false,
-  "defaultViewMode": "source",
+  "defaultViewMode": "preview",
   "livePreview": true,
   "showLineNumber": false,
   "showUnsupportedFiles": false,

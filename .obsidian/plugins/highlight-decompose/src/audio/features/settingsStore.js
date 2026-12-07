@@ -67,7 +67,8 @@ class SettingsStoreMethods {
     if (!["word", "chunk"].includes(merged.vocabColumn1)) merged.vocabColumn1 = DEFAULT_SETTINGS.vocabColumn1;
     if (!["zh", "en"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
     if (!["none", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
-    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    for (const key of ["sortTablesByScore",
+                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

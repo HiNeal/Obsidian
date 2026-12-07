@@ -188,6 +188,11 @@ class MemoryCardsPlugin extends Plugin {
         if (view.file) this.openDeck(view.file.path, view.leaf);
       }));
     }
+    const sortAct = view.hdScoreSortAction;
+    if (sortAct && sortAct.parentElement === view.mcCardAction.parentElement
+        && (sortAct.compareDocumentPosition(view.mcCardAction) & Node.DOCUMENT_POSITION_PRECEDING)) {
+      sortAct.after(view.mcCardAction);
+    }
     view.mcCardAction.style.display = allowed ? "" : "none";
   }
 
@@ -2296,16 +2301,22 @@ function registerNoteTables(plugin) {
   if (Platform?.isMobile) return;
   const contexts = new WeakMap();
   const cache = new WeakMap();
+  const dirtyViews = new WeakSet();
   const observed = new WeakSet();
   const observers = [];
   const buttons = new Set();
   let frame = null;
   let editTimer = null;
+  let scanAllViews = true;
 
-  const schedule = () => { if (frame === null) frame = requestAnimationFrame(refresh); };
+  const schedule = (view = null) => {
+    if (view) dirtyViews.add(view);
+    else scanAllViews = true;
+    if (frame === null) frame = requestAnimationFrame(refresh);
+  };
   const scheduleEdit = () => {
     clearTimeout(editTimer);
-    editTimer = setTimeout(schedule, EDIT_DEBOUNCE);
+    editTimer = setTimeout(() => schedule(), EDIT_DEBOUNCE);
   };
 
   const observeSource = (view) => {
@@ -2313,7 +2324,8 @@ function registerNoteTables(plugin) {
     if (!src || observed.has(src)) return;
     observed.add(src);
     const observer = new MutationObserver((records) => {
-      if (hasTableMutation(records)) schedule();
+      if (!view.file || !inDeckRoots(view.file.path)) return;
+      if (hasTableMutation(records)) schedule(view);
     });
     observer.observe(src, { childList: true, subtree: true });
     observers.push(observer);
@@ -2321,10 +2333,15 @@ function registerNoteTables(plugin) {
 
   const refresh = () => {
     frame = null;
+    const all = scanAllViews;
+    scanAllViews = false;
     for (const button of buttons) if (!button.isConnected) buttons.delete(button);
     for (const leaf of plugin.app.workspace.getLeavesOfType('markdown')) {
       const view = leaf.view;
       if (!view.file || !view.contentEl.isConnected || (!view.contentEl.offsetWidth && !view.contentEl.offsetHeight)) continue;
+      const isDirty = all || dirtyViews.has(view);
+      dirtyViews.delete(view);
+      if (!isDirty) continue;
       if (!inDeckRoots(view.file.path)) {
         for (const table of view.contentEl.querySelectorAll('.markdown-preview-view table, .markdown-source-view table')) {
           if (table.mcStudyButton) { table.mcStudyButton.remove(); delete table.mcStudyButton; }
@@ -2351,6 +2368,7 @@ function registerNoteTables(plugin) {
       }
 
       if (!cached.tables.length && !tablesChanged) continue;
+      if (!tablesChanged && !all && !view.contentEl.querySelector('table:not(:has(.mc-table-study))')) continue;
 
       for (const table of view.contentEl.querySelectorAll('.markdown-preview-view table, .markdown-source-view table')) {
         let button = table.mcStudyButton;
@@ -2451,6 +2469,19 @@ const KEY_ACTIONS = {
 };
 const SCORE_SAVE_DELAY = 500; // 连续按键合并成一次写盘
 
+function fastHash(str) {
+  let h1 = 0xdeadbeef ^ str.length;
+  let h2 = 0x41c6ce57 ^ str.length;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return `${str.length}:${(h1 >>> 0).toString(36)}:${(h2 >>> 0).toString(36)}`;
+}
+
 /** 等动画结束, 但最多等 duration + 400ms: 窗口最小化时动画可能迟迟不结束, 不能让翻页卡死。 */
 function settle(animation, duration) {
   return Promise.race([
@@ -2476,7 +2507,9 @@ class CardView extends ItemView {
     this.pendingScores = new Map(); // card -> 待写回的分数
     this.scoreSaveTimer = null;
     this.reloadTimer = null;
-    this.ownWrite = null;    // 最近一次评分写盘后的全文: modify 事件读到同样内容就是自己写的
+    this.ownWriteHash = null; // 最近一次评分写盘后的内容指纹: modify 事件读到同样内容就是自己写的
+    this.ownWriteMtime = 0;   // 最近一次评分写盘后的文件 mtime: 直接跳过重复读盘
+    this._headerTitle = "";
     this.loadToken = 0;      // 每次切换卡组自增, 晚到的旧结果直接丢弃
     this.speakToken = 0;     // 每次播音或被暂停自增, 晚到的异步取音频结果直接丢弃
     this.reloadSeq = 0;      // 笔记编辑触发的重读: 只应用比已应用的更新的那一次
@@ -2519,6 +2552,8 @@ class CardView extends ItemView {
 
   syncHeaderTitle() {
     const title = this.getDisplayText();
+    if (title === this._headerTitle) return;
+    this._headerTitle = title;
     const titleEl = this.titleEl || (this.containerEl && this.containerEl.querySelector(".view-header-title"));
     if (titleEl) titleEl.textContent = title;
     this.leaf.updateHeader && this.leaf.updateHeader();
@@ -2546,7 +2581,9 @@ class CardView extends ItemView {
     this.renderChrome();
 
     this.registerEvent(this.app.vault.on("modify", (file) => {
-      if (file.path === this.deckPath) this.scheduleReload();
+      if (file.path !== this.deckPath) return;
+      if (!this.pendingScores.size && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
+      this.scheduleReload();
     }));
     // 偏好的改名迁移由插件统一处理 (卡片页没开时也要迁移), 这里只跟着改自己的路径
     this.registerEvent(this.app.vault.on("rename", (file, oldPath) => {
@@ -2652,7 +2689,8 @@ class CardView extends ItemView {
       this.tableKey = tableKey;
       this.syncHeaderTitle();
       this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
-      this.ownWrite = null;
+      this.ownWriteHash = null;
+      this.ownWriteMtime = 0;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
         this.store.forget(path);
@@ -2706,11 +2744,12 @@ class CardView extends ItemView {
     if (!(file instanceof TFile)) return;
     const hadPending = this.pendingScores.size > 0;
     if (hadPending) await this.flushScores();
+    if (!force && !hadPending && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
     const data = await this.app.vault.read(file);
     if (this.closed || this.loading || this.deleting || token !== this.loadToken || tableKey !== this.tableKey || path !== this.deckPath || seq < this.appliedSeq) return;
     // 内容正好是自己刚写的评分: 卡片已在内存里更新过, 不重排。
     // 先写了待存评分的那次除外: 它读到的内容里还带着外部的编辑, 必须应用。
-    if (!force && !hadPending && data === this.ownWrite) return;
+    if (!force && !hadPending && this.ownWriteHash && fastHash(data) === this.ownWriteHash) return;
     this.appliedSeq = seq;
     const cards = this.readScope(data);
     // 表格结构没变 (只是评分、高亮、释义等内容变了): 原地更新卡片, 牌堆顺序不动,
@@ -3128,8 +3167,9 @@ class CardView extends ItemView {
     const file = this.app.vault.getAbstractFileByPath(this.deckPath);
     if (!(file instanceof TFile)) return;
     const failed = [];
+    const mtimeBefore = file.stat?.mtime || 0;
     try {
-      this.ownWrite = await this.app.vault.process(file, (data) => {
+      const written = await this.app.vault.process(file, (data) => {
         const lines = data.split("\n");
         for (const [card, score] of pending) {
           const index = this.locateRow(lines, card);
@@ -3139,6 +3179,9 @@ class CardView extends ItemView {
         }
         return lines.join("\n");
       });
+      this.ownWriteHash = fastHash(written);
+      const mtimeAfter = file.stat?.mtime || 0;
+      this.ownWriteMtime = mtimeAfter > mtimeBefore ? mtimeAfter : 0;
     } catch (error) {
       console.error("[MemoryCards] 评分写回失败", error);
       failed.push(...pending.map(([card]) => card.word));
@@ -3219,7 +3262,8 @@ class CardView extends ItemView {
       });
       if (isCurrent()) {
         this.appliedSeq = ++this.reloadSeq;
-        this.ownWrite = null;
+        this.ownWriteHash = null;
+        this.ownWriteMtime = 0;
         this.resetRound();
         this.session.arrange(this.readScope(data), this.arrangePrefs());
         this.session.index = restorePosition(this.session, bookmark, index);
@@ -3888,24 +3932,33 @@ class CardFace {
     }
   }
 
-  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。用二分查找减少强制重排次数。 */
+  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。单行先按比例估字号减少同步重排次数。 */
   fit() {
     const el = this.wordEl;
-    if (!el.isConnected || !el.clientWidth) return;
-    el.style.paddingTop = "";
-    el.style.paddingBottom = "";
+    const boxWidth = el.clientWidth;
+    if (!el.isConnected || !boxWidth) return;
     const multi = el.hasClass("is-multi");
     const width = this.el.clientWidth;
+    el.style.paddingTop = "";
+    el.style.paddingBottom = "";
     const max = Math.round(Math.min(multi ? 30 : 44, width * (multi ? 0.09 : 0.13)));
     const min = 16;
     const lineHeight = multi ? 1.3 : 1.15;
     const glyphRoom = 0.72; // 与 CSS 里 .mc-word 上下 padding (0.4em + 0.32em) 一致
     const fits = (size) => {
       el.style.fontSize = `${size}px`;
-      return el.scrollWidth <= el.clientWidth + 1 && (!multi || el.scrollHeight <= size * (lineHeight * 3 + glyphRoom) + 2);
+      return el.scrollWidth <= boxWidth + 1 && (!multi || el.scrollHeight <= size * (lineHeight * 3 + glyphRoom) + 2);
     };
-    if (!fits(max)) {
+    el.style.fontSize = `${max}px`;
+    const sw = el.scrollWidth;
+    const maxFits = sw <= boxWidth + 1 && (!multi || el.scrollHeight <= max * (lineHeight * 3 + glyphRoom) + 2);
+    if (!maxFits) {
       let lo = min, hi = max - 1, best = min;
+      if (!multi && sw > boxWidth + 1) {
+        const est = Math.max(min, Math.min(max - 1, Math.floor((max * boxWidth) / sw)));
+        if (fits(est)) { best = est; lo = est + 1; }
+        else { hi = est - 1; }
+      }
       while (lo <= hi) {
         const mid = (lo + hi) >> 1;
         if (fits(mid)) { best = mid; lo = mid + 1; }
@@ -3923,14 +3976,14 @@ class CardFace {
     const doc = this.wordEl.ownerDocument;
     if (!this._measureCtx) this._measureCtx = doc.createElement("canvas").getContext("2d");
     const ctx = this._measureCtx;
-    const win = doc.defaultView;
+    const style = doc.defaultView.getComputedStyle(marks[0]);
+    ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
     const trim = 3; // 再向内收 3px, 让线比字母略短一点点, 两端不顶到字形边缘。
     const insets = [];
     for (const mark of marks) {
-      const style = win.getComputedStyle(mark);
-      ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
-      if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
       const text = mark.textContent;
+      if (!text) { insets.push([0, 0]); continue; }
       const first = ctx.measureText(text[0]);
       const last = ctx.measureText(text[text.length - 1]);
       insets.push([
@@ -3944,7 +3997,7 @@ class CardFace {
     }
   }
 
-  /** 释义贴着本词根的线, 同侧释义各占互不重叠的横向空间。 */
+  /** 释义贴着本词根的线, 同侧释义各占互不重叠的横向空间。读写分批减少强制同步回流。 */
   placeRootMeanings() {
     this.annotationEl.removeClass("is-ready");
     this.fitRootLines();
@@ -3952,8 +4005,10 @@ class CardFace {
     const parent = this.annotationEl.offsetParent;
     const width = this.annotationEl.clientWidth;
     if (!parent || !width) return;
+
+    // 1. 集中读取所有词根初始位置
     let box = layoutBox(this.annotationEl, parent);
-    let aboveHeight = 0, belowHeight = 0;
+    const items = [];
     for (const above of [false, true]) {
       const entries = this.rootAnnotations.filter(entry => entry.above === above)
         .map(entry => {
@@ -3961,28 +4016,48 @@ class CardFace {
           return { ...entry, center: rect.left + rect.width / 2 - box.left };
         }).sort((a, b) => a.center - b.center);
       entries.forEach((entry, i) => {
-        const left = i ? (entries[i - 1].center + entry.center) / 2 + 4 : 0;
-        const right = i + 1 < entries.length ? (entry.center + entries[i + 1].center) / 2 - 4 : width;
-        entry.label.style.maxWidth = `${Math.max(1, Math.min(180, right - left))}px`;
-        const labelWidth = entry.label.offsetWidth;
-        entry.label.style.left = `${Math.max(left, Math.min(entry.center - labelWidth / 2, right - labelWidth))}px`;
-        const height = entry.label.offsetHeight;
-        if (above) aboveHeight = Math.max(aboveHeight, height);
-        else belowHeight = Math.max(belowHeight, height);
+        entry.leftBound = i ? (entries[i - 1].center + entry.center) / 2 + 4 : 0;
+        entry.rightBound = i + 1 < entries.length ? (entry.center + entries[i + 1].center) / 2 - 4 : width;
+        items.push(entry);
       });
     }
-    // 增加字形区留白, 让整条释义落在卡片内, 且不挤进中文释义区。
+
+    // 2. 集中写入 maxWidth
+    for (const entry of items) {
+      entry.label.style.maxWidth = `${Math.max(1, Math.min(180, entry.rightBound - entry.leftBound))}px`;
+    }
+
+    // 3. 集中测量每个释义标签的宽高 (仅触发一次回流)
+    let aboveHeight = 0, belowHeight = 0;
+    for (const entry of items) {
+      entry.labelWidth = entry.label.offsetWidth;
+      entry.labelHeight = entry.label.offsetHeight;
+      if (entry.above) aboveHeight = Math.max(aboveHeight, entry.labelHeight);
+      else belowHeight = Math.max(belowHeight, entry.labelHeight);
+    }
+
+    // 4. 集中写入 left 与字形区上下留白
+    for (const entry of items) {
+      entry.label.style.left = `${Math.max(entry.leftBound, Math.min(entry.center - entry.labelWidth / 2, entry.rightBound - entry.labelWidth))}px`;
+    }
     this.wordEl.style.paddingTop = `calc(0.4em + ${aboveHeight ? aboveHeight + 8 : 0}px)`;
     this.wordEl.style.paddingBottom = `calc(0.32em + ${belowHeight ? belowHeight + 8 : 0}px)`;
+
+    // 5. 集中读取留白后的最终位置与 ::after 线高 (仅触发一次回流)
     box = layoutBox(this.annotationEl, parent);
-    for (const { mark, label, above } of this.rootAnnotations) {
+    const tops = items.map(({ mark, labelHeight, above }) => {
       const rect = layoutBox(mark, parent);
       const line = mark.ownerDocument.defaultView.getComputedStyle(mark, "::after");
       const thickness = parseFloat(line.borderBottomWidth) || 5;
       const lineTop = above ? rect.top + parseFloat(line.top)
         : rect.bottom - parseFloat(line.bottom) - thickness;
-      const top = above ? lineTop - 6 - label.offsetHeight : lineTop + thickness + 6;
-      label.style.top = `${top - box.top}px`;
+      const top = above ? lineTop - 6 - labelHeight : lineTop + thickness + 6;
+      return `${top - box.top}px`;
+    });
+
+    // 6. 集中写入 top 并显露
+    for (let i = 0; i < items.length; i++) {
+      items[i].label.style.top = tops[i];
     }
     this.annotationEl.addClass("is-ready");
   }
@@ -4219,6 +4294,8 @@ class ControlBar {
   }
 
   setOrder(order) {
+    if (order === this._order) return;
+    this._order = order;
     const scoreMode = SCORE_ORDER_MODES.find((m) => m.key === order);
     this.orderBtn.querySelectorAll(":scope > .mc-order-badge").forEach((el) => el.remove());
     if (scoreMode) {
@@ -4232,8 +4309,11 @@ class ControlBar {
   }
 
   setPlaying(playing) {
-    setIconEl(this.playBtn, playing ? "pause" : "play");
-    this.playBtn.toggleClass("is-playing", playing);
+    const next = Boolean(playing);
+    if (next === this._playing) return;
+    this._playing = next;
+    setIconEl(this.playBtn, next ? "pause" : "play");
+    this.playBtn.toggleClass("is-playing", next);
   }
 }
 

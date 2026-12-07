@@ -1079,9 +1079,72 @@ test("控制栏顺序按钮: 在循环、智能与评分模式间切换图标与
     bar.setOrder("loop");
     assert.strictEqual(bar.orderBtn.classes.has("is-smart"), false);
     assert.strictEqual(bar.orderBtn.children[0].classes.has("mc-svg-loop"), true);
+    // 同值重复调用不重建节点
+    const prevChild = bar.orderBtn.children[0];
+    bar.setOrder("loop");
+    assert.strictEqual(bar.orderBtn.children[0], prevChild);
   } finally {
     global.document = origDoc;
   }
+});
+
+test("评分写回后跳过自身 modify 的重复整篇读盘, 外部编辑仍正常重载", async () => {
+  const Module = require("module");
+  const originalLoad = Module._load;
+  class TFile {}
+  let CardView;
+  try {
+    Module._load = function (name) {
+      if (name === "obsidian") return { ItemView: class {}, TFile, Notice: class {}, Platform: { isMobile: false } };
+      return originalLoad.apply(this, arguments);
+    };
+    delete require.cache[require.resolve("./src/view/CardView")];
+    CardView = require("./src/view/CardView").CardView;
+  } finally {
+    Module._load = originalLoad;
+  }
+  const file = Object.assign(new TFile(), { path: "a. language/02. word/demo.md", stat: { mtime: 1000 } });
+  let disk = "| 单词 | 释义 | 评分 |\n| --- | --- | --- |\n| alpha | 甲 | 0 |\n";
+  let reads = 0;
+  let renders = 0;
+  const card = parseDeck(disk)[0];
+  const view = Object.assign(Object.create(CardView.prototype), {
+    app: {
+      vault: {
+        getAbstractFileByPath: () => file,
+        process: async (_f, fn) => { disk = fn(disk); file.stat.mtime = 2000; return disk; },
+        read: async () => { reads++; return disk; },
+      },
+    },
+    deckPath: file.path,
+    tableKey: null,
+    loadToken: 1,
+    reloadSeq: 0,
+    appliedSeq: 0,
+    loading: false,
+    deleting: false,
+    closed: false,
+    pendingScores: new Map([[card, 4]]),
+    scoreSaveTimer: null,
+    ownWriteHash: null,
+    ownWriteMtime: 0,
+    session: new StudySession().arrange([card], { order: "loop" }),
+    store: { deck: () => ({ order: "loop" }) },
+    render() { renders++; },
+  });
+  await view.flushScores();
+  assert.strictEqual(view.ownWriteMtime, 2000);
+  // 自身写盘后的 reload 直接按 mtime 跳过, 0 次 read
+  await view.reload();
+  assert.strictEqual(reads, 0);
+  assert.strictEqual(renders, 0);
+  // 外部编辑更新了 mtime 与内容: 正常读取并更新
+  disk = disk.replace("甲", "甲2");
+  file.stat.mtime = 3000;
+  await view.reload();
+  assert.strictEqual(reads, 1);
+  assert.strictEqual(renders, 1);
+  assert.strictEqual(view.session.cards[0].meaning, "甲2");
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

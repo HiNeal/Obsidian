@@ -31,6 +31,13 @@ class TableSoundSettingTab extends PluginSettingTab {
       [["zh", "中文释义"], ["en", "英文释义"]]);
     dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
       [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
+    new Setting(containerEl)
+      .setName("按评分排序")
+      .setDesc("将含「评分」列的表格按 5 → 0 降序显示，同分保持原顺序（仅改显示，不改源码）")
+      .addToggle((toggle) => toggle.setValue(settings.sortTablesByScore).onChange(async (value) => {
+        settings.sortTablesByScore = value;
+        await save();
+      }));
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------

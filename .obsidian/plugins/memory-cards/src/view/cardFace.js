@@ -332,24 +332,33 @@ class CardFace {
     }
   }
 
-  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。用二分查找减少强制重排次数。 */
+  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。单行先按比例估字号减少同步重排次数。 */
   fit() {
     const el = this.wordEl;
-    if (!el.isConnected || !el.clientWidth) return;
-    el.style.paddingTop = "";
-    el.style.paddingBottom = "";
+    const boxWidth = el.clientWidth;
+    if (!el.isConnected || !boxWidth) return;
     const multi = el.hasClass("is-multi");
     const width = this.el.clientWidth;
+    el.style.paddingTop = "";
+    el.style.paddingBottom = "";
     const max = Math.round(Math.min(multi ? 30 : 44, width * (multi ? 0.09 : 0.13)));
     const min = 16;
     const lineHeight = multi ? 1.3 : 1.15;
     const glyphRoom = 0.72; // 与 CSS 里 .mc-word 上下 padding (0.4em + 0.32em) 一致
     const fits = (size) => {
       el.style.fontSize = `${size}px`;
-      return el.scrollWidth <= el.clientWidth + 1 && (!multi || el.scrollHeight <= size * (lineHeight * 3 + glyphRoom) + 2);
+      return el.scrollWidth <= boxWidth + 1 && (!multi || el.scrollHeight <= size * (lineHeight * 3 + glyphRoom) + 2);
     };
-    if (!fits(max)) {
+    el.style.fontSize = `${max}px`;
+    const sw = el.scrollWidth;
+    const maxFits = sw <= boxWidth + 1 && (!multi || el.scrollHeight <= max * (lineHeight * 3 + glyphRoom) + 2);
+    if (!maxFits) {
       let lo = min, hi = max - 1, best = min;
+      if (!multi && sw > boxWidth + 1) {
+        const est = Math.max(min, Math.min(max - 1, Math.floor((max * boxWidth) / sw)));
+        if (fits(est)) { best = est; lo = est + 1; }
+        else { hi = est - 1; }
+      }
       while (lo <= hi) {
         const mid = (lo + hi) >> 1;
         if (fits(mid)) { best = mid; lo = mid + 1; }
@@ -367,14 +376,14 @@ class CardFace {
     const doc = this.wordEl.ownerDocument;
     if (!this._measureCtx) this._measureCtx = doc.createElement("canvas").getContext("2d");
     const ctx = this._measureCtx;
-    const win = doc.defaultView;
+    const style = doc.defaultView.getComputedStyle(marks[0]);
+    ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+    if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
     const trim = 3; // 再向内收 3px, 让线比字母略短一点点, 两端不顶到字形边缘。
     const insets = [];
     for (const mark of marks) {
-      const style = win.getComputedStyle(mark);
-      ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
-      if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
       const text = mark.textContent;
+      if (!text) { insets.push([0, 0]); continue; }
       const first = ctx.measureText(text[0]);
       const last = ctx.measureText(text[text.length - 1]);
       insets.push([
@@ -388,7 +397,7 @@ class CardFace {
     }
   }
 
-  /** 释义贴着本词根的线, 同侧释义各占互不重叠的横向空间。 */
+  /** 释义贴着本词根的线, 同侧释义各占互不重叠的横向空间。读写分批减少强制同步回流。 */
   placeRootMeanings() {
     this.annotationEl.removeClass("is-ready");
     this.fitRootLines();
@@ -396,8 +405,10 @@ class CardFace {
     const parent = this.annotationEl.offsetParent;
     const width = this.annotationEl.clientWidth;
     if (!parent || !width) return;
+
+    // 1. 集中读取所有词根初始位置
     let box = layoutBox(this.annotationEl, parent);
-    let aboveHeight = 0, belowHeight = 0;
+    const items = [];
     for (const above of [false, true]) {
       const entries = this.rootAnnotations.filter(entry => entry.above === above)
         .map(entry => {
@@ -405,28 +416,48 @@ class CardFace {
           return { ...entry, center: rect.left + rect.width / 2 - box.left };
         }).sort((a, b) => a.center - b.center);
       entries.forEach((entry, i) => {
-        const left = i ? (entries[i - 1].center + entry.center) / 2 + 4 : 0;
-        const right = i + 1 < entries.length ? (entry.center + entries[i + 1].center) / 2 - 4 : width;
-        entry.label.style.maxWidth = `${Math.max(1, Math.min(180, right - left))}px`;
-        const labelWidth = entry.label.offsetWidth;
-        entry.label.style.left = `${Math.max(left, Math.min(entry.center - labelWidth / 2, right - labelWidth))}px`;
-        const height = entry.label.offsetHeight;
-        if (above) aboveHeight = Math.max(aboveHeight, height);
-        else belowHeight = Math.max(belowHeight, height);
+        entry.leftBound = i ? (entries[i - 1].center + entry.center) / 2 + 4 : 0;
+        entry.rightBound = i + 1 < entries.length ? (entry.center + entries[i + 1].center) / 2 - 4 : width;
+        items.push(entry);
       });
     }
-    // 增加字形区留白, 让整条释义落在卡片内, 且不挤进中文释义区。
+
+    // 2. 集中写入 maxWidth
+    for (const entry of items) {
+      entry.label.style.maxWidth = `${Math.max(1, Math.min(180, entry.rightBound - entry.leftBound))}px`;
+    }
+
+    // 3. 集中测量每个释义标签的宽高 (仅触发一次回流)
+    let aboveHeight = 0, belowHeight = 0;
+    for (const entry of items) {
+      entry.labelWidth = entry.label.offsetWidth;
+      entry.labelHeight = entry.label.offsetHeight;
+      if (entry.above) aboveHeight = Math.max(aboveHeight, entry.labelHeight);
+      else belowHeight = Math.max(belowHeight, entry.labelHeight);
+    }
+
+    // 4. 集中写入 left 与字形区上下留白
+    for (const entry of items) {
+      entry.label.style.left = `${Math.max(entry.leftBound, Math.min(entry.center - entry.labelWidth / 2, entry.rightBound - entry.labelWidth))}px`;
+    }
     this.wordEl.style.paddingTop = `calc(0.4em + ${aboveHeight ? aboveHeight + 8 : 0}px)`;
     this.wordEl.style.paddingBottom = `calc(0.32em + ${belowHeight ? belowHeight + 8 : 0}px)`;
+
+    // 5. 集中读取留白后的最终位置与 ::after 线高 (仅触发一次回流)
     box = layoutBox(this.annotationEl, parent);
-    for (const { mark, label, above } of this.rootAnnotations) {
+    const tops = items.map(({ mark, labelHeight, above }) => {
       const rect = layoutBox(mark, parent);
       const line = mark.ownerDocument.defaultView.getComputedStyle(mark, "::after");
       const thickness = parseFloat(line.borderBottomWidth) || 5;
       const lineTop = above ? rect.top + parseFloat(line.top)
         : rect.bottom - parseFloat(line.bottom) - thickness;
-      const top = above ? lineTop - 6 - label.offsetHeight : lineTop + thickness + 6;
-      label.style.top = `${top - box.top}px`;
+      const top = above ? lineTop - 6 - labelHeight : lineTop + thickness + 6;
+      return `${top - box.top}px`;
+    });
+
+    // 6. 集中写入 top 并显露
+    for (let i = 0; i < items.length; i++) {
+      items[i].label.style.top = tops[i];
     }
     this.annotationEl.addClass("is-ready");
   }

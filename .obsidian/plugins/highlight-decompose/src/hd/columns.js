@@ -187,6 +187,127 @@ const SCORE_HEADER = "评分";
 // 「同义词」「例句」列同样只在悬浮卡片显示, 与评分列一起隐藏。
 const HIDDEN_HEADERS = [SCORE_HEADER, "同义词", "例句"];
 
+function findScoreColumn(table) {
+  const headerRow = table && table.querySelector ? table.querySelector("thead tr, tr") : null;
+  if (!headerRow) return -1;
+  const cells = headerRow.querySelectorAll("th, td");
+  for (let i = 0; i < cells.length; i++) {
+    if (headerText(cells[i]) === SCORE_HEADER) return i;
+  }
+  return -1;
+}
+
+function rowScore(cell) {
+  if (!cell) return 0;
+  const wrapper = cell.querySelector ? cell.querySelector(":scope > .table-cell-wrapper") : null;
+  const raw = ((wrapper || cell).textContent || "").trim();
+  if (!raw) return 0;
+  const n = Number(raw);
+  return Number.isFinite(n) ? Math.min(5, Math.max(0, Math.round(n))) : 0;
+}
+
+// 返回无需移动的行集合 (当前 DOM 位置的最长递增子序列), 把 DOM 搬移数降到理论最少
+// (例如改一条评分只搬移 1 行, 而不是把整张表几百行全部摘下重插)。
+function keepRowSet(rows, target) {
+  const n = target.length;
+  const pos = new Map();
+  for (let i = 0; i < rows.length; i++) pos.set(rows[i], i);
+  const seq = new Array(n);
+  for (let i = 0; i < n; i++) seq[i] = pos.get(target[i]);
+  const tails = [];
+  const prev = new Int32Array(n).fill(-1);
+  for (let i = 0; i < n; i++) {
+    const v = seq[i];
+    let lo = 0, hi = tails.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (seq[tails[mid]] < v) lo = mid + 1;
+      else hi = mid;
+    }
+    if (lo > 0) prev[i] = tails[lo - 1];
+    tails[lo] = i;
+  }
+  const keep = new Set();
+  for (let k = tails.length ? tails[tails.length - 1] : -1; k >= 0; k = prev[k]) {
+    keep.add(target[k]);
+  }
+  return keep;
+}
+
+// 仅显示层按「评分」列 5 → 0 降序排列 (同分保持原顺序), 不改 Markdown 源码。
+// 无变动时不触碰 DOM; 关闭时按记录的原始序号恢复顺序; 正在编辑的表格跳过。
+function sortTableByScore(table, enabled) {
+  const scoreCol = findScoreColumn(table);
+  if (scoreCol < 0) return false;
+  if (table.dataset && table.dataset.hdHasScore !== "1") table.dataset.hdHasScore = "1";
+  if (!enabled && !table._hdScoreSorted) return false;
+  if (table._hdScoreAdjusting) return false;
+  if (table.querySelector && table.querySelector(".cm-editor.cm-focused")) return false;
+  const tbody = (table.tBodies && table.tBodies[0]) || (table.querySelector && table.querySelector("tbody"));
+  if (!tbody) return false;
+  const headerRow = table.querySelector("thead tr, tr");
+  const rows = Array.from(tbody.children || tbody.rows || []).filter(
+    (el) => el.tagName === "TR" && el !== headerRow
+  );
+  if (rows.length < 2) {
+    table._hdScoreSorted = false;
+    return false;
+  }
+  if (typeof tbody._hdNextOrigIdx !== "number") tbody._hdNextOrigIdx = 0;
+  for (let i = 0; i < rows.length; i++) {
+    if (rows[i]._hdOrigIdx === undefined) rows[i]._hdOrigIdx = tbody._hdNextOrigIdx++;
+  }
+  let target;
+  if (enabled) {
+    const keyed = new Array(rows.length);
+    for (let i = 0; i < rows.length; i++) {
+      const row = rows[i];
+      const cell = row.cells ? row.cells[scoreCol] : row.querySelectorAll("th, td")[scoreCol];
+      keyed[i] = { row, score: rowScore(cell), orig: row._hdOrigIdx };
+    }
+    keyed.sort((a, b) => (b.score - a.score) || (a.orig - b.orig));
+    target = keyed.map((item) => item.row);
+  } else {
+    target = rows.slice().sort((a, b) => a._hdOrigIdx - b._hdOrigIdx);
+  }
+  let alreadyOrdered = true;
+  for (let i = 0; i < rows.length; i++) {
+    if (target[i] !== rows[i]) { alreadyOrdered = false; break; }
+  }
+  let inOrigOrder = true;
+  for (let i = 1; i < target.length; i++) {
+    if (target[i - 1]._hdOrigIdx > target[i]._hdOrigIdx) { inOrigOrder = false; break; }
+  }
+  if (alreadyOrdered) {
+    table._hdScoreSorted = !inOrigOrder;
+    return false;
+  }
+  tbody._hdJustSorted = true;
+  const keep = keepRowSet(rows, target);
+  const moves = target.length - keep.size;
+  const doc = tbody.ownerDocument || (typeof document !== "undefined" ? document : null);
+  // 少量行变动 (如改 1 条评分) 用 LIS 局部 insertBefore (< 1ms);
+  // 整表切换排序 (大量行搬移) 用单个 DocumentFragment 批量提交, 避免数百次独立 DOM 变更。
+  if (typeof tbody.insertBefore === "function" && (moves <= 32 || !doc || typeof doc.createDocumentFragment !== "function")) {
+    for (let i = target.length - 1; i >= 0; i--) {
+      const row = target[i];
+      if (keep.has(row)) continue;
+      tbody.insertBefore(row, i + 1 < target.length ? target[i + 1] : null);
+    }
+  } else if (doc && typeof doc.createDocumentFragment === "function") {
+    const frag = doc.createDocumentFragment();
+    for (let i = 0; i < target.length; i++) frag.appendChild(target[i]);
+    tbody.appendChild(frag);
+  } else {
+    for (let i = 0; i < target.length; i++) tbody.appendChild(target[i]);
+  }
+  const clear = () => { tbody._hdJustSorted = false; };
+  if (typeof queueMicrotask === "function") queueMicrotask(clear);
+  else Promise.resolve().then(clear);
+  table._hdScoreSorted = !inOrigOrder;
+  return true;
+}
+
 // Which columns a table hides behind the card, by header; null = not handled.
 // 判断表型时不把评分列算进列数, 否则 `X | 释义 | 评分` 不再被识别成两列释义表。
 function hiddenColumnsFor(headers) {
@@ -395,4 +516,4 @@ function markColumnTable(table, hidden) {
   }
 }
 
-module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
+module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, findScoreColumn, rowScore, sortTableByScore, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };

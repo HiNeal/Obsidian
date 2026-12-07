@@ -23,6 +23,7 @@ const { libraryKind } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
 const { markTable } = require("./tables");
+const { sortTableByScore } = require("./columns");
 const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
@@ -30,6 +31,8 @@ const { ReadingWordMethods } = require("./features/readingWords");
 const { TooltipMethods } = require("./features/tooltip");
 const { ReadingAudioMethods } = require("./features/readingAudio");
 const { HighlightVisibilityMethods } = require("./features/highlightVisibility");
+const { ScoreSortMethods } = require("./features/scoreSort");
+const { TableScoreEditMethods } = require("./features/tableScoreEdit");
 const { DoubleClickHighlightMethods } = require("./features/doubleClickHighlight");
 const { AudioSeekMethods } = require("./features/audioSeek");
 const TableSoundPlugin = require("../audio/plugin");
@@ -75,6 +78,8 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupAudioSeek();
     this.setupReadingWords();
     this.setupHighlightVisibility();
+    this.setupScoreSortAction();
+    this.setupTableScoreEdit();
     this.registerMarkdownPostProcessor(async (el, ctx) => {
       if (!isInScope(ctx.sourcePath)) return;
       if (listeningNotePath(ctx.sourcePath) && !el.closest(".hd-tooltip")) {
@@ -120,64 +125,142 @@ class HighlightDecomposePlugin extends Plugin {
     }));
 
     let scanQueued = false;
+    let scanAll = false;
+    let forceAll = false;
+    let dirtyTables = new Set();
+    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip";
+    const isOwnNode = (node) => node?.nodeType === 1 && Boolean(node.matches?.(OWN_MUTATION_SELECTOR));
+    const tableSignature = (table, path, settings) =>
+      `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
+
     const scan = () => {
       this.tableScanFrame = null;
       if (this.unloading) return;
       scanQueued = false;
+      const doAll = scanAll;
+      const doForce = forceAll;
+      const dirty = dirtyTables;
+      scanAll = false;
+      forceAll = false;
+      dirtyTables = new Set();
+      const settings = this.tableSound?.settings || {};
+      let touched = false;
       for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+        const container = leaf.view.containerEl;
         const path = (leaf.view.file && leaf.view.file.path) || "";
         if (!isInScope(path)) {
-          leaf.view.containerEl.removeAttribute("data-hd-excluded");
-          leaf.view.containerEl.removeAttribute("data-hd-reading");
-          leaf.view.containerEl.removeAttribute("data-hd-passage");
+          container.removeAttribute("data-hd-excluded");
+          container.removeAttribute("data-hd-reading");
+          container.removeAttribute("data-hd-passage");
+          continue;
+        }
+        if (!doForce && (!leaf.view.contentEl?.isConnected || (!leaf.view.contentEl.offsetWidth && !leaf.view.contentEl.offsetHeight))) {
           continue;
         }
         const excluded = isPluginExcludedNote(path);
-        leaf.view.containerEl.toggleAttribute("data-hd-excluded", excluded);
-        leaf.view.containerEl.toggleAttribute("data-hd-reading", Boolean(readingNotePath(path)));
-        leaf.view.containerEl.toggleAttribute("data-hd-passage", Boolean(readingNotePath(path) || listeningNotePath(path)));
+        container.toggleAttribute("data-hd-excluded", excluded);
+        container.toggleAttribute("data-hd-reading", Boolean(readingNotePath(path)));
+        container.toggleAttribute("data-hd-passage", Boolean(readingNotePath(path) || listeningNotePath(path)));
+        const tables = (doAll || doForce)
+          ? container.querySelectorAll("table")
+          : [...dirty].filter((t) => t.isConnected && container.contains(t));
+        if (!tables.length) continue;
         let resized = false;
-        leaf.view.containerEl.querySelectorAll("table").forEach((t) => {
+        tables.forEach((t) => {
+          const sig = tableSignature(t, path, settings);
+          if (!doForce && !dirty.has(t) && t._hdMarkSig === sig) return;
           // Live preview caches each table's height and only re-measures on the
           // next click, then scrolls to correct it. Hiding columns / <br>s shrinks
           // the table, so tell CodeMirror right away instead.
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path, this.tableSound?.settings || {});
+          markTable(t, path, settings);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
+          t._hdMarkSig = tableSignature(t, path, settings);
+          touched = true;
           if (live && t.offsetHeight !== before) resized = true;
         });
         const cm = resized && leaf.view.editor && leaf.view.editor.cm;
         if (cm) cm.requestMeasure();
       }
-      this.refreshPromoteSoon();
+      if (touched) {
+        this.refreshPromoteSoon();
+        this.syncScoreSortActions();
+      }
     };
-    const scheduleScan = () => {
+    const scheduleScan = ({ all = false, force = false } = {}) => {
+      if (all) scanAll = true;
+      if (force) forceAll = true;
       if (scanQueued) return;
       scanQueued = true;
       this.tableScanFrame = requestAnimationFrame(scan);
     };
-    this.registerEvent(this.app.workspace.on("file-open", scheduleScan));
-    this.registerEvent(this.app.workspace.on("active-leaf-change", scheduleScan));
-    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", scheduleScan));
-    this.observer = new MutationObserver(scheduleScan);
-    this.observer.observe(document.body, { childList: true, subtree: true });
-    this.app.workspace.onLayoutReady(scan);
+    this.scheduleTableScan = scheduleScan;
+    this.registerEvent(this.app.workspace.on("file-open", () => scheduleScan({ all: true })));
+    this.registerEvent(this.app.workspace.on("active-leaf-change", () => scheduleScan({ all: true })));
+    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", () => scheduleScan({ all: true, force: true })));
+    this.observer = new MutationObserver((records) => {
+      let hasWork = false;
+      for (const record of records) {
+        const target = record.target instanceof Element ? record.target : record.target?.parentElement;
+        if (!target || target._hdJustSorted || target.closest(".hd-tooltip, .mc-view, .mc-sheet, .hd-floating-audio, .hd-score-badge")) continue;
+        let hasRelevantNode = false;
+        for (const list of [record.addedNodes, record.removedNodes]) {
+          for (const node of list) {
+            if (!isOwnNode(node)) { hasRelevantNode = true; break; }
+          }
+          if (hasRelevantNode) break;
+        }
+        if (!hasRelevantNode) continue;
+        const inMarkdown = target.closest('.workspace-leaf-content[data-type="markdown"]');
+        if (inMarkdown) {
+          const ownTable = target.closest("table");
+          if (ownTable) {
+            dirtyTables.add(ownTable);
+            hasWork = true;
+            continue;
+          }
+          for (const node of record.addedNodes) {
+            if (node.nodeType !== 1 || isOwnNode(node)) continue;
+            if (node.tagName === "TABLE") { dirtyTables.add(node); hasWork = true; }
+            else if (node.querySelectorAll) {
+              const nested = node.querySelectorAll("table");
+              if (nested.length) { nested.forEach((t) => dirtyTables.add(t)); hasWork = true; }
+            }
+          }
+        } else {
+          for (const node of record.addedNodes) {
+            if (node.nodeType !== 1 || isOwnNode(node)) continue;
+            if (node.matches?.('.workspace-leaf-content[data-type="markdown"]') || node.querySelector?.('.workspace-leaf-content[data-type="markdown"]')) {
+              scanAll = true;
+              hasWork = true;
+              break;
+            }
+          }
+        }
+      }
+      if (hasWork) scheduleScan();
+    });
+    const observeRoot = this.app.workspace?.containerEl || document.body;
+    this.observer.observe(observeRoot, { childList: true, subtree: true });
+    this.app.workspace.onLayoutReady(() => scheduleScan({ all: true }));
 
-    this.registerEvent(this.app.vault.on("modify", (f) => this.reindex(f)));
-    this.registerEvent(this.app.vault.on("create", (f) => this.reindex(f)));
+    this.registerEvent(this.app.vault.on("modify", (f) => this.scheduleReindex(f)));
+    this.registerEvent(this.app.vault.on("create", (f) => this.scheduleReindex(f)));
     this.registerEvent(this.app.vault.on("delete", (f) => {
       this.fileEntries.delete(f.path);
       this.sourceContents.delete(f.path);
+      this.entrySignatures?.delete(f.path);
       if (libraryKind(f.path)) { this.libraryRevision++; this.refreshLibraryViews(); }
     }));
     this.registerEvent(
       this.app.vault.on("rename", (f, oldPath) => {
         this.fileEntries.delete(oldPath);
         this.sourceContents.delete(oldPath);
+        this.entrySignatures?.delete(oldPath);
         if (libraryKind(oldPath)) this.libraryRevision++;
-        this.reindex(f);
+        this.scheduleReindex(f);
         if (libraryKind(oldPath)) this.refreshLibraryViews();
       })
     );
@@ -245,6 +328,7 @@ class HighlightDecomposePlugin extends Plugin {
     const leaveCard = () => rowCardActive() ? this.hide() : this.scheduleHide();
     const updateHover = (e) => {
       const target = e.target instanceof Element ? e.target : null;
+      if (target && !this.activeEl && !this.hideTimer && !target.closest(".markdown-preview-view, .markdown-source-view, .hd-tooltip")) return;
       this.hoverReadingAudio(target || document.body);
       // 鼠标移进卡片: 保持显示, 可以在卡片里停留、选字
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
@@ -285,10 +369,27 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll("[data-hd-passage]").forEach(el => el.removeAttribute("data-hd-passage"));
     document.querySelectorAll(".hd-answer-blank").forEach(el => el.replaceWith(document.createTextNode("________")));
     clearTimeout(this.audioStartupTimer);
+    if (this.reindexTimers) {
+      for (const timer of this.reindexTimers.values()) clearTimeout(timer);
+      this.reindexTimers.clear();
+    }
     cancelAnimationFrame(this.tableScanFrame);
     cancelAnimationFrame(this.promoteRefreshFrame);
-    if (this.tableRenderProto) this.tableRenderProto.proto.render = this.tableRenderProto.original;
+    if (this.tableRenderProto) {
+      this.tableRenderProto.proto.render = this.tableRenderProto.original;
+      if (this.tableRenderProto.originalGetClosestCell) {
+        this.tableRenderProto.proto.getClosestCell = this.tableRenderProto.originalGetClosestCell;
+      }
+    }
+    this.cleanupScoreSortActions();
+    this.cleanupTableScoreEdit();
     this.observer.disconnect();
+    document.querySelectorAll("table").forEach((t) => {
+      sortTableByScore(t, false);
+      delete t._hdScoreSorted;
+      delete t.dataset.hdHasScore;
+      delete t._hdMarkSig;
+    });
     document.querySelectorAll(".hd-passage-phrase").forEach(span => span.replaceWith(...span.childNodes));
     document.querySelectorAll("[data-hd-excluded]").forEach((el) => el.removeAttribute("data-hd-excluded"));
     document.querySelectorAll(".hd-decomp-table").forEach((t) => t.classList.remove("hd-decomp-table"));
@@ -320,7 +421,8 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll(".hd-base-examples-table").forEach((t) => t.classList.remove("hd-base-examples-table"));
     document.querySelectorAll(".hd-row").forEach((r) => r.classList.remove("hd-row"));
     document.querySelectorAll(".hd-phrase-meaning").forEach((m) => m.replaceWith(...m.childNodes));
-    document.querySelectorAll(".hd-sense-lead").forEach((el) => el.replaceWith(...el.childNodes));
+    document.querySelectorAll(".hd-sense-lead, .hd-meaning-pos").forEach((el) => el.replaceWith(...el.childNodes));
+    document.querySelectorAll(".hd-meaning-cell").forEach((el) => el.classList.remove("hd-meaning-cell"));
     document.querySelectorAll(".hd-cell-phonetic").forEach((m) => m.replaceWith(...m.childNodes));
     document.querySelectorAll(".hd-br-space").forEach((sp) => sp.remove());
     document.querySelectorAll(".hd-qtype").forEach((q) => q.replaceWith(...q.childNodes));
@@ -337,6 +439,6 @@ class HighlightDecomposePlugin extends Plugin {
   }
 }
 
-installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods);
+installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
 
 module.exports = HighlightDecomposePlugin;

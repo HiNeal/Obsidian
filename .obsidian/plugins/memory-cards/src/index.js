@@ -185,6 +185,11 @@ class MemoryCardsPlugin extends Plugin {
         if (view.file) this.openDeck(view.file.path, view.leaf);
       }));
     }
+    const sortAct = view.hdScoreSortAction;
+    if (sortAct && sortAct.parentElement === view.mcCardAction.parentElement
+        && (sortAct.compareDocumentPosition(view.mcCardAction) & Node.DOCUMENT_POSITION_PRECEDING)) {
+      sortAct.after(view.mcCardAction);
+    }
     view.mcCardAction.style.display = allowed ? "" : "none";
   }
 

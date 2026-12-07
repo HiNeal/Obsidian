@@ -102,6 +102,7 @@ function isPluginOwnedNode(node) {
 
 // 该回调在滚动时每帧同步执行，必须保持廉价：不展开数组、命中即短路。
 function mutationHasExternalDomChange(mutation) {
+  if (mutation.target && mutation.target._hdJustSorted) return false;
   for (const node of mutation.addedNodes) {
     if (!isPluginOwnedNode(node)) return true;
   }

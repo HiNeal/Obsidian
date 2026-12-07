@@ -1,6 +1,6 @@
 const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
-const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
+const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines, sortTableByScore } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
 const { senseLeadRanges } = require("./reading");
@@ -53,8 +53,10 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
-// settings: 单词表三列设置 (vocabColumn1/2/3), 见 audio/settings.js。
+// settings: 单词表三列设置 (vocabColumn1/2/3) 与按评分排序 (sortTablesByScore), 见 audio/settings.js。
 function markTable(table, path, settings = {}) {
+  // 所有含「评分」列的表 (含 Base 表、短语表、文章词表) 按配置决定是否 5 → 0 显示排序。
+  sortTableByScore(table, Boolean(settings.sortTablesByScore));
   // 最佳释义排到最前: 所有带「释义」列的表同一规则; 紫色首词只给单词表。
   markMeaningLeads(table, !["phrase", "context"].includes(libraryKind(path)));
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
@@ -171,7 +173,7 @@ function collectTextNodes(node, out) {
     return;
   }
   if (node.nodeType !== 1) return;
-  if (node.matches(".cm-editor, button, .hd-sense-lead")) return;
+  if (node.matches(".cm-editor, button, .hd-sense-lead, .hd-meaning-pos")) return;
   for (const child of Array.from(node.childNodes)) collectTextNodes(child, out);
 }
 
@@ -290,6 +292,32 @@ function frontMarkedSense(lines) {
   return { hit, front };
 }
 
+// 词性前缀 (v. / n. / adj. 等) 套 .hd-meaning-pos, 颜色与卡片 .mc-pos (--mc-ink-3) 一致。
+const MEANING_POS_LEAD = /^(\s*)((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
+function wrapLinePos(lineNodes) {
+  const first = lineNodes[0];
+  if (!first || first.nodeType !== 3) return;
+  const m = first.nodeValue.match(MEANING_POS_LEAD);
+  if (!m) return;
+  const frag = document.createDocumentFragment();
+  const inserted = [];
+  if (m[1]) {
+    const lead = document.createTextNode(m[1]);
+    frag.appendChild(lead);
+    inserted.push(lead);
+  }
+  const el = document.createElement("span");
+  el.className = "hd-meaning-pos";
+  el.textContent = m[2];
+  frag.appendChild(el);
+  inserted.push(el);
+  const rest = document.createTextNode(m[3]);
+  frag.appendChild(rest);
+  inserted.push(rest);
+  first.replaceWith(frag);
+  lineNodes.splice(0, 1, ...inserted);
+}
+
 function markMeaningLeads(table, leads = true) {
   if (typeof document === "undefined") return;
   const headerRow = table.querySelector("thead tr, tr");
@@ -300,7 +328,9 @@ function markMeaningLeads(table, leads = true) {
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {
     const cell = row.cells[meaningCol];
-    if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor, .hd-sense-lead")) continue;
+    if (!cell || cell.tagName !== "TD") continue;
+    cell.classList.add("hd-meaning-cell");
+    if (cell.querySelector(".cm-editor, .hd-sense-lead, .hd-meaning-pos")) continue;
     const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
     // 按 <br> 分行, 记下每行前面连着几个 <br> (词性之间的 <br><br> 空行要原样保留)。
     let bucket = [], run = 0;
@@ -328,6 +358,7 @@ function markMeaningLeads(table, leads = true) {
       const br = (n) => Array.from({ length: n || 1 }, () => document.createElement("br"));
       host.replaceChildren(...ordered.flatMap((line, i) => i ? [...br(gaps[i]), ...line] : line));
     }
+    for (const line of ordered) wrapLinePos(line);
     if (leads) for (const line of ordered) wrapLineLeads(line);
   }
 }

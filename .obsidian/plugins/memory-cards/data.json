@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/04. 分项说明/A survivor’s story.md",
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/20-行为动作.md",
   "recent": [
-    "a. language/06. reading/04. 分项说明/A survivor’s story.md",
     "a. language/02. word/a. 雅思词汇真经/20-行为动作.md",
+    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md",
+    "a. language/06. reading/04. 分项说明/A survivor’s story.md",
     "a. language/02. word/a. 雅思词汇真经/21-身心健康.md",
     "a. language/03. phrase/a. 剑雅通用短语/01-对象.md",
-    "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md",
-    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md"
+    "a. language/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -31,10 +31,10 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/01-自然地理.md": {
-      "progress": 13,
+      "progress": 36,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "horizontal",
+        "word": "monsoon",
         "occurrence": 0
       },
       "order": "loop",
@@ -748,10 +748,10 @@
       }
     },
     "a. language/06. reading/04. 分项说明/A survivor’s story.md": {
-      "progress": 0,
+      "progress": 5,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "cry",
+        "word": "caterpillar",
         "occurrence": 0
       },
       "order": "smart"

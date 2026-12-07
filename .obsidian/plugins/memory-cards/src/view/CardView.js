@@ -31,6 +31,19 @@ const KEY_ACTIONS = {
 };
 const SCORE_SAVE_DELAY = 500; // 连续按键合并成一次写盘
 
+function fastHash(str) {
+  let h1 = 0xdeadbeef ^ str.length;
+  let h2 = 0x41c6ce57 ^ str.length;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return `${str.length}:${(h1 >>> 0).toString(36)}:${(h2 >>> 0).toString(36)}`;
+}
+
 /** 等动画结束, 但最多等 duration + 400ms: 窗口最小化时动画可能迟迟不结束, 不能让翻页卡死。 */
 function settle(animation, duration) {
   return Promise.race([
@@ -56,7 +69,9 @@ class CardView extends ItemView {
     this.pendingScores = new Map(); // card -> 待写回的分数
     this.scoreSaveTimer = null;
     this.reloadTimer = null;
-    this.ownWrite = null;    // 最近一次评分写盘后的全文: modify 事件读到同样内容就是自己写的
+    this.ownWriteHash = null; // 最近一次评分写盘后的内容指纹: modify 事件读到同样内容就是自己写的
+    this.ownWriteMtime = 0;   // 最近一次评分写盘后的文件 mtime: 直接跳过重复读盘
+    this._headerTitle = "";
     this.loadToken = 0;      // 每次切换卡组自增, 晚到的旧结果直接丢弃
     this.speakToken = 0;     // 每次播音或被暂停自增, 晚到的异步取音频结果直接丢弃
     this.reloadSeq = 0;      // 笔记编辑触发的重读: 只应用比已应用的更新的那一次
@@ -99,6 +114,8 @@ class CardView extends ItemView {
 
   syncHeaderTitle() {
     const title = this.getDisplayText();
+    if (title === this._headerTitle) return;
+    this._headerTitle = title;
     const titleEl = this.titleEl || (this.containerEl && this.containerEl.querySelector(".view-header-title"));
     if (titleEl) titleEl.textContent = title;
     this.leaf.updateHeader && this.leaf.updateHeader();
@@ -126,7 +143,9 @@ class CardView extends ItemView {
     this.renderChrome();
 
     this.registerEvent(this.app.vault.on("modify", (file) => {
-      if (file.path === this.deckPath) this.scheduleReload();
+      if (file.path !== this.deckPath) return;
+      if (!this.pendingScores.size && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
+      this.scheduleReload();
     }));
     // 偏好的改名迁移由插件统一处理 (卡片页没开时也要迁移), 这里只跟着改自己的路径
     this.registerEvent(this.app.vault.on("rename", (file, oldPath) => {
@@ -232,7 +251,8 @@ class CardView extends ItemView {
       this.tableKey = tableKey;
       this.syncHeaderTitle();
       this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
-      this.ownWrite = null;
+      this.ownWriteHash = null;
+      this.ownWriteMtime = 0;
       if (changedFile) this.plugin.audio.clear();
       if (!(file instanceof TFile)) {
         this.store.forget(path);
@@ -286,11 +306,12 @@ class CardView extends ItemView {
     if (!(file instanceof TFile)) return;
     const hadPending = this.pendingScores.size > 0;
     if (hadPending) await this.flushScores();
+    if (!force && !hadPending && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
     const data = await this.app.vault.read(file);
     if (this.closed || this.loading || this.deleting || token !== this.loadToken || tableKey !== this.tableKey || path !== this.deckPath || seq < this.appliedSeq) return;
     // 内容正好是自己刚写的评分: 卡片已在内存里更新过, 不重排。
     // 先写了待存评分的那次除外: 它读到的内容里还带着外部的编辑, 必须应用。
-    if (!force && !hadPending && data === this.ownWrite) return;
+    if (!force && !hadPending && this.ownWriteHash && fastHash(data) === this.ownWriteHash) return;
     this.appliedSeq = seq;
     const cards = this.readScope(data);
     // 表格结构没变 (只是评分、高亮、释义等内容变了): 原地更新卡片, 牌堆顺序不动,
@@ -708,8 +729,9 @@ class CardView extends ItemView {
     const file = this.app.vault.getAbstractFileByPath(this.deckPath);
     if (!(file instanceof TFile)) return;
     const failed = [];
+    const mtimeBefore = file.stat?.mtime || 0;
     try {
-      this.ownWrite = await this.app.vault.process(file, (data) => {
+      const written = await this.app.vault.process(file, (data) => {
         const lines = data.split("\n");
         for (const [card, score] of pending) {
           const index = this.locateRow(lines, card);
@@ -719,6 +741,9 @@ class CardView extends ItemView {
         }
         return lines.join("\n");
       });
+      this.ownWriteHash = fastHash(written);
+      const mtimeAfter = file.stat?.mtime || 0;
+      this.ownWriteMtime = mtimeAfter > mtimeBefore ? mtimeAfter : 0;
     } catch (error) {
       console.error("[MemoryCards] 评分写回失败", error);
       failed.push(...pending.map(([card]) => card.word));
@@ -799,7 +824,8 @@ class CardView extends ItemView {
       });
       if (isCurrent()) {
         this.appliedSeq = ++this.reloadSeq;
-        this.ownWrite = null;
+        this.ownWriteHash = null;
+        this.ownWriteMtime = 0;
         this.resetRound();
         this.session.arrange(this.readScope(data), this.arrangePrefs());
         this.session.index = restorePosition(this.session, bookmark, index);

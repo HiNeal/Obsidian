@@ -15,6 +15,7 @@ const columns = require("./hd/columns");
 const tables = require("./hd/tables");
 const dom = require("./hd/dom");
 const marks = require("./hd/marks");
+const scoreWrite = require("./hd/scoreWrite");
 
 module.exports = HighlightDecomposePlugin;
 module.exports.TableSound = TableSoundPlugin;
@@ -51,6 +52,10 @@ module.exports.__test__ = {
   listeningNotePath: library.listeningNotePath,
   listeningMetadata: library.listeningMetadata,
   definitionOnly: columns.definitionOnly,
+  sortTableByScore: columns.sortTableByScore,
+  locateScoreRow: scoreWrite.locateScoreRow,
+  rewriteScoreLine: scoreWrite.rewriteScoreLine,
+  mutationHasExternalDomChange: audioDom.mutationHasExternalDomChange,
   markTable: tables.markTable,
   contextCardColumn: tables.contextCardColumn,
   cellMarkdown: dom.cellMarkdown,
@@ -85,6 +90,7 @@ const { libraryKind } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
 const { markTable } = require("./tables");
+const { sortTableByScore } = require("./columns");
 const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
@@ -92,6 +98,8 @@ const { ReadingWordMethods } = require("./features/readingWords");
 const { TooltipMethods } = require("./features/tooltip");
 const { ReadingAudioMethods } = require("./features/readingAudio");
 const { HighlightVisibilityMethods } = require("./features/highlightVisibility");
+const { ScoreSortMethods } = require("./features/scoreSort");
+const { TableScoreEditMethods } = require("./features/tableScoreEdit");
 const { DoubleClickHighlightMethods } = require("./features/doubleClickHighlight");
 const { AudioSeekMethods } = require("./features/audioSeek");
 const TableSoundPlugin = require("../audio/plugin");
@@ -137,6 +145,8 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupAudioSeek();
     this.setupReadingWords();
     this.setupHighlightVisibility();
+    this.setupScoreSortAction();
+    this.setupTableScoreEdit();
     this.registerMarkdownPostProcessor(async (el, ctx) => {
       if (!isInScope(ctx.sourcePath)) return;
       if (listeningNotePath(ctx.sourcePath) && !el.closest(".hd-tooltip")) {
@@ -182,64 +192,142 @@ class HighlightDecomposePlugin extends Plugin {
     }));
 
     let scanQueued = false;
+    let scanAll = false;
+    let forceAll = false;
+    let dirtyTables = new Set();
+    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip";
+    const isOwnNode = (node) => node?.nodeType === 1 && Boolean(node.matches?.(OWN_MUTATION_SELECTOR));
+    const tableSignature = (table, path, settings) =>
+      `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
+
     const scan = () => {
       this.tableScanFrame = null;
       if (this.unloading) return;
       scanQueued = false;
+      const doAll = scanAll;
+      const doForce = forceAll;
+      const dirty = dirtyTables;
+      scanAll = false;
+      forceAll = false;
+      dirtyTables = new Set();
+      const settings = this.tableSound?.settings || {};
+      let touched = false;
       for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+        const container = leaf.view.containerEl;
         const path = (leaf.view.file && leaf.view.file.path) || "";
         if (!isInScope(path)) {
-          leaf.view.containerEl.removeAttribute("data-hd-excluded");
-          leaf.view.containerEl.removeAttribute("data-hd-reading");
-          leaf.view.containerEl.removeAttribute("data-hd-passage");
+          container.removeAttribute("data-hd-excluded");
+          container.removeAttribute("data-hd-reading");
+          container.removeAttribute("data-hd-passage");
+          continue;
+        }
+        if (!doForce && (!leaf.view.contentEl?.isConnected || (!leaf.view.contentEl.offsetWidth && !leaf.view.contentEl.offsetHeight))) {
           continue;
         }
         const excluded = isPluginExcludedNote(path);
-        leaf.view.containerEl.toggleAttribute("data-hd-excluded", excluded);
-        leaf.view.containerEl.toggleAttribute("data-hd-reading", Boolean(readingNotePath(path)));
-        leaf.view.containerEl.toggleAttribute("data-hd-passage", Boolean(readingNotePath(path) || listeningNotePath(path)));
+        container.toggleAttribute("data-hd-excluded", excluded);
+        container.toggleAttribute("data-hd-reading", Boolean(readingNotePath(path)));
+        container.toggleAttribute("data-hd-passage", Boolean(readingNotePath(path) || listeningNotePath(path)));
+        const tables = (doAll || doForce)
+          ? container.querySelectorAll("table")
+          : [...dirty].filter((t) => t.isConnected && container.contains(t));
+        if (!tables.length) continue;
         let resized = false;
-        leaf.view.containerEl.querySelectorAll("table").forEach((t) => {
+        tables.forEach((t) => {
+          const sig = tableSignature(t, path, settings);
+          if (!doForce && !dirty.has(t) && t._hdMarkSig === sig) return;
           // Live preview caches each table's height and only re-measures on the
           // next click, then scrolls to correct it. Hiding columns / <br>s shrinks
           // the table, so tell CodeMirror right away instead.
           const live = t.closest(".cm-editor");
           if (live) this.patchTableRender(t);
           const before = live ? t.offsetHeight : 0;
-          markTable(t, path, this.tableSound?.settings || {});
+          markTable(t, path, settings);
           if (excluded && this.tableSound) this.tableSound.bindBaseReferenceEntry(t);
+          t._hdMarkSig = tableSignature(t, path, settings);
+          touched = true;
           if (live && t.offsetHeight !== before) resized = true;
         });
         const cm = resized && leaf.view.editor && leaf.view.editor.cm;
         if (cm) cm.requestMeasure();
       }
-      this.refreshPromoteSoon();
+      if (touched) {
+        this.refreshPromoteSoon();
+        this.syncScoreSortActions();
+      }
     };
-    const scheduleScan = () => {
+    const scheduleScan = ({ all = false, force = false } = {}) => {
+      if (all) scanAll = true;
+      if (force) forceAll = true;
       if (scanQueued) return;
       scanQueued = true;
       this.tableScanFrame = requestAnimationFrame(scan);
     };
-    this.registerEvent(this.app.workspace.on("file-open", scheduleScan));
-    this.registerEvent(this.app.workspace.on("active-leaf-change", scheduleScan));
-    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", scheduleScan));
-    this.observer = new MutationObserver(scheduleScan);
-    this.observer.observe(document.body, { childList: true, subtree: true });
-    this.app.workspace.onLayoutReady(scan);
+    this.scheduleTableScan = scheduleScan;
+    this.registerEvent(this.app.workspace.on("file-open", () => scheduleScan({ all: true })));
+    this.registerEvent(this.app.workspace.on("active-leaf-change", () => scheduleScan({ all: true })));
+    this.registerEvent(this.app.workspace.on("highlight-decompose:settings", () => scheduleScan({ all: true, force: true })));
+    this.observer = new MutationObserver((records) => {
+      let hasWork = false;
+      for (const record of records) {
+        const target = record.target instanceof Element ? record.target : record.target?.parentElement;
+        if (!target || target._hdJustSorted || target.closest(".hd-tooltip, .mc-view, .mc-sheet, .hd-floating-audio, .hd-score-badge")) continue;
+        let hasRelevantNode = false;
+        for (const list of [record.addedNodes, record.removedNodes]) {
+          for (const node of list) {
+            if (!isOwnNode(node)) { hasRelevantNode = true; break; }
+          }
+          if (hasRelevantNode) break;
+        }
+        if (!hasRelevantNode) continue;
+        const inMarkdown = target.closest('.workspace-leaf-content[data-type="markdown"]');
+        if (inMarkdown) {
+          const ownTable = target.closest("table");
+          if (ownTable) {
+            dirtyTables.add(ownTable);
+            hasWork = true;
+            continue;
+          }
+          for (const node of record.addedNodes) {
+            if (node.nodeType !== 1 || isOwnNode(node)) continue;
+            if (node.tagName === "TABLE") { dirtyTables.add(node); hasWork = true; }
+            else if (node.querySelectorAll) {
+              const nested = node.querySelectorAll("table");
+              if (nested.length) { nested.forEach((t) => dirtyTables.add(t)); hasWork = true; }
+            }
+          }
+        } else {
+          for (const node of record.addedNodes) {
+            if (node.nodeType !== 1 || isOwnNode(node)) continue;
+            if (node.matches?.('.workspace-leaf-content[data-type="markdown"]') || node.querySelector?.('.workspace-leaf-content[data-type="markdown"]')) {
+              scanAll = true;
+              hasWork = true;
+              break;
+            }
+          }
+        }
+      }
+      if (hasWork) scheduleScan();
+    });
+    const observeRoot = this.app.workspace?.containerEl || document.body;
+    this.observer.observe(observeRoot, { childList: true, subtree: true });
+    this.app.workspace.onLayoutReady(() => scheduleScan({ all: true }));
 
-    this.registerEvent(this.app.vault.on("modify", (f) => this.reindex(f)));
-    this.registerEvent(this.app.vault.on("create", (f) => this.reindex(f)));
+    this.registerEvent(this.app.vault.on("modify", (f) => this.scheduleReindex(f)));
+    this.registerEvent(this.app.vault.on("create", (f) => this.scheduleReindex(f)));
     this.registerEvent(this.app.vault.on("delete", (f) => {
       this.fileEntries.delete(f.path);
       this.sourceContents.delete(f.path);
+      this.entrySignatures?.delete(f.path);
       if (libraryKind(f.path)) { this.libraryRevision++; this.refreshLibraryViews(); }
     }));
     this.registerEvent(
       this.app.vault.on("rename", (f, oldPath) => {
         this.fileEntries.delete(oldPath);
         this.sourceContents.delete(oldPath);
+        this.entrySignatures?.delete(oldPath);
         if (libraryKind(oldPath)) this.libraryRevision++;
-        this.reindex(f);
+        this.scheduleReindex(f);
         if (libraryKind(oldPath)) this.refreshLibraryViews();
       })
     );
@@ -307,6 +395,7 @@ class HighlightDecomposePlugin extends Plugin {
     const leaveCard = () => rowCardActive() ? this.hide() : this.scheduleHide();
     const updateHover = (e) => {
       const target = e.target instanceof Element ? e.target : null;
+      if (target && !this.activeEl && !this.hideTimer && !target.closest(".markdown-preview-view, .markdown-source-view, .hd-tooltip")) return;
       this.hoverReadingAudio(target || document.body);
       // 鼠标移进卡片: 保持显示, 可以在卡片里停留、选字
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
@@ -347,10 +436,27 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll("[data-hd-passage]").forEach(el => el.removeAttribute("data-hd-passage"));
     document.querySelectorAll(".hd-answer-blank").forEach(el => el.replaceWith(document.createTextNode("________")));
     clearTimeout(this.audioStartupTimer);
+    if (this.reindexTimers) {
+      for (const timer of this.reindexTimers.values()) clearTimeout(timer);
+      this.reindexTimers.clear();
+    }
     cancelAnimationFrame(this.tableScanFrame);
     cancelAnimationFrame(this.promoteRefreshFrame);
-    if (this.tableRenderProto) this.tableRenderProto.proto.render = this.tableRenderProto.original;
+    if (this.tableRenderProto) {
+      this.tableRenderProto.proto.render = this.tableRenderProto.original;
+      if (this.tableRenderProto.originalGetClosestCell) {
+        this.tableRenderProto.proto.getClosestCell = this.tableRenderProto.originalGetClosestCell;
+      }
+    }
+    this.cleanupScoreSortActions();
+    this.cleanupTableScoreEdit();
     this.observer.disconnect();
+    document.querySelectorAll("table").forEach((t) => {
+      sortTableByScore(t, false);
+      delete t._hdScoreSorted;
+      delete t.dataset.hdHasScore;
+      delete t._hdMarkSig;
+    });
     document.querySelectorAll(".hd-passage-phrase").forEach(span => span.replaceWith(...span.childNodes));
     document.querySelectorAll("[data-hd-excluded]").forEach((el) => el.removeAttribute("data-hd-excluded"));
     document.querySelectorAll(".hd-decomp-table").forEach((t) => t.classList.remove("hd-decomp-table"));
@@ -382,7 +488,8 @@ class HighlightDecomposePlugin extends Plugin {
     document.querySelectorAll(".hd-base-examples-table").forEach((t) => t.classList.remove("hd-base-examples-table"));
     document.querySelectorAll(".hd-row").forEach((r) => r.classList.remove("hd-row"));
     document.querySelectorAll(".hd-phrase-meaning").forEach((m) => m.replaceWith(...m.childNodes));
-    document.querySelectorAll(".hd-sense-lead").forEach((el) => el.replaceWith(...el.childNodes));
+    document.querySelectorAll(".hd-sense-lead, .hd-meaning-pos").forEach((el) => el.replaceWith(...el.childNodes));
+    document.querySelectorAll(".hd-meaning-cell").forEach((el) => el.classList.remove("hd-meaning-cell"));
     document.querySelectorAll(".hd-cell-phonetic").forEach((m) => m.replaceWith(...m.childNodes));
     document.querySelectorAll(".hd-br-space").forEach((sp) => sp.remove());
     document.querySelectorAll(".hd-qtype").forEach((q) => q.replaceWith(...q.childNodes));
@@ -399,7 +506,7 @@ class HighlightDecomposePlugin extends Plugin {
   }
 }
 
-installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods);
+installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
 
 module.exports = HighlightDecomposePlugin;
 
@@ -1351,7 +1458,7 @@ module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSen
 "hd/tables": function (module, exports, require) {
 const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
-const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines } = require("./columns");
+const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines, sortTableByScore } = require("./columns");
 const { headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
 const { senseLeadRanges } = require("./reading");
@@ -1404,8 +1511,10 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
-// settings: 单词表三列设置 (vocabColumn1/2/3), 见 audio/settings.js。
+// settings: 单词表三列设置 (vocabColumn1/2/3) 与按评分排序 (sortTablesByScore), 见 audio/settings.js。
 function markTable(table, path, settings = {}) {
+  // 所有含「评分」列的表 (含 Base 表、短语表、文章词表) 按配置决定是否 5 → 0 显示排序。
+  sortTableByScore(table, Boolean(settings.sortTablesByScore));
   // 最佳释义排到最前: 所有带「释义」列的表同一规则; 紫色首词只给单词表。
   markMeaningLeads(table, !["phrase", "context"].includes(libraryKind(path)));
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
@@ -1522,7 +1631,7 @@ function collectTextNodes(node, out) {
     return;
   }
   if (node.nodeType !== 1) return;
-  if (node.matches(".cm-editor, button, .hd-sense-lead")) return;
+  if (node.matches(".cm-editor, button, .hd-sense-lead, .hd-meaning-pos")) return;
   for (const child of Array.from(node.childNodes)) collectTextNodes(child, out);
 }
 
@@ -1641,6 +1750,32 @@ function frontMarkedSense(lines) {
   return { hit, front };
 }
 
+// 词性前缀 (v. / n. / adj. 等) 套 .hd-meaning-pos, 颜色与卡片 .mc-pos (--mc-ink-3) 一致。
+const MEANING_POS_LEAD = /^(\s*)((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
+function wrapLinePos(lineNodes) {
+  const first = lineNodes[0];
+  if (!first || first.nodeType !== 3) return;
+  const m = first.nodeValue.match(MEANING_POS_LEAD);
+  if (!m) return;
+  const frag = document.createDocumentFragment();
+  const inserted = [];
+  if (m[1]) {
+    const lead = document.createTextNode(m[1]);
+    frag.appendChild(lead);
+    inserted.push(lead);
+  }
+  const el = document.createElement("span");
+  el.className = "hd-meaning-pos";
+  el.textContent = m[2];
+  frag.appendChild(el);
+  inserted.push(el);
+  const rest = document.createTextNode(m[3]);
+  frag.appendChild(rest);
+  inserted.push(rest);
+  first.replaceWith(frag);
+  lineNodes.splice(0, 1, ...inserted);
+}
+
 function markMeaningLeads(table, leads = true) {
   if (typeof document === "undefined") return;
   const headerRow = table.querySelector("thead tr, tr");
@@ -1651,7 +1786,9 @@ function markMeaningLeads(table, leads = true) {
   if (meaningCol < 0) return;
   for (const row of table.querySelectorAll("tbody tr")) {
     const cell = row.cells[meaningCol];
-    if (!cell || cell.tagName !== "TD" || cell.querySelector(".cm-editor, .hd-sense-lead")) continue;
+    if (!cell || cell.tagName !== "TD") continue;
+    cell.classList.add("hd-meaning-cell");
+    if (cell.querySelector(".cm-editor, .hd-sense-lead, .hd-meaning-pos")) continue;
     const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
     // 按 <br> 分行, 记下每行前面连着几个 <br> (词性之间的 <br><br> 空行要原样保留)。
     let bucket = [], run = 0;
@@ -1679,6 +1816,7 @@ function markMeaningLeads(table, leads = true) {
       const br = (n) => Array.from({ length: n || 1 }, () => document.createElement("br"));
       host.replaceChildren(...ordered.flatMap((line, i) => i ? [...br(gaps[i]), ...line] : line));
     }
+    for (const line of ordered) wrapLinePos(line);
     if (leads) for (const line of ordered) wrapLineLeads(line);
   }
 }
@@ -1875,6 +2013,127 @@ function markBaseTable(table) {
 const SCORE_HEADER = "评分";
 // 「同义词」「例句」列同样只在悬浮卡片显示, 与评分列一起隐藏。
 const HIDDEN_HEADERS = [SCORE_HEADER, "同义词", "例句"];
+
+function findScoreColumn(table) {
+  const headerRow = table && table.querySelector ? table.querySelector("thead tr, tr") : null;
+  if (!headerRow) return -1;
+  const cells = headerRow.querySelectorAll("th, td");
+  for (let i = 0; i < cells.length; i++) {
+    if (headerText(cells[i]) === SCORE_HEADER) return i;
+  }
+  return -1;
+}
+
+function rowScore(cell) {
+  if (!cell) return 0;
+  const wrapper = cell.querySelector ? cell.querySelector(":scope > .table-cell-wrapper") : null;
+  const raw = ((wrapper || cell).textContent || "").trim();
+  if (!raw) return 0;
+  const n = Number(raw);
+  return Number.isFinite(n) ? Math.min(5, Math.max(0, Math.round(n))) : 0;
+}
+
+// 返回无需移动的行集合 (当前 DOM 位置的最长递增子序列), 把 DOM 搬移数降到理论最少
+// (例如改一条评分只搬移 1 行, 而不是把整张表几百行全部摘下重插)。
+function keepRowSet(rows, target) {
+  const n = target.length;
+  const pos = new Map();
+  for (let i = 0; i < rows.length; i++) pos.set(rows[i], i);
+  const seq = new Array(n);
+  for (let i = 0; i < n; i++) seq[i] = pos.get(target[i]);
+  const tails = [];
+  const prev = new Int32Array(n).fill(-1);
+  for (let i = 0; i < n; i++) {
+    const v = seq[i];
+    let lo = 0, hi = tails.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (seq[tails[mid]] < v) lo = mid + 1;
+      else hi = mid;
+    }
+    if (lo > 0) prev[i] = tails[lo - 1];
+    tails[lo] = i;
+  }
+  const keep = new Set();
+  for (let k = tails.length ? tails[tails.length - 1] : -1; k >= 0; k = prev[k]) {
+    keep.add(target[k]);
+  }
+  return keep;
+}
+
+// 仅显示层按「评分」列 5 → 0 降序排列 (同分保持原顺序), 不改 Markdown 源码。
+// 无变动时不触碰 DOM; 关闭时按记录的原始序号恢复顺序; 正在编辑的表格跳过。
+function sortTableByScore(table, enabled) {
+  const scoreCol = findScoreColumn(table);
+  if (scoreCol < 0) return false;
+  if (table.dataset && table.dataset.hdHasScore !== "1") table.dataset.hdHasScore = "1";
+  if (!enabled && !table._hdScoreSorted) return false;
+  if (table._hdScoreAdjusting) return false;
+  if (table.querySelector && table.querySelector(".cm-editor.cm-focused")) return false;
+  const tbody = (table.tBodies && table.tBodies[0]) || (table.querySelector && table.querySelector("tbody"));
+  if (!tbody) return false;
+  const headerRow = table.querySelector("thead tr, tr");
+  const rows = Array.from(tbody.children || tbody.rows || []).filter(
+    (el) => el.tagName === "TR" && el !== headerRow
+  );
+  if (rows.length < 2) {
+    table._hdScoreSorted = false;
+    return false;
+  }
+  if (typeof tbody._hdNextOrigIdx !== "number") tbody._hdNextOrigIdx = 0;
+  for (let i = 0; i < rows.length; i++) {
+    if (rows[i]._hdOrigIdx === undefined) rows[i]._hdOrigIdx = tbody._hdNextOrigIdx++;
+  }
+  let target;
+  if (enabled) {
+    const keyed = new Array(rows.length);
+    for (let i = 0; i < rows.length; i++) {
+      const row = rows[i];
+      const cell = row.cells ? row.cells[scoreCol] : row.querySelectorAll("th, td")[scoreCol];
+      keyed[i] = { row, score: rowScore(cell), orig: row._hdOrigIdx };
+    }
+    keyed.sort((a, b) => (b.score - a.score) || (a.orig - b.orig));
+    target = keyed.map((item) => item.row);
+  } else {
+    target = rows.slice().sort((a, b) => a._hdOrigIdx - b._hdOrigIdx);
+  }
+  let alreadyOrdered = true;
+  for (let i = 0; i < rows.length; i++) {
+    if (target[i] !== rows[i]) { alreadyOrdered = false; break; }
+  }
+  let inOrigOrder = true;
+  for (let i = 1; i < target.length; i++) {
+    if (target[i - 1]._hdOrigIdx > target[i]._hdOrigIdx) { inOrigOrder = false; break; }
+  }
+  if (alreadyOrdered) {
+    table._hdScoreSorted = !inOrigOrder;
+    return false;
+  }
+  tbody._hdJustSorted = true;
+  const keep = keepRowSet(rows, target);
+  const moves = target.length - keep.size;
+  const doc = tbody.ownerDocument || (typeof document !== "undefined" ? document : null);
+  // 少量行变动 (如改 1 条评分) 用 LIS 局部 insertBefore (< 1ms);
+  // 整表切换排序 (大量行搬移) 用单个 DocumentFragment 批量提交, 避免数百次独立 DOM 变更。
+  if (typeof tbody.insertBefore === "function" && (moves <= 32 || !doc || typeof doc.createDocumentFragment !== "function")) {
+    for (let i = target.length - 1; i >= 0; i--) {
+      const row = target[i];
+      if (keep.has(row)) continue;
+      tbody.insertBefore(row, i + 1 < target.length ? target[i + 1] : null);
+    }
+  } else if (doc && typeof doc.createDocumentFragment === "function") {
+    const frag = doc.createDocumentFragment();
+    for (let i = 0; i < target.length; i++) frag.appendChild(target[i]);
+    tbody.appendChild(frag);
+  } else {
+    for (let i = 0; i < target.length; i++) tbody.appendChild(target[i]);
+  }
+  const clear = () => { tbody._hdJustSorted = false; };
+  if (typeof queueMicrotask === "function") queueMicrotask(clear);
+  else Promise.resolve().then(clear);
+  table._hdScoreSorted = !inOrigOrder;
+  return true;
+}
 
 // Which columns a table hides behind the card, by header; null = not handled.
 // 判断表型时不把评分列算进列数, 否则 `X | 释义 | 评分` 不再被识别成两列释义表。
@@ -2084,7 +2343,7 @@ function markColumnTable(table, hidden) {
   }
 }
 
-module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
+module.exports = { SLOT_DISPLAY, applySlot, applyHeaderSlot, inlineSegments, slotLines, SCORE_HEADER, findScoreColumn, rowScore, sortTableByScore, hidePhraseMeaning, hideWordCellPhonetic, BASE_FILE, firstDoubleBreak, hideLeadingMeaning, joinExamples, hideExampleMeanings, QTYPE, textAround, hideQuestionTypes, flattenChunk, markBaseTable, hiddenColumnsFor, markHiddenColumns, detailBlocks, definitionOnly, markMobileDefinitions, markColumnTable, markChunkMeaning };
 
 },
 "hd/features/promote": function (module, exports, require) {
@@ -2171,18 +2430,59 @@ class TableSessionMethods {
     if (typeof proto.render !== "function") return;
     const plugin = this;
     const originalRender = proto.render;
+    const originalGetClosestCell = proto.getClosestCell;
     proto.render = function (...args) {
       const result = originalRender.apply(this, args);
       if (this.tableEl) plugin.markTableNow(this.tableEl);
       return result;
     };
-    this.tableRenderProto = { proto, original: originalRender };
+    // 按评分重排 DOM 行后, this.rows 的垂直坐标不再单调递增;
+    // 原生 getClosestCell 在距离增大时会提前 break, 导致实时预览点选错行。
+    // 未重排的表格零开销直通原实现。
+    proto.getClosestCell = function (x, y) {
+      if (!this.tableEl?._hdScoreSorted) return originalGetClosestCell.apply(this, arguments);
+      const doc = this.tableEl.ownerDocument;
+      const hit = doc?.elementFromPoint ? doc.elementFromPoint(x, y) : null;
+      const td = hit?.closest ? hit.closest("td, th") : null;
+      if (td && this.tableEl.contains(td)) {
+        const tr = td.parentElement;
+        for (const row of this.rows) {
+          if (row[0]?.el?.parentElement === tr) {
+            for (const cell of row) if (cell.el === td) return cell;
+          }
+        }
+      }
+      let bestRow = this.rows[0];
+      let bestDist = Infinity;
+      for (const row of this.rows) {
+        const first = row[0]?.el;
+        if (!first) continue;
+        const rect = first.getBoundingClientRect();
+        if (rect.top <= y && y <= rect.bottom) { bestRow = row; break; }
+        const dist = Math.min(Math.abs(rect.bottom - y), Math.abs(rect.top - y));
+        if (dist < bestDist) { bestRow = row; bestDist = dist; }
+      }
+      if (!bestRow) return originalGetClosestCell.apply(this, arguments);
+      let bestCell = bestRow[0];
+      let bestX = Infinity;
+      for (const cell of bestRow) {
+        if (!cell.el) continue;
+        const rect = cell.el.getBoundingClientRect();
+        if (rect.left <= x && x <= rect.right) return cell;
+        const dist = Math.min(Math.abs(rect.left - x), Math.abs(rect.right - x));
+        if (dist < bestX) { bestCell = cell; bestX = dist; }
+      }
+      return bestCell;
+    };
+    this.tableRenderProto = { proto, original: originalRender, originalGetClosestCell };
   }
 
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
     const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
-    markTable(table, path, this.tableSound?.settings || {});
+    const settings = this.tableSound?.settings || {};
+    markTable(table, path, settings);
+    table._hdMarkSig = `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
   }
 }
 
@@ -2194,32 +2494,107 @@ const { TFile } = require("obsidian");
 const { libraryKind, libraryPriority, parseTables } = require("../library");
 const { articleNotePath, isInScope, isPluginExcludedNote } = require("../../shared/notes");
 
+const REINDEX_DEBOUNCE_MS = 250;
+const LOAD_BATCH_SIZE = 16;
+
+function fastHash(str) {
+  let h1 = 0xdeadbeef ^ str.length;
+  let h2 = 0x41c6ce57 ^ str.length;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return `${str.length}:${(h1 >>> 0).toString(36)}:${(h2 >>> 0).toString(36)}`;
+}
+
+function entriesHash(entries) {
+  if (!entries.length) return "0";
+  const parts = new Array(entries.length);
+  for (let i = 0; i < entries.length; i++) {
+    const e = entries[i];
+    parts[i] = [
+      e.word, e.chunk, e.decomp, e.ph || "", e.syn || "", e.examples || "",
+      e.sourcePath || "", e.chunkText || "", e.isMeaning ? "1" : "0", e.isPhrase ? "1" : "0",
+      [...e.keys].join(","),
+    ].join("\u0001");
+  }
+  return fastHash(parts.join("\u0002"));
+}
+
+function buildLookupIndex(entries) {
+  const list = [];
+  const byWord = new Map();
+  const byKey = new Map();
+  for (const e of entries) {
+    if (!e.decomp) continue;
+    list.push(e);
+    let w = byWord.get(e.word);
+    if (!w) { w = []; byWord.set(e.word, w); }
+    w.push(e);
+    for (const k of e.keys) {
+      let bucket = byKey.get(k);
+      if (!bucket) { bucket = []; byKey.set(k, bucket); }
+      bucket.push(e);
+    }
+  }
+  return { list, byWord, byKey };
+}
+
 class LibraryMethods {
+  scheduleReindex(file) {
+    if (!(file instanceof TFile) || file.extension !== "md") return;
+    if (!isInScope(file) || isPluginExcludedNote(file)) {
+      this.fileEntries.delete(file.path);
+      this.sourceContents.delete(file.path);
+      this.entrySignatures?.delete(file.path);
+      return;
+    }
+    if (!this.reindexTimers) this.reindexTimers = new Map();
+    const prev = this.reindexTimers.get(file.path);
+    if (prev) clearTimeout(prev);
+    const timer = setTimeout(() => {
+      this.reindexTimers.delete(file.path);
+      if (!this.unloading) this.reindex(file);
+    }, REINDEX_DEBOUNCE_MS);
+    this.reindexTimers.set(file.path, timer);
+  }
+
   async reindex(file) {
     if (!(file instanceof TFile) || file.extension !== "md") return;
     if (!isInScope(file) || isPluginExcludedNote(file)) {
       this.fileEntries.delete(file.path);
+      this.sourceContents.delete(file.path);
+      this.entrySignatures?.delete(file.path);
       return;
     }
     const content = await this.app.vault.cachedRead(file);
     if (this.unloading) return;
-    const entries = parseTables(content, file.path);
+    if (!this.entrySignatures) this.entrySignatures = new Map();
+    const contentHash = fastHash(content);
     const firstIndex = !this.sourceContents.has(file.path);
-    const changed = !firstIndex && this.sourceContents.get(file.path) !== content;
-    this.sourceContents.set(file.path, content);
+    if (!firstIndex && this.sourceContents.get(file.path) === contentHash) return;
+    this.sourceContents.set(file.path, contentHash);
+    const entries = parseTables(content, file.path);
+    const nextSig = entriesHash(entries);
+    const entriesChanged = !firstIndex && this.entrySignatures.get(file.path) !== nextSig;
+    this.entrySignatures.set(file.path, nextSig);
     if (entries.length) this.fileEntries.set(file.path, entries);
     else this.fileEntries.delete(file.path);
-    if (libraryKind(file.path)) {
+    // 仅评分等不改变词条内容的修改: 不递增版本号、不强制重绘所有打开的笔记视图。
+    if (libraryKind(file.path) && (firstIndex || entriesChanged)) {
       this.libraryRevision++;
       if (this.libraryReady) this.refreshLibraryViews();
     }
-    if (articleNotePath(file.path) && (firstIndex || changed)) {
+    if (articleNotePath(file.path) && (firstIndex || entriesChanged)) {
       this.libraryRevision++;
       for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
         if (leaf.view.file?.path === file.path) leaf.view.editor?.cm?.dispatch({});
       }
     }
-    if (changed) {
+    if (entriesChanged) {
       this.hide();
       for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
         if (leaf.view.file?.path === file.path && leaf.view.getMode?.() === "preview") leaf.view.previewMode?.rerender(true);
@@ -2241,8 +2616,14 @@ class LibraryMethods {
     if (this.libraryLoad) return this.libraryLoad;
     const files = this.app.vault.getMarkdownFiles().filter(file => isInScope(file) && libraryKind(file.path))
       .sort((a, b) => a.path.localeCompare(b.path));
-    this.libraryLoad = Promise.all(files.map(file => this.reindex(file))).then(() => { this.libraryReady = true; })
-      .finally(() => { this.libraryLoad = null; });
+    this.libraryLoad = (async () => {
+      for (let i = 0; i < files.length; i += LOAD_BATCH_SIZE) {
+        if (this.unloading) return;
+        await Promise.all(files.slice(i, i + LOAD_BATCH_SIZE).map(file => this.reindex(file)));
+        if (i + LOAD_BATCH_SIZE < files.length) await new Promise((resolve) => setTimeout(resolve, 0));
+      }
+      if (!this.unloading) this.libraryReady = true;
+    })().finally(() => { this.libraryLoad = null; });
     return this.libraryLoad;
   }
 
@@ -2264,6 +2645,20 @@ class LibraryMethods {
     return entries;
   }
 
+  lookupIndexFor(path) {
+    if (articleNotePath(path)) return buildLookupIndex(this.fileEntries.get(path) || []);
+    if (!this.entriesCache) this.entriesCache = new Map();
+    const revision = Number.isFinite(this.libraryRevision) ? this.libraryRevision : 0;
+    const cacheKey = `idx:${revision}:${path}`;
+    let idx = this.entriesCache.get(cacheKey);
+    if (!idx) {
+      idx = buildLookupIndex(this.entriesFor(path));
+      if (this.entriesCache.size > 24) this.entriesCache.clear();
+      this.entriesCache.set(cacheKey, idx);
+    }
+    return idx;
+  }
+
   // Index both complete library trees and the hovered note; vault events keep them current.
   async ensureIndex(file) {
     await this.loadLibraries();
@@ -2283,7 +2678,7 @@ class LibraryMethods {
   }
 }
 
-module.exports = { LibraryMethods };
+module.exports = { LibraryMethods, fastHash, entriesHash };
 
 },
 "hd/features/readingWords": function (module, exports, require) {
@@ -2729,15 +3124,21 @@ class TooltipMethods {
 
   lookupLocal(text, path, context = "") {
     const keys = candidates(text);
-    const local = this.entriesFor(path).filter((e) => e.decomp);
+    const { list: local, byWord, byKey } = this.lookupIndexFor(path);
     // Prefer an actual headword over another entry's bold-example alias.
     // Otherwise sustainable can resolve to sustain, or negotiate to a phrase.
-    const exact = keys.flatMap(key => local.filter(e => e.word === key));
+    const exact = [];
+    for (const key of keys) {
+      const bucket = byWord.get(key);
+      if (bucket) exact.push(...bucket);
+    }
     if (exact.length) return exact.find(e => chunkMatchesContext(e, context)) || exact[0];
     const singleWord = !/\s/.test(normalize(text));
     for (const key of keys) {
+      const bucket = byKey.get(key);
+      if (!bucket) continue;
       // `harbour / harbor` 这类英美拼写词头仍算单词。
-      const hits = local.filter((e) => e.keys.has(key) && (!singleWord || !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))));
+      const hits = singleWord ? bucket.filter((e) => !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))) : bucket;
       if (hits.length) return hits.find((e) => chunkMatchesContext(e, context)) || hits[0];
     }
     return articleNotePath(path) ? articleFallback(local, text) : null;
@@ -2747,11 +3148,17 @@ class TooltipMethods {
     const source = listeningNotePath(path);
     if (!source) return null;
     const keys = candidates(text);
+    if (!this.entriesCache) this.entriesCache = new Map();
     const cacheKey = `listening:${this.libraryRevision}:${source}`;
     let rows = this.entriesCache.get(cacheKey);
     if (!rows) {
-      rows = [...this.fileEntries.values()].flat().filter(entry => listeningNotePath(entry.sourcePath) === source);
-      if (this.entriesCache.size > 20) this.entriesCache.clear();
+      rows = [];
+      for (const bucket of this.fileEntries.values()) {
+        for (const entry of bucket) {
+          if (entry.sourcePath && listeningNotePath(entry.sourcePath) === source) rows.push(entry);
+        }
+      }
+      if (this.entriesCache.size > 24) this.entriesCache.clear();
       this.entriesCache.set(cacheKey, rows);
     }
     const entries = rows.filter(entry => entry.decomp && keys.some(key => entry.keys.has(key)));
@@ -2766,7 +3173,8 @@ class TooltipMethods {
   lookupAnnotation(annotation, path) {
     const id = parseSenseId(annotation.gloss);
     const tagged = !annotation.reference && (id?.pos ? [null, id.pos + "."] : annotation.gloss.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+/));
-    const matches = this.entriesFor(path).filter(e => e.word === normalize(annotation.word) && e.decomp).map(entry => {
+    const bucket = this.lookupIndexFor(path).byWord.get(normalize(annotation.word)) || [];
+    const matches = bucket.map(entry => {
       const meaning = entry.decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(s => s.trim()).find(s => s && !/^\/[^/]+\/$/.test(s)) || "";
       const lines = meaning.split(/<br\s*\/?>/i).map(s => s.replace(/<[^>]*>|\*\*|==/g, "").trim()).filter(Boolean);
       const positions = lines.map(s => s.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/)?.[1]).filter(Boolean);
@@ -3963,6 +4371,7 @@ function isPluginOwnedNode(node) {
 
 // 该回调在滚动时每帧同步执行，必须保持廉价：不展开数组、命中即短路。
 function mutationHasExternalDomChange(mutation) {
+  if (mutation.target && mutation.target._hdJustSorted) return false;
   for (const node of mutation.addedNodes) {
     if (!isPluginOwnedNode(node)) return true;
   }
@@ -4109,6 +4518,496 @@ class HighlightVisibilityMethods {
 }
 
 module.exports = { HighlightVisibilityMethods };
+
+},
+"hd/features/scoreSort": function (module, exports, require) {
+const { setIcon } = require("obsidian");
+const { sortTableByScore } = require("../columns");
+const { isInScope, isPluginExcludedNote } = require("../../shared/notes");
+
+const SCORE_SORT_ROOT = /(?:^|\/)(?:02\. word|03\. phrase|05\. listening|06\. reading|07\. writing|11\. passages|13\. movies)\//i;
+const ICON_DEFAULT_ORDER = "list";
+const ICON_SCORE_SORTED = "arrow-down-wide-narrow";
+
+function mayHaveScoreTable(view, path) {
+  if (!isInScope(path)) return false;
+  if (SCORE_SORT_ROOT.test(path) || isPluginExcludedNote(path)) return true;
+  return Boolean(view?.containerEl?.querySelector?.("table[data-hd-has-score]"));
+}
+
+class ScoreSortMethods {
+  setupScoreSortAction() {
+    const { workspace } = this.app;
+    this.registerEvent(workspace.on("active-leaf-change", () => this.syncScoreSortActions()));
+    this.registerEvent(workspace.on("layout-change", () => this.syncScoreSortActions()));
+    this.registerEvent(workspace.on("file-open", () => this.syncScoreSortActions()));
+    this.registerEvent(workspace.on("highlight-decompose:settings", () => this.syncScoreSortActions()));
+    workspace.onLayoutReady(() => this.syncScoreSortActions());
+  }
+
+  toggleScoreSort() {
+    const ts = this.tableSound;
+    if (!ts?.settings) return;
+    const enabled = !ts.settings.sortTablesByScore;
+    ts.settings.sortTablesByScore = enabled;
+    // 仅刷新按钮状态并对可见表格做最小行重排, 不重跑列隐藏/释义标注/音频重绑与全量重绘。
+    this.syncScoreSortActions();
+    this.applyScoreSortToVisibleTables(enabled);
+    void ts.saveData(ts.settings);
+  }
+
+  applyScoreSortToVisibleTables(enabled) {
+    const settings = this.tableSound?.settings || {};
+    let needFullScan = false;
+    for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+      const view = leaf.view;
+      const path = view?.file?.path || "";
+      if (!isInScope(path)) continue;
+      if (!view.contentEl?.isConnected || (!view.contentEl.offsetWidth && !view.contentEl.offsetHeight)) continue;
+      for (const table of view.containerEl.querySelectorAll("table")) {
+        if (!table._hdMarkSig) { needFullScan = true; continue; }
+        sortTableByScore(table, enabled);
+        table._hdMarkSig = `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${enabled ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
+      }
+    }
+    if (needFullScan && this.scheduleTableScan) this.scheduleTableScan({ all: true });
+  }
+
+  syncScoreSortActions() {
+    const enabled = Boolean(this.tableSound?.settings?.sortTablesByScore);
+    const iconName = enabled ? ICON_SCORE_SORTED : ICON_DEFAULT_ORDER;
+    for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+      const view = leaf.view;
+      if (!view) continue;
+      const path = view.file?.path || "";
+      const visible = mayHaveScoreTable(view, path);
+      if (!view.hdScoreSortAction && visible && typeof view.addAction === "function") {
+        view.hdScoreSortAction = view.addAction(iconName, "按评分排序（5 → 0）", () => this.toggleScoreSort());
+        view.hdScoreSortAction.addClass("hd-score-sort-action");
+        view.hdScoreSortAction.dataset.hdSortIcon = iconName;
+      }
+      const act = view.hdScoreSortAction;
+      if (!act) continue;
+      // 无论插件加载先后, 排序按钮始终排在「单词卡」按钮左侧。
+      const cardAct = view.mcCardAction;
+      if (cardAct && cardAct.parentElement === act.parentElement
+          && (act.compareDocumentPosition(cardAct) & Node.DOCUMENT_POSITION_PRECEDING)) {
+        act.parentElement.insertBefore(act, cardAct);
+      }
+      act.toggleClass("hd-score-sort-action-hidden", !visible);
+      act.toggleClass("is-active", enabled);
+      if (act.dataset.hdSortIcon !== iconName) {
+        setIcon(act, iconName);
+        act.dataset.hdSortIcon = iconName;
+      }
+      act.setAttribute("aria-label", enabled ? "已按评分排序（5 → 0），点击恢复默认顺序" : "默认顺序，点击按评分排序（5 → 0）");
+    }
+  }
+
+  cleanupScoreSortActions() {
+    for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+      const view = leaf.view;
+      if (view?.hdScoreSortAction) {
+        view.hdScoreSortAction.remove();
+        delete view.hdScoreSortAction;
+      }
+    }
+  }
+}
+
+module.exports = { ScoreSortMethods, mayHaveScoreTable };
+
+},
+"hd/features/tableScoreEdit": function (module, exports, require) {
+const { MarkdownView, Notice, TFile } = require("obsidian");
+const { findScoreColumn, rowScore, sortTableByScore } = require("../columns");
+const { cellMarkdown, wordColumnIndex } = require("../dom");
+const { SCORE_MAX, clampScore, cleanHeadword, locateScoreRow, parseScoreTables, rewriteScoreLine } = require("../scoreWrite");
+const { isInScope } = require("../../shared/notes");
+
+const SCORE_BADGE_HIDE_MS = 900;
+const SCORE_WRITE_DELAY_MS = 500;
+
+function findTableWidget(table) {
+  for (let n = table; n; n = n.parentElement) {
+    const w = n.cmTile && n.cmTile.widget;
+    if (w && typeof w.getClosestCell === "function") return w;
+  }
+  return null;
+}
+
+function resolveRowMeta(table, row, view) {
+  const scoreCol = findScoreColumn(table);
+  if (scoreCol < 0) return null;
+  const wordCol = wordColumnIndex(table);
+  const headword = cleanHeadword(cellMarkdown(row.cells?.[wordCol]));
+  let headerLine = -1;
+  let origIdx = typeof row._hdOrigIdx === "number" ? row._hdOrigIdx : -1;
+  const widget = findTableWidget(table);
+  if (widget) {
+    const cm = view?.editor?.cm;
+    if (cm && typeof widget.start === "number") {
+      try { headerLine = cm.state.doc.lineAt(widget.start).number - 1; } catch {}
+    }
+    if (origIdx < 0 && Array.isArray(widget.rows)) {
+      for (let i = 1; i < widget.rows.length; i++) {
+        if (widget.rows[i]?.[0]?.el?.parentElement === row) { origIdx = i - 1; break; }
+      }
+    }
+  }
+  if (origIdx < 0) {
+    const tbody = (table.tBodies && table.tBodies[0]) || table.querySelector("tbody");
+    const headerRow = table.querySelector("thead tr, tr");
+    if (tbody) {
+      const dataRows = Array.from(tbody.children).filter((el) => el.tagName === "TR" && el !== headerRow);
+      origIdx = dataRows.indexOf(row);
+    }
+  }
+  const scopeRoot = table.closest(".markdown-preview-view, .markdown-source-view") || view?.containerEl;
+  const allTables = scopeRoot ? Array.from(scopeRoot.querySelectorAll("table")) : [];
+  const tableIndex = allTables.indexOf(table);
+  return { scoreCol, wordCol, headword, headerLine, tableIndex, origIdx };
+}
+
+function updateDomScoreCell(table, row, scoreCol, score) {
+  const cell = row.cells?.[scoreCol];
+  if (!cell) return;
+  const tbody = (table.tBodies && table.tBodies[0]) || table.querySelector("tbody");
+  if (tbody) tbody._hdJustSorted = true;
+  const root = cell.querySelector(":scope > .table-cell-wrapper") || cell;
+  if (root.textContent.trim() !== String(score)) root.textContent = String(score);
+  if (tbody) {
+    const clear = () => { tbody._hdJustSorted = false; };
+    if (typeof queueMicrotask === "function") queueMicrotask(clear);
+    else Promise.resolve().then(clear);
+  }
+}
+
+class TableScoreEditMethods {
+  setupTableScoreEdit() {
+    this.pendingTableScores = new Map(); // path -> Map<row, { meta, score, table }>
+    this.scoreSaveTimers = new Map();    // path -> timeoutId
+    this.scoreBadgeTimer = null;
+    this.scoreBadgeRow = null;
+    this.scoreBadgeTable = null;
+    this.scoreBadgeDirty = false;
+    this.scoreBadgeEl = document.body.createDiv({ cls: "hd-score-badge" });
+    this.scoreBadgeNumEl = this.scoreBadgeEl.createDiv({ cls: "hd-score-badge-num" });
+    this.scoreBadgeHintEl = this.scoreBadgeEl.createDiv({ cls: "hd-score-badge-hint is-hidden" });
+
+    this.registerDomEvent(window, "keydown", (e) => this.onTableScoreKey(e), true);
+    this.registerDomEvent(document, "scroll", (e) => {
+      if (e.target instanceof Element && e.target.closest(".hd-tooltip")) return;
+      if (this.scoreBadgeRow) this.hideTableScoreBadge();
+    }, true);
+    this.registerEvent(this.app.workspace.on("active-leaf-change", () => {
+      if (this.scoreBadgeRow) this.hideTableScoreBadge();
+      this.flushAllTableScores();
+    }));
+  }
+
+  hoveredScoreRow(view) {
+    const m = this.lastMouse;
+    if (!m || !view?.containerEl) return null;
+    const hit = document.elementFromPoint(m.x, m.y);
+    if (!hit || !view.containerEl.contains(hit)) return null;
+    const row = hit.closest("tr");
+    if (!row || row.parentElement?.tagName !== "TBODY") return null;
+    const table = row.closest("table");
+    if (!table || !view.containerEl.contains(table)) return null;
+    const scoreCol = findScoreColumn(table);
+    if (scoreCol < 0) return null;
+    return { table, row, scoreCol };
+  }
+
+  onTableScoreKey(e) {
+    if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    if (document.querySelector(".modal-container, .menu, .suggestion-container, .mc-sheet-container")) return;
+    const ae = document.activeElement;
+    if (ae && (/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName) || ae.closest?.(".inline-title"))) return;
+    const view = this.app.workspace.getActiveViewOfType(MarkdownView);
+    if (!view?.file || !isInScope(view.file.path)) return;
+    // 只要鼠标停在含「评分」列的表格行内即响应 ↑ / ↓ (兼容阅读模式与实时预览); 鼠标移出表格即恢复默认方向键。
+    const hit = this.hoveredScoreRow(view);
+    if (!hit) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    const { table, row, scoreCol } = hit;
+    const path = view.file.path;
+    const pendingForFile = this.pendingTableScores.get(path);
+    const current = pendingForFile?.has(row)
+      ? pendingForFile.get(row).score
+      : rowScore(row.cells?.[scoreCol]);
+    const sameRowShown = this.scoreBadgeRow === row && this.scoreBadgeEl.classList.contains("is-visible");
+
+    // 切换到了另一行: 先收尾上一张表的临时锁
+    if (this.scoreBadgeTable && this.scoreBadgeTable !== table) {
+      this.releaseScoreAdjustLock(this.scoreBadgeTable, this.scoreBadgeDirty);
+      this.scoreBadgeDirty = false;
+    }
+
+    // 与 Memory Cards 一致: 第一下只展示当前分数, 弹窗显示期间再按才 ±1 分 (0–5)。
+    if (!sameRowShown) {
+      this.scoreBadgeRow = row;
+      this.scoreBadgeTable = table;
+      this.showTableScoreBadge(row, current, {});
+      return;
+    }
+
+    const delta = e.key === "ArrowUp" ? 1 : -1;
+    const next = clampScore(current + delta);
+    if (next === current) {
+      this.showTableScoreBadge(row, current, {
+        blocked: true,
+        hint: next === SCORE_MAX ? "已是最高分" : "已是最低分",
+      });
+      return;
+    }
+
+    const meta = pendingForFile?.get(row)?.meta || resolveRowMeta(table, row, view);
+    if (!meta) return;
+    table._hdScoreAdjusting = true;
+    this.scoreBadgeDirty = true;
+    updateDomScoreCell(table, row, scoreCol, next);
+    this.queueTableScoreWrite(path, row, meta, next, table);
+    this.showTableScoreBadge(row, next, { changed: true, down: delta < 0 });
+  }
+
+  showTableScoreBadge(row, score, { changed = false, down = false, blocked = false, hint = "" } = {}) {
+    const el = this.scoreBadgeEl;
+    if (!el) return;
+    const wordCell = row.cells?.[wordColumnIndex(row.closest("table"))] || row.cells?.[0];
+    const rect = (wordCell || row).getBoundingClientRect();
+    const x = Math.min(window.innerWidth - 16, Math.max(56, rect.right - 8));
+    const y = Math.min(window.innerHeight - 36, Math.max(36, rect.top + rect.height / 2));
+    el.style.left = `${x}px`;
+    el.style.top = `${y}px`;
+    this.scoreBadgeNumEl.textContent = String(score);
+    this.scoreBadgeHintEl.textContent = hint;
+    this.scoreBadgeHintEl.classList.toggle("is-hidden", !hint);
+    el.classList.toggle("is-zero", score === 0 && !down);
+    el.classList.toggle("is-down", down);
+    el.classList.remove("is-bump", "is-blocked");
+    if (changed || blocked) void el.offsetWidth;
+    if (changed) el.classList.add("is-bump");
+    if (blocked) el.classList.add("is-blocked");
+    el.classList.add("is-visible");
+
+    clearTimeout(this.scoreBadgeTimer);
+    this.scoreBadgeTimer = setTimeout(() => this.hideTableScoreBadge(), SCORE_BADGE_HIDE_MS);
+  }
+
+  releaseScoreAdjustLock(table, dirty) {
+    if (!table) return;
+    table._hdScoreAdjusting = false;
+    if (dirty && this.tableSound?.settings?.sortTablesByScore && table.isConnected) {
+      sortTableByScore(table, true);
+    }
+  }
+
+  hideTableScoreBadge() {
+    clearTimeout(this.scoreBadgeTimer);
+    this.scoreBadgeTimer = null;
+    if (this.scoreBadgeEl) {
+      this.scoreBadgeEl.classList.remove("is-visible", "is-bump", "is-blocked");
+    }
+    const table = this.scoreBadgeTable;
+    const dirty = this.scoreBadgeDirty;
+    this.scoreBadgeRow = null;
+    this.scoreBadgeTable = null;
+    this.scoreBadgeDirty = false;
+    this.releaseScoreAdjustLock(table, dirty);
+  }
+
+  queueTableScoreWrite(path, row, meta, score, table) {
+    let map = this.pendingTableScores.get(path);
+    if (!map) { map = new Map(); this.pendingTableScores.set(path, map); }
+    map.set(row, { meta, score, table });
+    clearTimeout(this.scoreSaveTimers.get(path));
+    this.scoreSaveTimers.set(path, setTimeout(() => this.flushTableScores(path), SCORE_WRITE_DELAY_MS));
+  }
+
+  async flushTableScores(path) {
+    clearTimeout(this.scoreSaveTimers.get(path));
+    this.scoreSaveTimers.delete(path);
+    const map = this.pendingTableScores.get(path);
+    if (!map || !map.size) return;
+    const entries = [...map.values()];
+    map.clear();
+    this.pendingTableScores.delete(path);
+    const file = this.app.vault.getAbstractFileByPath(path);
+    if (!(file instanceof TFile)) return;
+    const failed = [];
+    try {
+      await this.app.vault.process(file, (data) => {
+        const lines = data.split("\n");
+        const tables = parseScoreTables(lines);
+        for (const { meta, score } of entries) {
+          const lineIdx = locateScoreRow(lines, meta);
+          const tableInfo = lineIdx >= 0
+            ? tables.find((t) => lineIdx >= t.firstDataLine && lineIdx <= t.endLine)
+            : null;
+          const col = tableInfo ? tableInfo.scoreCol : meta.scoreCol;
+          const rewritten = lineIdx >= 0 ? rewriteScoreLine(lines[lineIdx], col, score) : null;
+          if (rewritten == null) failed.push(meta.headword || "当前行");
+          else lines[lineIdx] = rewritten;
+        }
+        return lines.join("\n");
+      });
+    } catch (err) {
+      console.error("[HighlightDecompose] 表格评分写回失败", err);
+      failed.push(...entries.map((e) => e.meta.headword || "当前行"));
+    }
+    if (failed.length) new Notice(`评分未写回: ${failed.join(", ")}`, 3500);
+  }
+
+  flushAllTableScores() {
+    if (!this.pendingTableScores) return;
+    for (const path of [...this.pendingTableScores.keys()]) {
+      void this.flushTableScores(path);
+    }
+  }
+
+  cleanupTableScoreEdit() {
+    clearTimeout(this.scoreBadgeTimer);
+    this.scoreBadgeTimer = null;
+    if (this.scoreSaveTimers) {
+      for (const timer of this.scoreSaveTimers.values()) clearTimeout(timer);
+      this.scoreSaveTimers.clear();
+    }
+    this.flushAllTableScores();
+    if (this.scoreBadgeTable) this.scoreBadgeTable._hdScoreAdjusting = false;
+    this.scoreBadgeRow = null;
+    this.scoreBadgeTable = null;
+    this.scoreBadgeDirty = false;
+    if (this.scoreBadgeEl) this.scoreBadgeEl.remove();
+  }
+}
+
+module.exports = { TableScoreEditMethods };
+
+},
+"hd/scoreWrite": function (module, exports, require) {
+const { isChunkHeader } = require("../shared/headers");
+
+const SCORE_HEADER = "评分";
+const SCORE_MAX = 5;
+
+const clampScore = (n) => Math.min(SCORE_MAX, Math.max(0, Math.round(Number(n) || 0)));
+
+const isTableLine = (line) => /^\s*\|/.test(line || "");
+const isSeparatorLine = (line) => /^\s*\|(?:\s*:?-+:?\s*\|)+\s*$/.test(line || "");
+
+/** 一行表格里每个单元格在原文中的 [start, end) 位置 (不含竖线), 跳过转义竖线 \| 。 */
+function cellSpans(line) {
+  const pipes = [];
+  for (let i = 0; i < line.length; i++) {
+    if (line[i] === "|" && line[i - 1] !== "\\") pipes.push(i);
+  }
+  const spans = [];
+  for (let k = 0; k + 1 < pipes.length; k++) spans.push([pipes[k] + 1, pipes[k + 1]]);
+  return spans;
+}
+
+function splitRowCells(line) {
+  return cellSpans(line).map(([s, e]) => line.slice(s, e).trim());
+}
+
+function cleanHeader(raw) {
+  return String(raw || "").replace(/[\*_~`#]/g, "").trim();
+}
+
+function cleanHeadword(raw) {
+  const first = String(raw || "").split(/<br\s*\/?>/i)[0] || "";
+  return first
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\*\*|==|__|~~|`/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+/** 扫描 Markdown 中所有表格 (跳过围栏代码块), 返回每张表的行范围与列索引。 */
+function parseScoreTables(lines) {
+  const tables = [];
+  let inCode = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
+    if (inCode) continue;
+    if (!isTableLine(line) || !isSeparatorLine(lines[i + 1])) continue;
+    const headers = splitRowCells(line).map(cleanHeader);
+    const headerLine = i;
+    const firstDataLine = i + 2;
+    let endLine = i + 1;
+    while (endLine + 1 < lines.length && isTableLine(lines[endLine + 1])) endLine++;
+    const scoreCol = headers.indexOf(SCORE_HEADER);
+    const wordCol = headers.length > 1 && isChunkHeader(headers[0]) ? 1 : 0;
+    tables.push({ headerLine, firstDataLine, endLine, headers, scoreCol, wordCol });
+    i = endLine;
+  }
+  return tables;
+}
+
+/**
+ * 定位表格中某一行在 Markdown 源码里的 0-based 行号。
+ * 优先按表头行号 (实时预览 TableWidget) 或表序号命中目标表, 再用 origIdx + 词头双重校验;
+ * 若文件被外部编辑导致行号偏移, 在同一张表内就近按词头匹配; 找不到返回 -1 (绝不误改别行)。
+ */
+function locateScoreRow(lines, { headerLine = -1, tableIndex = -1, origIdx = -1, headword = "" }) {
+  const tables = parseScoreTables(lines);
+  if (!tables.length) return -1;
+  let table = null;
+  if (headerLine >= 0) {
+    table = tables.find((t) => t.headerLine === headerLine) || null;
+  }
+  if (!table && tableIndex >= 0 && tableIndex < tables.length) {
+    table = tables[tableIndex];
+  }
+  if (!table || table.scoreCol < 0) return -1;
+  const targetWord = cleanHeadword(headword);
+  const headAt = (lineIdx) => {
+    if (lineIdx < table.firstDataLine || lineIdx > table.endLine) return null;
+    const cells = splitRowCells(lines[lineIdx]);
+    if (cells.length <= table.scoreCol) return null;
+    return cleanHeadword(cells[table.wordCol] || "");
+  };
+  const expected = origIdx >= 0 ? table.firstDataLine + origIdx : -1;
+  if (expected >= table.firstDataLine && expected <= table.endLine) {
+    const actual = headAt(expected);
+    if (actual !== null && (!targetWord || actual === targetWord)) return expected;
+  }
+  if (!targetWord) return -1;
+  let best = -1;
+  let bestDist = Infinity;
+  for (let i = table.firstDataLine; i <= table.endLine; i++) {
+    if (headAt(i) !== targetWord) continue;
+    const dist = expected >= 0 ? Math.abs(i - expected) : i;
+    if (dist < bestDist) { best = i; bestDist = dist; }
+  }
+  return best;
+}
+
+/** 只改写评分格内容, 其余列与分隔符字节级原样保留; 列数不够时返回 null。 */
+function rewriteScoreLine(line, scoreCol, score) {
+  const spans = cellSpans(line);
+  if (scoreCol < 0 || scoreCol >= spans.length) return null;
+  const [start, end] = spans[scoreCol];
+  return line.slice(0, start) + ` ${clampScore(score)} ` + line.slice(end);
+}
+
+module.exports = {
+  SCORE_HEADER,
+  SCORE_MAX,
+  clampScore,
+  cellSpans,
+  cleanHeadword,
+  parseScoreTables,
+  locateScoreRow,
+  rewriteScoreLine,
+};
 
 },
 "hd/features/doubleClickHighlight": function (module, exports, require) {
@@ -4826,9 +5725,24 @@ class AudioSeekMethods {
     document.body.appendChild(audioDock);
     this.audioControlDiagnostics = {};
     this.audioControlTarget = () => targetAudio();
+    let audioObserver = null;
+    let observedAudioRoot = null;
+    const syncAudioObserver = () => {
+      if (!audioObserver) return;
+      if (lastAudio && lastContainer?.isConnected) {
+        if (observedAudioRoot !== lastContainer) {
+          audioObserver.disconnect();
+          audioObserver.observe(lastContainer, { childList: true, subtree: true });
+          observedAudioRoot = lastContainer;
+        }
+      } else if (observedAudioRoot) {
+        audioObserver.disconnect();
+        observedAudioRoot = null;
+      }
+    };
     const isNoteAudio = audio => audio?.matches?.('.workspace-leaf-content audio[controls]');
     const remember = audio => {
-      if (audio === lastAudio) return audio;
+      if (audio === lastAudio) { syncAudioObserver(); return audio; }
       if (lastAudio?.parentElement === audioDock) {
         lastAudio.pause();
         lastAudio.remove();
@@ -4840,6 +5754,7 @@ class AudioSeekMethods {
       lastSource = audio.getAttribute('src');
       lastContainer = audio.closest('.workspace-leaf-content');
       watchAudio(audio);
+      syncAudioObserver();
       return audio;
     };
     const targetAudio = () => {
@@ -4942,7 +5857,7 @@ class AudioSeekMethods {
     });
     document.body.appendChild(floating);
     this.registerDomEvent(window, 'resize', positionFloating);
-    this.registerEvent(this.app.workspace.on('layout-change', positionFloating));
+    this.registerEvent(this.app.workspace.on('layout-change', () => { syncAudioObserver(); positionFloating(); }));
     this.registerEvent(this.app.workspace.on('resize', positionFloating));
     for (const [id, name, run] of [
       ['audio-rewind-5s', '音频后退 5 秒', () => seek(-5)],
@@ -5016,7 +5931,7 @@ class AudioSeekMethods {
       audioKeyboardActive = !!audio || event.composedPath().includes(floating);
       if (audio) { remember(audio); bind(); renderFloating(); }
     }, true);
-    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; if (targetAudio()) bind(); renderFloating(); }));
+    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; if (targetAudio()) bind(); syncAudioObserver(); renderFloating(); }));
     // 实时预览滚动会卸载播放器。将同一个媒体节点暂存到页面外的隐藏容器,
     // 回滚时再交还给新建的播放器位置, 进度与原生控件共用同一音频对象。
     const keepAudioAlive = () => {
@@ -5045,16 +5960,18 @@ class AudioSeekMethods {
         if (replacement) { lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
       }
     };
-    const audioObserver = new MutationObserver(records => {
+    audioObserver = new MutationObserver(records => {
+      if (!lastAudio) { syncAudioObserver(); return; }
       if (records.every(record => floating.contains(record.target))) return;
       keepAudioAlive();
       // 仅在显隐改变时刷新, 避免时间文字触发观察器循环。
       const hidden = !lastAudio || !lastContainer?.isConnected;
       if (floating.hidden !== hidden) renderFloating();
+      syncAudioObserver();
     });
-    audioObserver.observe(document.body, { childList: true, subtree: true });
     const initialAudio = targetAudio();
     if (initialAudio) { bind(); syncSession(initialAudio); }
+    syncAudioObserver();
     this.register(() => {
       audioObserver.disconnect();
       paneObserver.disconnect();
@@ -5369,6 +6286,8 @@ const DEFAULT_SETTINGS = {
   vocabColumn1: "word",
   vocabColumn2: "zh",
   vocabColumn3: "none",
+  // 所有含「评分」列的表格按 5 → 0 降序显示 (同分保持原顺序, 不改源码)
+  sortTablesByScore: false,
 
   // --- 高亮显示 ---
   showListeningHighlights: false,
@@ -5502,6 +6421,13 @@ class TableSoundSettingTab extends PluginSettingTab {
       [["zh", "中文释义"], ["en", "英文释义"]]);
     dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
       [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
+    new Setting(containerEl)
+      .setName("按评分排序")
+      .setDesc("将含「评分」列的表格按 5 → 0 降序显示，同分保持原顺序（仅改显示，不改源码）")
+      .addToggle((toggle) => toggle.setValue(settings.sortTablesByScore).onChange(async (value) => {
+        settings.sortTablesByScore = value;
+        await save();
+      }));
 
     // ---------- 音频 ----------
     // ---------- 听力 ----------
@@ -6850,7 +7776,8 @@ class SettingsStoreMethods {
     if (!["word", "chunk"].includes(merged.vocabColumn1)) merged.vocabColumn1 = DEFAULT_SETTINGS.vocabColumn1;
     if (!["zh", "en"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
     if (!["none", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
-    for (const key of ["listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
+    for (const key of ["sortTablesByScore",
+                       "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",
                        "hideWritingArticleHighlights", "hideSpeakingArticleHighlights",
                        "showListeningHighlights", "showReadingHighlights",

@@ -28,7 +28,7 @@ const {
   readingNotePath, senseContext, chunkMatchesContext, parseTables,
   readingSenseMatches, bindReadingSenses, sourceHighlights, appendMeaningInline,
   libraryKind,
-  definitionOnly, hoverElement, contextCardColumn,
+  definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, mutationHasExternalDomChange,
 } = require("./main.js").__test__;
 const { nearestSense, parseSenseId, parseEnglishSenseId, englishSenseTarget } = require("./main.js").__test__;
 
@@ -1239,6 +1239,128 @@ async function checkAdverbLookup() {
   const dulyRes = await dictPlugin.lookupDictionary("duly");
   check("词典查询 duly 直接命中副词词条", dulyRes?.word, "duly");
 }
+
+function checkScoreSort() {
+  check("默认关闭按评分排序", DEFAULT_SETTINGS.sortTablesByScore, false);
+
+  const makeCell = (text, tagName = "TD") => ({
+    tagName,
+    textContent: String(text),
+    querySelector: () => null,
+  });
+  const makeRow = (word, score, tagName = "TD") => {
+    const cells = [makeCell(word, tagName), makeCell(score, tagName)];
+    return { tagName: "TR", cells, querySelectorAll: () => cells };
+  };
+  const makeTable = (headers, dataRows, { hasEditor = false } = {}) => {
+    const headerCells = headers.map((h) => makeCell(h, "TH"));
+    const headerRow = { tagName: "TR", cells: headerCells, querySelectorAll: () => headerCells };
+    let moveCalls = 0;
+    const tbody = {
+      children: [...dataRows],
+      insertBefore(node, ref) {
+        moveCalls++;
+        this.children = this.children.filter((c) => c !== node);
+        if (!ref) { this.children.push(node); return node; }
+        const idx = this.children.indexOf(ref);
+        if (idx < 0) this.children.push(node);
+        else this.children.splice(idx, 0, node);
+        return node;
+      },
+      appendChild(node) {
+        moveCalls++;
+        this.children = this.children.filter((c) => c !== node);
+        this.children.push(node);
+      },
+    };
+    const table = {
+      dataset: {},
+      tBodies: [tbody],
+      querySelector(sel) {
+        if (sel === "thead tr, tr") return headerRow;
+        if (sel === "tbody") return tbody;
+        if (sel === ".cm-editor.cm-focused") return hasEditor ? {} : null;
+        return null;
+      },
+    };
+    return {
+      table,
+      tbody,
+      words: () => tbody.children.map((r) => r.cells[0].textContent),
+      moveCalls: () => moveCalls,
+    };
+  };
+
+  // 1. 5 → 0 降序且同分保持原顺序 (LIS 仅搬移最少行数)
+  const t1 = makeTable(["单词", "评分"], [
+    makeRow("act", "0"),
+    makeRow("deed", "5"),
+    makeRow("accustom", "2"),
+    makeRow("react", "0"),
+    makeRow("fruitless", "5"),
+  ]);
+  check("开启按评分排序返回 true", sortTableByScore(t1.table, true), true);
+  check("按 5→0 降序且同分保持原顺序", t1.words(), ["deed", "fruitless", "accustom", "act", "react"]);
+  check("标记表格含评分列", t1.table.dataset.hdHasScore, "1");
+  check("标记表格已重排", t1.table._hdScoreSorted, true);
+  check("LIS 最小搬移数 (5 行中保留 3 行, 仅搬移 2 行)", t1.moveCalls(), 2);
+  check("排序瞬间忽略自身 DOM 变更通知", mutationHasExternalDomChange({
+    target: t1.tbody,
+    addedNodes: [t1.tbody.children[0]],
+    removedNodes: [],
+  }), false);
+
+  // 2. 幂等性: 已排好序再次调用不触碰 DOM
+  check("重复排序零 DOM 写入", [sortTableByScore(t1.table, true), t1.moveCalls()], [false, 2]);
+
+  // 2.5 仅单行评分变化时只搬移 1 行
+  t1.tbody.children[4].cells[1].textContent = "5"; // react: 0 → 5
+  check("单行改分仅搬移 1 次 DOM", [sortTableByScore(t1.table, true), t1.moveCalls(), t1.words()], [true, 3, ["deed", "react", "fruitless", "accustom", "act"]]);
+
+  // 3. 关闭开关恢复原顺序, 且再次关闭零 DOM 写入
+  const movesBeforeOff = t1.moveCalls();
+  check("关闭排序恢复原顺序", [sortTableByScore(t1.table, false), t1.words(), t1.table._hdScoreSorted], [true, ["act", "deed", "accustom", "react", "fruitless"], false]);
+  const movesAfterOff = t1.moveCalls();
+  check("关闭后重复调用 O(1) 零写入", [sortTableByScore(t1.table, false), t1.moveCalls()], [false, movesAfterOff]);
+  check("恢复原顺序搬移数不超过行数", movesAfterOff - movesBeforeOff <= 3, true);
+
+  // 4. 分数全部相同 (原本就有序) 零 DOM 写入
+  const tZero = makeTable(["单词", "评分"], [makeRow("a", "0"), makeRow("b", "0")]);
+  check("全 0 分表格不触碰 DOM", [sortTableByScore(tZero.table, true), tZero.moveCalls(), tZero.table._hdScoreSorted], [false, 0, false]);
+
+  // 5. 无评分列表格不受影响
+  const tNoScore = makeTable(["单词", "释义"], [makeRow("a", "1"), makeRow("b", "5")]);
+  check("无评分列表格不排序", [sortTableByScore(tNoScore.table, true), tNoScore.words(), tNoScore.table.dataset.hdHasScore], [false, ["a", "b"], undefined]);
+
+  // 6. 编辑态 (.cm-editor.cm-focused) 跳过重排
+  const tEditing = makeTable(["单词", "评分"], [makeRow("a", "0"), makeRow("b", "5")], { hasEditor: true });
+  check("实时预览编辑单元格时跳过重排", [sortTableByScore(tEditing.table, true), tEditing.words()], [false, ["a", "b"]]);
+
+  // 7. 正在通过方向键调分时 (_hdScoreAdjusting) 不跳行
+  const tAdjusting = makeTable(["单词", "评分"], [makeRow("a", "0"), makeRow("b", "5")]);
+  tAdjusting.table._hdScoreAdjusting = true;
+  check("调分期间暂缓重排防止光标下跳行", [sortTableByScore(tAdjusting.table, true), tAdjusting.words()], [false, ["a", "b"]]);
+
+  // 8. Markdown 评分定位与无损写回
+  const mdLines = [
+    "# 词表",
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| act | v. 做事 \\| 行动 | 0 |",
+    "| deed | n. 行为 | 5 |",
+    "",
+    "| 短语 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| act on | 根据…行动 | 2 |",
+  ];
+  check("按表头行号与 origIdx 精确定位行", locateScoreRow(mdLines, { headerLine: 1, origIdx: 1, headword: "deed" }), 4);
+  check("按表序号定位第二张表", locateScoreRow(mdLines, { tableIndex: 1, origIdx: 0, headword: "act on" }), 8);
+  check("外部插行偏移后按词头在同表就近兜底定位", locateScoreRow(mdLines, { headerLine: 1, origIdx: 0, headword: "deed" }), 4);
+  check("词头不存在时拒绝误改返回 -1", locateScoreRow(mdLines, { headerLine: 1, origIdx: 99, headword: "missing" }), -1);
+  check("改写评分格保留转义竖线与其余列", rewriteScoreLine(mdLines[3], 2, 4), "| act | v. 做事 \\| 行动 | 4 |");
+  check("评分值自动夹紧在 0–5", [rewriteScoreLine(mdLines[4], 2, 9), rewriteScoreLine(mdLines[4], 2, -2)], ["| deed | n. 行为 | 5 |", "| deed | n. 行为 | 0 |"]);
+}
+checkScoreSort();
 
 checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(() => {
 if (failures.length) {

@@ -25,16 +25,22 @@ function registerNoteTables(plugin) {
   if (Platform?.isMobile) return;
   const contexts = new WeakMap();
   const cache = new WeakMap();
+  const dirtyViews = new WeakSet();
   const observed = new WeakSet();
   const observers = [];
   const buttons = new Set();
   let frame = null;
   let editTimer = null;
+  let scanAllViews = true;
 
-  const schedule = () => { if (frame === null) frame = requestAnimationFrame(refresh); };
+  const schedule = (view = null) => {
+    if (view) dirtyViews.add(view);
+    else scanAllViews = true;
+    if (frame === null) frame = requestAnimationFrame(refresh);
+  };
   const scheduleEdit = () => {
     clearTimeout(editTimer);
-    editTimer = setTimeout(schedule, EDIT_DEBOUNCE);
+    editTimer = setTimeout(() => schedule(), EDIT_DEBOUNCE);
   };
 
   const observeSource = (view) => {
@@ -42,7 +48,8 @@ function registerNoteTables(plugin) {
     if (!src || observed.has(src)) return;
     observed.add(src);
     const observer = new MutationObserver((records) => {
-      if (hasTableMutation(records)) schedule();
+      if (!view.file || !inDeckRoots(view.file.path)) return;
+      if (hasTableMutation(records)) schedule(view);
     });
     observer.observe(src, { childList: true, subtree: true });
     observers.push(observer);
@@ -50,10 +57,15 @@ function registerNoteTables(plugin) {
 
   const refresh = () => {
     frame = null;
+    const all = scanAllViews;
+    scanAllViews = false;
     for (const button of buttons) if (!button.isConnected) buttons.delete(button);
     for (const leaf of plugin.app.workspace.getLeavesOfType('markdown')) {
       const view = leaf.view;
       if (!view.file || !view.contentEl.isConnected || (!view.contentEl.offsetWidth && !view.contentEl.offsetHeight)) continue;
+      const isDirty = all || dirtyViews.has(view);
+      dirtyViews.delete(view);
+      if (!isDirty) continue;
       if (!inDeckRoots(view.file.path)) {
         for (const table of view.contentEl.querySelectorAll('.markdown-preview-view table, .markdown-source-view table')) {
           if (table.mcStudyButton) { table.mcStudyButton.remove(); delete table.mcStudyButton; }
@@ -80,6 +92,7 @@ function registerNoteTables(plugin) {
       }
 
       if (!cached.tables.length && !tablesChanged) continue;
+      if (!tablesChanged && !all && !view.contentEl.querySelector('table:not(:has(.mc-table-study))')) continue;
 
       for (const table of view.contentEl.querySelectorAll('.markdown-preview-view table, .markdown-source-view table')) {
         let button = table.mcStudyButton;

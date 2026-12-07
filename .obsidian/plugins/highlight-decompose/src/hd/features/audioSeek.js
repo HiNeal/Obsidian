@@ -19,9 +19,24 @@ class AudioSeekMethods {
     document.body.appendChild(audioDock);
     this.audioControlDiagnostics = {};
     this.audioControlTarget = () => targetAudio();
+    let audioObserver = null;
+    let observedAudioRoot = null;
+    const syncAudioObserver = () => {
+      if (!audioObserver) return;
+      if (lastAudio && lastContainer?.isConnected) {
+        if (observedAudioRoot !== lastContainer) {
+          audioObserver.disconnect();
+          audioObserver.observe(lastContainer, { childList: true, subtree: true });
+          observedAudioRoot = lastContainer;
+        }
+      } else if (observedAudioRoot) {
+        audioObserver.disconnect();
+        observedAudioRoot = null;
+      }
+    };
     const isNoteAudio = audio => audio?.matches?.('.workspace-leaf-content audio[controls]');
     const remember = audio => {
-      if (audio === lastAudio) return audio;
+      if (audio === lastAudio) { syncAudioObserver(); return audio; }
       if (lastAudio?.parentElement === audioDock) {
         lastAudio.pause();
         lastAudio.remove();
@@ -33,6 +48,7 @@ class AudioSeekMethods {
       lastSource = audio.getAttribute('src');
       lastContainer = audio.closest('.workspace-leaf-content');
       watchAudio(audio);
+      syncAudioObserver();
       return audio;
     };
     const targetAudio = () => {
@@ -135,7 +151,7 @@ class AudioSeekMethods {
     });
     document.body.appendChild(floating);
     this.registerDomEvent(window, 'resize', positionFloating);
-    this.registerEvent(this.app.workspace.on('layout-change', positionFloating));
+    this.registerEvent(this.app.workspace.on('layout-change', () => { syncAudioObserver(); positionFloating(); }));
     this.registerEvent(this.app.workspace.on('resize', positionFloating));
     for (const [id, name, run] of [
       ['audio-rewind-5s', '音频后退 5 秒', () => seek(-5)],
@@ -209,7 +225,7 @@ class AudioSeekMethods {
       audioKeyboardActive = !!audio || event.composedPath().includes(floating);
       if (audio) { remember(audio); bind(); renderFloating(); }
     }, true);
-    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; if (targetAudio()) bind(); renderFloating(); }));
+    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; if (targetAudio()) bind(); syncAudioObserver(); renderFloating(); }));
     // 实时预览滚动会卸载播放器。将同一个媒体节点暂存到页面外的隐藏容器,
     // 回滚时再交还给新建的播放器位置, 进度与原生控件共用同一音频对象。
     const keepAudioAlive = () => {
@@ -238,16 +254,18 @@ class AudioSeekMethods {
         if (replacement) { lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
       }
     };
-    const audioObserver = new MutationObserver(records => {
+    audioObserver = new MutationObserver(records => {
+      if (!lastAudio) { syncAudioObserver(); return; }
       if (records.every(record => floating.contains(record.target))) return;
       keepAudioAlive();
       // 仅在显隐改变时刷新, 避免时间文字触发观察器循环。
       const hidden = !lastAudio || !lastContainer?.isConnected;
       if (floating.hidden !== hidden) renderFloating();
+      syncAudioObserver();
     });
-    audioObserver.observe(document.body, { childList: true, subtree: true });
     const initialAudio = targetAudio();
     if (initialAudio) { bind(); syncSession(initialAudio); }
+    syncAudioObserver();
     this.register(() => {
       audioObserver.disconnect();
       paneObserver.disconnect();

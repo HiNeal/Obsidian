@@ -20,6 +20,8 @@ const DEFAULT_SETTINGS = {
   vocabColumn1: "word",
   vocabColumn2: "zh",
   vocabColumn3: "none",
+  // 所有含「评分」列的表格按 5 → 0 降序显示 (同分保持原顺序, 不改源码)
+  sortTablesByScore: false,
 
   // --- 高亮显示 ---
   showListeningHighlights: false,

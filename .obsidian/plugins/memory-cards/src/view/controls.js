@@ -23,6 +23,8 @@ class ControlBar {
   }
 
   setOrder(order) {
+    if (order === this._order) return;
+    this._order = order;
     const scoreMode = SCORE_ORDER_MODES.find((m) => m.key === order);
     this.orderBtn.querySelectorAll(":scope > .mc-order-badge").forEach((el) => el.remove());
     if (scoreMode) {
@@ -36,8 +38,11 @@ class ControlBar {
   }
 
   setPlaying(playing) {
-    setIconEl(this.playBtn, playing ? "pause" : "play");
-    this.playBtn.toggleClass("is-playing", playing);
+    const next = Boolean(playing);
+    if (next === this._playing) return;
+    this._playing = next;
+    setIconEl(this.playBtn, next ? "pause" : "play");
+    this.playBtn.toggleClass("is-playing", next);
   }
 }
 
