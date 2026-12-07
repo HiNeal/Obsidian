@@ -844,7 +844,402 @@ function checkExampleColumn() {
 }
 checkExampleColumn();
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(() => {
+function checkMobileReadingDoubleTapGuard() {
+  const { createMobileReadingDoubleTapState, DoubleClickHighlightMethods } = require("./src/hd/features/doubleClickHighlight");
+  const previewA = { id: "A" };
+  const previewB = { id: "B" };
+
+  // 1. 纯状态机: 单击放行、双击拦截并高亮、pointerup+touchend 去重、3/4 连击防误判、滚动/长按放行
+  const st = createMobileReadingDoubleTapState();
+  // Tap 1 (pointerdown -> touchstart -> pointerup -> touchend)
+  st.start({ previewEl: previewA, x: 100, y: 200, time: 0 });
+  st.start({ previewEl: previewA, x: 100, y: 200, time: 1 });
+  check("移动端阅读视图第1次轻点 pointerup 放行", st.end({ previewEl: previewA, x: 100, y: 200, time: 50, isTouchEnd: false }), { block: false, highlight: false, coords: null });
+  check("移动端阅读视图第1次轻点 touchend 放行", st.end({ previewEl: previewA, x: 100, y: 200, time: 51, isTouchEnd: true }), { block: false, highlight: false, coords: null });
+
+  // Tap 2 (double tap)
+  st.start({ previewEl: previewA, x: 104, y: 198, time: 200 });
+  st.start({ previewEl: previewA, x: 104, y: 198, time: 201 });
+  check("移动端阅读视图第2次轻点 pointerup 拦截并触发高亮", st.end({ previewEl: previewA, x: 104, y: 198, time: 240, isTouchEnd: false }), { block: true, highlight: true, coords: { x: 104, y: 198 } });
+  check("移动端阅读视图第2次轻点 touchend 同样拦截但不重复高亮", st.end({ previewEl: previewA, x: 104, y: 198, time: 241, isTouchEnd: true }), { block: true, highlight: false, coords: null });
+  check("拦截双击后短时间吞掉后续鼠标兼容事件", st.shouldSwallowFollowup(previewA, 400), true);
+  check("拦截双击不影响其他预览容器", st.shouldSwallowFollowup(previewB, 400), false);
+
+  // Tap 3 (rapid 3rd tap within 500ms of Tap 1): swallow so Obsidian cannot pair Tap 1 + Tap 3
+  st.start({ previewEl: previewA, x: 104, y: 198, time: 360 });
+  check("快速3连击第3下吞掉且不高亮", st.end({ previewEl: previewA, x: 104, y: 198, time: 390, isTouchEnd: false }), { block: true, highlight: false, coords: null });
+  check("快速3连击第3下 touchend 同步拦截", st.end({ previewEl: previewA, x: 104, y: 198, time: 391, isTouchEnd: true }), { block: true, highlight: false, coords: null });
+
+  // Tap 4 (rapid 4th tap pairs with Tap 3 to toggle highlight back)
+  st.start({ previewEl: previewA, x: 104, y: 198, time: 510 });
+  check("快速4连击第4下拦截并再次切换高亮", st.end({ previewEl: previewA, x: 104, y: 198, time: 540, isTouchEnd: false }), { block: true, highlight: true, coords: { x: 104, y: 198 } });
+  st.end({ previewEl: previewA, x: 104, y: 198, time: 541, isTouchEnd: true });
+
+  // Tapping a different word far away right after Tap 1 should NOT be blocked
+  const stFar = createMobileReadingDoubleTapState();
+  stFar.start({ previewEl: previewA, x: 100, y: 200, time: 0 });
+  stFar.end({ previewEl: previewA, x: 100, y: 200, time: 40, isTouchEnd: true });
+  stFar.start({ previewEl: previewA, x: 260, y: 320, time: 180 });
+  check("短时间内改点远处其他词不误拦截", stFar.end({ previewEl: previewA, x: 260, y: 320, time: 220, isTouchEnd: true }), { block: false, highlight: false, coords: null });
+
+  // Scroll after Tap 1 should NOT be blocked
+  const stScroll = createMobileReadingDoubleTapState();
+  stScroll.start({ previewEl: previewA, x: 100, y: 200, time: 0 });
+  stScroll.end({ previewEl: previewA, x: 100, y: 200, time: 40, isTouchEnd: true });
+  stScroll.start({ previewEl: previewA, x: 100, y: 200, time: 180 });
+  stScroll.move({ x: 100, y: 150 });
+  check("轻点后立即滑动滚动不拦截", stScroll.end({ previewEl: previewA, x: 100, y: 150, time: 240, isTouchEnd: true }), { block: false, highlight: false, coords: null });
+
+  // Long press after Tap 1 should NOT be blocked
+  const stLong = createMobileReadingDoubleTapState();
+  stLong.start({ previewEl: previewA, x: 100, y: 200, time: 0 });
+  stLong.end({ previewEl: previewA, x: 100, y: 200, time: 40, isTouchEnd: true });
+  stLong.start({ previewEl: previewA, x: 100, y: 200, time: 180 });
+  check("轻点后长按选字不拦截", stLong.end({ previewEl: previewA, x: 100, y: 200, time: 600, isTouchEnd: true }), { block: false, highlight: false, coords: null });
+
+  // 2. 端到端注册检查: 桌面端完全不注册移动端守卫; 移动端阅读视图全局拦截且仅作用域内触发高亮, 编辑模式不受影响
+  const origWindow = global.window;
+  const origDocument = global.document;
+  const origIsMobile = obsidianStub.Platform.isMobile;
+  try {
+    const winListeners = [];
+    const docListeners = [];
+    global.window = {};
+    global.document = {};
+
+    const makeHarness = (isMobile, mode, filePath) => {
+      winListeners.length = 0;
+      docListeners.length = 0;
+      obsidianStub.Platform.isMobile = isMobile;
+      let highlights = 0;
+      let hides = 0;
+      let clearedSel = 0;
+      const previewEl = {
+        nodeType: 1,
+        ownerDocument: { defaultView: { getSelection: () => ({ removeAllRanges() { clearedSel++; } }) } },
+        closest(sel) { return sel.includes(".markdown-preview-view") ? previewEl : null; },
+      };
+      const sourceEl = {
+        nodeType: 1,
+        closest(sel) { return sel.includes(".markdown-source-view") ? sourceEl : null; },
+      };
+      const view = {
+        file: { path: filePath },
+        getMode: () => mode,
+        containerEl: { contains: (el) => el === previewEl || el === sourceEl },
+      };
+      const inst = Object.assign(Object.create(DoubleClickHighlightMethods.prototype), {
+        app: { workspace: { getLeavesOfType: () => [{ view }] } },
+        register() {},
+        registerDomEvent(target, type, fn, opts) {
+          if (target === global.window) winListeners.push({ type, fn, opts });
+          else docListeners.push({ type, fn, opts });
+        },
+        hide() { hides++; },
+        async highlightDoubleClickedWord() { highlights++; },
+      });
+      inst.setupDoubleClickHighlight();
+      return {
+        previewEl, sourceEl,
+        getHighlights: () => highlights,
+        getHides: () => hides,
+        getClearedSel: () => clearedSel,
+        fireWin(type, ev) {
+          for (const l of winListeners) if (l.type === type) l.fn(ev);
+        },
+        winCount: () => winListeners.length,
+      };
+    };
+
+    const desktop = makeHarness(false, "source", "a. language/06. reading/test.md");
+    check("桌面端不注册任何移动端阅读守卫监听", desktop.winCount(), 0);
+
+    const makeEv = (target, extra = {}) => ({
+      target,
+      defaultPrevented: false,
+      stopped: false,
+      stoppedImm: false,
+      preventDefault() { this.defaultPrevented = true; },
+      stopPropagation() { this.stopped = true; },
+      stopImmediatePropagation() { this.stoppedImm = true; },
+      ...extra,
+    });
+
+    // 移动端: 库里任意非语言笔记在阅读视图双击 -> 拦截不进编辑, 但不触发高亮
+    const otherNote = makeHarness(true, "preview", "z. personal/diary.md");
+    const pNode = { nodeType: 1, closest(sel) { return sel.includes(".markdown-preview-view") ? otherNote.previewEl : null; } };
+    const t1Down = makeEv(pNode, { pointerType: "touch", clientX: 50, clientY: 60 });
+    const t1Up = makeEv(pNode, { pointerType: "touch", clientX: 50, clientY: 60 });
+    otherNote.fireWin("pointerdown", t1Down);
+    otherNote.fireWin("pointerup", t1Up);
+    otherNote.fireWin("touchend", makeEv(pNode, { changedTouches: [{ clientX: 50, clientY: 60 }] }));
+    check("非语言笔记第1次轻点放行", t1Up.defaultPrevented, false);
+
+    const t2Down = makeEv(pNode, { pointerType: "touch", clientX: 52, clientY: 61 });
+    const t2PtrUp = makeEv(pNode, { pointerType: "touch", clientX: 52, clientY: 61 });
+    const t2TouchEnd = makeEv(pNode, { changedTouches: [{ clientX: 52, clientY: 61 }] });
+    otherNote.fireWin("pointerdown", t2Down);
+    otherNote.fireWin("pointerup", t2PtrUp);
+    otherNote.fireWin("touchend", t2TouchEnd);
+    check("非语言笔记阅读视图双击拦截 pointerup 防进编辑", [t2PtrUp.defaultPrevented, t2PtrUp.stoppedImm], [true, true]);
+    check("非语言笔记阅读视图双击拦截 touchend 防进编辑", [t2TouchEnd.defaultPrevented, t2TouchEnd.stoppedImm], [true, true]);
+    check("非语言笔记阅读视图双击不改动高亮", otherNote.getHighlights(), 0);
+
+    // 移动端: a. language/ 文章在阅读视图双击 -> 拦截防进编辑 + 触发高亮一次
+    const langNote = makeHarness(true, "preview", "a. language/06. reading/test.md");
+    const langP = { nodeType: 1, closest(sel) { return sel.includes(".markdown-preview-view") ? langNote.previewEl : null; } };
+    langNote.fireWin("pointerdown", makeEv(langP, { pointerType: "touch", clientX: 80, clientY: 90 }));
+    langNote.fireWin("pointerup", makeEv(langP, { pointerType: "touch", clientX: 80, clientY: 90 }));
+    langNote.fireWin("touchend", makeEv(langP, { changedTouches: [{ clientX: 80, clientY: 90 }] }));
+    const l2Up = makeEv(langP, { pointerType: "touch", clientX: 81, clientY: 91 });
+    const l2End = makeEv(langP, { changedTouches: [{ clientX: 81, clientY: 91 }] });
+    const l2Dbl = makeEv(langP, { clientX: 81, clientY: 91 });
+    langNote.fireWin("pointerdown", makeEv(langP, { pointerType: "touch", clientX: 81, clientY: 91 }));
+    langNote.fireWin("pointerup", l2Up);
+    langNote.fireWin("touchend", l2End);
+    langNote.fireWin("dblclick", l2Dbl);
+    check("语言文章阅读视图双击拦截进编辑并触发1次高亮", [l2Up.defaultPrevented, l2End.defaultPrevented, l2Dbl.defaultPrevented, langNote.getHighlights(), langNote.getHides()], [true, true, true, 1, 1]);
+
+    // 移动端: 切到编辑模式后守卫完全不拦截
+    const editNote = makeHarness(true, "source", "a. language/06. reading/test.md");
+    const editNode = { nodeType: 1, closest(sel) { return sel.includes(".markdown-source-view") ? editNote.sourceEl : null; } };
+    const e1 = makeEv(editNode, { pointerType: "touch", clientX: 80, clientY: 90 });
+    const e2 = makeEv(editNode, { pointerType: "touch", clientX: 80, clientY: 90 });
+    editNote.fireWin("pointerdown", makeEv(editNode, { pointerType: "touch", clientX: 80, clientY: 90 }));
+    editNote.fireWin("pointerup", e1);
+    editNote.fireWin("pointerdown", makeEv(editNode, { pointerType: "touch", clientX: 80, clientY: 90 }));
+    editNote.fireWin("pointerup", e2);
+    check("移动端编辑模式不被阅读守卫拦截", [e1.defaultPrevented, e2.defaultPrevented], [false, false]);
+
+    // 移动端: 链接 / 表格点读行不被阅读守卫拦截
+    const linkNode = { nodeType: 1, closest(sel) { if (sel.includes(".markdown-preview-view")) return langNote.previewEl; if (sel.includes("a")) return linkNode; return null; } };
+    const lk2 = makeEv(linkNode, { pointerType: "touch", clientX: 10, clientY: 10 });
+    langNote.fireWin("pointerdown", makeEv(linkNode, { pointerType: "touch", clientX: 10, clientY: 10 }));
+    langNote.fireWin("pointerup", makeEv(linkNode, { pointerType: "touch", clientX: 10, clientY: 10 }));
+    langNote.fireWin("pointerdown", makeEv(linkNode, { pointerType: "touch", clientX: 10, clientY: 10 }));
+    langNote.fireWin("pointerup", lk2);
+    check("阅读视图里的链接不被守卫拦截", lk2.defaultPrevented, false);
+
+    // 移动端: 选中多个词后单击选区 -> 即使 iOS 在抬手前清空选区也能高亮该短语
+    const makeSelHarness = (filePath) => {
+      winListeners.length = 0;
+      docListeners.length = 0;
+      obsidianStub.Platform.isMobile = true;
+      const calls = [];
+      let currentRange = null;
+      const selection = {
+        get rangeCount() { return currentRange ? 1 : 0; },
+        get isCollapsed() { return !currentRange; },
+        getRangeAt() { return currentRange; },
+        removeAllRanges() { currentRange = null; },
+      };
+      const previewEl = {
+        nodeType: 1,
+        ownerDocument: { defaultView: { getSelection: () => selection } },
+        contains: () => true,
+        closest(sel) { return sel.includes(".markdown-preview-view") ? previewEl : null; },
+      };
+      const view = { file: { path: filePath }, getMode: () => "preview", containerEl: { contains: (el) => el === previewEl } };
+      const inst = Object.assign(Object.create(DoubleClickHighlightMethods.prototype), {
+        app: { workspace: { getLeavesOfType: () => [{ view }] } },
+        register() {},
+        registerDomEvent(target, type, fn, opts) { if (target === global.window) winListeners.push({ type, fn, opts }); },
+        hide() {},
+        async highlightDoubleClickedWord(ev, ctx, selected) { calls.push({ ev, selected }); },
+      });
+      inst.setupDoubleClickHighlight();
+      return {
+        previewEl, calls,
+        setRange(r) { currentRange = r; },
+        fireWin(type, ev) { for (const l of winListeners) if (l.type === type) l.fn(ev); },
+      };
+    };
+
+    const selNote = makeSelHarness("a. language/06. reading/test.md");
+    const selTarget = { nodeType: 1, closest(sel) { return sel.includes(".markdown-preview-view") ? selNote.previewEl : null; } };
+    const mkRange = (endOffset) => ({
+      commonAncestorContainer: selTarget,
+      startContainer: selTarget, startOffset: 0,
+      endContainer: selTarget, endOffset,
+      getClientRects: () => [{ left: 40, right: 200, top: 100, bottom: 120 }],
+      cloneRange() { return { cloned: true, endOffset }; },
+    });
+    // 1) 选中短语后轻点选区内 -> 触发选区高亮, 不重复触发
+    selNote.setRange(mkRange(15));
+    selNote.fireWin("pointerdown", makeEv(selTarget, { pointerType: "touch", clientX: 120, clientY: 110 }));
+    selNote.fireWin("touchstart", makeEv(selTarget, { touches: [{ clientX: 120, clientY: 110 }] }));
+    // 模拟 iOS 在 pointerup 前就清掉选区
+    selNote.setRange(null);
+    const sUp = makeEv(selTarget, { pointerType: "touch", clientX: 122, clientY: 112 });
+    const sEnd = makeEv(selTarget, { changedTouches: [{ clientX: 122, clientY: 112 }] });
+    selNote.fireWin("pointerup", sUp);
+    selNote.fireWin("touchend", sEnd);
+    check("移动端阅读视图选中多词后轻点即高亮", [sUp.defaultPrevented, sEnd.defaultPrevented, selNote.calls.length, selNote.calls[0]?.selected?.cloned, selNote.calls[0]?.selected?.endOffset], [true, true, 1, true, 15]);
+
+    // 2) 拖动 iOS 选区手柄改变了选区终点 -> 不误触发高亮
+    selNote.setRange(mkRange(10));
+    selNote.fireWin("pointerdown", makeEv(selTarget, { pointerType: "touch", clientX: 120, clientY: 110 }));
+    selNote.setRange(mkRange(18));
+    const rUp = makeEv(selTarget, { pointerType: "touch", clientX: 124, clientY: 110 });
+    selNote.fireWin("pointerup", rUp);
+    selNote.fireWin("touchend", makeEv(selTarget, { changedTouches: [{ clientX: 124, clientY: 110 }] }));
+    check("拖动选区手柄调整范围时不误触发高亮", [rUp.defaultPrevented, selNote.calls.length], [false, 1]);
+
+    // 3) 点击选区外部 -> 不触发高亮
+    selNote.setRange(mkRange(15));
+    selNote.fireWin("pointerdown", makeEv(selTarget, { pointerType: "touch", clientX: 10, clientY: 10 }));
+    const oUp = makeEv(selTarget, { pointerType: "touch", clientX: 10, clientY: 10 });
+    selNote.fireWin("pointerup", oUp);
+    selNote.fireWin("touchend", makeEv(selTarget, { changedTouches: [{ clientX: 10, clientY: 10 }] }));
+    check("点击选区外部不触发高亮", [oUp.defaultPrevented, selNote.calls.length], [false, 1]);
+
+    // 4) iOS 在 pointerdown 之前就通过 selectionchange 清空了选区 -> 仍能凭快照完成高亮 + 悬浮「高亮」按钮生效
+    const makeIosSelHarness = () => {
+      winListeners.length = 0;
+      docListeners.length = 0;
+      const btnListeners = [];
+      obsidianStub.Platform.isMobile = true;
+      const calls = [];
+      let currentRange = null;
+      const selection = {
+        get rangeCount() { return currentRange ? 1 : 0; },
+        get isCollapsed() { return !currentRange; },
+        getRangeAt() { return currentRange; },
+        removeAllRanges() { currentRange = null; },
+      };
+      const btnClasses = new Set();
+      let createdBtn = null;
+      global.window = { innerWidth: 390, innerHeight: 844, getSelection: () => selection };
+      global.document = {
+        defaultView: global.window,
+        body: { appendChild(el) { createdBtn = el; } },
+        createElement() {
+          return {
+            style: {}, offsetWidth: 56, offsetHeight: 30,
+            classList: {
+              add: (c) => btnClasses.add(c),
+              remove: (c) => btnClasses.delete(c),
+              contains: (c) => btnClasses.has(c),
+            },
+            remove() { createdBtn = null; },
+          };
+        },
+      };
+      const previewEl = {
+        nodeType: 1,
+        ownerDocument: global.document,
+        contains: () => true,
+        closest(sel) { return sel.includes(".markdown-preview-view") ? previewEl : null; },
+      };
+      const view = { file: { path: "a. language/06. reading/test.md" }, getMode: () => "preview", containerEl: { contains: (el) => el === previewEl } };
+      const inst = Object.assign(Object.create(DoubleClickHighlightMethods.prototype), {
+        app: { workspace: { getLeavesOfType: () => [{ view }] } },
+        register() {},
+        registerDomEvent(target, type, fn, opts) {
+          if (target === global.window) winListeners.push({ type, fn, opts });
+          else if (target === global.document) docListeners.push({ type, fn, opts });
+          else btnListeners.push({ target, type, fn, opts });
+        },
+        hide() {},
+        async highlightDoubleClickedWord(ev, ctx, selected) { calls.push({ ev, selected }); },
+      });
+      inst.setupDoubleClickHighlight();
+      return {
+        previewEl, calls, btnClasses,
+        hasBtn: () => Boolean(createdBtn),
+        setRange(r) { currentRange = r; },
+        fireDoc(type, ev = {}) { for (const l of docListeners) if (l.type === type) l.fn(ev); },
+        fireWin(type, ev) { for (const l of winListeners) if (l.type === type) l.fn(ev); },
+        fireBtn(type, ev) { for (const l of btnListeners) if (l.type === type) l.fn(ev); },
+      };
+    };
+
+    const ios = makeIosSelHarness();
+    const iosTarget = { nodeType: 1, closest(sel) { return sel.includes(".markdown-preview-view") ? ios.previewEl : null; } };
+    const mkIosRange = (endOffset) => ({
+      commonAncestorContainer: iosTarget,
+      startContainer: iosTarget, startOffset: 0,
+      endContainer: iosTarget, endOffset,
+      toString: () => "small pieces of metal",
+      getClientRects: () => [{ left: 40, right: 200, top: 100, bottom: 120, width: 160, height: 20 }],
+      cloneRange() { return mkIosRange(endOffset); },
+    });
+    // selectionchange 建立快照并显示悬浮「高亮」按钮
+    ios.setRange(mkIosRange(21));
+    ios.fireDoc("selectionchange");
+    check("移动端选区出现时显示悬浮高亮按钮", [ios.hasBtn(), ios.btnClasses.has("is-visible")], [true, true]);
+
+    // iOS 在 pointerdown 之前先清空选区 -> 随后点选区内仍触发高亮
+    ios.setRange(null);
+    ios.fireDoc("selectionchange");
+    check("选区被清空后悬浮按钮隐藏", ios.btnClasses.has("is-visible"), false);
+    ios.fireWin("pointerdown", makeEv(iosTarget, { pointerType: "touch", clientX: 120, clientY: 110 }));
+    const iUp = makeEv(iosTarget, { pointerType: "touch", clientX: 121, clientY: 110 });
+    ios.fireWin("pointerup", iUp);
+    ios.fireWin("touchend", makeEv(iosTarget, { changedTouches: [{ clientX: 121, clientY: 110 }] }));
+    check("iOS 提前清空选区后轻点原选区仍完成高亮", [iUp.defaultPrevented, ios.calls.length, ios.calls[0]?.selected?.endOffset], [true, 1, 21]);
+
+    // 再次选中并直接点击悬浮「高亮」按钮 -> 稳定高亮且隐藏按钮
+    ios.setRange(mkIosRange(12));
+    ios.fireDoc("selectionchange");
+    const bEnd = makeEv({}, {});
+    ios.fireBtn("touchend", bEnd);
+    check("点击悬浮高亮按钮完成短语高亮并隐藏按钮", [bEnd.defaultPrevented, ios.btnClasses.has("is-visible"), ios.calls.length, ios.calls[1]?.selected?.endOffset], [true, false, 2, 12]);
+  } finally {
+    global.window = origWindow;
+    global.document = origDocument;
+    obsidianStub.Platform.isMobile = origIsMobile;
+  }
+}
+checkMobileReadingDoubleTapGuard();
+
+async function checkAdverbLookup() {
+  const { candidates } = require("./src/hd/library");
+  for (const adv of ["rapidly", "steadily", "dramatically", "regrettably", "simply", "duly", "hardly", "lately"]) {
+    check(`副词 ${adv} 不转为形容词候选`, candidates(adv), [adv]);
+  }
+  const PluginClass = require("./main.js");
+  const plugin = new PluginClass();
+  const path = "06. reading/example.md";
+  const wordPath = "02. word/a. test.md";
+  const table = (header, rows) => `| ${header} |\n| --- | --- | --- |\n${rows}`;
+  plugin.fileEntries = new Map([
+    [path, parseTables(table("单词 | 短语 | 释义", "| rapid | a **rapid** rise | adj. 迅速的 |"), path)],
+    [wordPath, parseTables(table("单词 | 短语 | 拆解", "| rapid | **rapid** growth | adj. ==迅速的== |"), wordPath)],
+  ]);
+  check("副词高亮不借用本篇形容词", plugin.lookup("rapidly", path, "Prices rose rapidly.", true), null);
+  check("副词高亮不借用中央词库形容词", plugin.lookup("rapidly", path, "Prices rose rapidly."), null);
+
+  const dictPlugin = new PluginClass();
+  dictPlugin.app = {
+    vault: {
+      adapter: {
+        exists: async () => true,
+        read: async (p) => {
+          if (p.includes("01. 牛津高阶") && p.endsWith("/r.json")) {
+            return JSON.stringify({
+              rapid: { ph: "ˈræpɪd", zh: "adj. 迅速的", en: "adj. happening quickly" },
+              rapidly: { ph: "ˈræpɪdli", zh: "adv. 迅速地", en: "adv. very quickly" },
+            });
+          }
+          if (p.includes("01. 牛津高阶") && p.endsWith("/d.json")) {
+            return JSON.stringify({
+              due: { ph: "djuː", zh: "adj. 应得的", en: "adj. expected" },
+              duly: { ph: "ˈdjuːli", zh: "adv. 适当地; 按时地", en: "adv. in the correct way" },
+            });
+          }
+          return "{}";
+        },
+      },
+    },
+  };
+  const rapidRes = await dictPlugin.lookupDictionary("rapidly");
+  check("词典查询 -ly 副词直接命中副词词条", rapidRes?.word, "rapidly");
+  const dulyRes = await dictPlugin.lookupDictionary("duly");
+  check("词典查询 duly 直接命中副词词条", dulyRes?.word, "duly");
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));

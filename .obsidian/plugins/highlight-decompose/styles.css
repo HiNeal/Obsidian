@@ -993,3 +993,29 @@ body div:is(.markdown-preview-view, .is-live-preview, .markdown-source-view) tab
 body.is-mobile .notice-container {
   display: none !important;
 }
+
+/* 移动端阅读视图选中多词时的轻量悬浮「高亮」按钮 */
+.hd-mobile-hl-btn {
+  position: fixed;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 999px;
+  background: var(--interactive-accent, #7c3aed);
+  color: var(--text-on-accent, #ffffff);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.hd-mobile-hl-btn.is-visible {
+  display: inline-flex;
+}

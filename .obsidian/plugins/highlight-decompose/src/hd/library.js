@@ -151,16 +151,8 @@ function candidates(text) {
   add(({ mice: "mouse", children: "child", men: "man", women: "woman", teeth: "tooth", feet: "foot",
     geese: "goose", oxen: "ox", phenomena: "phenomenon", criteria: "criterion", stimuli: "stimulus",
     hypotheses: "hypothesis", knives: "knife", wives: "wife", calves: "calf",
-    overtook: "overtake", overtaken: "overtake", spun: "spin", stuck: "stick", misled: "mislead", woven: "weave", wove: "weave", felt: "feel", sawn: "saw", done: "do", did: "do", duly: "due", blown: "blow", blew: "blow", bacteria: "bacterium", rebuilt: "rebuild", drawn: "draw", drew: "draw",
+    overtook: "overtake", overtaken: "overtake", spun: "spin", stuck: "stick", misled: "mislead", woven: "weave", wove: "weave", felt: "feel", sawn: "saw", done: "do", did: "do", blown: "blow", blew: "blow", bacteria: "bacterium", rebuilt: "rebuild", drawn: "draw", drew: "draw",
     spoilt: "spoil", rethought: "rethink", fishermen: "fisherman" })[t]);
-  // 文章高亮的副词常指向形容词词头: rapidly→rapid, steadily→steady, dramatically→dramatic, regrettably→regrettable。
-  if (!/\s/.test(t) && t.length > 4 && t.endsWith("ly")) {
-    if (t.endsWith("tly") || t.endsWith("bly") || t.endsWith("ply")) add(t.slice(0, -1) + "e");
-    if (t.endsWith("ically")) add(t.slice(0, -4));
-    if (t.endsWith("ily")) add(t.slice(0, -3) + "y");
-    if (t.endsWith("ably") || t.endsWith("ibly")) add(t.slice(0, -1) + "e");
-    add(t.slice(0, -2));
-  }
   if (t.endsWith("ies") || t.endsWith("ied")) add(t.slice(0, -3) + "y");
   if (t.endsWith("es")) add(t.slice(0, -2));
   if (t.endsWith("s")) add(t.slice(0, -1));

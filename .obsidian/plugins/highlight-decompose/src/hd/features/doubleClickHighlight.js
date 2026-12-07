@@ -1,4 +1,125 @@
+const { Platform } = require("obsidian");
 const { isInScope } = require("../../shared/notes");
+
+const MOBILE_GUARD_SKIP_SELECTOR = [
+  "a",
+  "button",
+  "input",
+  "textarea",
+  "select",
+  "summary",
+  ".task-list-item-checkbox",
+  ".audio-playback-btn",
+  ".hd-tooltip",
+  ".hd-mobile-hl-btn",
+  ".collapse-indicator",
+  ".copy-code-button",
+  ".edit-block-button",
+  ".metadata-container",
+  ".frontmatter-container",
+  ".cm-editor",
+].join(", ");
+
+function toElement(target) {
+  return target?.nodeType === 1 ? target : target?.parentElement || null;
+}
+
+// 移动端阅读视图双击拦截状态机: 防止 Obsidian 移动端内置的「双击进编辑并弹键盘」,
+// 同时保留单击/滚动/长按选字, 并在两次快速轻点时通知调用方执行高亮。
+function createMobileReadingDoubleTapState(options = {}) {
+  const moveLimit = options.moveLimit ?? 14;
+  const maxTapDuration = options.maxTapDuration ?? 350;
+  const doubleTapDelay = options.doubleTapDelay ?? 450;
+  const doubleTapDistance = options.doubleTapDistance ?? 36;
+  const passedTapGuardDelay = options.passedTapGuardDelay ?? 500;
+  const swallowAfterMs = options.swallowAfterMs ?? 500;
+  let active = null;
+  let lastTap = null;
+  let lastPassedTap = null;
+  let swallowUntil = 0;
+  let swallowPreview = null;
+
+  return {
+    start({ previewEl, x, y, time, target }) {
+      if (active && !active.resolved && active.previewEl === previewEl && Math.abs(time - active.time) <= 80) return;
+      swallowUntil = 0;
+      swallowPreview = null;
+      active = { previewEl, x, y, time, moved: false, target, resolved: false, blocked: false };
+    },
+    move({ x, y }) {
+      if (!active || active.resolved) return;
+      if (Math.hypot(x - active.x, y - active.y) > moveLimit) active.moved = true;
+    },
+    cancel() {
+      active = null;
+    },
+    swallow(previewEl, time) {
+      active = null;
+      lastTap = null;
+      swallowUntil = time + swallowAfterMs;
+      swallowPreview = previewEl;
+    },
+    shouldSwallowFollowup(previewEl, time) {
+      return Boolean(previewEl && swallowPreview === previewEl && time <= swallowUntil);
+    },
+    end({ previewEl, x, y, time, isTouchEnd = false }) {
+      if (!active) {
+        return { block: false, highlight: false, coords: null };
+      }
+      if (active.resolved) {
+        const block = active.blocked;
+        if (isTouchEnd) active = null;
+        return { block, highlight: false, coords: null };
+      }
+      active.resolved = true;
+      const isTap = !active.moved
+        && active.previewEl === previewEl
+        && Math.hypot(x - active.x, y - active.y) <= moveLimit
+        && (time - active.time) <= maxTapDuration;
+      if (!isTap) {
+        lastTap = null;
+        active.blocked = false;
+        if (isTouchEnd) active = null;
+        return { block: false, highlight: false, coords: null };
+      }
+      const isDoubleTap = Boolean(
+        lastTap
+        && lastTap.previewEl === previewEl
+        && (time - lastTap.time) <= doubleTapDelay
+        && Math.hypot(x - lastTap.x, y - lastTap.y) <= doubleTapDistance
+      );
+      if (isDoubleTap) {
+        lastTap = null;
+        swallowUntil = time + swallowAfterMs;
+        swallowPreview = previewEl;
+        active.blocked = true;
+        if (isTouchEnd) active = null;
+        return { block: true, highlight: true, coords: { x, y } };
+      }
+      // 3 连击时第 2 下已被拦截, 需同样吞掉同位置第 3 下, 避免 Obsidian 把第 1 下与第 3 下配成双击进编辑。
+      const tooCloseToPassed = Boolean(
+        !lastTap
+        && lastPassedTap
+        && lastPassedTap.previewEl === previewEl
+        && (time - lastPassedTap.time) <= passedTapGuardDelay
+        && Math.hypot(x - lastPassedTap.x, y - lastPassedTap.y) <= doubleTapDistance
+      );
+      if (tooCloseToPassed) {
+        lastTap = { previewEl, x, y, time };
+        swallowUntil = time + swallowAfterMs;
+        swallowPreview = previewEl;
+        active.blocked = true;
+        if (isTouchEnd) active = null;
+        return { block: true, highlight: false, coords: null };
+      }
+      lastTap = { previewEl, x, y, time };
+      lastPassedTap = { previewEl, x, y, time };
+      active.blocked = false;
+      if (isTouchEnd) active = null;
+      return { block: false, highlight: false, coords: null };
+    },
+  };
+}
 
 // 双击正文切换所在高亮, 选中后点击只添加高亮, 不改动词表评分与表格编辑交互。
 function wordRange(text, offset) {
@@ -40,8 +161,13 @@ function selectionChanges(text, range) {
   }
   return changes;
 }
-function pointInsideRange(range, event) {
-  return [...range.getClientRects()].some(r => event.clientX >= r.left && event.clientX <= r.right && event.clientY >= r.top && event.clientY <= r.bottom);
+function pointInsideRange(range, event, pad = 0) {
+  return [...range.getClientRects()].some(r =>
+    event.clientX >= r.left - pad
+    && event.clientX <= r.right + pad
+    && event.clientY >= r.top - pad
+    && event.clientY <= r.bottom + pad
+  );
 }
 
 // 阅读视图的正文不包含高亮和加粗标记。保留每个可见字符的源码位置,
@@ -81,11 +207,13 @@ class DoubleClickHighlightMethods {
   setupDoubleClickHighlight() {
     this.register(() => this.doubleClickScrollCleanup?.());
     const context = (event) => {
-      const el = event.target?.closest?.('.markdown-source-view, .markdown-preview-view');
-      if (!el || event.target.closest('table, pre, code, a, button, input, textarea, .internal-embed, .cm-formatting, .cm-inline-code, .cm-hmd-codeblock')) return null;
+      const target = toElement(event.target);
+      const el = target?.closest?.('.markdown-source-view, .markdown-preview-view');
+      if (!el || target.closest('table, pre, code, a, button, input, textarea, .internal-embed, .cm-formatting, .cm-inline-code, .cm-hmd-codeblock')) return null;
       const leaf = this.app.workspace.getLeavesOfType('markdown').find(l => l.view.containerEl.contains(el));
       return leaf?.view.file && isInScope(leaf.view.file) ? { view: leaf.view, el } : null;
     };
+    if (Platform.isMobile) this.setupMobileReadingDoubleTapGuard(context);
     let pendingSelection = null;
     this.registerDomEvent(document, 'mousedown', event => {
       pendingSelection = null;
@@ -148,6 +276,338 @@ class DoubleClickHighlightMethods {
     }, true);
   }
 
+  // 仅移动端阅读视图生效: 全局拦截 Obsidian 原生「双击进编辑并弹键盘」,
+  // 作用域内正文支持双击高亮与选区高亮(兼顾 iOS 在点击前清空选区或吞掉选区内点击), 不影响桌面端与编辑模式。
+  setupMobileReadingDoubleTapGuard(context) {
+    const guard = createMobileReadingDoubleTapState();
+    const SELECTION_GRACE_MS = 450;
+    let pendingSelection = null;
+    let savedSelection = null;
+    let mobileHlBtn = null;
+
+    const guardedPreview = (target) => {
+      const el = toElement(target);
+      if (!el) return null;
+      const previewEl = el.closest?.('.markdown-preview-view');
+      if (!previewEl || el.closest(MOBILE_GUARD_SKIP_SELECTOR)) return null;
+      // 表格点读行已由 audio/plugin.js 完整接管并防弹键盘, 不影响快速连点重播音频。
+      const td = el.closest?.('td');
+      if (td && (td.hasAttribute('data-audio-bound') || td.closest('tr')?.querySelector('td[data-audio-bound]'))) return null;
+      const leaf = this.app.workspace.getLeavesOfType('markdown').find(l => l.view.containerEl.contains(previewEl));
+      if (!leaf || leaf.view.getMode?.() !== 'preview') return null;
+      return { previewEl, view: leaf.view };
+    };
+    const blockEvent = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+    };
+    const hideMobileHlBtn = () => {
+      if (mobileHlBtn) mobileHlBtn.classList.remove('is-visible');
+    };
+    const ensureMobileHlBtn = () => {
+      if (mobileHlBtn || typeof document?.createElement !== 'function' || !document.body) return mobileHlBtn;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'hd-mobile-hl-btn';
+      btn.textContent = '高亮';
+      const triggerHighlight = (event) => {
+        blockEvent(event);
+        const saved = savedSelection;
+        savedSelection = null;
+        pendingSelection = null;
+        hideMobileHlBtn();
+        if (!saved || saved.ctx.view.getMode?.() !== 'preview') return;
+        guard.swallow(saved.previewEl, Date.now());
+        this.hide?.();
+        this.highlightDoubleClickedWord({ clientX: 0, clientY: 0 }, saved.ctx, saved.range)
+          .catch(error => console.error('[HighlightDecompose] Mobile button selection highlight failed', error));
+        saved.ctx.el.ownerDocument.defaultView?.getSelection()?.removeAllRanges();
+      };
+      // 按下按钮自身时阻止默认行为, 防止 iOS 先把选区清掉。
+      this.registerDomEvent(btn, 'touchstart', (event) => { blockEvent(event); }, { passive: false });
+      this.registerDomEvent(btn, 'touchend', triggerHighlight, { passive: false });
+      this.registerDomEvent(btn, 'click', triggerHighlight);
+      document.body.appendChild(btn);
+      this.register(() => btn.remove());
+      mobileHlBtn = btn;
+      return btn;
+    };
+    const positionMobileHlBtn = (range) => {
+      const btn = ensureMobileHlBtn();
+      if (!btn || !range) return;
+      const rawRects = typeof range.getClientRects === 'function' ? [...range.getClientRects()] : [];
+      const rects = rawRects.filter(r => r.width > 0 || r.height > 0);
+      if (!rects.length && typeof range.getBoundingClientRect === 'function') {
+        const b = range.getBoundingClientRect();
+        if (b && (b.width > 0 || b.height > 0)) rects.push(b);
+      }
+      if (!rects.length) { hideMobileHlBtn(); return; }
+      let minTop = Infinity;
+      let maxBottom = -Infinity;
+      let sumLeft = Infinity;
+      let sumRight = -Infinity;
+      for (const r of rects) {
+        if (r.top < minTop) minTop = r.top;
+        if (r.bottom > maxBottom) maxBottom = r.bottom;
+        if (r.left < sumLeft) sumLeft = r.left;
+        if (r.right > sumRight) sumRight = r.right;
+      }
+      const last = rects[rects.length - 1];
+      const anchorX = rects.length === 1 ? (last.left + last.right) / 2 : (sumLeft + sumRight) / 2;
+      btn.classList.add('is-visible');
+      const bw = btn.offsetWidth || 56;
+      const bh = btn.offsetHeight || 30;
+      const vw = window.innerWidth || 390;
+      const vh = window.innerHeight || 844;
+      const left = Math.max(12, Math.min(vw - bw - 12, Math.round(anchorX - bw / 2)));
+      let top = Math.round(maxBottom + 14);
+      if (top + bh > vh - 24) top = Math.max(12, Math.round(minTop - bh - 14));
+      btn.style.left = `${left}px`;
+      btn.style.top = `${top}px`;
+    };
+    const syncSavedSelection = () => {
+      const selection = document.defaultView?.getSelection?.() || window.getSelection?.();
+      if (!selection?.rangeCount || selection.isCollapsed) {
+        if (savedSelection && !savedSelection.clearedAt) savedSelection.clearedAt = Date.now();
+        hideMobileHlBtn();
+        return;
+      }
+      const range = selection.getRangeAt(0);
+      if (!range.toString().trim()) {
+        if (savedSelection && !savedSelection.clearedAt) savedSelection.clearedAt = Date.now();
+        hideMobileHlBtn();
+        return;
+      }
+      const commonEl = toElement(range.commonAncestorContainer);
+      const hit = guardedPreview(commonEl);
+      const ctx = hit && context({ target: commonEl });
+      if (!hit || !ctx || ctx.view.getMode?.() !== 'preview' || !ctx.el.contains(range.commonAncestorContainer)) {
+        savedSelection = null;
+        hideMobileHlBtn();
+        return;
+      }
+      savedSelection = {
+        previewEl: hit.previewEl,
+        ctx,
+        range: range.cloneRange(),
+        startContainer: range.startContainer,
+        startOffset: range.startOffset,
+        endContainer: range.endContainer,
+        endOffset: range.endOffset,
+        updatedAt: Date.now(),
+        clearedAt: 0,
+      };
+      positionMobileHlBtn(savedSelection.range);
+    };
+    const matchingSavedSelection = (previewEl, x, y, now) => {
+      if (!savedSelection || savedSelection.previewEl !== previewEl) return null;
+      if (savedSelection.clearedAt && (now - savedSelection.clearedAt) > SELECTION_GRACE_MS) return null;
+      if (!pointInsideRange(savedSelection.range, { clientX: x, clientY: y }, 10)) return null;
+      return savedSelection;
+    };
+    this.registerDomEvent(document, 'selectionchange', syncSavedSelection);
+    this.registerDomEvent(window, 'scroll', () => {
+      if (savedSelection && !savedSelection.clearedAt) positionMobileHlBtn(savedSelection.range);
+      else hideMobileHlBtn();
+    }, { capture: true, passive: true });
+    if (this.app?.workspace?.on) {
+      this.registerEvent(this.app.workspace.on('active-leaf-change', () => { savedSelection = null; hideMobileHlBtn(); }));
+      this.registerEvent(this.app.workspace.on('file-open', () => { savedSelection = null; hideMobileHlBtn(); }));
+    }
+
+    // iOS 在点击选区时可能先触发 selectionchange 清空选区再派发 pointerdown/touchstart,
+    // 优先取当前选区, 若刚被 iOS 清空则回退到 selectionchange 快照; 不 preventDefault, 不影响拖蓝点手柄。
+    const captureSelection = (event, hit, x, y, now) => {
+      if (pendingSelection && !pendingSelection.resolved && pendingSelection.previewEl === hit.previewEl && Math.abs(now - pendingSelection.time) <= 80) return;
+      pendingSelection = null;
+      const ctx = context(event);
+      if (!ctx || ctx.view.getMode?.() !== 'preview') return;
+      const selection = ctx.el.ownerDocument.defaultView?.getSelection();
+      let source = null;
+      if (selection?.rangeCount && !selection.isCollapsed) {
+        const range = selection.getRangeAt(0);
+        if (ctx.el.contains(range.commonAncestorContainer) && pointInsideRange(range, { clientX: x, clientY: y }, 10)) {
+          source = {
+            ctx,
+            range: range.cloneRange(),
+            startContainer: range.startContainer,
+            startOffset: range.startOffset,
+            endContainer: range.endContainer,
+            endOffset: range.endOffset,
+          };
+        }
+      } else {
+        const saved = matchingSavedSelection(hit.previewEl, x, y, now);
+        if (saved) source = saved;
+      }
+      if (!source) return;
+      pendingSelection = {
+        previewEl: hit.previewEl,
+        ctx: source.ctx,
+        range: source.range.cloneRange ? source.range.cloneRange() : source.range,
+        startContainer: source.startContainer,
+        startOffset: source.startOffset,
+        endContainer: source.endContainer,
+        endOffset: source.endOffset,
+        x,
+        y,
+        time: now,
+        moved: false,
+        resolved: false,
+        blocked: false,
+      };
+    };
+    const tryFinishSelectionTap = (event, hit, x, y, now, isTouchEnd) => {
+      const pending = pendingSelection;
+      if (!pending) return false;
+      if (pending.resolved) {
+        const wasBlocked = pending.blocked;
+        if (isTouchEnd) pendingSelection = null;
+        if (wasBlocked) blockEvent(event);
+        return wasBlocked;
+      }
+      pending.resolved = true;
+      const isCleanTap = !pending.moved
+        && pending.previewEl === hit.previewEl
+        && Math.hypot(x - pending.x, y - pending.y) <= 14
+        && (now - pending.time) <= 350;
+      const curSel = pending.ctx.el.ownerDocument.defaultView?.getSelection();
+      const curRange = curSel?.rangeCount && !curSel.isCollapsed ? curSel.getRangeAt(0) : null;
+      const resized = Boolean(curRange && (
+        curRange.startContainer !== pending.startContainer
+        || curRange.startOffset !== pending.startOffset
+        || curRange.endContainer !== pending.endContainer
+        || curRange.endOffset !== pending.endOffset
+      ));
+      if (!isCleanTap || resized) {
+        pending.blocked = false;
+        if (resized) guard.cancel();
+        if (isTouchEnd) pendingSelection = null;
+        return false;
+      }
+      pending.blocked = true;
+      savedSelection = null;
+      hideMobileHlBtn();
+      guard.swallow(hit.previewEl, now);
+      blockEvent(event);
+      this.hide?.();
+      this.highlightDoubleClickedWord({ clientX: x, clientY: y }, pending.ctx, pending.range)
+        .catch(error => console.error('[HighlightDecompose] Mobile selection highlight failed', error));
+      curSel?.removeAllRanges();
+      if (isTouchEnd) pendingSelection = null;
+      return true;
+    };
+    const finishTap = (event, x, y, isTouchEnd) => {
+      if (event.defaultPrevented) {
+        if (isTouchEnd) { guard.cancel(); pendingSelection = null; }
+        return;
+      }
+      const hit = guardedPreview(event.target);
+      if (!hit) {
+        if (isTouchEnd) { guard.cancel(); pendingSelection = null; }
+        return;
+      }
+      const now = Date.now();
+      if (tryFinishSelectionTap(event, hit, x, y, now, isTouchEnd)) return;
+      const result = guard.end({ previewEl: hit.previewEl, x, y, time: now, isTouchEnd });
+      if (!result.block) return;
+      blockEvent(event);
+      hit.previewEl.ownerDocument.defaultView?.getSelection()?.removeAllRanges();
+      if (!result.highlight) return;
+      this.hide?.();
+      const ctx = context(event);
+      if (!ctx || ctx.view.getMode?.() !== 'preview') return;
+      this.highlightDoubleClickedWord({ clientX: result.coords.x, clientY: result.coords.y }, ctx)
+        .catch(error => console.error('[HighlightDecompose] Mobile double tap highlight failed', error));
+    };
+
+    this.registerDomEvent(window, 'pointerdown', (event) => {
+      if (event.pointerType !== 'touch') return;
+      const hit = guardedPreview(event.target);
+      if (!hit) { guard.cancel(); pendingSelection = null; return; }
+      const now = Date.now();
+      captureSelection(event, hit, event.clientX, event.clientY, now);
+      guard.start({ previewEl: hit.previewEl, x: event.clientX, y: event.clientY, time: now, target: event.target });
+    }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'touchstart', (event) => {
+      if (!event.touches || event.touches.length !== 1) { guard.cancel(); pendingSelection = null; return; }
+      const hit = guardedPreview(event.target);
+      if (!hit) { guard.cancel(); pendingSelection = null; return; }
+      const t = event.touches[0];
+      const now = Date.now();
+      captureSelection(event, hit, t.clientX, t.clientY, now);
+      guard.start({ previewEl: hit.previewEl, x: t.clientX, y: t.clientY, time: now, target: event.target });
+    }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'pointermove', (event) => {
+      if (event.pointerType !== 'touch') return;
+      if (pendingSelection && !pendingSelection.resolved && Math.hypot(event.clientX - pendingSelection.x, event.clientY - pendingSelection.y) > 14) {
+        pendingSelection.moved = true;
+      }
+      guard.move({ x: event.clientX, y: event.clientY });
+    }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'touchmove', (event) => {
+      if (!event.touches || event.touches.length !== 1) { guard.cancel(); pendingSelection = null; return; }
+      const t = event.touches[0];
+      if (pendingSelection && !pendingSelection.resolved && Math.hypot(t.clientX - pendingSelection.x, t.clientY - pendingSelection.y) > 14) {
+        pendingSelection.moved = true;
+      }
+      guard.move({ x: t.clientX, y: t.clientY });
+    }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'pointercancel', () => { guard.cancel(); pendingSelection = null; }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'touchcancel', () => { guard.cancel(); pendingSelection = null; }, { capture: true, passive: true });
+    this.registerDomEvent(window, 'pointerup', (event) => {
+      if (event.pointerType !== 'touch') return;
+      finishTap(event, event.clientX, event.clientY, false);
+    }, { capture: true });
+    this.registerDomEvent(window, 'touchend', (event) => {
+      const t = event.changedTouches?.[0];
+      if (!t) { guard.cancel(); return; }
+      finishTap(event, t.clientX, t.clientY, true);
+    }, { capture: true, passive: false });
+
+    const swallowFollowup = (event) => {
+      const hit = guardedPreview(event.target);
+      if (!hit) return;
+      const now = Date.now();
+      if (guard.shouldSwallowFollowup(hit.previewEl, now) || (event.type === 'click' && event.detail >= 2)) {
+        blockEvent(event);
+        return;
+      }
+      // iOS 偶尔在点选区时发 touchcancel 吞掉 touchend, 但仍会补发一次 click。
+      if (event.type === 'click' && event.detail === 1) {
+        const saved = matchingSavedSelection(hit.previewEl, event.clientX, event.clientY, now);
+        if (saved) {
+          savedSelection = null;
+          pendingSelection = null;
+          hideMobileHlBtn();
+          guard.swallow(hit.previewEl, now);
+          blockEvent(event);
+          this.hide?.();
+          this.highlightDoubleClickedWord(event, saved.ctx, saved.range)
+            .catch(error => console.error('[HighlightDecompose] Mobile click selection highlight failed', error));
+          saved.ctx.el.ownerDocument.defaultView?.getSelection()?.removeAllRanges();
+        }
+      }
+    };
+    for (const type of ['mousedown', 'mouseup', 'click']) {
+      this.registerDomEvent(window, type, swallowFollowup, { capture: true });
+    }
+    this.registerDomEvent(window, 'dblclick', (event) => {
+      const hit = guardedPreview(event.target);
+      if (!hit) return;
+      const alreadyHandled = guard.shouldSwallowFollowup(hit.previewEl, Date.now());
+      blockEvent(event);
+      hit.previewEl.ownerDocument.defaultView?.getSelection()?.removeAllRanges();
+      if (alreadyHandled) return;
+      this.hide?.();
+      const ctx = context(event);
+      if (!ctx || ctx.view.getMode?.() !== 'preview') return;
+      this.highlightDoubleClickedWord(event, ctx)
+        .catch(error => console.error('[HighlightDecompose] Mobile dblclick highlight failed', error));
+    }, { capture: true });
+  }
+
   async highlightDoubleClickedWord(event, { view, el }, selected = null) {
     const cm = view.getMode() === 'source' && view.editor?.cm;
     if (cm) {
@@ -189,7 +649,8 @@ class DoubleClickHighlightMethods {
       const caret = doc.caretRangeFromPoint(event.clientX, event.clientY);
       if (!caret || caret.startContainer.nodeType !== 3) return;
       const node = caret.startContainer;
-      const range = wordRange(node.nodeValue, caret.startOffset);
+      const range = wordRange(node.nodeValue, caret.startOffset)
+        || (caret.startOffset > 0 && caret.startOffset === node.nodeValue.length ? wordRange(node.nodeValue, caret.startOffset - 1) : null);
       const block = node.parentElement.closest('p, h1, h2, h3, h4, h5, h6');
       if (!range || !block || !el.contains(block)) return;
       const prefix = doc.createRange();
@@ -226,4 +687,4 @@ class DoubleClickHighlightMethods {
     doc.defaultView.getSelection()?.removeAllRanges();
   }
 }
-module.exports = { DoubleClickHighlightMethods, wordRange, highlightChange, toggleHighlightChange, selectionChanges, previewHighlightChanges };
+module.exports = { DoubleClickHighlightMethods, wordRange, highlightChange, toggleHighlightChange, selectionChanges, previewHighlightChanges, createMobileReadingDoubleTapState, MOBILE_GUARD_SKIP_SELECTOR };

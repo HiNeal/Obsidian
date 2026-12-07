@@ -31,6 +31,7 @@ function articleFallback(local, text) {
   const words = wordsOf(text);
   const target = words.join(" ");
   if (!target) return null;
+  const advOnly = words.length === 1 && words[0].length > 4 && words[0].endsWith("ly");
   const forms = parts(words).flatMap(w => candidates(w));
   const has = h => forms.some(t => sameRoot(h, t));
   let best = null, bestScore = 0;
@@ -39,6 +40,7 @@ function articleFallback(local, text) {
     const content = head.filter(w => !STOP.has(w));
     const shared = content.filter(has).length;
     const inSentence = (" " + wordsOf(e.chunk).join(" ") + " ").includes(" " + target + " ");
+    if (advOnly && !inSentence && !head.some(w => w.endsWith("ly"))) continue;
     const covered = content.length > 0 && shared === content.length;
     const insideHead = inSentence && words.every(w => STOP.has(w) || head.includes(w));
     if (!((inSentence && shared) || covered || insideHead)) continue;
