@@ -1,5 +1,6 @@
 const { readingNotePath, questionBlanks } = require("../reading");
 const { articleHighlightSetting, articleModule, isInScope } = require("../../shared/notes");
+const { orderHeaderActions } = require("./scoreSort");
 
 // 「原文展示高亮」「题目展示高亮」: 听力、阅读各两个开关。开启时持续显示, 关闭时仅悬停显示。
 // 悬浮卡片与朗读照常工作, 其他笔记不受影响。
@@ -78,6 +79,7 @@ class HighlightVisibilityMethods {
         act.dataset.hdPath = path;
         require("obsidian").setIcon(act, hidden ? "eye-off" : "eye");
         act.setAttribute("aria-label", hidden ? "显示原文高亮" : "隐藏原文高亮");
+        orderHeaderActions(view);
       }
       const questionShown = false;
       el.classList.toggle(QUESTION_SHOWN_CLASS, questionShown);

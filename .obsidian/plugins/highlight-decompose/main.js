@@ -4432,6 +4432,7 @@ module.exports = { createAudioBtn, getAudioBindingText, fastStringHash, pairChun
 "hd/features/highlightVisibility": function (module, exports, require) {
 const { readingNotePath, questionBlanks } = require("../reading");
 const { articleHighlightSetting, articleModule, isInScope } = require("../../shared/notes");
+const { orderHeaderActions } = require("./scoreSort");
 
 // 「原文展示高亮」「题目展示高亮」: 听力、阅读各两个开关。开启时持续显示, 关闭时仅悬停显示。
 // 悬浮卡片与朗读照常工作, 其他笔记不受影响。
@@ -4510,6 +4511,7 @@ class HighlightVisibilityMethods {
         act.dataset.hdPath = path;
         require("obsidian").setIcon(act, hidden ? "eye-off" : "eye");
         act.setAttribute("aria-label", hidden ? "显示原文高亮" : "隐藏原文高亮");
+        orderHeaderActions(view);
       }
       const questionShown = false;
       el.classList.toggle(QUESTION_SHOWN_CLASS, questionShown);
@@ -4533,6 +4535,22 @@ function mayHaveScoreTable(view, path) {
   if (!isInScope(path)) return false;
   if (SCORE_SORT_ROOT.test(path) || isPluginExcludedNote(path)) return true;
   return Boolean(view?.containerEl?.querySelector?.("table[data-hd-has-score]"));
+}
+
+// 锁定标题栏自定义按钮从左到右的顺序: 眼睛 → 排序 → 单词卡 (无论插件加载先后)。
+function orderHeaderActions(view) {
+  const eye = view?.hdHlAction;
+  const sort = view?.hdScoreSortAction;
+  const card = view?.mcCardAction;
+  if (sort && card && sort.parentElement && card.parentElement === sort.parentElement
+      && (sort.compareDocumentPosition(card) & Node.DOCUMENT_POSITION_PRECEDING)) {
+    sort.parentElement.insertBefore(sort, card);
+  }
+  const next = (sort && sort.parentElement === eye?.parentElement ? sort : null)
+    || (card && card.parentElement === eye?.parentElement ? card : null);
+  if (eye && next && (eye.compareDocumentPosition(next) & Node.DOCUMENT_POSITION_PRECEDING)) {
+    eye.parentElement.insertBefore(eye, next);
+  }
 }
 
 class ScoreSortMethods {
@@ -4588,12 +4606,7 @@ class ScoreSortMethods {
       }
       const act = view.hdScoreSortAction;
       if (!act) continue;
-      // 无论插件加载先后, 排序按钮始终排在「单词卡」按钮左侧。
-      const cardAct = view.mcCardAction;
-      if (cardAct && cardAct.parentElement === act.parentElement
-          && (act.compareDocumentPosition(cardAct) & Node.DOCUMENT_POSITION_PRECEDING)) {
-        act.parentElement.insertBefore(act, cardAct);
-      }
+      orderHeaderActions(view);
       act.toggleClass("hd-score-sort-action-hidden", !visible);
       act.toggleClass("is-active", enabled);
       if (act.dataset.hdSortIcon !== iconName) {
@@ -4615,7 +4628,7 @@ class ScoreSortMethods {
   }
 }
 
-module.exports = { ScoreSortMethods, mayHaveScoreTable };
+module.exports = { ScoreSortMethods, mayHaveScoreTable, orderHeaderActions };
 
 },
 "hd/features/tableScoreEdit": function (module, exports, require) {

@@ -12,6 +12,22 @@ function mayHaveScoreTable(view, path) {
   return Boolean(view?.containerEl?.querySelector?.("table[data-hd-has-score]"));
 }
 
+// 锁定标题栏自定义按钮从左到右的顺序: 眼睛 → 排序 → 单词卡 (无论插件加载先后)。
+function orderHeaderActions(view) {
+  const eye = view?.hdHlAction;
+  const sort = view?.hdScoreSortAction;
+  const card = view?.mcCardAction;
+  if (sort && card && sort.parentElement && card.parentElement === sort.parentElement
+      && (sort.compareDocumentPosition(card) & Node.DOCUMENT_POSITION_PRECEDING)) {
+    sort.parentElement.insertBefore(sort, card);
+  }
+  const next = (sort && sort.parentElement === eye?.parentElement ? sort : null)
+    || (card && card.parentElement === eye?.parentElement ? card : null);
+  if (eye && next && (eye.compareDocumentPosition(next) & Node.DOCUMENT_POSITION_PRECEDING)) {
+    eye.parentElement.insertBefore(eye, next);
+  }
+}
+
 class ScoreSortMethods {
   setupScoreSortAction() {
     const { workspace } = this.app;
@@ -65,12 +81,7 @@ class ScoreSortMethods {
       }
       const act = view.hdScoreSortAction;
       if (!act) continue;
-      // 无论插件加载先后, 排序按钮始终排在「单词卡」按钮左侧。
-      const cardAct = view.mcCardAction;
-      if (cardAct && cardAct.parentElement === act.parentElement
-          && (act.compareDocumentPosition(cardAct) & Node.DOCUMENT_POSITION_PRECEDING)) {
-        act.parentElement.insertBefore(act, cardAct);
-      }
+      orderHeaderActions(view);
       act.toggleClass("hd-score-sort-action-hidden", !visible);
       act.toggleClass("is-active", enabled);
       if (act.dataset.hdSortIcon !== iconName) {
@@ -92,4 +103,4 @@ class ScoreSortMethods {
   }
 }
 
-module.exports = { ScoreSortMethods, mayHaveScoreTable };
+module.exports = { ScoreSortMethods, mayHaveScoreTable, orderHeaderActions };
