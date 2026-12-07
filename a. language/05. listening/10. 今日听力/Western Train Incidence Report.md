@@ -97,6 +97,8 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| passenger | n. **乘客**, 旅客; 白吃饭的人, 闲散人员 | coach A is for smoking **passengers** | 0 |
+| buffet | n. 自助餐; (火车)饮食柜台, (车站)快餐部; **(火车)餐车**; 餐具柜<br><br>v. 打来打去, 推来搡去 | must be the **buffet** car | 0 |
 
 # 短语
 

@@ -41,6 +41,19 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 | skin | n. 皮肤(兽皮, 皮囊); 果皮(肠衣, 奶皮, 外壳); 皮肤主题<br><br>v. 剥皮(擦破); 诈骗; 长新皮 | issues affecting human **skin** | 0 |
 | cooking | n. 烹饪(饭菜, 烹饪用的) | especially in **cooking** | 0 |
 
+| 单词 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| crucial | adj. 至关重要的, 关键性的 | at the **crucial** role | 0 |
+| aspect | n. **方面**, 层面; 样子, 外观, 外表; 朝向, 方位; (动词的)体(如表示动作等发生一次或多次, 已完成或正在进行) | mark on various **aspects** of human culture | 0 |
+| durability | n. 耐穿性, 耐用性 | to enhance their **durability** | 0 |
+| shift | n. 班, 轮班, 轮班工作时间; 轮班职工; **改变**, 转移, 转换, 变换; (计算机键盘或打字机上的)转换(键), 换挡(键); 直筒连衣裙<br><br>v. 转移, 挪动; 赶快, 快速移动; 改变, 转向; 改变观点(或态度, 做事方式等); 推卸, 转嫁(责任) | linked to **shifts** in atmospheric conditions | 0 |
+| indicator | n. **指示信号, 标志, 迹象**; 指示器, 指针; 转向灯, 方向灯 | making them reliable **indicators** | 0 |
+| insulation | n. 隔热, 隔音, 绝缘, 隔热(或隔音, 绝缘)材料 | to provide extra **insulation** and protection | 0 |
+| resilience | n. **快速恢复的能力, 适应能力**; 还原能力, 弹力 | testament to their **resilience** | 0 |
+| propolis | n. 蜂胶 | byproducts like **propolis** | 0 |
+| resinous | adj. 树脂的, 含树脂的 | a **resinous** material produced by bees | 0 |
+| culinary | adj. 烹饪的, 食物的 | popularity in the **culinary** world | 0 |
+
 # 短语
 
 # 同义改写

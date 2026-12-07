@@ -42,15 +42,22 @@
 | exclusively | adv. 仅仅(**独家地**) | created **exclusively** for the hotel | 0 |
 | blend | v. 混合(调配, 结合, 交融)<br><br>n. **混合物**(混合品, 混成词) | This famous **blend** comes from | 0 |
 | renovation | n. 翻新 | During our dining room **renovation** | 0 |
+| keep | v. **保有, 留着, 不退还**; 放, 存放, 贮存(在某处); (为某人)保留, 留下; (使)保持, 处于; 继续, 重复(做某事)<br><br>n. 生活必需品, 生活费用; 城堡主楼 | we **kept** the wood from the original floor | 0 |
 | wood | n. **木材**(木桶, 木杆, 木杆击球); 树林 | kept the **wood** from the original floor | 0 |
 | renovate | v. 翻新 | We'll finish **renovating** next year | 0 |
 | staff | n. **全体员工**(教职员工); 参谋部; 手杖(权杖, 标尺)<br><br>v. 为…配备员工 | Our waiting **staff** have over | 0 |
 | pattern | n. **图案**(样式, 模式); 样板(编织说明, 模型, 样品); 榜样<br><br>v. 饰以图案; 使成型(模仿) | the **pattern** is still made | 0 |
+| castle | n. **城堡**, 堡垒; 车 | inside a little children's **castle** | 0 |
 | crown | n. **王冠**(王室或君主, 冠状饰物, 花冠); 顶部(头顶或帽顶, 根颈, 树冠); 牙冠(人造牙冠); 克朗银币(外国克朗货币); 王冠纸开本(小王冠书籍开本, 大王冠书籍开本)<br><br>v. 为…加冕(授予冠军, 使棋子升王); 居于…顶部; 使圆满成功; 为牙齿装冠; 击打头部 | give them **crowns** and dress-up clothes | 0 |
 | bridal | adj. **新娘的**(婚礼的) | Our **bridal** tea can be customized | 0 |
 | bride | n. 新娘 | remind the **bride** and her friends | 0 |
 | spread | v. **展开**(伸开); 蔓延(散开, 散布, 传播); 涂抹(涂上, 可涂抹)<br><br>n. 扩散; 范围(翼展, 一片, 大农场); 幅度(差价); 涂抹酱; 跨页广告 | We **spread** a souvenir blanket for you | 0 |
+| blanket | n. **毯子**, 毛毯; 厚层, 厚的覆盖层<br><br>adj. 包括所有情形(或人员)的, 总括的, 综合的<br><br>v. 以厚层覆盖 | spread a souvenir **blanket** for you | 0 |
+| basket | n. **篮, 篓, 筐**; 一篮, 一筐, 一篓(的量); (网站上的)购物车, 购物篮; (篮球运动的)篮, 投篮得分; 一组(不同的物品或货币) | A **basket** is prepared for you | 0 |
+| chef | n. 厨师, 大厨, (尤指餐馆, 酒店等的)主厨, 厨师长 | made from the **chef's** own beehives | 0 |
 | beehive | n. **蜂箱**(蜂窝); 蜂窝式高发髻 | from the chef's own **beehives** | 0 |
+| peach | n. **桃**, 桃子; 极好的人(或物), 特别漂亮的东西(或人); 粉红色, 桃红色<br><br>adj. 粉红色的, 桃红色的 | strawberries and **peaches** grown in the neighborhood | 0 |
+| oven | n. 烤箱, 烤炉 | meat and egg pies hot from the **oven** | 0 |
 | homemade | adj. 自制的 | along with our **homemade** bread | 0 |
 | cozy | adj. **舒适的**(亲密的, 安于现状的, 互利勾结的)<br><br>n. 保温罩(装饰套, 保冷套)<br><br>v. 使安逸 | in our **cozy** library | 0 |
 
@@ -60,6 +67,7 @@
 | :--- | :--- | :--- | --- |
 | antique carpet | n. 古董地毯 | expensive fabrics, **antique carpets**, and beautiful handmade furniture | 0 |
 | known as | 被称为 | a special afternoon tea for children **known as** the Playtime Tea | 0 |
+| (be) grown in ... | 种植于 ...; 产于 ... | strawberries and peaches **grown in** the neighborhood | 0 |
 
 # 同义改写
 

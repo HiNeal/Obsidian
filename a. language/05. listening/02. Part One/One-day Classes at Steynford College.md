@@ -85,6 +85,9 @@
 
 # 短语
 
+| 短语 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| fill up | 报满; 填满 | some of the classes are **filling up** fast | 0 |
 # 同义改写
 
 | 题目表达 | 原文表达 |

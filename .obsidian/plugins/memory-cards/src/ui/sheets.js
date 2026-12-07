@@ -4,7 +4,8 @@
 const { Platform } = require("obsidian");
 const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
-const { LIMITS, DECK_ROOTS } = require("../constants");
+const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
+const { SCORE_MAX } = require("../score");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -17,10 +18,26 @@ class OrderSheet extends Sheet {
 
   build(body) {
     const current = this.view.prefs.order;
-    const group = this.group(body, { footnote: "切换后回到第一张, 并停止自动播放。" });
+    const cards = this.view.session.cards || [];
     const choose = (order) => () => { this.view.setOrder(order); this.close(); };
-    this.row(group, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
-    this.row(group, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+
+    const byScore = this.group(body, { label: "按评分筛选" });
+    for (const mode of SCORE_ORDER_MODES) {
+      const count = cards.filter((c) => (c.score || 0) >= mode.minScore).length;
+      const range = mode.minScore === SCORE_MAX ? `${mode.minScore} 分` : `${mode.minScore} 分及以上`;
+      const selected = current === mode.key;
+      this.row(byScore, {
+        title: mode.title,
+        desc: count > 0 ? `只刷 ${range}的 ${count} 个词` : `还没有 ${range}的词`,
+        selected,
+        disabled: count === 0 && !selected,
+        onClick: choose(mode.key),
+      });
+    }
+
+    const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
+    this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
+    this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
   }
 }
 
@@ -38,15 +55,6 @@ class SettingsSheet extends Sheet {
     const reviewOn = prefs.review && !prefs.dictation;
 
     const study = this.group(body, { label: "学习方式", footnote: "按 ↑ / ↓ 给单词表、短语表的词加减分 (0–5)。" });
-    this.row(study, {
-      title: "进阶模式",
-      desc: session.hasFocus ? `只刷评分 ≥ 1 的 ${session.focusCount} 个词` : "还没有评分 ≥ 1 的词",
-      disabled: !session.hasFocus,
-      trailing: toggle({
-        value: session.focusActive, disabled: !session.hasFocus,
-        onChange: (v) => { view.setFocus(v); this.refresh(); },
-      }).el,
-    });
     this.row(study, {
       title: "听写模式", desc: "遮住单词与释义, 在卡片旁听音拼写, 只判对错、不改分",
       trailing: toggle({ value: prefs.dictation, onChange: (v) => { view.setDictation(v); this.refresh(); } }).el,

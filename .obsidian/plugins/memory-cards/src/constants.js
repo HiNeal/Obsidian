@@ -27,12 +27,20 @@ const AUTO_CARD_CATEGORIES = [
 // 集中听力词块: 每行的音频在来源文章的镜像目录里, 来源 = 表格上方的一级标题
 const LISTENING_CENTRAL = /(?:^|\/)02\. word\/m\. 剑雅听力真题\/音义词块\.md$/i;
 
+// 按评分筛选的播放模式 (与循环/智能共用播放顺序入口)
+const SCORE_ORDER_MODES = Object.freeze([
+  { key: "score5", minScore: 5, title: "五分模式", badge: "5" },
+  { key: "score4", minScore: 4, title: "四分模式", badge: "4+" },
+  { key: "score3", minScore: 3, title: "三分模式", badge: "3+" },
+  { key: "score2", minScore: 2, title: "二分模式", badge: "2+" },
+  { key: "score1", minScore: 1, title: "一分模式", badge: "1+" },
+]);
+
 // 每个卡组独立保存的学习偏好, 与 Memory App 的 MTAutoplaySettings 默认值一致
 const DEFAULT_PREFS = Object.freeze({
   interval: 2.3,       // 读完后停顿 (秒)
   revealDelay: 0.3,    // 复习模式释义渐显延迟 (秒)
-  order: "smart",      // loop 循环播放 | smart 智能播放 (默认智能)
-  focus: false,        // 进阶模式, 默认关闭; 卡组没有进阶词时自动忽略
+  order: "smart",      // loop 循环 | smart 智能 | score5..score1 按评分筛选 (默认智能)
   dictation: false,
   review: false,
   progress: 0,
@@ -64,5 +72,5 @@ const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
+  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };

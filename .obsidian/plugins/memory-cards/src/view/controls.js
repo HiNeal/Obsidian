@@ -2,6 +2,7 @@
 // 按钮不设 aria-label: Obsidian 会把它显示成悬浮提示, 用户不需要。
 
 const { icon, setIconEl } = require("../ui/icons");
+const { SCORE_ORDER_MODES } = require("../constants");
 
 class ControlBar {
   /** handlers: { order(e), prev(), play(), next(), settings() } */
@@ -22,8 +23,16 @@ class ControlBar {
   }
 
   setOrder(order) {
-    setIconEl(this.orderBtn, order === "smart" ? "smart" : "loop");
+    const scoreMode = SCORE_ORDER_MODES.find((m) => m.key === order);
+    this.orderBtn.querySelectorAll(":scope > .mc-order-badge").forEach((el) => el.remove());
+    if (scoreMode) {
+      this.orderBtn.querySelectorAll(":scope > svg.mc-svg").forEach((s) => s.remove());
+      this.orderBtn.createSpan({ cls: "mc-order-badge", text: scoreMode.badge });
+    } else {
+      setIconEl(this.orderBtn, order === "smart" ? "smart" : "loop");
+    }
     this.orderBtn.toggleClass("is-smart", order === "smart");
+    this.orderBtn.toggleClass("is-score", Boolean(scoreMode));
   }
 
   setPlaying(playing) {

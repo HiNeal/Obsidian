@@ -1,6 +1,12 @@
-// 牌堆逻辑: 进阶筛选、播放顺序、当前位置。纯数据, 不碰 DOM, test.js 直接测。
+// 牌堆逻辑: 播放顺序、评分筛选、当前位置。纯数据, 不碰 DOM, test.js 直接测。
 
 const { SCORE_MAX } = require("./score");
+
+/** 按评分筛选模式的最低分 (score5 → 5, ..., score1 → 1); loop / smart 返回 0。 */
+function scoreMinOf(order) {
+  const m = typeof order === "string" && order.match(/^score([1-5])$/);
+  return m ? Number(m[1]) : 0;
+}
 
 /**
  * 智能播放: 每张表格各自成组 (单词表、短语表、同义改写表……), 组与组保持笔记里的先后顺序, 不互相穿插;
@@ -18,16 +24,18 @@ function bySmartOrder(cards) {
 }
 
 /**
- * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的)。
- * 进阶模式 = 只刷评分 ≥ 1 的词, 只在卡组确实有这样的词时生效, 免得锁在空牌堆里。
+ * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的);
+ * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 每张表各自按评分从高到低。
  */
-function arrangeDeck(cards, { order, focus }) {
-  const focusCards = cards.filter((c) => c.focus === 1);
-  const hasFocus = focusCards.length > 0;
-  const focusActive = Boolean(focus) && hasFocus;
-  let deck = focusActive ? focusCards : cards.slice();
-  if (order === "smart") deck = bySmartOrder(deck);
-  return { deck, hasFocus, focusActive, focusCount: focusCards.length };
+function arrangeDeck(cards, { order } = {}) {
+  const scoreMin = scoreMinOf(order);
+  let deck;
+  if (scoreMin > 0) {
+    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin));
+  } else {
+    deck = order === "smart" ? bySmartOrder(cards) : cards.slice();
+  }
+  return { deck, scoreMin };
 }
 
 class StudySession {
@@ -35,9 +43,7 @@ class StudySession {
     this.cards = [];
     this.deck = [];
     this.index = 0;
-    this.hasFocus = false;
-    this.focusActive = false;
-    this.focusCount = 0;
+    this.scoreMin = 0;
     this.drilling = false; // 正在只重刷一部分卡 (听写拼错的词)
   }
 
@@ -75,17 +81,7 @@ class StudySession {
       Object.assign(old[i], fresh);
       if (keepScore && keepScore.has(old[i])) Object.assign(old[i], { score, focus });
     });
-    this.refreshFocus();
     return true;
-  }
-
-  /**
-   * 打分后刷新进阶词数量。牌堆本身不重排、不重新筛选 (正在看的卡不会跳走),
-   * 新的分数在刷完一轮 (首尾循环, 见 advance)、下次进入卡组或切换顺序 / 进阶模式时生效。
-   */
-  refreshFocus() {
-    this.focusCount = this.cards.filter((c) => c.focus === 1).length;
-    this.hasFocus = this.focusCount > 0;
   }
 
   /** 临时只刷这几张 (保持传入顺序); 刷到头 (见 advance) 或任何一次重排后回到整副牌。 */
@@ -102,14 +98,14 @@ class StudySession {
   }
 
   /**
-   * 翻一张。智能播放走到头循环时, 按最新评分重排 (进阶模式同时重新筛选),
-   * 这样一轮里打过的分在下一轮就体现在顺序上; 循环播放照常首尾相接。
+   * 翻一张。智能播放或评分筛选模式走到头循环时, 按最新评分重排 / 重新筛选,
+   * 这样一轮里打过的分在下一轮就体现在顺序与筛选上; 循环播放照常首尾相接。
    * 重刷 (drill) 走到头: 不管哪种顺序都回到整副牌。
    */
   advance(direction, prefs) {
     const n = this.deck.length;
     const wraps = direction > 0 ? this.index >= n - 1 : this.index <= 0;
-    if (wraps && prefs && (prefs.order === "smart" || this.drilling)) {
+    if (wraps && prefs && (prefs.order === "smart" || scoreMinOf(prefs.order) > 0 || this.drilling)) {
       this.arrange(this.cards, prefs);
       this.index = direction > 0 ? 0 : Math.max(this.deck.length - 1, 0);
     } else {
@@ -124,4 +120,4 @@ class StudySession {
   }
 }
 
-module.exports = { StudySession, arrangeDeck };
+module.exports = { StudySession, arrangeDeck, scoreMinOf };

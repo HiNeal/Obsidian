@@ -542,7 +542,7 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .theme-dark .mc-peek-phrase strong { color: #b6a8ee; }
 /* 构词用纯文字上下对照, 靠字号和留白区分层次。 */
 .mc-peek-memory { font-size: 13px; line-height: 1.65; color: var(--mc-ink-2); }
-.mc-peek-memory :is(strong, b) { color: var(--mc-ink); font-weight: 500; }
+.mc-peek-memory :is(strong, b) { color: var(--mc-ink); font-weight: 700; }
 .mc-mem-parts {
   display: flex;
   flex-wrap: wrap;
@@ -977,6 +977,23 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .mc-view button.mc-ctrl:active { transform: scale(0.88); }
 .mc-view button.mc-ctrl.mc-side { width: 38px; height: 38px; color: var(--mc-ink-3); }
 .mc-view button.mc-ctrl.mc-side.is-smart { color: #e8862f; }
+.mc-view button.mc-ctrl.mc-side.is-score { color: var(--mc-accent); }
+.mc-order-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  border: 1.6px solid currentColor;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
 .mc-view button.mc-ctrl.mc-step { width: 44px; height: 44px; background: var(--mc-surface); box-shadow: var(--mc-shadow-raise); }
 .mc-view button.mc-ctrl.mc-step .mc-svg { width: 19px; height: 19px; }
 .mc-view button.mc-ctrl.mc-play {

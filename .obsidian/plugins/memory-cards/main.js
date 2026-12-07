@@ -298,12 +298,20 @@ const AUTO_CARD_CATEGORIES = [
 // 集中听力词块: 每行的音频在来源文章的镜像目录里, 来源 = 表格上方的一级标题
 const LISTENING_CENTRAL = /(?:^|\/)02\. word\/m\. 剑雅听力真题\/音义词块\.md$/i;
 
+// 按评分筛选的播放模式 (与循环/智能共用播放顺序入口)
+const SCORE_ORDER_MODES = Object.freeze([
+  { key: "score5", minScore: 5, title: "五分模式", badge: "5" },
+  { key: "score4", minScore: 4, title: "四分模式", badge: "4+" },
+  { key: "score3", minScore: 3, title: "三分模式", badge: "3+" },
+  { key: "score2", minScore: 2, title: "二分模式", badge: "2+" },
+  { key: "score1", minScore: 1, title: "一分模式", badge: "1+" },
+]);
+
 // 每个卡组独立保存的学习偏好, 与 Memory App 的 MTAutoplaySettings 默认值一致
 const DEFAULT_PREFS = Object.freeze({
   interval: 2.3,       // 读完后停顿 (秒)
   revealDelay: 0.3,    // 复习模式释义渐显延迟 (秒)
-  order: "smart",      // loop 循环播放 | smart 智能播放 (默认智能)
-  focus: false,        // 进阶模式, 默认关闭; 卡组没有进阶词时自动忽略
+  order: "smart",      // loop 循环 | smart 智能 | score5..score1 按评分筛选 (默认智能)
   dictation: false,
   review: false,
   progress: 0,
@@ -335,7 +343,7 @@ const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
+  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };
 
 },
@@ -1723,7 +1731,8 @@ module.exports = { icon, setIconEl, registerIcons, ICONS };
 const { Platform } = require("obsidian");
 const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
-const { LIMITS, DECK_ROOTS } = require("../constants");
+const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
+const { SCORE_MAX } = require("../score");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -1736,10 +1745,26 @@ class OrderSheet extends Sheet {
 
   build(body) {
     const current = this.view.prefs.order;
-    const group = this.group(body, { footnote: "切换后回到第一张, 并停止自动播放。" });
+    const cards = this.view.session.cards || [];
     const choose = (order) => () => { this.view.setOrder(order); this.close(); };
-    this.row(group, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
-    this.row(group, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+
+    const byScore = this.group(body, { label: "按评分筛选" });
+    for (const mode of SCORE_ORDER_MODES) {
+      const count = cards.filter((c) => (c.score || 0) >= mode.minScore).length;
+      const range = mode.minScore === SCORE_MAX ? `${mode.minScore} 分` : `${mode.minScore} 分及以上`;
+      const selected = current === mode.key;
+      this.row(byScore, {
+        title: mode.title,
+        desc: count > 0 ? `只刷 ${range}的 ${count} 个词` : `还没有 ${range}的词`,
+        selected,
+        disabled: count === 0 && !selected,
+        onClick: choose(mode.key),
+      });
+    }
+
+    const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
+    this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
+    this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
   }
 }
 
@@ -1757,15 +1782,6 @@ class SettingsSheet extends Sheet {
     const reviewOn = prefs.review && !prefs.dictation;
 
     const study = this.group(body, { label: "学习方式", footnote: "按 ↑ / ↓ 给单词表、短语表的词加减分 (0–5)。" });
-    this.row(study, {
-      title: "进阶模式",
-      desc: session.hasFocus ? `只刷评分 ≥ 1 的 ${session.focusCount} 个词` : "还没有评分 ≥ 1 的词",
-      disabled: !session.hasFocus,
-      trailing: toggle({
-        value: session.focusActive, disabled: !session.hasFocus,
-        onChange: (v) => { view.setFocus(v); this.refresh(); },
-      }).el,
-    });
     this.row(study, {
       title: "听写模式", desc: "遮住单词与释义, 在卡片旁听音拼写, 只判对错、不改分",
       trailing: toggle({ value: prefs.dictation, onChange: (v) => { view.setDictation(v); this.refresh(); } }).el,
@@ -2342,7 +2358,7 @@ const { makeBookmark, restorePosition, progressPatch } = require("../progress");
 const { tableScopes, scopeCards } = require("../tableScopes");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.table || 0}\u0000${card.word}`;
-const { StudySession } = require("../session");
+const { StudySession, scoreMinOf } = require("../session");
 const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
@@ -2511,7 +2527,7 @@ class CardView extends ItemView {
     this.controls = new ControlBar(this.root, {
       order: () => new OrderSheet(this.app, this).open(),
       prev: () => this.step(-1),
-      play: () => { if (!this.loading && !this.deleting) this.autoplay.toggle(); },
+      play: () => { if (!this.loading && !this.deleting && (this.autoplay.on || this.session.size > 0)) this.autoplay.toggle(); },
       next: () => this.step(1),
       settings: () => {
         const sheet = new SettingsSheet(this.app, this);
@@ -2614,8 +2630,8 @@ class CardView extends ItemView {
     this.appliedSeq = seq;
     const cards = this.readScope(data);
     // 表格结构没变 (只是评分、高亮、释义等内容变了): 原地更新卡片, 牌堆顺序不动,
-    // 新分数等刷完这一轮回到第一张时才参与排序。只有增删行、改词头才重排。
-    if (!this.session.refresh(cards, this.pendingScores)) {
+    // 新分数等刷完这一轮回到第一张时才参与排序。只有增删行、改词头或当前筛选牌堆为空时才重排。
+    if (!this.session.size || !this.session.refresh(cards, this.pendingScores)) {
       const bookmark = makeBookmark(this.session);
       const index = this.session.index;
       this.session.arrange(cards, this.arrangePrefs());
@@ -2641,10 +2657,8 @@ class CardView extends ItemView {
     if (patch) this.setPrefs(patch);
   }
 
-  /** 听说读写篇章的卡组: 本篇词表全部上卡, 不受进阶模式(只刷评分 ≥ 1)过滤。 */
   arrangePrefs() {
-    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages)\//.test(this.deckPath || "");
-    return article ? { ...this.prefs, focus: false } : this.prefs;
+    return this.prefs;
   }
 
   rearrange() {
@@ -2683,6 +2697,15 @@ class CardView extends ItemView {
   renderEmpty() {
     this.emptyEl.empty();
     this.emptyEl.appendChild(icon("empty", "mc-empty-icon"));
+    const scoreMin = scoreMinOf(this.prefs.order);
+    if (this.session.cards.length > 0 && scoreMin > 0) {
+      const range = scoreMin === SCORE_MAX ? `${scoreMin} 分` : `${scoreMin} 分及以上`;
+      this.emptyEl.createDiv({ cls: "mc-empty-title", text: `没有 ${range}的词` });
+      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切换其他播放模式继续学习" });
+      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切换模式", attr: { type: "button" } });
+      btn.addEventListener("click", () => new OrderSheet(this.app, this).open());
+      return;
+    }
     this.emptyEl.createDiv({ cls: "mc-empty-title", text: this.tableKey != null ? "这张表已移除或没有可学习的条目" : this.deckPath ? "这篇笔记没有可学习的表格" : "还没有选择卡组" });
     this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "带「释义」列的单词表、短语表都会变成卡片" });
     const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "选择卡组", attr: { type: "button" } });
@@ -2751,8 +2774,12 @@ class CardView extends ItemView {
       this.transitioning = false;
     }
     if (!this.closed) {
-      this.saveProgress();
-      this.startCardCycle({ speak: !spoke });
+      if (!this.session.size) {
+        this.autoplay.stop();
+      } else {
+        this.saveProgress();
+        this.startCardCycle({ speak: !spoke });
+      }
     }
   }
 
@@ -2958,7 +2985,7 @@ class CardView extends ItemView {
     else if (action === "next") this.step(1);
     else if (action === "scoreUp") this.adjustScore(1);
     else if (action === "scoreDown") this.adjustScore(-1);
-    else if (action === "play") this.autoplay.toggle();
+    else if (action === "play") { if (this.autoplay.on || this.session.size > 0) this.autoplay.toggle(); }
     else if (action === "delete") this.deleteCurrentCard();
     else this.reveal();
   }
@@ -2993,7 +3020,6 @@ class CardView extends ItemView {
   commitScore(card, next) {
     card.score = next;
     card.focus = next >= 1 ? 1 : 0;
-    this.session.refreshFocus();
     this.renderChrome();
     this.pendingScores.set(card, next);
     clearTimeout(this.scoreSaveTimer);
@@ -3130,11 +3156,6 @@ class CardView extends ItemView {
     this.rearrange();
   }
 
-  setFocus(focus) {
-    this.setPrefs({ focus });
-    this.rearrange();
-  }
-
   setDictation(dictation) {
     this.setPrefs({ dictation });
     this.resetRound();
@@ -3238,9 +3259,15 @@ module.exports = { makeBookmark, restorePosition, progressPatch };
 
 },
 "session": function (module, exports, require) {
-// 牌堆逻辑: 进阶筛选、播放顺序、当前位置。纯数据, 不碰 DOM, test.js 直接测。
+// 牌堆逻辑: 播放顺序、评分筛选、当前位置。纯数据, 不碰 DOM, test.js 直接测。
 
 const { SCORE_MAX } = require("./score");
+
+/** 按评分筛选模式的最低分 (score5 → 5, ..., score1 → 1); loop / smart 返回 0。 */
+function scoreMinOf(order) {
+  const m = typeof order === "string" && order.match(/^score([1-5])$/);
+  return m ? Number(m[1]) : 0;
+}
 
 /**
  * 智能播放: 每张表格各自成组 (单词表、短语表、同义改写表……), 组与组保持笔记里的先后顺序, 不互相穿插;
@@ -3258,16 +3285,18 @@ function bySmartOrder(cards) {
 }
 
 /**
- * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的)。
- * 进阶模式 = 只刷评分 ≥ 1 的词, 只在卡组确实有这样的词时生效, 免得锁在空牌堆里。
+ * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的);
+ * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 每张表各自按评分从高到低。
  */
-function arrangeDeck(cards, { order, focus }) {
-  const focusCards = cards.filter((c) => c.focus === 1);
-  const hasFocus = focusCards.length > 0;
-  const focusActive = Boolean(focus) && hasFocus;
-  let deck = focusActive ? focusCards : cards.slice();
-  if (order === "smart") deck = bySmartOrder(deck);
-  return { deck, hasFocus, focusActive, focusCount: focusCards.length };
+function arrangeDeck(cards, { order } = {}) {
+  const scoreMin = scoreMinOf(order);
+  let deck;
+  if (scoreMin > 0) {
+    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin));
+  } else {
+    deck = order === "smart" ? bySmartOrder(cards) : cards.slice();
+  }
+  return { deck, scoreMin };
 }
 
 class StudySession {
@@ -3275,9 +3304,7 @@ class StudySession {
     this.cards = [];
     this.deck = [];
     this.index = 0;
-    this.hasFocus = false;
-    this.focusActive = false;
-    this.focusCount = 0;
+    this.scoreMin = 0;
     this.drilling = false; // 正在只重刷一部分卡 (听写拼错的词)
   }
 
@@ -3315,17 +3342,7 @@ class StudySession {
       Object.assign(old[i], fresh);
       if (keepScore && keepScore.has(old[i])) Object.assign(old[i], { score, focus });
     });
-    this.refreshFocus();
     return true;
-  }
-
-  /**
-   * 打分后刷新进阶词数量。牌堆本身不重排、不重新筛选 (正在看的卡不会跳走),
-   * 新的分数在刷完一轮 (首尾循环, 见 advance)、下次进入卡组或切换顺序 / 进阶模式时生效。
-   */
-  refreshFocus() {
-    this.focusCount = this.cards.filter((c) => c.focus === 1).length;
-    this.hasFocus = this.focusCount > 0;
   }
 
   /** 临时只刷这几张 (保持传入顺序); 刷到头 (见 advance) 或任何一次重排后回到整副牌。 */
@@ -3342,14 +3359,14 @@ class StudySession {
   }
 
   /**
-   * 翻一张。智能播放走到头循环时, 按最新评分重排 (进阶模式同时重新筛选),
-   * 这样一轮里打过的分在下一轮就体现在顺序上; 循环播放照常首尾相接。
+   * 翻一张。智能播放或评分筛选模式走到头循环时, 按最新评分重排 / 重新筛选,
+   * 这样一轮里打过的分在下一轮就体现在顺序与筛选上; 循环播放照常首尾相接。
    * 重刷 (drill) 走到头: 不管哪种顺序都回到整副牌。
    */
   advance(direction, prefs) {
     const n = this.deck.length;
     const wraps = direction > 0 ? this.index >= n - 1 : this.index <= 0;
-    if (wraps && prefs && (prefs.order === "smart" || this.drilling)) {
+    if (wraps && prefs && (prefs.order === "smart" || scoreMinOf(prefs.order) > 0 || this.drilling)) {
       this.arrange(this.cards, prefs);
       this.index = direction > 0 ? 0 : Math.max(this.deck.length - 1, 0);
     } else {
@@ -3364,7 +3381,7 @@ class StudySession {
   }
 }
 
-module.exports = { StudySession, arrangeDeck };
+module.exports = { StudySession, arrangeDeck, scoreMinOf };
 
 },
 "ui/detailSheet": function (module, exports, require) {
@@ -4089,6 +4106,7 @@ module.exports = { ProgressBar };
 // 按钮不设 aria-label: Obsidian 会把它显示成悬浮提示, 用户不需要。
 
 const { icon, setIconEl } = require("../ui/icons");
+const { SCORE_ORDER_MODES } = require("../constants");
 
 class ControlBar {
   /** handlers: { order(e), prev(), play(), next(), settings() } */
@@ -4109,8 +4127,16 @@ class ControlBar {
   }
 
   setOrder(order) {
-    setIconEl(this.orderBtn, order === "smart" ? "smart" : "loop");
+    const scoreMode = SCORE_ORDER_MODES.find((m) => m.key === order);
+    this.orderBtn.querySelectorAll(":scope > .mc-order-badge").forEach((el) => el.remove());
+    if (scoreMode) {
+      this.orderBtn.querySelectorAll(":scope > svg.mc-svg").forEach((s) => s.remove());
+      this.orderBtn.createSpan({ cls: "mc-order-badge", text: scoreMode.badge });
+    } else {
+      setIconEl(this.orderBtn, order === "smart" ? "smart" : "loop");
+    }
     this.orderBtn.toggleClass("is-smart", order === "smart");
+    this.orderBtn.toggleClass("is-score", Boolean(scoreMode));
   }
 
   setPlaying(playing) {

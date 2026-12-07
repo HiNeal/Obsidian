@@ -118,6 +118,7 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
+| dessert | n. 甜点 | other requests for **desserts** | 0 |
 
 # 短语
 

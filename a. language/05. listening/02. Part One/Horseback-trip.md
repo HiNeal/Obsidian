@@ -65,6 +65,14 @@
 | discount      | n. 折扣(贴现率)<br><br>v. 打折(降价出售, 贴现); 不予考虑                                                                                                                                                              | can get a **discount**                    | 0   |
 | insurance     | n. 保险(保险业, 保险费, 保险赔款); 防范措施                                                                                                                                                                          | sure that your **insurance** company know | 0   |
 
+| 单词 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| valley | n. 谷, 山谷, 溪谷, 流域 | go up this incredible **valley** | 0 |
+| spot | n. 斑点; (皮肤上的)丘疹, 疱疹, 粉刺, 脓疱; 污迹, 污渍, 脏点; 地点, 场所, 处所; (人或事物的)特别之处, 特点<br><br>v. **看见, 看出, 注意到, 发现**; (对比赛对手)让分, 让子, 让步<br><br>adj. 现货交易的, 立即支付的 | We even **spotted** an eagle | 0 |
+| steep | adj. **陡的**, 陡峭的; 突然的, 急剧的, 大起大落的; 过高的, 过分的, 不合理的<br><br>v. (在液体中)浸泡, 腌制(食物) | down some pretty **steep** and uneven paths | 0 |
+| uneven | adj. **凹凸不平的**, 不平坦的; 无定型的, 不规则的, 无规律的; 质量不稳定的; 实力悬殊的, 一边倒的, 不在同一水平的; 不均衡的, 不公平的, 不规则的 | pretty steep and **uneven** paths | 0 |
+| register | v. **登记, 注册**; (正式地或公开地)发表意见, 提出主张; 显示(读数), 记录; 流露出, 显得, 表达出; 注意到, 记住, 受到注意<br><br>n. 登记表, 注册簿, 登记簿; 声区, 音区; (适合特定场合使用的)语体风格, 语域; (供暖或制冷设备的)调风口, 节气门, 百叶型风口; 现金收入记录机, 现金出纳机 | I **registered** online | 0 |
+
 # 短语
 
 # 同义改写

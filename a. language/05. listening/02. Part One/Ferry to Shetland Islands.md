@@ -80,6 +80,7 @@
 | :--- | :--- | :--- | --- |
 | ferry                                                        | n. 渡船(定期运输服务)<br><br>v. 摆渡(短程或定期运送) | We went by **ferry**                                                                                  | 0 |
 | journey                                                      | n. 旅程(历程)<br><br>v. 旅行 | the **journey** feels like holiday | 0 |
+| refund | n. **退款**, 返还款, 偿还金额<br><br>v. 退还, 退(款), 偿付 | their policy to give **refunds** | 0 |
 | kennels                                                      | n. 狗舍; 犬只寄养所 | **kennels** on board are OK | 0 |
 | woodland                                                     | n. 林地 | beautiful gardens and ancient **woodland**                                                            | 0 |
 

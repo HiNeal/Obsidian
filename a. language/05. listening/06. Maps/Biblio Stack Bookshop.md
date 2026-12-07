@@ -32,9 +32,13 @@
 | :--- | :--- | :--- | --- |
 | centre | n. 圆心(中心点, 中间派, 中锋); 中心(要地); 中心区<br><br>v. 集中于(以…为主题); 置于中央(传中, 开球, 打中锋) | Right in the **centre** | 0 |
 | immediate | adj. 立即的(当前的); 最近的(紧邻的, 直接的); 直觉的 | look to your **immediate** left | 0 |
+| cushion | n. **软垫, 坐垫, 靠垫**; (隔离两个表面的)垫; 起保护(或缓冲)作用的事物; (台球桌内侧边缘的)弹性衬里<br><br>v. (跌倒或碰撞时)起缓冲作用, 缓和冲击; 缓和打击 | piles of colourful **cushions** | 0 |
 | between | prep. 在…之间; 在…期间; 介于…之间; …之间的关系(冲突, 差异, 选择); 合力(共享)<br><br>adv. 在中间; 在其间 | **between** the two | 0 |
+| catalogue | n. **目录, 目录簿**; 一连串(糟糕)事<br><br>v. 列入目录, 编入目录; 记载, 登记(某人, 某事等的详情) | search through our entire **catalogue** | 0 |
+| assistant | n. 助理, 助手; **店员, 售货员**; 助教(在国外留学的大学生, 教授本国语)<br><br>adj. 助理的, 副的 | our sales **assistants** can't possibly know | 0 |
 | lift | v. 举起(升起, 消散, 提高); 搬动(空运, 使摆脱); 振奋(高兴起来); 解除; 赢得(剽窃, 偷)<br><br>n. 电梯(缆车, 增高垫); 举起(升力, 升限, 上涨); 搭车; 鼓舞 | front of the **lift** | 0 |
 | cloakroom | n. 衣帽间; 洗手间 | door to the **cloakroom** | 0 |
+| coat | n. **外套**(工作罩衣); 皮毛; 外层(涂层, 被膜, 果皮)<br><br>v. 给…涂上一层(覆盖于) | people can leave their **coats** | 0 |
 | stay | v. 停留(留下参加); 保持; 暂住(居住); 阻止(暂时充饥, 抑制); 支撑<br><br>n. 逗留; 抑制(延期执行); 支撑物; 支索(旗杆拉索, 张线) | them want to **stay** and read | 0 |
 | top | n. 顶部(菜缨, 奶皮); 盖子; 最高位(极点, 佼佼者, 最高挡); 上衣; 陀螺<br><br>adj. 最高的(最远的)<br><br>v. 超过(位居榜首, 高于, 胜过); 加盖(搭配, 去蒂); 登顶<br><br>adv. 至多 | on the very **top** level | 0 |
 | qualified | adj. 合格的(有能力的); 有保留的 | decided to employ **qualified** nursery staff | 0 |
@@ -43,6 +47,9 @@
 
 # 短语
 
+| 短语 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| entrance hall | 门厅; 入口大厅 | on the ground floor in its **entrance hall** | 0 |
 # 同义改写
 
 | 题目表达 | 原文表达 |

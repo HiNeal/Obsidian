@@ -479,7 +479,7 @@ async function checkCentralLibraries() {
   const libNote = "99. notes/example.md";
   check("文章不再查询中央词库", plugin.lookup("put together", path), null);
   check("本篇查询不借用中央单词", plugin.lookup("cling", path, "", true), null);
-  check("阅读卡片回退 02. word 词库", plugin.lookup("cling", path)?.fromLibrary, true);
+  check("阅读卡片不再回退 02. word 词库", plugin.lookup("cling", path), null);
   check("中央词库支持原文不规则过去式", plugin.lookup("clung", libNote).word, "cling");
   check("中央词库保留多个语境义高亮", plugin.lookup("cling", libNote).decomp, "v. ==紧握==; ==坚持==");
   check("中央短语库可直接查询", plugin.lookup("put together", libNote).word, "put together");
@@ -1235,6 +1235,7 @@ async function checkAdverbLookup() {
   };
   const rapidRes = await dictPlugin.lookupDictionary("rapidly");
   check("词典查询 -ly 副词直接命中副词词条", rapidRes?.word, "rapidly");
+  check("牛津高阶词典来源徽标名称", rapidRes?.fromDictionary, "牛津高阶");
   const dulyRes = await dictPlugin.lookupDictionary("duly");
   check("词典查询 duly 直接命中副词词条", dulyRes?.word, "duly");
 }

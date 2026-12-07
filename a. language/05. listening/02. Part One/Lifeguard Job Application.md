@@ -92,6 +92,15 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
+| lifeguard | n. 救生员 | currently recruiting **lifeguards** | 0 |
+| nutrition | n. **营养**, 滋养, 营养的补给; 养分 | exercise physiology, sports **nutrition** | 0 |
+| fitness | n. **健壮**, 健康; 适合(某事物或做某事) | and individual **fitness** activities | 0 |
+| coach | n. **(体育运动的)教练**; 私人教师, (多指)考前辅导教师; 人生教练, 生涯顾问(受雇帮助他人实现人生和工作目标); 长途汽车, 长途客车; (火车的)客车厢<br><br>v. (对体育运动, 工作或技能进行)训练, 培训, 指导; 辅导(尤指为让学员通过考试); 指示, 特殊指导, 专门传授 | become a baseball **coach** | 0 |
+| position | n. 位置, 地方; 恰当位置, 正确位置; (坐或站的)姿态, 姿势, 放置方式; 处境, 地位, 状况; 观点, 态度, 立场; ==职位, 职务==<br><br>v. 安装, 安置, 使处于 | to a lifeguard **position** | 0 |
+| certified | v. (尤指书面)证明, 证实; **颁发(或授予)专业合格证书**; 正式证明…患有精神病 | I’m **certified** for open-water rescue missions | 0 |
+| monitor | n. 显示屏, 屏幕, 显示器; 监视器, 监控器, 监测器; (尤指派往国外的)监督员, 核查员; 班长, 级长, 班代表; 巨蜥<br><br>v. **监视, 监测**, 跟踪调查; 监控, 监视; 监听(电话, 外国无线电广播等) | your time **monitoring** the area | 0 |
+| certification | n. 证明, 鉴定; **出具课程结业证书** | need lifeguards with **certification** | 0 |
+| emergency | n. 突发事件, 紧急情况 | first aid and **emergency** care | 0 |
 
 # 短语
 

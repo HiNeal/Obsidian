@@ -75,6 +75,14 @@
 | age | n. 年龄(阶段, 老年); 时代(期, 很长时间)<br><br>v. 变老(显老, 陈化); 测定年代 | above the minimum **age** of nine | 0 |
 | stand | v. 站立(起立, 直立移动, 竖放); 位于(屹立不倒, 仍然有效, 停驻); 处于某状态(持某立场, 身高为, 有可能做); 经受(容忍); 参选<br><br>n. 立场(坚决抗争, 坚守); 支架(摊位, 展台, 演出台); 站立位置(出租车候客站, 证人席); 看台; 停止(巡演停演点) | They must also **stand** unassisted | 0 |
 
+| 单词 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| reservation | n. **预订**, 预约; 保留意见, 疑惑; (美国为美洲土著居民划出的)保留地, 居留地; 预留政策(印度为表列种族, 表列部族或落后种姓成员保留一定数量的工作岗位或入学名额等) | **Reservations** can be made one year ahead | 0 |
+| bent | adj. **弯曲的**; (因年老或生病)驼背的, 弯腰的; 不诚实的, 不正派的<br><br>n. (某方面的)天赋, 爱好 | position with knees **bent** | 0 |
+| commercial | adj. 贸易的, **商业的**; 赢利的, 以获利为目的的; 商业化的, 热衷于名利的; 由广告收入支付的, 商业性的<br><br>n. (电视, 电台或网站上播放的)广告 | have a **commercial** balloon pilot license | 0 |
+| rigorous | adj. 谨慎的, 细致的, 彻底的; **严格的**, 严厉的 | go through **rigorous** training | 0 |
+| drastically | adv. 剧烈地, 严重地 | landing can vary **drastically** | 0 |
+
 # 短语
 
 # 同义改写

@@ -30,6 +30,11 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| course | n. **(有关某学科的系列)课程, 讲座**; (大学中要进行考试或取得资格的)课程; 高尔夫球场; 比赛场地, 跑道, 赛船水道, 泳道; 一道菜<br><br>v. 快速地流动, 奔流 | offers **courses** for kids | 0 |
+| career | n. 生涯, **职业**; 经历, 事业<br><br>v. (尤指失控地)猛冲, 疾驰, 飞奔 | to make a **career** in their chosen sport | 0 |
+| extra | adj. **额外的**, 分外的, 外加的, 附加的; 过分的, 夸张的, 做作的<br><br>n. 额外的事物, 另外收费的事物; (电影里的)临时演员, 群众演员<br><br>adv. 额外, 另外, 外加; 特别, 格外, 分外<br><br>prefix 在…之外, 超出, 越出; 非常, 格外, 十分 | don't need anyone **extra** for our office | 0 |
+| wage | n. **(通常按周或月领的)工资, 工钱**<br><br>v. 开始, 发动, 进行, 继续(战争, 战斗等) | pay the highest **wages** | 0 |
+| supervisor | n. 监督人, 指导者, 主管人 | always be a **supervisor** available | 0 |
 
 # 短语
 

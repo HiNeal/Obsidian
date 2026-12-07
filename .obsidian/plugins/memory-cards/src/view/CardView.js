@@ -9,7 +9,7 @@ const { makeBookmark, restorePosition, progressPatch } = require("../progress");
 const { tableScopes, scopeCards } = require("../tableScopes");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.table || 0}\u0000${card.word}`;
-const { StudySession } = require("../session");
+const { StudySession, scoreMinOf } = require("../session");
 const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
@@ -178,7 +178,7 @@ class CardView extends ItemView {
     this.controls = new ControlBar(this.root, {
       order: () => new OrderSheet(this.app, this).open(),
       prev: () => this.step(-1),
-      play: () => { if (!this.loading && !this.deleting) this.autoplay.toggle(); },
+      play: () => { if (!this.loading && !this.deleting && (this.autoplay.on || this.session.size > 0)) this.autoplay.toggle(); },
       next: () => this.step(1),
       settings: () => {
         const sheet = new SettingsSheet(this.app, this);
@@ -281,8 +281,8 @@ class CardView extends ItemView {
     this.appliedSeq = seq;
     const cards = this.readScope(data);
     // 表格结构没变 (只是评分、高亮、释义等内容变了): 原地更新卡片, 牌堆顺序不动,
-    // 新分数等刷完这一轮回到第一张时才参与排序。只有增删行、改词头才重排。
-    if (!this.session.refresh(cards, this.pendingScores)) {
+    // 新分数等刷完这一轮回到第一张时才参与排序。只有增删行、改词头或当前筛选牌堆为空时才重排。
+    if (!this.session.size || !this.session.refresh(cards, this.pendingScores)) {
       const bookmark = makeBookmark(this.session);
       const index = this.session.index;
       this.session.arrange(cards, this.arrangePrefs());
@@ -308,10 +308,8 @@ class CardView extends ItemView {
     if (patch) this.setPrefs(patch);
   }
 
-  /** 听说读写篇章的卡组: 本篇词表全部上卡, 不受进阶模式(只刷评分 ≥ 1)过滤。 */
   arrangePrefs() {
-    const article = /^(?:a\. language\/)?(?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages)\//.test(this.deckPath || "");
-    return article ? { ...this.prefs, focus: false } : this.prefs;
+    return this.prefs;
   }
 
   rearrange() {
@@ -350,6 +348,15 @@ class CardView extends ItemView {
   renderEmpty() {
     this.emptyEl.empty();
     this.emptyEl.appendChild(icon("empty", "mc-empty-icon"));
+    const scoreMin = scoreMinOf(this.prefs.order);
+    if (this.session.cards.length > 0 && scoreMin > 0) {
+      const range = scoreMin === SCORE_MAX ? `${scoreMin} 分` : `${scoreMin} 分及以上`;
+      this.emptyEl.createDiv({ cls: "mc-empty-title", text: `没有 ${range}的词` });
+      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切换其他播放模式继续学习" });
+      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切换模式", attr: { type: "button" } });
+      btn.addEventListener("click", () => new OrderSheet(this.app, this).open());
+      return;
+    }
     this.emptyEl.createDiv({ cls: "mc-empty-title", text: this.tableKey != null ? "这张表已移除或没有可学习的条目" : this.deckPath ? "这篇笔记没有可学习的表格" : "还没有选择卡组" });
     this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "带「释义」列的单词表、短语表都会变成卡片" });
     const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "选择卡组", attr: { type: "button" } });
@@ -418,8 +425,12 @@ class CardView extends ItemView {
       this.transitioning = false;
     }
     if (!this.closed) {
-      this.saveProgress();
-      this.startCardCycle({ speak: !spoke });
+      if (!this.session.size) {
+        this.autoplay.stop();
+      } else {
+        this.saveProgress();
+        this.startCardCycle({ speak: !spoke });
+      }
     }
   }
 
@@ -625,7 +636,7 @@ class CardView extends ItemView {
     else if (action === "next") this.step(1);
     else if (action === "scoreUp") this.adjustScore(1);
     else if (action === "scoreDown") this.adjustScore(-1);
-    else if (action === "play") this.autoplay.toggle();
+    else if (action === "play") { if (this.autoplay.on || this.session.size > 0) this.autoplay.toggle(); }
     else if (action === "delete") this.deleteCurrentCard();
     else this.reveal();
   }
@@ -660,7 +671,6 @@ class CardView extends ItemView {
   commitScore(card, next) {
     card.score = next;
     card.focus = next >= 1 ? 1 : 0;
-    this.session.refreshFocus();
     this.renderChrome();
     this.pendingScores.set(card, next);
     clearTimeout(this.scoreSaveTimer);
@@ -794,11 +804,6 @@ class CardView extends ItemView {
   setOrder(order) {
     if (order === this.prefs.order) { this.autoplay.stop(); return; }
     this.setPrefs({ order });
-    this.rearrange();
-  }
-
-  setFocus(focus) {
-    this.setPrefs({ focus });
     this.rearrange();
   }
 

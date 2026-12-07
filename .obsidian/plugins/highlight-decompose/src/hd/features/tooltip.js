@@ -2,7 +2,7 @@ const { isChunkHeader, isPhraseCategoryHeader } = require("../../shared/headers"
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
-const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind, libraryPriority } = require("../library");
+const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind } = require("../library");
 const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
 const { contextCardColumn } = require("../tables");
@@ -51,12 +51,12 @@ function articleFallback(local, text) {
 }
 
 const DICT_SOURCES = [
-  { dir: "a. language/20. resource/18. dict-index/01. 牛津高阶英汉双解词典第10版完美版", label: "OALD" },
+  { dir: "a. language/20. resource/18. dict-index/01. 牛津高阶英汉双解词典第10版完美版", label: "牛津高阶" },
   { dir: "a. language/20. resource/18. dict-index/02. 剑桥在线英汉双解词典完美版", label: "剑桥" },
   { dir: "a. language/20. resource/18. dict-index/03. 韦氏高阶英汉双解词典2019完美版", label: "韦氏" },
   { dir: "a. language/20. resource/18. dict-index/05. 新牛津英汉双解大词典第2版", label: "新牛津" },
-  { dir: "a. language/20. resource/18. dict-index/06. The Little Dict", label: "TLD" },
-  { dir: "a. language/20. resource/18. dict-index/07. 牛津大词典", label: "OED" },
+  { dir: "a. language/20. resource/18. dict-index/06. The Little Dict", label: "Little" },
+  { dir: "a. language/20. resource/18. dict-index/07. 牛津大词典", label: "牛津大词典" },
 ];
 const ROOTS_INDEX_DIR = "a. language/20. resource/18. dict-index/04. 词根词缀字典（合并增强版）";
 
@@ -238,32 +238,9 @@ class TooltipMethods {
     return this.app.workspace.getActiveFile();
   }
 
-  // 文章只查本篇自己的表; 其余笔记查询当前笔记与整个 02. word / 03. phrase。
-  // 文章本篇表里查不到时(且未要求 localOnly), 回退到 02. word 词库显示卡片; 录入时仍必须补进本篇表。
-  lookup(text, path, context = "", localOnly = false) {
-    const hit = this.lookupLocal(text, path, context);
-    if (hit || localOnly || !articleNotePath(path) || listeningNotePath(path)) return hit;
-    return this.lookupWordLibrary(text, context);
-  }
-
-  lookupWordLibrary(text, context = "") {
-    const keys = candidates(text);
-    const cacheKey = `wordlib:${this.libraryRevision}`;
-    if (!this.entriesCache) this.entriesCache = new Map();
-    let rows = this.entriesCache.get(cacheKey);
-    if (!rows) {
-      rows = [...this.fileEntries].filter(([p]) => libraryKind(p) === "word").sort(([a], [b]) => libraryPriority(a) - libraryPriority(b) || a.localeCompare(b)).flatMap(([, r]) => r).filter(e => e.decomp);
-      if (this.entriesCache.size > 20) this.entriesCache.clear();
-      this.entriesCache.set(cacheKey, rows);
-    }
-    const singleWord = !/\s/.test(normalize(text));
-    const exact = keys.flatMap(key => rows.filter(e => e.word === key));
-    let hit = exact.find(e => chunkMatchesContext(e, context)) || exact[0];
-    if (!hit) for (const key of keys) {
-      const hits = rows.filter(e => e.keys.has(key) && (!singleWord || !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))));
-      if (hits.length) { hit = hits.find(e => chunkMatchesContext(e, context)) || hits[0]; break; }
-    }
-    return hit ? { ...hit, fromLibrary: true } : null;
+  // 文章只查本篇自己的表; 找不到时在 show() 中直接回退本地词典检索。
+  lookup(text, path, context = "") {
+    return this.lookupLocal(text, path, context);
   }
 
   lookupLocal(text, path, context = "") {

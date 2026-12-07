@@ -3,7 +3,7 @@ const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
 const { parseDeck } = require("./src/parse");
-const { arrangeDeck, StudySession } = require("./src/session");
+const { arrangeDeck, StudySession, scoreMinOf } = require("./src/session");
 const { toSlug, slugVariants, meaningHtml, frontBestSense, multiline, englishHtml, phraseHtml, memoryHtml, splitParts, spellKey } = require("./src/text");
 const { rewriteRow, cellSpans, clampScore } = require("./src/score");
 const { removeCardRow } = require("./src/delete");
@@ -290,12 +290,10 @@ test("写回评分: 只改评分格, 词头与其余格原样", () => {
   assert.strictEqual(rewriteRow("| a | b |", { wordCol: 0, scoreCol: 5, score: 1 }), null, "列数不够时放弃写盘");
 });
 
-test("进阶模式: 有进阶词才生效", () => {
-  const some = [{ id: 0, focus: 0 }, { id: 1, focus: 1 }];
-  assert.deepStrictEqual(arrangeDeck(some, { order: "loop", focus: true }).deck.map((c) => c.id), [1]);
-  const none = [{ id: 0, focus: 0 }];
-  const r = arrangeDeck(none, { order: "loop", focus: true });
-  assert.deepStrictEqual([r.focusActive, r.deck.length], [false, 1]);
+test("进阶模式已移除: 旧偏好里的 focus: true 不再过滤牌堆", () => {
+  const cards = [{ id: 0, score: 0, focus: 0 }, { id: 1, score: 2, focus: 1 }];
+  assert.deepStrictEqual(arrangeDeck(cards, { order: "loop", focus: true }).deck.map((c) => c.id), [0, 1]);
+  assert.deepStrictEqual(arrangeDeck(cards, { order: "smart", focus: true }).deck.map((c) => c.id), [1, 0]);
 });
 
 test("牌堆首尾循环与编辑后留在原词", () => {
@@ -816,6 +814,212 @@ test("单词表: 解析例句列并在英意网格交错展示", () => {
   const posD = reorderedHtml.indexOf("do a good deed");
   const posE = reorderedHtml.indexOf("He deeded the house.");
   assert.ok(posA > 0 && posB > posA && posC > posB && posD > posC && posE > posD, "加粗义项与对应例句应排在英意首位");
+});
+
+test("评分模式: 五分/四分/三分/二分/一分按对应阈值筛选并按表隔离排序", () => {
+  assert.deepStrictEqual(
+    ["loop", "smart", "score5", "score4", "score3", "score2", "score1", "score0", "score6"].map(scoreMinOf),
+    [0, 0, 5, 4, 3, 2, 1, 0, 0],
+  );
+  const cards = [
+    { id: "t0-0", table: 0, score: 0, focus: 0 },
+    { id: "t0-3", table: 0, score: 3, focus: 1 },
+    { id: "t0-5a", table: 0, score: 5, focus: 1 },
+    { id: "t0-1", table: 0, score: 1, focus: 1 },
+    { id: "t0-4", table: 0, score: 4, focus: 1 },
+    { id: "t0-5b", table: 0, score: 5, focus: 1 },
+    { id: "t1-2", table: 1, score: 2, focus: 1 },
+    { id: "t1-5", table: 1, score: 5, focus: 1 },
+    { id: "t1-4", table: 1, score: 4, focus: 1 },
+  ];
+  const ids = (order, focus = false) => arrangeDeck(cards, { order, focus }).deck.map((c) => c.id);
+  assert.deepStrictEqual(ids("score5"), ["t0-5a", "t0-5b", "t1-5"]);
+  assert.deepStrictEqual(ids("score4"), ["t0-5a", "t0-5b", "t0-4", "t1-5", "t1-4"]);
+  assert.deepStrictEqual(ids("score3"), ["t0-5a", "t0-5b", "t0-4", "t0-3", "t1-5", "t1-4"]);
+  assert.deepStrictEqual(ids("score2"), ["t0-5a", "t0-5b", "t0-4", "t0-3", "t1-5", "t1-4", "t1-2"]);
+  assert.deepStrictEqual(ids("score1"), ["t0-5a", "t0-5b", "t0-4", "t0-3", "t0-1", "t1-5", "t1-4", "t1-2"]);
+  // 评分模式返回对应的 scoreMin
+  assert.strictEqual(arrangeDeck(cards, { order: "score4" }).scoreMin, 4);
+  // 无匹配词时返回空牌堆而非回退到 0 分词
+  assert.deepStrictEqual(arrangeDeck([{ id: "low", table: 0, score: 2, focus: 1 }], { order: "score5", focus: false }).deck, []);
+});
+
+test("评分模式: 刷到头循环时按最新评分重新筛选与排序", () => {
+  const prefs = { order: "score4", focus: false };
+  const cards = [
+    { id: "a", word: "a", table: 0, score: 5, focus: 1 },
+    { id: "b", word: "b", table: 0, score: 4, focus: 1 },
+    { id: "c", word: "c", table: 0, score: 3, focus: 1 },
+  ];
+  const s = new StudySession().arrange(cards, prefs);
+  assert.deepStrictEqual(s.deck.map((c) => c.id), ["a", "b"]);
+  // 本轮降分不打乱当前轮
+  cards[0].score = 2;
+  cards[2].score = 5;
+  s.advance(1, prefs);
+  assert.deepStrictEqual([s.index, s.deck.map((c) => c.id)], [1, ["a", "b"]]);
+  // 刷完一轮循环 → 重新按 ≥ 4 筛选并排 5 → 4
+  s.advance(1, prefs);
+  assert.deepStrictEqual([s.index, s.deck.map((c) => c.id)], [0, ["c", "b"]]);
+  // 全部降到阈值以下, 刷到头后牌堆为空
+  cards[1].score = 1;
+  cards[2].score = 2;
+  s.advance(1, prefs);
+  s.advance(1, prefs);
+  assert.strictEqual(s.size, 0);
+  assert.strictEqual(s.card, null);
+});
+
+test("播放顺序弹窗: 包含循环、智能与五分到一分模式并正确展示数量与切换", () => {
+  const Module = require("module");
+  const originalLoad = Module._load;
+  const origWindow = global.window;
+  const makeEl = (tag = "div") => {
+    const listeners = new Map();
+    const el = {
+      tagName: tag.toUpperCase(),
+      classes: new Set(),
+      attrs: {},
+      children: [],
+      textContent: "",
+      scrollTop: 0,
+      addClass(c) { c.split(/\s+/).filter(Boolean).forEach((x) => this.classes.add(x)); },
+      toggleClass(c, on) { if (on) this.classes.add(c); else this.classes.delete(c); },
+      setAttr(k, v) { this.attrs[k] = v; },
+      empty() { this.children = []; },
+      remove() { this.removed = true; },
+      addEventListener(type, fn) { (listeners.get(type) || listeners.set(type, []).get(type)).push(fn); },
+      dispatch(type, evt = {}) { (listeners.get(type) || []).forEach((fn) => fn(evt)); },
+      createEl(t, opts = {}) {
+        const child = makeEl(t);
+        if (typeof opts === "string") child.addClass(opts);
+        else {
+          if (opts.cls) child.addClass(opts.cls);
+          if (opts.text) child.textContent = opts.text;
+          if (opts.attr) Object.assign(child.attrs, opts.attr);
+        }
+        this.children.push(child);
+        return child;
+      },
+      createDiv(opts) { return this.createEl("div", opts); },
+      createSpan(opts) { return this.createEl("span", opts); },
+      appendChild(child) { this.children.push(child); return child; },
+      findAll(pred) {
+        const out = [];
+        const walk = (node) => { if (pred(node)) out.push(node); node.children.forEach(walk); };
+        walk(this);
+        return out;
+      },
+    };
+    return el;
+  };
+  global.window = { addEventListener() {}, removeEventListener() {} };
+  let OrderSheet;
+  try {
+    Module._load = function (name) {
+      if (name === "obsidian") return { Platform: { isMobile: false } };
+      return originalLoad.apply(this, arguments);
+    };
+    delete require.cache[require.resolve("./src/ui/sheets")];
+    OrderSheet = require("./src/ui/sheets").OrderSheet;
+  } finally {
+    Module._load = originalLoad;
+  }
+  try {
+    let chosen = null;
+    const view = {
+      contentEl: makeEl("div"),
+      prefs: { order: "smart" },
+      session: { cards: [{ score: 4 }, { score: 3 }, { score: 1 }, { score: 0 }] },
+      setOrder(order) { chosen = order; },
+    };
+    const sheet = new OrderSheet({}, view);
+    sheet.open();
+    const rows = sheet.body.findAll((n) => n.classes.has("mc-row"));
+    const titles = rows.map((r) => r.findAll((n) => n.classes.has("mc-row-title"))[0].textContent);
+    const descs = rows.map((r) => r.findAll((n) => n.classes.has("mc-row-desc"))[0].textContent);
+    assert.deepStrictEqual(titles, ["五分模式", "四分模式", "三分模式", "二分模式", "一分模式", "循环播放", "智能播放"]);
+    assert.strictEqual(descs[0], "还没有 5 分的词");
+    assert.strictEqual(rows[0].classes.has("is-disabled"), true);
+    assert.strictEqual(descs[1], "只刷 4 分及以上的 1 个词");
+    assert.strictEqual(rows[1].classes.has("is-disabled"), false);
+    assert.strictEqual(descs[2], "只刷 3 分及以上的 2 个词");
+    assert.strictEqual(descs[3], "只刷 2 分及以上的 2 个词");
+    assert.strictEqual(descs[4], "只刷 1 分及以上的 3 个词");
+    rows[2].dispatch("click");
+    assert.strictEqual(chosen, "score3");
+    assert.strictEqual(sheet.isOpen, false);
+  } finally {
+    global.window = origWindow;
+  }
+});
+
+test("控制栏顺序按钮: 在循环、智能与评分模式间切换图标与徽章", () => {
+  const origDoc = global.document;
+  const makeNode = (tag) => {
+    const node = {
+      tagName: tag.toUpperCase(),
+      classes: new Set(),
+      attrs: {},
+      children: [],
+      textContent: "",
+      innerHTML: "",
+      addClass(c) { c.split(/\s+/).filter(Boolean).forEach((x) => this.classes.add(x)); },
+      toggleClass(c, on) { if (on) this.classes.add(c); else this.classes.delete(c); },
+      setAttribute(k, v) {
+        this.attrs[k] = v;
+        if (k === "class") { this.classes = new Set(v.split(/\s+/).filter(Boolean)); }
+      },
+      addEventListener() {},
+      remove() {
+        if (this.parent) this.parent.children = this.parent.children.filter((c) => c !== this);
+      },
+      appendChild(child) { child.parent = this; this.children.push(child); return child; },
+      prepend(child) { child.parent = this; this.children.unshift(child); return child; },
+      createEl(t, opts = {}) {
+        const child = makeNode(t);
+        if (typeof opts === "string") child.addClass(opts);
+        else {
+          if (opts.cls) child.addClass(opts.cls);
+          if (opts.text) child.textContent = opts.text;
+          if (opts.attr) Object.assign(child.attrs, opts.attr);
+        }
+        return this.appendChild(child);
+      },
+      createDiv(opts) { return this.createEl("div", opts); },
+      createSpan(opts) { return this.createEl("span", opts); },
+      querySelectorAll(sel) {
+        if (sel === ":scope > svg.mc-svg") return this.children.filter((c) => c.tagName === "SVG" && c.classes.has("mc-svg"));
+        if (sel === ":scope > .mc-order-badge") return this.children.filter((c) => c.classes.has("mc-order-badge"));
+        return [];
+      },
+    };
+    return node;
+  };
+  global.document = { createElementNS: (_, tag) => makeNode(tag) };
+  try {
+    const { ControlBar } = require("./src/view/controls");
+    const bar = new ControlBar(makeNode("div"), { order() {}, prev() {}, play() {}, next() {}, settings() {} });
+    bar.setOrder("score5");
+    assert.strictEqual(bar.orderBtn.classes.has("is-score"), true);
+    assert.strictEqual(bar.orderBtn.classes.has("is-smart"), false);
+    assert.strictEqual(bar.orderBtn.children.length, 1);
+    assert.strictEqual(bar.orderBtn.children[0].textContent, "5");
+    bar.setOrder("score3");
+    assert.strictEqual(bar.orderBtn.children.length, 1);
+    assert.strictEqual(bar.orderBtn.children[0].textContent, "3+");
+    bar.setOrder("smart");
+    assert.strictEqual(bar.orderBtn.classes.has("is-score"), false);
+    assert.strictEqual(bar.orderBtn.classes.has("is-smart"), true);
+    assert.strictEqual(bar.orderBtn.children.length, 1);
+    assert.strictEqual(bar.orderBtn.children[0].tagName, "SVG");
+    assert.strictEqual(bar.orderBtn.children[0].classes.has("mc-svg-smart"), true);
+    bar.setOrder("loop");
+    assert.strictEqual(bar.orderBtn.classes.has("is-smart"), false);
+    assert.strictEqual(bar.orderBtn.children[0].classes.has("mc-svg-loop"), true);
+  } finally {
+    global.document = origDoc;
+  }
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);
