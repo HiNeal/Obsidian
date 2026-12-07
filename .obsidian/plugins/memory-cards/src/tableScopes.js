@@ -1,5 +1,9 @@
 const { scanTables } = require("./parse");
 
+const HEADING_PREFIX = "heading:";
+const headingScopeKey = (heading) => `${HEADING_PREFIX}${heading}`;
+const isHeadingScope = (key) => typeof key === "string" && key.startsWith(HEADING_PREFIX);
+
 // 表格身份来自标题、首列表头与同名表顺序; 不依赖渲染出的表格数量。
 function tableScopes(cards) {
   const groups = new Map();
@@ -22,6 +26,39 @@ function tableScopes(cards) {
   }
   return tables;
 }
+
+// 按标题合并: 同一标题下的所有表格作为一个卡片组。
+function headingScopes(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    if (!card.tableHeading) continue;
+    const key = headingScopeKey(card.tableHeading);
+    if (!groups.has(key)) groups.set(key, {
+      key,
+      heading: card.tableHeading,
+      label: card.tableHeading,
+      line: card.tableStart,
+      end: card.line,
+      count: 0,
+      tables: new Set(),
+    });
+    const group = groups.get(key);
+    group.count++;
+    group.end = Math.max(group.end, card.line);
+    if (card.tableKey) group.tables.add(card.tableKey);
+  }
+  return [...groups.values()].map(({ tables, ...group }) => ({ ...group, tableCount: tables.size }));
+}
+
 const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opts));
-const scopeCards = (cards, key) => key == null ? cards : cards.filter(c => c.tableKey === key);
-module.exports = { tableScopes, scanTableScopes, scopeCards };
+
+function scopeCards(cards, key) {
+  if (key == null) return cards;
+  if (isHeadingScope(key)) {
+    const heading = key.slice(HEADING_PREFIX.length);
+    return cards.filter(c => c.tableHeading === heading);
+  }
+  return cards.filter(c => c.tableKey === key);
+}
+
+module.exports = { tableScopes, headingScopes, headingScopeKey, isHeadingScope, scanTableScopes, scopeCards };

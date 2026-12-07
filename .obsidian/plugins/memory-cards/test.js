@@ -949,9 +949,71 @@ test("播放顺序弹窗: 包含循环、智能与五分到一分模式并正确
     rows[2].dispatch("click");
     assert.strictEqual(chosen, "score3");
     assert.strictEqual(sheet.isOpen, false);
+
+    // 多标题笔记展示「按标题」分组, 点击后切换到对应标题卡片组
+    let chosenScope = "unset";
+    const multiView = {
+      contentEl: makeEl("div"),
+      prefs: { order: "smart" },
+      tableKey: null,
+      allCards: [{ score: 5 }, { score: 4 }, { score: 1 }, { score: 0 }],
+      headings: [
+        { key: "heading:单词", label: "单词", count: 3, tableCount: 2 },
+        { key: "heading:短语", label: "短语", count: 1, tableCount: 1 },
+      ],
+      tables: [],
+      session: { cards: [{ score: 5 }, { score: 4 }, { score: 1 }, { score: 0 }] },
+      setOrder(order) { chosen = order; },
+      selectScope(key) { chosenScope = key; },
+    };
+    const sheet2 = new OrderSheet({}, multiView);
+    sheet2.open();
+    const rows2 = sheet2.body.findAll((n) => n.classes.has("mc-row"));
+    const titles2 = rows2.map((r) => r.findAll((n) => n.classes.has("mc-row-title"))[0].textContent);
+    const descs2 = rows2.map((r) => r.findAll((n) => n.classes.has("mc-row-desc"))[0].textContent);
+    assert.deepStrictEqual(titles2.slice(7), ["整篇笔记", "单词", "短语"]);
+    assert.deepStrictEqual(descs2.slice(7), ["共 4 个词", "2 张表 · 3 个词", "1 个词"]);
+    assert.strictEqual(rows2[7].classes.has("is-selected"), true);
+    rows2[8].dispatch("click");
+    assert.strictEqual(chosenScope, "heading:单词");
+    assert.strictEqual(sheet2.isOpen, false);
   } finally {
     global.window = origWindow;
   }
+});
+
+test("按标题分组: 同一标题下多张表合并为一个卡片组, 且与单表范围互不冲突", () => {
+  const { headingScopes, headingScopeKey, isHeadingScope, tableScopes, scopeCards } = require("./src/tableScopes");
+  const md = [
+    "# 单词",
+    "| 答案词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| alpha | 甲 | 5 |",
+    "",
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| beta | 乙 | 2 |",
+    "| gamma | 丙 | 0 |",
+    "",
+    "# 短语",
+    "| 短语 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| in fact | 事实上 | 3 |",
+  ].join("\n");
+  const cards = parseDeck(md);
+  const headings = headingScopes(cards);
+  const tables = tableScopes(cards);
+  assert.strictEqual(headings.length, 2);
+  assert.deepStrictEqual(headings.map((h) => [h.key, h.label, h.count, h.tableCount]), [
+    [headingScopeKey("单词"), "单词", 3, 2],
+    [headingScopeKey("短语"), "短语", 1, 1],
+  ]);
+  assert.strictEqual(isHeadingScope(headings[0].key), true);
+  assert.strictEqual(isHeadingScope(tables[0].key), false);
+  assert.deepStrictEqual(scopeCards(cards, headings[0].key).map((c) => c.word), ["alpha", "beta", "gamma"]);
+  assert.deepStrictEqual(scopeCards(cards, headings[1].key).map((c) => c.word), ["in fact"]);
+  assert.deepStrictEqual(scopeCards(cards, tables[0].key).map((c) => c.word), ["alpha"]);
+  assert.strictEqual(scopeCards(cards, null).length, 4);
 });
 
 test("控制栏顺序按钮: 在循环、智能与评分模式间切换图标与徽章", () => {

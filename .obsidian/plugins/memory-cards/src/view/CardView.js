@@ -6,7 +6,7 @@ const { VIEW_TYPE, MOTION } = require("../constants");
 const { parseDeck } = require("../parse");
 const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
-const { tableScopes, scopeCards } = require("../tableScopes");
+const { tableScopes, headingScopes, isHeadingScope, scopeCards } = require("../tableScopes");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.table || 0}\u0000${card.word}`;
 const { StudySession, scoreMinOf } = require("../session");
@@ -47,6 +47,7 @@ class CardView extends ItemView {
     this.deckPath = "";
     this.tableKey = null;
     this.tables = [];
+    this.headings = [];
     this.allCards = [];
     this.session = new StudySession();
     this.player = new Player();
@@ -80,8 +81,19 @@ class CardView extends ItemView {
     this.plugin.views && this.plugin.views.add(this);
   }
 
+  currentScope() {
+    if (this.tableKey == null) return null;
+    if (isHeadingScope(this.tableKey)) return (this.headings || []).find(h => h.key === this.tableKey) || null;
+    return (this.tables || []).find(t => t.key === this.tableKey) || null;
+  }
+
   getViewType() { return VIEW_TYPE; }
-  getDisplayText() { return this.deckPath ? baseName(this.deckPath) : "单词卡"; }
+  getDisplayText() {
+    if (!this.deckPath) return "单词卡";
+    const name = baseName(this.deckPath);
+    const scope = this.currentScope();
+    return scope ? `${name} · ${scope.label}` : name;
+  }
   getIcon() { return "mc-cards"; }
   getState() { return { file: this.deckPath, tableKey: this.tableKey }; }
 
@@ -226,6 +238,7 @@ class CardView extends ItemView {
         this.store.forget(path);
         this.allCards = [];
         this.tables = [];
+        this.headings = [];
         this.session.arrange([], this.arrangePrefs());
         this.render();
         return;
@@ -294,6 +307,7 @@ class CardView extends ItemView {
   readScope(data) {
     this.allCards = parseDeck(data, { path: this.deckPath });
     this.tables = tableScopes(this.allCards);
+    this.headings = headingScopes(this.allCards);
     return scopeCards(this.allCards, this.tableKey);
   }
 
@@ -355,6 +369,13 @@ class CardView extends ItemView {
       this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切换其他播放模式继续学习" });
       const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切换模式", attr: { type: "button" } });
       btn.addEventListener("click", () => new OrderSheet(this.app, this).open());
+      return;
+    }
+    if (this.tableKey != null && this.allCards.length > 0) {
+      this.emptyEl.createDiv({ cls: "mc-empty-title", text: isHeadingScope(this.tableKey) ? "该标题已移除或没有可学习的表格" : "这张表已移除或没有可学习的条目" });
+      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切回整篇笔记继续学习" });
+      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切回整篇笔记", attr: { type: "button" } });
+      btn.addEventListener("click", () => this.selectScope(null));
       return;
     }
     this.emptyEl.createDiv({ cls: "mc-empty-title", text: this.tableKey != null ? "这张表已移除或没有可学习的条目" : this.deckPath ? "这篇笔记没有可学习的表格" : "还没有选择卡组" });
@@ -848,7 +869,7 @@ class CardView extends ItemView {
     this.autoplay.stop();
     const card = this.session && this.session.card;
     this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, this.deckPath); // 别再被自动切回卡片
-    const scope = this.tables.find(t => t.key === this.tableKey);
+    const scope = this.currentScope();
     const line = scope?.line ?? card?.line;
     await this.leaf.openFile(file, line != null ? { eState: { line } } : undefined);
   }

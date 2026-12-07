@@ -1733,6 +1733,7 @@ const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
 const { SCORE_MAX } = require("../score");
+const { isHeadingScope } = require("../tableScopes");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -1765,6 +1766,39 @@ class OrderSheet extends Sheet {
     const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
     this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
     this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+
+    const headings = this.view.headings || [];
+    const currentScope = this.view.tableKey ?? null;
+    if (headings.length > 1 || currentScope != null) {
+      const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
+      const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
+      const totalCount = (this.view.allCards || cards).length;
+      this.row(byHeading, {
+        title: "整篇笔记",
+        desc: `共 ${totalCount} 个词`,
+        selected: currentScope == null,
+        onClick: chooseScope(null),
+      });
+      if (currentScope != null && !isHeadingScope(currentScope)) {
+        const table = (this.view.tables || []).find((t) => t.key === currentScope);
+        if (table) {
+          this.row(byHeading, {
+            title: table.label,
+            desc: `当前单表 · ${table.count} 个词`,
+            selected: true,
+            onClick: chooseScope(table.key),
+          });
+        }
+      }
+      for (const h of headings) {
+        this.row(byHeading, {
+          title: h.label,
+          desc: h.tableCount > 1 ? `${h.tableCount} 张表 · ${h.count} 个词` : `${h.count} 个词`,
+          selected: currentScope === h.key,
+          onClick: chooseScope(h.key),
+        });
+      }
+    }
   }
 }
 
@@ -2167,6 +2201,73 @@ function rangeField({ title, min, max, step, value, format, onInput, onChange })
 module.exports = { paintRange, toggle, rangeField };
 
 },
+"tableScopes": function (module, exports, require) {
+const { scanTables } = require("./parse");
+
+const HEADING_PREFIX = "heading:";
+const headingScopeKey = (heading) => `${HEADING_PREFIX}${heading}`;
+const isHeadingScope = (key) => typeof key === "string" && key.startsWith(HEADING_PREFIX);
+
+// 表格身份来自标题、首列表头与同名表顺序; 不依赖渲染出的表格数量。
+function tableScopes(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    if (!groups.has(card.tableKey)) groups.set(card.tableKey, {
+      key: card.tableKey, heading: card.tableHeading, header: card.tableHeader,
+      line: card.tableStart, end: card.line, count: 0,
+    });
+    const group = groups.get(card.tableKey);
+    group.count++;
+    group.end = Math.max(group.end, card.line);
+  }
+  const tables = [...groups.values()];
+  for (const table of tables) {
+    const siblings = tables.filter(t => t.heading === table.heading);
+    table.label = table.heading || table.header;
+    if (table.heading && siblings.length > 1) table.label += ` · ${table.header}`;
+    const same = siblings.filter(t => t.header === table.header);
+    if (same.length > 1) table.label += ` ${same.indexOf(table) + 1}`;
+  }
+  return tables;
+}
+
+// 按标题合并: 同一标题下的所有表格作为一个卡片组。
+function headingScopes(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    if (!card.tableHeading) continue;
+    const key = headingScopeKey(card.tableHeading);
+    if (!groups.has(key)) groups.set(key, {
+      key,
+      heading: card.tableHeading,
+      label: card.tableHeading,
+      line: card.tableStart,
+      end: card.line,
+      count: 0,
+      tables: new Set(),
+    });
+    const group = groups.get(key);
+    group.count++;
+    group.end = Math.max(group.end, card.line);
+    if (card.tableKey) group.tables.add(card.tableKey);
+  }
+  return [...groups.values()].map(({ tables, ...group }) => ({ ...group, tableCount: tables.size }));
+}
+
+const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opts));
+
+function scopeCards(cards, key) {
+  if (key == null) return cards;
+  if (isHeadingScope(key)) {
+    const heading = key.slice(HEADING_PREFIX.length);
+    return cards.filter(c => c.tableHeading === heading);
+  }
+  return cards.filter(c => c.tableKey === key);
+}
+
+module.exports = { tableScopes, headingScopes, headingScopeKey, isHeadingScope, scanTableScopes, scopeCards };
+
+},
 "noteTables": function (module, exports, require) {
 const { Platform, setIcon } = require("obsidian");
 const { DECK_ROOTS } = require("./constants");
@@ -2316,36 +2417,6 @@ function registerNoteTables(plugin) {
 module.exports = { registerNoteTables };
 
 },
-"tableScopes": function (module, exports, require) {
-const { scanTables } = require("./parse");
-
-// 表格身份来自标题、首列表头与同名表顺序; 不依赖渲染出的表格数量。
-function tableScopes(cards) {
-  const groups = new Map();
-  for (const card of cards) {
-    if (!groups.has(card.tableKey)) groups.set(card.tableKey, {
-      key: card.tableKey, heading: card.tableHeading, header: card.tableHeader,
-      line: card.tableStart, end: card.line, count: 0,
-    });
-    const group = groups.get(card.tableKey);
-    group.count++;
-    group.end = Math.max(group.end, card.line);
-  }
-  const tables = [...groups.values()];
-  for (const table of tables) {
-    const siblings = tables.filter(t => t.heading === table.heading);
-    table.label = table.heading || table.header;
-    if (table.heading && siblings.length > 1) table.label += ` · ${table.header}`;
-    const same = siblings.filter(t => t.header === table.header);
-    if (same.length > 1) table.label += ` ${same.indexOf(table) + 1}`;
-  }
-  return tables;
-}
-const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opts));
-const scopeCards = (cards, key) => key == null ? cards : cards.filter(c => c.tableKey === key);
-module.exports = { tableScopes, scanTableScopes, scopeCards };
-
-},
 "view/CardView": function (module, exports, require) {
 // 卡片页: 把 StudySession (牌堆) 与各个界面组件装配起来, 是唯一同时知道它们的地方。
 // 对弹窗公开 setXxx() 一组方法, 弹窗只调这些方法, 不碰 DOM。
@@ -2355,7 +2426,7 @@ const { VIEW_TYPE, MOTION } = require("../constants");
 const { parseDeck } = require("../parse");
 const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
-const { tableScopes, scopeCards } = require("../tableScopes");
+const { tableScopes, headingScopes, isHeadingScope, scopeCards } = require("../tableScopes");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.table || 0}\u0000${card.word}`;
 const { StudySession, scoreMinOf } = require("../session");
@@ -2396,6 +2467,7 @@ class CardView extends ItemView {
     this.deckPath = "";
     this.tableKey = null;
     this.tables = [];
+    this.headings = [];
     this.allCards = [];
     this.session = new StudySession();
     this.player = new Player();
@@ -2429,8 +2501,19 @@ class CardView extends ItemView {
     this.plugin.views && this.plugin.views.add(this);
   }
 
+  currentScope() {
+    if (this.tableKey == null) return null;
+    if (isHeadingScope(this.tableKey)) return (this.headings || []).find(h => h.key === this.tableKey) || null;
+    return (this.tables || []).find(t => t.key === this.tableKey) || null;
+  }
+
   getViewType() { return VIEW_TYPE; }
-  getDisplayText() { return this.deckPath ? baseName(this.deckPath) : "单词卡"; }
+  getDisplayText() {
+    if (!this.deckPath) return "单词卡";
+    const name = baseName(this.deckPath);
+    const scope = this.currentScope();
+    return scope ? `${name} · ${scope.label}` : name;
+  }
   getIcon() { return "mc-cards"; }
   getState() { return { file: this.deckPath, tableKey: this.tableKey }; }
 
@@ -2575,6 +2658,7 @@ class CardView extends ItemView {
         this.store.forget(path);
         this.allCards = [];
         this.tables = [];
+        this.headings = [];
         this.session.arrange([], this.arrangePrefs());
         this.render();
         return;
@@ -2643,6 +2727,7 @@ class CardView extends ItemView {
   readScope(data) {
     this.allCards = parseDeck(data, { path: this.deckPath });
     this.tables = tableScopes(this.allCards);
+    this.headings = headingScopes(this.allCards);
     return scopeCards(this.allCards, this.tableKey);
   }
 
@@ -2704,6 +2789,13 @@ class CardView extends ItemView {
       this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切换其他播放模式继续学习" });
       const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切换模式", attr: { type: "button" } });
       btn.addEventListener("click", () => new OrderSheet(this.app, this).open());
+      return;
+    }
+    if (this.tableKey != null && this.allCards.length > 0) {
+      this.emptyEl.createDiv({ cls: "mc-empty-title", text: isHeadingScope(this.tableKey) ? "该标题已移除或没有可学习的表格" : "这张表已移除或没有可学习的条目" });
+      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切回整篇笔记继续学习" });
+      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切回整篇笔记", attr: { type: "button" } });
+      btn.addEventListener("click", () => this.selectScope(null));
       return;
     }
     this.emptyEl.createDiv({ cls: "mc-empty-title", text: this.tableKey != null ? "这张表已移除或没有可学习的条目" : this.deckPath ? "这篇笔记没有可学习的表格" : "还没有选择卡组" });
@@ -3197,7 +3289,7 @@ class CardView extends ItemView {
     this.autoplay.stop();
     const card = this.session && this.session.card;
     this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, this.deckPath); // 别再被自动切回卡片
-    const scope = this.tables.find(t => t.key === this.tableKey);
+    const scope = this.currentScope();
     const line = scope?.line ?? card?.line;
     await this.leaf.openFile(file, line != null ? { eState: { line } } : undefined);
   }

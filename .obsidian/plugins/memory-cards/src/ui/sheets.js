@@ -6,6 +6,7 @@ const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
 const { SCORE_MAX } = require("../score");
+const { isHeadingScope } = require("../tableScopes");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -38,6 +39,39 @@ class OrderSheet extends Sheet {
     const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
     this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
     this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+
+    const headings = this.view.headings || [];
+    const currentScope = this.view.tableKey ?? null;
+    if (headings.length > 1 || currentScope != null) {
+      const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
+      const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
+      const totalCount = (this.view.allCards || cards).length;
+      this.row(byHeading, {
+        title: "整篇笔记",
+        desc: `共 ${totalCount} 个词`,
+        selected: currentScope == null,
+        onClick: chooseScope(null),
+      });
+      if (currentScope != null && !isHeadingScope(currentScope)) {
+        const table = (this.view.tables || []).find((t) => t.key === currentScope);
+        if (table) {
+          this.row(byHeading, {
+            title: table.label,
+            desc: `当前单表 · ${table.count} 个词`,
+            selected: true,
+            onClick: chooseScope(table.key),
+          });
+        }
+      }
+      for (const h of headings) {
+        this.row(byHeading, {
+          title: h.label,
+          desc: h.tableCount > 1 ? `${h.tableCount} 张表 · ${h.count} 个词` : `${h.count} 个词`,
+          selected: currentScope === h.key,
+          onClick: chooseScope(h.key),
+        });
+      }
+    }
   }
 }
 
