@@ -58,6 +58,7 @@ module.exports.__test__ = {
   mutationHasExternalDomChange: audioDom.mutationHasExternalDomChange,
   markTable: tables.markTable,
   contextCardColumn: tables.contextCardColumn,
+  vocabPlan: tables.vocabPlan,
   cellMarkdown: dom.cellMarkdown,
   hoverElement: dom.hoverElement,
   splitMarks: marks.splitMarks,
@@ -1572,9 +1573,9 @@ function markTable(table, path, settings = {}) {
 }
 
 // 单词表三列显示 (设置 → 单词表):
-//   第一列 单词 | 语块 (语块中的靶心词紫色); 第二列 释义 | 英意; 第三列 无 | 记忆 | 同义词。
+//   第一列 单词 | 语块 (语块中的靶心词紫色); 第二列 释义 | 英意 | 记忆; 第三列 无 | 释义 | 记忆 | 同义词。
 // 只决定显示哪一列、用哪一列的内容; 列位不动, 其余列隐藏进悬浮卡片。
-const SLOT_LABELS = { chunk: "语块", en: "英意", synonym: "同义词" };
+const SLOT_LABELS = { chunk: "语块", zh: "释义", en: "英意", memory: "记忆", synonym: "同义词" };
 
 function vocabPlan(names, wordCol, settings) {
   const zh = names.indexOf("释义");
@@ -1582,18 +1583,42 @@ function vocabPlan(names, wordCol, settings) {
   const en = names.findIndex((n) => n === "英意" || n === "拆解");
   const memory = names.indexOf("记忆");
   const synonym = names.indexOf("同义词");
+  let col2Kind = null;
+  let col2Source = -1;
+  if (settings.vocabColumn2 === "en" && en >= 0) {
+    col2Kind = "en";
+    col2Source = en;
+  } else if (settings.vocabColumn2 === "memory" && memory >= 0) {
+    col2Kind = "memory";
+    col2Source = memory;
+  }
   let third = -1;
+  let thirdKind = null;
   let thirdSource = -1;
-  if (settings.vocabColumn3 === "memory") third = memory;
-  else if (settings.vocabColumn3 === "synonym" && synonym >= 0) {
+  if (settings.vocabColumn3 === "memory") {
+    third = memory;
+  } else if (settings.vocabColumn3 === "synonym" && synonym >= 0) {
     third = memory >= 0 ? memory : synonym;
-    thirdSource = third === synonym ? -1 : synonym;
+    if (third !== synonym) {
+      thirdKind = "synonym";
+      thirdSource = synonym;
+    }
+  } else if (settings.vocabColumn3 === "zh" && zh >= 0) {
+    // 第三列宿主必须排在第二列(释义)之后: 优先用记忆列, 无记忆列时回退到英意或同义词列。
+    const host = [memory, en, synonym].find((i) => i > zh);
+    if (host !== undefined) {
+      third = host;
+      thirdKind = "zh";
+      thirdSource = zh;
+    }
   }
   return {
     zh,
     chunk: settings.vocabColumn1 === "chunk" ? chunk : -1,
-    en: settings.vocabColumn2 === "en" ? en : -1,
+    col2Kind,
+    col2Source,
     third,
+    thirdKind,
     thirdSource,
   };
 }
@@ -1603,24 +1628,31 @@ function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
   const visible = [wordCol, plan.zh, plan.third].filter((i) => i >= 0);
   const hidden = names.map((_, i) => i).filter((i) => !visible.includes(i));
   markHiddenColumns(table, markContextCard(table, names, path, hidden));
-  const slot = (cell, lines, chunk = false) => {
-    if (!cell) return;
-    // 语块列为空时保留词头原文; 英意、同义词列为空时显示空白, 不回退到原来的释义或记忆内容。
+  const leads = !["phrase", "context"].includes(libraryKind(path))
+    && !(/短语|词块|^表达$/.test(names[wordCol] || "") || isPhraseHeadHeader(names[wordCol] || ""));
+  const slot = (cell, lines, chunk = false, kind = "") => {
+    if (!cell) return null;
+    // 语块列为空时保留词头原文; 英意、记忆、同义词、第三列释义为空时显示空白, 不回退原文。
     const usable = chunk ? (lines && lines.some((line) => line.length) ? lines : null) : lines || null;
-    applySlot(cell, usable, chunk);
+    return applySlot(cell, usable, chunk, kind);
   };
   for (const row of table.querySelectorAll("tr")) {
     const cells = Array.from(row.querySelectorAll("th, td"));
     if (row === headerRow) {
       applyHeaderSlot(cells[wordCol], plan.chunk >= 0 ? SLOT_LABELS.chunk : null);
-      applyHeaderSlot(cells[plan.zh], plan.en >= 0 ? SLOT_LABELS.en : null);
-      if (plan.third >= 0) applyHeaderSlot(cells[plan.third], plan.thirdSource >= 0 ? SLOT_LABELS.synonym : null);
+      applyHeaderSlot(cells[plan.zh], plan.col2Source >= 0 ? SLOT_LABELS[plan.col2Kind] : null);
+      if (plan.third >= 0) applyHeaderSlot(cells[plan.third], plan.thirdSource >= 0 ? SLOT_LABELS[plan.thirdKind] : null);
       continue;
     }
     if (!cells[0] || cells[0].tagName !== "TD") continue;
-    slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true);
-    slot(cells[plan.zh], plan.en >= 0 ? slotLines(cells[plan.en], "en") : null);
-    if (plan.third >= 0) slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], "synonym") : null);
+    slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true, "chunk");
+    if (cells[plan.zh]) cells[plan.zh].classList.toggle("hd-meaning-cell", plan.col2Source < 0);
+    slot(cells[plan.zh], plan.col2Source >= 0 ? slotLines(cells[plan.col2Source], plan.col2Kind) : null, false, plan.col2Kind || "");
+    if (plan.third >= 0 && cells[plan.third]) {
+      cells[plan.third].classList.toggle("hd-meaning-cell", plan.thirdKind === "zh");
+      const display = slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], plan.thirdKind) : null, false, plan.thirdKind || "");
+      if (display && plan.thirdKind === "zh") decorateMeaningDisplay(display, leads);
+    }
   }
 }
 
@@ -1631,7 +1663,7 @@ function collectTextNodes(node, out) {
     return;
   }
   if (node.nodeType !== 1) return;
-  if (node.matches(".cm-editor, button, .hd-sense-lead, .hd-meaning-pos")) return;
+  if (node.matches(".cm-editor, button, .hd-sense-lead, .hd-meaning-pos, .hd-slot-display")) return;
   for (const child of Array.from(node.childNodes)) collectTextNodes(child, out);
 }
 
@@ -1776,6 +1808,22 @@ function wrapLinePos(lineNodes) {
   lineNodes.splice(0, 1, ...inserted);
 }
 
+function decorateMeaningDisplay(host, leads) {
+  let bucket = [];
+  const lines = [];
+  for (const child of Array.from(host.childNodes)) {
+    if (child.nodeName === "BR") {
+      if (bucket.length) lines.push(bucket);
+      bucket = [];
+    } else {
+      bucket.push(child);
+    }
+  }
+  if (bucket.length) lines.push(bucket);
+  for (const line of lines) wrapLinePos(line);
+  if (leads) for (const line of lines) wrapLineLeads(line);
+}
+
 function markMeaningLeads(table, leads = true) {
   if (typeof document === "undefined") return;
   const headerRow = table.querySelector("thead tr, tr");
@@ -1788,7 +1836,7 @@ function markMeaningLeads(table, leads = true) {
     const cell = row.cells[meaningCol];
     if (!cell || cell.tagName !== "TD") continue;
     cell.classList.add("hd-meaning-cell");
-    if (cell.querySelector(".cm-editor, .hd-sense-lead, .hd-meaning-pos")) continue;
+    if (cell.querySelector(".cm-editor, .hd-sense-lead, .hd-meaning-pos, .hd-slot-display")) continue;
     const host = cell.querySelector(":scope > .table-cell-wrapper") || cell;
     // 按 <br> 分行, 记下每行前面连着几个 <br> (词性之间的 <br><br> 空行要原样保留)。
     let bucket = [], run = 0;
@@ -1821,7 +1869,7 @@ function markMeaningLeads(table, leads = true) {
   }
 }
 
-module.exports = { markBaseExampleTable, markTable, markMeaningLeads, contextCardColumn };
+module.exports = { markBaseExampleTable, markTable, markMeaningLeads, contextCardColumn, vocabPlan };
 
 },
 "hd/columns": function (module, exports, require) {
@@ -2255,7 +2303,7 @@ function markChunkMeaning(table, headerRow, chunkCol, decompCol) {
   }
 }
 
-// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义, 第三列 无/记忆/同义词。
+// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义/记忆, 第三列 无/中文释义/记忆/同义词。
 // 源码列不动: 要换内容的格子把原文收进隐藏的 .hd-slot-source, 显示层 .hd-slot-display 放来源格的文字。
 // 读取词头的函数 (cellMarkdown、cellHeadword、extractTargetWord) 跳过显示层, 查词、音频、评分仍按词头工作。
 const SLOT_SOURCE = "hd-slot-source";
@@ -2306,10 +2354,13 @@ function unwrapSlot(host) {
   for (const el of root.querySelectorAll(`:scope > .${SLOT_SOURCE}`)) el.replaceWith(...el.childNodes);
 }
 
-// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏。
-function applySlot(host, lines, chunk = false) {
-  if (host.querySelector(".cm-editor")) return;
-  if (!lines) return unwrapSlot(host);
+// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏; 实际重绘时返回 display 节点。
+function applySlot(host, lines, chunk = false, kind = "") {
+  if (host.querySelector(".cm-editor")) return null;
+  if (!lines) {
+    unwrapSlot(host);
+    return null;
+  }
   const root = host.querySelector(":scope > .table-cell-wrapper") || host;
   if (!root.querySelector(`:scope > .${SLOT_SOURCE}`)) {
     for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
@@ -2323,8 +2374,8 @@ function applySlot(host, lines, chunk = false) {
     display = createSpan({ cls: SLOT_DISPLAY });
     root.append(display);
   }
-  const key = (chunk ? "c" : "t") + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
-  if (display.dataset.slotKey === key) return;
+  const key = `${chunk ? "c" : kind || "t"}:` + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
+  if (display.dataset.slotKey === key) return null;
   display.dataset.slotKey = key;
   const nodes = [];
   lines.forEach((line, i) => {
@@ -2332,6 +2383,7 @@ function applySlot(host, lines, chunk = false) {
     for (const seg of line) nodes.push(segmentNode(seg, chunk));
   });
   display.replaceChildren(...nodes);
+  return display;
 }
 
 function markColumnTable(table, hidden) {
@@ -6294,8 +6346,8 @@ const DEFAULT_SETTINGS = {
   // --- 表格显示 ---
   // 单词表最多三列 (仅显示层, 源码不动):
   //   vocabColumn1: "word" 单词 | "chunk" 语块 (靶心词紫色)
-  //   vocabColumn2: "zh" 中文释义 | "en" 英文释义 (英意)
-  //   vocabColumn3: "none" 无 | "memory" 记忆 | "synonym" 同义词
+  //   vocabColumn2: "zh" 中文释义 | "en" 英文释义 (英意) | "memory" 记忆
+  //   vocabColumn3: "none" 无 | "zh" 中文释义 | "memory" 记忆 | "synonym" 同义词
   vocabColumn1: "word",
   vocabColumn2: "zh",
   vocabColumn3: "none",
@@ -6430,10 +6482,10 @@ class TableSoundSettingTab extends PluginSettingTab {
       });
     dropdown("第一列", "展示单词, 或展示本行语块 (语块中的靶心词紫色高亮)", "vocabColumn1",
       [["word", "单词"], ["chunk", "语块"]]);
-    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意)", "vocabColumn2",
-      [["zh", "中文释义"], ["en", "英文释义"]]);
-    dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
-      [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
+    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意), 或展示记忆", "vocabColumn2",
+      [["zh", "中文释义"], ["en", "英文释义"], ["memory", "记忆"]]);
+    dropdown("第三列", "不显示, 或显示中文释义, 或显示记忆, 或显示同义词", "vocabColumn3",
+      [["none", "无"], ["zh", "中文释义"], ["memory", "记忆"], ["synonym", "同义词"]]);
     new Setting(containerEl)
       .setName("按评分排序")
       .setDesc("将含「评分」列的表格按 5 → 0 降序显示，同分保持原顺序（仅改显示，不改源码）")
@@ -7787,8 +7839,8 @@ class SettingsStoreMethods {
     delete merged.showMemoryColumn;
     delete merged.wordFirstColumn;
     if (!["word", "chunk"].includes(merged.vocabColumn1)) merged.vocabColumn1 = DEFAULT_SETTINGS.vocabColumn1;
-    if (!["zh", "en"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
-    if (!["none", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
+    if (!["zh", "en", "memory"].includes(merged.vocabColumn2)) merged.vocabColumn2 = DEFAULT_SETTINGS.vocabColumn2;
+    if (!["none", "zh", "memory", "synonym"].includes(merged.vocabColumn3)) merged.vocabColumn3 = DEFAULT_SETTINGS.vocabColumn3;
     for (const key of ["sortTablesByScore",
                        "listeningHoverAudio", "readingHoverAudio", "writingHoverAudio", "speakingHoverAudio",
                        "hideListeningArticleHighlights", "hideReadingArticleHighlights",

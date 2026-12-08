@@ -428,7 +428,7 @@ function markChunkMeaning(table, headerRow, chunkCol, decompCol) {
   }
 }
 
-// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义, 第三列 无/记忆/同义词。
+// 单词表最多三列 (设置 → 单词表): 第一列 单词/语块, 第二列 中文/英文释义/记忆, 第三列 无/中文释义/记忆/同义词。
 // 源码列不动: 要换内容的格子把原文收进隐藏的 .hd-slot-source, 显示层 .hd-slot-display 放来源格的文字。
 // 读取词头的函数 (cellMarkdown、cellHeadword、extractTargetWord) 跳过显示层, 查词、音频、评分仍按词头工作。
 const SLOT_SOURCE = "hd-slot-source";
@@ -479,10 +479,13 @@ function unwrapSlot(host) {
   for (const el of root.querySelectorAll(`:scope > .${SLOT_SOURCE}`)) el.replaceWith(...el.childNodes);
 }
 
-// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏。
-function applySlot(host, lines, chunk = false) {
-  if (host.querySelector(".cm-editor")) return;
-  if (!lines) return unwrapSlot(host);
+// lines=null: 恢复为原文 (不显示来源)。否则把 lines 显示在格子里, 原文隐藏; 实际重绘时返回 display 节点。
+function applySlot(host, lines, chunk = false, kind = "") {
+  if (host.querySelector(".cm-editor")) return null;
+  if (!lines) {
+    unwrapSlot(host);
+    return null;
+  }
   const root = host.querySelector(":scope > .table-cell-wrapper") || host;
   if (!root.querySelector(`:scope > .${SLOT_SOURCE}`)) {
     for (const el of root.querySelectorAll(`:scope > .${SLOT_DISPLAY}`)) el.remove();
@@ -496,8 +499,8 @@ function applySlot(host, lines, chunk = false) {
     display = createSpan({ cls: SLOT_DISPLAY });
     root.append(display);
   }
-  const key = (chunk ? "c" : "t") + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
-  if (display.dataset.slotKey === key) return;
+  const key = `${chunk ? "c" : kind || "t"}:` + lines.map((line) => line.map((seg) => (seg.bold ? "*" : "") + (seg.mark ? "=" : "") + seg.text).join("")).join("\n");
+  if (display.dataset.slotKey === key) return null;
   display.dataset.slotKey = key;
   const nodes = [];
   lines.forEach((line, i) => {
@@ -505,6 +508,7 @@ function applySlot(host, lines, chunk = false) {
     for (const seg of line) nodes.push(segmentNode(seg, chunk));
   });
   display.replaceChildren(...nodes);
+  return display;
 }
 
 function markColumnTable(table, hidden) {

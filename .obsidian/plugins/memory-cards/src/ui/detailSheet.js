@@ -40,7 +40,7 @@ class DetailSheet {
     const body = peek.createDiv("mc-peek-body");
 
     const head = body.createDiv("mc-peek-head");
-    head.createDiv({ cls: "mc-peek-word", text: this.card.word || "" });
+    head.createDiv({ cls: "mc-peek-word", text: this.card.zhEn ? (this.card.meaning || "") : (this.card.word || "") });
     const phonetic = head.createDiv({ cls: "mc-peek-phonetic", text: this.card.phonetic || "" });
     phonetic.toggleClass("is-hidden", !this.card.phonetic);
 
@@ -50,12 +50,17 @@ class DetailSheet {
       el.createDiv({ cls: "mc-peek-label", text: label });
       el.createDiv(cls).innerHTML = toHtml(text);
     };
-    // 第一行已显示语块时, 详情卡不再重复
-    if (this.view.store.topLine !== "phrase") addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
-    addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
-    addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
-    addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
-    addSection("英意", "mc-peek-en", this.card.english, (text) => englishHtml(text, this.card.sentences, this.card.meaning));
+    if (this.card.zhEn) {
+      addSection("例句", "mc-peek-phrase", this.card.sentences, phraseHtml);
+      addSection("补充说明", "mc-peek-phrase", this.card.note, phraseHtml);
+    } else {
+      // 第一行已显示语块时, 详情卡不再重复
+      if (this.view.store.topLine !== "phrase") addSection("意群", "mc-peek-phrase", this.card.phrase, phraseHtml);
+      addSection("对应单词", "mc-peek-examples mc-peek-phrase", this.card.examples, phraseHtml);
+      addSection("记忆", "mc-peek-memory", this.card.memory, memoryHtml);
+      addSection("同义词", "mc-peek-syn", this.card.synonyms, englishHtml);
+      addSection("英意", "mc-peek-en", this.card.english, (text) => englishHtml(text, this.card.sentences, this.card.meaning));
+    }
 
     window.addEventListener("keydown", this.onKeyDown, true);
   }

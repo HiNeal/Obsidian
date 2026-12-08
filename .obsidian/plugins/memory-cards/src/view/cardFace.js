@@ -45,14 +45,15 @@ class CardFace {
     this.peekPhonetic = head.createDiv("mc-peek-phonetic");
     const section = (label, cls) => {
       const el = this.peekBody.createDiv("mc-peek-section");
-      el.createDiv({ cls: "mc-peek-label", text: label });
-      return { el, body: el.createDiv(cls) };
+      const labelEl = el.createDiv({ cls: "mc-peek-label", text: label });
+      return { el, labelEl, body: el.createDiv(cls) };
     };
     this.peekPhrase = section("意群", "mc-peek-phrase");
     this.peekExamples = section("对应单词", "mc-peek-examples mc-peek-phrase");
     this.peekMemory = section("记忆", "mc-peek-memory");
     this.peekSyn = section("同义词", "mc-peek-syn");
     this.peekEn = section("英意", "mc-peek-en");
+    this.peekExtra = section("例句", "mc-peek-phrase");
     this.peekArrow = this.peekEl.createDiv("mc-peek-arrow");
     this.revealed = true;
     this.scoreTimer = null;
@@ -133,7 +134,9 @@ class CardFace {
 
   get hasPeek() {
     const c = this.card;
-    return Boolean(c && !c.paired && (c.english || this.showPhrasePeek && c.phrase || c.examples || c.memory || c.synonyms));
+    if (!c) return false;
+    if (c.zhEn) return Boolean(c.sentences || c.note);
+    return Boolean(!c.paired && (c.english || this.showPhrasePeek && c.phrase || c.examples || c.memory || c.synonyms));
   }
 
   /** 第一行显示语块时, 意群已在第一行, 悬浮卡不再重复显示。 */
@@ -259,7 +262,7 @@ class CardFace {
 
   renderPeek(card) {
     this.peekCard = card;
-    this.peekWord.setText(card.word);
+    this.peekWord.setText(card.zhEn ? card.meaning : card.word);
     this.peekPhonetic.setText(card.phonetic || "");
     this.peekPhonetic.toggleClass("is-hidden", !card.phonetic);
     const fill = (sec, text, toHtml) => {
@@ -271,18 +274,24 @@ class CardFace {
     fill(this.peekMemory, card.memory, memoryHtml);
     fill(this.peekSyn, card.synonyms, englishHtml);
     fill(this.peekEn, card.english, (text) => englishHtml(text, card.sentences, card.meaning));
+    const extra = card.zhEn ? (card.sentences || card.note || "") : "";
+    if (extra) this.peekExtra.labelEl.setText(card.sentences ? "例句" : "补充说明");
+    fill(this.peekExtra, extra, phraseHtml);
     this.peekBody.scrollTop = 0;
   }
 
   /** dictation: 遮住单词并藏释义; review: 只藏释义, 到点淡入。 */
   render(card, { dictation, review }) {
     this.card = card;
+    const zhFirst = Boolean(card.tableHeader === "中文" || card.zhEn);
     this.revealed = !(dictation || review);
     this.el.toggleClass("is-paired", card.paired);
+    this.el.toggleClass("is-zh-first", zhFirst);
     this.el.toggleClass("is-dictation", dictation);
     this.el.toggleClass("is-concealed", !this.revealed);
     this.el.removeClass("is-hinted");
     this.scoreEl.removeClass("is-visible");
+    this.meaningEl.style.fontSize = "";
 
     this.wordEl.empty();
     this.annotationEl.empty();
@@ -304,9 +313,9 @@ class CardFace {
       word.appendText(card.word.slice(offset));
     }
     if (dictation) word.addClass("mc-mask");
-    this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word));
+    this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word) || zhFirst);
 
-    // 英英对仗卡 (题目表达 | 原文表达) 的下半区是英文原文, 换用英文排版
+    // 英英对仗卡 / 中英口语卡的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);
     else this.meaningEl.innerHTML = meaningHtml(card.meaning, { highlightLeads: !card.plainMeaning });
     const examples = card.paired ? [] : exampleWords(card.examples || "");
@@ -315,7 +324,7 @@ class CardFace {
     this.examplesEl.toggleClass("is-hidden", !examples.length);
     this.meaningEl.scrollTop = 0;
     this.meaningEl.parentElement.scrollTop = 0;
-    this.hintEl.setText(dictation ? "轻点单词揭晓" : "轻点揭晓释义");
+    this.hintEl.setText(dictation ? "轻点单词揭晓" : (card.zhEn ? "轻点揭晓英文" : "轻点揭晓释义"));
 
     // 换卡时收起, 不为新卡自动浮出: 要鼠标重新移到新单词上才出 (翻页时不打扰)
     this.dismissPeek();
@@ -332,15 +341,44 @@ class CardFace {
     }
   }
 
-  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。单行先按比例估字号减少同步重排次数。 */
+  /** 单词尽量大, 放不下就缩: 单个词不折行, 多词短语最多三行。中文第一列卡片上下同字号。 */
   fit() {
     const el = this.wordEl;
     const boxWidth = el.clientWidth;
     if (!el.isConnected || !boxWidth) return;
-    const multi = el.hasClass("is-multi");
     const width = this.el.clientWidth;
     el.style.paddingTop = "";
     el.style.paddingBottom = "";
+    const zhFirst = Boolean(this.card && (this.card.tableHeader === "中文" || this.card.zhEn));
+    if (zhFirst) {
+      const upper = el.parentElement;
+      const view = el.ownerDocument && el.ownerDocument.defaultView;
+      const upperStyle = upper && view ? view.getComputedStyle(upper) : null;
+      const padY = upperStyle ? (parseFloat(upperStyle.paddingTop) || 0) + (parseFloat(upperStyle.paddingBottom) || 0) : 0;
+      const maxHeight = upper && upper.clientHeight ? Math.max(48, upper.clientHeight - padY) : 0;
+      const max = Math.round(Math.min(15, Math.max(13, width * 0.042)));
+      const min = 13;
+      const fitsZh = (size) => {
+        el.style.fontSize = `${size}px`;
+        return el.scrollWidth <= boxWidth + 1 && (!maxHeight || el.scrollHeight <= maxHeight + 1);
+      };
+      let best = max;
+      if (!fitsZh(max)) {
+        let lo = min, hi = max - 1;
+        best = min;
+        while (lo <= hi) {
+          const mid = (lo + hi) >> 1;
+          if (fitsZh(mid)) { best = mid; lo = mid + 1; }
+          else hi = mid - 1;
+        }
+      }
+      el.style.fontSize = `${best}px`;
+      this.meaningEl.style.fontSize = `${best}px`;
+      this.placeRootMeanings();
+      return;
+    }
+    this.meaningEl.style.fontSize = "";
+    const multi = el.hasClass("is-multi");
     const max = Math.round(Math.min(multi ? 30 : 44, width * (multi ? 0.09 : 0.13)));
     const min = 16;
     const lineHeight = multi ? 1.3 : 1.15;

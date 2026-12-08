@@ -28,10 +28,10 @@ const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
 const isPhonetic = (s) => /^\/[^/]+\/$/.test(s.trim());
 
 /** 单元格 → 纯文本: 去注释、标签、实体与 ** / == 标记。 */
-const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|==/g, "").trim();
+const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|==/g, "").replace(/\\_/g, "_").trim();
 
 /** 单元格 → 多行文本 (保留 <br> 换行与 ==标记==, 去其余标签)。 */
-const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s))));
+const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s)))).replace(/\\_/g, "_");
 
 // 释义行开头的词性标签, 单独成列显示
 const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;

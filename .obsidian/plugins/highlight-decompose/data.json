@@ -75,9 +75,9 @@
     "备注"
   ],
   "vocabColumn1": "word",
-  "vocabColumn2": "zh",
-  "vocabColumn3": "none",
-  "sortTablesByScore": true,
+  "vocabColumn2": "memory",
+  "vocabColumn3": "zh",
+  "sortTablesByScore": false,
   "showListeningHighlights": false,
   "showReadingHighlights": false,
   "showListeningQuestionHighlights": false,

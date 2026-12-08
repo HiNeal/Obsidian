@@ -7,7 +7,7 @@ function removeCardRow(markdown, target, expectedCards, opts = {}) {
   const before = expectedCards.filter(sameWord);
   const fresh = parseDeck(markdown, opts).filter(sameWord);
   const occurrence = before.indexOf(target);
-  const fields = ["meaning", "phonetic", "paired", "memory", "english", "phrase", "examples", "source"];
+  const fields = ["meaning", "phonetic", "paired", "memory", "english", "phrase", "examples", "sentences", "note", "source"];
   // 同名行数量或内容变了就停止, 交给界面重读, 不猜要删哪一条。评分与高亮可由待写队列更新。
   if (occurrence < 0 || before.length !== fresh.length ||
       !before.every((card, i) => fields.every(key => card[key] === fresh[i][key]))) return null;

@@ -1,11 +1,12 @@
 // 笔记 → 卡片。只读 Markdown 源码, 不碰 DOM。
 //
-// 能上卡的表: 必须有「释义」列 (或同义改写表的「原文表达」列)。
+// 能上卡的表: 必须有「释义」列 (或同义改写表的「原文表达」列, 或中英口语表的「中文」「英文」列)。
 //   单词表  | 单词 | 音标 | 释义 | 记忆 | 英意 | 意群 | 同义词 | 评分 |   (记忆用于定位词根, 其余内容在悬浮卡展示)
 //   短语表  | 短语 | 释义 | 意群 |
 //   语法表  | 语法词条 | 意群 | 释义 |
 //   Base    | <主题> | 释义 | 例子 | 评分 |
 //   同义改写 | 题目表达 | 原文表达 |       → 英英对仗卡
+//   中英口语 | 中文 | 英文 | [例句/补充说明] | → 中英反面卡 (上中文, 下英文)
 // 评分: 表末「评分」列 (0–5) 是唯一来源; 没有评分列的表按词头整格高亮推导 (==word== = 1, 否则 0)。
 
 const { splitRow, isSeparator, isTableLine, stripComments, stripTags, brToNewline, plain, multiline, isPhonetic } = require("./text");
@@ -81,7 +82,15 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const isExplain = meaning < 0 && allowExplain;
   if (isExplain) meaning = names.indexOf("解释");
   const original = names.indexOf("原文表达");
-  if (meaning < 0 && original < 0) return null;
+  if (meaning < 0 && original < 0) {
+    const zh = names.indexOf("中文");
+    const en = names.indexOf("英文");
+    if (zh < 0 || en < 0) return null;
+    const score = names.indexOf(SCORE_HEADER);
+    const sentences = names.indexOf("例句");
+    const note = names.indexOf("补充说明");
+    return { word: zh, meaning: en, score, paired: true, zhEn: true, plainMeaning: false, sentences, note };
+  }
   const word = (names[0] === "意群" || names[0] === "语块") && names.length > 1 ? 1 : 0;
   const score = names.indexOf(SCORE_HEADER);
   // 悬浮卡片用: 英意 (旧表头「拆解」) 与意群; 意群就是词头列时不重复展示
@@ -186,6 +195,8 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
               phonetic: "",
               meaning: phonemeDetails.get(sym) || tableHeader,
               paired: false,
+              zhEn: false,
+              audioText: "",
               grid: true,
               plainMeaning: true,
               table,
@@ -201,6 +212,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
               phrase: "",
               examples: "",
               sentences: "",
+              note: "",
               h1,
               source: "",
               line: i,
@@ -227,8 +239,10 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         score,
         focus: score >= 1 ? 1 : 0,
         phonetic: head.phonetic || (cols.phonetic >= 0 ? plain(row[cols.phonetic] || "").trim() : ""),
-        meaning: cols.paired ? plain(meaningCell) : parseMeaning(meaningCell, { keepBold: true }),
+        meaning: cols.zhEn ? parseMeaning(meaningCell) : (cols.paired ? plain(meaningCell) : parseMeaning(meaningCell, { keepBold: true })),
         paired: cols.paired,
+        zhEn: Boolean(cols.zhEn),
+        audioText: cols.zhEn ? plain(meaningCell) : "",
         plainMeaning: Boolean(cols.plainMeaning),
         table,
         tableKey,
@@ -242,6 +256,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         phrase: cols.phrase >= 0 ? multiline(row[cols.phrase] || "").replace(/==/g, "").trim() : "",
         examples: cols.examples >= 0 ? multiline(row[cols.examples] || "").replace(/==/g, "").trim() : "",
         sentences: cols.sentences >= 0 ? multiline(row[cols.sentences] || "").replace(/==/g, "").trim() : "",
+        note: cols.note >= 0 ? multiline(row[cols.note] || "").replace(/==/g, "").trim() : "",
         h1,
         source: head.source,
         line: i,

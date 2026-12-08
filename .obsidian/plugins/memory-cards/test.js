@@ -2,7 +2,7 @@
 const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
-const { parseDeck } = require("./src/parse");
+const { parseDeck, hasDeckCards, scanTables } = require("./src/parse");
 const { arrangeDeck, StudySession, scoreMinOf } = require("./src/session");
 const { toSlug, slugVariants, meaningHtml, frontBestSense, multiline, englishHtml, phraseHtml, memoryHtml, splitParts, spellKey } = require("./src/text");
 const { rewriteRow, cellSpans, clampScore } = require("./src/score");
@@ -1145,6 +1145,82 @@ test("评分写回后跳过自身 modify 的重复整篇读盘, 外部编辑仍�
   assert.strictEqual(reads, 1);
   assert.strictEqual(renders, 1);
   assert.strictEqual(view.session.cards[0].meaning, "甲2");
+});
+
+test("中英反面表 (中文 | 英文) 上卡: 上中文、下英文、保留例句/补充说明、按英文找录音", () => {
+  const md = [
+    "# 001–100",
+    "| 中文 | 英文 | 例句 |",
+    "| --- | --- | --- |",
+    "| 你好/怎么啦？ | What's up? | Hey, what's up?<br>嘿, 最近怎么样？ |",
+    "",
+    "# 补充",
+    "| 中文 | 英文 | 补充说明 |",
+    "| --- | --- | --- |",
+    "| 感觉 | Vibe | 举例：Good vibes only |",
+  ].join("\n");
+  assert.strictEqual(hasDeckCards(md, { path: "a. language/09. speaking/常用口语/a. 常用英语500句.md" }), true);
+  assert.strictEqual(scanTables(md, { path: "a. language/09. speaking/常用口语/a. 常用英语500句.md" }).length, 2);
+  const cards = parseDeck(md, { path: "a. language/09. speaking/常用口语/a. 常用英语500句.md" });
+  assert.strictEqual(cards.length, 2);
+  assert.strictEqual(cards[0].word, "你好/怎么啦？");
+  assert.strictEqual(cards[0].meaning, "What's up?");
+  assert.strictEqual(cards[0].zhEn, true);
+  assert.strictEqual(cards[0].paired, true);
+  assert.strictEqual(cards[0].audioText, "What's up?");
+  assert.strictEqual(cards[0].sentences, "Hey, what's up?\n嘿, 最近怎么样？");
+  assert.strictEqual(cards[1].word, "感觉");
+  assert.strictEqual(cards[1].meaning, "Vibe");
+  assert.strictEqual(cards[1].note, "举例：Good vibes only");
+});
+
+(async () => {
+  const { AudioLibrary } = require("./src/audio");
+  const card = parseDeck("| 中文 | 英文 |\n| --- | --- |\n| 你好/怎么啦？ | What's up? |\n")[0];
+  const audioPath = "a. language/20. resource/09. speaking/常用口语/a. 常用英语500句/audio/chunk_what_s_up.mp3";
+  const lib = new AudioLibrary({
+    vault: {
+      adapter: {
+        exists: async () => true,
+        list: async () => ({ files: [audioPath] }),
+        getResourcePath: (p) => `app://${p}`,
+      },
+    },
+  });
+  const urls = await lib.urlsFor("a. language/09. speaking/常用口语/a. 常用英语500句.md", card);
+  assert.deepStrictEqual(urls, [`app://${audioPath}`]);
+})().catch((e) => { console.error("✗ 中英反面表录音查找\n ", e.message); process.exitCode = 1; });
+
+test("中文第一列卡片: fit() 让上下中英文字号一致, 切回普通卡后清除内联字号", () => {
+  const { CardFace } = require("./src/view/cardFace");
+  const upper = { clientHeight: 260 };
+  const wordEl = {
+    isConnected: true,
+    clientWidth: 340,
+    parentElement: upper,
+    ownerDocument: { defaultView: { getComputedStyle: () => ({ paddingTop: "36px", paddingBottom: "22px" }) } },
+    style: {},
+    hasClass: () => true,
+    get scrollWidth() { return 200; },
+    get scrollHeight() { return parseFloat(this.style.fontSize) * 3; },
+  };
+  const meaningEl = { style: {} };
+  const face = {
+    el: { clientWidth: 380 },
+    wordEl,
+    meaningEl,
+    card: { zhEn: true, tableHeader: "中文" },
+    placeRootMeanings() {},
+  };
+  CardFace.prototype.fit.call(face);
+  assert.strictEqual(wordEl.style.fontSize, "15px");
+  assert.strictEqual(meaningEl.style.fontSize, "15px");
+
+  // 切回普通英文单词卡后, meaningEl 内联字号应清空
+  face.card = { zhEn: false, tableHeader: "单词" };
+  CardFace.prototype.fit.call(face);
+  assert.strictEqual(meaningEl.style.fontSize, "");
+  assert.strictEqual(wordEl.style.fontSize, "30px");
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

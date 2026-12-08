@@ -55,6 +55,7 @@ module.exports.__test__ = {
   mutationHasExternalDomChange: audioDom.mutationHasExternalDomChange,
   markTable: tables.markTable,
   contextCardColumn: tables.contextCardColumn,
+  vocabPlan: tables.vocabPlan,
   cellMarkdown: dom.cellMarkdown,
   hoverElement: dom.hoverElement,
   splitMarks: marks.splitMarks,

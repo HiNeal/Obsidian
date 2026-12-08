@@ -7,7 +7,7 @@
   "interfaceFontFamily": "Maple Mono NF CN",
   "enabledCssSnippets": [],
   "showRibbon": false,
-  "translucency": true,
+  "translucency": false,
   "autoFullScreen": true,
   "floatingNavigation": true,
   "baseFontSizeAction": false

@@ -73,9 +73,9 @@ class AudioLibrary {
     return null;
   }
 
-  /** 只播单词本身的录音。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
+  /** 只播单词本身的录音 (中英反面卡播英文格)。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
   async urlsFor(deckPath, card) {
-    const path = await this.find(this.directoriesFor(deckPath, card), card.word);
+    const path = await this.find(this.directoriesFor(deckPath, card), card.audioText || card.word);
     return path ? [this.app.vault.adapter.getResourcePath(path)] : [];
   }
 }

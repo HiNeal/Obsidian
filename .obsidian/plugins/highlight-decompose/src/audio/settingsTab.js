@@ -27,10 +27,10 @@ class TableSoundSettingTab extends PluginSettingTab {
       });
     dropdown("第一列", "展示单词, 或展示本行语块 (语块中的靶心词紫色高亮)", "vocabColumn1",
       [["word", "单词"], ["chunk", "语块"]]);
-    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意)", "vocabColumn2",
-      [["zh", "中文释义"], ["en", "英文释义"]]);
-    dropdown("第三列", "不显示, 或显示记忆, 或显示同义词", "vocabColumn3",
-      [["none", "无"], ["memory", "记忆"], ["synonym", "同义词"]]);
+    dropdown("第二列", "展示中文释义, 或展示英文释义 (英意), 或展示记忆", "vocabColumn2",
+      [["zh", "中文释义"], ["en", "英文释义"], ["memory", "记忆"]]);
+    dropdown("第三列", "不显示, 或显示中文释义, 或显示记忆, 或显示同义词", "vocabColumn3",
+      [["none", "无"], ["zh", "中文释义"], ["memory", "记忆"], ["synonym", "同义词"]]);
     new Setting(containerEl)
       .setName("按评分排序")
       .setDesc("将含「评分」列的表格按 5 → 0 降序显示，同分保持原顺序（仅改显示，不改源码）")

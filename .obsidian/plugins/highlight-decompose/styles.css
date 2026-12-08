@@ -895,8 +895,8 @@ body .hd-tooltip.hd-tooltip .hd-sense-lead mark:is(.hd-context-sense, .hd-tested
  * 正文 --hd-peek-ink-2, 词性前缀 --hd-peek-ink-3, 加粗最佳释义 --hd-peek-ink, 首词保持紫色 --hd-sense-lead。 */
 body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell { color: var(--hd-peek-ink-2); }
 body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell .hd-meaning-pos { color: var(--hd-peek-ink-3); }
-body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell :is(strong, b) { color: var(--hd-peek-ink); }
-body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell :is(.hd-sense-lead, strong .hd-sense-lead, b .hd-sense-lead) { color: var(--hd-sense-lead); }
+body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell :is(strong, b, .hd-slot-bold) { color: var(--hd-peek-ink); }
+body :is(.markdown-rendered, .cm-table-widget) table td.hd-meaning-cell :is(.hd-sense-lead, strong .hd-sense-lead, b .hd-sense-lead, .hd-slot-bold .hd-sense-lead) { color: var(--hd-sense-lead); }
 /* 顶行里的 .hd-card-context 是单词本身, 不需要块与块之间的上边距 */
 body .hd-tooltip.hd-tooltip .hd-table-card-topline > .hd-card-context { margin: 0; }
 /* 释义、记忆、同义词、英意正文统一 13px, 内部子元素一律继承 */

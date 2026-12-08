@@ -404,7 +404,9 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
   padding: 1px 3px;
   border-radius: 4px;
 }
-.mc-card.is-paired .mc-meaning { font-size: 15px; color: var(--mc-ink); text-align: center; }
+.mc-card.is-paired .mc-meaning { font-size: 15px; color: var(--mc-ink); text-align: center; white-space: pre-line; }
+.mc-card.is-zh-first .mc-word { font-weight: 500; line-height: 1.6; letter-spacing: 0; }
+.mc-card.is-zh-first .mc-meaning { font-size: 15px; font-weight: 500; line-height: 1.6; overflow-wrap: anywhere; }
 
 /* 第一行显示语块时: 每条语块一行, 靶心词加粗 (不用悬浮卡的底色, 保持大字单词的观感) */
 .mc-word .mc-phrase-line + .mc-phrase-line { margin-top: 0.1em; }

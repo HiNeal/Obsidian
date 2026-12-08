@@ -28,7 +28,7 @@ const {
   readingNotePath, senseContext, chunkMatchesContext, parseTables,
   readingSenseMatches, bindReadingSenses, sourceHighlights, appendMeaningInline,
   libraryKind,
-  definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, mutationHasExternalDomChange,
+  definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, mutationHasExternalDomChange, vocabPlan, markTable,
 } = require("./main.js").__test__;
 const { nearestSense, parseSenseId, parseEnglishSenseId, englishSenseTarget } = require("./main.js").__test__;
 
@@ -1362,7 +1362,262 @@ function checkScoreSort() {
 }
 checkScoreSort();
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(() => {
+async function checkVocabColumn2Memory() {
+  const names = ["单词", "音标", "释义", "英意", "记忆", "语块", "同义词", "评分"];
+  check("第二列选记忆时指向记忆列", vocabPlan(names, 0, { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "none" }), {
+    zh: 2,
+    chunk: -1,
+    col2Kind: "memory",
+    col2Source: 4,
+    third: -1,
+    thirdKind: null,
+    thirdSource: -1,
+  });
+  check("第二列选记忆且第三列选同义词", vocabPlan(names, 0, { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "synonym" }), {
+    zh: 2,
+    chunk: -1,
+    col2Kind: "memory",
+    col2Source: 4,
+    third: 4,
+    thirdKind: "synonym",
+    thirdSource: 6,
+  });
+  check("第二列选记忆且第三列选中文释义", vocabPlan(names, 0, { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "zh" }), {
+    zh: 2,
+    chunk: -1,
+    col2Kind: "memory",
+    col2Source: 4,
+    third: 4,
+    thirdKind: "zh",
+    thirdSource: 2,
+  });
+  check("无记忆列时第三列选中文释义回退到英意列宿主", vocabPlan(["单词", "释义", "英意", "语块"], 0, { vocabColumn2: "en", vocabColumn3: "zh" }), {
+    zh: 1,
+    chunk: -1,
+    col2Kind: "en",
+    col2Source: 2,
+    third: 2,
+    thirdKind: "zh",
+    thirdSource: 1,
+  });
+  check("无记忆列时第二列选记忆保持释义", vocabPlan(["单词", "释义", "英意", "语块"], 0, { vocabColumn2: "memory" }), {
+    zh: 1,
+    chunk: -1,
+    col2Kind: null,
+    col2Source: -1,
+    third: -1,
+    thirdKind: null,
+    thirdSource: -1,
+  });
+  check("第二列选英文释义指向英意列", vocabPlan(names, 0, { vocabColumn2: "en", vocabColumn3: "none" }), {
+    zh: 2,
+    chunk: -1,
+    col2Kind: "en",
+    col2Source: 3,
+    third: -1,
+    thirdKind: null,
+    thirdSource: -1,
+  });
+
+  // 设置读写校验允许 vocabColumn2 = "memory" 与 vocabColumn3 = "zh"
+  const TableSound = require("./main.js").TableSound;
+  const ts = new TableSound();
+  ts.app = { workspace: { trigger: () => {} } };
+  ts.loadData = async () => ({ vocabColumn2: "memory", vocabColumn3: "zh" });
+  await ts.loadSettings();
+  check("设置加载保留 vocabColumn2=memory 与 vocabColumn3=zh", [ts.settings.vocabColumn2, ts.settings.vocabColumn3], ["memory", "zh"]);
+  ts.loadData = async () => ({ vocabColumn2: "invalid", vocabColumn3: "invalid" });
+  await ts.loadSettings();
+  check("非法 vocabColumn2/3 回退默认值", [ts.settings.vocabColumn2, ts.settings.vocabColumn3], ["zh", "none"]);
+
+  // DOM 级验证: 第二列切换到记忆、空记忆格显示空白、第三列释义/同义词组合、切回释义恢复原文
+  const origDocument = global.document;
+  try {
+    const flattenNodes = (nodes) => nodes.flatMap((n) => (n && n.tagName === "FRAGMENT" ? n.childNodes.slice() : [n]));
+    const mkText = (val) => ({
+      nodeType: 3,
+      nodeValue: String(val),
+      parentElement: null,
+      get textContent() { return this.nodeValue; },
+      replaceWith(...nodes) {
+        if (!this.parentElement) return;
+        const p = this.parentElement;
+        const idx = p.childNodes.indexOf(this);
+        if (idx < 0) return;
+        const flat = flattenNodes(nodes);
+        p.childNodes.splice(idx, 1, ...flat);
+        for (const n of flat) n.parentElement = p;
+        this.parentElement = null;
+      },
+    });
+    const mkEl = (tag) => {
+      const classes = new Set();
+      const el = {
+        nodeType: 1,
+        tagName: tag.toUpperCase(),
+        nodeName: tag.toUpperCase(),
+        dataset: {},
+        childNodes: [],
+        parentElement: null,
+        classList: {
+          add: (...cs) => cs.forEach((c) => c && classes.add(c)),
+          remove: (...cs) => cs.forEach((c) => classes.delete(c)),
+          toggle: (c, force) => (force === undefined ? (classes.has(c) ? classes.delete(c) : classes.add(c)) : (force ? classes.add(c) : classes.delete(c))),
+          contains: (c) => classes.has(c),
+        },
+        get className() { return [...classes].join(" "); },
+        set className(v) { classes.clear(); String(v || "").split(/\s+/).filter(Boolean).forEach((c) => classes.add(c)); },
+        get textContent() { return this.childNodes.map((c) => c.textContent || "").join(""); },
+        set textContent(v) {
+          this.childNodes = [];
+          if (v) this.append(mkText(v));
+        },
+        hasAttribute(name) { return Boolean(this._attrs && name in this._attrs); },
+        setAttribute(name, val) { (this._attrs ||= {})[name] = String(val); },
+        append(...nodes) {
+          for (const n of flattenNodes(nodes)) {
+            if (n.parentElement) n.parentElement.childNodes = n.parentElement.childNodes.filter((c) => c !== n);
+            n.parentElement = this;
+            this.childNodes.push(n);
+          }
+        },
+        prepend(...nodes) {
+          const flat = flattenNodes(nodes);
+          for (let i = flat.length - 1; i >= 0; i--) {
+            const n = flat[i];
+            if (n.parentElement) n.parentElement.childNodes = n.parentElement.childNodes.filter((c) => c !== n);
+            n.parentElement = this;
+            this.childNodes.unshift(n);
+          }
+        },
+        appendChild(n) { this.append(n); return n; },
+        replaceChildren(...nodes) { this.childNodes = []; this.append(...nodes); },
+        remove() {
+          if (!this.parentElement) return;
+          this.parentElement.childNodes = this.parentElement.childNodes.filter((c) => c !== this);
+          this.parentElement = null;
+        },
+        replaceWith(...nodes) {
+          if (!this.parentElement) return;
+          const p = this.parentElement;
+          const idx = p.childNodes.indexOf(this);
+          if (idx < 0) return;
+          const flat = flattenNodes(nodes);
+          p.childNodes.splice(idx, 1, ...flat);
+          for (const n of flat) n.parentElement = p;
+          this.parentElement = null;
+        },
+        matches(sel) {
+          return sel.split(",").map((s) => s.trim()).some((part) => {
+            if (part.startsWith(".")) return classes.has(part.slice(1));
+            return part.toUpperCase() === this.tagName;
+          });
+        },
+        querySelectorAll(sel) {
+          const direct = sel.startsWith(":scope > ");
+          const inner = direct ? sel.slice(9) : sel;
+          const out = [];
+          const walk = (node, depth) => {
+            for (const c of node.childNodes) {
+              if (c.nodeType !== 1) continue;
+              if (c.matches(inner)) out.push(c);
+              if (!direct) walk(c, depth + 1);
+            }
+          };
+          walk(this, 0);
+          return out;
+        },
+        querySelector(sel) {
+          if (sel === "thead tr, tr") return this.querySelectorAll("tr")[0] || null;
+          return this.querySelectorAll(sel)[0] || null;
+        },
+      };
+      return el;
+    };
+    global.document = {
+      createElement: mkEl,
+      createTextNode: mkText,
+      createDocumentFragment: () => {
+        const frag = mkEl("fragment");
+        frag.childNodes = [];
+        return frag;
+      },
+    };
+    const mkCell = (tag, nodes) => {
+      const cell = mkEl(tag);
+      for (const n of nodes) cell.append(typeof n === "string" ? mkText(n) : n);
+      return cell;
+    };
+    const mkRow = (tag, specs) => {
+      const tr = mkEl(tag === "th" ? "tr" : "tr");
+      tr.cells = specs.map((nodes) => {
+        const c = mkCell(tag, nodes);
+        tr.append(c);
+        return c;
+      });
+      return tr;
+    };
+    const bold = (text) => { const s = mkEl("strong"); s.textContent = text; return s; };
+    const table = mkEl("table");
+    const headerRow = mkRow("th", [["单词"], ["释义"], ["英意"], ["记忆"], ["语块"], ["同义词"]]);
+    const row1 = mkRow("td", [
+      ["extensible"],
+      ["adj. 可延伸的, 可扩展的; 广泛的"],
+      ["adj. able to be extended"],
+      ["ex-(向外), ", bold("tens(伸)"), mkEl("br"), mkEl("br"), "能向外拉长的结构"],
+      ["an ", bold("extensible"), " system"],
+      ["adj. scalable"],
+    ]);
+    const row2 = mkRow("td", [
+      ["plain"],
+      ["adj. 朴素的"],
+      ["adj. simple"],
+      [],
+      ["a ", bold("plain"), " dress"],
+      ["adj. simple"],
+    ]);
+    table.append(headerRow, row1, row2);
+
+    markTable(table, "02. word/sample.md", { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "none" });
+    check("第二列选记忆时表头切换为记忆", headerRow.cells[1].dataset.hdSlotLabel, "记忆");
+    check("第二列选记忆时隐藏原记忆列", row1.cells[3].classList.contains("hd-hidden-col"), true);
+    const disp1 = row1.cells[1].querySelector(":scope > .hd-slot-display");
+    check("第二列展示记忆文字内容", disp1?.textContent, "ex-(向外), tens(伸)能向外拉长的结构");
+    check("第二列记忆保留加粗与空行", [disp1?.querySelectorAll(".hd-slot-bold").length, disp1?.querySelectorAll("br").length], [1, 2]);
+    const disp2 = row2.cells[1].querySelector(":scope > .hd-slot-display");
+    check("记忆格为空时第二列显示空白不回退中文释义", disp2?.textContent, "");
+
+    // 第二列记忆 + 第三列中文释义（互换）
+    markTable(table, "02. word/sample.md", { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "zh" });
+    check("第二列记忆+第三列释义表头正确", [headerRow.cells[1].dataset.hdSlotLabel, headerRow.cells[3].dataset.hdSlotLabel], ["记忆", "释义"]);
+    check("第二列记忆+第三列释义样式类正确", [row1.cells[1].classList.contains("hd-meaning-cell"), row1.cells[3].classList.contains("hd-meaning-cell")], [false, true]);
+    const col3Zh = row1.cells[3].querySelector(":scope > .hd-slot-display");
+    check("第三列展示中文释义并保留词性与首义样式", [
+      col3Zh?.textContent,
+      col3Zh?.querySelector(".hd-meaning-pos")?.textContent,
+      col3Zh?.querySelectorAll(".hd-sense-lead").map((el) => el.textContent),
+    ], ["adj. 可延伸的, 可扩展的; 广泛的", "adj.", ["可延伸的", "广泛的"]]);
+    // 幂等重扫: 再次扫描不串台
+    markTable(table, "02. word/sample.md", { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "zh" });
+    check("互换状态下重复扫描仍各自保持正确内容", [
+      row1.cells[1].querySelector(":scope > .hd-slot-display")?.textContent,
+      row1.cells[3].querySelector(":scope > .hd-slot-display")?.textContent,
+    ], ["ex-(向外), tens(伸)能向外拉长的结构", "adj. 可延伸的, 可扩展的; 广泛的"]);
+
+    markTable(table, "02. word/sample.md", { vocabColumn1: "word", vocabColumn2: "memory", vocabColumn3: "synonym" });
+    check("第二列记忆与第三列同义词组合时两列均可见", [row1.cells[1].classList.contains("hd-hidden-col"), row1.cells[3].classList.contains("hd-hidden-col")], [false, false]);
+    check("第三列切为同义词时移除释义样式类", row1.cells[3].classList.contains("hd-meaning-cell"), false);
+    check("第三列同义词表头与内容正确", [headerRow.cells[3].dataset.hdSlotLabel, row1.cells[3].querySelector(":scope > .hd-slot-display")?.textContent], ["同义词", "adj. scalable"]);
+    check("同义词组合下第二列仍读取原记忆内容", row1.cells[1].querySelector(":scope > .hd-slot-display")?.textContent, "ex-(向外), tens(伸)能向外拉长的结构");
+
+    markTable(table, "02. word/sample.md", { vocabColumn1: "word", vocabColumn2: "zh", vocabColumn3: "none" });
+    check("切回中文释义时清除表头覆盖并恢复原释义", [headerRow.cells[1].dataset.hdSlotLabel, row1.cells[1].querySelector(":scope > .hd-slot-display"), row1.cells[1].textContent, row1.cells[1].classList.contains("hd-meaning-cell")], [undefined, null, "adj. 可延伸的, 可扩展的; 广泛的", true]);
+  } finally {
+    global.document = origDocument;
+  }
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));
