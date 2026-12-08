@@ -72,6 +72,7 @@
 | --- | --- | --- | --- |
 | -eal | …的 | arboreal  adj.乔木的; 林栖的 | 0 |
 | -ean | 如…的 | European  adj.欧洲的 | 0 |
+| -eau | 法语名词后缀 | plateau  n.高原; 稳定期, 停滞期<br><br>chapeau  n.帽子 | 0 |
 | -ed | …的 | sophisticated  adj.复杂的; 精密的; 老于世故的<br><br>flourished  v.繁荣; 茂盛 | 0 |
 | -ee | 人 | refugee  n.难民; 避难者<br><br>employee  n.雇员 | 0 |
 | -een | 物, 用具 |  | 0 |
