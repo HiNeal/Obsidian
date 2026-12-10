@@ -2,32 +2,31 @@
 
 ![[20. resource/06. reading/07. 作者立论/Artificial Intelligence/audio/Artificial Intelligence.mp3]]
 
-In many countries in the West, ==hysteria== about the future of artificial intelligence (AI) is everywhere. There seems to be no ==shortage== of ==sensationalist== news about how AI could cure diseases, accelerate human innovation and improve human creativity. Just looking at the media headlines, you might think that we are already living in a future where AI has ==infiltrated== every aspect of society.
+In many countries in the West, ==hysteria== about the future of artificial intelligence (AI) is everywhere. There seems to be no ==shortage== of ==sensationalist== news about how AI could cure diseases, accelerate human innovation and improve human creativity. Just looking at the media headlines, you might think that we are already living in a future where AI has ==infiltrated== ==every aspect of== society.
 
-While it is ==undeniable== that AI has opened up a wealth of promising opportunities, it has also led to the ==emergence== of a mindset that can be best described as 'AI solutionism'. This is the ==philosophy== that, given enough data, machine learning algorithms can solve all of humanity's problems. But, in fact, instead of supporting AI progress, this mindset actually ==jeopardises== the value of machine intelligence by ==disregarding== important AI safety principles and setting unrealistic expectations about what AI can really do for humanity.
+==While it is undeniable that== AI has opened up ==a wealth of== promising opportunities, it has also led to the ==emergence== of a mindset that can be best described as 'AI solutionism'. This is the ==philosophy== that, ==given== enough data, machine learning algorithms can solve all of humanity's problems. But, in fact, instead of supporting AI progress, this mindset actually ==jeopardises== the value of machine intelligence by ==disregarding== important AI safety principles and setting unrealistic expectations about what AI can really do for humanity.
 
 In only a few years, AI ==solutionism== has made its way from the technology evangelists' mouths in Silicon Valley in California to the minds of government officials and policymakers around the world. The ==pendulum== has swung from the ==dystopian== ==notion== that AI will destroy humanity to the ==utopian== belief that our algorithmic ==saviour== is here.
 
-We are now seeing governments ==pledge== support to national AI ==initiatives== and compete in a technological race to dominate the ==burgeoning== machine-learning sector. While many politicians ==proclaim== the ==transformative== effects of the coming 'AI revolution', they fail to realise the complexity around deploying advanced machine learning systems in the real world.
+We are now seeing governments ==pledge== support to national AI ==initiatives== and compete in a technological race to dominate the ==burgeoning== machine-learning sector. While many politicians ==proclaim== ==the transformative effects of== the coming 'AI revolution', they fail to realise ==the complexity around== deploying advanced machine learning systems ==in the real world==.
 
-One of the most promising varieties of AI technologies are neural networks. This form of machine learning is loosely modelled on the ==neuronal== structure of the human brain, but on a much smaller scale. But what many politicians do not understand is that simply adding a neural network to a problem will not automatically mean that you'll find a solution. Similarly, adding a neural network to a system of government does not mean it will be ==instantaneously== more ==inclusive== or fair.
+One of the most promising varieties of AI technologies are neural networks. This form of machine learning is loosely ==modelled on== the ==neuronal== structure of the human brain, but on a much smaller scale. But what many politicians do not understand is that simply adding a neural network to a problem will not automatically mean that you'll find a solution. Similarly, adding a neural network to a system of government does not mean it will be ==instantaneously== more ==inclusive== or fair.
 
-AI systems need a lot of data to function, but the public sector typically does not have the ==appropriate== data ==infrastructure== to support advanced machine learning. Most of the data remains stored in offline archives. The few digitised sources of data that exist tend to be buried in ==bureaucracy==. More often than not, data is spread across different government departments that each require special permissions to be accessed. Above all, the public sector typically lacks the human talent with the right technological capabilities to fully ==reap== the benefits of machine intelligence.
+AI systems need a lot of data to function, but the public sector typically does not have the ==appropriate== data ==infrastructure== to support advanced machine learning. Most of the data remains stored in offline archives. The few digitised sources of data that exist tend to ==be buried in== ==bureaucracy==. More often than not, data ==is spread across== different government departments that each require special permissions to be accessed. ==Above all==, the public sector typically lacks the human talent with the right technological capabilities to fully ==reap== the benefits of machine intelligence.
 
-For these reasons, the ==sensationalism== over AI has attracted many critics. Stuart Russell, a professor of computer science at the University of California, Berkeley, has long advocated a more ==sensible== and realistic approach that focuses on simple everyday applications of AI instead of the ==hypothetical== takeover by super-intelligent robots. Similarly, Rodney Brooks, professor of robotics at Massachusetts Institute of Technology, writes that 'almost all innovations in robotics and AI take far, far, longer to be really widely deployed than people in the field and outside the field imagine'.
+For these reasons, the ==sensationalism== over AI has attracted many critics. Stuart Russell, a professor of computer science at the University of California, Berkeley, has long advocated a more ==sensible== and realistic approach that ==focuses on== simple everyday applications of AI instead of the ==hypothetical== takeover by super-intelligent robots. Similarly, Rodney Brooks, professor of robotics at Massachusetts Institute of Technology, writes that 'almost all innovations in robotics and AI take far, far, longer to be really widely deployed than people ==in the field== and outside the field imagine'.
 
 One of the many difficulties in deploying machine learning systems is that AI is extremely ==susceptible== to ==adversarial== attacks. This means that a ==malicious== AI can target another AI to make it behave in a certain way, such as forcing it to make wrong predictions. Many researchers have warned against the rolling out of AI without appropriate security standards and defence mechanisms. Still, AI security remains an often overlooked topic when machine learning systems are installed.
 
-If we are to reap the benefits and ==minimise== the potential harms of AI, we must start thinking about how machine learning can be meaningfully applied to specific areas of government, business and society. This means we need to have a discussion about AI ==ethics== and the ==distrust== that many people have towards machine learning.
+If we are to reap the benefits and ==minimise== ==the potential harms of== AI, we must start thinking about how machine learning can be meaningfully applied to specific areas of government, business and society. This means we need to have a discussion about AI ==ethics== and the ==distrust== that many people have towards machine learning.
 
-Most importantly, we need to be aware of the limitations of AI and where people still need to take the lead. Instead of painting an unrealistic picture of the power of AI, it is important to take a step back and separate the actual technological capabilities of AI from ==fantasy==.
+Most importantly, we need to be aware of ==the limitations of== AI and where people still need to take the lead. Instead of painting an unrealistic picture of the power of AI, it is important to take a step back and ==separate== the actual technological capabilities of AI from ==fantasy==.
 
-The medical profession has also recognised the ==drawbacks== to AI. The IBM Watson for Oncology programme was a piece of AI that was meant to help doctors treat cancer. Even though it was developed to deliver the best recommendations, human experts found it hard to trust the machine. As a result, the AI programme was abandoned in most hospitals where it was ==trialled==.
+The medical profession has also recognised ==the drawbacks to== AI. The IBM Watson for Oncology programme was a piece of AI that ==was meant to== help doctors treat cancer. Even though it was developed to deliver the best recommendations, human experts ==found it hard to== trust the machine. As a result, the AI programme was abandoned in most hospitals where it was ==trialled==.
 
-Similar difficulties arose in the legal domain when algorithms were used in courts in the US to ==sentence== criminals. An algorithm calculated risk ==assessment== scores and advised judges on the ==sentencing==. The system was found to ==amplify== structural racial discrimination and was later abandoned.
+Similar difficulties arose in the legal domain when algorithms were used in courts in the US to ==sentence== criminals. An algorithm calculated risk ==assessment== scores and ==advised== judges on the ==sentencing==. The system ==was found to== ==amplify== structural racial discrimination and was later abandoned.
 
-There are some crucial lessons here for everyone aiming to boost investments in national AI programmes. These examples demonstrate that there is no AI solution for everything. Using AI simply for the sake of AI may not always be productive or useful, and not every issue is best addressed by applying machine intelligence to it. All solutions come with a cost and not everything that can be ==automated== should be.
-
+There are some crucial lessons here for everyone aiming to boost investments in national AI programmes. These examples demonstrate that there is no AI solution for everything. Using AI simply for the sake of AI may not always be productive or useful, and not every issue is best addressed by ==applying== machine intelligence to it. All solutions come with a cost and not everything that can be ==automated== should be.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -83,32 +82,51 @@ There are some crucial lessons here for everyone aiming to boost investments in 
 | --- | --- | --- | --- |
 | emergence of ... | ... 的出现 | While it is undeniable that AI has opened up a wealth of promising opportunities, it has also led to the **emergence of** a mindset that can be best described as 'AI solutionism'. | 1 |
 | rolling out of ... | ... 的推出 | Many researchers have warned against the **rolling out of** AI without appropriate security standards and defence mechanisms. | 1 |
+| every aspect of ... | ...的方方面面 | infiltrated **every aspect of** society | 0 |
+| the drawbacks to ... | ...的弊端; ...的缺点 | recognised **the drawbacks to** AI | 0 |
+| the limitations of ... | ...的局限性 | be aware of **the limitations of** AI | 0 |
+| the complexity around ... | 围绕...的复杂性; ...方面的复杂性 | fail to realise **the complexity around** deploying advanced machine learning systems | 0 |
+| the potential harms of ... | ...的潜在危害 | minimise **the potential harms of** AI | 0 |
+| the transformative effects of ... | ...的变革性影响 | proclaim **the transformative effects of** the coming 'AI revolution' | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | roll out | 推出 | Many researchers have warned against the **rolling out** of AI without appropriate security standards and defence mechanisms. | 1 |
 | take the lead | 带头 | Most importantly, we need to be aware of the limitations of AI and where people still need to **take the lead**. | 0 |
+| be meant to ... | 旨在...; 本意是... | that **was meant to** help doctors treat cancer | 0 |
+| be found to ... | 被发现...; 经查实... | The system **was found to** amplify structural racial discrimination | 0 |
 | take a step back | 暂时抽身 | Instead of painting an unrealistic picture of the power of AI, it is important to **take a step back** and separate the actual technological capabilities of AI from fantasy. | 0 |
 | come with a cost | 伴随代价 | All solutions **come with a cost** and not everything that can be automated should be. | 0 |
+| be buried in ... | 被淹没在...中; 深陷于... | tend to **be buried in** bureaucracy | 0 |
+| be modelled on ... | 以...为原型; 模仿... | **is** loosely **modelled on** the neuronal structure of the human brain | 0 |
+| find it hard to ... | 发现难以... | human experts **found it hard to** trust the machine | 0 |
+| be spread across ... | 分散在...; 遍布于... | data **is spread across** different government departments | 0 |
 | pledge support to ... | 承诺支持 ... | We are now seeing governments **pledge support to** national AI initiatives and compete in a technological race to dominate the burgeoning machine-learning sector. | 0 |
-| (be) appropriate to ... | 适合 ... 的 | AI systems need a lot of data to function, but the public sector typically does not have the **appropriate data infrastructure to** support advanced machine learning. | 1 |
-| (be) susceptible to ... | 易受 ... 影响的 | One of the many difficulties in deploying machine learning systems is that AI is extremely **susceptible to** adversarial attacks. | 0 |
+| be susceptible to ... | 易受 ... 影响的 | One of the many difficulties in deploying machine learning systems is that AI is extremely **susceptible to** adversarial attacks. | 0 |
 | reap the benefits of ... | 获得 ... 的益处 | Above all, the public sector typically lacks the human talent with the right technological capabilities to fully **reap the benefits of** machine intelligence. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| given ... | 鉴于...; 考虑到... | **given** enough data, machine learning algorithms can solve all of humanity's problems | 0 |
+| above all | 最重要的是; 尤其是 | **Above all**, the public sector typically lacks the human talent | 0 |
+| in the field | 在该领域内; 业内 | people **in the field** and outside the field | 0 |
 | a piece of ... | 一项 ... | The IBM Watson for Oncology programme was **a piece of** AI that was meant to help doctors treat cancer. | 0 |
 | on a ... scale | 以 ... 的规模 | This form of machine learning is loosely modelled on the neuronal structure of the human brain, but **on a much smaller scale**. | 0 |
+| a wealth of ... | 大量的...; 丰富的... | opened up **a wealth of** promising opportunities | 0 |
+| in the real world | 在现实世界中 | deploying advanced machine learning systems **in the real world** | 0 |
+| appropriate to ... | 适合 ... 的 | AI systems need a lot of data to function, but the public sector typically does not have the **appropriate data infrastructure to** support advanced machine learning. | 1 |
 | no shortage of ... | 不缺 ... | There seems to be **no shortage of** sensationalist news about how AI could cure diseases, accelerate human innovation and improve human creativity. | 0 |
 | more often than not | 往往 | **More often than not**, data is spread across different government departments that each require special permissions to be accessed. | 1 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | for the sake of ... | 为了 ... | Using AI simply **for the sake of** AI may not always be productive or useful, and not every issue is best addressed by applying machine intelligence to it. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| apply AAA to BBB | 将 AAA 应用于 BBB | by **applying** machine intelligence **to** it | 0 |
+| advise AAA on BBB | 就 BBB 向 AAA 提供建议 | **advised** judges **on** the sentencing | 0 |
 | warn AAA against BBB | 警告 AAA 不要 BBB | Many researchers have **warned against** the rolling out of AI without appropriate security standards and defence mechanisms. | 1 |
+| separate AAA from BBB | 将 AAA 与 BBB 区分开来 | **separate** the actual technological capabilities of AI **from** fantasy | 0 |
+| focus on AAA instead of BBB | 专注于 AAA 而非 BBB | **focuses on** simple everyday applications of AI **instead of** the hypothetical takeover | 0 |
+| while it is undeniable that AAA, BBB | 尽管不可否认 AAA, 但 BBB | **While it is undeniable that** AI has opened up a wealth of promising opportunities, it has also led to the emergence of a mindset | 0 |
 
 # 同义改写
 

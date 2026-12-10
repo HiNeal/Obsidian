@@ -2,28 +2,27 @@
 
 ![[20. resource/06. reading/06. 研究报道/Plant' thermometer' triggers springtime growth by measuring night-time heat/audio/Plant thermometer triggers springtime growth by measuring night-time heat.mp3]]
 
-a ==photoreceptor== molecule in plant cells has been found to have a second job as a ==thermometer== after dark - allowing plants to read seasonal temperature changes. Scientists say the discovery could help ==breed== ==crops== that are more ==resilient== to the temperatures expected to result from climate change
+a ==photoreceptor== molecule in plant cells has been found to have a second job as a ==thermometer== after dark - allowing plants to read seasonal temperature changes. Scientists say the discovery could help ==breed== ==crops== that are more ==resilient== to the temperatures expected to ==result from== climate change
 
-A  An international team of scientists led by the University of Cambridge has discovered that the 'thermometer' molecule in plants enables them to develop according to seasonal temperature changes. Researchers have ==revealed== that molecules called phytochromes - used by plants to ==detect== light during the day-actually change their function in darkness to become cellular temperature ==gauges== that ==measure== the heat of the night.The new findings, published in the journal Science, show that phytochromes control genetic ==switches== in response to temperature as well as light to ==dictate== plant development.
+A  An international team of scientists ==led by== the University of Cambridge has discovered that the 'thermometer' molecule in plants enables them to develop according to seasonal temperature changes. Researchers have ==revealed== that molecules called phytochromes - used by plants to ==detect== light during the day-actually change their function in darkness to become cellular temperature ==gauges== that ==measure== the heat of the night.The new findings, published in the journal Science, show that phytochromes control genetic ==switches== ==in response to== temperature ==as well as== light to ==dictate== plant development.
 
-B  At night, these molecules change ==states==, and the ==pace== at which they change is 'directly proportional to temperature', say scientists, who compare phytochromes to ==mercury== in a thermometer. The warmer it is, the faster the molecular change-stimulating plant ==growth==.
+B  At night, these molecules change ==states==, and the ==pace== at which they change is 'directly proportional to temperature', say scientists, who ==compare phytochromes to== ==mercury== in a thermometer. The warmer it is, the faster the molecular change-stimulating plant ==growth==.
 
-C  Farmers and gardeners have known for hundreds of years how responsive plants are to temperature: warm winters cause many trees and ==flowers== to ==bud== early, something humans have long used to predict weather and harvest times for the coming year. The latest research ==pinpoints== for the first time a molecular mechanism in plants that reacts to temperature-often ==triggering== the buds of spring we long to see at the end of winter.
+C  Farmers and gardeners have known for hundreds of years how responsive plants are to temperature: warm winters cause many trees and ==flowers== to ==bud== early, something humans have long used to predict weather and harvest times for the coming year. The latest research ==pinpoints== for the first time a molecular mechanism in plants that ==reacts to== temperature-often ==triggering== the buds of spring we long to see at the end of winter.
 
-D  With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural ==yields== will need to ==double== by 2050, but climate change is a major threat to achieving this. Key crops such as wheat and rice are sensitive to high temperatures. Thermal stress reduces crop yields by around 10% for every one degree increase in temperature,' says lead researcher Dr Philip Wigge from Cambridge's Sainsbury Laboratory. 'Discovering the molecules that allow plants to sense temperature has the potential to ==accelerate== the breeding of crops resilient to thermal stress and climate change.'
+D  With weather and temperatures set to become ever more unpredictable ==due to== climate change, researchers say the discovery that this light-sensing molecule also ==functions as== the internal thermometer in plant cells could help us breed tougher crops.' ==It is estimated that== agricultural ==yields== will need to ==double== by 2050, but climate change is a major threat to achieving this. Key crops such as wheat and rice are sensitive to high temperatures. Thermal stress reduces crop yields by around 10% for every one degree increase in temperature,' says lead researcher Dr Philip Wigge from Cambridge's Sainsbury Laboratory. 'Discovering the molecules that allow plants to sense temperature ==has the potential to== ==accelerate== the breeding of crops resilient to thermal stress and climate change.'
 
 E In their active state, phytochrome molecules bind themselves to DNA to restrict plant growth. During the day, sunlight activates the molecules, slowing down growth. If a plant finds itself in ==shade==, phytochromes are quickly inactivated-enabling it to grow faster to find sunlight again. This is how plants ==compete== to escape each other's shade.' Light-driven changes to phytochrome activity occur very fast, in less than a second,' says Wigge.
 
-At night, however, it's a different story. Instead of a ==rapid== deactivation following sundown, the molecules gradually change from their active to inactive state. This is called' dark ==reversion=='. 'Just as mercury rises in a thermometer, the rate at which phytochromes revert to their inactive state during the night is a direct measure of temperature,' says Wigge.
+At night, however, it's a different story. Instead of a ==rapid== deactivation following sundown, the molecules gradually ==change from their active to== inactive state. This is called' dark ==reversion=='. 'Just as mercury rises in a thermometer, ==the rate at which== phytochromes revert to their inactive state during the night is ==a direct measure of== temperature,' says Wigge.
 
-F  ‘The lower the temperature, the slower the rate at which phytochromes revert to inactivity, so the molecules spend more time in their active, growth-==suppressing== state. This is why plants are slower to grow in winter. Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state and detach themselves from the plant's DNA - allowing genes to be expressed and plant growth to ==resume==.’ Wigge believes phytochrome thermo-sensing ==evolved== at a later stage, and co-opted the biological network already used for light-based growth during the downtime of night.
+F  ‘The lower the temperature, the slower the rate at which phytochromes revert to inactivity, so the molecules spend more time in their active, growth-==suppressing== state. This is why plants are slower to grow in winter. Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state and detach themselves from the plant's DNA - allowing genes to be expressed and plant growth to ==resume==.’ Wigge believes phytochrome thermo-sensing ==evolved== ==at a later stage==, and co-opted the biological network already used for light-based growth during the downtime of night.
 
-G   Some plants mainly use day length as an ==indicator== of the season. Other species, such as daffodils, have ==considerable== temperature sensitivity, and can flower months in advance during a warm winter. In fact, the discovery of the ==dual== role of phytochromes provides the science behind a well-known rhyme long used to predict the coming season: oak before ash we' ll have a ==splash==, ash before oak we' re in for a ==soak==.
+G   Some plants mainly use day length as ==an indicator of== the season. Other species, such as daffodils, have ==considerable== temperature sensitivity, and can flower months in advance during a warm winter. In fact, the discovery of the ==dual== role of phytochromes provides the science behind a well-known rhyme long used to predict the coming season: oak before ash we' ll have a ==splash==, ash before oak we' re in for a ==soak==.
 
-Wigge explains: 'Oak trees rely much more on temperature, likely using phytochromes as thermometers to dictate development, ==whereas== ash trees rely on measuring day length to determine their seasonal timing.A warmer spring, and consequently a higher ==likeliness== of a hot summer, will result in oak ==leafing== before ash. A cold spring will see the opposite. As the British know only too well,a colder summer is likely to be a ==rain-soaked== one.'
+Wigge explains: 'Oak trees rely much more on temperature, likely using phytochromes as thermometers to dictate development, ==whereas== ash trees ==rely on== measuring day length to determine their seasonal timing.A warmer spring, and consequently a higher ==likeliness== of a hot summer, will ==result in== oak ==leafing== before ash. A cold spring will see the opposite. As the British know only too well,a colder summer is likely to be a ==rain-soaked== one.'
 
-H  The new findings are the ==culmination== of twelve years of research involving scientists from Germany, Argentina and the US, as well as the Cambridge team. The work was done in a model system, using a ==mustard== plant called Arabidopsis, but Wigge says the phytochrome genes necessary for temperature sensing are found in crop plants as well.  ‘Recent advances in plant genetics now mean that scientists are able to rapidly ==identify== the genes controlling these processes in crop plants, and even ==alter== their activity using precise molecular"==scalpels==",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding ==collaborators== nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.'
-
+H  The new findings are ==the culmination of== twelve years of research involving scientists from Germany, Argentina and the US, as well as the Cambridge team. The work was done in a model system, using a ==mustard== plant called Arabidopsis, but Wigge says the phytochrome genes necessary for temperature sensing are found in crop plants as well.  ‘==Recent advances in== plant genetics now mean that scientists are able to rapidly ==identify== the genes controlling these processes in crop plants, and even ==alter== their activity using precise molecular"==scalpels==",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding ==collaborators== nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.'
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -78,28 +77,48 @@ H  The new findings are the ==culmination== of twelve years of research involvi
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | major threat to ... | 对 ... 的重大威胁 | D With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural yields will need to double by 2050, but climate change is a **major threat to** achieving this. | 1 |
+| an indicator of ... | ...的指示物; ...的标志 | use day length as **an indicator of** the season | 0 |
+| the rate at which ... | ...的速率; ...的速度 | **the rate at which** phytochromes revert to their inactive state | 0 |
+| the culmination of ... | ...的结晶; ...的最终成果 | are **the culmination of** twelve years of research | 0 |
+| recent advances in ... | ...领域的最新进展 | **Recent advances in** plant genetics | 0 |
+| a direct measure of ... | ...的直接衡量指标; 直接反映...的尺度 | is **a direct measure of** temperature | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | bind to ... | 结合到 ... | E In their active state, phytochrome molecules **bind themselves to** DNA to restrict plant growth. | 1 |
+| rely on ... | 依赖...; 依靠... | whereas ash trees **rely on** measuring day length | 0 |
 | yield to ... | 屈服于 ... | D With weather and temperatures set to become ever more unpredictable due to climate change, researchers say the discovery that this light-sensing molecule also functions as the internal thermometer in plant cells could help us breed tougher crops.' It is estimated that agricultural **yields will need to** double by 2050, but climate change is a major threat to achieving this. | 1 |
+| react to ... | 对...作出反应 | a molecular mechanism in plants that **reacts to** temperature | 0 |
 | revert to ... | 恢复到 ... | F ‘The lower the temperature, the slower the rate at which phytochromes **revert to** inactivity, so the molecules spend more time in their active, growth-suppressing state. | 1 |
+| result in ... | 导致...; 造成... | will **result in** oak leafing before ash | 0 |
 | detach from ... | 从 ... 分离 | Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state and **detach themselves from** the plant's DNA - allowing genes to be expressed and plant growth to resume.’ Wigge believes phytochrome thermo-sensing evolved at a later stage, and co-opted the biological network already used for light-based growth during the downtime of night. | 1 |
+| result from ... | 起因于...; 由...引起 | the temperatures expected to **result from** climate change | 0 |
+| function as ... | 充当...; 起...的作用 | this light-sensing molecule also **functions as** the internal thermometer | 0 |
 | know only too well | 非常清楚 | As the British **know only too well**,a colder summer is likely to be a rain-soaked one. | 0 |
-| (be) resilient to ... | 对 ... 有适应力的 | Scientists say the discovery could help breed crops that are more **resilient to** the temperatures expected to result from climate change | 1 |
-| (be) sensitive to ... | 对 ... 敏感的 | Key crops such as wheat and rice are **sensitive to** high temperatures. | 0 |
-| (be) responsive to ... | 对 ... 反应灵敏的 | C Farmers and gardeners have known for hundreds of years how **responsive plants are to** temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year. | 1 |
-| (be) proportional to ... | 与 ... 成正比的 | B At night, these molecules change states, and the pace at which they change is 'directly **proportional to** temperature', say scientists, who compare phytochromes to mercury in a thermometer. | 1 |
-| (be) well-positioned to do | 处境有利、可以做 ... 的 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely **well-positioned to do** this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.' | 1 |
+| be resilient to ... | 对 ... 有适应力的 | Scientists say the discovery could help breed crops that are more **resilient to** the temperatures expected to result from climate change | 1 |
+| be sensitive to ... | 对 ... 敏感的 | Key crops such as wheat and rice are **sensitive to** high temperatures. | 0 |
+| be responsive to ... | 对 ... 反应灵敏的 | C Farmers and gardeners have known for hundreds of years how **responsive plants are to** temperature: warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year. | 1 |
+| be proportional to ... | 与 ... 成正比的 | B At night, these molecules change states, and the pace at which they change is 'directly **proportional to** temperature', say scientists, who compare phytochromes to mercury in a thermometer. | 1 |
+| be well-positioned to do | 处境有利、可以做 ... 的 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely **well-positioned to do** this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.' | 1 |
+| have the potential to do | 有潜力做...; 有可能... | **has the potential to** accelerate the breeding of crops | 0 |
 | transfer ... into the field | 把 ... 转用到田间 | ‘Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity using precise molecular"scalpels",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us **transfer this new knowledge into the field**.' | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in advance | 提前 | Other species, such as daffodils, have considerable temperature sensitivity, and can flower months **in advance** during a warm winter. | 1 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| led by ... | 由...主导的; 由...带领的 | An international team of scientists **led by** the University of Cambridge | 0 |
+| due to ... | 由于...; 因为... | become ever more unpredictable **due to** climate change | 0 |
+| whereas ... | 而...; 然而...（表示对比） | **whereas** ash trees rely on measuring day length to determine their seasonal timing | 0 |
 | instead of ... | 而不是 ... | **Instead of** a rapid deactivation following sundown, the molecules gradually change from their active to inactive state. | 0 |
+| as well as ... | 以及...; 除...之外还 | in response to temperature **as well as** light | 0 |
+| at a later stage | 在较晚的阶段; 在后期 | phytochrome thermo-sensing evolved **at a later stage** | 0 |
+| in response to ... | 作为对...的反应; 响应... | control genetic switches **in response to** temperature | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| compare AAA to BBB | 把 AAA 比作 BBB | who **compare** phytochromes **to** mercury in a thermometer | 0 |
+| change from AAA to BBB | 从 AAA 转变为 BBB | the molecules gradually **change from** their active **to** inactive state | 0 |
+| it is estimated that ... | 据估计... | **It is estimated that** agricultural yields will need to double by 2050 | 0 |
 
 # 同义改写
 

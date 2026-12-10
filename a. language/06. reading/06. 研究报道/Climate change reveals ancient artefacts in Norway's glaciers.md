@@ -2,28 +2,27 @@
 
 ![[20. resource/06. reading/06. 研究报道/Climate change reveals ancient artefacts in Norway's glaciers/audio/Climate change reveals ancient artefacts in Norway's glaciers.mp3]]
 
-A   Well above the ==treeline== in Norway's highest mountains, ancient fields of ice are ==shrinking== as Earth's climate warms. As the ice has ==vanished==, it has been giving up the ==treasures== it has ==preserved== in cold ==storage== for the last 6,000 years - ==items== such as ancient ==arrows== and skis from Viking Age* traders. And those ==artefacts== have provided archaeologists with some surprising insights into how ancient Norwegians made their livings
+A   Well above the ==treeline== in Norway's highest mountains, ancient fields of ice are ==shrinking== as Earth's climate warms. As the ice has ==vanished==, it has been giving up the ==treasures== it has ==preserved== in cold ==storage== for the last 6,000 years - ==items== such as ancient ==arrows== and skis from Viking Age* traders. And those ==artefacts== have ==provided archaeologists with== some surprising ==insights into== how ancient Norwegians made their livings
 
 B Organic materials like ==textiles== and ==hides== are relatively rare finds at archaeological sites. This is because unless they' re protected from the ==microorganisms== that cause ==decay==, they tend not to last long. Extreme cold is one reliable way to keep artefacts relatively fresh for a few thousand years, but once thawed out, these materials experience ==degradation== relatively ==swiftly==.
 
-With climate change shrinking ice cover around the world, ==glacial== archaeologists need to race the clock to find newly ==revealed== artefacts, preserve them, and study them. If something ==fragile== dries and is ==windblown== it might very soon be lost to science, or an arrow might be exposed and then covered again by the next snow and remain well-preserved. The unpredictability means that glacial archaeologists have to be systematic in their ==approach== to ==fieldwork==.
+With climate change shrinking ice cover around the world, ==glacial== archaeologists need to race the clock to find newly ==revealed== artefacts, preserve them, and study them. If something ==fragile== dries and is ==windblown== it might very soon ==be lost to== science, or an arrow might be exposed and then covered again by the next snow and remain well-preserved. The unpredictability means that glacial archaeologists have to be systematic in their ==approach== to ==fieldwork==.
 
-C Over a nine-year period, a team of archaeologists, which included Lars Pile of Oppland County Council, Norway, and James Barrett of the McDonald Institute for Archaeological Research, surveyed ==patches== of ice in Oppland, an area of south-central Norway that is home to some of the country's highest mountains. ==Reindeer== once ==congregated== on these ==icy== patches in the later summer months to ==escape== biting insects, and from the late Stone Age, hunters followed. In addition, trade ==routes== ==threaded== through the mountain passes of Oppland, linking settlements in Norway to the rest of Europe.
+C Over a nine-year period, a team of archaeologists, which included Lars Pile of Oppland County Council, Norway, and James Barrett of the McDonald Institute for Archaeological Research, surveyed ==patches== of ice in Oppland, an area of south-central Norway that ==is home to== some of the country's highest mountains. ==Reindeer== once ==congregated== on these ==icy== patches in the later summer months to ==escape== biting insects, and from the late Stone Age, hunters followed. In addition, trade ==routes== ==threaded== through the mountain passes of Oppland, ==linking settlements in Norway to== the rest of Europe.
 
-The slow but steady movement of ==glaciers== tends to destroy anything at their ==bases==, so the team focused on ==stationary== patches of ice, mostly above 1,400 metres. That ice is found ==amid== fields of frost-weathered ==boulders==, fallen rocks, and exposed bedrock that for nine months of the year is buried ==beneath== snow.
+The slow but steady movement of ==glaciers== ==tends to== destroy anything at their ==bases==, so the team focused on ==stationary== patches of ice, mostly above 1,400 metres. That ice is found ==amid== fields of frost-weathered ==boulders==, fallen rocks, and exposed bedrock that for nine months of the year is buried ==beneath== snow.
 
 'Fieldwork is hard work - hiking with all our equipment, often camping on ==permafrost==-but very ==rewarding==. You' re ==rescuing== the archaeology, bringing the melting ice to wider attention, discovering a unique environmental history and really connecting with the natural environment,' says Barrett.
 
-D At the ==edges== of the ==contracting== ice patches, archaeologists found more than 2,000 artefacts, which formed a material record that ran from 4,000 BCE to the beginnings of the ==Renaissance== in the 14th century. Many of the artefacts are associated with hunting. Hunters would have easily misplaced arrows and they often ==discarded== broken ==bows== rather than take them all the way home. Other items could have been used by hunters traversing the high mountain passes of Oppland: ==all-purpose== items like tools, skis, and horse tack.
+D ==At the edges of== the ==contracting== ice patches, archaeologists found more than 2,000 artefacts, which formed a material record that ran from 4,000 BCE to the beginnings of the ==Renaissance== in the 14th century. Many of the artefacts are associated with hunting. Hunters would have easily misplaced arrows and they often ==discarded== broken ==bows== ==rather than== take them all the way home. Other items could have been used by hunters traversing the high mountain passes of Oppland: ==all-purpose== items like tools, skis, and horse tack.
 
-E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks leading up to the Viking Age. They found that some periods had produced lots of artefacts, which indicates that people had been pretty active in the mountains during those times. But there were few or no signs of activity during other periods.
+E Barrett's team radiocarbon-dated 153 of the artefacts and ==compared those dates to== ==the timing of== major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks leading up to the Viking Age. They found that some periods had produced lots of artefacts, which indicates that people had been pretty active in the mountains during those times. But there were few or no ==signs of== activity during other periods.
 
-F  What was surprising, according to Barrett, was the timing of these periods. Oppland's mountains present ==daunting== terrain and in periods of extreme cold, glaciers could ==block== the higher mountain passes and make travel in the upper reaches of the mountains extremely difficult. Archaeologists assumed people would stick to lower ==elevations== during a time like the Late Antique Little Ice Age,a short period of deeper-than-usual cold from about 536-600 CE. But it turned out that hunters kept ==regularly== ==venturing== into the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'==Remarkably==, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to ==supplement== failing agricultural ==harvests== in times of low temperatures,' says Barrett. A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to make up for those losses.
+F  What was surprising, according to Barrett, was the timing of these periods. Oppland's mountains present ==daunting== terrain and in periods of extreme cold, glaciers could ==block== the higher mountain passes and make travel in the upper reaches of the mountains extremely difficult. Archaeologists assumed people would ==stick to== lower ==elevations== during a time like the Late Antique Little Ice Age,a short period of deeper-than-usual cold from about 536-600 CE. But ==it turned out that== hunters kept ==regularly== ==venturing== into the mountains even when the climate turned cold, ==based on== the amount of stuff they had apparently dropped there.'==Remarkably==, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to ==supplement== failing agricultural ==harvests== ==in times of== low temperatures,' says Barrett. A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to make up for those losses.
 
-G  Many of the artefacts Barrett's team ==recovered== date from the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were ==expanding== around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, along with export markets, would have created a booming demand for hides to fight off the cold, as well as ==antlers== to make useful things like ==combs==. Business must have been good for hunters.
+G  Many of the artefacts Barrett's team ==recovered== ==date from== the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were ==expanding== around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, ==along with== export markets, would have created a booming ==demand for== hides to ==fight off== the cold, as well as ==antlers== to make useful things like ==combs==. Business must have been good for hunters.
 
-H    Norway's mountains are probably still hiding a lot of history -and prehistory-in ==remote== ice patches. When Barrett's team looked at the dates for their sample of 153 artefacts, they noticed a ==gap== with almost no artefacts from about 3,800 to 2,200 BCE. In fact, archaeological finds from that period are rare all over Norway. The researchers say that could be because many of those artefacts have already ==disintegrated== or are still ==frozen== in the ice. That means archaeologists could be ==extracting== some of those artefacts from ==retreating== ice in years to come.*Viking Age: a period of European history from around 700 CE to around 1050 CE when Scandinavian Vikings migrated throughout Europe by means of trade and warfare The Stone Age: a period in early history that began about 3.4 million years ago
-
+H    Norway's mountains are probably still hiding a lot of history -and prehistory-in ==remote== ice patches. When Barrett's team looked at the dates for their sample of 153 artefacts, they noticed a ==gap== with almost no artefacts from about 3,800 to 2,200 BCE. In fact, archaeological finds from that period are rare all over Norway. The researchers say that could be because many of those artefacts have already ==disintegrated== or are still ==frozen== in the ice. That means archaeologists could be ==extracting some of those artefacts from== ==retreating== ice ==in years to come==.*Viking Age: a period of European history from around 700 CE to around 1050 CE when Scandinavian Vikings migrated throughout Europe by means of trade and warfare The Stone Age: a period in early history that began about 3.4 million years ago
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -94,21 +93,45 @@ H    Norway's mountains are probably still hiding a lot of history -and prehis
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| signs of ... | ...的迹象; ...的痕迹 | there were few or no **signs of** activity during other periods | 0 |
+| demand for ... | 对...的需求 | created a booming **demand for** hides to fight off the cold | 0 |
 | approach to ... | 对 ... 的处理方式 | The unpredictability means that glacial archaeologists have to be systematic in their **approach to** fieldwork. | 0 |
+| insights into ... | 对...的见解; 对...的深入了解 | some surprising **insights into** how ancient Norwegians made their livings | 0 |
+| the timing of ... | ...的时间节点; ...的时机 | compared those dates to **the timing of** major environmental changes | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | give up | 交出 | As the ice has vanished, it has been **giving up** the treasures it has preserved in cold storage for the last 6,000 years - items such as ancient arrows and skis from Viking Age* traders. | 0 |
+| tend to ... | 往往会...; 倾向于... | The slow but steady movement of glaciers **tends to** destroy anything at their bases | 0 |
+| stick to ... | 停留在...; 局限于...; 坚持... | people would **stick to** lower elevations | 0 |
+| date from ... | 追溯到...; 始于... | Many of the artefacts Barrett's team recovered **date from** the beginning of the Viking Age | 0 |
+| fight off ... | 抵御...; 击退... | a booming demand for hides to **fight off** the cold | 0 |
 | race the clock | 争分夺秒 | With climate change shrinking ice cover around the world, glacial archaeologists need to **race the clock** to find newly revealed artefacts, preserve them, and study them. | 0 |
 | lead up to ... | 为 ... 做铺垫 | E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks **leading up to** the Viking Age. | 0 |
+| be lost to ... | 从...中流失; 对...而言永久丧失 | it might very soon **be lost to** science | 0 |
+| be home to ... | 是...的所在地; 拥有... | an area of south-central Norway that **is home to** some of the country's highest mountains | 0 |
 | make up for ... | 弥补 ... | A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to **make up for** those losses. | 0 |
 | venture into ... | 冒险进入 ... | But it turned out that hunters kept regularly **venturing into** the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. | 0 |
 | associate with ... | 与 ... 联系 | Many of the artefacts are **associated with** hunting. | 0 |
-| (be) associated with ... | 与 ... 有关联的 | Many of the artefacts are **associated with** hunting. | 0 |
+| be associated with ... | 与 ... 有关联的 | Many of the artefacts are **associated with** hunting. | 0 |
 
-| 关系 | 释义 | 语块 | 评分 |
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | unless ... | 除非 ... | This is because **unless** they' re protected from the microorganisms that cause decay, they tend not to last long. | 0 |
+| based on ... | 基于...; 根据... | **based on** the amount of stuff they had apparently dropped there | 0 |
+| along with ... | 连同...一起; 以及... | growing Norwegian towns, **along with** export markets, would have created a booming demand | 0 |
+| rather than ... | 而不是...; 宁愿...也不... | discarded broken bows **rather than** take them all the way home | 0 |
+| in times of ... | 在...时期; 在...的时候 | to supplement failing agricultural harvests **in times of** low temperatures | 0 |
+| in years to come | 在未来的岁月里; 在今后几年里 | from retreating ice **in years to come** | 0 |
+| at the edge of ... | 在...的边缘 | **At the edges of** the contracting ice patches | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| link AAA to BBB | 将 AAA 与 BBB 连接起来 | **linking** settlements in Norway **to** the rest of Europe | 0 |
+| compare AAA to BBB | 将 AAA 与 BBB 进行对比 | **compared** those dates **to** the timing of major environmental changes | 0 |
+| provide AAA with BBB | 为 AAA 提供 BBB | those artefacts have **provided** archaeologists **with** some surprising insights | 0 |
+| extract AAA from BBB | 从 BBB 中提取 AAA; 从 BBB 中发掘 AAA | archaeologists could be **extracting** some of those artefacts **from** retreating ice | 0 |
+| it turns out that ... | 结果发现...; 事实证明... | But **it turned out that** hunters kept regularly venturing into the mountains | 0 |
 
 # 同义改写
 

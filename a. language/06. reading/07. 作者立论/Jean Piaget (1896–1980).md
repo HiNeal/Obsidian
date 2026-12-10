@@ -1,12 +1,12 @@
 # 原文
 
-(A) Jean Piaget spent much of his professional life listening to children, watching children and ==poring== over reports of researchers around the world who were doing the same. He found, to put it most ==succinctly==, that children don’t think like grown-ups. After thousands of interactions with young people often barely old enough to talk, Piaget began to suspect that behind their cute and seemingly ==irrational== ==utterances== were thought processes that had their own kind of order and their own special logic. Einstein called it “a discovery so simple that only a genius could have thought of it.”
+(A) Jean Piaget spent much of his professional life listening to children, watching children and ==poring over== reports of researchers around the world who were doing the same. He found, to put it most ==succinctly==, that children don’t think like grown-ups. After thousands of interactions with young people often barely old enough to talk, Piaget began to suspect that behind their cute and seemingly ==irrational== ==utterances== were thought processes that had their own kind of order and their own special logic. Einstein called it “a discovery so simple that only a genius could have thought of it.”
 
-(B) Although not an educational ==reformer==, Piaget championed a way of thinking about children that provided the foundation for today’s education-reform movements. It was a shift comparable to the way modern anthropology ==displaced== stories of ==primitive== tribes being ‘noble savages’ and ‘cannibals’. One might say that Piaget was the first to take children’s thinking seriously.
+(B) Although not an educational ==reformer==, Piaget championed a way of thinking about children that ==provided the foundation for== today’s education-reform movements. It was a shift ==comparable to== the way modern anthropology ==displaced== stories of ==primitive== tribes being ‘noble savages’ and ‘cannibals’. One might say that Piaget was the first to ==take children’s thinking seriously==.
 
-(C) He has been ==revered== by generations of teachers inspired by the belief that children are not empty vessels to be filled with knowledge (as traditional ==pedagogical== theory had it) but active builders of knowledge—little scientists who are constantly creating and testing their own ==hypotheses== about the world. And though he may not be as famous as Sigmund Freud or even B. F. Skinner, his influence on psychology may be longer lasting.
+(C) He ==has been revered by== generations of teachers ==inspired by== the belief that children are not empty vessels to be filled with knowledge (as traditional ==pedagogical== theory had it) but active builders of knowledge—little scientists who are constantly creating and testing their own ==hypotheses== about the world. And though he may not be as famous as Sigmund Freud or even B. F. Skinner, his influence on psychology may be longer lasting.
 
-(D) In 1920, while doing research in a child-psychology laboratory in Paris, Piaget noticed that children of the same age made similar errors on intelligence tests. Fascinated by their reasoning processes, he began to suspect that the key to human knowledge might be discovered by observing how the child’s mind develops. On his return to Switzerland he began watching children play, ==scrupulously== recording their words and actions as their minds ==raced== to find reasons for why things are the way they are. In one of his most famous experiments, Piaget asked children, ‘What makes the wind?’ A typical dialogue would be:
+(D) In 1920, while doing research in a child-psychology laboratory in Paris, Piaget noticed that children of the same age made similar errors on intelligence tests. Fascinated by their reasoning processes, he began to suspect that ==the key to== human knowledge might be discovered by observing how the child’s mind develops. ==On his return to== Switzerland he began watching children play, ==scrupulously== recording their words and actions as their minds ==raced== to find reasons for why things are the way they are. In one of his most famous experiments, Piaget asked children, ‘What makes the wind?’ A typical dialogue would be:
 
 Piaget: What makes the wind?
 
@@ -22,18 +22,17 @@ Julia: (waving her hand in front of his face)
 
 Like this. Only they are bigger. And there are lots of trees.
 
-(E) Piaget recognised that five-year-old Julia’s beliefs, while not correct by any adult ==criterion==, are not ‘incorrect’ either. They are entirely sensible and ==coherent== within the framework of the child’s way of knowing. Classifying them as ‘true’ or ‘false’ misses the point and shows a lack of respect for the child. What Piaget was after was a theory that the wind ==dialogue== demonstrated coherence, ==ingenuity== and the practice of a kind of explanatory principle (in this case by referring to body actions) that stands young children in very good stead when they don’t know enough or don’t have enough skill to handle the kind of explanation that grown-ups prefer.
+(E) Piaget recognised that five-year-old Julia’s beliefs, while not correct by any adult ==criterion==, are not ‘incorrect’ either. They are entirely sensible and ==coherent== ==within the framework of== the child’s way of knowing. Classifying them as ‘true’ or ‘false’ ==misses the point== and shows a lack of respect for the child. What Piaget was after was a theory that the wind ==dialogue== demonstrated coherence, ==ingenuity== and the practice of a kind of explanatory principle (in this case by referring to body actions) that stands young children in very good stead when they don’t know enough or don’t have enough skill to handle the kind of explanation that grown-ups prefer.
 
-(F) Piaget was not an educator and never ==laid down== rules about how to intervene in such situations. But his work strongly suggests that the automatic reaction of putting the child right may well be ==counter-productive==. If their theories are always greeted by ‘Nice try, but this is how it really is…’ they might give up after a while on making theories. As Piaget put it, ‘children have real understanding only of that which they invent themselves, and each time that we try to teach them something too quickly, we keep them from inventing it themselves.’
+(F) Piaget was not an educator and never ==laid down== rules about how to intervene in such situations. But his work strongly suggests that the automatic reaction of putting the child right may well be ==counter-productive==. If their theories are always greeted by ‘Nice try, but this is how it really is…’ they might give up after a while on making theories. As Piaget put it, ‘children have real understanding only of that which they invent themselves, and each time that we try to teach them something too quickly, we ==keep them from== inventing it themselves.’
 
-(G) ==Disciples== of Piaget have a tolerance for—==indeed== a fascination with—children’s primitive laws of physics: that things disappear when they are out of sight; that the moon and the sun follow you around; that big things float and small things sink. Einstein was intrigued by Piaget’s findings, especially by the idea that seven-year-olds insist that going faster can take more time—perhaps because this, like Einstein’s own theories of relativity, runs so ==contrary== to common sense.
+(G) ==Disciples== of Piaget have a tolerance for—==indeed== ==a fascination with==—children’s primitive laws of physics: that things disappear when they are out of sight; that the moon and the sun follow you around; that big things float and small things sink. Einstein ==was intrigued by== Piaget’s findings, especially by the idea that seven-year-olds insist that going faster can take more time—perhaps because this, like Einstein’s own theories of relativity, runs so ==contrary== to common sense.
 
-(H) Although every teacher in training still memorises Piaget’s ==successive== stages of childhood development, the greater part of Piaget’s work is ==less well known==, perhaps because schools of education regard it as ‘too deep’ for teachers. Piaget never thought of himself as a child psychologist. His real interest was ==epistemology==—the theory of knowledge—which, like physics, was considered a branch of philosophy until Piaget came along and made it a science.
+(H) Although every teacher in training still memorises Piaget’s ==successive== stages of childhood development, ==the greater part of== Piaget’s work is ==less well known==, perhaps because schools of education ==regard it as== ‘too deep’ for teachers. Piaget never thought of himself as a child psychologist. His real interest was ==epistemology==—the theory of knowledge—which, like physics, was considered ==a branch of== philosophy until Piaget came along and made it a science.
 
 (I) Through epistemology, Piaget explored multiple ways of knowing. He acknowledged them and examined them ==non-judgementally==, yet with a ==philosopher’s== analytic ==rigour==. Since Piaget, the ==territory== has been widely ==colonised== by those who write about women’s ways of knowing, ==Afrocentric== ways of knowing, even the computer’s ways of knowing. Indeed, artificial intelligence and the information-processing model of the mind owe more to Piaget than its ==proponents== may realise.
 
-(J) The core of Piaget is his belief that looking carefully at how knowledge develops in children will ==elucidate== the nature of knowledge in general. Whether this has in fact led to deeper understanding remains, like everything about Piaget, controversial. In the past decade, Piaget has been ==vigorously== challenged by the current fashion of viewing knowledge as an ==intrinsic== property of the brain. ==Ingenious== experiments have demonstrated that newborn ==infants== already have some of the knowledge that Piaget believed children constructed. But for those, like me, who still see Piaget as the giant in the field of cognitive theory, the difference between what the baby brings and what the adult has is so ==immense== that the new discoveries do not significantly reduce the gap, but only increase the mystery.
-
+(J) The core of Piaget is his belief that looking carefully at how knowledge develops in children will ==elucidate== the nature of knowledge in general. Whether this has in fact led to deeper understanding remains, like everything about Piaget, controversial. In the past decade, Piaget has been ==vigorously== challenged by the current fashion of viewing knowledge as ==an intrinsic property of== the brain. ==Ingenious== experiments have demonstrated that newborn ==infants== already have some of the knowledge that Piaget believed children constructed. But for those, like me, who still see Piaget as the giant ==in the field of== cognitive theory, the difference between what the baby brings and what the adult has is ==so immense that== the new discoveries do not significantly reduce the gap, but only increase the mystery.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -76,13 +75,38 @@ Like this. Only they are bigger. And there are lots of trees.
 
 # 短语
 
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the key to ... | ...的关键; 通往...的钥匙 | **the key to** human knowledge might be discovered | 0 |
+| a branch of ... | ...的一个分支; ...的分支学科 | was considered **a branch of** philosophy | 0 |
+| a fascination with ... | 对...的着迷; 对...的浓厚兴趣 | indeed **a fascination with**—children’s primitive laws of physics | 0 |
+| an intrinsic property of ... | ...的内在属性 | viewing knowledge as **an intrinsic property of** the brain | 0 |
+
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | laid down | 规定 | Piaget was not an educator and never **laid down** rules about how to intervene in such situations. | 0 |
+| pore over ... | 仔细研读...; 专心审阅... | watching children and **poring over** reports of researchers around the world | 0 |
+| miss the point | 没抓住要点; 不得要领 | Classifying them as ‘true’ or ‘false’ **misses the point** | 0 |
+| be revered by ... | 受到...的敬仰; 受...推崇 | He **has been revered by** generations of teachers | 0 |
+| take ... seriously | 认真对待...; 重视... | Piaget was the first to **take** children’s thinking **seriously** | 0 |
+| be intrigued by ... | 对...感到好奇; 被...吸引 | Einstein **was intrigued by** Piaget’s findings | 0 |
+| provide the foundation for ... | 为...奠定基础 | a way of thinking about children that **provided the foundation for** today’s education-reform movements | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | less well known | 较少为人所知的 | the greater part of Piaget’s work is **less well known** | 0 |
+| inspired by ... | 受...启发的; 受...鼓舞的 | generations of teachers **inspired by** the belief that children are not empty vessels | 0 |
+| comparable to ... | 可与...相提并论的; 类似于...的 | It was a shift **comparable to** the way modern anthropology displaced stories | 0 |
+| in the field of ... | 在...领域 | who still see Piaget as the giant **in the field of** cognitive theory | 0 |
+| on one's return to ... | 在返回...时; 回到...后 | **On his return to** Switzerland he began watching children play | 0 |
+| the greater part of ... | ...的大部分 | **the greater part of** Piaget’s work | 0 |
+| within the framework of ... | 在...的框架内 | sensible and coherent **within the framework of** the child’s way of knowing | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| so AAA that BBB | 如此 AAA 以至于 BBB | the difference between what the baby brings and what the adult has is **so** immense **that** the new discoveries do not significantly reduce the gap | 0 |
+| keep AAA from BBB | 阻止 AAA 做 BBB | each time that we try to teach them something too quickly, we **keep** them **from** inventing it themselves | 0 |
+| regard AAA as BBB | 把 AAA 视为 BBB; 认为 AAA 是 BBB | because schools of education **regard** it **as** ‘too deep’ for teachers | 0 |
 
 # 同义改写
 

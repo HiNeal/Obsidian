@@ -87,7 +87,7 @@
   "hideWritingArticleHighlights": false,
   "hideSpeakingArticleHighlights": false,
   "listeningHoverAudio": false,
-  "readingHoverAudio": false,
+  "readingHoverAudio": true,
   "writingHoverAudio": false,
   "speakingHoverAudio": false,
   "playbackRate": 1,

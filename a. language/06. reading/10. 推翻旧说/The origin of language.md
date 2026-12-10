@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/10. 推翻旧说/The origin of language/audio/The origin of language.mp3]]
 
-(A) Theories on the origin and evolution of language have been a major area of my research for many years. By 1859, when British scientist Charles Darwin published The Origin of Species, there was already ==a great deal== of interest in this subject. However, the debate became ==plagued== by strange theories, so much so that in 1866 the influential Société de Linguistique de Paris banned all discussions about the origin of language. The ban lasted for more than a century, before a ==surge== of research began during the 1990s. Linguists, psychologists, anthropologists and archaeologists now frequently debate the origin of language and have published many articles and books on this topic. And yet, despite almost frenzied activity, limited progress has been made.
+(A) Theories on the origin and evolution of language have been ==a major area of== my research for many years. By 1859, when British scientist Charles Darwin published The Origin of Species, there was already ==a great deal== of interest in this subject. However, the debate ==became plagued by== strange theories, so much so that in 1866 the influential Société de Linguistique de Paris banned all discussions about the origin of language. The ban lasted for more than a century, before ==a surge of== research began during the 1990s. Linguists, psychologists, anthropologists and archaeologists now frequently debate the origin of language and have published many articles and books on this topic. And yet, despite almost frenzied activity, limited progress has been made.
 
-(B) I believe there are four reasons for this. The first is an insufficient concern with the archaeological and fossil proof of the brains and behaviour of our human ancestors. Many theories to date rely on an ==assumed== association between brain size and language abilities, without ==acknowledging== the problem this creates: fossil evidence indicates that the Neanderthals had larger brains than modern humans, Homo sapiens, but archaeological evidence indicates that the Neanderthals lacked a capacity for language. So something is seriously ==amiss== with those theories.
+(B) I believe there are four reasons for this. The first is an insufficient ==concern with== the archaeological and fossil proof of the brains and behaviour of our human ancestors. Many theories ==to date== rely on an ==assumed== association between brain size and language abilities, without ==acknowledging== the problem this creates: fossil evidence indicates that the Neanderthals had larger brains than modern humans, Homo sapiens, but archaeological evidence indicates that the Neanderthals lacked ==a capacity for== language. So something ==is seriously amiss with== those theories.
 
-(C) That 'something' might relate to the second reason for limited progress: insufficient concern with the other major ==aural== and ==vocal== communication system of modern humans: music. Even though the Société de Linguistique de Paris had nothing to say about studying the origin of music, academics appear to have had a ==self-imposed== ban, with limited discussion of this issue during the 19th and 20th centuries. However, there are ==notable== exceptions that should be acknowledged. One is the ==aforementioned== Charles Darwin who, in his 1871 book on human evolution, The Descent of Man, devoted several pages to the development of music. Another is the ==renowned== ethnomusicologist John Blacking, whose 1973 book, How Musical is Man?, ==broached== the idea that music is an inherent and universal human quality.
+(C) That 'something' might relate to the second reason for limited progress: insufficient concern with the other major ==aural== and ==vocal== communication system of modern humans: music. Even though the Société de Linguistique de Paris had nothing to say about studying the origin of music, academics appear to have had a ==self-imposed== ban, with limited discussion of this issue during the 19th and 20th centuries. However, there are ==notable== exceptions that should be acknowledged. One is the ==aforementioned== Charles Darwin who, in his 1871 book on human evolution, The Descent of Man, ==devoted several pages to== the development of music. Another is the ==renowned== ethnomusicologist John Blacking, whose 1973 book, How Musical is Man?, ==broached the idea that== music is an inherent and universal human quality.
 
 (D) The origin of music deserves as much attention as that of language, as we cannot treat one without the other. Those writers who had ==evidently== annoyed the Société de Linguistique de Paris were quite aware of this. For them, music and language were ==intimately== linked; the French writer and philosopher Jean-Jacques Rousseau's On the Origin of Language (1781) was a reflection on both music and language. In contrast, Morten Christiansen and Simon Kirby's book, Language Evolution (2000), which they conceived as 'a definitive book on the subject', failed to mention music in any of its 17 chapters. Those authors have an important lesson to learn from Rousseau and other writers of his time who ==addressed== the origin of language.
 
-(E) Music is a universal feature of human society and plays a significant role in the lives of all individuals. Indeed, music is perhaps in even greater need of study than language: the latter has a self-evident function—the transmission of information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. But what is the point of music?
+(E) Music is a universal feature of human society and ==plays a significant role in== the lives of all individuals. Indeed, music is perhaps in even greater need of study than language: the latter has a self-evident function—the transmission of information—and can be readily accepted as ==a product of== evolution, even if its specific evolutionary history remains unclear. But what is the point of music?
 
-(F) That question leads directly to a third reason for our lack of progress in understanding how language evolved, and indeed the human mind in general: an insufficient ==concern== with emotion. If music is about anything, it is about expressing emotion. But while archaeologists have put significant effort into examining the intellectual capacities of our ancestors, their emotional lives have been ==sorely== neglected. This has contributed to the ==neglect== of music, which, in turn, has constrained our understanding of language.
+(F) That question leads directly to a third reason for our lack of progress in understanding how language evolved, and indeed the human mind ==in general==: an insufficient ==concern== with emotion. If music is about anything, it is about expressing emotion. But while archaeologists have ==put significant effort into== examining the intellectual capacities of our ancestors, their emotional lives have been ==sorely== neglected. This has ==contributed to== the ==neglect== of music, which, in turn, has constrained our understanding of language.
 
-(G) There is one further reason why progress has been limited: those who have been most influential regarding the evolution of language have simply got it wrong, and ==misled== everyone else. Linguist Derek Bickerton has made an important contribution towards our understanding of the origin of language by bringing his profound knowledge of ==linguistics== to the discussions that have occurred. But Bickerton's idea that the ==precursor== of modern language consisted of words strung together with limited, if any, grammar is, I believe, fundamentally mistaken. Bickerton refers to this precursor as 'proto-language' and suggests that it was similar to the type of language spoken by young children today, and mastered by apes through the use of computer keyboards. This idea has dominated the field of language origins for the last two decades, and is one that I once found ==persuasive==. But I now understand that it is not only ==flawed== but has severely limited the progress that should have been made.
+(G) There is one further reason why progress has been limited: those who have been most influential regarding the evolution of language have simply got it wrong, and ==misled== everyone else. Linguist Derek Bickerton has made an important contribution towards our understanding of the origin of language by bringing his profound knowledge of ==linguistics== to the discussions that have occurred. But Bickerton's idea that the ==precursor== of modern language consisted of words strung together with limited, ==if any==, grammar is, I believe, fundamentally mistaken. Bickerton refers to this precursor as 'proto-language' and suggests that it was similar to the type of language spoken by young children today, and mastered by apes ==through the use of== computer keyboards. This idea has dominated the field of language origins for the last two decades, and is one that I once found ==persuasive==. But I now understand that it is ==not only flawed but== has severely limited the progress that should have been made.
 
-(H) My book therefore provides an alternative view, one that draws on the ideas of a linguist who has, I believe, identified the true nature of proto-language. Her name is Alison Wray. She argues that proto-language was 'holistic' rather than ==compositional== in character. By this she means that the precursor to language was a communication system composed of 'messages' rather than words; each message was uniquely associated with an ==arbitrary== meaning, as are the ==utterances== of language today. But in Wray's proto-language, they were not composed out of smaller units of meaning (i.e. words) which could be combined together using a rule system (i.e. grammar) to make more complex messages with emergent meanings. For Wray, proto-language was semantically complex and agrammatical. I believe this insight enables us to understand the origin of music as well as language, and to relate both to the emotional lives of our human ancestors.
-
+(H) My book therefore provides an alternative view, one that draws on the ideas of a linguist who has, I believe, identified the true nature of proto-language. Her name is Alison Wray. She argues that proto-language was 'holistic' rather than ==compositional== in character. By this she means that the precursor to language was a communication system ==composed of== 'messages' rather than words; each message ==was uniquely associated with== an ==arbitrary== meaning, as are the ==utterances== of language today. But in Wray's proto-language, they were not composed out of smaller units of meaning (i.e. words) which could be combined together using a rule system (i.e. grammar) to make more complex messages with emergent meanings. For Wray, proto-language was semantically complex and agrammatical. I believe this insight ==enables us to== understand the origin of music as well as language, and to ==relate both to== the emotional lives of our human ancestors.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -53,26 +52,44 @@
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| a surge of ... | 一阵...热潮; ...的激增 | before **a surge of** research began | 0 |
+| a product of ... | ...的产物 | readily accepted as **a product of** evolution | 0 |
+| concern with ... | 对...的关注; 对...的重视 | an insufficient **concern with** emotion | 0 |
+| a capacity for ... | ...的能力 | lacked **a capacity for** language | 0 |
 | transmission of ... | ... 的传递 | Indeed, music is perhaps in even greater need of study than language: the latter has a self-evident function—the **transmission of** information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. | 1 |
+| a major area of ... | ...的一个主要领域 | have been **a major area of** my research | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | draw on ... | 利用 ... | My book therefore provides an alternative view, one that **draws on** the ideas of a linguist who has, I believe, identified the true nature of proto-language. | 1 |
-| (be) in need of ... | 需要 ... 的 | Indeed, music is perhaps **in even greater need of** study than language: the latter has a self-evident function—the transmission of information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. | 0 |
+| be in need of ... | 需要 ... 的 | Indeed, music is perhaps **in even greater need of** study than language: the latter has a self-evident function—the transmission of information—and can be readily accepted as a product of evolution, even if its specific evolutionary history remains unclear. | 0 |
+| be plagued by ... | 受...困扰; 被...所累 | the debate **became plagued by** strange theories | 0 |
+| be amiss with ... | ...出了差错; ...存在问题 | something **is** seriously **amiss with** those theories | 0 |
+| contribute to ... | 促成...; 导致... | This has **contributed to** the neglect of music | 0 |
+| put effort into ... | 在...上投入精力; 致力于... | **put** significant **effort into** examining the intellectual capacities | 0 |
+| be associated with ... | 与...相关联; 与...联系在一起 | each message **was** uniquely **associated with** an arbitrary meaning | 0 |
+| broach the idea that ... | 首次提出...的观点; 引出...的想法 | **broached the idea that** music is an inherent and universal human quality | 0 |
+| play a significant role in ... | 在...中起重要作用 | **plays a significant role in** the lives of all individuals | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a great deal of | 大量 | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| if any | 如果有的话; 即便有也极少 | words strung together with limited, **if any**, grammar | 0 |
 | in turn | 进而 | This has contributed to the neglect of music, which, **in turn**, has constrained our understanding of language. | 0 |
+| to date | 迄今为止; 到目前为止 | Many theories **to date** rely on an assumed association | 0 |
+| in general | 总体而言; 普遍地 | the human mind **in general** | 0 |
+| a great deal of | 大量 | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
 | rather than ... | 而不是 ... | She argues that proto-language was 'holistic' **rather than** compositional in character. | 0 |
+| composed of ... | 由...组成的 | a communication system **composed of** 'messages' | 0 |
+| through the use of ... | 通过使用...; 借助... | mastered by apes **through the use of** computer keyboards | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | impose AAA on BBB | 把 AAA 强加于 BBB | Even though the Société de Linguistique de Paris had nothing to say about studying the origin of music, academics appear to have had a self-**imposed ban, with limited discussion** of this issue during the 19th and 20th centuries. | 0 |
+| devote AAA to BBB | 将 AAA 投入 BBB; 用 AAA 专门论述 BBB | **devoted** several pages **to** the development of music | 0 |
+| enable AAA to BBB | 使 AAA 能够 BBB | this insight **enables** us **to** understand the origin of music | 0 |
+| relate AAA to BBB | 将 AAA 与 BBB 联系起来 | to **relate** both **to** the emotional lives of our human ancestors | 0 |
 | refer to AAA as BBB | 把 AAA 称为 BBB | Bickerton **refers to this precursor as** 'proto-language' and suggests that it was similar to the type of language spoken by young children today, and mastered by apes through the use of computer keyboards. | 1 |
+| not only AAA but BBB | 不仅 AAA, 而且 BBB | it is **not only** flawed **but** has severely limited the progress | 0 |
 
 # 同义改写
 

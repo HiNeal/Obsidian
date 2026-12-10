@@ -1,13 +1,12 @@
 # 原文
 
-(A) Libraries are collections of materials containing information, ideas, and works of imagination that are organized for public use and ==staffed== by people trained to provide a service. They take many physical forms ranging from large purpose-built buildings to rooms in ==parent institutions== and small temporary structures. They are a vital resource in an age in which people and communities desperately need to consider alternative points of view and information in order to challenge the mass media and make up their own minds.
+(A) Libraries are collections of materials containing information, ideas, and works of imagination that are organized for public use and ==staffed== by people trained to provide a service. They take many ==physical forms== ==ranging from== large purpose-built buildings to rooms in ==parent institutions== and small temporary structures. They are a vital resource ==in an age in which== people and communities desperately need to consider ==alternative== ==points of view== and information ==in order to== challenge ==the mass media== and ==make up their own minds==.
 
-(B) Despite a ==popular misconception==, libraries have never confined themselves to the collection of books. Traditionally, they have acquired a range of print-based materials, including newspapers, maps, ==pamphlets==, ==illustrations==, and many other items. Indeed, libraries ==pre-dated== the invention of the book. For example, the original library in Alexandria, the capital of ancient Egypt, collected ==papyrus== scrolls, and mediaeval ==monasteries== collected manuscripts. It was therefore widely regarded as a logical step for libraries to collect every new medium that contained information as it emerged. All forms of sound and visual recording (for example, gramophone records, cassettes, videos, CDs, and DVDs) joined the collections in many libraries as they became available. Digital formats were also quickly added to collections and there are now countless libraries around the world which have fully ==integrated== electronic resources such as e-books, audiobooks, online databases, and digitised ==archives==.
+(B) Despite a ==popular misconception==, libraries have never confined themselves to the collection of books. Traditionally, they have acquired ==a range of== print-based materials, including newspapers, maps, ==pamphlets==, ==illustrations==, and many other items. ==Indeed==, libraries ==pre-dated== the invention of the book. For example, the original library in Alexandria, the capital of ancient Egypt, collected ==papyrus== scrolls, and mediaeval ==monasteries== collected ==manuscripts==. It was therefore ==widely regarded as== a logical step for libraries to collect every new medium that contained information as it emerged. All forms of sound and visual recording (for example, gramophone records, cassettes, videos, CDs, and DVDs) joined the collections in many libraries as they became available. Digital formats were also quickly added to collections and there are now countless libraries around the world which have fully ==integrated== electronic resources such as e-books, audiobooks, online databases, and digitised ==archives==.
 
-(C) However, the role of libraries has expanded beyond mere collection. Modern libraries also function as community hubs, offering public internet access, literacy programmes, and spaces for ==civic engagement==. In many regions, libraries provide essential services such as ==assistance== with job applications, legal guidance, and support for small businesses. Furthermore, librarians have adapted to the digital age by developing skills in data management, digital literacy training, and fact-checking – all of which help users ==navigate== an increasingly complex information landscape.
+(C) However, ==the role of== libraries has ==expanded beyond== mere collection. Modern libraries also ==function as== community hubs, offering public internet access, literacy programmes, and spaces for ==civic engagement==. In many regions, libraries provide essential services such as ==assistance with== job applications, legal guidance, and support for small businesses. Furthermore, librarians have ==adapted to== the digital age by developing skills in data management, digital literacy training, and fact-checking – ==all of which== help users ==navigate== an increasingly complex information landscape.
 
-(D) Nevertheless, libraries face significant challenges. Budget cuts in many countries have reduced opening hours and staff numbers. Some critics argue that physical libraries are ==obsolete==, given that so much information is now available online. Yet ==proponents== maintain that libraries offer something the internet cannot: curated, trustworthy information and equitable access regardless of income or social status. ==In conclusion==, while the format of materials has evolved, the core mission of libraries – to provide free and open access to knowledge – remains as ==relevant== today as it was in ancient Alexandria.
-
+(D) Nevertheless, libraries face significant challenges. Budget cuts in many countries have reduced opening hours and staff numbers. Some critics argue that physical libraries are ==obsolete==, ==given that== so much information is now available online. Yet ==proponents== ==maintain that== libraries offer something the internet cannot: ==curated==, trustworthy information and equitable access ==regardless of== income or social status. ==In conclusion==, while the format of materials has evolved, ==the core mission of== libraries – to provide free and open ==access to== knowledge – remains ==as relevant today as== it was in ancient Alexandria.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -30,13 +29,43 @@
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| access to ... | 获取...的机会; 使用...的权限 | provide free and open **access to** knowledge | 0 |
+| points of view | 观点; 看法 | consider alternative **points of view** and information | 0 |
+| the mass media | 大众传媒 | challenge **the mass media** and make up their own minds | 0 |
+| the role of ... | ...的作用; ...的角色 | **the role of** libraries has expanded beyond mere collection | 0 |
 | civic engagement | 公民参与 | Modern libraries also function as community hubs, offering public internet access, literacy programmes, and spaces for **civic engagement**. | 0 |
 | parent institutions | 上级机构 | They take many physical forms ranging from large purpose-built buildings to rooms in **parent institutions** and small temporary structures. | 0 |
+| assistance with ... | 在...方面的协助 | essential services such as **assistance with** job applications | 0 |
 | popular misconception | 普遍的误解 | Despite a **popular misconception**, libraries have never confined themselves to the collection of books. | 0 |
+| the core mission of ... | ...的核心使命 | **the core mission of** libraries – to provide free and open access to knowledge | 0 |
 
-| 关系 | 释义 | 语块 | 评分 |
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| pre-date ... | 早于...; 先于...存在 | libraries **pre-dated** the invention of the book | 0 |
+| adapt to ... | 适应... | librarians have **adapted to** the digital age | 0 |
+| function as ... | 充当...; 作为...发挥作用 | Modern libraries also **function as** community hubs | 0 |
+| expand beyond ... | 扩展到...之外; 超越... | the role of libraries has **expanded beyond** mere collection | 0 |
+| maintain that ... | 主张...; 坚持认为... | proponents **maintain that** libraries offer something the internet cannot | 0 |
+| make up one's own mind | 自行决定; 独立做出判断 | challenge the mass media and **make up their own minds** | 0 |
+| be widely regarded as ... | 被广泛视为... | It **was** therefore **widely regarded as** a logical step | 0 |
+| take ... forms | 呈现...形态; 采取...形式 | They **take** many physical **forms** ranging from large purpose-built buildings to rooms in parent institutions | 0 |
+| remain relevant | 依然有现实意义; 保持不过时 | the core mission of libraries – to provide free and open access to knowledge – **remains** as **relevant** today as it was in ancient Alexandria | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in conclusion | 总之 | **In conclusion**, while the format of materials has evolved, the core mission of libraries – to provide free and open access to knowledge – remains as relevant today as it was in ancient Alexandria. | 0 |
+| a range of ... | 一系列...; 各种各样的... | they have acquired **a range of** print-based materials | 0 |
+| given that ... | 考虑到...; 鉴于... | physical libraries are obsolete, **given that** so much information is now available online | 0 |
+| in order to ... | 为了...; 以便... | **in order to** challenge the mass media | 0 |
+| all of which ... | 所有这些都...; 而这一切都... | **all of which** help users navigate an increasingly complex information landscape | 0 |
+| regardless of ... | 无论...; 不管... | equitable access **regardless of** income or social status | 0 |
+| in an age in which ... | 在一个...的时代里 | They are a vital resource **in an age in which** people and communities desperately need to consider alternative points of view | 0 |
+| purpose-built | 专门建造的; 为特定用途而建的 | ranging from large **purpose-built** buildings to rooms in parent institutions | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as AAA as BBB | 像BBB一样AAA; 与BBB同样AAA | remains **as** relevant today **as** it was in ancient Alexandria | 0 |
+| range from AAA to BBB | 范围从AAA到BBB; 涵盖AAA和BBB | many physical forms **ranging from** large purpose-built buildings **to** rooms in parent institutions | 0 |
 
 # 同义改写
 

@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/02. 事物历程/The development of the London underground railway/audio/The London Underground.mp3]]
 
-In the first half of the 1800s, London's ==population== grew at an ==astonishing== rate, and the central area became ==increasingly== ==congested==. In addition, the ==expansion== of the overground railway ==network== ==resulted in== more and more passengers arriving in the capital. However, in 1846, a Royal ==Commission== decided that the railways should not be allowed to enter the City, the ==capital=='s historic and business centre. The result was that the overground railway stations formed a ring around the City. The area within ==consisted of== poorly built, ==overcrowded== ==slums== and the streets were full of ==horse-drawn== traffic. Crossing the City became a ==nightmare==. It could take an hour and a half to travel 8 km by horse-drawn ==carriage== or bus. ==Numerous== ==schemes== were ==proposed== to ==resolve== these problems, but few succeeded.
+==In the first half of== the 1800s, London's ==population== grew ==at an astonishing rate==, and the central area became ==increasingly== ==congested==. In addition, the ==expansion== of the overground railway ==network== ==resulted in== more and more passengers arriving in the capital. However, in 1846, a Royal ==Commission== decided that the railways should not be allowed to enter the City, the ==capital=='s historic and business centre. The result was that the overground railway stations formed a ring around the City. The area within ==consisted of== poorly built, ==overcrowded== ==slums== and the streets were full of ==horse-drawn== traffic. Crossing the City became a ==nightmare==. It could take an hour and a half to travel 8 km by horse-drawn ==carriage== or bus. ==Numerous== ==schemes== were ==proposed== to ==resolve== these problems, but few succeeded.
 
-Amongst the most ==vocal== ==advocates== for a solution to London's traffic problems was Charles Pearson, who worked as a ==solicitor== for the City of London. He saw both social and economic advantages in building an underground railway that would link the overground railway stations together and clear London slums at the same time. His idea was to ==relocate== the poor workers who lived in the inner-city slums to newly ==constructed== ==suburbs==, and to provide cheap ==rail== travel for them to get to work. Pearson's ideas gained support amongst some businessmen and in 1851 he ==submitted== a plan to ==Parliament==. It was ==rejected==, but ==coincided== with a proposal from another group for an underground connecting line, which Parliament passed.
+Amongst the most ==vocal== ==advocates== for ==a solution to== London's traffic problems was Charles Pearson, who worked as a ==solicitor== for the City of London. He saw both social and economic advantages in building an underground railway that would link the overground railway stations together and clear London slums at the same time. His idea was to ==relocate== the poor workers who lived in the inner-city slums to newly ==constructed== ==suburbs==, and to provide cheap ==rail== travel for them to get to work. Pearson's ideas ==gained support== amongst some businessmen and in 1851 he ==submitted== a plan to ==Parliament==. It was ==rejected==, but ==coincided== with a proposal from another group for an underground connecting line, which Parliament passed.
 
-The two groups ==merged== and ==established== the ==Metropolitan== Railway Company in August 1854. The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at ==Paddington== to the edge of the City at ==Farringdon== Street — a distance of almost 5 km. The organisation had difficulty in raising the ==funding== for such a ==radical== and expensive scheme, ==not least== because of the ==critical== articles printed by the press. Objectors argued that the ==tunnels== would ==collapse== under the weight of traffic overhead, buildings would be shaken and passengers would be ==poisoned== by the emissions from the train engines. However, Pearson and his partners ==persisted==.
+The two groups ==merged== and ==established== the ==Metropolitan== Railway Company in August 1854. The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at ==Paddington== to ==the edge of== the City at ==Farringdon== Street — a distance of almost 5 km. The organisation ==had difficulty in== raising the ==funding== for such a ==radical== and expensive scheme, ==not least== because of the ==critical== articles printed by the press. Objectors argued that the ==tunnels== would ==collapse== under the weight of traffic overhead, buildings would be shaken and passengers would be ==poisoned== by the emissions from the train engines. However, Pearson and his partners ==persisted==.
 
-The GWR, ==aware== that the new line would finally enable them to run trains into the heart of the City, ==invested== almost £250,000 in the scheme. ==Eventually==, over a five-year period, £1m was raised. The chosen route ran beneath existing main roads to ==minimise== the ==expense== of ==demolishing== buildings. ==Originally== scheduled to be completed in 21 months, the construction of the underground line took three years. It was built just below street level using a technique known as 'cut and cover'. A ==trench== about ten metres wide and six metres deep was dug, and the sides temporarily held up with ==timber== ==beams==. Brick walls were then constructed, and finally a brick arch was added to create a tunnel. A two-metre-deep layer of soil was laid on top of the ==tunnel== and the road above ==rebuilt==.
+The GWR, ==aware== that the new line would finally ==enable== them to run trains into ==the heart of== the City, ==invested== almost £250,000 in the scheme. ==Eventually==, over a five-year period, £1m was raised. The chosen route ran beneath existing main roads to ==minimise== the ==expense== of ==demolishing== buildings. ==Originally== ==scheduled to== be completed in 21 months, the construction of the underground line took three years. It was built just below street level using a technique known as 'cut and cover'. A ==trench== about ten metres wide and six metres deep was dug, and the sides temporarily held up with ==timber== ==beams==. Brick walls were then constructed, and finally a brick arch was added to create a tunnel. A two-metre-deep layer of soil was laid on top of the ==tunnel== and the road above ==rebuilt==.
 
 The Metropolitan line, which opened on 10 January 1863, was the world's first underground railway. On its first day, almost 40,000 passengers were carried between Paddington and Farringdon, the journey taking about 18 minutes. By the end of the Metropolitan's first year of operation, 9.5 million journeys had been made.
 
-Even as the Metropolitan began operation, the first ==extensions== to the line were being ==authorised==; these were built over the next five years, reaching Moorgate in the east of London and Hammersmith in the west. The original plan was to pull the trains with steam ==locomotives==, using ==firebricks== in the ==boilers== to provide steam, but these engines were never introduced. Instead, the line used specially designed locomotives that were fitted with water tanks in which steam could be ==condensed==. However, smoke and fumes remained a problem, even though ==ventilation== ==shafts== were added to the tunnels.
+==Even as== the Metropolitan began operation, the first ==extensions== to the line were being ==authorised==; these were built over the next five years, reaching Moorgate in the east of London and Hammersmith in the west. The original plan was to pull the trains with steam ==locomotives==, using ==firebricks== in the ==boilers== to provide steam, but these engines were never introduced. Instead, the line used specially designed locomotives that were fitted with water tanks in which steam could be ==condensed==. However, smoke and fumes remained a problem, even though ==ventilation== ==shafts== ==were added to== the tunnels.
 
-Despite the extension of the underground railway, by the 1880s, congestion on London's streets had become worse. The problem was partly that the existing underground lines formed a ==circuit== around the centre of London and extended to the suburbs, but did not cross the capital's centre. The 'cut and cover' method of construction was not an option in this part of the capital. The only alternative was to tunnel deep underground.
+Despite the extension of the underground railway, by the 1880s, congestion on London's streets had become worse. The problem was partly that the existing underground lines formed a ==circuit== around the centre of London and extended to the suburbs, but did not cross the capital's centre. The 'cut and cover' method of construction ==was not an option== in this part of the capital. The only alternative was to tunnel deep underground.
 
-Although the ==technology== to create these tunnels existed, steam locomotives could not be used in such a ==confined== space. It wasn't until the development of a ==reliable== electric ==motor==, and a means of ==transferring== power from the ==generator== to a moving train, that the world's first deep-level electric railway, the City & South London, became possible. The line opened in 1890, and ran from the City to ==Stockwell==, south of the River ==Thames==. The trains were made up of three carriages and driven by electric engines. The carriages were ==narrow== and had tiny windows just below the roof because it was thought that passengers would not want to look out at the tunnel walls. The line was not without its problems, mainly caused by an ==unreliable== power ==supply==. Although the City & South London Railway was a great technical ==achievement==, it did not make a profit. Then, in 1900, the Central London Railway, known as the 'Tuppenny ==Tube==', began operation using new electric locomotives. It was very popular and soon afterwards new railways and extensions were added to the growing tube network. By 1907, the heart of today's Underground system was ==in place==.
-
+Although the ==technology== to create these tunnels existed, steam locomotives could not be used in such ==a confined space==. ==It wasn't until== the development of a ==reliable== electric ==motor==, and ==a means of== ==transferring== power from the ==generator== to a moving train, that the world's first deep-level electric railway, the City & South London, became possible. The line opened in 1890, and ran from the City to ==Stockwell==, south of the River ==Thames==. The trains were made up of three carriages and driven by electric engines. The carriages were ==narrow== and had tiny windows just below the roof because ==it was thought that== passengers would not want to look out at the tunnel walls. The line ==was not without== its problems, mainly ==caused by== an ==unreliable== power ==supply==. Although the City & South London Railway was a great technical ==achievement==, it did not ==make a profit==. Then, in 1900, the Central London Railway, known as the 'Tuppenny ==Tube==', began operation using new electric locomotives. It was very popular and soon afterwards new railways and extensions were added to the growing tube network. By 1907, the heart of today's Underground system was ==in place==.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -100,36 +99,57 @@ Although the ==technology== to create these tunnels existed, steam locomotives c
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| a means of ... | 一种...的方法; ...的手段 | **a means of** transferring power from the generator to a moving train | 0 |
 | vocal advocates | 直言不讳的倡导者 | Amongst the most **vocal advocates** for a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
 | distance of ... | ... 的距离 | The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at Paddington to the edge of the City at Farringdon Street — a **distance of** almost 5 km. | 0 |
+| the edge of ... | ...的边缘 | to **the edge of** the City at Farringdon Street | 0 |
+| the heart of ... | ...的中心; ...的核心地带 | run trains into **the heart of** the City | 0 |
+| a confined space | 狭小空间; 受限空间 | steam locomotives could not be used in such **a confined space** | 0 |
+| a solution to ... | ...的解决方案 | Amongst the most vocal advocates for **a solution to** London's traffic problems | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | look out | 向外看 | The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to **look out** at the tunnel walls. | 0 |
 | run into ... | 驶入 ... | The GWR, aware that the new line would finally enable them to **run trains into** the heart of the City, invested almost £250,000 in the scheme. | 1 |
+| gain support | 获得支持 | Pearson's ideas **gained support** amongst some businessmen | 0 |
 | extend to ... | 延伸到 ... | The problem was partly that the existing underground lines formed a circuit around the centre of London and **extended to** the suburbs, but did not cross the capital's centre. | 1 |
 | result in ... | 导致 ... | Large deviations could happen, and they could **result in** one end of the tunnel not being usable. | 0 |
+| make a profit | 盈利; 赚取利润 | Although the City & South London Railway was a great technical achievement, it did not **make a profit** | 0 |
 | consist of ... | 由 ... 组成 | It **consisted of** a hollow drum, turned by means of a crank. | 1 |
-| (be) full of ... | 充满 ... 的 | The area within consisted of poorly built, overcrowded slums and the streets were **full of** horse-drawn traffic. | 0 |
+| be full of ... | 充满 ... 的 | The area within consisted of poorly built, overcrowded slums and the streets were **full of** horse-drawn traffic. | 0 |
+| be added to ... | 被添加到...中; 增设到... | ventilation shafts **were added to** the tunnels | 0 |
 | advocate for ... | 倡导 ... | Amongst the most vocal **advocates for** a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
-| (be) known as ... | 被称为 ... 的 | It was built just below street level using a technique **known as** 'cut and cover'. | 0 |
-| (be) driven by ... | 由 ... 驱动 | The trains were made up of three carriages and **driven by** electric engines. | 0 |
-| (be) aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
-| (be) made up of ... | 由 ... 组成 | The trains were **made up of** three carriages and driven by electric engines. | 1 |
-| (be) fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
-| (be) laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
+| be driven by ... | 由 ... 驱动 | The trains were made up of three carriages and **driven by** electric engines. | 0 |
+| be not an option | 不是可行选择; 行不通 | The 'cut and cover' method of construction **was not an option** in this part of the capital | 0 |
+| be made up of ... | 由 ... 组成 | The trains were **made up of** three carriages and driven by electric engines. | 1 |
+| be fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
+| be not without ... | 并非没有...; 也存在... | The line **was not without** its problems, mainly caused by an unreliable power supply | 0 |
+| be laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
+| have difficulty in ... | 在...方面有困难; 做...遇到困难 | The organisation **had difficulty in** raising the funding for such a radical and expensive scheme | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in place | 已就位的 | By 1907, the heart of today's Underground system was **in place**. | 0 |
+| even as ... | 正当...之时; 就在...的同时 | **Even as** the Metropolitan began operation, the first extensions to the line were being authorised | 0 |
+| known as ... | 被称为 ... 的 | It was built just below street level using a technique **known as** 'cut and cover'. | 0 |
 | on top of ... | 在 ... 上面 | A two-metre-deep layer of soil was laid **on top of** the tunnel and the road above rebuilt. | 0 |
+| caused by ... | 由...引起的; 因...造成的 | The line was not without its problems, mainly **caused by** an unreliable power supply | 0 |
+| aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
+| scheduled to ... | 原定要...; 按计划将... | Originally **scheduled to** be completed in 21 months, the construction of the underground line took three years | 0 |
 | more and more ... | 越来越 ... | In addition, the expansion of the overground railway network resulted in **more and more** passengers arriving in the capital. | 0 |
 | by the end of ... | 到 ... 结束时 | **By the end of** the Metropolitan's first year of operation, 9.5 million journeys had been made. | 0 |
+| at an astonishing rate | 以惊人的速度 | London's population grew **at an astonishing rate** | 0 |
 | under the weight of ... | 在 ... 的重压下 | Objectors argued that the tunnels would collapse **under the weight of** traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | not least because of ... | 尤其是因为 ... | The organisation had difficulty in raising the funding for such a radical and expensive scheme, **not least because of** the critical articles printed by the press. | 0 |
+| in the first half of ... | 在...的前半叶; 在...的前半段 | **In the first half of** the 1800s, London's population grew at an astonishing rate | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| submit AAA to BBB | 向 BBB 提交 AAA | in 1851 he **submitted** a plan **to** Parliament | 0 |
+| enable AAA to BBB | 使 AAA 能够 BBB | aware that the new line would finally **enable** them **to** run trains into the heart of the City | 0 |
+| relocate AAA to BBB | 将 AAA 迁移到 BBB; 把 AAA 安置到 BBB | His idea was to **relocate** the poor workers who lived in the inner-city slums **to** newly constructed suburbs | 0 |
+| it is thought that ... | 人们认为...; 据认为... | because **it was thought that** passengers would not want to look out at the tunnel walls | 0 |
+| it is not until AAA that BBB | 直到 AAA 才 BBB | **It wasn't until** the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, **that** the world's first deep-level electric railway, the City & South London, became possible | 0 |
 
 # 同义改写
 

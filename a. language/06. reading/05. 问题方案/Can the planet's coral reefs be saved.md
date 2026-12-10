@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/05. 问题方案/Can the planet's coral reefs be saved/audio/Can the planet's coral reefs be saved.mp3]]
 
-A    ==Conservationists== have put the final touches to a giant artificial reef they have been ==assembling== at the ==world-renowned== Zoological Society of London (London Zoo). Samples of the planet’s most spectacular ==corals== – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant ==tank== along with fish that thrive in their presence: blue ==tang==, ==clownfish== and many others. The reef is in the zoo’s new gallery, Tiny ==Giants==, which is dedicated to the ==minuscule== ==invertebrate== creatures that ==sustain== life across the planet. The coral reef tank and its seven-metre-wide window form the core of the exhibition.
+A    ==Conservationists== have put the final touches to a giant artificial reef they have been ==assembling== at the ==world-renowned== Zoological Society of London (London Zoo). Samples of the planet’s most spectacular ==corals== – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant ==tank== ==along with== fish that thrive in their presence: blue ==tang==, ==clownfish== and many others. The reef is in the zoo’s new gallery, Tiny ==Giants==, which is dedicated to the ==minuscule== ==invertebrate== creatures that ==sustain== life across the planet. The coral reef tank and its seven-metre-wide window ==form the core of== the exhibition.
 
-‘Coral reefs are the most diverse ecosystems on Earth and we want to show people how wonderful they are,’ said Paul Pearce-Kelly, senior ==curator== of ==invertebrates== and fish at the Zoological Society of London. ‘However, we also want to highlight the research and ==conservation== efforts that are now being carried out to try to save them from the threat of global warming.’ They want people to see what is being done to try to save these wonders.
+‘Coral reefs are the most diverse ecosystems on Earth and we want to show people how wonderful they are,’ said Paul Pearce-Kelly, senior ==curator== of ==invertebrates== and fish at the Zoological Society of London. ‘However, we also want to highlight the research and ==conservation efforts== that are now being carried out to try to ==save them from== the threat of global warming.’ They want people to see what is being done to try to save these wonders.
 
-B    Corals are composed of tiny animals, known as ==polyps==, with ==tentacles== for capturing small marine creatures in the sea water. These polyps are ==transparent== but get their brilliant ==tones== of pink, orange, blue, green, etc. from algae that live within them, which in turn get protection, while their photosynthesising of the sun’s ==rays== provides nutrients for the polyps. This comfortable ==symbiotic== relationship has led to the growth of coral reefs that cover 0.1% of the planet’s ocean bed while providing homes for more than 25% of marine species, including fish, ==molluscs==, ==sponges== and shellfish.
+B    Corals are composed of tiny animals, ==known as== ==polyps==, with ==tentacles== for capturing small marine creatures in the sea water. These polyps are ==transparent== but get their brilliant ==tones== of pink, orange, blue, green, etc. from algae that live within them, which ==in turn== get protection, while their photosynthesising of the sun’s ==rays== ==provides nutrients for== the polyps. This comfortable ==symbiotic relationship== has ==led to== the growth of coral reefs that cover 0.1% of the planet’s ocean bed while providing homes for more than 25% of marine species, including fish, ==molluscs==, ==sponges== and shellfish.
 
-C    As a result, coral reefs are often described as the ‘rainforests of the sea’, though the ==comparison== is ==dismissed== by some naturalists, including David Attenborough. ‘People say you cannot beat the rainforest,’ Attenborough has ==stated==. ‘But that is simply not true. You go there and the first thing you think is: where … are the birds? Where are the animals? They are hiding in the trees, of course. No, if you want beauty and wildlife, you want a coral reef. Put on a mask and stick your head under the water. The sight is mind-blowing.’
+C    ==As a result==, coral reefs are often ==described as== the ‘rainforests of the sea’, though the ==comparison== is ==dismissed== by some naturalists, including David Attenborough. ‘People say you cannot beat the rainforest,’ Attenborough has ==stated==. ‘But that is simply not true. You go there and the first thing you think is: where … are the birds? Where are the animals? They are hiding in the trees, of course. No, if you want beauty and wildlife, you want a coral reef. Put on a mask and stick your head under the water. The sight is mind-blowing.’
 
-D    Unfortunately, these ==majestic== sights are now under very serious threat, with the most ==immediate== problem coming in the form of thermal stress. Rising ocean temperatures are triggering ==bleaching== events that ==strip== reefs of their colour and eventually kill them. And that is just the start. Other ==menaces== include ocean ==acidification==, sea level increase, pollution by humans, ==deoxygenation== and ocean current changes, while the climate crisis is also increasing ==habitat== destruction. As a result, vast areas – including massive chunks of Australia’s Great Barrier Reef – have already been destroyed, and scientists advise that more than 90% of reefs could be lost by 2050 unless urgent action is taken to tackle global heating and greenhouse gas emissions.
+D    Unfortunately, these ==majestic== sights are now under very serious threat, with the most ==immediate== problem coming ==in the form of== thermal stress. Rising ocean temperatures are triggering ==bleaching== events that ==strip reefs of== their colour and eventually kill them. And that is just the start. Other ==menaces== include ocean ==acidification==, sea level increase, pollution by humans, ==deoxygenation== and ocean current changes, while the climate crisis is also increasing ==habitat destruction==. As a result, vast areas – including massive chunks of Australia’s Great Barrier Reef – have already been destroyed, and scientists advise that more than 90% of reefs could be lost by 2050 unless urgent ==action is taken to== tackle global heating and greenhouse gas emissions.
 
-Pearce-Kelly says that coral reefs have to survive really harsh conditions – wave ==erosion== and other factors. And ‘when things start to go wrong in the oceans, then corals will be the first to react. And that is exactly what we are seeing now. Coral reefs are dying and they are telling us that all is not well with our planet.’
+Pearce-Kelly says that coral reefs have to survive really harsh conditions – wave ==erosion== and other factors. And ‘when things start to ==go wrong== in the oceans, then corals will ==be the first to== react. And that is exactly what we are seeing now. Coral reefs are dying and they are telling us that all is not well with our planet.’
 
-E    However, scientists are trying to ==pinpoint== ==hardy== types of coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. ‘Behind our … coral reef tank we have built laboratories where scientists will be studying coral species,’ said Pearce-Kelly. One aim will be to carry out research on species to find those that can survive best in warm, ==acidic== waters. Another will be to try to increase coral ==breeding== rates. ‘Coral ==spawn== just once a year,’ he added. ‘However, ==aquarium==-based research has enabled some corals to spawn artificially, which can assist coral reef ==restoration== efforts. And if this can be extended for all species, we could consider the launching of coral-spawning programmes several times a year. That would be a big help in restoring ==blighted== reefs.’
+E    However, scientists are trying to ==pinpoint== ==hardy== types of coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. ‘Behind our … coral reef tank we have built laboratories where scientists will be studying coral species,’ said Pearce-Kelly. One aim will be to ==carry out== research on species to find those that can survive best in warm, ==acidic== waters. Another will be to try to increase coral ==breeding== rates. ‘Coral ==spawn== just once a year,’ he added. ‘However, ==aquarium==-based research has ==enabled some corals to== spawn artificially, which can assist coral reef ==restoration== efforts. And if this can be extended for all species, we could consider the launching of coral-spawning programmes several times a year. That would be a big help in restoring ==blighted== reefs.’
 
-F    Research in these ==fields== is being conducted in laboratories around the world, with the London Zoo centre linked to this global network. Studies carried out in one centre can then be tested in others. The resulting young coral can then be displayed in the tank in Tiny Giants. ‘The crucial point is that the progress we make in making coral better able to survive in a warming world can be shown to the public and encourage them to believe that we can do something to save the planet’s reefs,’ said Pearce-Kelly. ‘Saving our coral reefs is now a critically important ==ecological== goal.’
-
+F    Research in these ==fields== is being conducted in laboratories around the world, with the London Zoo centre ==linked to== this global network. Studies carried out in one centre can then be tested in others. The resulting young coral can then be displayed in the tank in Tiny Giants. ‘==The crucial point is that== the progress we make in making coral better able to survive in a warming world can be shown to the public and encourage them to believe that we can do something to save the planet’s reefs,’ said Pearce-Kelly. ‘Saving our coral reefs is now a ==critically important== ==ecological== goal.’
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -68,18 +67,46 @@ F    Research in these ==fields== is being conducted in laboratories around th
 
 # 短语
 
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| habitat destruction | 栖息地破坏 | while the climate crisis is also increasing **habitat destruction** | 0 |
+| conservation efforts | 保护工作; 保育努力 | the research and **conservation efforts** that are now being carried out | 0 |
+| symbiotic relationship | 共生关系 | This comfortable **symbiotic relationship** has led to | 0 |
+
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| go wrong | 出问题; 发生故障 | when things start to **go wrong** in the oceans | 0 |
+| lead to ... | 导致...; 引发... | symbiotic relationship has **led to** the growth of coral reefs | 0 |
 | thrive in ... | 在 ... 中茁壮成长 | Samples of the planet’s most spectacular corals – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant tank along with fish that **thrive in** their presence: blue tang, clownfish and many others. | 1 |
-| (be) composed of ... | 由 ... 构成 | B Corals are **composed of** tiny animals, known as polyps, with tentacles for capturing small marine creatures in the sea water. | 1 |
-| (be) dedicated to ... | 致力于 ... 的 | The reef is in the zoo’s new gallery, Tiny Giants, which is **dedicated to** the minuscule invertebrate creatures that sustain life across the planet. | 0 |
-| (be) dismissed by ... | 遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
+| carry out ... | 开展...; 实施... | One aim will be to **carry out** research on species | 0 |
+| be composed of ... | 由 ... 构成 | B Corals are **composed of** tiny animals, known as polyps, with tentacles for capturing small marine creatures in the sea water. | 1 |
+| take action to ... | 采取行动去... | unless urgent **action is taken to** tackle global heating | 0 |
+| be dedicated to ... | 致力于 ... 的 | The reef is in the zoo’s new gallery, Tiny Giants, which is **dedicated to** the minuscule invertebrate creatures that sustain life across the planet. | 0 |
+| be dismissed by ... | 遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
+| be described as ... | 被描述为...; 被称为... | coral reefs are often **described as** the ‘rainforests of the sea’ | 0 |
+| be the first to ... | 率先...; 第一个... | then corals will **be the first to** react | 0 |
+| form the core of ... | 构成...的核心 | its seven-metre-wide window **form the core of** the exhibition | 0 |
 | pinpoint hardy types of ... | 准确找出耐受力强的 ... 类型 | E However, scientists are trying to **pinpoint hardy types of** coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. | 0 |
 | put the final touches to ... | 对 ... 做最后的润色 | A Conservationists have **put the final touches to** a giant artificial reef they have been assembling at the world-renowned Zoological Society of London (London Zoo). | 0 |
 
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 转而; 反过来 | which **in turn** get protection | 0 |
+| as a result | 结果; 因此 | **As a result**, coral reefs are often described as | 0 |
+| known as ... | 被称为...; 以...著称 | composed of tiny animals, **known as** polyps | 0 |
+| linked to ... | 与...相联系; 与...相连 | with the London Zoo centre **linked to** this global network | 0 |
+| along with ... | 连同...一起; 与...一道 | have been added to the giant tank **along with** fish | 0 |
+| in the form of ... | 以...的形式 | the most immediate problem coming **in the form of** thermal stress | 0 |
+| critically important | 至关重要的; 极其重要的 | Saving our coral reefs is now a **critically important** ecological goal | 0 |
+
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| strip AAA of BBB | 剥夺AAA的BBB; 使AAA失去BBB | bleaching events that **strip** reefs **of** their colour | 0 |
+| save AAA from BBB | 使AAA免遭BBB; 从BBB中拯救AAA | to try to **save** them **from** the threat | 0 |
+| enable AAA to BBB | 使AAA能够BBB | aquarium-based research has **enabled** some corals **to** spawn artificially | 0 |
+| provide AAA for BBB | 为BBB提供AAA | **provides** nutrients **for** the polyps | 0 |
 | all is not well with ... | ... 情况不妙 | Coral reefs are dying and they are telling us that **all is not well with** our planet.’ | 0 |
+| the crucial point is that ... | 关键在于... | **The crucial point is that** the progress we make | 0 |
 
 # 同义改写
 

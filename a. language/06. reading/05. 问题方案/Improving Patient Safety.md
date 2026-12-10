@@ -6,20 +6,19 @@
 
 Design considerations
 
-(C) In her book Information Design for Patient Safety, Thea Swayne highlighted a multitude of design problems. For example, drugs that look or sound alike can lead to confusion; small type sizes and even the ==glare== on silver-foil packaging can lead to names or instructions being misread. One such example is a drug that was accidentally injected into a patient through the ==spine== (==intrathecally==) rather than through the ==veins== ( ==intravenously==). Investigations following this ==tragedy== attributed some blame to the poor choice of typescript used on the drug container. Furthermore, according to Swayne, real situations in which medicines are used include a parent giving a cough medicine to a child in the middle of the night; packaging should be designed for moments such as these rather than for the ideal world of a hospital.
+(C) In her book Information Design for Patient Safety, Thea Swayne highlighted ==a multitude of== design problems. For example, drugs that look or sound alike can lead to confusion; small type sizes and even the ==glare== on silver-foil packaging can lead to names or instructions being misread. One such example is a drug that was accidentally injected into a patient through the ==spine== (==intrathecally==) rather than through the ==veins== ( ==intravenously==). Investigations ==following== this ==tragedy== ==attributed some blame to== the poor choice of typescript used on the drug container. Furthermore, according to Swayne, real situations in which medicines are used include a parent giving a cough medicine to a child in the middle of the night; packaging should ==be designed for== moments such as these rather than for the ideal world of a hospital.
 
 Safety and ==compliance==
 
-(D) Child protection is another area that gives designers opportunities to improve safety. According to the Child Accident Prevention Trust, 70% of children ==admitted== to hospital with suspected poisoning have swallowed medicines, and although ==child-resistant== ==lids== have helped, they are not yet fully effective. There is ==scope== for improving what is currently available, according to Richard Mawle, a ==freelance== product designer who feels it is not just children who are blocked by ==child-proof== ==closures==. 'Many child-resistant packs are based on strength but older people may have the same level of strength as a child,' he explained, and suggested that better designs could rely on ==cognitive== skills (e.g. removing the lid using a three-step process). Mawle also worked on a project which involved applying his skills to packaging and PILs. ==Commenting== on the information presented, he said: 'There can be an awful lot of junk at the beginning of PILs. For example, why are company details towards the beginning of a leaflet when what might be more ==vital== for the patient is that the medicine should not be taken with alcohol?'
+(D) Child protection is another area that gives designers opportunities to improve safety. According to the Child Accident Prevention Trust, 70% of children ==admitted to== hospital with suspected poisoning have swallowed medicines, and although ==child-resistant== ==lids== have helped, they are not yet fully effective. ==There is scope for== improving what is currently available, according to Richard Mawle, a ==freelance== product designer who feels it is not just children who are blocked by ==child-proof== ==closures==. 'Many child-resistant packs ==are based on== strength but older people may have the same level of strength as a child,' he explained, and suggested that better designs could rely on ==cognitive== skills (e.g. removing the lid using a three-step process). Mawle also worked on a project which involved applying his skills to packaging and PILs. ==Commenting== on the information presented, he said: 'There can be an awful lot of junk ==at the beginning of== PILs. For example, why are company details towards the beginning of a leaflet when what might be more ==vital== for the patient is that the medicine should not be taken with alcohol?'
 
 Design principles and guidelines
 
-(E) Most designers work according to basic principles; for example, certain print styles are known to be more difficult to read than others. Look-alike boxes ==present== the potential for errors and an obvious solution would be to use colours to highlight a larger ==dosage== of a drug. However, according to Thea Swayne, ==designating== a colour to a particular dosage is not recommended because this could lead to the user not reading the text on a box. Design features can provide the basis for ==lengthy debates==. One ==argument== is that if all packaging was white with black lettering, people would have no choice but to read every box carefully. The problem is that ==trials== of drug packaging are few – common ==signage== studies concern road-traffic signs and visual-display units. Although some designers take results from such studies into account, proving that a particular feature is beneficial can be difficult. For example, current UK ==legislation== requires packaging to include the name of the medicine in Braille, but, according to Karel van der Waarde, a design consultant to the pharmaceutical industry, 'it is not known how much visually ==impaired== patients will benefit nor how much the reading of visually able patients will be impaired'. Van der Waarde is ==sceptical== about current legislation and says that many ==regulatory authorities== do not have the resources to handle packaging information ==properly==. 'They do not look at the use of packaging in ==a practical context== – they only see one box at a time and not several together as pharmacists would do,' he said.
+(E) Most designers work according to basic principles; for example, certain print styles ==are known to== be more difficult to read than others. Look-alike boxes ==present== ==the potential for== errors and an obvious solution would be to use colours to highlight a larger ==dosage== of a drug. However, according to Thea Swayne, ==designating== a colour to a particular dosage is not recommended because this could lead to the user not reading the text on a box. Design features can ==provide the basis for== ==lengthy debates==. One ==argument== is that if all packaging was white with black lettering, people would ==have no choice but to== read every box carefully. ==The problem is that== ==trials== of drug packaging are few – common ==signage== studies concern road-traffic signs and visual-display units. Although some designers ==take results from such studies into account==, proving that a particular feature is beneficial can be difficult. For example, current UK ==legislation== requires packaging to include the name of the medicine in Braille, but, according to Karel van der Waarde, a design consultant to the pharmaceutical industry, '==it is not known== how much visually ==impaired== patients will benefit nor how much the reading of visually able patients will be impaired'. Van der Waarde ==is sceptical about== current legislation and says that many ==regulatory authorities== do not have the resources to handle packaging information ==properly==. 'They do not look at the use of packaging in ==a practical context== – they only see one box at a time and not several together as pharmacists would do,' he said.
 
 Innovation
 
-(F) On a positive note, a recent innovation exhibition revealed several new designs. 'The ==popper==' aims to help ==arthritis== sufferers remove tablets from blister packs , and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) aimed at ==overcoming== the fact that many patients do not carry their ==medication== due to its ==prohibitive size==. The aim of good design is to try to make things more user-friendly as well as safer. The guidelines in Information Design for Patient Safety are not intended to be legally ==binding==. ==Rather==, the book's purpose is to create a basic design standard and to stimulate innovation. The challenge for the pharmaceutical industry is to adopt such a standard.
-
+(F) ==On a positive note==, a recent innovation exhibition revealed several new designs. 'The ==popper==' aims to help ==arthritis== sufferers remove tablets from blister packs , and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) ==aimed at== ==overcoming== the fact that many patients do not carry their ==medication== due to its ==prohibitive size==. ==The aim of== good design is to try to make things more user-friendly as well as safer. The guidelines in Information Design for Patient Safety are not intended to be legally ==binding==. ==Rather==, the book's purpose is to create a basic design standard and to stimulate innovation. ==The challenge for== the pharmaceutical industry is to adopt such a standard.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -80,21 +79,44 @@ Innovation
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | private sector | 私营部门 | a designer in the **private sector** | 0 |
+| the aim of ... | ...的目的; ...的目标 | **The aim of** good design is to try to make things more user-friendly | 0 |
 | lengthy debates | 冗长的辩论 | the basis for **lengthy debates** | 0 |
 | prohibitive size | 令人望而却步的尺寸 | due to its **prohibitive size** | 0 |
 | a practical context | 实际应用场景 | the use of packaging in **a practical context** | 0 |
+| the potential for ... | ...的可能性; ...的潜在风险 | Look-alike boxes present **the potential for** errors | 0 |
+| the challenge for ... | 对...的挑战; ...面临的难题 | **The challenge for** the pharmaceutical industry is to adopt such a standard. | 0 |
 | regulatory authorities | 监管机构 | many **regulatory authorities** do not have the resources | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| be based on ... | 以...为基础; 基于... | Many child-resistant packs **are based on** strength | 0 |
+| be known to ... | 被认为...; 众所周知会... | certain print styles **are known to** be more difficult to read than others | 0 |
+| be designed for ... | 为...而设计; 针对...设计 | packaging should **be designed for** moments such as these | 0 |
+| take ... into account | 把...考虑在内; 顾及... | some designers **take** results from such studies **into account** | 0 |
 | adequately address ... | 充分解决 ... | cannot **adequately address** the needs of the wide variety of patients | 0 |
+| be sceptical about ... | 对...持怀疑态度 | Van der Waarde **is sceptical about** current legislation | 0 |
+| be commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
 | applying the house design | 套用公司内部的标准设计 | the company's design team **applying the house design** | 0 |
-| (be) commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
+| provide the basis for ... | 为...提供基础; 成为...的依据 | Design features can **provide the basis for** lengthy debates. | 0 |
+| have no choice but to ... | 别无选择只能...; 不得不... | people would **have no choice but to** read every box carefully. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| aimed at ... | 旨在...的; 以...为目标的 | **aimed at** overcoming the fact that many patients do not carry their medication | 0 |
+| following ... | 在...之后; 继...之后 | Investigations **following** this tragedy attributed some blame to the poor choice of typescript | 0 |
+| admitted to ... | 被送入...的; 收入...的 | 70% of children **admitted to** hospital with suspected poisoning | 0 |
+| a multitude of ... | 大量的...; 众多的... | highlighted **a multitude of** design problems | 0 |
+| on a positive note | 从积极方面来看; 令人欣慰的是 | **On a positive note**, a recent innovation exhibition revealed several new designs. | 0 |
+| at the beginning of ... | 在...的开头; 在...初期 | There can be an awful lot of junk **at the beginning of** PILs. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | why ... when ... | 为什么 ..., 明明 ... | **why** are company details towards the beginning of a leaflet **when** what might be more vital for the patient is that the medicine should not be taken with alcohol | 0 |
+| it is not known ... | 尚不清楚...; 人们不知道... | **it is not known** how much visually impaired patients will benefit | 0 |
 | what ... is that ... | ... 的关键在于 ... | **what** might be more vital for the patient **is that** the medicine should not be taken with alcohol | 0 |
+| attribute AAA to BBB | 将AAA归因于BBB; 把AAA归咎于BBB | Investigations following this tragedy **attributed** some blame **to** the poor choice of typescript | 0 |
+| there is scope for ... | 存在...的余地; 有改进...的空间 | **There is scope for** improving what is currently available | 0 |
+| the problem is that ... | 问题是...; 问题在于... | **The problem is that** trials of drug packaging are few | 0 |
 
 | 题目表达 | 原文表达 |
 | --- | --- |

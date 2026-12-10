@@ -2,25 +2,25 @@
 
 ![[20. resource/06. reading/06. 研究报道/A second attempt at domesticating the tomato/audio/A second attempt at domesticating the tomato.mp3]]
 
-A     It took at least 3,000 years for humans to learn how to ==domesticate== the wild tomato and ==cultivate== it for food. Now two separate teams in Brazil and China have done it all over again in less than three years. And they have done it better in some ways, as the re-domesticated tomatoes are more ==nutritious== than the ones we eat at present.
+A     It took at least 3,000 years for humans to learn how to ==domesticate== the wild tomato and ==cultivate== it for food. Now two separate teams in Brazil and China have done it all over again in less than three years. And they have done it better ==in some ways==, as the re-domesticated tomatoes are more ==nutritious== than the ones we eat ==at present==.
 
-This ==approach== relies on the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, allowing genetic material to be added, ==removed== or ==altered==. The technique could not only improve existing ==crops==, but could also be used to turn thousands of wild plants into useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with a ==relative== of the tomato called the groundcherry.
+This ==approach== ==relies on== the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, allowing genetic material to be added, ==removed== or ==altered==. The technique could ==not only improve existing crops, but could also== be used to ==turn thousands of wild plants into== useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with ==a relative of== the tomato called the groundcherry.
 
-This ==fast-track== domestication could help make the world's food ==supply== healthier and far more resistant to diseases, such as the rust fungus ==devastating== wheat crops.
+This ==fast-track== domestication could help make the world's food ==supply== healthier and far more ==resistant to== diseases, such as the rust fungus ==devastating== wheat crops.
 
 ‘This could ==transform== what we eat,' says Jorg Kudla at the University of Munster in Germany, a member of the Brazilian team. 'There are 50,000 ==edible== plants in the world, but 90 percent of our energy comes from just 15 crops.'
 
 ‘We can now ==mimic== the known domestication course of major crops like rice, ==maize==, ==sorghum== or others,' says Caixia Gao of the Chinese Academy of Sciences in Beijing. 'Then we might try to domesticate plants that have never been domesticated.'
 
-B     Wild tomatoes, which are native to the Andes region in South America, produce pea-sized fruits. Over many generations, peoples such as the Aztecs and Incas transformed the plant by selecting and breeding plants with ==mutations==* in their genetic structure, which resulted in desirable traits such as larger fruit.
+B     Wild tomatoes, which ==are native to== the Andes region in South America, produce pea-sized fruits. Over many generations, peoples such as the Aztecs and Incas transformed the plant by selecting and breeding plants with ==mutations==* in their genetic structure, which ==resulted in== desirable traits such as larger fruit.
 
-But every time a single plant with a mutation is taken from a larger population for breeding, much genetic diversity is lost. And sometimes the desirable mutations come with less desirable traits. For instance, the tomato ==strains== grown for supermarkets have lost much of their ==flavour==.
+But every time a single plant with a mutation is taken from a larger population for breeding, much genetic diversity is lost. And sometimes the desirable mutations ==come with== less desirable traits. For instance, the tomato ==strains== grown for supermarkets have lost much of their ==flavour==.
 
-By comparing the genomes of modern plants to those of their wild relatives, biologists have been working out what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes from ==scratch== while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
+By ==comparing the genomes of modern plants to== those of their wild relatives, biologists have been ==working out== what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes ==from scratch== while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
 
 C     Kudla's team made six changes altogether. For instance, they tripled the size of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per ==truss== by editing another called MULTIFLORA.
 
-While the historical domestication of tomatoes ==reduced== levels of the red ==pigment== lycopene - thought to have potential health benefits - the team in Brazil managed to ==boost== it instead. The wild tomato has twice as much lycopene as cultivated ones; the newly domesticated one has five times as much.
+While the historical domestication of tomatoes ==reduced== ==levels of== the red ==pigment== lycopene - ==thought to== have potential health benefits - the team in Brazil ==managed to== ==boost== it instead. The wild tomato has ==twice as much lycopene as== cultivated ones; the newly domesticated one has five times as much.
 
 ‘They are quite tasty,' says Kudla. 'A little bit ==strong==. And very ==aromatic==.'
 
@@ -28,16 +28,15 @@ The team in China re-domesticated several strains of wild tomatoes with desirabl
 
 D     Meanwhile, Joyce Van Eck at the Boyce Thompson Institute in New York state decided to use the same approach to domesticate the groundcherry or goldenberry (Physalis pruinosa) for the first time. This fruit looks similar to the closely related Cape gooseberry (Physalis peruviana).
 
-Groundcherries are already sold to a limited extent in the US but they are hard to produce because the plant has a ==sprawling== growth habit and the small fruits fall off the ==branches== when ==ripe==. Van Eck's team has edited the plants to increase fruit size, make their growth more ==compact== and to stop fruits dropping. ‘There's potential for this to be a commercial crop,' says Van Eck. But she adds that taking the work further would be expensive because of the need to pay for a licence for the CRISPR technology and get ==regulatory== approval.
+Groundcherries are already sold ==to a limited extent== in the US but they are hard to produce because the plant has a ==sprawling== growth habit and the small fruits fall off the ==branches== when ==ripe==. Van Eck's team has edited the plants to increase fruit size, make their growth more ==compact== and to stop fruits dropping. ‘There's potential for this to be a commercial crop,' says Van Eck. But she adds that taking the work further would be expensive because of ==the need to== pay for a licence for the CRISPR technology and get ==regulatory== approval.
 
-E     This approach could boost the use of many ==obscure== plants, says Jonathan Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow so popular with farmers and consumers that they become new ==staple== crops, he thinks.
+E     This approach could boost the use of many ==obscure== plants, says Jonathan Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow ==so popular with farmers and consumers that== they become new ==staple== crops, he thinks.
 
 The three teams already have their eye on other plants that could be '==catapulted== into the mainstream', including foxtail, oat-grass and cowpea. By choosing wild plants that are ==drought== or heat tolerant, says Gao, we could create crops that will thrive even as the planet warms.
 
 But Kudla didn't want to ==reveal== which species were in his team's sights, because CRISPR has made the process so easy. 'Any one with the right skills could go to their lab and do this.'
 
 * mutations: changes in an organism's genetic structure that can be passed down to later generations
-
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -90,23 +89,43 @@ But Kudla didn't want to ==reveal== which species were in his team's sights, bec
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| levels of ... | ...的水平; ...的含量 | reduced **levels of** the red pigment lycopene | 0 |
 | licence for ... | ... 的许可 | But she adds that taking the work further would be expensive because of the need to pay for a **licence for** the CRISPR technology and get regulatory approval. | 1 |
+| the need to ... | 做...的需要; ...的必要性 | because of **the need to** pay for a licence | 0 |
 | desirable traits | 理想性状 | And sometimes the desirable mutations come with less **desirable traits**. | 1 |
+| a relative of ... | ...的近亲; ...的同类 | with **a relative of** the tomato | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | pass down | 传下去 | * mutations: changes in an organism's genetic structure that can be **passed down** to later generations | 0 |
+| rely on ... | 依赖...; 依靠... | This approach **relies on** the revolutionary CRISPR genome editing technique | 0 |
+| work out ... | 弄清楚...; 算出...; 研究出... | biologists have been **working out** what genetic changes occurred | 0 |
+| result in ... | 导致...; 造成... | which **resulted in** desirable traits | 0 |
+| come with ... | 伴随...而来; 附带... | the desirable mutations **come with** less desirable traits | 0 |
+| manage to ... | 设法做到...; 成功完成... | the team in Brazil **managed to** boost it instead | 0 |
 | triple the size | 使大小增至原来的三倍 | For instance, they **tripled the size** of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per truss by editing another called MULTIFLORA. | 0 |
-| (be) similar to ... | 与 ... 相似的 | This fruit looks **similar to** the closely related Cape gooseberry (Physalis peruviana). | 1 |
+| be native to ... | 原产于...; 原生于... | which **are native to** the Andes region | 0 |
+| be similar to ... | 与 ... 相似的 | This fruit looks **similar to** the closely related Cape gooseberry (Physalis peruviana). | 1 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| at present | 目前; 现阶段 | the ones we eat **at present** | 0 |
 | even as ... | 就在 ... 的同时 | By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive **even as** the planet warms. | 0 |
+| in some ways | 在某些方面; 在某种程度上 | done it better **in some ways** | 0 |
+| from scratch | 从头开始; 从零开始 | reintroduce these changes **from scratch** | 0 |
 | all over again | 重新来过 | Now two separate teams in Brazil and China have done it **all over again** in less than three years. | 0 |
+| thought to ... | 被认为... | **thought to** have potential health benefits | 0 |
+| resistant to ... | 对...有抵抗力的; 耐...的 | a strain **resistant to** a common disease | 0 |
+| to a limited extent | 在一定程度上; 有限地 | already sold **to a limited extent** in the US | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| so AAA that BBB | 如此AAA以至于BBB | grow **so** popular with farmers and consumers **that** they become new staple crops | 0 |
+| turn AAA into BBB | 把AAA变成BBB | **turn** thousands of wild plants **into** useful and appealing foods | 0 |
+| compare AAA to BBB | 将AAA与BBB作比较 | **comparing** the genomes of modern plants **to** those of their wild relatives | 0 |
 | catapult AAA into BBB | 使 AAA 迅速进入 BBB | The three teams already have their eye on other plants that could be '**catapulted into** the mainstream', including foxtail, oat-grass and cowpea. | 1 |
+| twice as much AAA as BBB | 有两倍于BBB的AAA | has **twice as much** lycopene **as** cultivated ones | 0 |
+| not only AAA, but also BBB | 不仅AAA, 而且BBB | could **not only** improve existing crops, **but** could **also** be used to | 0 |
 
 # 同义改写
 

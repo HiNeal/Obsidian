@@ -2,26 +2,25 @@
 
 ![[20. resource/06. reading/06. 研究报道/Ahead of its time/audio/Ahead of its time.mp3]]
 
-A chance discovery in New Zealand has challenged the country’s recorded history.
+==A chance discovery== in New Zealand has challenged the country’s recorded history.
 
-(A) One October afternoon, a young New Zealander, Sam Tobin, called his dogs and went for a walk down to the nearby Ruamahanga River. Having been very high for days, the river had ==at last== fallen, and Tobin was eager to see what changes the floods had brought. The family farm ==borders== the river, and a four-metre-high flood ==bank== ==testifies== to its natural ==tendency== to flood.
+(A) One October afternoon, a young New Zealander, Sam Tobin, called his dogs and went for a walk down to the nearby Ruamahanga River. Having been very high for days, the river had ==at last== fallen, and Tobin ==was eager to== see what changes the floods had brought. The family farm ==borders== the river, and a four-metre-high flood ==bank== ==testifies to== its natural ==tendency== to flood.
 
 (B) Tobin stepped out onto a broad ==shoulder== of river sand, where he noticed what he initially took to be a ==whitish== rock, lit by the sun. Then, getting closer, he realised it was a bone. Such a thing was not uncommon in these parts - he had often come home with fragments, or even whole skeletons, of cows and sheep. But as he ==scraped aside== a stone he realised that it was a human bone, something quite new in his experience. As he picked it up, he saw it was a skull, ==discoloured== with age.
 
-(C) Tobin ==replaced== the skull and hurried home to tell his mother what the river had delivered to their doorstep. It would prove to be a spectacular find, setting in motion an investigation by some of the country’s most respected specialists, and ultimately challenging our most firmly held ==assertions== about the human settlement of New Zealand.
+(C) Tobin ==replaced== the skull and hurried home to tell his mother what the river had delivered to their doorstep. It would ==prove to be== a spectacular find, ==setting in motion== an investigation by some of the country’s most respected specialists, and ultimately challenging our most ==firmly held== ==assertions== about the human settlement of New Zealand.
 
-(D) The police were immediately called, but despite a ==thorough== search they could find nothing that might ==shed light on== the identity of the Ruamahanga skull, or the circumstances of its sudden appearance. The skull was then taken north to be examined by ==forensic== ==pathologist== Dr Fetvis at Auckland Hospital. Despite being ==hampered== by its damaged and incomplete condition - the jawbone and lower left portion of the ==cranium== were missing - Dr Fetvis determined that the skull was that of a female. He then consulted with a colleague, Dr Koelmeyer, who believed that the ==deterioration== of the bone ==placed== the time of death ‘before living memory’ and, most significantly as it would turn out, the skull appeared to be European in origin.
+(D) The police were immediately called, but despite a ==thorough== search they could find nothing that might ==shed light on== the identity of the Ruamahanga skull, or ==the circumstances of== its sudden appearance. The skull was then taken north to be examined by ==forensic== ==pathologist== Dr Fetvis at Auckland Hospital. Despite being ==hampered== by its damaged and incomplete condition - the jawbone and lower left portion of the ==cranium== were missing - Dr Fetvis determined that the skull was that of a female. He then ==consulted with== a colleague, Dr Koelmeyer, who believed that the ==deterioration== of the bone ==placed== the time of death ‘before living memory’ and, most significantly ==as it would turn out==, the skull appeared to be European in origin.
 
-(E) Wellington-based forensic anthropologist Dr Watt also examined the skull, and suggested it belonged to a 40–45-year-old. He believed that it could be the remains of an old farm burial, but was not certain, and ==proposed== the use of radiocarbon dating to make sure it wasn’t a recent death. As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had originated in the top of the skull. In a little over three weeks, the seemingly astonishing results from the GNS laboratory came back. Cutting through the ==bewildering== complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years. This was ==staggering==, for the skull was about 200 years older than Dr Koelmeyer had believed.
+(E) Wellington-based forensic anthropologist Dr Watt also examined the skull, and suggested it belonged to a 40–45-year-old. He believed that it could be ==the remains of== an old farm burial, but was not certain, and ==proposed== the use of radiocarbon dating to make sure it wasn’t a recent death. As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had originated in the top of the skull. In ==a little over== three weeks, the seemingly astonishing results from the GNS laboratory came back. ==Cutting through== the ==bewildering== complexity of the scientific analysis was a single line reading: conventional radiocarbon age approximately 296 years. This was ==staggering==, for the skull was about 200 years older than Dr Koelmeyer had believed.
 
-(F) Of course, a skull of this age wasn’t particularly unusual in New Zealand. The Maori people have been living in the country for at least 800 years and scientists frequently ==come across== human remains of considerable age. The fascinating question, however, was how a skull of this ==race==, let alone this gender, had reached these remote islands in the South Pacific at such a time, long before the arrival of the explorer Captain Cook in 1769, and perhaps even before the very first European landfall-the fleeting visit of the Dutch explorer Tasman in 1642-neither of whom had women among their crews.
+(F) Of course, a skull of this age wasn’t particularly unusual in New Zealand. The Maori people have been living in the country for at least 800 years and scientists frequently ==come across== human remains of considerable age. The fascinating question, however, was how a skull of this ==race==, ==let alone== this gender, had reached these remote islands in the South Pacific at such a time, long before ==the arrival of== the explorer Captain Cook in 1769, and perhaps even before the very first European landfall-the fleeting visit of the Dutch explorer Tasman in 1642-neither of whom had women among their crews.
 
-(G) The first known European women in the Pacific came with a ==doomed== ==colonising== venture which sailed from Peru in 1595 under the command of Spanish captain Mendana. However, it is unlikely the Ruamahanga skull originated from this expedition because no evidence of Mendana’s ships has ever been found in New Zealand, while a team of archaeologists working in the Solomon Islands in 1979 did discover the remains of European vessels dating from the 16th century.
+(G) The first known European women in the Pacific came with a ==doomed== ==colonising== venture which sailed from Peru in 1595 ==under the command of== Spanish captain Mendana. However, ==it is unlikely== the Ruamahanga skull originated from this expedition because no evidence of Mendana’s ships has ever been found in New Zealand, while a team of archaeologists working in the Solomon Islands in 1979 did discover the remains of European vessels ==dating from== the 16th century.
 
-(H) Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia. Kathleen Hagerty and Charlotte Edgar are known to have reached the country in 1806. How then do we ==account for== the Ruamahanga skull, which appears to be about 100 years older than that?
+(H) Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia. Kathleen Hagerty and Charlotte Edgar ==are known to== have reached the country in 1806. How then do we ==account for== the Ruamahanga skull, which ==appears to be== about 100 years older than that?
 
-(I) It is impossible to say with certainty, but the most likely explanation is that a Spanish or Portuguese trading ship was washed onto these wild shores as a result of a shipwreck and a woman got ashore. ==Implausible==, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of ==concrete evidence== that demands such a ==drastic== re-evaluation of history.
-
+(I) It is impossible to say ==with certainty==, but the most likely explanation is that a Spanish or Portuguese trading ship was washed onto these wild shores ==as a result of== a shipwreck and a woman got ashore. ==Implausible==, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of ==concrete evidence== that demands such a ==drastic== re-evaluation of history.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -56,18 +55,42 @@ A chance discovery in New Zealand has challenged the country’s recorded histor
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | concrete evidence | 确凿证据 | Implausible, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of **concrete evidence** that demands such a drastic re-evaluation of history. | 0 |
+| a chance discovery | 偶然发现; 意外发现 | **A chance discovery** in New Zealand has challenged | 0 |
+| the remains of ... | ...的遗骸; ...的遗迹 | it could be **the remains of** an old farm burial | 0 |
+| the arrival of ... | ...的到来; ...的抵达 | long before **the arrival of** the explorer | 0 |
+| the circumstances of ... | ...的情况; ...的来龙去脉 | the identity of the Ruamahanga skull, or **the circumstances of** its sudden appearance | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | come across | 偶然遇到 | The Maori people have been living in the country for at least 800 years and scientists frequently **come across** human remains of considerable age. | 0 |
 | scrape aside | 刮到一边 | But as he **scraped aside** a stone he realised that it was a human bone, something quite new in his experience. | 1 |
+| testify to ... | 证明...; 证实... | a four-metre-high flood bank **testifies to** its natural tendency | 0 |
 | account for ... | 解释 ... | How then do we **account for** the Ruamahanga skull, which appears to be about 100 years older than that? | 1 |
+| be eager to ... | 渴望做...; 急切想... | Tobin **was eager to** see what changes | 0 |
+| prove to be ... | 结果证明是...; 最终成为... | It would **prove to be** a spectacular find | 0 |
+| cut through ... | 直切...核心; 摆脱...困扰 | **Cutting through** the bewildering complexity of the scientific analysis | 0 |
+| be known to ... | 已知...; 据知... | Kathleen Hagerty and Charlotte Edgar **are known to** have reached the country | 0 |
 | originate in ... | 起源于 ... | As a result, the Institute of Geological and Nuclear Sciences (GNS) in Lower Hutt was contacted, and provided with a sample of bone that had **originated in** the top of the skull. | 0 |
+| consult with ... | 与...商议; 向...咨询 | He then **consulted with** a colleague | 0 |
+| appear to be ... | 似乎是...; 看起来是... | which **appears to be** about 100 years older than that | 0 |
 | shed light on ... | 阐明 ... | And if this is the case, it is possible that better understanding of these purposes might **shed light on** the true purpose of our own dreams. | 0 |
+| set in motion ... | 启动...; 使...开始运转 | **setting in motion** an investigation | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | at last | 终于 | **At last**, the team was getting a handle on which trees were worth keeping, and which could reasonably be sold. | 0 |
+| firmly held | 坚信不疑的; 根深蒂固的 | challenging our most **firmly held** assertions | 0 |
+| with certainty | 确定地; 有把握地 | It is impossible to say **with certainty** | 0 |
+| dating from ... | 追溯到...; 始于... | discover the remains of European vessels **dating from** the 16th century | 0 |
+| a little over ... | 刚超过...; 仅多于... | In **a little over** three weeks, the seemingly astonishing results | 0 |
+| as a result of ... | 由于...; 作为...的结果 | washed onto these wild shores **as a result of** a shipwreck | 0 |
+| as it would turn out | 事实证明; 后来证明 | most significantly **as it would turn out**, the skull appeared | 0 |
+| under the command of ... | 在...的指挥下; 由...率领 | which sailed from Peru in 1595 **under the command of** Spanish captain Mendana | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| AAA, let alone BBB | AAA, 更不用说 BBB | how a skull of this race, **let alone** this gender, had reached | 0 |
+| it is unlikely ... | ...是不太可能的 | However, **it is unlikely** the Ruamahanga skull originated from this expedition | 0 |
 
 # 同义改写
 

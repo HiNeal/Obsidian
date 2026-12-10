@@ -67,7 +67,7 @@
 | :--- | :--- | :--- | --- |
 | antique carpet | n. 古董地毯 | expensive fabrics, **antique carpets**, and beautiful handmade furniture | 0 |
 | known as | 被称为 | a special afternoon tea for children **known as** the Playtime Tea | 0 |
-| (be) grown in ... | 种植于 ...; 产于 ... | strawberries and peaches **grown in** the neighborhood | 0 |
+| grown in ... | 种植于 ...; 产于 ... | strawberries and peaches **grown in** the neighborhood | 0 |
 
 # 同义改写
 

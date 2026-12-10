@@ -2,34 +2,33 @@
 
 ![[20. resource/06. reading/08. 多方观点/The future of work/audio/The future of work.mp3]]
 
-According to a leading business ==consultancy==, 3–14% of the global ==workforce== will need to switch to a different ==occupation== within the next 10–15 years, and all workers will need to adapt as their ==occupations== ==evolve== alongside increasingly capable machines. Automation – or '==embodied== artificial ==intelligence==' (AI) – is one aspect of the disruptive ==effects== of technology on the ==labour== market. 'Disembodied AI', like the ==algorithms== running in our smartphones, is another.
+According to a leading business ==consultancy==, 3–14% of the global ==workforce== will need to ==switch to== a different ==occupation== within the next 10–15 years, and all workers will need to adapt as their ==occupations== ==evolve== alongside increasingly capable machines. Automation – or '==embodied== artificial ==intelligence==' (AI) – is one aspect of the disruptive ==effects== of technology on the ==labour== market. 'Disembodied AI', like the ==algorithms== running in our smartphones, is another.
 
-Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production – the so-called knowledge economy. Algorithms are capable of learning from data to undertake tasks that ==previously== needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence.
+Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening ==as a result of== the 'algorithmication' of jobs that ==are dependent on== data ==rather than== on production – the so-called knowledge economy. Algorithms are capable of learning from data to undertake tasks that ==previously== needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence.
 
-'In many cases, they can outperform humans,' says Pachidi, 'Organisations are attracted to using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.'
+'In many cases, they can outperform humans,' says Pachidi, 'Organisations are attracted to using algorithms because they want to make choices ==based on== what they consider is "perfect information", as well as to reduce costs and enhance productivity.'
 
-'But these enhancements are not without ==consequences==,' says Pachidi. 'If ==routine== ==cognitive== tasks are taken over by AI, how do ==professions== develop their future ==experts==?' she asks. 'One way of learning about a job is "==legitimate== ==peripheral== participation" – a ==novice== stands next to experts and learns by observation. If this isn't happening, then you need to find new ways to learn.'
+'But these enhancements are not without ==consequences==,' says Pachidi. 'If ==routine== ==cognitive== tasks ==are taken over by== AI, how do ==professions== develop their future ==experts==?' she asks. 'One way of learning about a job is "==legitimate== ==peripheral== participation" – a ==novice== stands next to experts and learns by observation. If this isn't happening, then you need to find new ways to learn.'
 
-Another issue is the extent to which the technology influences or even controls the workforce. For over two years, Pachidi ==monitored== a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of ==experience== to ==assess== a situation and reach a decision. However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of ==campaigns== and what to offer them.'
+Another issue is the extent to which the technology influences or even controls the workforce. For over two years, Pachidi ==monitored== a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using ==the benefit of experience== to ==assess a situation== and reach a decision. However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of ==campaigns== and what to offer them.'
 
 The algorithm – usually built by external designers – often becomes the keeper of knowledge, she explains. In cases like this, Pachidi believes, a short-sighted view begins to creep into working ==practices== ==whereby== workers learn through the 'algorithm's eyes' and become dependent on its instructions. ==Alternative== explorations – where experimentation and human instinct lead to progress and new ideas – are effectively ==discouraged==.
 
 Pachidi and colleagues even observed people developing strategies to make the algorithm work to their own advantage. 'We are seeing cases where workers feed the algorithm with false data to reach their targets,' she reports.
 
-It's ==scenarios== like these that many researchers are working to avoid. Their ==objective== is to make AI technologies more ==trustworthy== and ==transparent==, so that organisations and individuals understand how AI decisions are made. In the meantime, says Pachidi, 'We need to make sure we fully understand the ==dilemmas== that this new world raises ==regarding== expertise, occupational boundaries and control.'
+==It's scenarios like these that== many researchers are working to avoid. Their ==objective== is to make AI technologies more ==trustworthy== and ==transparent==, so that organisations and individuals understand how AI decisions are made. ==In the meantime==, says Pachidi, 'We need to make sure we fully understand the ==dilemmas== that this new world raises ==regarding== expertise, occupational boundaries and control.'
 
-Economist Professor Hamish Low believes that the future of work will ==involve== major transitions across the whole life ==course== for everyone: 'The traditional ==trajectory== of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. Instead, he ==envisages== a ==multistage== employment life: one where retraining happens across the life course, and where ==multiple== jobs and no job happen by choice at different stages.
+Economist Professor Hamish Low believes that the future of work will ==involve== major transitions across the whole life ==course== for everyone: 'The traditional ==trajectory== of full-time education ==followed by== full-time work followed by a pensioned retirement ==is a thing of the past==,' says Low. Instead, he ==envisages== a ==multistage== employment life: one where retraining happens across the life course, and where ==multiple== jobs and no job happen ==by choice== at different stages.
 
-On the subject of job losses, Low believes the predictions are founded on a ==fallacy==: 'It assumes that the number of jobs is ==fixed==. If in 30 years, half of 100 jobs are being carried out by robots, that doesn't mean we are left with just 50 jobs for humans. The number of jobs will increase: we would expect there to be 150 jobs.'
+On the subject of job losses, Low believes the predictions are founded on a ==fallacy==: 'It assumes that the number of jobs is ==fixed==. If in 30 years, half of 100 jobs are being carried out by robots, that doesn't mean we ==are left with== just 50 jobs for humans. The number of jobs will increase: we would expect there to be 150 jobs.'
 
-Dr Ewan McGaughey, at Cambridge's Centre for Business Research and King's College London, agrees that '==apocalyptic==' views about the future of work are misguided. 'It's the laws that ==restrict== the supply of capital to the job market, not the advent of new technologies that causes unemployment.'
+Dr Ewan McGaughey, at Cambridge's Centre for Business Research and King's College London, agrees that '==apocalyptic==' views about the future of work are misguided. 'It's the laws that ==restrict== the supply of capital to the job market, not ==the advent of== new technologies that causes unemployment.'
 
-His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment. 'History is clear that change can mean ==redundancies==. But ==social== policies can ==tackle== this through retraining and redeployment.'
+His recently published research answers ==the question of whether== automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment. 'History is clear that change can mean ==redundancies==. But ==social== policies can ==tackle== this through retraining and redeployment.'
 
-He adds: 'If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments seizing the opportunity to improve policy to ==enforce== good job security. We can "reprogramme" the law to prepare for a fairer future of work and ==leisure==.' McGaughey's findings are a call to ==arms== to leaders of organisations, governments and banks to ==pre-empt== the coming changes with bold new policies that guarantee full employment, fair incomes and a ==thriving== economic ==democracy==.
+He adds: 'If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments ==seizing the opportunity to== improve policy to ==enforce== good ==job security==. We can "reprogramme" the law to prepare for a fairer future of work and ==leisure==.' McGaughey's findings are a call to ==arms== to leaders of organisations, governments and banks to ==pre-empt== the coming changes with bold new policies that guarantee full employment, fair incomes and a ==thriving== economic ==democracy==.
 
-'The ==promises== of these new technologies are ==astounding==. They ==deliver== humankind the capacity to live in a way that nobody could have once imagined,' he adds. 'Just as the industrial revolution brought people past ==subsistence== agriculture, and the corporate revolution enabled mass production, a third revolution has been ==pronounced==. But it will not only be one of technology. The next revolution will be social.'
-
+'The ==promises== of these new technologies are ==astounding==. They ==deliver== humankind ==the capacity to== live in a way that nobody could have once imagined,' he adds. '==Just as== the industrial revolution brought people past ==subsistence== agriculture, and the corporate revolution enabled mass production, a third revolution has been ==pronounced==. But it will not only be one of technology. The next revolution will be social.'
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -96,29 +95,49 @@ He adds: 'If there is going to be change to jobs as a result of AI and robotics 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
+| job security | 工作保障; 就业稳定性 | to enforce good **job security** | 0 |
 | subject of ... | ... 的对象 | On the **subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 1 |
 | disruptive effect | 冲击性影响 | Automation – or 'embodied artificial intelligence' (AI) – is one aspect of the **disruptive effects** of technology on the labour market. 'Disembodied AI', like the algorithms running in our smartphones, is another. | 1 |
 | major transitions | 重大转变 | Economist Professor Hamish Low believes that the future of work will involve **major transitions** across the whole life course for everyone: 'The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. | 0 |
+| the advent of ... | ...的出现; ...的到来 | not **the advent of** new technologies | 0 |
 | short-sighted view | 短视的看法 | In cases like this, Pachidi believes, a **short-sighted view** begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| the capacity to ... | 做...的能力 | deliver humankind **the capacity to** live in a way | 0 |
 | the extent to which ... | ... 的程度 | Another issue is **the extent to which** the technology influences or even controls the workforce. | 0 |
+| the benefit of experience | 经验的优势; 经验之益 | using **the benefit of experience** to assess a situation | 0 |
+| the question of whether ... | 关于是否...的问题 | answers **the question of whether** automation, AI and robotics will mean a 'jobless future' | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| switch to ... | 转向...; 切换到... | will need to **switch to** a different occupation | 0 |
 | creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
 | undertake tasks | 承担任务 | Algorithms are capable of learning from data to **undertake tasks** that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence. | 0 |
 | reach a decision | 作出决定 | For over two years, Pachidi monitored a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and **reach a decision**. | 0 |
-| (be) founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
-| (be) attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
-| (be) carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
+| be left with ... | 只剩下...; 留有... | we **are left with** just 50 jobs for humans | 0 |
+| be founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
+| assess a situation | 评估局势; 判断情况 | to **assess a situation** and reach a decision | 0 |
+| be attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
+| be dependent on ... | 依赖于...; 取决于... | jobs that **are dependent on** data rather than on production | 0 |
+| be taken over by ... | 被...接管; 被...取代 | If routine cognitive tasks **are taken over by** AI | 0 |
+| be carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
+| be a thing of the past | 成为过去; 已成历史 | a pensioned retirement **is a thing of the past** | 0 |
+| seize the opportunity to ... | 抓住机会做... | governments **seizing the opportunity to** improve policy | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| by choice | 出于自愿; 自主选择地 | multiple jobs and no job happen **by choice** at different stages | 0 |
 | one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | in case ... | 以防 ... | **In cases** like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| based on ... | 基于...; 以...为依据 | make choices **based on** what they consider is "perfect information" | 0 |
+| followed by ... | 紧接着是...; 随后是... | full-time education **followed by** full-time work | 0 |
+| in the meantime | 在此期间; 与此同时 | **In the meantime**, says Pachidi | 0 |
+| as a result of ... | 由于...; 作为...的结果 | happening **as a result of** the 'algorithmication' of jobs | 0 |
 | on the subject of ... | 关于 ... | **On the subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| just as AAA, BBB | 正如AAA一样, BBB | **Just as** the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced. | 0 |
+| it is AAA that BBB | 正是AAA才BBB（强调句） | **It's** scenarios like these **that** many researchers are working to avoid. | 0 |
+| AAA rather than BBB | 是AAA而不是BBB; 与其BBB不如AAA | dependent on data **rather than** on production | 0 |
 
 # 同义改写
 

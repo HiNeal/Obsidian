@@ -2,26 +2,25 @@
 
 ![[20. resource/06. reading/05. 问题方案/Australia's Airborne Dentists/audio/Australia's Airborne Dentists.mp3]]
 
-(A) Australians living or travelling in ==rural== and remote areas can face particular difficulties when they need medical care. Hundreds of kilometres from major cities and many hours by road from the closest hospital or ==clinic==, some rural Australians do not have easy access to doctors, nurses and dentists. Organisations such as the Royal Flying Doctor Service (RFDS) have been established to bring health services to ==outback== Australian communities. The RFDS provides free medical care to people who live, work or travel in remote and regional parts of Australia. This non-profit organisation is the oldest and largest airborne health service of its kind in the world, and since 1928 it has used small aircraft to send doctors and nurses to some of Australia's most far-away communities.
+(A) Australians living or travelling in ==rural== and remote areas can face particular difficulties when they need medical care. Hundreds of kilometres from major cities and many hours by road from the closest hospital or ==clinic==, some rural Australians do not have easy ==access to== doctors, nurses and dentists. Organisations such as the Royal Flying Doctor Service (RFDS) have been established to bring health services to ==outback== Australian communities. The RFDS provides free medical care to people who live, work or travel in remote and regional parts of Australia. This non-profit organisation is the oldest and largest airborne health service ==of its kind== in the world, and since 1928 it has used small aircraft to send doctors and nurses to some of Australia's most far-away communities.
 
-(B) In recent years, the RFDS has also started to fly dentists to regional Australia. ==As well as== offering mobile dental clinics, the RFDS offers a range of ==preventative== and educational services. Looking after the teeth of people in remote areas presents special challenges. These include providing care to ==disparate== communities with no established dental facilities, and dealing with higher ==incidences== of other diseases which are linked to, or caused by poor dental health.
+(B) ==In recent years==, the RFDS has also started to fly dentists to regional Australia. ==As well as== offering mobile dental clinics, the RFDS offers a range of ==preventative== and educational services. Looking after the teeth of people in remote areas presents special challenges. These include providing care to ==disparate== communities with no established dental facilities, and ==dealing with== higher ==incidences== of other diseases which ==are linked to==, or caused by poor dental health.
 
-(C) People in remote areas have very infrequent visits by health staff. RFDS dentists might only visit a community once every few months, or sometimes once per year. Because of infrequent dentist visits, patients in these areas often need to ==put up with== their dental problems before they can get treatment. Consequently, people in remote areas are more likely to have tooth decay (the blackening and ==deterioration== of teeth) and develop ==gum== and other mouth diseases.
+(C) People in remote areas have very infrequent visits by health staff. RFDS dentists might only visit a community once every few months, or sometimes once per year. Because of infrequent dentist visits, patients in these areas often need to ==put up with== their dental problems before they can get treatment. Consequently, people in remote areas ==are more likely to== have tooth decay (the blackening and ==deterioration== of teeth) and develop ==gum== and other mouth diseases.
 
-(D) In some locations that the RFDS visits, there are no suitable dental facilities, so dentists have to bring everything with them. This includes ==drills==, dentists' chairs, portable X-ray machines, and computers for keeping track of patients' treatments. Equipment can weigh up to 100 kilograms, and since the small planes that transport dentists have limited space, dentists cannot always bring everything that they need.
+(D) In some locations that the RFDS visits, there are no suitable dental facilities, so dentists have to bring everything with them. This includes ==drills==, dentists' chairs, portable X-ray machines, and computers for ==keeping track of== patients' treatments. Equipment can weigh ==up to== 100 kilograms, and since the small planes that transport dentists have limited space, dentists cannot always bring everything that they need.
 
-(E) While dentists in town or city centres can specialise in certain types of treatment, RFDS dentists need to be 'all-rounders'. They need to be able to do all kinds of dental procedures, as they don't have the ability to refer patients to more ==specialised== dentists. Even with their broad experience, there are some services that are particularly challenging for RFDS dentists. For example, dentures (or artificial teeth) can be very difficult to provide, as they need to be the right shape and size for the patient, and this requires many visits over a long period of time. As a result, it is not practical to make dentures available.
+(E) While dentists in town or city centres can specialise in certain types of treatment, RFDS dentists need to be 'all-rounders'. They need to be able to do all kinds of dental procedures, as they don't have ==the ability to== refer patients to more ==specialised== dentists. Even with their broad experience, there are some services that are particularly challenging for RFDS dentists. For example, dentures (or artificial teeth) can be very difficult to provide, as they need to be the right shape and size for the patient, and this requires many visits ==over a long period of time==. ==As a result==, ==it is not practical to== make dentures available.
 
-(F) Some chronic illnesses are more common in remote communities than in the rest of Australia. These illnesses can in turn lead to a lowered resistance to infection, including gum and other oral infections. As a result, people in outback Australian communities are more likely to experience oral health problems than city folk, and this poses extra challenges for both the dentists and the doctors of the RFDS.
+(F) Some chronic illnesses ==are more common in== remote communities than in ==the rest of== Australia. These illnesses can ==in turn== ==lead to== a lowered resistance to infection, including gum and other oral infections. As a result, people in outback Australian communities are more likely to experience oral health problems than city folk, and this poses extra challenges for both the dentists and the doctors of the RFDS.
 
-(G) Because there aren't a lot of dental services in remote areas, people living in these areas also receive less education about good dental hygiene than their city counterparts do. Australians in very remote communities might not be aware of things that people in cities ==take for granted==, such as the importance of daily tooth brushing. Also, basic dental hygiene items such as toothpaste and toothbrushes can be more expensive in outback areas. Many people are on low incomes, meaning they have extra difficulty affording these products. If this is the case, the RFDS supplies these.
+(G) Because there aren't a lot of dental services in remote areas, people living in these areas also receive less education about good dental hygiene than their city counterparts do. Australians in very remote communities might not ==be aware of== things that people in cities ==take for granted==, such as the importance of daily tooth brushing. Also, basic dental hygiene items such as toothpaste and toothbrushes can be more expensive in outback areas. Many people ==are on low incomes==, meaning they have extra difficulty affording these products. If this is the case, the RFDS supplies these.
 
-(H) As well as treating patients, RFDS dentists try to focus on preventative oral health and educate their patients on good oral hygiene, such as tooth ==brushing== and ==flossing==. The RFDS also provides mouthguards for young sports players. Playing contact sports, such as ==rugby== ==league== or Australian rules football, can damage young people's teeth, so mouthguards provide protection which prevents accidental injuries.
+(H) As well as treating patients, RFDS dentists try to ==focus on== preventative oral health and educate their patients on good oral hygiene, such as tooth ==brushing== and ==flossing==. The RFDS also provides mouthguards for young sports players. Playing contact sports, such as ==rugby== ==league== or Australian rules football, can damage young people's teeth, so mouthguards provide protection which prevents accidental injuries.
 
-(I) Adding ==fluoride== to water supplies has been proven to reduce the incidence of tooth decay in many parts of the world. City ==dwellers== in Australia use water supplies that have been fluoridated, and their rates of tooth decay are lower because of this. In remote areas, it is not practical to fluoridate drinking water supplies, and so people living in these areas are more subject to tooth decay. As a result, it is particularly important that people living in areas without fluoridated water pay special attention to regular brushing of their teeth with fluoridated toothpaste.
+(I) Adding ==fluoride== to water supplies ==has been proven to== reduce ==the incidence of== tooth decay in many parts of the world. City ==dwellers== in Australia use water supplies that have been fluoridated, and their rates of tooth decay are lower because of this. In remote areas, it is not practical to fluoridate drinking water supplies, and so people living in these areas are more subject to tooth decay. As a result, it is particularly important that people living in areas without fluoridated water pay special attention to regular brushing of their teeth with fluoridated toothpaste.
 
 (J) Despite many challenges, the RFDS continues to offer much needed dental and medical support. Its presence in isolated communities greatly improves the quality of dental health, and supports important oral hygiene and health ==initiatives==.
-
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -49,19 +48,44 @@
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| access to ... | 使用...的机会; 接触...的途径 | do not have easy **access to** doctors, nurses and dentists | 0 |
+| the rest of ... | ...的其余部分; 其余的... | in **the rest of** Australia | 0 |
 | resistance to ... | 对 ... 的抵抗 | These illnesses can in turn lead to a lowered **resistance to** infection, including gum and other oral infections. | 1 |
+| the ability to ... | 做...的能力 | they don't have **the ability to** refer patients to more specialised dentists | 0 |
+| the incidence of ... | ...的发病率; ...的发生率 | reduce **the incidence of** tooth decay | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| lead to ... | 导致; 引发... | can in turn **lead to** a lowered resistance to infection | 0 |
+| focus on ... | 专注于; 着重关注... | RFDS dentists try to **focus on** preventative oral health | 0 |
+| be able to do | 能够做 ... 的 | They need to be **able to do** all kinds of dental procedures, as they don't have the ability to refer patients to more specialised dentists. | 0 |
+| deal with ... | 处理; 应对... | **dealing with** higher incidences of other diseases | 0 |
 | put up with ... | 忍受 ... | Because of infrequent dentist visits, patients in these areas often need to **put up with** their dental problems before they can get treatment. | 0 |
-| (be) able to do | 能够做 ... 的 | They need to be **able to do** all kinds of dental procedures, as they don't have the ability to refer patients to more specialised dentists. | 0 |
+| be aware of ... | 意识到; 察觉... | might not **be aware of** things that people in cities take for granted | 0 |
 | take for granted | 视为理所当然 | Australians in very remote communities might not be aware of things that people in cities **take for granted**, such as the importance of daily tooth brushing. | 0 |
+| be linked to ... | 与...有关联 | other diseases which **are linked to**, or caused by poor dental health | 0 |
+| be proven to ... | 已被证实能...; 被证明... | Adding fluoride to water supplies **has been proven to** reduce the incidence of tooth decay | 0 |
 | specialise in ... | 专攻 ... | While dentists in town or city centres can **specialise in** certain types of treatment, RFDS dentists need to be 'all-rounders'. | 1 |
+| keep track of ... | 记录; 跟踪掌握... | computers for **keeping track of** patients' treatments | 0 |
+| be on low incomes | 收入微薄; 处于低收入水平 | Many people **are on low incomes** | 0 |
 | take ... for granted | 把 ... 视为理所当然 | Australians in very remote communities might not be aware of things that people in cities **take for granted**, such as the importance of daily tooth brushing. | 0 |
+| be more likely to ... | 更有可能... | people in remote areas **are more likely to** have tooth decay | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| in turn | 转而; 继而 | These illnesses can **in turn** lead to a lowered resistance to infection | 0 |
+| up to ... | 多达; 高达... | Equipment can weigh **up to** 100 kilograms | 0 |
+| of its kind | 同类中的; 此类之中 | the oldest and largest airborne health service **of its kind** in the world | 0 |
+| as a result | 因此; 结果 | **As a result**, it is not practical to make dentures available. | 0 |
 | a range of ... | 一系列 ... | As well as offering mobile dental clinics, the RFDS offers **a range of** preventative and educational services. | 0 |
+| as well as ... | 除...之外（还） | **As well as** offering mobile dental clinics | 0 |
+| in recent years | 近年来 | **In recent years**, the RFDS has also started to fly dentists | 0 |
+| over a long period of time | 在很长一段时间内; 长期 | this requires many visits **over a long period of time** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is not practical to ... | 做...是不切实际的 | As a result, **it is not practical to** make dentures available. | 0 |
+| be more common in AAA than in BBB | 在 AAA 中比在 BBB 中更常见 | Some chronic illnesses **are more common in** remote communities **than in** the rest of Australia. | 0 |
 
 # 同义改写
 

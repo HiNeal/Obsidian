@@ -2,20 +2,19 @@
 
 ![[20. resource/06. reading/04. 分项说明/The Step Pyramid of Djoser/audio/The Step Pyramid of Djoser.mp3]]
 
-The ==pyramids== are the most famous ==monuments== of ancient Egypt and still hold ==enormous== interest for people in the present day. These ==grand==, impressive ==tributes== to the memory of the Egyptian kings have become linked with the country even though other cultures, such as the Chinese and Mayan, also built pyramids. The ==evolution== of the pyramid form has been written and argued about for centuries. However, there is no question that, as far as Egypt is ==concerned==, it began with one monument to one king designed by one brilliant ==architect==: the Step Pyramid of Djoser at Saqqara.
+The ==pyramids== are the most famous ==monuments== of ancient Egypt and still hold ==enormous== interest for people in the present day. These ==grand==, impressive ==tributes== to the memory of the Egyptian kings have ==become linked with== the country even though other cultures, such as the Chinese and Mayan, also built pyramids. ==The evolution of== the pyramid form has been written and argued about for centuries. However, ==there is no question that==, as far as Egypt is ==concerned==, it began with one monument to one king designed by one brilliant ==architect==: the Step Pyramid of Djoser at Saqqara.
 
-Djoser was the first king of the Third Dynasty of Egypt and the first to build in stone. ==Prior to== Djoser's ==reign==, ==tombs== were ==rectangular== monuments made of dried clay brick, which covered underground ==passages== where the deceased person was buried. For reasons which ==remain== unclear, Djoser's main ==official==, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. Djoser is thought to have reigned for 19 years, but some historians and scholars ==attribute== a much longer time for his ==rule==, owing to the number and size of the monuments he built.
+Djoser was the first king of the Third Dynasty of Egypt and the first to build in stone. ==Prior to== Djoser's ==reign==, ==tombs== were ==rectangular== monuments made of dried clay brick, which covered underground ==passages== where the deceased person was buried. For reasons which ==remain== unclear, Djoser's main ==official==, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs ==on top of one another==, progressively making them smaller, to form the shape now ==known as== the Step Pyramid. Djoser ==is thought to== have reigned for 19 years, but some historians and scholars ==attribute== a much longer time for his ==rule==, owing to the number and size of the monuments he built.
 
-The Step Pyramid has been ==thoroughly== examined and investigated over the last century, and it is now known that the building process went through many different ==stages==. Historian Marc Van de Mieroop comments on this, writing 'Much ==experimentation== was involved, which is especially clear in the ==construction== of the pyramid in the center of the ==complex==. It had several plans before it became the first Step Pyramid in history, ==piling== six levels on top of one another … The weight of the enormous ==mass== was a challenge for the builders, who placed the stones at an inward incline in order to prevent the monument breaking up.'
+The Step Pyramid has been ==thoroughly== examined and investigated over the last century, and ==it is now known that== the building process went through many different ==stages==. Historian Marc Van de Mieroop comments on this, writing 'Much ==experimentation== was involved, which is especially clear in the ==construction== of the pyramid ==in the center of== the ==complex==. It had several plans before it became the first Step Pyramid in history, ==piling== six levels on top of one another … The weight of the enormous ==mass== was a challenge for the builders, who placed the stones at an inward incline in order to prevent the monument breaking up.'
 
-When finally completed, the Step Pyramid rose 62 meters high and was the tallest structure of its time. The complex in which it was built was the size of a city in ancient Egypt and included a temple, ==courtyards==, ==shrines==, and living quarters for the ==priests==. It covered a region of 16 ==hectares== and was surrounded by a wall 10.5 meters high. The wall had 13 false doors cut into it with only one true ==entrance== cut into the south-east corner; the entire wall was then ringed by a ==trench== 750 meters long and 40 meters wide. The false doors and the trench were ==incorporated== into the complex to discourage unwanted visitors. If someone wished to enter, he or she would have needed to know in advance how to find the location of the true opening in the wall. Djoser was so proud of his ==accomplishment== that he broke the tradition of having only his own name on the monument and had Imhotep's name ==carved== on it as well.
+When finally completed, the Step Pyramid rose 62 meters high and was the tallest structure ==of its time==. The complex in which it was built was the size of a city in ancient Egypt and included a temple, ==courtyards==, ==shrines==, and living quarters for the ==priests==. It covered a region of 16 ==hectares== and was surrounded by a wall 10.5 meters high. The wall had 13 false doors cut into it with only one true ==entrance== cut into the south-east corner; the entire wall was then ringed by a ==trench== 750 meters long and 40 meters wide. The false doors and the trench were ==incorporated== into the complex to discourage unwanted visitors. If someone wished to enter, he or she would have needed to know ==in advance== how to find the location of the true opening in the wall. Djoser was ==so proud of his accomplishment that== he ==broke the tradition of== having only his own name on the monument and had Imhotep's name ==carved== on it as well.
 
-The ==burial== ==chamber== of the tomb, where the king's body was ==laid to rest==, was ==dug== ==beneath== the ==base== of the pyramid, surrounded by a vast maze of long ==tunnels== that had rooms off them to ==discourage== ==robbers==. One of the most mysterious discoveries found inside the pyramid was a large number of stone ==vessels==. Over 40,000 of these vessels, of various forms and shapes, were discovered in storerooms off the pyramid's underground passages. They are ==inscribed== with the names of rulers from the First and Second Dynasties of Egypt and made from different kinds of stone. There is no agreement among scholars and ==archaeologists== on why the vessels were placed in the tomb of Djoser or what they were supposed to ==represent==. The archaeologist Jean-Philippe Lauer, who ==excavated== most of the pyramid and complex, believes they were originally stored and then given a 'proper burial' by Djoser in his pyramid to honor his predecessors. There are other historians, however, who claim the vessels were ==dumped== into the shafts as yet another attempt to prevent ==grave== robbers from getting to the king's burial chamber.
+The ==burial== ==chamber== of the tomb, where the king's body was ==laid to rest==, was ==dug== ==beneath== the ==base== of the pyramid, surrounded by a vast maze of long ==tunnels== that had rooms off them to ==discourage== ==robbers==. One of the most mysterious discoveries found inside the pyramid was a large number of stone ==vessels==. Over 40,000 of these vessels, of various forms and shapes, were discovered in storerooms off the pyramid's underground passages. They ==are inscribed with== the names of rulers from the First and Second Dynasties of Egypt and made from different kinds of stone. There is no agreement among scholars and ==archaeologists== on why the vessels were placed in the tomb of Djoser or what they were supposed to ==represent==. The archaeologist Jean-Philippe Lauer, who ==excavated== most of the pyramid and complex, believes they were originally stored and then given a 'proper burial' by Djoser in his pyramid to honor his predecessors. There are other historians, however, who claim the vessels were ==dumped== into the shafts as yet another ==attempt to== prevent ==grave== robbers from getting to the king's burial chamber.
 
-Unfortunately, all of the ==precautions== and ==intricate== design of the underground network did not prevent ancient robbers from finding a way in. Djoser's grave goods, and even his body, were stolen at some point in the past and all archaeologists found were a small number of his ==valuables== ==overlooked== by the thieves. There was enough left throughout the pyramid and its complex, however, to astonish and amaze the archaeologists who excavated it.
+Unfortunately, all of the ==precautions== and ==intricate== design of the underground network did not ==prevent ancient robbers from== finding a way in. Djoser's grave goods, and even his body, were stolen at some point in the past and all archaeologists found were a small number of his ==valuables== ==overlooked by== the thieves. There was enough left throughout the pyramid and its complex, however, to astonish and amaze the archaeologists who excavated it.
 
-Egyptologist Miroslav Verner writes, 'Few monuments hold a place in human history as significant as that of the Step Pyramid in Saqqara … It can be said without ==exaggeration== that this pyramid complex ==constitutes== a ==milestone== in the evolution of monumental stone architecture in Egypt and in the world as a whole.' The Step Pyramid was a ==revolutionary== advance in architecture and became the archetype which all the other great pyramid builders of Egypt would ==follow==.
-
+Egyptologist Miroslav Verner writes, 'Few monuments ==hold a place in== human history as significant as that of the Step Pyramid in Saqqara … It can be said ==without exaggeration== that this pyramid complex ==constitutes a milestone in== the evolution of monumental stone architecture in Egypt and in the world ==as a whole==.' The Step Pyramid was a ==revolutionary== ==advance in== architecture and became the archetype which all the other great pyramid builders of Egypt would ==follow==.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -78,33 +77,54 @@ Egyptologist Miroslav Verner writes, 'Few monuments hold a place in human histor
 
 # 短语
 
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| an attempt to ... | 做...的企图; 试图...的尝试 | as yet another **attempt to** prevent grave robbers from getting to the king's burial chamber | 0 |
+| an advance in ... | 在...方面的进步; 在...领域的突破 | The Step Pyramid was a revolutionary **advance in** architecture | 0 |
+| the evolution of ... | ...的演变; ...的发展 | **The evolution of** the pyramid form has been written and argued about for centuries. | 0 |
+
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | argue for ... | 主张 ... | The evolution of the pyramid form has been written and **argued about for** centuries. | 0 |
 | comment on ... | 评论 ... | Historian Marc Van de Mieroop **comments on** this, writing 'Much experimentation was involved, which is especially clear in the construction of the pyramid in the center of the complex. | 0 |
 | conceive of ... | 设想 ... | For reasons which remain unclear, Djoser's main official, whose name was Imhotep, **conceived of** building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 1 |
-| (be) laid to rest | 被安葬 | The burial chamber of the tomb, where the king's body was **laid to rest**, was dug beneath the base of the pyramid, surrounded by a vast maze of long tunnels that had rooms off them to discourage robbers. | 0 |
-| (be) ringed by ... | 被 ... 环绕的 | The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then **ringed by** a trench 750 meters long and 40 meters wide. | 0 |
-| (be) supposed to ... | 本应 ... 的 | There is no agreement among scholars and archaeologists on why the vessels were placed in the tomb of Djoser or what they were **supposed to** represent. | 0 |
+| be laid to rest | 被安葬 | The burial chamber of the tomb, where the king's body was **laid to rest**, was dug beneath the base of the pyramid, surrounded by a vast maze of long tunnels that had rooms off them to discourage robbers. | 0 |
+| be ringed by ... | 被 ... 环绕的 | The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then **ringed by** a trench 750 meters long and 40 meters wide. | 0 |
+| be thought to ... | 被认为...; 据信... | Djoser **is thought to** have reigned for 19 years | 0 |
+| be supposed to ... | 本应 ... 的 | There is no agreement among scholars and archaeologists on why the vessels were placed in the tomb of Djoser or what they were **supposed to** represent. | 0 |
+| hold a place in ... | 在...中占有一席之地 | Few monuments **hold a place in** human history as significant as that of the Step Pyramid | 0 |
 | hold interest for ... | 对 ... 有吸引力 | The pyramids are the most famous monuments of ancient Egypt and still **hold enormous interest for** people in the present day. | 1 |
-| (be) incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
+| be inscribed with ... | 刻有...; 铭刻着... | They **are inscribed with** the names of rulers from the First and Second Dynasties of Egypt | 0 |
+| become linked with ... | 与...联系在一起; 与...紧密相连 | have **become linked with** the country | 0 |
+| be incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
+| break the tradition of ... | 打破...的传统 | he **broke the tradition of** having only his own name on the monument | 0 |
+| constitute a milestone in ... | 构成...的里程碑; 成为...的重要节点 | this pyramid complex **constitutes a milestone in** the evolution of monumental stone architecture | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| in advance | 提前; 预先 | would have needed to know **in advance** how to find the location | 0 |
+| as a whole | 总体上; 作为一个整体 | in Egypt and in the world **as a whole** | 0 |
+| of its time | 当时的; 那个时代的 | was the tallest structure **of its time** | 0 |
 | prior to ... | 在 ... 之前 | **Prior to** their introduction in Australia, there had been very few opponents and only one made his views public. | 0 |
-| in the present day | 在当今 | The pyramids are the most famous monuments of ancient Egypt and still hold enormous interest for people **in the present day**. | 1 |
-| a large number of ... | 大量的 ... | One of the most mysterious discoveries found inside the pyramid was **a large number of** stone vessels. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | owing to ... | 由于 ... | Djoser is thought to have reigned for 19 years, but some historians and scholars attribute a much longer time for his rule, **owing to** the number and size of the monuments he built. | 0 |
+| known as ... | 被称为...; 以...闻名的 | to form the shape now **known as** the Step Pyramid | 0 |
+| overlooked by ... | 被...忽略的; 被...遗漏的 | a small number of his valuables **overlooked by** the thieves | 0 |
+| in the present day | 在当今 | The pyramids are the most famous monuments of ancient Egypt and still hold enormous interest for people **in the present day**. | 1 |
+| in the center of ... | 在...的中心; 在...的中央 | the construction of the pyramid **in the center of** the complex | 0 |
+| without exaggeration | 毫不夸张地 | It can be said **without exaggeration** that this pyramid complex constitutes a milestone | 0 |
+| a large number of ... | 大量的 ... | One of the most mysterious discoveries found inside the pyramid was **a large number of** stone vessels. | 0 |
+| on top of one another | 一个叠在另一个上面; 相互堆叠 | stacking stone slabs **on top of one another** | 0 |
 | as far as ... is concerned | 就 ... 而言 | However, there is no question that, **as far as Egypt is concerned**, it began with one monument to one king designed by one brilliant architect: the Step Pyramid of Djoser at Saqqara. | 0 |
 | for reasons which remain unclear | 由于至今尚不清楚的原因 | **For reasons which remain unclear**, Djoser's main official, whose name was Imhotep, conceived of building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| so AAA that BBB | 如此 AAA 以至于 BBB | Djoser was **so** proud of his accomplishment **that** he broke the tradition | 0 |
 | attribute AAA to BBB | 把 AAA 归因于 BBB | Djoser is thought to have reigned for 19 years, but some historians and scholars **attribute a much longer time for his rule, owing to** the number and size of the monuments he built. | 1 |
+| prevent AAA from BBB | 阻止 AAA 做 BBB; 防止 AAA 发生 BBB | did not **prevent** ancient robbers **from** finding a way in | 0 |
 | incorporate AAA into BBB | 把 AAA 纳入 BBB | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
+| it is now known that ... | 现在人们已经知道...; 现已得知... | **it is now known that** the building process went through many different stages | 0 |
+| there is no question that ... | 毫无疑问...; 毋庸置疑... | **there is no question that**, as far as Egypt is concerned, it began with one monument | 0 |
 
 # 同义改写
 

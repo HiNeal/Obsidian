@@ -4,28 +4,27 @@
 
 Two scientists consider the origins of discoveries and other innovative behavior
 
-Scientific discovery is popularly believed to result from the ==sheer== genius of such ==intellectual== stars as ==naturalist== Charles Darwin and ==theoretical== physicist Albert Einstein. Our view of such unique contributions to science often ==disregards== the person's prior experience and the efforts of their ==lesser-known== ==predecessors==. ==Conventional== wisdom also places great weight on ==insight== in promoting breakthrough scientific achievements, as if ideas ==spontaneously== pop into someone's head - fully formed and functional.
+Scientific discovery is popularly believed to result from the ==sheer== genius of such ==intellectual== stars as ==naturalist== Charles Darwin and ==theoretical== physicist Albert Einstein. Our view of such unique contributions to science often ==disregards== the person's ==prior experience== and the efforts of their ==lesser-known== ==predecessors==. ==Conventional== wisdom also places great weight on ==insight== in promoting breakthrough scientific achievements, as if ideas ==spontaneously== ==pop into someone's head== - fully formed and functional.
 
 There may be some limited truth to this view. However, we believe that it largely ==misrepresents== the real nature of scientific discovery, as well as that of creativity and innovation in many other ==realms== of human ==endeavor==.
 
-Setting aside such ==greats== as Darwin and Einstein - whose monumental contributions are ==duly== celebrated - we suggest that innovation is more a process of trial and error, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. This ==evolutionary== view of human innovation ==undermines== the ==notion== of creative genius and ==recognizes== the ==cumulative== nature of scientific progress.
+==Setting aside== ==such greats as== Darwin and Einstein - whose monumental contributions are ==duly== celebrated - we suggest that innovation is more ==a process of== trial and error, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. This ==evolutionary== view of human innovation ==undermines== ==the notion of== creative genius and ==recognizes== the ==cumulative== nature of scientific progress.
 
-Consider one ==unheralded== scientist: John Nicholson, a mathematical physicist working in the 1910s who ==postulated== the existence of 'proto-elements' in outer space. By combining different numbers of weights of these proto-elements' atoms, Nicholson could ==recover== the weights of all the elements in the then-known ==periodic== table. These successes are all the more ==noteworthy== given the fact that Nicholson was wrong about the ==presence== of proto-elements: they do not actually exist. Yet, ==amid== his often ==fanciful== theories and wild ==speculations==, Nicholson also proposed a novel theory about the structure of atoms. Niels Bohr, the Nobel prize-winning father of modern atomic theory, jumped off from this interesting idea to ==conceive== his now-famous model of the atom.
+Consider one ==unheralded== scientist: John Nicholson, a mathematical physicist working in the 1910s who ==postulated== ==the existence of== 'proto-elements' in outer space. By combining different numbers of weights of these proto-elements' atoms, Nicholson could ==recover== the weights of all the elements in the then-known ==periodic== table. These successes are ==all the more== ==noteworthy== ==given the fact that== Nicholson ==was wrong about== the ==presence== of proto-elements: they do not actually exist. Yet, ==amid== his often ==fanciful== theories and wild ==speculations==, Nicholson also proposed a novel theory about ==the structure of== atoms. Niels Bohr, the Nobel prize-winning father of modern atomic theory, jumped off from this interesting idea to ==conceive== his now-famous model of the atom.
 
-What are we to make of this story? One might simply conclude that science is a ==collective== and cumulative ==enterprise==. That may be true, but there may be a deeper insight to be ==gleaned==. We ==propose== that science is constantly evolving, much as species of animals do. In biological systems, ==organisms== may display new ==characteristics== that result from random genetic mutations. In the same way, random, ==arbitrary== or ==accidental== ==mutations== of ideas may help ==pave== the way for advances in science. If mutations prove ==beneficial==, then the animal or the scientific theory will continue to ==thrive== and perhaps ==reproduce==.
+What are we to make of this story? One might simply conclude that science is a ==collective== and cumulative ==enterprise==. That may be true, but there may be a deeper insight to be ==gleaned==. We ==propose== that science is constantly evolving, ==much as== species of animals do. In biological systems, ==organisms== may display new ==characteristics== that result from random genetic mutations. In the same way, random, ==arbitrary== or ==accidental== ==mutations== of ideas may help ==pave== the way for advances in science. If mutations prove ==beneficial==, then the animal or the scientific theory will continue to ==thrive== and perhaps ==reproduce==.
 
-Support for this evolutionary view of behavioral innovation comes from many ==domains==. Consider one example of an influential innovation in US ==horseracing==. The so-called 'acey-deucy' ==stirrup== ==placement==, in which the rider's foot in his left stirrup is placed as much as 25 centimeters lower than the right, is believed to ==confer== important speed advantages when turning on oval ==tracks==. It was developed by a relatively unknown ==jockey== named Jackie Westrope. Had Westrope ==conducted== methodical investigations or ==examined== extensive film records in a ==shrewd== plan to outrun his ==rivals==? Had he ==foreseen== the speed advantage that would be conferred by riding acey-deucy? No. He suffered a leg injury, which left him unable to fully ==bend== his left knee. His ==modification== just happened to coincide with ==enhanced== left-hand turning performance. This led to the ==rapid== and widespread ==adoption== of riding acey-deucy by many riders, a racing style which continues in today's ==thoroughbred== racing.
+Support for this evolutionary view of behavioral innovation comes from many ==domains==. Consider one example of an influential innovation in US ==horseracing==. The so-called 'acey-deucy' ==stirrup== ==placement==, in which the rider's foot in his left stirrup is placed as much as 25 centimeters lower than the right, ==is believed to== ==confer== important speed advantages when turning on oval ==tracks==. It was developed by a relatively unknown ==jockey== named Jackie Westrope. Had Westrope ==conducted== methodical investigations or ==examined== extensive film records in a ==shrewd== plan to outrun his ==rivals==? Had he ==foreseen== the speed advantage that would be conferred by riding acey-deucy? No. He suffered a leg injury, which ==left him unable to== fully ==bend== his left knee. His ==modification== just happened to coincide with ==enhanced== left-hand turning performance. This led to the ==rapid== and widespread ==adoption== of riding acey-deucy by many riders, a racing style which continues in today's ==thoroughbred== racing.
 
-Plenty of other stories show that fresh advances can ==arise== from error, ==misadventure==, and also pure ==serendipity== - a happy accident. For example, in the early 1970s, two employees of the company 3M each had a problem: Spencer Silver had a product - a ==glue== which was only slightly ==sticky== - and no use for it, while his colleague Art Fry was trying to figure out how to ==affix== ==temporary== bookmarks in his ==hymn== book without damaging its pages. The solution to both these problems was the invention of the brilliantly simple yet phenomenally successful Post-It note. Such examples give lie to the claim that ==ingenious==, designing minds are responsible for human creativity and invention. Far more ==banal== and mechanical forces may be at work; forces that are fundamentally connected to the ==laws== of science.
+Plenty of other stories show that fresh advances can ==arise== from error, ==misadventure==, and also pure ==serendipity== - a happy accident. For example, in the early 1970s, two employees of the company 3M each had a problem: Spencer Silver had a product - a ==glue== which was only slightly ==sticky== - and no use for it, while his colleague Art Fry was trying to figure out how to ==affix== ==temporary== bookmarks in his ==hymn== book without damaging its pages. ==The solution to== both these problems was the invention of the brilliantly simple yet phenomenally successful Post-It note. Such examples give lie to the claim that ==ingenious==, designing minds ==are responsible for== human creativity and invention. Far more ==banal== and mechanical forces may ==be at work==; forces that are fundamentally connected to the ==laws== of science.
 
-The notions of insight, creativity and genius are often ==invoked==, but they remain vague and of doubtful scientific ==utility==, especially when one considers the ==diverse== and ==enduring== contributions of individuals such as Plato, Leonardo da Vinci, Shakespeare, Beethoven, Galileo, Newton, Kepler, Curie, Pasteur and Edison. These notions merely ==label== rather than explain the evolution of human ==innovations==. We need another ==approach==, and there is a promising ==candidate==.
+The notions of insight, creativity and genius are often ==invoked==, but they remain vague and of doubtful scientific ==utility==, especially when one considers the ==diverse== and ==enduring== contributions of individuals such as Plato, Leonardo da Vinci, Shakespeare, Beethoven, Galileo, Newton, Kepler, Curie, Pasteur and Edison. These notions merely ==label== ==rather than== explain the evolution of human ==innovations==. We need another ==approach==, and there is a promising ==candidate==.
 
-The Law of Effect was ==advanced== by psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his ==groundbreaking== work on biological evolution, On the Origin of Species. This simple law holds that organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. Just like Darwin's Law of Natural Selection, the Law of Effect involves an entirely mechanical process of variation and selection, without any end objective in sight.
+The Law of Effect was ==advanced== by psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his ==groundbreaking== work on biological evolution, On the Origin of Species. This simple law holds that organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. Just like Darwin's Law of Natural Selection, the Law of Effect involves an entirely mechanical process of variation and selection, without any end objective ==in sight==.
 
-Of course, the origin of human innovation demands much further study. In particular, the ==provenance== of the raw material on which the Law of Effect ==operates== is not as clearly known as that of the genetic mutations on which the Law of Natural Selection operates. The generation of novel ideas and behaviors may not be entirely random, but ==constrained== by prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson).
+Of course, the origin of human innovation demands much further study. In particular, the ==provenance== of the raw material on which the Law of Effect ==operates== is ==not as== clearly known as that of the genetic mutations on which the Law of Natural Selection operates. The generation of novel ideas and behaviors may not be entirely random, but ==constrained== by prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson).
 
-The time seems right for ==abandoning== the naive notions of ==intelligent== design and genius, and for scientifically exploring the true origins of creative behavior.
-
+==The time seems right for== ==abandoning== the naive notions of ==intelligent== design and genius, and for scientifically exploring the true origins of creative behavior.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -129,11 +128,18 @@ The time seems right for ==abandoning== the naive notions of ==intelligent== des
 | trial and error | 试错 | Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of **trial and error**, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. | 1 |
 | laws of science | 科学定律 | Far more banal and mechanical forces may be at work; forces that are fundamentally connected to the **laws of science**. | 0 |
 | support for ... | 对 ... 的支持 | **Support for** this evolutionary view of behavioral innovation comes from many domains. | 0 |
+| prior experience | 先前的经验; 过往经历 | often disregards the person's **prior experience** and the efforts of their lesser-known predecessors | 0 |
+| a process of ... | ...的过程 | innovation is more **a process of** trial and error | 0 |
+| the notion of ... | ...的概念; ...的观念 | undermines **the notion of** creative genius | 0 |
 | conventional wisdom | 普遍看法 | **Conventional wisdom** also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 1 |
+| the solution to ... | ...的解决办法; ...的方案 | **The solution to** both these problems was the invention | 0 |
 | naive notions of ... | ... 的天真观念 | The time seems right for abandoning the **naive notions of** intelligent design and genius, and for scientifically exploring the true origins of creative behavior. | 1 |
+| the existence of ... | ...的存在 | postulated **the existence of** 'proto-elements' in outer space | 0 |
+| the structure of ... | ...的结构 | proposed a novel theory about **the structure of** atoms | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| be at work | 在起作用; 在运作 | Far more banal and mechanical forces may **be at work** | 0 |
 | make of ... | 看待 ... | What are we to **make of** this story? | 1 |
 | hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
 | arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
@@ -141,22 +147,36 @@ The time seems right for ==abandoning== the naive notions of ==intelligent== des
 | give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
 | refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
 | jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
-| (be) unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
+| be limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
+| be advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
+| be wrong about ... | 对...判断有误; 在...上弄错了 | Nicholson **was wrong about** the presence of proto-elements | 0 |
+| be believed to ... | 被认为...; 据信... | **is believed to** confer important speed advantages when turning on oval tracks | 0 |
 | place weight on ... | 重视 ... | Conventional wisdom also **places great weight on** insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
-| (be) limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
 | pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
-| (be) advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
+| be constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
 | propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
-| (be) constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
+| be responsible for ... | 是...的原因; 对...负责 | ingenious, designing minds **are responsible for** human creativity and invention | 0 |
+| pop into someone's head | 突然冒进某人的脑海; 灵光一现 | as if ideas spontaneously **pop into someone's head** | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
-| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| in sight | 看得到的; 预期中的; 在望的 | without any end objective **in sight** | 0 |
 | as if ... | 仿佛 | Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, **as if** ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
+| much as ... | 正如...一样; 就像...那样 | science is constantly evolving, **much as** species of animals do | 0 |
+| unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
+| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
+| all the more ... | 更加...; 愈发... | These successes are **all the more** noteworthy | 0 |
+| setting aside ... | 暂且不论...; 抛开...不谈 | **Setting aside** such greats as Darwin and Einstein | 0 |
+| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
+| given the fact that ... | 考虑到...这一事实; 鉴于... | **given the fact that** Nicholson was wrong about the presence of proto-elements | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| such AAA as BBB | 诸如BBB之类的AAA | **such** greats **as** Darwin and Einstein | 0 |
+| not as AAA as BBB | 不像BBB那样AAA | is **not as** clearly known **as** that of the genetic mutations | 0 |
+| AAA rather than BBB | 是AAA而不是BBB | These notions merely label **rather than** explain the evolution of human innovations | 0 |
+| leave AAA unable to BBB | 使AAA无法BBB | which **left** him **unable to** fully bend his left knee | 0 |
+| the time seems right for ... | 做...的时机似乎已经成熟 | **The time seems right for** abandoning the naive notions of intelligent design and genius | 0 |
 
 # 同义改写
 

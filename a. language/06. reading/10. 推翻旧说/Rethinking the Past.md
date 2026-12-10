@@ -2,24 +2,23 @@
 
 ![[20. resource/06. reading/10. 推翻旧说/Rethinking the Past/audio/Rethinking the Past.mp3]]
 
-It is by now a ==truism== that the story of human evolution is being ==rethought==. Discoveries have come thick and fast over the last decade or so, and these have forced us to rethink many crucial points, such as how old our species is – about 300,000 years old as opposed to 200,000 – and what extinct ==hominins==, such as our ==cousins== the Neanderthals, were really like. But because there are so many species and ==eras== involved, it's hard to ==discern== the common ==threads== linking them.
+It is by now a ==truism== that the story of human evolution is being ==rethought==. Discoveries have ==come thick and fast== over the last decade or so, and these have forced us to rethink many crucial points, such as how old our species is – about 300,000 years old ==as opposed to== 200,000 – and what extinct ==hominins==, such as our ==cousins== the Neanderthals, were really like. But because there are so many species and ==eras== involved, it's hard to ==discern== the common ==threads== linking them.
 
-However, I do think it's possible to draw out some overall messages from the ==blizzard== of archaeological ==Finds== in recent years. Two things stand out to me. One is the growing evidence that many ==supposedly== 'advanced' behaviours, such as architecture and art, can be traced much further back in time than we thought, often to ==hominin== species that existed before modern humans. And the other is that we have badly misunderstood gender roles in prehistoric societies, ==imposing== ==patriarchal== values onto cultures that had very different ideas about how women should behave.
+However, I do think it's possible to draw out some overall messages from ==the blizzard of== archaeological ==Finds== in recent years. Two things stand out to me. One is the ==growing evidence that== many ==supposedly== 'advanced' behaviours, such as architecture and art, can be traced much further back in time than we thought, often to ==hominin== species that existed before modern humans. And the other is that we have badly misunderstood gender roles in prehistoric societies, ==imposing patriarchal values onto== cultures that had very different ideas about how women should behave.
 
 Let's start with architecture. At Kalambo Falls in Zambia, researchers found buried logs that had been shaped with stone tools so that they ==interlocked==. They seem to have once been part of a larger structure, perhaps a building. This would be unsurprising if they weren't 476,000 years old. That's almost 200,000 years before our species, Homo sapiens, evolved. Extinct hominins also managed to settle in extreme places. For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – ==upending== the old ==notion== that such environments were only settled by modern humans around 3,600 years ago.
 
-Art also seems to have been invented by older hominins. We have had evidence for a long time now that Neanderthals painted on cave walls. Even earlier species, such as Homo erectus, may also have made art, for example by ==engraving== patterns on shells. By far the most ==contentious== claim in this area is that Homo naledi made art. H. naledi lived around 250,000 years ago, making it a contemporary of our species. However, it had quite a small brain, typical of older hominins – and was therefore, according to ==palaeoanthropological== ==dogma==, ==incapable== of complex behaviours. Nevertheless, in the Rising Star cave system in South Africa where the H. naledi remains were found, researchers have found what seem to be ==etchings== – ==resembling== ==rudimentary== artwork – on the cave walls, though these have yet to be firmly dated.
+Art also seems to have been invented by older hominins. We have had evidence ==for a long time now== that Neanderthals painted on cave walls. Even earlier species, such as Homo erectus, may also have made art, for example by ==engraving== patterns on shells. By far the most ==contentious== claim in this area is that Homo naledi made art. H. naledi lived around 250,000 years ago, making it ==a contemporary of== our species. However, it had quite a small brain, typical of older hominins – and was therefore, according to ==palaeoanthropological== ==dogma==, ==incapable== of complex behaviours. Nevertheless, in the Rising Star cave system in South Africa where the H. naledi remains were found, researchers have found what seem to be ==etchings== – ==resembling== ==rudimentary== artwork – on the cave walls, though these ==have yet to== be firmly dated.
 
 To say these claims about H. naledi are ==controversial== is to ==understate== the situation. Many experts say the evidence presented so far is completely ==inadequate== to support them. The ==dispute== has only been heightened by the way the results were released, in a non-traditional journal that publishes ==peer== reviews publicly alongside the paper. My views on the H. naledi controversy are complicated. I do think more evidence is needed: in particular with regard to the dating of the etchings. At the same time, I think the species' small brains are a ==distraction==. Palaeoanthropologists got ==fixated== on brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. But other properties, such as the brain's internal ==wiring==, are surely equally important and may explain how a species like H. naledi might have been capable of complex behaviours, despite their small brains.
 
-In a sense, we shouldn't be surprised that so many of these behaviours had their origins in older, extinct hominins. Evolution usually works by ==incremental== steps and so does technology. The first birds weren't great at flying, and the first mobile phones weren't great at, well, anything really. The idea that there was a sudden explosion of intelligence and creativity at some point in our evolution isn't ==inherently== ==ridiculous==: sometimes a system hits a tipping point and ==undergoes== ==runaway== change. But there was never that much evidence that human evolution worked this way. Instead, it seems the Neanderthals and many others all walked so we could run.
+In a sense, we shouldn't be surprised that so many of these behaviours ==had their origins in== older, extinct hominins. Evolution usually works ==by incremental steps== and so does technology. The first birds weren't great at flying, and the first mobile phones weren't great at, well, anything really. The idea that there was a sudden explosion of intelligence and creativity ==at some point== in our evolution isn't ==inherently== ==ridiculous==: sometimes a system hits a tipping point and ==undergoes== ==runaway== change. But there was never that much evidence that human evolution worked this way. Instead, it seems the Neanderthals and many others all walked so we could run.
 
-One way or another, the H. naledi story is going to be an example of letting our ==preconceptions== get in the way of the evidence. The same is true for our ideas about gender in prehistory. Archaeology was invented by individuals with now unfashionably patriarchal views about gender, and those notions fed into their research. Today's researchers are trying to unpick this stuff, and there have been some significant steps in recent years.
+One way or another, the H. naledi story is going to be an example of letting our ==preconceptions== get in the way of the evidence. ==The same is true for== our ideas about gender in prehistory. Archaeology was invented by individuals with now unfashionably patriarchal views about gender, and those notions fed into their research. Today's researchers are trying to unpick this stuff, and there have been some significant steps in recent years.
 
-Perhaps the most dramatic was the ==demolition== of 'Man the Hunter'. This was the idea, promoted for decades, that in most prehistoric societies the men went out to hunt and the women looked after the home. However, a meta-analysis published in June 2023 compiled data on several ==dozen== ==foraging== societies and found women hunted in 80 per cent of them. In line with this, it emerged that an ancient ==spear-throwing== tool called an atlatl enables women to launch ==projectiles== at the same speed as men. We have also seen growing evidence of women occupying positions of authority in ancient societies. The Viking queen Thyra may have helped ==unify== Denmark in the 900s. Going further back, an Iberian leader from around 4000 years ago turned out to be female, not male as many had assumed, when ==proteins== in her teeth were analysed.
+Perhaps the most dramatic was the ==demolition== of 'Man the Hunter'. This was the idea, promoted for decades, that in most prehistoric societies the men went out to hunt and the women looked after the home. However, a meta-analysis published in June 2023 ==compiled data on== several ==dozen== ==foraging== societies and found women hunted in 80 per cent of them. In line with this, ==it emerged that== an ancient ==spear-throwing== tool called an atlatl ==enables women to== launch ==projectiles== at the same speed as men. We have also seen growing evidence of women occupying ==positions of authority== in ancient societies. The Viking queen Thyra may have helped ==unify== Denmark in the 900s. ==Going further back==, an Iberian leader from around 4000 years ago turned out to be female, not male as many had assumed, when ==proteins== in her teeth were analysed.
 
-It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' turn out to be wrong. ==Inequality==, ==authoritarianism== and ==patriarchy== aren't ==inevitable==. They're choices, and prehistory shows us that we can choose differently.
-
+It seems that ==the more== we find out about past societies, the more our ==preconceptions about== the ways society 'has to be' turn out to be wrong. ==Inequality==, ==authoritarianism== and ==patriarchy== aren't ==inevitable==. They're choices, and prehistory shows us that we can choose differently.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -76,18 +75,28 @@ It seems that the more we find out about past societies, the more our preconcept
 
 # 短语
 
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a contemporary of ... | 与...同时代的人（或物种） | making it **a contemporary of** our species. | 0 |
+| positions of authority | 掌权职位; 权威地位 | women occupying **positions of authority** in ancient societies. | 0 |
+| preconceptions about ... | 对...的先入之见; 对...的成见 | our **preconceptions about** the ways society 'has to be' | 0 |
+| growing evidence that ... | 越来越多的证据表明... | One is the **growing evidence that** many supposedly 'advanced' behaviours | 0 |
+
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | draw out | 引出 | However, I do think it's possible to **draw out** some overall messages from the blizzard of archaeological Finds in recent years. | 0 |
 | turn out | 结果是 | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out** to be wrong. | 0 |
 | stand out | 突出 | Two things **stand out** to me. | 1 |
 | turn out to be | 结果是 ... | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out to be** wrong. | 0 |
-| (be) typical of ... | 是 ... 典型特征的 | However, it had quite a small brain, **typical of** older hominins – and was therefore, according to palaeoanthropological dogma, incapable of complex behaviours. | 0 |
-| (be) fixated on ... | 执着于 ... 的 | Palaeoanthropologists got **fixated on** brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. | 0 |
+| have yet to ... | 尚未...; 还有待... | though these **have yet to** be firmly dated. | 0 |
+| be fixated on ... | 执着于 ... 的 | Palaeoanthropologists got **fixated on** brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. | 0 |
 | hit a tipping point | 达到引发重大转变的临界点 | The idea that there was a sudden explosion of intelligence and creativity at some point in our evolution isn't inherently ridiculous: sometimes a system **hits a tipping point** and undergoes runaway change. | 0 |
+| come thick and fast | 接踵而至; 层出不穷 | Discoveries have **come thick and fast** over the last decade or so | 0 |
+| compile data on ... | 汇总关于...的数据; 整理...的资料 | **compiled data on** several dozen foraging societies | 0 |
 | upend the notion ... | 推翻 ... 这一观念 | For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – **upending the old notion** that such environments were only settled by modern humans around 3,600 years ago. | 0 |
+| be heightened by ... | 因 ... 而加剧 | The dispute has only been **heightened by** the way the results were released, in a non-traditional journal that publishes peer reviews publicly alongside the paper. | 1 |
 | get in the way of ... | 妨碍 ... | letting our preconceptions **get in the way of** the evidence | 0 |
-| (be) heightened by ... | 因 ... 而加剧 | The dispute has only been **heightened by** the way the results were released, in a non-traditional journal that publishes peer reviews publicly alongside the paper. | 1 |
+| have one's origins in ... | 起源于...; 源自... | so many of these behaviours **had their origins in** older, extinct hominins. | 0 |
 | discern the common threads | 辨认共同线索 | But because there are so many species and eras involved, it's hard to **discern the common threads** linking them. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
@@ -95,13 +104,25 @@ It seems that the more we find out about past societies, the more our preconcept
 | by now | 到现在为止 | It is **by now** a truism that the story of human evolution is being rethought. | 0 |
 | in a sense | 从某种意义上说 | **In a sense**, we shouldn't be surprised that so many of these behaviours had their origins in older, extinct hominins. | 0 |
 | by far ... | ... 得多 | **By far** the most contentious claim in this area is that Homo naledi made art. | 0 |
+| at some point | 在某个时候; 在某一阶段 | intelligence and creativity **at some point** in our evolution | 0 |
+| typical of ... | 是 ... 典型特征的 | However, it had quite a small brain, **typical of** older hominins – and was therefore, according to palaeoanthropological dogma, incapable of complex behaviours. | 0 |
 | at the same time | 同时 | **At the same time**, I think the species' small brains are a distraction. | 0 |
 | in line with ... | 与 ... 一致 | **In line with** this, it emerged that an ancient spear-throwing tool called an atlatl enables women to launch projectiles at the same speed as men. | 0 |
+| as opposed to ... | 与...相反; 而非; 相较于... | about 300,000 years old **as opposed to** 200,000 | 0 |
+| a blizzard of ... | 大量的...; 铺天盖地的... | from **the blizzard of** archaeological Finds in recent years. | 0 |
 | one way or another | 无论如何 | **One way or another**, the H. naledi story is going to be an example of letting our preconceptions get in the way of the evidence. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | with regard to ... | 关于 ... | I do think more evidence is needed: in particular **with regard to** the dating of the etchings. | 0 |
+| going further back | 再往前追溯; 追溯到更早时期 | **Going further back**, an Iberian leader from around 4000 years ago | 0 |
+| for a long time now | 很长一段时间以来; 长久以来 | We have had evidence **for a long time now** | 0 |
+| by incremental steps | 循序渐进地; 逐步地 | Evolution usually works **by incremental steps** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| enable AAA to BBB | 使 AAA 能够 BBB | **enables** women **to** launch projectiles at the same speed as men. | 0 |
+| impose AAA onto BBB | 把 AAA 强加于 BBB | **imposing** patriarchal values **onto** cultures | 0 |
+| it emerged that ... | 事实证明...; 研究显示... | **it emerged that** an ancient spear-throwing tool | 0 |
+| the same is true for ... | ...也是如此; 同样适用于... | **The same is true for** our ideas about gender in prehistory. | 0 |
+| the more AAA, the more BBB | 越 AAA, 就越 BBB | **the more** we find out about past societies, **the more** our preconceptions about the ways society 'has to be' turn out to be wrong. | 0 |
 
 # 同义改写
 

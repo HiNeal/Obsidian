@@ -2,30 +2,29 @@
 
 ![[20. resource/06. reading/06. 研究报道/How stress affects our judgement/audio/How stress affects our judgement.mp3]]
 
-Some of the most important decisions of our lives occur while we're feeling stressed and anxious. From medical decisions to financial and professional ones, we are all sometimes required to weigh up information under stressful conditions. But do we become better or worse at processing and using information under such circumstances?
+Some of the most important decisions of our lives occur while we're feeling stressed and anxious. ==From medical decisions to financial and professional ones==, we are all sometimes required to weigh up information under stressful conditions. But do we become better or worse at processing and using information under such circumstances?
 
-My colleague and I, both ==neuroscientists==, wanted to investigate how the mind operates under stress, so we visited some local fire stations. Firefighters' workdays ==vary== quite a bit. Some are pretty relaxed; they'll spend their time washing the ==truck==, cleaning equipment, cooking meals and reading. Other days can be ==hectic==, with numerous life-threatening incidents to attend to; they'll enter burning homes to rescue trapped residents, and assist with medical emergencies. These ups and downs presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure.
+My colleague and I, both ==neuroscientists==, wanted to investigate how the mind operates under stress, so we visited some local fire stations. Firefighters' workdays ==vary== quite a bit. Some are pretty relaxed; they'll spend their time washing the ==truck==, cleaning equipment, cooking meals and reading. Other days can be ==hectic==, with numerous life-threatening incidents to attend to; they'll enter burning homes to rescue trapped residents, and ==assist with== medical emergencies. These ==ups and downs== presented the perfect setting for an experiment on how people's ability to use information changes when they feel ==under pressure==.
 
-We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only as long as it ==conveyed== bad news.
+We found that perceived threat ==acted as== a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only as long as it ==conveyed== bad news.
 
-This is how we arrived at these results. We asked the firefighters to estimate their ==likelihood== of experiencing 40 different ==adverse== events in their life, such as being involved in an accident or becoming a victim of card ==fraud==. We then gave them either good news (that their likelihood of experiencing these events was lower than they'd thought) or bad news (that it was higher) and asked them to provide new estimates.
+This is how we arrived at these results. We asked the firefighters to estimate their ==likelihood== of experiencing 40 different ==adverse== events in their life, such as ==being involved in== an accident or becoming ==a victim of== card ==fraud==. We then gave them either good news (that their likelihood of experiencing these events was lower than they'd thought) or bad news (that it was higher) and asked them to provide new estimates.
 
 People are normally quite optimistic - they will ignore bad news and embrace the good. This is what happened when the firefighters were relaxed; but when they were under stress, a different pattern emerged. Under these conditions, they became ==hyper-vigilant== to bad news, even when it had nothing to do with their job (such as learning that the likelihood of card fraud was higher than they'd thought), and altered their beliefs in response. In contrast, stress didn't change how they responded to good news (such as learning that the likelihood of card fraud was lower than they'd thought).
 
 Back in our lab, we observed the same pattern in students who were told they had to give a surprise public speech, which would be judged by a ==panel==, recorded and posted online. Sure enough, their ==cortisol== levels ==spiked==, their heart rates went up and they suddenly became better at processing unrelated, yet ==alarming==, information about rates of disease and violence.
 
-When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong. Brain imaging reveals that this 'switch' is related to a sudden boost in a neural signal important for learning, specifically in response to unexpected warning signs, such as faces expressing fear.
+When we experience stressful events, a physiological change is triggered that causes us to take in warnings and focus on what might go wrong. Brain imaging reveals that this 'switch' ==is related to== a sudden boost in a neural signal important for learning, specifically ==in response to== unexpected warning signs, such as faces expressing fear.
 
-Such neural engineering could have helped ==prehistoric== humans to survive. When our ancestors found themselves surrounded by hungry animals, they would have benefited from an increased ability to learn about ==hazards==. In a safe environment, however, it would have been ==wasteful== to be on high alert constantly. So, a neural switch that automatically increases or decreases our ability to process warnings in response to changes in our environment could have been useful. In fact, people with ==clinical== depression and anxiety seem unable to switch away from a state in which they absorb all the negative messages around them.
+Such neural engineering could have helped ==prehistoric== humans to survive. When our ancestors found themselves surrounded by hungry animals, they would have ==benefited from== an increased ability to learn about ==hazards==. In a safe environment, however, it would have been ==wasteful== to ==be on high alert== constantly. So, a neural switch that automatically increases or decreases our ability to process warnings in response to changes in our environment could have been useful. In fact, people with ==clinical== depression and anxiety seem unable to switch away from a state in which they absorb all the negative messages around them.
 
-It is also important to realise that stress travels rapidly from one person to the next. If a co-worker is stressed, we are more likely to tense up and feel stressed ourselves. We don't even need to be in the same room with someone for their emotions to influence our behaviour. Studies show that if we observe positive feeds on social media, such as images of a pink sunset, we are more likely to post ==uplifting== messages ourselves. If we observe negative posts, such as complaints about a long queue at the coffee shop, we will in turn create more negative posts.
+It is also important to realise that stress travels rapidly from one person to the next. If a co-worker is stressed, we are more likely to tense up and feel stressed ourselves. We don't even need to be in the same room with someone for their emotions to influence our behaviour. Studies show that if we observe positive feeds on social media, such as images of a pink sunset, we are more likely to post ==uplifting== messages ourselves. If we observe negative posts, such as complaints about a long queue at the coffee shop, we will ==in turn== create more negative posts.
 
-In some ways, many of us now live as if we are in danger, constantly ready to tackle demanding emails and text messages, and respond to news alerts and comments on social media. Repeatedly checking your phone, according to a survey conducted by the American Psychological Association, is related to stress. In other words, a pre-programmed physiological reaction, which evolution has equipped us with to help us avoid ==famished== predators, is now being triggered by an online post. Social media posting, according to one study, raises your pulse, makes you sweat, and enlarges your ==pupils== more than most daily activities.
+In some ways, many of us now live as if we are in danger, constantly ready to tackle demanding emails and text messages, and respond to news alerts and comments on social media. Repeatedly checking your phone, according to a survey ==conducted by== the American Psychological Association, is related to stress. In other words, a pre-programmed physiological reaction, which evolution has equipped us with to help us avoid ==famished== predators, is now being triggered by an online post. Social media posting, according to one study, raises your pulse, makes you sweat, and enlarges your ==pupils== more than most daily activities.
 
-The fact that stress increases the likelihood that we will focus more on alarming messages, together with the fact that it spreads extremely rapidly, can create ==collective== fear that is not always ==justified==. After a stressful public event, such as a natural disaster or major financial crash, there is often a wave of alarming information in traditional and social media, which individuals become very aware of. But that has the effect of ==exaggerating== existing danger. And so, a reliable pattern emerges - stress is triggered, spreading from one person to the next, which likelihood that people will take in negative reports, which increases stress further. As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do.
+==The fact that== stress increases the likelihood that we will focus more on alarming messages, ==together with== the fact that it spreads extremely rapidly, can create ==collective== fear that is not always ==justified==. After a stressful public event, such as a natural disaster or major financial crash, there is often a wave of alarming information in traditional and social media, which individuals become very aware of. But that has the effect of ==exaggerating== existing danger. And so, a reliable pattern emerges - stress is triggered, spreading from one person to the next, which likelihood that people will take in negative reports, which increases stress further. As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do.
 
-The good news, however, is that positive emotions, such as hope, are ==contagious== too, and are powerful in ==inducing== people to act to find solutions. Being aware of the close relationship between people's emotional state and how they process information can help us frame our messages more effectively and become ==conscientious== agents of change.
-
+The good news, however, is that positive emotions, such as hope, are ==contagious== too, and are powerful in ==inducing people to== act to find solutions. Being aware of the close ==relationship between== people's emotional state and how they process information can help us frame our messages more effectively and become ==conscientious== agents of change.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -61,28 +60,45 @@ The good news, however, is that positive emotions, such as hope, are ==contagiou
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| ups and downs | 起起落落; 波动; 盛衰 | These **ups and downs** presented the perfect setting | 0 |
 | trigger for ... | ... 的触发因素 | We found that perceived threat acted as a **trigger for** a stress reaction that made the task of processing information easier for the firefighters - but only as long as it conveyed bad news. | 0 |
+| a victim of ... | ...的受害者; ...的牺牲品 | becoming **a victim of** card fraud | 0 |
 | agents of change | 变革推动者 | Being aware of the close relationship between people's emotional state and how they process information can help us frame our messages more effectively and become conscientious **agents of change**. | 0 |
 | likelihood of ... | ... 的可能性 | In contrast, stress didn't change how they responded to good news (such as learning that the **likelihood of** card fraud was lower than they'd thought). | 1 |
+| the fact that ... | ...的事实 | **The fact that** stress increases the likelihood | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | take in | 理解、消化 | When we experience stressful events, a physiological change is triggered that causes us to **take in** warnings and focus on what might go wrong. | 1 |
 | weigh up | 权衡 | From medical decisions to financial and professional ones, we are all sometimes required to **weigh up** information under stressful conditions. | 1 |
 | tense up | 变得紧张 | If a co-worker is stressed, we are more likely to **tense up** and feel stressed ourselves. | 0 |
+| act as ... | 充当...; 起到...的作用 | perceived threat **acted as** a trigger | 0 |
 | feed on ... | 以 ... 为食 | Studies show that if we observe positive **feeds on** social media, such as images of a pink sunset, we are more likely to post uplifting messages ourselves. | 0 |
 | attend to ... | 处理 ... | Other days can be hectic, with numerous life-threatening incidents to **attend to**; they'll enter burning homes to rescue trapped residents, and assist with medical emergencies. | 1 |
 | arrive at ... | 得出 ... | This is how we **arrived at** these results. | 0 |
-| (be) powerful in ... | 在做 ... 方面很有力的 | The good news, however, is that positive emotions, such as hope, are contagious too, and are **powerful in** inducing people to act to find solutions. | 0 |
+| assist with ... | 协助处理...; 帮忙应对... | **assist with** medical emergencies | 0 |
+| benefit from ... | 从...中受益; 得益于... | they would have **benefited from** an increased ability | 0 |
+| be on high alert | 处于高度戒备状态 | wasteful to **be on high alert** constantly | 0 |
+| be related to ... | 与...有关; 与...相关联 | this 'switch' **is related to** a sudden boost | 0 |
+| be powerful in ... | 在做 ... 方面很有力的 | The good news, however, is that positive emotions, such as hope, are contagious too, and are **powerful in** inducing people to act to find solutions. | 0 |
+| be involved in ... | 卷入...; 涉及...; 参与... | such as **being involved in** an accident | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| in turn | 转而; 反过来; 继而 | we will **in turn** create more negative posts | 0 |
 | sure enough | 果然 | **Sure enough**, their cortisol levels spiked, their heart rates went up and they suddenly became better at processing unrelated, yet alarming, information about rates of disease and violence. | 0 |
 | a wave of ... | 一波 ... | After a stressful public event, such as a natural disaster or major financial crash, there is often **a wave of** alarming information in traditional and social media, which individuals become very aware of. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | as long as ... | 只要 ... | We found that perceived threat acted as a trigger for a stress reaction that made the task of processing information easier for the firefighters - but only **as long as** it conveyed bad news. | 0 |
+| under pressure | 处于压力之下; 承受压力 | when they feel **under pressure** | 0 |
+| conducted by ... | 由...进行的; 由...开展的 | a survey **conducted by** the American Psychological Association | 0 |
+| together with ... | 连同...一起; 加上... | **together with** the fact that it spreads extremely rapidly | 0 |
+| in response to ... | 作为对...的反应; 响应... | specifically **in response to** unexpected warning signs | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| from AAA to BBB | 从 AAA 到 BBB | **From** medical decisions **to** financial and professional ones | 0 |
+| induce AAA to ... | 促使 AAA 做...; 诱使 AAA ... | **inducing** people **to** act to find solutions | 0 |
+| the relationship between AAA and BBB | AAA 与 BBB 之间的关系 | **the** close **relationship between** people's emotional state **and** how they process information | 0 |
 
 # 同义改写
 

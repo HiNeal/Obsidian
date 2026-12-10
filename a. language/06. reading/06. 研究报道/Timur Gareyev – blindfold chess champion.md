@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/06. 研究报道/Timur Gareyev – blindfold chess champion/audio/Timur Gareyev – blindfold chess champion.mp3]]
 
-A     Next month, a chess player named Timur Gareyev will take on nearly 50 ==opponents== at once. But that is not the hard part. While his ==challengers== will play the games as normal, Gareyev himself will be blindfolded. Even by world record standards, it sets a high bar for human performance. The 28-year-old already stands out in the ==rarefied== world of blindfold chess. He has a ==fondness== for bright clothes and unusual hairstyles, and he gets his kicks from the adventure sport of BASE jumping. He has already proved himself a strong chess player, too. In a 10-hour chess marathon in 2013, Gareyev played 33 games in his head ==simultaneously==. He won 29 and lost none. The skill has become his brand: he calls himself the Blindfold King.
+A     Next month, a chess player named Timur Gareyev will take on nearly 50 ==opponents== ==at once==. But that is not the hard part. While his ==challengers== will play the games as normal, Gareyev himself will be blindfolded. Even by world record standards, it sets a high bar for human performance. The 28-year-old already ==stands out== in the ==rarefied== world of blindfold chess. He has ==a fondness for== bright clothes and unusual hairstyles, and he gets his kicks from the adventure sport of BASE jumping. He has already ==proved himself== a strong chess player, too. In a 10-hour chess marathon in 2013, Gareyev played 33 games in his head ==simultaneously==. He won 29 and lost none. The skill has become his brand: he calls himself the Blindfold King.
 
-B     But Gareyev's ==prowess== has drawn interest from beyond the chess-playing community. In the hope of understanding how he and others like him can perform such mental ==feats==, researchers at the University of California in Los Angeles (UCLA) called him in for tests. They now have their first results. 'The ability to play a game of chess with your eyes closed is not a far reach for most ==accomplished== players,' said Jesse Rissman, who runs a memory lab at UCLA. 'But the thing that's so ==remarkable== about Timur and a few other individuals is the number of games they can keep active at once. To me it is simply ==astonishing==.'
+B     But Gareyev's ==prowess== has drawn interest from beyond the chess-playing community. ==In the hope of== understanding how he and others like him can perform such mental ==feats==, researchers at the University of California in Los Angeles (UCLA) called him in for tests. They now have their first results. 'The ability to play a game of chess with your eyes closed is not a far reach for most ==accomplished== players,' said Jesse Rissman, who runs a memory lab at UCLA. 'But the thing that's so ==remarkable== about Timur and a few other individuals is the number of games they can keep active at once. To me it is simply ==astonishing==.'
 
-C     Gareyev learned to play chess in his native Uzbekistan when he was six years old. ==Tutored== by his grandfather, he entered his first ==tournament== aged eight and soon became ==obsessed== with competitions. At 16, he was ==crowned== Asia's youngest ever chess ==grandmaster==. He moved to the US soon after, and as a student helped his university win its first national chess championship. In 2013, Gareyev was ranked the third best chess player in the US.
+C     Gareyev learned to play chess in his native Uzbekistan when he was six years old. ==Tutored by== his grandfather, he entered his first ==tournament== aged eight and soon became ==obsessed== with competitions. At 16, he was ==crowned== Asia's youngest ever chess ==grandmaster==. He moved to the US soon after, and as a student helped his university win its first national chess championship. In 2013, Gareyev ==was ranked== the third best chess player in the US.
 
-D     To the ==uninitiated==, blindfold chess seems to call for ==superhuman== skill. But displays of the feat go back centuries. The first recorded game in Europe was played in 13th-century Florence. In 1947, the Argentinian grandmaster Miguel Najdorf played 45 simultaneous games in his mind, winning 39 in the 24-hour session.
+D     ==To the uninitiated==, blindfold chess seems to call for ==superhuman== skill. But displays of the feat ==go back== centuries. The first recorded game in Europe was played in 13th-century Florence. In 1947, the Argentinian grandmaster Miguel Najdorf played 45 simultaneous games in his mind, winning 39 in the 24-hour session.
 
-E     Accomplished players can develop the skill of playing blind even without realising it. The nature of the game is to run through possible moves in the mind to see how they play out. From this, regular players develop a memory for the ==patterns== the ==pieces== make, the ==defences== and attacks. 'You ==recreate== it in your mind,' said Gareyev. 'A lot of players are capable of doing what I'm doing.' The real mental challenge comes from playing multiple games at once in the head. Not only must the positions of each piece on every board be ==memorised==, they must be ==recalled== ==faithfully== when needed, updated with each player's moves, and then reliably stored again, so the brain can move on to the next board. First moves can be tough to remember because they are fairly uninteresting. But the ends of games are ==taxing== too, as ==exhaustion== sets in. When Gareyev is tired, his recall can get ==patchy==. He sometimes makes moves based on only a ==fragmented== memory of the pieces' positions.
+E     Accomplished players can develop the skill of playing blind even without realising it. ==The nature of== the game is to run through possible moves in the mind to see how they ==play out==. From this, regular players develop ==a memory for== the ==patterns== the ==pieces== make, the ==defences== and attacks. 'You ==recreate== it in your mind,' said Gareyev. 'A lot of players are capable of doing what I'm doing.' The real mental challenge comes from playing multiple games at once in the head. ==Not only== must the positions of each piece on every board be ==memorised==, they must be ==recalled== ==faithfully== when needed, updated with each player's moves, and then reliably stored again, so the brain can ==move on to== the next board. First moves can be tough to remember because they are fairly uninteresting. But the ends of games are ==taxing== too, as ==exhaustion== ==sets in==. When Gareyev is tired, his recall can get ==patchy==. He sometimes makes moves ==based on== only a ==fragmented== memory of the pieces' positions.
 
-F     The scientists first had Gareyev perform some standard memory tests. These ==assessed== his ability to hold numbers, pictures and words in mind. One classic test measures how many numbers a person can repeat, both forwards and backwards, soon after hearing them. Most people manage about seven. 'He was not ==exceptional== on any of these standard tests,' said Rissman. 'We didn't find anything other than playing chess that he seems to be supremely gifted at.' But next came the brain scans. With Gareyev lying down in the machine, Rissman looked at how well connected the various regions of the chess player's brain were. Though the results are ==tentative== and as yet unpublished, the scans found much greater than average ==communication== between parts of Gareyev's brain that make up what is called the frontoparietal control network. Of 63 people scanned alongside the chess player, only one or two scored more highly on the measure. 'You use this network in almost any complex task. It helps you to allocate attention, keep rules in mind, and work out whether you should be responding or not,' said Rissman.
+F     The scientists first had Gareyev perform some standard memory tests. These ==assessed== his ability to hold numbers, pictures and words in mind. One classic test measures how many numbers a person can repeat, both forwards and backwards, soon after hearing them. Most people manage about seven. 'He was not ==exceptional== on any of these standard tests,' said Rissman. 'We didn't find anything other than playing chess that he seems to be supremely gifted at.' But next came the brain scans. With Gareyev lying down in the machine, Rissman looked at how well connected the various regions of the chess player's brain were. Though the results are ==tentative== and ==as yet== unpublished, the scans found much greater than average ==communication== between parts of Gareyev's brain that ==make up== what is called the frontoparietal control network. Of 63 people scanned alongside the chess player, only one or two scored more highly on the measure. 'You use this network in almost any complex task. It helps you to allocate attention, keep rules in mind, and work out whether you should be responding or not,' said Rissman.
 
-G     It was not the only ==hint== of something special in Gareyev's brain. The scans also suggest that Gareyev's visual network is more highly connected to other brain parts than usual. ==Initial== results suggest that the areas of his brain that process visual images - such as chess boards - may have stronger links to other brain regions, and so be more powerful than normal. While the analyses are not finalised yet, they may hold the first ==clues== to Gareyev's ==extraordinary== ability.
+G     It was not the only ==hint== of something special in Gareyev's brain. The scans also suggest that Gareyev's visual network is more highly connected to other brain parts than usual. ==Initial== results suggest that the areas of his brain that process visual images - such as chess boards - may have stronger links to other brain regions, and so be more powerful than normal. While the analyses are not finalised yet, they may hold the first ==clues to== Gareyev's ==extraordinary== ability.
 
 H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold games at once in about 16 hours. He will need to win 80% to claim the title. 'I don't worry too much about the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully ==dedicate== myself to. I miss having an ==obsession==.'
-
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -67,31 +66,50 @@ H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold ga
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | links to ... | 与 ... 的关联 | Initial results suggest that the areas of his brain that process visual images - such as chess boards - may have stronger **links to** other brain regions, and so be more powerful than normal. | 0 |
+| clues to ... | 揭开...的线索; ...的端倪 | they may hold the first **clues to** Gareyev's extraordinary ability. | 0 |
+| a memory for ... | 对...的记忆力 | regular players develop **a memory for** the patterns the pieces make | 0 |
+| the nature of ... | ...的本质; ...的特性 | **The nature of** the game is to run through possible moves in the mind | 0 |
+| a fondness for ... | 对...的喜爱 | He has **a fondness for** bright clothes and unusual hairstyles | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| set in | 开始; 袭来; 持续存在 | the ends of games are taxing too, as exhaustion **sets in**. | 0 |
 | take on | 与 ... 对弈 | A Next month, a chess player named Timur Gareyev will **take on** nearly 50 opponents at once. | 1 |
 | work out | 弄清 | It helps you to allocate attention, keep rules in mind, and **work out** whether you should be responding or not,' said Rissman. | 1 |
+| play out | 发展; 展开; 产生结果 | to see how they **play out** | 0 |
+| stand out | 脱颖而出; 显眼 | The 28-year-old already **stands out** in the rarefied world of blindfold chess. | 0 |
+| go back ... | 追溯到...; 始于... | But displays of the feat **go back** centuries. | 0 |
+| make up ... | 构成; 组成... | parts of Gareyev's brain that **make up** what is called the frontoparietal control network. | 0 |
 | call for ... | 需要 ... | D To the uninitiated, blindfold chess seems to **call for** superhuman skill. | 1 |
 | draw interest | 引起兴趣 | B But Gareyev's prowess has **drawn interest** from beyond the chess-playing community. | 0 |
+| be ranked ... | 位列...; 被评为... | Gareyev **was ranked** the third best chess player in the US. | 0 |
 | set a high bar | 设定很高的标准 | Even by world record standards, it **sets a high bar** for human performance. | 0 |
+| move on to ... | 转而处理...; 继续进行... | so the brain can **move on to** the next board. | 0 |
 | get one's kicks | 获得刺激 | He has a fondness for bright clothes and unusual hairstyles, and he **gets his kicks** from the adventure sport of BASE jumping. | 0 |
 | run through ... | 推演 ... | The nature of the game is to **run through** possible moves in the mind to see how they play out. | 0 |
 | claim the title | 获得头衔 | He will need to win 80% to **claim the title**. 'I don't worry too much about the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
+| worry about ... | 对 ... 感到担忧的 | He will need to win 80% to claim the title. 'I don't **worry too much about** the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
 | hold ... in mind | 在脑海中记住 ... | These assessed his ability to **hold numbers, pictures and words in mind**. | 0 |
-| (be) connected to ... | 与 ... 相连的 | The scans also suggest that Gareyev's visual network is more highly **connected to** other brain parts than usual. | 0 |
-| (be) obsessed with ... | 痴迷于 ... 的 | Tutored by his grandfather, he entered his first tournament aged eight and soon became **obsessed with** competitions. | 0 |
-| (be) worried about ... | 对 ... 感到担忧的 | He will need to win 80% to claim the title. 'I don't **worry too much about** the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully dedicate myself to. | 0 |
+| prove oneself ... | 证明自己是...; 展现...的实力 | He has already **proved himself** a strong chess player | 0 |
+| be connected to ... | 与 ... 相连的 | The scans also suggest that Gareyev's visual network is more highly **connected to** other brain parts than usual. | 0 |
+| be obsessed with ... | 痴迷于 ... 的 | Tutored by his grandfather, he entered his first tournament aged eight and soon became **obsessed with** competitions. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| as yet | 迄今为止; 尚且 | Though the results are tentative and **as yet** unpublished | 0 |
+| at once | 同时; 一次 | take on nearly 50 opponents **at once** | 0 |
 | in for ... | 将要遭遇 ... 的 | In the hope of understanding how he and others like him can perform such mental feats, researchers at the University of California in Los Angeles (UCLA) called him **in for** tests. | 0 |
+| based on ... | 基于...; 以...为依据 | He sometimes makes moves **based on** only a fragmented memory of the pieces' positions. | 0 |
+| other than ... | 除 ... 之外 | Most people manage about seven. 'He was not exceptional on any of these standard tests,' said Rissman. 'We didn't find anything **other than** playing chess that he seems to be supremely gifted at.' But next came the brain scans. | 0 |
+| tutored by ... | 在...的指导下; 受教于... | **Tutored by** his grandfather, he entered his first tournament aged eight | 0 |
 | supremely gifted | 天赋极高的 | Most people manage about seven. 'He was not exceptional on any of these standard tests,' said Rissman. 'We didn't find anything other than playing chess that he seems to be **supremely gifted** at.' But next came the brain scans. | 0 |
+| in the hope of ... | 怀着...的希望; 希望能... | **In the hope of** understanding how he and others like him can perform such mental feats | 0 |
+| to the uninitiated | 在外行看来; 对不熟悉情况的人而言 | **To the uninitiated**, blindfold chess seems to call for superhuman skill. | 0 |
 | not a far reach ... | 并非遥不可及的 | They now have their first results. 'The ability to play a game of chess with your eyes closed is **not a far reach** for most accomplished players,' said Jesse Rissman, who runs a memory lab at UCLA. 'But the thing that's so remarkable about Timur and a few other individuals is the number of games they can keep active at once. | 0 |
 
-| 关系 | 释义 | 语块 | 评分 |
+| 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| other than ... | 除 ... 之外 | Most people manage about seven. 'He was not exceptional on any of these standard tests,' said Rissman. 'We didn't find anything **other than** playing chess that he seems to be supremely gifted at.' But next came the brain scans. | 0 |
+| not only AAA, BBB | 不仅 AAA, 而且 BBB | **Not only** must the positions of each piece on every board be memorised, they must be recalled faithfully when needed | 0 |
 
 # 同义改写
 

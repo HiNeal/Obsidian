@@ -1,21 +1,20 @@
 # 原文
 
-(A) In a career ==spanning== some fifty years, Margaret Mahy has come to ==occupy== a unique place in New Zealand writing with innovative fiction and original ==characterisation==. In our solidly realist tradition, the ==linguistic fireworks== of Mahy's children's fiction and the explorations of human behaviour at the heart of her ==supernatural== teenage fiction stand ==gloriously== alone. Mahy's clearest ==heir==, I have always thought, is Elizabeth Knox — and maybe the true ==inheritance== there is ==sheer== ==singularity==. Just as there is no one else like Knox in New Zealand writing, Mahy, too, has ==ventured== into imaginative territory unknown to other local writers. So it was with great pleasure that I visited Mahy recently at her Governor's Bay home to talk about her new book. As with all journalists, she is ==generous== to a ==fault== with her time and attention; and, as always — despite her careful consideration of questions and thoughtful answers — I'm reminded she isn't ==truly== comfortable making herself or her life the heart of any conversation.
+(A) In a career ==spanning== some fifty years, Margaret Mahy has come to ==occupy a unique place in== New Zealand writing with innovative fiction and original ==characterisation==. In our solidly realist tradition, the ==linguistic fireworks== of Mahy's children's fiction and the explorations of human behaviour ==at the heart of== her ==supernatural== teenage fiction stand ==gloriously== alone. Mahy's clearest ==heir==, I have always thought, is Elizabeth Knox — and maybe the true ==inheritance== there is ==sheer== ==singularity==. ==Just as== there is no one else like Knox in New Zealand writing, Mahy, too, has ==ventured into== imaginative territory ==unknown to== other local writers. So it was with great pleasure that I visited Mahy recently at her Governor's Bay home to talk about her new book. As with all journalists, she is ==generous== to a ==fault== with her time and attention; and, as always — despite her careful consideration of questions and thoughtful answers — I'm reminded she isn't ==truly== comfortable making herself or her life the heart of any conversation.
 
-(B) Certainly, any ==consideration== of the style of Mahy's novels and picture books ==throws up== some ==irresistible== theories. As a writer committed to supporting herself through her art, she has seldom had the time for formal research. ==Rather==, it has been a matter of going out and finding ==inspiration== from her ==immediate environment==: the writing on the side of a bus; a spelling mistake in a note to herself; the ==similarity== between a cat and a fur hat. But despite these sometimes ==mundane== origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic ==plot== ==twists== and unpredictability of adventures on the high seas or in Antarctica, and also in quite ==unassuming== places like the library or even down the back of a chair at home. Mahy has a lifelong ==affection== for characters who are ==agents== of ==upheaval== and disturbance. Her junior and picture books are ==peppered== with ==pirates==, ==robbers== and ==lions==, though they appear alongside librarians, mothers and children, working against comfortable stereotype. Her fictions often ==have at their heart== a young adult ==burdened== with special powers, such as the ability to ==cast== ==spells== in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they leave the reader feeling absolutely complete, the moral questions resulting from our hero's powers having been resolved.
+(B) Certainly, any ==consideration== of the style of Mahy's novels and picture books ==throws up== some ==irresistible== theories. As a writer ==committed to== supporting herself through her art, she has seldom had the time for formal research. ==Rather==, it has been ==a matter of== going out and finding ==inspiration== from her ==immediate environment==: the writing on the side of a bus; a spelling mistake in a note to herself; the ==similarity== between a cat and a fur hat. But despite these sometimes ==mundane== origins, the settings for her stories are delightfully varied, as these books celebrate the dramatic ==plot== ==twists== and unpredictability of adventures on the high seas or in Antarctica, and also in quite ==unassuming== places like the library or even down the back of a chair at home. Mahy has a lifelong ==affection for== characters who are ==agents== of ==upheaval== and disturbance. Her junior and picture books ==are peppered with== ==pirates==, ==robbers== and ==lions==, though they appear alongside librarians, mothers and children, ==working against== comfortable stereotype. Her fictions often ==have at their heart== a young adult ==burdened with== special powers, such as the ability to ==cast== ==spells== in order to transform their world in supernatural and fantastical ways. Another common feature is that, while the conclusions of her tales are usually predictable, they ==leave the reader feeling== absolutely complete, the moral questions ==resulting from== our hero's powers having been resolved.
 
-(C) Many of these themes can be found in her new novel, The Magician of Hoad. The book was begun more than 15 years ago and ==envisioned== as an 'entire' fantasy — one set in a fully imagined world with detailed history and complex tribal inter-relationships, a classical hero quest at its heart. The story ==ballooned== at one point to 800 pages and has been through at least two ==substantial== rewrites. Now half its original size, it is a fascinating read — an adventure, a ==romance==, and a gold mine of Mahy literary ==preoccupations==.
+(C) Many of these themes can be found in her new novel, The Magician of Hoad. The book was begun more than 15 years ago and ==envisioned== as an 'entire' fantasy — one set in a fully imagined world with detailed history and complex tribal inter-relationships, a classical hero quest at its heart. The story ==ballooned== ==at one point== to 800 pages and has been through at least two ==substantial== rewrites. Now half its original size, it is a fascinating read — an adventure, a ==romance==, and ==a gold mine of== Mahy literary ==preoccupations==.
 
 (D) The other splendid Mahy publication this year is a re-issue of Bubble Trouble in a now-illustrated edition. This ==tongue-twister== tale first appeared in 1991, was included in 100 New Zealand Poems (1993) and has been ==recited== by Mahy at countless private and public functions. Perhaps more than any other work, Bubble Trouble is the Mahy that New Zealand children and their parents know so well, the ==rollicking== story of a ==clown== who ==serves up== a ==joyous== torrent of word-play and unexpected rhyme.
 
 (E) Those connections are four or five deep now. I read The Lion in the ==Meadow== in the School Journal in the late 1960s; my step-daughter listened to The Boy Who Was Followed Home over and over in the 1970s; my own children sat very still ==mouthing== The Great White Man-Eating Shark in the 80s and 90s; now, in the 21st century, my grandchildren have heard Down the Dragon's Tongue, A Summery Saturday Morning and Dashing Dog many times.
 
-(F) Of course, readers are important to any working writer, but Mahy's ==espousal== of the act of reading goes beyond that: a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book. So, ==doubtless== out of need to build a market — she's not ==ignorant== of her ==popularity== — but also out of genuine care for that other dynamic part of the author-reader relationship, Mahy has, until recently, kept up a ==punishing== ==schedule== of ==public appearances==.
+(F) Of course, readers are important to any working writer, but Mahy's ==espousal== of the act of reading ==goes beyond== that: a book is not properly finished, she has often said, until it has been read, because a reader brings something important to the book. So, ==doubtless== out of need to build a market — she's not ==ignorant== of her ==popularity== — but also out of genuine care for that other dynamic part of the author-reader relationship, Mahy has, until recently, kept up a ==punishing== ==schedule== of ==public appearances==.
 
-(G) Private conversation with Mahy has always been a ==wild ride== — ==marvellous==, in the true sense of the word, the product of a hungry head and an ==infinite== capacity to be astonished. She races away at one stage to ==consult== an ==encyclopaedia== for L. M. Montgomery's date of death, and ==speculates== about the 'real' Montgomery, creator of the ever-popular Anne of Green Gables. Although I'd come to talk about her new book, I couldn't help but be ==captivated== by her ==infectious== ==curiosity==.
+(G) Private conversation with Mahy has always been a ==wild ride== — ==marvellous==, ==in the true sense of the word==, the product of a hungry head and an ==infinite== ==capacity to== be astonished. She races away at one stage to ==consult== an ==encyclopaedia== for L. M. Montgomery's date of death, and ==speculates about== the 'real' Montgomery, creator of the ever-popular Anne of Green Gables. Although I'd come to talk about her new book, I couldn't help but ==be captivated by== her ==infectious== ==curiosity==.
 
-(H) A few years ago, the writer David Hill told a funny story. Though his writing was, he ==conceded==, very different from Mahy's, he had been ==affected== by her ==peculiarly== ==alert== way of looking at the world, particularly the ==mad==, ==slippery== life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: 'This door is alarmed.' Mahy would like that, thought Hill. She would enjoy the comedy just below the surface of the formal warning; she would ==leap== immediately to the possibilities for story and language play: 'Yes, and this window is concerned, this ==light fitting== is ==irritated==.' His story was a wonderful comment on Mahy's vision.
-
+(H) A few years ago, the writer David Hill told a funny story. Though his writing was, he ==conceded==, very different from Mahy's, he had been ==affected== by her ==peculiarly== ==alert== ==way of looking at== the world, particularly the ==mad==, ==slippery== life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: 'This door is alarmed.' Mahy would like that, thought Hill. She would enjoy the comedy just ==below the surface of== the formal warning; she would ==leap== immediately to the possibilities for story and language play: 'Yes, and this window is concerned, this ==light fitting== is ==irritated==.' His story was a wonderful comment on Mahy's vision.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -93,15 +92,43 @@
 | --- | --- | --- | --- |
 | wild ride | 惊险刺激的经历 | Private conversation with Mahy has always been a **wild ride** | 0 |
 | light fitting | 灯具 | this **light fitting** is irritated | 0 |
+| a matter of ... | ...的问题; ...的事情 | it has been **a matter of** going out and finding inspiration | 0 |
+| capacity to ... | ...的能力; ...的潜力 | an infinite **capacity to** be astonished | 0 |
+| affection for ... | 对...的喜爱; 对...的钟爱 | Mahy has a lifelong **affection for** characters | 0 |
 | public appearances | 公开露面 | kept up a punishing schedule of **public appearances** | 0 |
+| a gold mine of ... | ...的宝库; 蕴含丰富...的源泉 | a romance, and **a gold mine of** Mahy literary preoccupations | 0 |
 | linguistic fireworks | 语言上的炫目表现 | the **linguistic fireworks** of Mahy's children's fiction | 0 |
 | immediate environment | 周围环境 | finding inspiration from her **immediate environment** | 0 |
+| way of looking at ... | 看待...的方式; 观察...的角度 | her peculiarly alert **way of looking at** the world | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | throw up ... | 引出 ... | any consideration of the style of Mahy's novels and picture books **throws up** some irresistible theories | 0 |
 | serve up ... | 呈现 ... | a clown who **serves up** a joyous torrent of word-play and unexpected rhyme | 0 |
+| go beyond ... | 超越...; 不止于... | Mahy's espousal of the act of reading **goes beyond** that | 0 |
+| venture into ... | 涉足...; 大胆进入... | Mahy, too, has **ventured into** imaginative territory | 0 |
+| work against ... | 对抗...; 打破...; 与...背道而驰 | **working against** comfortable stereotype | 0 |
+| speculate about ... | 猜测...; 推测...; 思索... | and **speculates about** the 'real' Montgomery | 0 |
+| be peppered with ... | 穿插着...; 点缀着...; 充斥着... | Her junior and picture books **are peppered with** pirates, robbers and lions | 0 |
+| be captivated by ... | 被...迷住; 被...深深吸引 | I couldn't help but **be captivated by** her infectious curiosity | 0 |
 | have ... at their heart | 以 ... 为核心 | Her fictions often **have** a young adult burdened with special powers **at their heart** | 0 |
+| occupy a unique place in ... | 在...中占据独特地位 | has come to **occupy a unique place in** New Zealand writing | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at one point | 一度; 在某一时刻 | The story ballooned **at one point** to 800 pages | 0 |
+| unknown to ... | 不为...所知的; 对...而言陌生的 | imaginative territory **unknown to** other local writers | 0 |
+| committed to ... | 致力于...的; 全心投入...的 | As a writer **committed to** supporting herself through her art | 0 |
+| burdened with ... | 背负着...的; 受...所累的 | a young adult **burdened with** special powers | 0 |
+| resulting from ... | 由...引起的; 源于...的 | the moral questions **resulting from** our hero's powers | 0 |
+| at the heart of ... | 在...的核心; 作为...的核心 | the explorations of human behaviour **at the heart of** her supernatural teenage fiction | 0 |
+| below the surface of ... | 在...的表面之下; 隐藏在...背后 | the comedy just **below the surface of** the formal warning | 0 |
+| in the true sense of the word | 从真正意义上来说; 名副其实地 | marvellous, **in the true sense of the word**, the product of a hungry head | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| just as AAA, BBB | 正如 AAA 一样, BBB 也... | **Just as** there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory | 0 |
+| leave AAA feeling BBB | 使 AAA 感到 BBB | they **leave** the reader **feeling** absolutely complete | 0 |
 
 # 同义改写
 

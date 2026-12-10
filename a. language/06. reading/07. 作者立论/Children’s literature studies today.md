@@ -1,23 +1,22 @@
 # 原文
 
-(A) Who studies children’s literature and what is it that they study? The answers to this question are complex and messy, because of the many ==confounding== factors which exist in this field.
+(A) Who studies children’s literature and what is it that they study? The answers to this question are complex and messy, because of the many ==confounding factors== which exist in this field.
 
-(B) Firstly, unlike literature for adults, children’s literature is not generally written by its own readers. Adults write for children, and thus adult perceptions of what children are and of what they could and should become are ==woven== into the literature.
+(B) Firstly, unlike literature for adults, children’s literature is not generally written by its own readers. Adults write for children, and thus adult ==perceptions of== what children are and of what they could and should become ==are woven into== the literature.
 
-(C) Furthermore, some of those who study children’s literature (and those who write certain kinds of children’s books) are less interested in literary values than in the kinds of lessons it can teach- either ==in terms of== creating better children or in terms of serving a particular ==curriculum==. The issue of how a teacher can use a children’s book is often ==contentious==, but even outside the classroom, much material for children is still ==didactic==.
+(C) Furthermore, some of those who study children’s literature (and those who write certain kinds of children’s books) ==are less interested in== literary values than in the kinds of lessons it can teach- either ==in terms of== creating better children or in terms of serving a particular ==curriculum==. The issue of how a teacher can use a children’s book is often ==contentious==, but even outside the classroom, much material for children is still ==didactic==.
 
-(D) Thirdly, while almost all literature is currently promoted within a strong ==commercial matrix==, children’s literature is often especially targeted for marketing ==initiatives==. This fact means that readers are often ==recruited== with a message that is ==negligibly literary== and significantly ==oriented to== ==ideas of consumption==. Daniel Hade (2002) has raised useful questions about whether children’s experience of reading is altered when their books are part of a larger marketing framework involving the movie, the game, and the toy of a popular children’s book. How children perceive and respond to their stories in this new context is an important question.
+(D) Thirdly, while almost all literature is currently promoted within a strong ==commercial matrix==, children’s literature is often especially targeted for marketing ==initiatives==. This fact means that readers are often ==recruited== with a message that is ==negligibly literary== and significantly ==oriented to== ==ideas of consumption==. Daniel Hade (2002) has ==raised useful questions about== whether children’s experience of reading is altered when their books are part of a larger marketing framework involving the movie, the game, and the toy of a popular children’s book. How children perceive and respond to their stories in this new context is an important question.
 
-(E) It is also important to note that texts in an ==ever-increasing== range of new media compete with print media for the attention of the child reader, and create ==definitional== issues for ==scholars==. Does the term literature’ exclusively imply a verbal text? If not, where are the limits? Could a literary computer game ever be considered a work of literature? If not, what kind of attention should be paid to it, since children themselves undoubtedly perceive their print literature as part of a broader ==continuum==? The internet provides one forum through which children now communicate with each other. (In 2003, the internet search engine Google listed 7,920,000 sites relating to the Harry Potter novels; even allowing for duplication and dead ends, that is a number with ==revolutionary implications==.)
+(E) ==It is also important to note that== texts in ==an ever-increasing range of== new media ==compete with== print media for the attention of the child reader, and create ==definitional== issues for ==scholars==. Does the term literature’ exclusively imply a verbal text? If not, where are the limits? Could a literary computer game ever be considered a work of literature? If not, what kind of attention should be paid to it, since children themselves undoubtedly perceive their print literature as part of a broader ==continuum==? The internet provides one forum through which children now communicate with each other. (In 2003, the internet search engine Google listed 7,920,000 sites ==relating to== the Harry Potter novels; even allowing for duplication and dead ends, that is a number with ==revolutionary implications==.)
 
-(F) Finally, in the context of the higher education institutions where the formal study of children’s literature is often located, at least three ==disciplinary== frameworks (English, education, and ==librarianship==) fragment the focus of scholarly study of children’s literature. How is the value of the ==imaginative== ==encounter with== the work of literature sustained and honored among such ==a welter of== conflicting interests? One route through this maze is to ask the child readers for help. As David Lewis (2001) has perceptively noted, what children think of reading is not usually the same as what adults think, whether teachers or parents. As Lewis points out, children ‘sometimes see more and they often see differently’. If those who study reading can explore children’s perceptions as well as those of adults, their understanding of the nature of reading will be ==enhanced==.
+(F) Finally, ==in the context of== the higher education institutions where the formal study of children’s literature is often located, at least three ==disciplinary frameworks== (English, education, and ==librarianship==) fragment the focus of scholarly study of children’s literature. How is the value of the ==imaginative== ==encounter with== the work of literature sustained and honored among such ==a welter of== conflicting interests? One route through this maze is to ask the child readers for help. As David Lewis (2001) has perceptively noted, what children think of reading is not usually the same as what adults think, whether teachers or parents. As Lewis points out, children ‘sometimes see more and they often see differently’. If those who study reading can explore children’s perceptions as well as those of adults, their understanding of ==the nature of== reading will be ==enhanced==.
 
-(G) Lewis makes a further ==valid point== when he adds that exploring children’s ==perceptions== is usually ==justified== for educational reasons: “It is true that a better understanding of how children read and how they learn to read, is a ==prerequisite== to improved approaches to teaching. However, it can also be argued, as Lewis rightly does, that when children’s responses to literature are ==accessed== and ==interpreted==, they frequently lead to an understanding of how picture books appeal to children.
+(G) Lewis makes a further ==valid point== when he adds that exploring children’s ==perceptions== ==is usually justified for== educational reasons: “It is true that a better understanding of how children read and how they learn to read, is ==a prerequisite to== improved approaches to teaching. However, ==it can also be argued==, as Lewis rightly does, that when children’s responses to literature are ==accessed== and ==interpreted==, they frequently lead to an understanding of how picture books appeal to children.
 
-(H) Young people’s ==accounts of== what and how they read also enable a more sophisticated description of many of the complex processes involved in reading. All descriptions of reading runs the risk of ==solipsism==: i.e. this is how I read so this is what reading is for everyone. Asking other readers how they read, however, reduces that risk. For example, if I am a strong ==visualizer== as I read, I may consider that visualization is a ==key component== of successful reading and I may judge books by their capacity to ==evoke== a vivid visual response. Other readers, however, may help me to realize that not everyone reads with mental pictures. Some readers respond to the patterns of the words, ‘hearing’ them ==inaudibly== like a ==subliminal== radio program. Others respond to the ==patterns of feelings== in the story, responding with an emotional connection. Talking to ==competent== readers, of all ages, provides a better understanding of reading experiences.
+(H) Young people’s ==accounts of== what and how they read also enable a more sophisticated description of many of the complex processes ==involved in== reading. All descriptions of reading runs the risk of ==solipsism==: i.e. this is how I read so this is what reading is for everyone. Asking other readers how they read, however, reduces that risk. For example, if I am a strong ==visualizer== as I read, I may consider that visualization is a ==key component== of successful reading and I may ==judge books by== their ==capacity to== ==evoke== a vivid visual response. Other readers, however, may help me to realize that not everyone reads with mental pictures. Some readers respond to the patterns of the words, ‘hearing’ them ==inaudibly== like a ==subliminal== radio program. Others respond to the ==patterns of feelings== in the story, responding with an emotional connection. Talking to ==competent== readers, of all ages, provides a better understanding of reading experiences.
 
-(I) Children’s insights are even more important when it comes to understanding the significance of print literature as one aspect of literary culture. Too often adults assume that reading any book ==at all== is a more worthwhile experience than playing a digital game of any kind. ==A humbler approach== would include asking why the game appeals to the player. Many adults will probably never develop the automatic skills to process a game as readily as they can read a book. This does not indicate that a book is better, but that a particular set of skills is absent. Non-players must acknowledge that some fictional universes are ==thus== closed to them, and a logical response would be to find someone who can guide them to the pleasures and challenges of the gaming world. Games need to be judged individually just as books do, and any ==evaluative== framework needs to ==take this into account==.
-
+(I) Children’s insights are even more important when it comes to understanding the significance of print literature as one aspect of literary culture. Too often adults assume that reading any book ==at all== is a more worthwhile experience than playing a digital game of any kind. ==A humbler approach== would include asking why the game appeals to the player. Many adults will probably never develop the automatic skills to process a game ==as readily as== they can read a book. This does not indicate that a book is better, but that a particular set of skills is absent. Non-players must acknowledge that some fictional universes ==are thus closed to== them, and a logical response would be to find someone who can guide them to the pleasures and challenges of the gaming world. Games need to be judged individually just as books do, and any ==evaluative framework== needs to ==take this into account==.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -59,35 +58,56 @@
 | value of ... | ... 的价值 | How is the **value of** the imaginative encounter with the work of literature sustained and honored among such a welter of conflicting interests? | 0 |
 | key component | 关键组成部分 | visualization is a **key component** of successful reading | 0 |
 | accounts of ... | 对 ... 的叙述 | Young people’s **accounts of** what and how they read also enable a more sophisticated description of many of the complex processes involved in reading. | 0 |
+| capacity to ... | ...的能力; 做...的本领 | by their **capacity to** evoke a vivid visual response. | 0 |
 | commercial matrix | 商业框架 | promoted within a strong **commercial matrix** | 0 |
+| perception of ... | 对...的看法; 对...的认知 | adult **perceptions of** what children are | 0 |
+| the nature of ... | ...的本质; ...的性质 | their understanding of **the nature of** reading will be enhanced. | 0 |
 | a humbler approach | 更谦逊的做法 | **A humbler approach** would include asking why the game appeals to the player | 0 |
 | description of ... | ... 的描述 | Young people’s accounts of what and how they read also enable a more sophisticated **description of** many of the complex processes involved in reading. | 0 |
 | encounter with ... | 与 ... 的遭遇 | How is the value of the imaginative **encounter with** the work of literature sustained and honored among such a welter of conflicting interests? | 1 |
+| confounding factor | 混淆因素; 干扰因素 | because of the many **confounding factors** which exist in this field. | 0 |
 | ideas of consumption | 消费理念 | significantly oriented to **ideas of consumption** | 0 |
 | patterns of feelings | 情感模式 | Others respond to the **patterns of feelings** in the story, responding with an emotional connection. | 0 |
+| evaluative framework | 评价体系; 评估框架 | and any **evaluative framework** needs to take this into account. | 0 |
+| a prerequisite to ... | ...的先决条件; ...的前提 | is **a prerequisite to** improved approaches to teaching. | 0 |
+| disciplinary framework | 学科框架; 学科体系 | at least three **disciplinary frameworks** (English, education, and librarianship) | 0 |
 | revolutionary implications | 革命性的意义 | a number with **revolutionary implications** | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | write of ... | 写到 ... | Furthermore, some of those who study children’s literature (and those who **write certain kinds of** children’s books) are less interested in literary values than in the kinds of lessons it can teach- either in terms of creating better children or in terms of serving a particular curriculum. | 0 |
 | allow for ... | 考虑到 ... | (In 2003, the internet search engine Google listed 7,920,000 sites relating to the Harry Potter novels; even **allowing for** duplication and dead ends, that is a number with revolutionary implications.) | 1 |
+| appeal to ... | 对 ... 有吸引力的 | A humbler approach would include asking why the game **appeals to** the player. | 0 |
 | respond to ... | 对 ... 作出回应 | Others **respond to** the patterns of feelings in the story, responding with an emotional connection. | 0 |
 | oriented to ... | 以 ... 为导向 | significantly **oriented to** ideas of consumption | 0 |
+| be closed to ... | 对...关闭; 使...无法触及 | some fictional universes **are** thus **closed to** them | 0 |
 | take into account | 把 ... 考虑在内 | They failed to **take into account** that purpose-built street cafes could not operate in the hot sun without the protective awnings common in older buildings, and would need energy-consuming air conditioning instead, or that its giant car park would feel so unwelcoming that it would put people off getting out of their cars. | 1 |
+| be woven into ... | 被编织进...; 融入... | **are woven into** the literature. | 0 |
 | run the risk of ... | 冒 ... 的风险 | All descriptions of reading **runs the risk of** solipsism: i.e. this is how I read so this is what reading is for everyone. | 0 |
-| (be) appealing to ... | 对 ... 有吸引力的 | A humbler approach would include asking why the game **appeals to** the player. | 0 |
+| be justified for ... | 因...而具有正当性; 出于...原因而被证明合理 | **is** usually **justified for** educational reasons | 0 |
+| raise questions about ... | 对...提出疑问; 引发关于...的思考 | has **raised** useful **questions about** whether children’s experience | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | at all | 丝毫 | Nothing grows **at all** in the Lower Ica Valley now. | 0 |
-| a welter of ... | 大量的 ... | among such **a welter of** conflicting interests | 0 |
-| negligibly literary | 几乎没有文学性的 | a message that is **negligibly literary** | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | if not ... | 即使算不上 ... | **If not**, where are the limits? | 0 |
+| a welter of ... | 大量的 ... | among such **a welter of** conflicting interests | 0 |
 | in terms of ... | 就 ... 而言 | Barr identifies four primary immigrant enclaves and analyzes their locations **in terms of** the amenities available in the area. | 0 |
+| relating to ... | 与...相关的; 涉及...的 | 7,920,000 sites **relating to** the Harry Potter novels | 0 |
+| involved in ... | 涉及...的; 与...相关的 | many of the complex processes **involved in** reading. | 0 |
+| as readily as ... | 像...一样轻松自如地 | process a game **as readily as** they can read a book. | 0 |
+| negligibly literary | 几乎没有文学性的 | a message that is **negligibly literary** | 0 |
 | when it comes to ... | 当谈到 ... 时 | Children’s insights are even more important **when it comes to** understanding the significance of print literature as one aspect of literary culture. | 0 |
+| in the context of ... | 在...的背景下; 在...的语境中 | **in the context of** the higher education institutions | 0 |
+| an ever-increasing range of ... | 种类日益增多的...; 不断扩大的...范围 | texts in **an ever-increasing range of** new media | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| judge AAA by BBB | 根据BBB来评判AAA | I may **judge** books **by** their capacity to evoke a vivid visual response. | 0 |
+| compete with AAA for BBB | 与AAA争夺BBB | **compete with** print media **for** the attention of the child reader | 0 |
+| it can be argued that ... | 可以认为...; 有理由主张... | **it can** also **be argued**, as Lewis rightly does, **that** when children’s responses | 0 |
+| it is important to note that ... | 值得注意的是...; 需要指出的是... | **It is** also **important to note that** texts in an ever-increasing range | 0 |
+| be less interested in AAA than in BBB | 对AAA的兴趣不如对BBB大; 与其说关注AAA不如说更关注BBB | **are less interested in** literary values **than in** the kinds of lessons | 0 |
 
 # 同义改写
 

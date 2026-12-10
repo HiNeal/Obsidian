@@ -484,9 +484,6 @@ The more you play the game, the stronger this force becomes, and soon enough it 
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| financially free | 财务自由的 | You say you want to “become **financially free**” | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | out of ... | 由 ...; 从 ... 中 | we create a superficial meaning **out of** status games | 0 |
 | as much as ... | 尽管 ...; 虽然 ... | **as much as** I think new years resolutions are stupid, it’s always wise to reflect on the life you hate | 0 |
+| financially free | 财务自由的 | You say you want to “become **financially free**” | 0 |

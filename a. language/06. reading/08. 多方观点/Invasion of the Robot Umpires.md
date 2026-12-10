@@ -2,26 +2,25 @@
 
 ![[20. resource/06. reading/08. 多方观点/Invasion of the Robot Umpires/audio/Invasion of the Robot Umpires.mp3]]
 
-A few years ago, Fred DeJesus from Brooklyn, New York became the first ==umpire== in a minor league baseball game to use something called the Automated Ball-==Strike== System (ABS), often referred to as the 'robo-umpire'. Instead of making any judgments himself about a strike*, DeJesus had decisions fed to him through an ==earpiece==, connected to a ==modified== missile-tracking system. The ==contraption== looked like a large black pizza box with one ==glowing== green eye; it was ==mounted== above the ==press== stand.
+A few years ago, Fred DeJesus from Brooklyn, New York became the first ==umpire== in a minor league baseball game to use something called the Automated Ball-==Strike== System (ABS), often ==referred to as== the 'robo-umpire'. Instead of making any judgments himself about a strike*, DeJesus had decisions fed to him through an ==earpiece==, connected to a ==modified== missile-tracking system. The ==contraption== looked like a large black pizza box with one ==glowing== green eye; it was ==mounted== above the ==press== stand.
 
-Major League Baseball (MLB), who had ==commissioned== the system, wanted human umpires to announce the calls, just as they would have done in the past. When the first ==pitch== came in, a recorded voice told DeJesus it was a strike. Previously, calling a strike was a judgment call on the part of the umpire. Even if the ==batter== does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen ==inches== wide, stretching from the batter's knees to the middle of his ==chest==) is considered a strike. During that first game, when DeJesus announced calls, there was no ==heckling== and no shouted disagreement. Nobody said a word.
+Major League Baseball (MLB), who had ==commissioned== the system, wanted human umpires to announce the calls, just as they would have done in the past. When the first ==pitch== came in, a recorded voice told DeJesus it was a strike. Previously, calling a strike was a judgment call ==on the part of== the umpire. Even if the ==batter== does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen ==inches== wide, stretching from the batter's knees to the middle of his ==chest==) is considered a strike. During that first game, when DeJesus announced calls, there was no ==heckling== and no shouted disagreement. Nobody said a word.
 
-For a hundred and fifty years or so, the strike zone has been the game's ==animating== force—==countless== arguments between a team's manager and the umpire have taken place over its boundaries and whether a ball had crossed through it. The rules of play have evolved in various stages. Today, everyone knows that you may scream your disagreement in an umpire's face, but you must never shout personal ==abuse== at them or touch them. That's a no-no. When the robo-umpires came, however, the arguments stopped.
+For a hundred and fifty years or so, the strike zone has been the game's ==animating force==—==countless== arguments between a team's manager and the umpire have ==taken place over== its boundaries and whether a ball had crossed through it. The rules of play have evolved in various stages. Today, everyone knows that you may scream your disagreement in an umpire's face, but you must never shout ==personal abuse== at them or touch them. That's a no-no. When the robo-umpires came, however, the arguments stopped.
 
-During the first robo-umpire season, players complained about some strange calls. In response, MLB decided to ==tweak== the ==dimensions== of the zone, and the following year the ==consensus== was that ABS is profoundly consistent. MLB says the device is near-perfect, precise to within fractions of an inch. "It'll reduce controversy in the game, and be good for the game," says Rob Manfred, who is Commissioner for MLB. But the question is whether controversy is worth reducing, or whether it is the sign of a human hand.
+During the first robo-umpire season, players complained about some strange calls. ==In response==, MLB decided to ==tweak== the ==dimensions== of the zone, and the following year ==the consensus was that== ABS is profoundly consistent. MLB says the device is near-perfect, ==precise to within== fractions of an inch. "It'll reduce controversy in the game, and be good for the game," says Rob Manfred, who is Commissioner for MLB. But ==the question is whether== controversy is worth reducing, or whether it is the sign of a human hand.
 
-A human, at least, yells back. When I spoke with Frank Viola, a coach for a North Carolina team, he said that ABS works as designed, but that it was also ==unforgiving== and ==pedantic==, almost ==legalistic==. "Manfred is a lawyer," Viola noted. Some ==pitchers== have complained that, compared with a human's, the robot's strike zone seems too precise. Viola was once a major-league player himself. When he was pitching, he explained, umpires rewarded skill. "Throw it where you aimed, and it would be a strike, even if it was an inch or two outside. There was a ==dialogue== between pitcher and umpire."
+A human, at least, yells back. When I spoke with Frank Viola, a coach for a North Carolina team, he said that ABS works ==as designed==, but that it was also ==unforgiving== and ==pedantic==, almost ==legalistic==. "Manfred is a lawyer," Viola noted. Some ==pitchers== have complained that, compared with a human's, the robot's strike zone seems too precise. Viola was once a major-league player himself. When he was pitching, he explained, umpires rewarded skill. "Throw it where you aimed, and it would be a strike, even if it was an inch or two outside. There was a ==dialogue== between pitcher and umpire."
 
-The ==executive== tasked with running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. According to Sword, ABS was part of a larger project to make baseball more exciting since ==executives== are terrified of losing younger fans, as has been the case with horse racing and ==boxing==. He explains how they began the process by asking fans what version of baseball they found most exciting. The results showed that everyone wanted more action: more hits, more defense, more ==baserunning==. This type of baseball essentially hasn't existed since the 1960s, when the hundred-mile-an-hour fastball, which is difficult to hit and control, entered the game. It ==flattened== the game into ==strikeouts==, walks, and home runs—a type of play lacking much action.
+The ==executive== tasked with running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. According to Sword, ABS was part of a larger project to make baseball more exciting since ==executives== ==are terrified of== losing younger fans, ==as has been the case with== horse racing and ==boxing==. He explains how they began the process by asking fans what version of baseball they found most exciting. The results showed that everyone wanted more action: more hits, more defense, more ==baserunning==. This type of baseball essentially hasn't existed since the 1960s, when the hundred-mile-an-hour fastball, which is difficult to hit and control, entered the game. It ==flattened== the game into ==strikeouts==, walks, and home runs—a type of play lacking much action.
 
-Sword's team ==brainstormed== potential fixes. Any rule that existed, they talked about changing—from changing the ==bats== to changing the ==geometry== of the field. But while all of these were ruled out as potential fixes, ABS was seen as a perfect ==vehicle== for change. According to Sword, once you get the technology right, you can load any strike zone you want into the system. "It might be a ==triangle==, or a ==blob==, or something shaped like Texas. Over time, as baseball evolves, ABS can allow the zone to change with it."
+Sword's team ==brainstormed== ==potential fixes==. Any rule that existed, they talked about changing—from changing the ==bats== to changing the ==geometry== of the field. But while all of these were ruled out as potential fixes, ABS ==was seen as== a perfect ==vehicle== for change. According to Sword, once you get the technology right, you can load any strike zone you want into the system. "It might be a ==triangle==, or a ==blob==, or something ==shaped like== Texas. Over time, as baseball evolves, ABS can allow the zone to change with it."
 
-"In the past twenty years, sports have moved away from judgment calls. Soccer has Video Assistant Referees (for offside decisions, for example). Tennis has Hawk-Eye (for line calls, for example). For almost a decade, baseball has used instant replay on the base paths. This is widely liked, even if the precision can sometimes cause problems. But these applications deal with something physical: bases, lines, goals. The boundaries of action are precise, ==delineated== like the keys of a piano. This is not the case with ABS and the strike zone. Historically, a certain ==discretion== has been appreciated."
+"In the past twenty years, sports have moved away from judgment calls. Soccer has Video Assistant Referees (for offside decisions, for example). Tennis has Hawk-Eye (for line calls, for example). For almost a decade, baseball has used instant replay on the base paths. This is widely liked, even if the precision can sometimes cause problems. But these applications deal with something physical: bases, lines, goals. ==The boundaries of== action are precise, ==delineated== like the keys of a piano. This is not the case with ABS and the strike zone. Historically, ==a certain discretion== has been appreciated."
 
-I decided to email Alva Noë;, a professor at Berkeley University and a baseball fan, for his opinion. "Hardly a day goes by that I don't wake up and run through the reasons that this [robo-umpires] is such a terrible idea," he replied. He later told me, "This is part of a movement to use ==algorithms== to take the hard choices of living out of life." Perhaps he's right. We watch baseball to kill time, not to maximize it. Some players I have met take a ==dissenting== ==stance== toward the robots too, believing that accuracy is not the answer. According to Joe Russo, who plays for a New Jersey team, "With technology, people just want everything to be perfect. That's not reality. I think perfect would be ==weird==. Your teams are always winning, work is always just great, there's always money in your pocket, your car never breaks down. What is there to talk about?"
+I decided to email Alva Noë;, a professor at Berkeley University and a baseball fan, for his opinion. "==Hardly a day goes by that== I don't wake up and ==run through== the reasons that this [robo-umpires] is such a terrible idea," he replied. He later told me, "This is part of ==a movement to== use ==algorithms== to take the hard choices of living out of life." Perhaps he's right. We watch baseball to kill time, not to maximize it. Some players I have met ==take a dissenting stance toward== the robots too, believing that accuracy is not the answer. According to Joe Russo, who plays for a New Jersey team, "With technology, people just want everything to be perfect. That's not reality. I think perfect would be ==weird==. Your teams are always winning, work is always just great, there's always money in your pocket, your car never ==breaks down==. What is there to talk about?"
 
 * strike: a strike is when the batter swings at a ball and misses or when the batter does not swing at a ball that passes through the strike zone.
-
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -74,30 +73,46 @@ I decided to email Alva Noë;, a professor at Berkeley University and a baseball
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | judgment call | 凭判断做出的决定 | Previously, calling a strike was a **judgment call** on the part of the umpire. | 1 |
+| personal abuse | 人身攻击; 言语辱骂 | you must never shout **personal abuse** at them | 0 |
 | vehicle for ... | ... 的载体 | But while all of these were ruled out as potential fixes, ABS was seen as a perfect **vehicle for** change. | 1 |
+| animating force | 核心驱动力; 生命力所在 | the strike zone has been the game's **animating force** | 0 |
+| potential fixes | 潜在的解决方案; 可能的补救措施 | Sword's team brainstormed **potential fixes**. | 0 |
+| a movement to ... | 一场旨在...的运动; ...的趋势 | This is part of **a movement to** use algorithms | 0 |
+| a certain discretion | 一定的自由裁量权; 某种酌情权 | Historically, **a certain discretion** has been appreciated. | 0 |
+| the boundaries of ... | ...的边界; ...的界限 | **The boundaries of** action are precise | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | rule out | 排除 | But while all of these were **ruled out** as potential fixes, ABS was seen as a perfect vehicle for change. | 0 |
 | kill time | 消磨时间 | We watch baseball to **kill time**, not to maximize it. | 0 |
+| break down | 出故障; 抛锚 | your car never **breaks down**. | 0 |
 | call on ... | 呼吁 ... | Previously, calling a strike was a judgment **call on** the part of the umpire. | 1 |
 | look like ... | 看起来像 ... | The contraption **looked like** a large black pizza box with one glowing green eye; it was mounted above the press stand. | 0 |
 | deal with ... | 涉及 ... | But these applications **deal with** something physical: bases, lines, goals. | 0 |
+| be seen as ... | 被视作...; 被看作... | ABS **was seen as** a perfect vehicle for change. | 0 |
+| change with ... | 随 ... 而改变 | Over time, as baseball evolves, ABS can allow the zone to **change with** it." | 0 |
+| run through ... | 逐一梳理; 快速列举 | wake up and **run through** the reasons | 0 |
 | compare with ... | 与 ... 比较 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
-| (be) changed with | 随 ... 而改变 | Over time, as baseball evolves, ABS can allow the zone to **change with** it." | 0 |
 | move away from ... | 远离 ... | "In the past twenty years, sports have **moved away from** judgment calls. | 0 |
-| (be) tasked with ... | 被委派负责 ... | The executive **tasked with** running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. | 0 |
-| (be) in charge of ... | 负责 ... | The executive tasked with running the experiment for MLB is Morgan Sword, who's **in charge of** baseball operations. | 1 |
-| (be) compared with ... | 与 ... 相比的 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
+| be in charge of ... | 负责 ... | The executive tasked with running the experiment for MLB is Morgan Sword, who's **in charge of** baseball operations. | 1 |
+| take place over ... | 围绕...发生; 因...而产生争执 | countless arguments between a team's manager and the umpire have **taken place over** its boundaries | 0 |
+| be terrified of ... | 极度害怕...; 对...感到恐惧 | executives **are terrified of** losing younger fans | 0 |
 | tweak the dimensions of ... | 微调 ... 的尺寸 | In response, MLB decided to **tweak the dimensions of** the zone, and the following year the consensus was that ABS is profoundly consistent. | 0 |
+| take a dissenting stance toward ... | 对...持反对立场; 对...抱异议态度 | Some players I have met **take a dissenting stance toward** the robots too | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | over time | 随着时间推移 | **Over time**, as baseball evolves, ABS can allow the zone to change with it." | 1 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | for example | 例如 | Tennis has Hawk-Eye (for line calls, **for example**). | 0 |
+| in response | 作为回应; 对此 | **In response**, MLB decided to tweak the dimensions of the zone | 0 |
+| as designed | 按设计要求; 如预期的那样 | ABS works **as designed** | 0 |
+| tasked with ... | 被委派负责 ... | The executive **tasked with** running the experiment for MLB is Morgan Sword, who's in charge of baseball operations. | 0 |
+| shaped like ... | 形状像...的; 呈...形状的 | or something **shaped like** Texas. | 0 |
+| compared with ... | 与 ... 相比的 | Some pitchers have complained that, **compared with** a human's, the robot's strike zone seems too precise. | 0 |
+| referred to as ... | 被称作...的; 被称为...的 | often **referred to as** the 'robo-umpire'. | 0 |
+| on the part of ... | 在...方面; 由...做出的 | calling a strike was a judgment call **on the part of** the umpire. | 0 |
+| precise to within ... | 精确到...以内 | the device is near-perfect, **precise to within** fractions of an inch. | 0 |
+| as has been the case with ... | 正如...的情况一样; ...也是如此 | **as has been the case with** horse racing and boxing. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -105,6 +120,9 @@ I decided to email Alva Noë;, a professor at Berkeley University and a baseball
 | take AAA out of BBB | 把 AAA 从 BBB 中取出 | He later told me, "This is part of a movement to use algorithms to **take the hard choices of living out of** life." Perhaps he's right. | 0 |
 | this is not the case | 并非如此 | **This is not the case** with ABS and the strike zone. | 0 |
 | stretch from AAA to BBB | 从 AAA 延伸到 BBB | Even if the batter does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen inches wide, **stretching from the batter's knees to** the middle of his chest) is considered a strike. | 1 |
+| the consensus is that ... | 普遍共识是...; 大家一致认为... | **the consensus was that** ABS is profoundly consistent. | 0 |
+| hardly a day goes by that ... | 几乎没有一天不...; 几乎每天都会... | **Hardly a day goes by that** I don't wake up and run through the reasons | 0 |
+| the question is whether AAA or BBB | 问题在于是AAA还是BBB | But **the question is whether** controversy is worth reducing, **or whether** it is the sign of a human hand. | 0 |
 
 # 同义改写
 

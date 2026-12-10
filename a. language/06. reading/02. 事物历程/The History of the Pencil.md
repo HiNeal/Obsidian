@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/02. 事物历程/The History of the Pencil/audio/The History of the Pencil.mp3]]
 
-(A) Pencils have existed for millennia. It is known that the ancient Egyptians, Greeks and Romans all used small pieces of metal as writing instruments, and that 14th-century European artists made ==pale== grey ==drawings== with thin ==rods== of ==lead==, silver or ==zinc==. It is, however, generally accepted that the history of the modern pencil began in the 16th century, in the hilly, rural county of Cumberland in north-west England.
+(A) Pencils have existed for millennia. ==It is known that== the ancient Egyptians, Greeks and Romans all used small pieces of metal as writing instruments, and that 14th-century European artists made ==pale== grey ==drawings== with thin ==rods== of ==lead==, silver or ==zinc==. It is, however, generally accepted that the history of the modern pencil began in the 16th century, in the hilly, rural county of Cumberland in north-west England.
 
-(B) Some time before 1565, an enormous ==deposit== of the soft, dark grey ==mineral== now known as ==graphite== was discovered in the Borrowdale district of the county. Then, as now, Cumberland was a farming area, and the ==locals== found the mineral useful for marking their ==sheep== so ==they== could identify the ones that belonged to ==them==. It was thought to be a form of lead, and so was ==referred== to as ==plumbago==, a ==term== deriving from the Latin name for that element. However, the mineral was later identified as a form of carbon, and in 1789 the German geologist Abraham Gottlob Werner renamed it graphite, a word based on the ancient Greek grapho, meaning ‘draw’ or ‘write’.
+(B) Some time before 1565, an enormous ==deposit== of the soft, dark grey ==mineral== now known as ==graphite== was discovered in the Borrowdale district of the county. Then, as now, Cumberland was a farming area, and the ==locals== found the mineral useful for marking their ==sheep== so ==they== could identify the ones that belonged to ==them==. It ==was thought to be== ==a form of== lead, and so was ==referred== to as ==plumbago==, a ==term== ==deriving from== the Latin name for that element. However, the mineral was later identified as a form of carbon, and in 1789 the German geologist Abraham Gottlob Werner renamed it graphite, a word ==based on== the ancient Greek grapho, meaning ‘draw’ or ‘write’.
 
-(C) The graphite found at Borrowdale was extremely ==dense== and it could easily be ==sawn== into sticks to be used for marking, writing or drawing. But because graphite is also soft, it requires some form of ==encasement== around it, and so the sticks were initially wrapped in ==string== for stability and ease of use. The news of the ==usefulness== of these early pencils spread far and wide, attracting the attention of artists throughout Europe.
+(C) The graphite found at Borrowdale was extremely ==dense== and it could easily be ==sawn== into sticks to be used for marking, writing or drawing. But because graphite is also soft, it requires some form of ==encasement== around it, and so the sticks were initially wrapped in ==string== for stability and ==ease of use==. The news of the ==usefulness== of these early pencils ==spread far and wide==, ==attracting the attention of== artists throughout Europe.
 
-(D) In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved ideal for ==lining== the ==moulds== used in the making of ==cannon== balls. The mines were therefore taken over by the government, which guarded and periodically ==flooded== them to prevent ==theft==. Because of this, there were ==occasions== when supplies for use in pencils had to be ==smuggled out== in secret. Nevertheless, England still became the centre of a thriving pencil-making industry.
+(D) In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved ideal for ==lining== the ==moulds== used in the making of ==cannon== balls. The mines were therefore taken over by the government, which guarded and periodically ==flooded== them to prevent ==theft==. Because of this, there were ==occasions== when supplies for use in pencils had to be ==smuggled out== ==in secret==. Nevertheless, England still became the centre of a thriving pencil-making industry.
 
-(E) Although ==deposits== of graphite existed in other parts of the world, they were not of the same ==exceptional== ==purity== and quality as Borrowdale graphite, and had to be ==crushed== to a ==powder== to get rid of the ==impurities==. England therefore continued to enjoy a monopoly on the production of pencils until a method of ==reconstituting== the graphite powder could be found. English pencils continued to be made with sticks cut from pure Borrowdale graphite into the 1860s, after which the design was modified. The town of Keswick, close to the Cumberland graphite find, still manufactures pencils today, the factory also being the location of the Cumberland pencil museum
+(E) Although ==deposits== of graphite existed in other parts of the world, they were not of ==the same== ==exceptional== ==purity== and quality as Borrowdale graphite, and had to be ==crushed== to a ==powder== to get rid of the ==impurities==. England therefore continued to ==enjoy a monopoly on== the production of pencils until ==a method of== ==reconstituting== the graphite powder could be found. English pencils continued to be made with sticks cut from pure Borrowdale graphite into the 1860s, ==after which== the design was modified. The town of Keswick, close to the Cumberland graphite find, still manufactures pencils today, the factory also being the location of the Cumberland pencil museum
 
-(F) Experimentation in pencil production was widespread across Europe during the 16th and 17th centuries. Around 1560, an Italian couple named Simonio and Lyndiana Bernacotti made what are probably the first blueprints for the modern, wood-encased pencil. Their concept involved the ==hollowing== out of a stick of ==juniper== wood, and placing a stick of graphite inside. Shortly thereafter, a superior technique to that of the Bernacottis was ==adopted==: two wooden halves were carved, a graphite stick inserted, and the halves then ==glued== together — essentially the same method in use to this day.
+(F) Experimentation in pencil production was widespread across Europe during the 16th and 17th centuries. Around 1560, an Italian couple named Simonio and Lyndiana Bernacotti made what are probably the first blueprints for the modern, wood-encased pencil. Their concept involved the ==hollowing== out of a stick of ==juniper== wood, and placing a stick of graphite inside. ==Shortly thereafter==, a superior technique to that of the Bernacottis was ==adopted==: two wooden halves were carved, a graphite stick inserted, and the halves then ==glued== together — essentially the same method in use ==to this day==.
 
-(G) The first attempt to manufacture graphite sticks from powdered graphite was in Nuremberg, Germany, in 1662, using a mixture of graphite together with the elements ==sulphur== and ==antimony==.
+(G) The first attempt to manufacture graphite sticks from powdered graphite was in Nuremberg, Germany, in 1662, using ==a mixture of== graphite together with the elements ==sulphur== and ==antimony==.
 
-(H) Today, pencils are manufactured around the world, using graphite from a ==number== of sources. Most manufacturers use a mix of graphite and clay as the core of their pencils. Each of these ==substances== is ground into a fine powder, which goes on to be cleaned in order to remove any ==impurities==. After the two types of powders have been dried, they are mixed ==together== using water. The amount of clay added to the mixture depends on how hard the pencil is intended to be — higher proportions of clay will make the pencil harder — and the amount of time spent grinding the mixture determines the quality of the core. The graphite-clay mixture is then shaped into long sticks, and after drying these are heated in a kiln to 1,200°C. In the next step in the process, the graphite-clay sticks are ==immersed== in melted wax, which is absorbed into the mixture and helps to make it write more smoothly. In the next stage, the manufacturers use thin ==planks== of cedar wood or juniper wood. Several long parallel ==grooves== are cut into the planks, and the graphite-clay sticks are inserted into these. A second plank which has been prepared in the same way is then glued on top. The whole ==assembly== is then cut into separate pencils. The outside may then be ==varnished==, retaining the natural colour of the wood, or painted in different colours.
-
+(H) Today, pencils are manufactured around the world, using graphite from a ==number== of sources. Most manufacturers use a mix of graphite and clay as the core of their pencils. Each of these ==substances== ==is ground into== a fine powder, which ==goes on to== be cleaned in order to remove any ==impurities==. After the two types of powders have been dried, they are mixed ==together== using water. The amount of clay added to the mixture depends on how hard the pencil ==is intended to== be — higher proportions of clay will make the pencil harder — and the amount of time spent grinding the mixture determines the quality of the core. The graphite-clay mixture is then shaped into long sticks, and after drying these are heated in a kiln to 1,200°C. In the next step in the process, the graphite-clay sticks ==are immersed in== melted wax, which is absorbed into the mixture and helps to make it write more smoothly. In the next stage, the manufacturers use thin ==planks== of cedar wood or juniper wood. Several long parallel ==grooves== are cut into the planks, and the graphite-clay sticks are inserted into these. A second plank which has been prepared ==in the same way== is then glued on top. The whole ==assembly== is then cut into separate pencils. The outside may then be ==varnished==, retaining the natural colour of the wood, or painted in different colours.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -71,21 +70,45 @@
 
 # 短语
 
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| ease of use | 易用性; 使用方便 | wrapped in string for stability and **ease of use** | 0 |
+| a form of ... | 一种...; ...的一种形式 | It was thought to be **a form of** lead | 0 |
+| a method of ... | 一种...的方法 | until **a method of** reconstituting the graphite powder could be found | 0 |
+| a mixture of ... | ...的混合物 | using **a mixture of** graphite together with the elements | 0 |
+
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| go on to ... | 继而...; 接着做... | which **goes on to** be cleaned in order to remove any impurities | 0 |
 | get rid of ... | 消除 ... | Although deposits of graphite existed in other parts of the world, they were not of the same exceptional purity and quality as Borrowdale graphite, and had to be crushed to a powder to **get rid of** the impurities. | 0 |
 | smuggle ... out | 把 ... 偷运出去 | Because of this, there were occasions when supplies for use in pencils had to be **smuggled out** in secret. | 0 |
-| (be) ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
-| (be) superior to ... | 优于 ... 的 | Shortly thereafter, a **superior technique to** that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day. | 0 |
-| (be) referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
+| be ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
+| be ground into ... | 被研磨成... | Each of these substances **is ground into** a fine powder | 0 |
+| be intended to ... | 旨在...; 预定要...; 打算使... | how hard the pencil **is intended to** be | 0 |
+| be immersed in ... | 被浸入...中; 浸泡于... | the graphite-clay sticks **are immersed in** melted wax | 0 |
+| spread far and wide | 广泛传播; 传遍四方 | The news of the usefulness of these early pencils **spread far and wide** | 0 |
+| be thought to be ... | 被认为是... | It **was thought to be** a form of lead | 0 |
+| be referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
+| enjoy a monopoly on ... | 对...享有垄断权; 独占... | continued to **enjoy a monopoly on** the production of pencils | 0 |
+| attract the attention of ... | 引起...的注意; 吸引...的关注 | **attracting the attention of** artists throughout Europe | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| in secret | 秘密地; 暗中 | had to be smuggled out **in secret** | 0 |
+| to this day | 直到今天; 至今 | essentially the same method in use **to this day** | 0 |
+| based on ... | 以...为基础的; 基于...的 | a word **based on** the ancient Greek grapho | 0 |
 | for use in ... | 用于 ... 之中 | Because of this, there were occasions when supplies **for use in** pencils had to be smuggled out in secret. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| superior to ... | 优于 ... 的 | Shortly thereafter, a **superior technique to** that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day. | 0 |
+| after which ... | 在那之后...; 此后... | into the 1860s, **after which** the design was modified | 0 |
+| in the same way | 以同样的方式; 同样地 | which has been prepared **in the same way** | 0 |
+| deriving from ... | 源于...的; 衍生自...的 | a term **deriving from** the Latin name for that element | 0 |
+| shortly thereafter | 此后不久; 紧接着 | **Shortly thereafter**, a superior technique to that of the Bernacottis was adopted | 0 |
 | particularly for ... | 尤其是对于 ... | In England, the government soon realised the value of the Borrowdale find, **particularly for** national defence purposes, because graphite proved ideal for lining the moulds used in the making of cannon balls. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the same AAA as BBB | 与BBB相同的AAA | they were not of **the same** exceptional purity and quality **as** Borrowdale graphite | 0 |
+| it is known that ... | 众所周知...; 人们知道... | **It is known that** the ancient Egyptians, Greeks and Romans all used small pieces of metal | 0 |
 
 # 同义改写
 

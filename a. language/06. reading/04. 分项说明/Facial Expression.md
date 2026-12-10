@@ -2,22 +2,21 @@
 
 ![[20. resource/06. reading/04. 分项说明/Facial Expression/audio/Facial Expression.mp3]]
 
-A facial expression is one or more motions or positions of the muscles in the skin. These movements convey the emotional state of the individual to observers. Facial expressions are a form of nonverbal communication. They are a primary means of conveying social information among humans, but also ==occur== in most other mammals and some other animal species. Facial expressions and their ==significance== in the ==perceiver== can, to some extent, ==vary== between cultures with evidence from descriptions in the works of Charles Darwin.
+A facial expression is one or more motions or positions of the muscles in the skin. These movements convey the emotional state of the individual to observers. Facial expressions are ==a form of== nonverbal communication. They are ==a primary means of== conveying social information among humans, but also ==occur== in most other mammals and some other animal species. Facial expressions and their ==significance== in the ==perceiver== can, to some extent, ==vary== between cultures ==with evidence from== descriptions in the works of Charles Darwin.
 
-B Human can adopt a facial expression to read as a ==voluntary== action. However, because expressions are closely tied to emotion, they are more often ==involuntary==. It can be nearly impossible to avoid ==expressions== for ==certain== emotions, even when it would be strongly ==desirable== to do so; a person who is trying to avoid ==insulting== an individual he or she finds highly unattractive might, nevertheless, show a brief expression of ==disgust== before being able to ==reassume== a ==neutral== expression. Microexpressions are one example of this phenomenon. The close link between emotion and expression can also work in the other direction; it has been observed that ==voluntarily== ==assuming== an expression can actually cause the ==associated== emotion.
+B Human can adopt a facial expression to read as a ==voluntary== action. However, because expressions are closely tied to emotion, they are more often ==involuntary==. It can be nearly impossible to avoid ==expressions== for ==certain== emotions, even when it would be strongly ==desirable== to do so; a person who is trying to avoid ==insulting== an individual he or she finds highly unattractive might, nevertheless, show a brief expression of ==disgust== before being able to ==reassume== a ==neutral== expression. Microexpressions are one example of this phenomenon. The close link between emotion and expression can also work ==in the other direction==; ==it has been observed that== ==voluntarily== ==assuming== an expression can actually cause the ==associated== emotion.
 
-C Some expression can be accurately ==interpreted== even between members of different species-anger and extreme ==contentment== being the primary examples. Others, however, are difficult to interpret even in familiar individuals. For instance, disgust and fear can be ==tough== to ==tell apart==. Because faces have only a limited range of movement, expressions ==rely== upon ==fairly== minuscule differences ==in the proportion== and relative position of facial features, and reading them requires considerable sensitivity to some. Some faces are often falsely read as expressing some emotion, even when they are ==neutral==, because their ==proportions== ==naturally== resemble those another face would temporarily assume when emoting.
+C Some expression can be accurately ==interpreted== even between members of different species-anger and extreme ==contentment== being the primary examples. Others, however, are difficult to interpret even in familiar individuals. For instance, disgust and fear can be ==tough== to ==tell apart==. Because faces have only ==a limited range of== movement, expressions ==rely upon== ==fairly== minuscule differences ==in the proportion== and relative position of facial features, and reading them requires considerable ==sensitivity to== some. Some faces are often falsely read as expressing some emotion, even when they are ==neutral==, because their ==proportions== ==naturally== resemble those another face would temporarily assume when emoting.
 
-D Also, a person’s eyes reveal much about how they are feeling, or what they are thinking. ==Blink== rate can reveal how nervous or at ease a person may be. Research by Boston College professor Joe Tecce suggests that stress levels are revealed by blink rates. He supports his data with ==statistics== on the relation between the blink rates of ==presidential== candidates and their success in their races. Tecce claims that the faster blinker in the presidential debates has lost every election since 1980. Though Tecce’s data is interesting, it is important to ==recognize== that non-verbal communication is multi-channeled, and focusing on only one aspect is ==reckless==. Nervousness can also be ==measured== by examining each candidates' ==perspiration==, eye contact and ==stiffness==.
+D Also, a person’s eyes reveal much about how they are feeling, or what they are thinking. ==Blink== rate can reveal how nervous or ==at ease== a person may be. Research by Boston College professor Joe Tecce suggests that stress levels are revealed by blink rates. He supports his data with ==statistics== on ==the relation between== the blink rates of ==presidential== candidates and their success in their races. Tecce claims that the faster blinker in the presidential debates has lost every election since 1980. Though Tecce’s data is interesting, ==it is important to recognize that== non-verbal communication is multi-channeled, and focusing on only one aspect is ==reckless==. Nervousness can also ==be measured by== examining each candidates' ==perspiration==, eye contact and ==stiffness==.
 
-E As Charles Darwin noted in his book The Expression of the Emotions in Man and Animals: the young and the old of widely different ==races==, both with man and animals, express the same ==state of mind== by the same movements. Still, up to the mid-20th century most anthropologists believed that facial expressions were ==entirely== learned and could therefore differ among cultures. Studies ==conducted== in the 1960s by Paul Ekman eventually supported Darwin’s belief to a large degree.
+E As Charles Darwin noted in his book The Expression of the Emotions in Man and Animals: the young and the old of widely different ==races==, both with man and animals, express the same ==state of mind== by the same movements. Still, up to the mid-20th century most anthropologists believed that facial expressions were ==entirely== learned and could therefore differ among cultures. Studies ==conducted== in the 1960s by Paul Ekman eventually supported Darwin’s belief ==to a large degree==.
 
-F Ekman’s work on facial expressions had its starting point in the work of psychologist Silvan Tomkins. Ekman showed that ==contrary== to the belief of some anthropologists including Margaret Mead, facial expressions of emotion are not culturally ==determined==, but universal across human cultures. The South Fore people of New Guinea were chosen as subjects for one such survey. The study consisted of 189 adults and 130 children from among a very isolated population, as well as twenty three members of the culture who lived a less isolated lifestyle as a control group. Participants were told a story that described one particular emotion; they were then shown three pictures (two for children) of facial expressions and asked to match the picture which expressed the story’s emotion.
+F Ekman’s work on facial expressions had its starting point in the work of psychologist Silvan Tomkins. Ekman showed that ==contrary to== the belief of some anthropologists including Margaret Mead, facial expressions of emotion are not culturally ==determined==, but universal across human cultures. The South Fore people of New Guinea ==were chosen as== subjects for one such survey. The study ==consisted of== 189 adults and 130 children from among a very isolated population, as well as twenty three members of the culture who lived a less isolated lifestyle as a control group. Participants were told a story that described one particular emotion; they were then shown three pictures (two for children) of facial expressions and asked to match the picture which expressed the story’s emotion.
 
-G While the isolated South Fore people could identify emotions with the same accuracy as the non-isolated control group, problems associated with the study include the fact that both fear and surprise were constantly misidentified. The study concluded that certain facial expressions ==correspond== to particular emotions and can not be covered, ==regardless of== cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream.
+G While the isolated South Fore people could identify emotions ==with the same== accuracy as the non-isolated control group, problems ==associated with== the study include the fact that both fear and surprise were constantly misidentified. The study concluded that certain facial expressions ==correspond== to particular emotions and can not be covered, ==regardless of== cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream.
 
-H Expressions Ekman found to be universal included those indicating ==anger==, disgust, fear, joy, sadness, and surprise (note that none of these emotions has a ==definitive== social ==component==, such as shame, pride, or ==schadenfreude==). Findings on ==contempt== (which is social) are less clear, though there is at least some ==preliminary== evidence that this emotion and its expression are universally ==recognized==. This may suggest that the facial expressions are largely related to the mind and each parts on the face can express specific emotion.
-
+H Expressions Ekman found to be universal included those indicating ==anger==, disgust, fear, joy, sadness, and surprise (note that none of these emotions has a ==definitive== social ==component==, such as shame, pride, or ==schadenfreude==). Findings on ==contempt== (which is social) are less clear, though there is at least some ==preliminary evidence that== this emotion and its expression are universally ==recognized==. This may suggest that the facial expressions ==are largely related to== the mind and each parts on the face can express specific emotion.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -72,24 +71,44 @@ H Expressions Ekman found to be universal included those indicating ==anger==, d
 | --- | --- | --- | --- |
 | 10 degrees | 十度 | Studies conducted in the 1960s by Paul Ekman eventually supported Darwin’s belief to a large **degree**. | 0 |
 | state of mind | 心理状态, 心境 | As Charles Darwin noted in his book The Expression of the Emotions in Man and Animals: the young and the old of widely different races, both with man and animals, express the same **state of mind** by the same movements. | 0 |
+| a form of ... | 一种...的形式 | Facial expressions are **a form of** nonverbal communication. | 0 |
 | starting point | 起点 | F Ekman’s work on facial expressions had its **starting point** in the work of psychologist Silvan Tomkins. | 0 |
 | example of ... | ... 的例子 | Microexpressions are one **example of** this phenomenon. | 0 |
+| sensitivity to ... | 对...的敏感度; 对...的敏锐感知 | reading them requires considerable **sensitivity to** some. | 0 |
+| a primary means of ... | 一种主要的...手段; 一种主要的...方式 | They are **a primary means of** conveying social information among humans | 0 |
+| preliminary evidence that ... | 表明...的初步证据 | there is at least some **preliminary evidence that** this emotion and its expression are universally recognized. | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | tell apart | 区分, 辨别 | For instance, disgust and fear can be tough to **tell apart**. | 0 |
 | work on ... | 致力于 ... | F Ekman’s **work on** facial expressions had its starting point in the work of psychologist Silvan Tomkins. | 1 |
-| (be) tied to ... | 与 ... 挂钩的 | However, because expressions are closely **tied to** emotion, they are more often involuntary. | 0 |
+| rely upon ... | 依赖...; 依靠... | expressions **rely upon** fairly minuscule differences in the proportion and relative position of facial features | 0 |
+| be tied to ... | 与 ... 挂钩的 | However, because expressions are closely **tied to** emotion, they are more often involuntary. | 0 |
+| consist of ... | 由...组成; 包含... | The study **consisted of** 189 adults and 130 children from among a very isolated population | 0 |
+| be chosen as ... | 被选为...; 被挑选作为... | The South Fore people of New Guinea **were chosen as** subjects for one such survey. | 0 |
 | correspond to ... | 对应于 ... | The study concluded that certain facial expressions **correspond to** particular emotions and can not be covered, regardless of cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream. | 0 |
+| be related to ... | 与...有关; 与...相关联 | the facial expressions **are** largely **related to** the mind | 0 |
+| be measured by ... | 通过...来衡量; 用...来测量 | Nervousness can also **be measured by** examining each candidates' perspiration | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| at ease | 自在; 放松; 从容 | Blink rate can reveal how nervous or **at ease** a person may be. | 0 |
 | for certain | 确切地 | It can be nearly impossible to avoid expressions **for certain** emotions, even when it would be strongly desirable to do so; a person who is trying to avoid insulting an individual he or she finds highly unattractive might, nevertheless, show a brief expression of disgust before being able to reassume a neutral expression. | 0 |
 | to some extent | 在一定程度上 | Facial expressions and their significance in the perceiver can, **to some extent**, vary between cultures with evidence from descriptions in the works of Charles Darwin. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| contrary to ... | 与...相反 | Ekman showed that **contrary to** the belief of some anthropologists | 0 |
 | regardless of ... | 不管 ... | The study concluded that certain facial expressions correspond to particular emotions and can not be covered, **regardless of** cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream. | 0 |
+| to a large degree | 在很大程度上 | eventually supported Darwin’s belief **to a large degree**. | 0 |
+| associated with ... | 与...相关的 | problems **associated with** the study include the fact that | 0 |
+| with evidence from ... | 有来自...的证据; 根据...的证据 | vary between cultures **with evidence from** descriptions in the works of Charles Darwin. | 0 |
+| in the other direction | 朝相反方向; 反向地 | The close link between emotion and expression can also work **in the other direction** | 0 |
+| a limited range of ... | 有限范围的...; 有限的... | Because faces have only **a limited range of** movement | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| with the same AAA as BBB | 以与BBB相同的AAA; 具有与BBB同样的AAA | identify emotions **with the same** accuracy **as** the non-isolated control group | 0 |
+| it has been observed that ... | 据观察...; 人们已经观察到... | **it has been observed that** voluntarily assuming an expression can actually cause the associated emotion. | 0 |
+| the relation between AAA and BBB | AAA与BBB之间的关系 | statistics on **the relation between** the blink rates of presidential candidates **and** their success in their races. | 0 |
+| it is important to recognize that ... | 重要的是要认识到... | **it is important to recognize that** non-verbal communication is multi-channeled | 0 |
 
 # 同义改写
 

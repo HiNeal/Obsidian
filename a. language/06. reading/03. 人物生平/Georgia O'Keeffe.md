@@ -2,30 +2,29 @@
 
 ![[20. resource/06. reading/03. 人物生平/Georgia O'Keeffe/audio/Georgia O'Keeffe.mp3]]
 
-For seven decades, Georgia O'Keeffe (1887-1986) was a major ==figure== in American art. Remarkably, she ==remained== independent from ==shifting== art trends and her work stayed true to her own vision, which was based on finding the essential, abstract ==forms== in nature. With ==exceptionally== ==keen== powers of observation and great ==finesse== with a ==paintbrush==, she recorded ==subtle== ==nuances== of colour, shape, and light that ==enlivened== her paintings and attracted a wide audience.
+For seven decades, Georgia O'Keeffe (1887-1986) was ==a major figure in== American art. Remarkably, she ==remained independent from== ==shifting== art trends and her work stayed true to her own vision, which was based on finding the essential, abstract ==forms== in nature. With ==exceptionally== ==keen== ==powers of observation== and great ==finesse== with a ==paintbrush==, she recorded ==subtle nuances of== colour, shape, and light that ==enlivened== her paintings and attracted a wide audience.
 
-Born in 1887 near Sun Prairie, ==Wisconsin== to ==cattle breeders== Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six ==siblings==. By the time she graduated from high school in 1905, she had determined to make her way as an artist. She studied the techniques of traditional painting at the Art Institute of Chicago school (1905) and the Art Students League of New York (1907-8). After attending university and then training college, she became an art teacher and taught in elementary schools, high schools, and colleges in ==Virginia==, Texas, and South Carolina from 1911 to 1918.
+Born in 1887 near Sun Prairie, ==Wisconsin== to ==cattle breeders== Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six ==siblings==. ==By the time== she graduated from high school in 1905, she had determined to make her way as an artist. She studied the techniques of traditional painting at the Art Institute of Chicago school (1905) and the Art Students League of New York (1907-8). After attending university and then training college, she became an art teacher and taught in elementary schools, high schools, and colleges in ==Virginia==, Texas, and South Carolina from 1911 to 1918.
 
-During this period, O'Keeffe began to experiment with creating abstract ==compositions== in charcoal, and produced a series of innovative drawings that led her art in a new direction. She sent some of these drawings to a friend in New York, who showed them to art collector and photographer Alfred Stieglitz in January 1916. Stieglitz was impressed, and exhibited the drawings later that year at his gallery on Fifth Avenue, New York City, where the works of many ==avant-garde== artists and photographers were introduced to the American public.
+During this period, O'Keeffe began to ==experiment with== creating abstract ==compositions== in charcoal, and produced ==a series of== innovative drawings that led her art in a new direction. She sent some of these drawings to a friend in New York, who showed them to art collector and photographer Alfred Stieglitz in January 1916. Stieglitz was impressed, and exhibited the drawings later that year at his gallery on Fifth Avenue, New York City, where the works of many ==avant-garde== artists and photographers were introduced to the American public.
 
 With Stieglitz's encouragement and promise of financial support, O'Keeffe arrived in New York in June 1918 to begin a career as an artist. For the next three decades, Stieglitz ==vigorously== ==promoted== her work in twenty-two solo exhibitions and numerous group ==installations==. The two were married in 1924. The ==ups and downs== of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white ==portraits== of O'Keeffe, taken ==over the course== of twenty years (1917-37).
 
-By the mid-1920s, O'Keeffe was recognized as one of America's most important and successful artists, widely known for the ==architectural== pictures that dramatically depict the ==soaring== ==skyscrapers== of New York. But most often, she painted ==botanical== ==subjects==, inspired by annual trips to the Stieglitz family summer home. In her ==magnified== images depicting flowers, begun in 1924, O'Keeffe brings the viewer right into the picture.
+By the mid-1920s, O'Keeffe ==was recognized as== one of America's most important and successful artists, ==widely known for== the ==architectural== pictures that dramatically depict the ==soaring== ==skyscrapers== of New York. But most often, she painted ==botanical== ==subjects==, ==inspired by== annual trips to the Stieglitz family summer home. In her ==magnified== images depicting flowers, begun in 1924, O'Keeffe brings the viewer right into the picture.
 
 ==Enlarging== the tiniest details to fill an entire ==metre-wide== canvas emphasized their shapes and lines and made them appear abstract. Such ==daring== compositions helped establish O'Keeffe's reputation as an innovative ==modernist==.
 
-In 1929, O'Keeffe made her first ==extended== trip to the state of New Mexico. It was a visit that had a lasting impact on her life, and an ==immediate== effect on her work. Over the next two decades she made almost annual trips to New Mexico, staying up to six months there, painting in relative ==solitude==, then returning to New York each winter to exhibit the new work at Stieglitz's gallery. This pattern continued until she moved permanently to New Mexico in 1949.
+In 1929, O'Keeffe made her first ==extended== trip to the state of New Mexico. ==It was== a visit that ==had a lasting impact on== her life, and an ==immediate== effect on her work. Over the next two decades she made almost annual trips to New Mexico, staying up to six months there, painting ==in relative solitude==, then returning to New York each winter to exhibit the new work at Stieglitz's gallery. This pattern continued until she moved permanently to New Mexico in 1949.
 
-There, O'Keeffe found new ==inspiration==: at first, it was the numerous ==sun-bleached== bones she came across in the state's ==rugged== terrain that ==sparked== her imagination. Two of her earliest and most celebrated Southwestern paintings ==exquisitely== ==reproduce== a cow skull's ==weathered== surfaces, ==jagged== edges, and irregular ==openings==. Later, she also explored another ==variation== on this theme in her large series of Pelvis pictures, which focused on the contrasts between ==convex== and ==concave== surfaces, and ==solid== and open spaces.
+There, O'Keeffe found new ==inspiration==: at first, it was the numerous ==sun-bleached== bones she ==came across== in the state's ==rugged== terrain that ==sparked her imagination==. Two of her earliest and most celebrated Southwestern paintings ==exquisitely== ==reproduce== a cow skull's ==weathered== surfaces, ==jagged== edges, and irregular ==openings==. Later, she also explored another ==variation== on this theme in her large series of Pelvis pictures, which focused on the contrasts between ==convex== and ==concave== surfaces, and ==solid== and open spaces.
 
 However, it was the region's spectacular landscape, with its unusual geological formations, vivid colours, ==clarity== of light, and ==exotic== vegetation, that held the artist's imagination for more than four decades. Often, she painted the rocks, ==cliffs==, and mountains in ==striking== close-up, just as she had done with her botanical subjects.
 
-O'Keeffe eventually owned two homes in New Mexico - the first, her summer ==retreat== at Ghost Ranch, was ==nestled== beneath 200-metre cliffs, ==while the second==, used as her winter residence, was in the small town of Abiquiú. While both locales provided a wealth of imagery for her paintings, one feature of the Abiquiú house - the large walled ==patio== with its black door - was particularly ==inspirational==. In more than thirty pictures between 1946 and 1960, she ==reinvented== the patio into an abstract arrangement of ==geometric== shapes.
+O'Keeffe eventually owned two homes in New Mexico - the first, her summer ==retreat== at Ghost Ranch, was ==nestled== beneath 200-metre cliffs, ==while the second==, ==used as== her winter residence, was in the small town of Abiquiú. While both locales provided a wealth of imagery for her paintings, one feature of the Abiquiú house - the large walled ==patio== with its black door - was particularly ==inspirational==. In more than thirty pictures between 1946 and 1960, she ==reinvented== the patio into an abstract arrangement of ==geometric== shapes.
 
-From the 1950s into the 1970s, O'Keeffe travelled widely, making trips to Asia, the Middle East, and Europe. Flying in ==planes== inspired her last two major series - ==aerial== views of rivers and expansive paintings of the sky viewed from just above clouds. In both series, O'Keeffe increased the size of her ==canvases==, sometimes to ==mural== ==proportions==, reflecting perhaps her newly expanded view of the world. When in 1965 she successfully translated one of her cloud ==motifs== to a monumental ==canvas== measuring 6 metres in length (with the help of assistants), it was an enormous challenge and a special ==feat== for an artist nearing eighty years of age.
+From the 1950s into the 1970s, O'Keeffe travelled widely, making trips to Asia, the Middle East, and Europe. Flying in ==planes== inspired her last two major series - ==aerial== views of rivers and expansive paintings of the sky viewed from just above clouds. In both series, O'Keeffe increased the size of her ==canvases==, sometimes to ==mural== ==proportions==, reflecting perhaps her newly expanded view of the world. When in 1965 she successfully ==translated== one of her cloud ==motifs== to a monumental ==canvas== measuring 6 metres in length (==with the help of== assistants), it was an enormous challenge and a special ==feat== for an artist nearing eighty years of age.
 
-The last two decades of the artist's life were ==relatively== ==unproductive== as ill health and ==blindness== ==hindered== her ability to work. O'Keeffe died in 1986 at the age of ninety-eight, but her rich ==legacy== of some 900 paintings has continued to attract ==subsequent== generations of artists and art lovers who ==derive== ==inspiration== from these very American images.
-
+The last two decades of the artist's life were ==relatively== ==unproductive== as ill health and ==blindness== ==hindered== her ability to work. O'Keeffe died in 1986 ==at the age of== ninety-eight, but her rich ==legacy== of some 900 paintings has continued to attract ==subsequent generations of== artists and art lovers who ==derive== ==inspiration== from these very American images.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -107,24 +106,43 @@ The last two decades of the artist's life were ==relatively== ==unproductive== a
 | --- | --- | --- | --- |
 | ups and downs | 起起落落 | These **ups and downs** presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure. | 1 |
 | cattle breeders | 牛的繁育者 | Born in 1887 near Sun Prairie, Wisconsin to **cattle breeders** Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six siblings. | 1 |
+| a major figure in ... | ...领域的重要人物 | was **a major figure in** American art | 0 |
+| powers of observation | 观察力 | With exceptionally keen **powers of observation** | 0 |
+| subtle nuances of ... | ...的细微差别 | she recorded **subtle nuances of** colour, shape, and light | 0 |
+| subsequent generations of ... | 后世的...; 后代的... | has continued to attract **subsequent generations of** artists and art lovers | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | make one's way | 闯出自己的道路 | By the time she graduated from high school in 1905, she had determined to **make her way** as an artist. | 0 |
-| (be) true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
+| be true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
+| come across ... | 偶然发现...; 偶遇... | the numerous sun-bleached bones she **came across** in the state's rugged terrain | 0 |
+| experiment with ... | 尝试...; 用...做实验 | began to **experiment with** creating abstract compositions | 0 |
+| be recognized as ... | 被公认为... | O'Keeffe **was recognized as** one of America's most important and successful artists | 0 |
+| spark one's imagination | 激发某人的想象力 | that **sparked her imagination** | 0 |
+| remain independent from ... | 保持独立于...; 不受...左右 | she **remained independent from** shifting art trends | 0 |
+| have a lasting impact on ... | 对...产生持久影响 | a visit that **had a lasting impact on** her life | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| used as ... | 用作...; 作为...使用 | **used as** her winter residence | 0 |
 | a wealth of ... | 丰富的 ... | While both locales provided **a wealth of** imagery for her paintings, one feature of the Abiquiú house - the large walled patio with its black door - was particularly inspirational. | 0 |
-| over the course of ... | 在 ... 期间 | The ups and downs of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken **over the course of** twenty years (1917-37). | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
+| by the time ... | 到...的时候 | **By the time** she graduated from high school in 1905 | 0 |
+| a series of ... | 一系列的... | produced **a series of** innovative drawings | 0 |
+| inspired by ... | 受...启发 | **inspired by** annual trips to the Stieglitz family summer home | 0 |
 | while the second | 而第二个 | O'Keeffe eventually owned two homes in New Mexico - the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, **while the second**, used as her winter residence, was in the small town of Abiquiú. | 0 |
+| at the age of ... | 在...岁时 | O'Keeffe died in 1986 **at the age of** ninety-eight | 0 |
+| widely known for ... | 因...而广为人知 | **widely known for** the architectural pictures | 0 |
+| in relative solitude | 在相对独处的状态下; 静心独处地 | painting **in relative solitude** | 0 |
+| with the help of ... | 在...的帮助下 | **with the help of** assistants | 0 |
+| over the course of ... | 在 ... 期间 | The ups and downs of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken **over the course of** twenty years (1917-37). | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| it be AAA that BBB | 正是AAA...BBB（强调句） | **it was** the numerous sun-bleached bones she came across in the state's rugged terrain **that** sparked her imagination | 0 |
 | derive AAA from BBB | 从 BBB 获得 AAA | O'Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who **derive inspiration from** these very American images. | 0 |
+| translate AAA to BBB | 将AAA转化到BBB; 把AAA呈现在BBB上 | **translated** one of her cloud motifs **to** a monumental canvas | 0 |
+| reinvent AAA into BBB | 将AAA重塑为BBB; 把AAA改造成BBB | she **reinvented** the patio **into** an abstract arrangement of geometric shapes | 0 |
+| hinder AAA's ability to BBB | 阻碍AAA做BBB的能力 | ill health and blindness **hindered** her **ability to** work | 0 |
 | contrast between AAA and BBB | AAA 与 BBB 之间的对比 | Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the **contrasts between convex and** concave surfaces, and solid and open spaces. | 1 |
 
 # 同义改写

@@ -2,32 +2,31 @@
 
 ![[20. resource/06. reading/05. 问题方案/Attitudes towards Artificial Intelligence/audio/Attitudes towards Artificial Intelligence.mp3]]
 
-A  Artificial intelligence (AI) can already predict the future. Police ==forces== are using it to ==map== when and where crime is likely to occur. Doctors can use it to predict when a patient is most likely to have a heart attack or ==stroke==. Researchers are even trying to give AI imagination so it can plan for unexpected consequences.
+A  Artificial intelligence (AI) can already predict the future. Police ==forces== are using it to ==map== when and where crime ==is likely to== occur. Doctors can use it to predict when a patient is most likely to have a heart attack or ==stroke==. Researchers are even trying to give AI imagination so it can ==plan for== unexpected consequences.
 
-Many decisions in our lives require a good ==forecast==, and AI is almost always better at forecasting than we are. Yet for all these technological ==advances==, we still seem to deeply lack ==confidence== in AI predictions. Recent cases show that people don't like relying on AI and prefer to trust human experts, even if these experts are wrong.
+Many decisions in our lives require a good ==forecast==, and AI is almost always better at forecasting than we are. Yet ==for all== these technological ==advances==, we still seem to deeply lack ==confidence== in AI predictions. Recent cases show that people don't like relying on AI and prefer to trust human experts, even if these experts are wrong.
 
 If we want AI to really benefit people, we need to find a way to get people to trust it. To do that, we need to understand why people are so ==reluctant== to trust AI in the first place.
 
-B  Take the case of Watson for Oncology, one of technology ==giant== IBM's supercomputer programs. Their attempt to promote this program to cancer doctors was a PR disaster. The AI promised to deliver top-quality recommendations on the treatment of 12 cancers that accounted for 80% of the world's cases. But when doctors first interacted with Watson, they found themselves in a rather difficult situation. On the one hand, if Watson provided ==guidance== about a treatment that ==coincided== with their own opinions, ==physicians== did not see much point in Watson's recommendations. The supercomputer was simply telling them what they already knew, and these recommendations did not change the actual treatment.
+B  Take the case of Watson for Oncology, one of technology ==giant== IBM's supercomputer programs. Their attempt to promote this program to cancer doctors was a PR disaster. The AI promised to deliver top-quality recommendations on the treatment of 12 cancers that ==accounted for== 80% of the world's cases. But when doctors first ==interacted with== Watson, they ==found themselves in== a rather difficult situation. On the one hand, if Watson provided ==guidance== about a treatment that ==coincided== with their own opinions, ==physicians== did not see much point in Watson's recommendations. The supercomputer was simply telling them what they already knew, and these recommendations did not change the actual treatment.
 
-On the other hand, if Watson generated a ==recommendation== that ==contradicted== the experts' opinion, doctors would typically conclude that Watson wasn't ==competent==. And the machine wouldn't be able to explain why its treatment was ==plausible== because its machine-learning ==algorithms== were simply too complex to be fully understood by humans. Consequently, this has caused even more ==suspicion== and ==disbelief==, leading many doctors to ignore the seemingly ==outlandish== AI recommendations and stick to their own expertise.
+On the other hand, if Watson generated a ==recommendation== that ==contradicted== the experts' opinion, doctors would typically conclude that Watson wasn't ==competent==. And the machine wouldn't be able to explain why its treatment was ==plausible== because its machine-learning ==algorithms== were simply too complex to be fully understood by humans. Consequently, this has caused even more ==suspicion== and ==disbelief==, ==leading many doctors to== ignore the seemingly ==outlandish== AI recommendations and stick to their own expertise.
 
 C  This is just one example of people's lack of confidence in AI and their ==reluctance== to accept what AI has to offer. Trust in other people is often based on our understanding of how others think and having experience of their reliability. This helps create a psychological feeling of safety. AI, on the other hand, is still fairly new and unfamiliar to most people. Even if it can be technically explained (and that's not always the case), AI's decision-making process is usually too difficult for most people to ==comprehend==. And interacting with something we don't understand can cause ==anxiety== and give us a sense that we' re losing control.
 
-Many people are also simply not familiar with many instances of AI actually working, because it often happens in the background. Instead, they are acutely aware of instances where AI goes wrong. Embarrassing AI failures receive a ==disproportionate== amount of media attention, emphasising the message that we cannot rely on technology. Machine learning is not ==foolproof==, in part because the humans who design it aren't.
+Many people are also simply not familiar with many instances of AI actually working, because it often happens ==in the background==. Instead, they are acutely aware of instances where AI goes wrong. Embarrassing AI failures receive ==a disproportionate amount of== media attention, emphasising the message that we cannot rely on technology. Machine learning is not ==foolproof==, in part because the humans who design it aren't.
 
-D  Feelings about AI run deep. In a recent experiment, people from a range of backgrounds were given various sci-fi films about AI to watch and then asked questions about ==automation== in everyday life. It was found that, regardless of whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future ==polarised== the ==participants==' attitudes. Optimists became more extreme in their enthusiasm for AI and ==sceptics== became even more ==guarded==.
+D  Feelings about AI run deep. In a recent experiment, people from ==a range of== backgrounds were given various sci-fi films about AI to watch and then asked questions about ==automation== in everyday life. ==It was found that==, ==regardless of== whether the film they watched depicted AI in a positive or negative light, simply watching a cinematic vision of our technological future ==polarised== the ==participants==' attitudes. Optimists became more extreme in their enthusiasm for AI and ==sceptics== became even more ==guarded==.
 
-This suggests people use relevant evidence about AI in a ==biased== manner to support their existing attitudes,a deep-rooted human tendency known as"confirmation bias". As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who ==reject== it. More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.
+This suggests people use relevant evidence about AI in a ==biased== manner to support their existing attitudes,a deep-rooted human tendency ==known as=="confirmation bias". As AI is represented more and more in media and entertainment, it could lead to a society split between those who benefit from AI and those who ==reject== it. More pertinently, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage.
 
-E Fortunately, we already have some ideas about how to improve trust in AI. Simply having previous experience with AI can significantly improve people's opinions about the technology, as was found in the study mentioned above. Evidence also suggests the more you use other technologies such as the internet, the more you trust them.
+E Fortunately, we already have some ideas about how to improve trust in AI. Simply having ==previous experience with== AI can significantly improve people's opinions about the technology, as was found in the study mentioned above. Evidence also suggests ==the more== you use other technologies such as the internet, the more you trust them.
 
-Another solution may be to ==reveal== more about the algorithms which AI uses and the purposes they serve. Several ==high-profile== social media companies and online marketplaces already release transparency reports about government requests and ==surveillance== ==disclosures==.A similar ==practice== for AI could help people have a better understanding of the way algorithmic decisions are made.
+Another solution may be to ==reveal== more about the algorithms which AI uses and the purposes they serve. Several ==high-profile== social media companies and online marketplaces already release transparency reports about government requests and ==surveillance== ==disclosures==.A similar ==practice== for AI could help people ==have a better understanding of== the way algorithmic decisions are made.
 
-F Research suggests that allowing people some control over AI decision-making could also improve trust and enable AI to learn from human experience. For example, one study showed that when people were allowed the freedom to slightly ==modify== an algorithm, they felt more satisfied with its decisions, more likely to believe it was ==superior== and more likely to use it in the future.
+F Research suggests that allowing people some ==control over== AI decision-making could also improve trust and ==enable AI to== learn from human experience. For example, one study showed that when people were allowed the freedom to slightly ==modify== an algorithm, they felt more satisfied with its decisions, more likely to believe it was ==superior== and more likely to use it in the future.
 
-We don't need to understand the ==intricate== inner workings of AI systems, but if people are given a degree of responsibility for how they are ==implemented==, they will be more willing to accept AI into their lives.
-
+We don't need to understand the ==intricate== ==inner workings of== AI systems, but if people are given ==a degree of== responsibility for how they are ==implemented==, they will be more willing to accept AI into their lives.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -78,37 +77,54 @@ We don't need to understand the ==intricate== inner workings of AI systems, but 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | lack of ... | ... 的缺乏 | C This is just one example of people's **lack of** confidence in AI and their reluctance to accept what AI has to offer. | 0 |
+| control over ... | 对...的控制权 | allowing people some **control over** AI decision-making could also improve trust | 0 |
 | confirmation bias | 确认偏误 | This suggests people use relevant evidence about AI in a biased manner to support their existing attitudes,a deep-rooted human tendency known as"**confirmation bias**". | 1 |
+| inner workings of ... | ...的内部运作机制 | We don't need to understand the intricate **inner workings of** AI systems | 0 |
 | artificial intelligence | 人工智能 | A **Artificial intelligence** (AI) can already predict the future. | 0 |
+| previous experience with ... | 对...的过往经验 | Simply having **previous experience with** AI can significantly improve people's opinions about the technology | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | run deep | 根深蒂固 | Feelings about AI **run deep**. | 0 |
 | rely on ... | 依靠 ... | Embarrassing AI failures receive a disproportionate amount of media attention, emphasising the message that we cannot **rely on** technology. | 0 |
 | stick to ... | 坚持 ... | Consequently, this has caused even more suspicion and disbelief, leading many doctors to ignore the seemingly outlandish AI recommendations and **stick to** their own expertise. | 1 |
+| plan for ... | 为...做规划; 为...未雨绸缪 | Researchers are even trying to give AI imagination so it can **plan for** unexpected consequences. | 0 |
 | prefer to ... | 宁愿 ... | Recent cases show that people don't like relying on AI and **prefer to** trust human experts, even if these experts are wrong. | 0 |
 | attempt to ... | 试图 ... | Their **attempt to** promote this program to cancer doctors was a PR disaster. | 0 |
-| (be) aware of ... | 意识到 ... 的 | Instead, they are acutely **aware of** instances where AI goes wrong. | 0 |
+| be aware of ... | 意识到 ... 的 | Instead, they are acutely **aware of** instances where AI goes wrong. | 0 |
+| account for ... | 占（比例）; 是...的原因 | on the treatment of 12 cancers that **accounted for** 80% of the world's cases. | 0 |
+| be likely to ... | 很可能做... | Police forces are using it to map when and where crime **is likely to** occur. | 0 |
+| interact with ... | 与...互动; 与...打交道 | But when doctors first **interacted with** Watson, they found themselves in a rather difficult situation. | 0 |
+| find oneself in ... | 发现自己处于...（境地） | they **found themselves in** a rather difficult situation. | 0 |
 | take the case of ... | 以 ... 为例 | B **Take the case of** Watson for Oncology, one of technology giant IBM's supercomputer programs. | 0 |
 | see much point in ... | 觉得 ... 很有意义 | On the one hand, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not **see much point in** Watson's recommendations. | 1 |
 | have experience of ... | 具有 ... 的经验 | Trust in other people is often based on our understanding of how others think and **having experience of** their reliability. | 0 |
+| have a better understanding of ... | 更好地理解... | A similar practice for AI could help people **have a better understanding of** the way algorithmic decisions are made. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in part | 部分地 | Machine learning is not foolproof, **in part** because the humans who design it aren't. | 0 |
 | fairly new | 相当新的 | AI, on the other hand, is still **fairly new** and unfamiliar to most people. | 0 |
+| for all ... | 尽管有...; 虽然存在... | Yet **for all** these technological advances, we still seem to deeply lack confidence in AI predictions. | 0 |
+| known as ... | 被称为...; 以...著称 | a deep-rooted human tendency **known as**"confirmation bias". | 0 |
+| a range of ... | 一系列...; 各种各样的... | people from **a range of** backgrounds were given various sci-fi films about AI to watch | 0 |
+| on the one hand | 一方面 | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations. | 0 |
+| a degree of ... | 一定程度的...; 某种程度上的... | if people are given **a degree of** responsibility for how they are implemented | 0 |
 | more pertinently | 更切中要害地说 | **More pertinently**, refusing to accept the advantages offered by AI could place a large group of people at a serious disadvantage. | 0 |
+| on the other hand | 另一方面 | AI, **on the other hand**, is still fairly new and unfamiliar to most people. | 0 |
+| in the background | 在幕后; 在后台 | because it often happens **in the background**. | 0 |
+| regardless of ... | 不管...; 无论... | **regardless of** whether the film they watched depicted AI in a positive or negative light | 0 |
 | in the first place | 最初 | To do that, we need to understand why people are so reluctant to trust AI **in the first place**. | 1 |
 | in a biased manner | 带有偏见地 | This suggests people use relevant evidence about AI **in a biased manner** to support their existing attitudes,a deep-rooted human tendency known as"confirmation bias". | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| on the one hand | 一方面 | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations. | 0 |
-| on the other hand | 另一方面 | AI, **on the other hand**, is still fairly new and unfamiliar to most people. | 0 |
 | in part because ... | 部分原因是 ... | Machine learning is not foolproof, **in part because** the humans who design it aren't. | 0 |
+| a disproportionate amount of ... | 不成比例的大量...; 过多的... | Embarrassing AI failures receive **a disproportionate amount of** media attention | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| lead AAA to ... | 促使AAA做...; 导致AAA... | **leading** many doctors **to** ignore the seemingly outlandish AI recommendations | 0 |
+| enable AAA to ... | 使AAA能够做... | could also improve trust and **enable** AI **to** learn from human experience. | 0 |
+| it is found that ... | 人们发现...; 研究发现... | **It was found that**, regardless of whether the film they watched depicted AI in a positive or negative light | 0 |
+| the more AAA, the more BBB | 越AAA, 就越BBB | Evidence also suggests **the more** you use other technologies such as the internet, **the more** you trust them. | 0 |
 | on the one hand AAA, on the other hand BBB | 一方面 AAA, 另一方面 BBB | **On the one hand**, if Watson provided guidance about a treatment that coincided with their own opinions, physicians did not see much point in Watson's recommendations.<br>**On the other hand**, if Watson generated a recommendation that contradicted the experts' opinion, doctors would typically conclude that Watson wasn't competent. | 0 |
 
 # 同义改写

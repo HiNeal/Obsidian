@@ -4,26 +4,25 @@
 
 Between 1908 and 1924, Gwendoline and Margaret Davies ==amassed== one of the largest collections of late-nineteenth and early-twentieth-century French paintings in Britain
 
-Gwendoline (1882–1951) and Margaret (1884–1963) Davies were the granddaughters of David Davies, a ==Welshman== who amassed a ==fortune== in the shipping and mining industries. In 1907, when Gwendoline came into her ==inheritance== (Margaret would follow in 1909), the sisters were said to be the wealthiest unmarried women in ==Britain==. Their ==religious== ==upbringing== in ==rural== ==Wales== gave them a deep sense of social responsibility and they chose to use their inheritance for cultural and ==philanthropic==* purposes.
+Gwendoline (1882–1951) and Margaret (1884–1963) Davies were the granddaughters of David Davies, a ==Welshman== who amassed a ==fortune== in the shipping and mining industries. In 1907, when Gwendoline came into her ==inheritance== (Margaret would follow in 1909), the sisters ==were said to== be the wealthiest unmarried women in ==Britain==. Their ==religious== ==upbringing== in ==rural== ==Wales== gave them ==a deep sense of== social responsibility and they chose to use their inheritance for cultural and ==philanthropic==* purposes.
 
-While there was no real family history of art collecting, the sisters’ education was ==rigorously== ==geared toward== such ==pursuits==. Their London school focused on cultural rather than academic study, and they travelled ==extensively== with their ==governess==, Jane Blaker, visiting art galleries and making ==extensive== notes on the collections there.
+While there was no real family history of art collecting, the sisters’ education was ==rigorously== ==geared toward== such ==pursuits==. Their London school focused on cultural ==rather than== academic study, and they travelled ==extensively== with their ==governess==, Jane Blaker, visiting art galleries and making ==extensive== notes on the collections there.
 
-The sisters began to make regular art purchases from 1908, which ==roughly== coincided with the dates of their inheritance. They took advice from various people, including the art ==dealer== Hugh Blaker (the brother of Jane Blaker) and David Croal Thompson, who was also an art dealer. While it was long ==assumed== that these men ==were largely responsible for== the ==nature== of the sisters' collection, it has recently been accepted that Gwendoline and Margaret ==retained== a far more active role in the process.
+The sisters began to make regular art purchases from 1908, which ==roughly== coincided with the dates of their inheritance. They took advice from various people, including the art ==dealer== Hugh Blaker (the brother of Jane Blaker) and David Croal Thompson, who was also an art dealer. While ==it was long assumed that== these men ==were largely responsible for== ==the nature of== the sisters' collection, ==it has recently been accepted that== Gwendoline and Margaret ==retained== a far more active role in the process.
 
-The sisters’ journals reveal their preference for Old Master paintings. Yet they ==initially== made very few attempts to ==secure== any such works. While the sisters were wealthy ==in relative terms==, their income was nothing compared to the fortunes of American art collectors of this period, such as J. Pierpont Morgan. ==Quite simply==, high quality Old Master works were, if not ==beyond their means==, then beyond what they were willing to pay for them. Instead, their early purchases were of the fashionable, ==safe variety==, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot.
+The sisters’ journals reveal their preference for Old Master paintings. Yet they ==initially== made very few attempts to ==secure== any such works. While the sisters were wealthy ==in relative terms==, their income ==was nothing compared to== the fortunes of American art collectors of this period, such as J. Pierpont Morgan. ==Quite simply==, high quality Old Master works were, if not ==beyond their means==, then beyond what they were willing to pay for them. Instead, their early purchases were of the fashionable, ==safe variety==, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot.
 
-However, it was only a few years before their collecting took a new direction and they turned to the work of the French Impressionists*. We know that Hugh Blaker, as a ==champion== of ==contemporary== French art ==had a hand in== the decision, and we know also that they would have seen examples on their various ==trips== to Paris. Whatever the precise reason for this change, their first purchases of Impressionist art, made in October 1912, were ==scenes== of Venice by the French artist Claude Monet. Over the next 12 years, the sisters amassed ==the bulk of== their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne.
+However, ==it was only a few years before== their collecting took a new direction and they ==turned to== the work of the French Impressionists*. We know that Hugh Blaker, as ==a champion of== ==contemporary== French art ==had a hand in== the decision, and we know also that they would have seen examples on their various ==trips== to Paris. Whatever the precise reason for this change, their first purchases of Impressionist art, made in October 1912, were ==scenes== of Venice by the French artist Claude Monet. Over the next 12 years, the sisters amassed ==the bulk of== their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne.
 
-The First World War (1914-1918) played a part in the development of the sisters’ collection. Their initial response to the war effort was to ==finance== the safe ==passage== of artists from ==occupied== Belgium to Wales, as a ==humanitarian== act, but also with the hope of establishing a ==vibrant== artists’ community in the area. Later in the conflict, both sisters decided to ==volunteer== at a canteen for troops at Troyes, in northern France; Gwendoline in 1916, followed by Margaret in 1917.
+The First World War (1914-1918) played a part in the development of the sisters’ collection. Their ==initial response to== the war effort was to ==finance== the safe ==passage== of artists from ==occupied== Belgium to Wales, as a ==humanitarian== act, but also ==with the hope of== establishing a ==vibrant== artists’ community in the area. Later in the conflict, both sisters decided to ==volunteer== at a canteen for troops at Troyes, in northern France; Gwendoline in 1916, ==followed by== Margaret in 1917.
 
-It was ==tedious== and ==distressing== work, which would have a permanent effect on Gwendoline’s health. Yet on one of numerous trips to nearby Paris, she visited the Bernheim-Jeune Gallery. Here she ==acquired== two works by Cézanne – Provençal Landscape and The François Zola Dam. The paintings were ==shipped== directly to Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain.
+It was ==tedious== and ==distressing== work, which would ==have a permanent effect on== Gwendoline’s health. Yet on one of numerous trips to nearby Paris, she visited the Bernheim-Jeune Gallery. Here she ==acquired== two works by Cézanne – Provençal Landscape and The François Zola Dam. The paintings were ==shipped== directly to Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain.
 
-==Commentators== have often described the sisters as unlikely ==pioneer== collectors. Much is made of their ==isolation== in rural Wales and the fact that they didn’t make friends with artists or gallery owners. Yet they didn’t feel ==obliged== to follow fashionable tastes and were free to ==pursue== their own preferences. Although they relied on ==a trusted circle== of advisers, they made frequent trips to London and Paris, and also regularly had paintings sent to their home for ==consideration==.
+==Commentators== have often described the sisters as unlikely ==pioneer== collectors. Much is made of their ==isolation== in rural Wales and the fact that they didn’t make friends with artists or gallery owners. Yet they didn’t feel ==obliged== to follow fashionable tastes and ==were free to== ==pursue== their own preferences. Although they ==relied on== ==a trusted circle== of advisers, they made frequent trips to London and Paris, and also regularly had paintings sent to their home ==for consideration==.
 
-By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when faced with the ==poverty== and social ==upheaval== created by the First World War. Her philanthropic pursuits then became focused almost ==exclusively== on ==social causes== and the development of the sisters’ home at Gregynog Hall into a ==conference== center and ==venue== for the Gregynog Festival of Music and Poetry. Gwendoline made her final art purchase in March 1926. Margaret also stopped collecting around this time, but started again in the 1930s ==acquiring==, on a relatively small ==scale==, work by contemporary British artists.
+By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when faced with the ==poverty== and ==social upheaval== created by the First World War. Her philanthropic pursuits then became focused almost ==exclusively== on ==social causes== and the development of the sisters’ home at Gregynog Hall into a ==conference== center and ==venue== for the Gregynog Festival of Music and Poetry. Gwendoline made her final art purchase in March 1926. Margaret also stopped collecting around this time, but started again in the 1930s ==acquiring==, on a relatively small ==scale==, work by contemporary British artists.
 
-The sisters collected French Impressionist paintings ==at a time== when such art was ==routinely== ignored by individuals and institutions alike. The Gwendoline and Margaret Davies collection, donated in 1951 and 1963 respectively to the National Museum Wales, contains major examples of work by leading French Impressionists. In collecting paintings that they loved, the sisters created a ==lasting== and meaningful cultural ==legacy== for the people of Wales and beyond.
-
+The sisters collected French Impressionist paintings ==at a time== when such art was ==routinely== ignored by individuals and institutions alike. The Gwendoline and Margaret Davies collection, donated in 1951 and 1963 respectively to the National Museum Wales, contains major examples of work by leading French Impressionists. In collecting paintings that they loved, the sisters created a ==lasting== and meaningful ==cultural legacy== for the people of Wales and beyond.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -88,40 +87,56 @@ The sisters collected French Impressionist paintings ==at a time== when such art
 | --- | --- | --- | --- |
 | safe variety | 稳妥保守的一类 | Instead, their early purchases were of the fashionable, **safe variety**, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot. | 1 |
 | social causes | 社会公益事业 | Her philanthropic pursuits then became focused almost exclusively on **social causes** | 0 |
+| social upheaval | 社会动荡; 社会剧变 | the poverty and **social upheaval** created by the First World War | 0 |
+| cultural legacy | 文化遗产; 文化传承 | created a lasting and meaningful **cultural legacy** for the people of Wales and beyond | 0 |
 | a trusted circle | 值得信赖的小圈子 | Although they relied on **a trusted circle** of advisers, they made frequent trips to London and Paris | 0 |
+| the nature of ... | ...的性质; ...的特点 | largely responsible for **the nature of** the sisters' collection | 0 |
+| a champion of ... | ...的拥护者; ...的倡导者 | as **a champion of** contemporary French art | 0 |
 | preference for ... | 对 ... 的偏好 | The sisters’ journals reveal their **preference for** Old Master paintings. | 0 |
+| a deep sense of ... | 对...的深切意识; 强烈的...感 | gave them **a deep sense of** social responsibility | 0 |
+| initial response to ... | 对...的最初反应; 对...的初步回应 | Their **initial response to** the war effort | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| turn to ... | 转向...; 求助于... | they **turned to** the work of the French Impressionists | 0 |
+| rely on ... | 依赖...; 依靠... | Although they **relied on** a trusted circle of advisers | 0 |
 | go on display | 展出 | The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to **go on display** in a public gallery in Britain. | 0 |
-| (be) purchased | 被购买 | Gwendoline made her final art **purchase** in March 1926. | 0 |
+| be said to ... | 据说...; 被认为... | the sisters **were said to** be the wealthiest unmarried women in Britain | 0 |
+| be free to ... | 可以自由地...; 不受限制地... | and **were free to** pursue their own preferences | 0 |
 | gear towards ... | 针对 ... | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 1 |
+| be obliged to ... | 有义务 ... 的 | Yet they didn’t feel **obliged to** follow fashionable tastes and were free to pursue their own preferences. | 0 |
+| be shipped to ... | 被运送到 ... | The paintings were **shipped directly to** Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain. | 1 |
 | be responsible for | 作为 ... 的主要成因 | Two main factors, in my opinion, **are responsible for** people's growing willingness... | 0 |
 | have a hand in ... | 参与 ... | Several scientists **had a hand in** the discovery. | 0 |
 | play a part in ... | 在 ... 中起作用 | The First World War (1914-1918) **played a part in** the development of the sisters’ collection. | 0 |
-| (be) faced with ... | 面临 ... 的 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when **faced with** the poverty and social upheaval created by the First World War. | 0 |
-| (be) obliged to ... | 有义务 ... 的 | Yet they didn’t feel **obliged to** follow fashionable tastes and were free to pursue their own preferences. | 0 |
-| (be) shipped to ... | 被运送到 ... | The paintings were **shipped directly to** Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain. | 1 |
 | much is made of ... | 大肆渲染 ... | **Much is made of** their isolation in rural Wales and the fact that they didn’t make friends with artists or gallery owners. | 0 |
-| (be) geared toward ... | 面向 ... 的 | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 0 |
-| (be) largely responsible for ... | 很大程度上是 ... 的主因 | While it was long assumed that these men **were largely responsible for** the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process. | 0 |
+| be geared toward ... | 面向 ... 的 | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 0 |
+| be largely responsible for ... | 很大程度上是 ... 的主因 | While it was long assumed that these men **were largely responsible for** the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process. | 0 |
+| have a permanent effect on ... | 对...产生永久性影响 | which would **have a permanent effect on** Gwendoline’s health | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| purchased | 被购买 | Gwendoline made her final art **purchase** in March 1926. | 0 |
 | quite simply | 简而言之; 说白了 | **Quite simply**, high quality Old Master works were, if not beyond their means, then beyond what they were willing to pay for them. | 0 |
+| faced with ... | 面临 ... 的 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when **faced with** the poverty and social upheaval created by the First World War. | 0 |
 | the bulk of ... | ... 的大部分 | Over the next 12 years, the sisters amassed **the bulk of** their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne. | 0 |
+| followed by ... | 紧接着是...; 随后是... | Gwendoline in 1916, **followed by** Margaret in 1917 | 0 |
 | in relative terms | 相对而言 | While the sisters were wealthy **in relative terms**, their income was nothing compared to the fortunes of American art collectors of this period, such as J. | 0 |
+| for consideration | 供考虑; 以备斟酌 | regularly had paintings sent to their home **for consideration** | 0 |
 | at a time when ... | 在 ... 的时期 | The sisters collected French Impressionist paintings **at a time when** such art was routinely ignored by individuals and institutions alike. | 0 |
 | beyond one's means | 超出某人财力的 | Quite simply, high quality Old Master works were, if not **beyond their means**, then beyond what they were willing to pay for them. | 0 |
-| on a relatively small scale | 以相对较小的规模 | Margaret also stopped collecting around this time, but started again in the 1930s acquiring, **on a relatively small scale**, work by contemporary British artists. | 0 |
-
-| 关系 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
 | when faced with ... | 当面对 ... 时 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works **when faced with** the poverty and social upheaval created by the First World War. | 0 |
+| with the hope of ... | 怀着...的希望; 希望能... | but also **with the hope of** establishing a vibrant artists’ community in the area | 0 |
+| on a relatively small scale | 以相对较小的规模 | Margaret also stopped collecting around this time, but started again in the 1930s acquiring, **on a relatively small scale**, work by contemporary British artists. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| AAA rather than BBB | 是 AAA 而不是 BBB; 与其说是 BBB, 不如说是 AAA | focused on cultural **rather than** academic study | 0 |
 | if not AAA, then BBB | 即使算不上 AAA, 也是 BBB | Quite simply, high quality Old Master works were, **if not** beyond their means, **then** beyond what they were willing to pay for them. | 0 |
+| it is long assumed that ... | 人们长期以来认为... | While **it was long assumed that** these men were largely responsible for the nature of the sisters' collection | 0 |
+| AAA is nothing compared to BBB | AAA 与 BBB 相比微不足道; AAA 远不及 BBB | their income **was nothing compared to** the fortunes of American art collectors of this period | 0 |
+| it is only a few years before ... | 没过几年就...; 仅仅几年后就... | **it was only a few years before** their collecting took a new direction | 0 |
+| it has recently been accepted that ... | 近来人们逐渐认可...; 目前公认... | **it has recently been accepted that** Gwendoline and Margaret retained a far more active role in the process | 0 |
 
 # 同义改写
 
