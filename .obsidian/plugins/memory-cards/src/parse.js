@@ -16,7 +16,34 @@ const { resolveRootHints } = require("./roots");
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
 const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
 const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path);
+const isWritingDeck = (path = "") => (path || "").replace(/^a\. language\//, "").startsWith("07. writing/");
 const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
+
+// 同一个子标题 (如 ## Introduction) 在多个一级标题下重复出现时,
+// 补全为「一级标题 · 子标题」, 避免按标题分组与单表标签串台; 唯一子标题保持原样, 兼容旧进度。
+function duplicateSubHeadings(lines) {
+  const h1ByHeading = new Map();
+  let h1 = "";
+  let inCode = false;
+  for (const line of lines) {
+    if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
+    if (inCode) continue;
+    const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
+    if (!hm) continue;
+    const text = plain(hm[2]);
+    if (hm[1].length === 1) {
+      h1 = text;
+    } else if (h1 && text && text !== h1) {
+      if (!h1ByHeading.has(text)) h1ByHeading.set(text, new Set());
+      h1ByHeading.get(text).add(h1);
+    }
+  }
+  const dup = new Set();
+  for (const [text, set] of h1ByHeading) {
+    if (set.size > 1) dup.add(text);
+  }
+  return dup;
+}
 
 function gridLabel(lines, tableStart, fallbackIndex) {
   for (let j = tableStart - 1; j >= 0; j--) {
@@ -76,7 +103,7 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
+function tableColumns(header, { allowExplain = false, isPhrase = false, isWriting = false } = {}) {
   const names = header.map(headerName);
   let meaning = names.indexOf("释义");
   const isExplain = meaning < 0 && allowExplain;
@@ -102,8 +129,8 @@ function tableColumns(header, { allowExplain = false, isPhrase = false } = {}) {
   const sentences = names.indexOf("例句");
   const synonyms = names.indexOf("同义词");
   const phonetic = names.indexOf("音标"); // 独立音标列 (词头格第二行的旧写法仍可读)
-  // 短语/词块/表达及阅读短语分类表的释义不标紫色首词(.mc-sense-lead), 与 highlight-decompose 一致
-  const plainMeaning = isExplain || isPhrase || /短语|词块|^表达$|^(?:对象|动作|修饰|关系|句型)$/.test(names[word] || "");
+  // 短语/词块/表达、阅读短语分类表及写作非单词表(如小作文卡槽表)的释义不标紫色首词(.mc-sense-lead)
+  const plainMeaning = isExplain || isPhrase || (isWriting && names[word] !== "单词") || /短语|词块|^表达$|^(?:对象|动作|修饰|关系|句型)$/.test(names[word] || "");
   // 「逻辑」列不是词头 (如介词表 空间/时间), 卡片词头取所在小节标题 (介词本身)
   const headingWord = names[word] === "逻辑";
   return meaning >= 0
@@ -143,6 +170,8 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const cards = [];
   const allowExplain = isExplainDeck(path);
   const isPhrase = isPhraseLibrary(path);
+  const isWriting = isWritingDeck(path);
+  const dupSub = duplicateSubHeadings(lines);
   let h1 = "";
   let heading = "";
   const occurrences = new Map();
@@ -156,16 +185,19 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     if (inCode) continue;
     const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
     if (hm) {
-      heading = plain(hm[2]);
+      const text = plain(hm[2]);
       if (hm[1].length === 1) {
-        h1 = plain(hm[2]);
+        h1 = text;
+        heading = text;
+      } else {
+        heading = h1 && dupSub.has(text) ? `${h1} · ${text}` : text;
       }
       continue;
     }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -294,6 +326,9 @@ function scanTables(markdown, { path = "" } = {}) {
   const rows = [];
   const allowExplain = isExplainDeck(path);
   const isPhrase = isPhraseLibrary(path);
+  const isWriting = isWritingDeck(path);
+  const dupSub = duplicateSubHeadings(lines);
+  let h1 = "";
   let heading = "";
   const occurrences = new Map();
   let inCode = false;
@@ -303,11 +338,20 @@ function scanTables(markdown, { path = "" } = {}) {
     if (/^\s*```/.test(line)) { inCode = !inCode; continue; }
     if (inCode) continue;
     const hm = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
-    if (hm) { heading = plain(hm[2]); continue; }
+    if (hm) {
+      const text = plain(hm[2]);
+      if (hm[1].length === 1) {
+        h1 = text;
+        heading = text;
+      } else {
+        heading = h1 && dupSub.has(text) ? `${h1} · ${text}` : text;
+      }
+      continue;
+    }
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);

@@ -264,6 +264,22 @@ function sourceHighlights(content) {
         annotationRange: { from: end + para[0].indexOf("<!--"), to: end + para[0].length } });
       continue;
     }
+    // 写作范例里的句法卡槽: ==句中片段==<!--slot: 卡槽名 | 句法成分-->, 悬停展示成分标签与本篇同名卡槽表的全部替换短语。
+    const slotMatch = content.slice(end).match(/^[ \t]*<!--\s*slot[:：]\s*([^\n]*?)\s*-->/);
+    if (slotMatch) {
+      const parts = slotMatch[1].trim().split(/\s*[|｜]\s*/).map(s => s.trim()).filter(Boolean);
+      if (parts.length && !/[<>]/.test(slotMatch[1])) {
+        out.push({
+          from: m.index,
+          to: end,
+          text: normalize(content.slice(m.index + 2, end - 2)),
+          annotation: null,
+          slot: { name: parts[0], role: parts[1] || "" },
+          annotationRange: { from: end + slotMatch[0].indexOf("<!--"), to: end + slotMatch[0].length },
+        });
+        continue;
+      }
+    }
     const note = content.slice(end).match(/^(?:\*\*)?[ \t]*<!--\s*search[:：]\s*([^\n]*?)\s*-->/);
     let annotation = null;
     if (note) {
@@ -291,7 +307,7 @@ function sourceHighlights(content) {
   return out;
 }
 
-function bindReadingSenses(root, source, path = "", hasEntry = null, question = false) {
+function bindReadingSenses(root, source, path = "", hasEntry = null, question = false, hasSlotTable = null) {
   const marks = (root.matches("mark") ? [root] : [...root.querySelectorAll("mark")])
     .filter(el => !el.closest("table, pre, code, .internal-embed"));
   for (const el of marks) {
@@ -303,14 +319,34 @@ function bindReadingSenses(root, source, path = "", hasEntry = null, question = 
   marks.forEach((el, i) => {
     el.classList.toggle("hd-question-highlight", question || Boolean(matchedLength && ranges[i].question));
     delete el.dataset.hdPara;
+    delete el.dataset.hdSlotName;
+    delete el.dataset.hdSlotRole;
     if (matchedLength && ranges[i].para) {
       el.dataset.hdPara = ranges[i].para;
       el.classList.toggle("hd-para-word", true);
+      el.classList.toggle("hd-slot-word", false);
+      el.classList.toggle("hd-slot-has-table", false);
+      el.classList.toggle("hd-slot-no-table", false);
+      el.classList.toggle("hd-reading-word", false);
+      el.classList.toggle("hd-plain-highlight", false);
+      return;
+    }
+    if (matchedLength && ranges[i].slot) {
+      const hasTable = hasSlotTable ? Boolean(hasSlotTable(ranges[i].slot.name)) : false;
+      el.dataset.hdSlotName = ranges[i].slot.name;
+      if (ranges[i].slot.role) el.dataset.hdSlotRole = ranges[i].slot.role;
+      el.classList.toggle("hd-slot-word", true);
+      el.classList.toggle("hd-slot-has-table", hasTable);
+      el.classList.toggle("hd-slot-no-table", !hasTable);
+      el.classList.toggle("hd-para-word", false);
       el.classList.toggle("hd-reading-word", false);
       el.classList.toggle("hd-plain-highlight", false);
       return;
     }
     el.classList.toggle("hd-para-word", false);
+    el.classList.toggle("hd-slot-word", false);
+    el.classList.toggle("hd-slot-has-table", false);
+    el.classList.toggle("hd-slot-no-table", false);
     const note = matchedLength ? ranges[i].annotation : null;
     if (note) {
       el.dataset.hdSenseWord = note.word; el.dataset.hdSenseGloss = note.gloss;
@@ -322,7 +358,7 @@ function bindReadingSenses(root, source, path = "", hasEntry = null, question = 
     const matched = isEnglish && (!hasEntry || hasEntry(text, note));
     el.classList.toggle("hd-reading-word", Boolean(matched));
     // 纯高亮: 既无注释, 本篇也查不到词条。
-    el.classList.toggle("hd-plain-highlight", Boolean(matchedLength && !note && !ranges[i].para && !matched));
+    el.classList.toggle("hd-plain-highlight", Boolean(matchedLength && !note && !ranges[i].para && !ranges[i].slot && !matched));
   });
 }
 

@@ -1,4 +1,5 @@
 const { normalize } = require("../dom");
+const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
 
@@ -65,7 +66,7 @@ class ReadingWordMethods {
           Decoration.replace({ widget: new AnswerBlank(r.number) }).range(r.from, r.to))];
         const passageMarks = ranges => ranges.map(r => {
           // 文章(阅读、听力)里以本篇表格是否收录判断; 其余笔记沿用「无注释即纯高亮」。
-          const isPlain = !r.para && (articleNotePath(this.path)
+          const isPlain = !r.para && !r.slot && (articleNotePath(this.path)
             ? !plugin.hasReadingEntry(r.text, r.annotation, this.path) && !plugin.lookup(r.text, this.path, "", true)
             : !r.annotation);
           // 补加 cm-highlight: 当上文存在未闭合的 <...> 占位符导致 Obsidian 原生解析跳过 ==...== 时仍保持高亮底色。
@@ -98,22 +99,34 @@ class ReadingWordMethods {
         if (this.live) this.hiddenAnnotations = Decoration.set([...hidden, ...blanks], true);
         const paras = ranges.filter(r => r.para).map(r =>
           Decoration.mark({ class: "hd-para-word", attributes: { "data-hd-para": r.para } }).range(r.from + 2, r.to - 2));
+        const slotRanges = ranges.filter(r => r.slot);
+        const slotMap = slotRanges.length ? parseSlotTables(view.state.doc.toString()) : null;
+        const slots = slotRanges.map(r => {
+          const hasTable = Boolean(slotMap?.get(r.slot.name)?.length);
+          return Decoration.mark({
+            class: hasTable ? "hd-slot-word hd-slot-has-table" : "hd-slot-word hd-slot-no-table",
+            attributes: {
+              "data-hd-slot-name": r.slot.name,
+              ...(r.slot.role ? { "data-hd-slot-role": r.slot.role } : {}),
+            },
+          }).range(r.from + 2, r.to - 2);
+        });
         const words = ranges
-          .filter(r => !r.para && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text) && plugin.hasReadingEntry(r.text, r.annotation, this.path))
+          .filter(r => !r.para && !r.slot && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text) && plugin.hasReadingEntry(r.text, r.annotation, this.path))
           .map(r => Decoration.mark({ class: "hd-reading-word" }).range(r.from + 2, r.to - 2));
-        // 关闭展示高亮: 两侧 == 标记隐藏, 高亮词不加底色; 纯高亮(无 search/para)不加隐藏 marker 保持原生展示; 悬浮卡片与朗读仍靠词标记工作, 源码模式同样生效。
+        // 关闭展示高亮: 两侧 == 标记隐藏, 高亮词不加底色; 纯高亮(无 search/para/slot)不加隐藏 marker 保持原生展示; 悬浮卡片与朗读仍靠词标记工作, 源码模式同样生效。
         if (typeof plugin.hideReadingHighlights === "function" && plugin.hideReadingHighlights()) {
-          const markers = ranges.filter(r => !r.para && (r.annotation || plugin.hasReadingEntry(r.text, null, this.path))).flatMap(r => [
+          const markers = ranges.filter(r => !r.para && (r.slot || r.annotation || plugin.hasReadingEntry(r.text, null, this.path))).flatMap(r => [
             Decoration.replace({}).range(r.from, r.from + 2),
             Decoration.replace({}).range(r.to - 2, r.to)]);
-          this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras], true);
+          this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras, ...slots], true);
           return;
         }
         if (!this.live) return;
         this.highlightRanges = ranges;
         this.activeKey = activeHighlightKey(ranges, view.state.selection);
         const markers = fallbackMarkers(ranges, view.state.selection);
-        this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras], true);
+        this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras, ...slots], true);
       }
     }, {
       decorations: instance => instance.decorations,
@@ -140,7 +153,9 @@ class ReadingWordMethods {
     }
     const mark = el.closest("mark");
     if (mark?.dataset.hdSensePath && mark.dataset.hdSensePath !== path) return null;
-    return mark ? { text: normalize(mark.textContent), annotation: mark.dataset.hdSenseWord
+    return mark ? { text: normalize(mark.textContent),
+      ...(mark.dataset.hdSlotName ? { slot: { name: mark.dataset.hdSlotName, role: mark.dataset.hdSlotRole || "" } } : {}),
+      annotation: mark.dataset.hdSenseWord
       ? { word: mark.dataset.hdSenseWord, gloss: mark.dataset.hdSenseGloss,
         surface: mark.dataset.hdSenseSurface ?? null,
         ...(mark.dataset.hdSenseReference ? { reference: mark.dataset.hdSenseReference } : {}),

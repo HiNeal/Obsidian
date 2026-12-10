@@ -19,7 +19,7 @@
 const { Platform, Plugin } = require("obsidian");
 const { installMixins } = require("../mixin");
 const { hoverElement, pointerHitsText, pointerOnText, wordCellOf } = require("./dom");
-const { libraryKind } = require("./library");
+const { libraryKind, parseSlotTables } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
 const { markTable } = require("./tables");
@@ -43,6 +43,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.libraryRevision = 0;
     this.entriesCache = new Map();
     this.fileEntries = new Map();
+    this.slotTables = new Map();
     this.sourceContents = new Map();
   }
   onload() {
@@ -64,6 +65,7 @@ class HighlightDecomposePlugin extends Plugin {
     });
 
     this.fileEntries = new Map();
+    this.slotTables = new Map();
     this.sourceContents = new Map();
     this.readingRenderVersions = new WeakMap();
     this.libraryRevision = 0;
@@ -111,7 +113,15 @@ class HighlightDecomposePlugin extends Plugin {
       if (this.unloading || this.readingRenderVersions.get(el) !== version) return;
       const lines = source.split("\n");
       const question = lines.slice(0, section.lineStart + 1).filter(line => /^#\s+/.test(line)).at(-1)?.trim() === "# 题目";
-      bindReadingSenses(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), ctx.sourcePath, (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true), question);
+      const slotMap = /<!--\s*slot[:：]/.test(source) ? parseSlotTables(source) : null;
+      bindReadingSenses(
+        el,
+        lines.slice(section.lineStart, section.lineEnd + 1).join("\n"),
+        ctx.sourcePath,
+        (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true),
+        question,
+        slotMap ? (name) => Boolean(slotMap.get(name)?.length) : null,
+      );
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")
@@ -250,6 +260,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.registerEvent(this.app.vault.on("create", (f) => this.scheduleReindex(f)));
     this.registerEvent(this.app.vault.on("delete", (f) => {
       this.fileEntries.delete(f.path);
+      this.slotTables.delete(f.path);
       this.sourceContents.delete(f.path);
       this.entrySignatures?.delete(f.path);
       if (libraryKind(f.path)) { this.libraryRevision++; this.refreshLibraryViews(); }
@@ -257,6 +268,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.registerEvent(
       this.app.vault.on("rename", (f, oldPath) => {
         this.fileEntries.delete(oldPath);
+        this.slotTables.delete(oldPath);
         this.sourceContents.delete(oldPath);
         this.entrySignatures?.delete(oldPath);
         if (libraryKind(oldPath)) this.libraryRevision++;
@@ -323,7 +335,7 @@ class HighlightDecomposePlugin extends Plugin {
       return;
     }
 
-    // 词表行的卡片: 鼠标一离开词头格(包括移到卡片上)就立即消失; 原文高亮等其他卡片保持原有的延迟与可停留行为。
+    // 鼠标离开高亮或词头格(包括移到卡片上)时立即收起卡片。
     const rowCardActive = () => Boolean(this.activeEl);
     const leaveCard = () => rowCardActive() ? this.hide() : this.scheduleHide();
     const updateHover = (e) => {
@@ -414,6 +426,7 @@ class HighlightDecomposePlugin extends Plugin {
     });
     document.querySelectorAll(".hd-meaning-table").forEach((table) => table.classList.remove("hd-meaning-table"));
     document.querySelectorAll(".hd-context-card").forEach((table) => table.classList.remove("hd-context-card"));
+    document.querySelectorAll(".hd-writing-example-table").forEach((table) => table.classList.remove("hd-writing-example-table"));
     document.querySelectorAll(".hd-hidden-col").forEach((c) => c.classList.remove("hd-hidden-col"));
     document.querySelectorAll(".hd-visible-last").forEach((c) => c.classList.remove("hd-visible-last"));
     document.querySelectorAll(".hd-phrase-table").forEach((t) => t.classList.remove("hd-phrase-table"));

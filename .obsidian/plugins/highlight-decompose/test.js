@@ -25,7 +25,7 @@ const {
   parseListText,
   DEFAULT_SETTINGS, AUDIO_COLUMN_TYPES, pairChunkColumnWithWord,
   VAULT_PREFIX, AUDIO_ROOT,
-  readingNotePath, senseContext, chunkMatchesContext, parseTables,
+  readingNotePath, senseContext, chunkMatchesContext, parseTables, parseSlotTables,
   readingSenseMatches, bindReadingSenses, sourceHighlights, appendMeaningInline,
   libraryKind,
   definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, mutationHasExternalDomChange, vocabPlan, markTable,
@@ -1617,7 +1617,211 @@ async function checkVocabColumn2Memory() {
   }
 }
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(() => {
+async function checkWritingSlotHover() {
+  const sample = [
+    "- 📝 **范例**：==The line graph==<!--slot: 图表类型 | 主语--> ==depicts the amounts of CO₂==<!--slot: 核心指标 | 动宾结构--> ==across four countries==<!--slot: 对比范围-->.",
+    "",
+    "| 图表类型 | 释义 |",
+    "| :--- | :--- |",
+    "| the line chart | 线图 |",
+    "| the bar chart | 柱状图 |",
+    "",
+    "| 核心指标 | 释义 |",
+    "| :--- | :--- |",
+    "| depict the number of ... | 描述 ... 的数量 |",
+    "| depict the proportion of ... | 描述 ... 的占比 |",
+  ].join("\n");
+
+  const highlights = sourceHighlights(sample);
+  check("slot 注释解析出全部 3 处卡槽高亮", highlights.map(h => h.slot), [
+    { name: "图表类型", role: "主语" },
+    { name: "核心指标", role: "动宾结构" },
+    { name: "对比范围", role: "" },
+  ]);
+  check("slot 注释范围准确覆盖 HTML 注释", sample.slice(highlights[1].annotationRange.from, highlights[1].annotationRange.to), "<!--slot: 核心指标 | 动宾结构-->");
+
+  const slotMap = parseSlotTables(sample);
+  check("parseSlotTables 索引出同名卡槽表", [...slotMap.keys()], ["图表类型", "核心指标"]);
+  check("parseSlotTables 解析卡槽条目与释义", slotMap.get("核心指标"), [
+    { phrase: "depict the number of ...", meaning: "描述 ... 的数量" },
+    { phrase: "depict the proportion of ...", meaning: "描述 ... 的占比" },
+  ]);
+
+  const origDocument = global.document;
+  const mkEl = (tag, text = "") => {
+    const classes = new Set();
+    const el = {
+      tagName: tag.toUpperCase(),
+      children: [],
+      dataset: {},
+      style: {},
+      textContent: text,
+      classList: {
+        add(...cs) { cs.forEach(c => classes.add(c)); },
+        remove(...cs) { cs.forEach(c => classes.delete(c)); },
+        contains(c) { return classes.has(c); },
+        toggle(c, force) {
+          const on = force === undefined ? !classes.has(c) : Boolean(force);
+          if (on) classes.add(c); else classes.delete(c);
+          return on;
+        },
+      },
+      matches(sel) {
+        return sel.split(",").map(s => s.trim()).some(s =>
+          (s === tag) || (s.startsWith(".") && classes.has(s.slice(1)))
+          || (s === "[data-hd-slot-name]" && Boolean(el.dataset.hdSlotName))
+        );
+      },
+      closest(sel) { return el.matches(sel) ? el : null; },
+      querySelector(sel) {
+        for (const ch of el.children) {
+          if (ch.matches(sel)) return ch;
+          const hit = ch.querySelector(sel);
+          if (hit) return hit;
+        }
+        return null;
+      },
+      querySelectorAll(sel) {
+        const out = [];
+        for (const ch of el.children) {
+          if (ch.matches(sel)) out.push(ch);
+          out.push(...ch.querySelectorAll(sel));
+        }
+        return out;
+      },
+      createDiv({ cls = "", text: t = "" } = {}) {
+        const d = mkEl("div", t);
+        if (cls) cls.split(/\s+/).filter(Boolean).forEach(c => d.classList.add(c));
+        el.children.push(d);
+        return d;
+      },
+      createSpan({ cls = "", text: t = "" } = {}) {
+        const s = mkEl("span", t);
+        if (cls) cls.split(/\s+/).filter(Boolean).forEach(c => s.classList.add(c));
+        el.children.push(s);
+        return s;
+      },
+      empty() { el.children = []; el.textContent = ""; },
+      show() { el.shown = true; },
+      hide() { el.shown = false; },
+    };
+    return el;
+  };
+  try {
+    const root = mkEl("div");
+    const m1 = mkEl("mark", "The line graph");
+    const m2 = mkEl("mark", "depicts the amounts of CO₂");
+    const m3 = mkEl("mark", "across four countries");
+    root.children.push(m1, m2, m3);
+    bindReadingSenses(root, sample.split("\n")[0], "a. language/07. writing/01. 方法总论/小作文.md", null, false, (name) => Boolean(slotMap.get(name)?.length));
+    check("阅读模式绑定 hd-slot-word 类、卡槽名及有无表格样式类", [
+      m2.classList.contains("hd-slot-word"),
+      m2.classList.contains("hd-slot-has-table"),
+      m2.classList.contains("hd-slot-no-table"),
+      m3.classList.contains("hd-slot-has-table"),
+      m3.classList.contains("hd-slot-no-table"),
+      m2.dataset.hdSlotName,
+      m2.dataset.hdSlotRole,
+    ], [true, true, false, false, true, "核心指标", "动宾结构"]);
+
+    const PluginCtor = require("./main.js");
+    const plugin = Object.create(PluginCtor.prototype);
+    const tip = mkEl("div");
+    const file = Object.assign(new obsidianStub.TFile(), { path: "a. language/07. writing/01. 方法总论/小作文.md", extension: "md" });
+    plugin.tip = tip;
+    plugin.hoverToken = 0;
+    plugin.slotTables = new Map([[file.path, slotMap]]);
+    plugin.app = { workspace: { getLeavesOfType: () => [{ view: { file, containerEl: { contains: () => true } } }] } };
+    plugin.fileFor = () => file;
+    plugin.position = () => {};
+    plugin.stopListeningHover = () => {};
+    plugin.clearReadingHighlight = () => {};
+    plugin.cancelHide = () => {};
+    plugin.ensureIndex = async () => {};
+    await plugin.show(m2, m2);
+    check("悬停 slot 卡槽仅展示卡槽名与句法成分，不展开表格条目", [
+      tip.shown,
+      tip.querySelector(".hd-slot-name")?.textContent,
+      tip.querySelector(".hd-slot-role")?.textContent,
+      tip.querySelectorAll(".hd-slot-phrase").length,
+    ], [true, "核心指标", "动宾结构", 0]);
+
+    // 写作三列表（| 卡槽名 | 释义 | 例句 |）: 隐藏「例句」列，悬停行时以卡片展示例句并高亮对应短语
+    const mkNode = (tag, text = "", childNodes = []) => {
+      const classes = new Set();
+      const node = {
+        nodeType: 1, tagName: tag.toUpperCase(), textContent: text, childNodes, parentElement: null,
+        classList: {
+          add: (...cs) => cs.forEach(c => classes.add(c)),
+          remove: (...cs) => cs.forEach(c => classes.delete(c)),
+          contains: (c) => classes.has(c),
+          toggle: (c, f) => (f === undefined ? (classes.has(c) ? classes.delete(c) : classes.add(c)) : (f ? classes.add(c) : classes.delete(c))),
+        },
+        matches(sel) {
+          return sel.split(",").some((s) => {
+            s = s.trim();
+            if (s === "tr.hd-row") return node.tagName === "TR" && classes.has("hd-row");
+            if (s === "tr") return node.tagName === "TR";
+            if (s === "strong" || s === "b") return node.tagName === s.toUpperCase();
+            if (s === "mark" || s === ".cm-highlight") return node.tagName === "MARK" || classes.has("cm-highlight");
+            if (s.startsWith(".")) return classes.has(s.slice(1));
+            return node.tagName === s.toUpperCase();
+          });
+        },
+        closest(sel) {
+          let cur = node;
+          while (cur) {
+            if (cur.matches && cur.matches(sel)) return cur;
+            cur = cur.parentElement;
+          }
+          return null;
+        },
+        querySelector: () => null,
+        querySelectorAll: () => [],
+      };
+      for (const c of childNodes) c.parentElement = node;
+      return node;
+    };
+    const mkText = (val) => ({ nodeType: 3, nodeValue: val });
+    const th1 = mkNode("th", "图表类型", [mkText("图表类型")]);
+    const th2 = mkNode("th", "释义", [mkText("释义")]);
+    const th3 = mkNode("th", "例句", [mkText("例句")]);
+    const headRow = mkNode("tr", "", [th1, th2, th3]);
+    headRow.cells = [th1, th2, th3];
+    const strongEl = mkNode("strong", "The line graph", [mkText("The line graph")]);
+    const td1 = mkNode("td", "the line chart", [mkText("the line chart")]);
+    const td2 = mkNode("td", "线图", [mkText("线图")]);
+    const td3 = mkNode("td", "The line graph depicts CO₂.", [strongEl, mkText(" depicts CO₂.")]);
+    const dataRow = mkNode("tr", "", [td1, td2, td3]);
+    dataRow.cells = [td1, td2, td3];
+    dataRow.classList.add("hd-row");
+    const exTable = mkNode("table", "", [headRow, dataRow]);
+    exTable.classList.add("hd-writing-example-table");
+    exTable.querySelector = (sel) => (sel.includes("tr") ? headRow : null);
+    headRow.parentElement = exTable;
+    dataRow.parentElement = exTable;
+    const origAppendText = tip.appendText;
+    const attachAppendText = (el) => {
+      el.appendText = (t) => { el.textContent += t; el.children.push({ textContent: t }); };
+      const origCreateDiv = el.createDiv;
+      el.createDiv = (opts) => attachAppendText(origCreateDiv(opts));
+      return el;
+    };
+    attachAppendText(tip);
+    await plugin.show(dataRow, td1);
+    check("写作三列表悬停行时弹出例句卡片并高亮对应短语", [
+      tip.shown,
+      Boolean(tip.querySelector(".hd-writing-example-card")),
+      tip.querySelector(".hd-writing-ex-hl")?.textContent,
+      tip.querySelector(".hd-writing-example-line")?.textContent,
+    ], [true, true, "The line graph", " depicts CO₂."]);
+    tip.appendText = origAppendText;
+  } finally {
+    global.document = origDocument;
+  }
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));

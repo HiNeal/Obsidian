@@ -47,6 +47,7 @@ module.exports.__test__ = {
   parseEnglishSenseId: reading.parseEnglishSenseId,
   englishSenseTarget: reading.englishSenseTarget,
   parseTables: library.parseTables,
+  parseSlotTables: library.parseSlotTables,
   libraryKind: library.libraryKind,
   candidates: library.candidates,
   listeningNotePath: library.listeningNotePath,
@@ -87,7 +88,7 @@ module.exports.__test__ = {
 const { Platform, Plugin } = require("obsidian");
 const { installMixins } = require("../mixin");
 const { hoverElement, pointerHitsText, pointerOnText, wordCellOf } = require("./dom");
-const { libraryKind } = require("./library");
+const { libraryKind, parseSlotTables } = require("./library");
 const { bindParaphrase, bindReadingSenses, readingNotePath } = require("./reading");
 const { listeningNotePath, articleNotePath, isInScope, isPluginExcludedNote } = require("../shared/notes");
 const { markTable } = require("./tables");
@@ -111,6 +112,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.libraryRevision = 0;
     this.entriesCache = new Map();
     this.fileEntries = new Map();
+    this.slotTables = new Map();
     this.sourceContents = new Map();
   }
   onload() {
@@ -132,6 +134,7 @@ class HighlightDecomposePlugin extends Plugin {
     });
 
     this.fileEntries = new Map();
+    this.slotTables = new Map();
     this.sourceContents = new Map();
     this.readingRenderVersions = new WeakMap();
     this.libraryRevision = 0;
@@ -179,7 +182,15 @@ class HighlightDecomposePlugin extends Plugin {
       if (this.unloading || this.readingRenderVersions.get(el) !== version) return;
       const lines = source.split("\n");
       const question = lines.slice(0, section.lineStart + 1).filter(line => /^#\s+/.test(line)).at(-1)?.trim() === "# 题目";
-      bindReadingSenses(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), ctx.sourcePath, (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true), question);
+      const slotMap = /<!--\s*slot[:：]/.test(source) ? parseSlotTables(source) : null;
+      bindReadingSenses(
+        el,
+        lines.slice(section.lineStart, section.lineEnd + 1).join("\n"),
+        ctx.sourcePath,
+        (text, note) => this.hasReadingEntry(text, note, ctx.sourcePath, true),
+        question,
+        slotMap ? (name) => Boolean(slotMap.get(name)?.length) : null,
+      );
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")
@@ -318,6 +329,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.registerEvent(this.app.vault.on("create", (f) => this.scheduleReindex(f)));
     this.registerEvent(this.app.vault.on("delete", (f) => {
       this.fileEntries.delete(f.path);
+      this.slotTables.delete(f.path);
       this.sourceContents.delete(f.path);
       this.entrySignatures?.delete(f.path);
       if (libraryKind(f.path)) { this.libraryRevision++; this.refreshLibraryViews(); }
@@ -325,6 +337,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.registerEvent(
       this.app.vault.on("rename", (f, oldPath) => {
         this.fileEntries.delete(oldPath);
+        this.slotTables.delete(oldPath);
         this.sourceContents.delete(oldPath);
         this.entrySignatures?.delete(oldPath);
         if (libraryKind(oldPath)) this.libraryRevision++;
@@ -391,7 +404,7 @@ class HighlightDecomposePlugin extends Plugin {
       return;
     }
 
-    // 词表行的卡片: 鼠标一离开词头格(包括移到卡片上)就立即消失; 原文高亮等其他卡片保持原有的延迟与可停留行为。
+    // 鼠标离开高亮或词头格(包括移到卡片上)时立即收起卡片。
     const rowCardActive = () => Boolean(this.activeEl);
     const leaveCard = () => rowCardActive() ? this.hide() : this.scheduleHide();
     const updateHover = (e) => {
@@ -482,6 +495,7 @@ class HighlightDecomposePlugin extends Plugin {
     });
     document.querySelectorAll(".hd-meaning-table").forEach((table) => table.classList.remove("hd-meaning-table"));
     document.querySelectorAll(".hd-context-card").forEach((table) => table.classList.remove("hd-context-card"));
+    document.querySelectorAll(".hd-writing-example-table").forEach((table) => table.classList.remove("hd-writing-example-table"));
     document.querySelectorAll(".hd-hidden-col").forEach((c) => c.classList.remove("hd-hidden-col"));
     document.querySelectorAll(".hd-visible-last").forEach((c) => c.classList.remove("hd-visible-last"));
     document.querySelectorAll(".hd-phrase-table").forEach((t) => t.classList.remove("hd-phrase-table"));
@@ -841,7 +855,42 @@ function cellHeadword(cell) {
   return (div.textContent || "").trim();
 }
 
-module.exports = { listeningSectionSource, CENTRAL_WORD_ROOT, LISTENING_WORD_ROOT, listeningMetadata, CENTRAL_CONTEXT_PHRASE_ROOT, CENTRAL_PHRASE_ROOT, libraryKind, libraryPriority, headwordOf, detailColumn, composeDecomp, parseTables, candidates, cellHeadword };
+function parseSlotTables(content) {
+  const map = new Map();
+  if (!content) return map;
+  const lines = String(content).split("\n");
+  let fence = null;
+  for (let i = 0; i + 1 < lines.length; i++) {
+    const marker = lines[i].match(/^ {0,3}(`{3,}|~{3,})(.*)$/);
+    if (fence) {
+      if (marker && marker[1][0] === fence.char && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+      continue;
+    }
+    if (marker) { fence = { char: marker[1][0], length: marker[1].length }; continue; }
+    if (!lines[i].trim().startsWith("|") || !/^\s*\|\s*:?-{3,}/.test(lines[i + 1])) continue;
+    const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
+    if (header.length < 2 || !header[0]) continue;
+    const slotName = header[0];
+    const meaningCol = header.indexOf("释义", 1);
+    const valCol = meaningCol >= 0 ? meaningCol : 1;
+    let rows = map.get(slotName);
+    if (!rows) { rows = []; map.set(slotName, rows); }
+    const seen = new Set(rows.map((r) => r.phrase));
+    let j = i + 2;
+    for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
+      const cells = splitCells(lines[j]);
+      const phrase = (cells[0] || "").replace(/==/g, "").trim();
+      const meaning = (cells[valCol] || "").replace(/==/g, "").trim();
+      if (!phrase || seen.has(phrase)) continue;
+      seen.add(phrase);
+      rows.push({ phrase, meaning });
+    }
+    i = j - 1;
+  }
+  return map;
+}
+
+module.exports = { listeningSectionSource, CENTRAL_WORD_ROOT, LISTENING_WORD_ROOT, listeningMetadata, CENTRAL_CONTEXT_PHRASE_ROOT, CENTRAL_PHRASE_ROOT, libraryKind, libraryPriority, headwordOf, detailColumn, composeDecomp, parseTables, parseSlotTables, candidates, cellHeadword };
 
 },
 "shared/notes": function (module, exports, require) {
@@ -1162,6 +1211,22 @@ function sourceHighlights(content) {
         annotationRange: { from: end + para[0].indexOf("<!--"), to: end + para[0].length } });
       continue;
     }
+    // 写作范例里的句法卡槽: ==句中片段==<!--slot: 卡槽名 | 句法成分-->, 悬停展示成分标签与本篇同名卡槽表的全部替换短语。
+    const slotMatch = content.slice(end).match(/^[ \t]*<!--\s*slot[:：]\s*([^\n]*?)\s*-->/);
+    if (slotMatch) {
+      const parts = slotMatch[1].trim().split(/\s*[|｜]\s*/).map(s => s.trim()).filter(Boolean);
+      if (parts.length && !/[<>]/.test(slotMatch[1])) {
+        out.push({
+          from: m.index,
+          to: end,
+          text: normalize(content.slice(m.index + 2, end - 2)),
+          annotation: null,
+          slot: { name: parts[0], role: parts[1] || "" },
+          annotationRange: { from: end + slotMatch[0].indexOf("<!--"), to: end + slotMatch[0].length },
+        });
+        continue;
+      }
+    }
     const note = content.slice(end).match(/^(?:\*\*)?[ \t]*<!--\s*search[:：]\s*([^\n]*?)\s*-->/);
     let annotation = null;
     if (note) {
@@ -1189,7 +1254,7 @@ function sourceHighlights(content) {
   return out;
 }
 
-function bindReadingSenses(root, source, path = "", hasEntry = null, question = false) {
+function bindReadingSenses(root, source, path = "", hasEntry = null, question = false, hasSlotTable = null) {
   const marks = (root.matches("mark") ? [root] : [...root.querySelectorAll("mark")])
     .filter(el => !el.closest("table, pre, code, .internal-embed"));
   for (const el of marks) {
@@ -1201,14 +1266,34 @@ function bindReadingSenses(root, source, path = "", hasEntry = null, question = 
   marks.forEach((el, i) => {
     el.classList.toggle("hd-question-highlight", question || Boolean(matchedLength && ranges[i].question));
     delete el.dataset.hdPara;
+    delete el.dataset.hdSlotName;
+    delete el.dataset.hdSlotRole;
     if (matchedLength && ranges[i].para) {
       el.dataset.hdPara = ranges[i].para;
       el.classList.toggle("hd-para-word", true);
+      el.classList.toggle("hd-slot-word", false);
+      el.classList.toggle("hd-slot-has-table", false);
+      el.classList.toggle("hd-slot-no-table", false);
+      el.classList.toggle("hd-reading-word", false);
+      el.classList.toggle("hd-plain-highlight", false);
+      return;
+    }
+    if (matchedLength && ranges[i].slot) {
+      const hasTable = hasSlotTable ? Boolean(hasSlotTable(ranges[i].slot.name)) : false;
+      el.dataset.hdSlotName = ranges[i].slot.name;
+      if (ranges[i].slot.role) el.dataset.hdSlotRole = ranges[i].slot.role;
+      el.classList.toggle("hd-slot-word", true);
+      el.classList.toggle("hd-slot-has-table", hasTable);
+      el.classList.toggle("hd-slot-no-table", !hasTable);
+      el.classList.toggle("hd-para-word", false);
       el.classList.toggle("hd-reading-word", false);
       el.classList.toggle("hd-plain-highlight", false);
       return;
     }
     el.classList.toggle("hd-para-word", false);
+    el.classList.toggle("hd-slot-word", false);
+    el.classList.toggle("hd-slot-has-table", false);
+    el.classList.toggle("hd-slot-no-table", false);
     const note = matchedLength ? ranges[i].annotation : null;
     if (note) {
       el.dataset.hdSenseWord = note.word; el.dataset.hdSenseGloss = note.gloss;
@@ -1220,7 +1305,7 @@ function bindReadingSenses(root, source, path = "", hasEntry = null, question = 
     const matched = isEnglish && (!hasEntry || hasEntry(text, note));
     el.classList.toggle("hd-reading-word", Boolean(matched));
     // 纯高亮: 既无注释, 本篇也查不到词条。
-    el.classList.toggle("hd-plain-highlight", Boolean(matchedLength && !note && !ranges[i].para && !matched));
+    el.classList.toggle("hd-plain-highlight", Boolean(matchedLength && !note && !ranges[i].para && !ranges[i].slot && !matched));
   });
 }
 
@@ -1512,12 +1597,17 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
+const isWritingPath = (path) => (path || "").replace(/^a\. language\//, "").startsWith("07. writing/");
+
 // settings: 单词表三列设置 (vocabColumn1/2/3) 与按评分排序 (sortTablesByScore), 见 audio/settings.js。
 function markTable(table, path, settings = {}) {
   // 所有含「评分」列的表 (含 Base 表、短语表、文章词表) 按配置决定是否 5 → 0 显示排序。
   sortTableByScore(table, Boolean(settings.sortTablesByScore));
+  const rawHeaderRow = table.querySelector("thead tr, tr");
+  const rawFirstHeader = rawHeaderRow ? headerText(rawHeaderRow.querySelector("th, td") || {}) : "";
+  const writingSlotTable = isWritingPath(path) && rawFirstHeader !== "单词" && rawFirstHeader !== "答案词";
   // 最佳释义排到最前: 所有带「释义」列的表同一规则; 紫色首词只给单词表。
-  markMeaningLeads(table, !["phrase", "context"].includes(libraryKind(path)));
+  markMeaningLeads(table, !writingSlotTable && !["phrase", "context"].includes(libraryKind(path)));
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -1541,6 +1631,21 @@ function markTable(table, path, settings = {}) {
     return;
   }
   const headers = Array.from(headerRow.querySelectorAll("th, td"));
+  // 写作卡槽表 (`| <卡槽> | 释义 |` 或 `| <卡槽> | 释义 | 例句 |`): 显示前两列, 隐藏「例句」列并在悬停行时以卡片展示例句。
+  if (writingSlotTable) {
+    table.classList.remove("hd-column-table");
+    delete table.dataset.hdHidden;
+    for (const lead of table.querySelectorAll(".hd-sense-lead")) lead.replaceWith(...lead.childNodes);
+    table.classList.add("hd-meaning-visible");
+    const hasExampleCol = headers.some((h) => headerText(h) === "例句");
+    table.classList.toggle("hd-writing-example-table", hasExampleCol);
+    for (const row of table.querySelectorAll("tr")) {
+      const isDataRow = row.cells[0]?.tagName === "TD";
+      row.classList.toggle("hd-row", hasExampleCol && isDataRow);
+    }
+    markHiddenColumns(table, []);
+    return;
+  }
   const hidden = hiddenColumnsFor(headers);
   if (hidden) {
     markColumnTable(table, Platform.isMobile ? headers.map((_, i) => i).filter(i => i > 1) : hidden);
@@ -2531,7 +2636,9 @@ class TableSessionMethods {
 
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
-    const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
+    const path = (leaf && leaf.view.file && leaf.view.file.path)
+      || (!table.isConnected && this.app.workspace.getActiveFile()?.path)
+      || "";
     const settings = this.tableSound?.settings || {};
     markTable(table, path, settings);
     table._hdMarkSig = `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
@@ -2543,7 +2650,7 @@ module.exports = { TableSessionMethods };
 },
 "hd/features/library": function (module, exports, require) {
 const { TFile } = require("obsidian");
-const { libraryKind, libraryPriority, parseTables } = require("../library");
+const { libraryKind, libraryPriority, parseTables, parseSlotTables } = require("../library");
 const { articleNotePath, isInScope, isPluginExcludedNote } = require("../../shared/notes");
 
 const REINDEX_DEBOUNCE_MS = 250;
@@ -2600,6 +2707,7 @@ class LibraryMethods {
     if (!(file instanceof TFile) || file.extension !== "md") return;
     if (!isInScope(file) || isPluginExcludedNote(file)) {
       this.fileEntries.delete(file.path);
+      this.slotTables?.delete(file.path);
       this.sourceContents.delete(file.path);
       this.entrySignatures?.delete(file.path);
       return;
@@ -2618,6 +2726,7 @@ class LibraryMethods {
     if (!(file instanceof TFile) || file.extension !== "md") return;
     if (!isInScope(file) || isPluginExcludedNote(file)) {
       this.fileEntries.delete(file.path);
+      this.slotTables?.delete(file.path);
       this.sourceContents.delete(file.path);
       this.entrySignatures?.delete(file.path);
       return;
@@ -2629,6 +2738,10 @@ class LibraryMethods {
     const firstIndex = !this.sourceContents.has(file.path);
     if (!firstIndex && this.sourceContents.get(file.path) === contentHash) return;
     this.sourceContents.set(file.path, contentHash);
+    if (!this.slotTables) this.slotTables = new Map();
+    const slots = parseSlotTables(content);
+    if (slots.size) this.slotTables.set(file.path, slots);
+    else this.slotTables.delete(file.path);
     const entries = parseTables(content, file.path);
     const nextSig = entriesHash(entries);
     const entriesChanged = !firstIndex && this.entrySignatures.get(file.path) !== nextSig;
@@ -2717,6 +2830,19 @@ class LibraryMethods {
     if (file && !this.sourceContents.has(file.path)) await this.reindex(file);
   }
 
+  slotEntriesFor(path, slotName, liveContent = "") {
+    if (!slotName) return [];
+    if (liveContent) {
+      const hash = fastHash(liveContent);
+      if (!this.liveSlotCache || this.liveSlotCache.hash !== hash) {
+        this.liveSlotCache = { hash, map: parseSlotTables(liveContent) };
+      }
+      const hit = this.liveSlotCache.map.get(slotName);
+      if (hit) return hit;
+    }
+    return this.slotTables?.get(path)?.get(slotName) || [];
+  }
+
   hasReadingEntry(text, annotation, path, library = false) {
     // 文章不再写 search 注释: 本篇表里查得到即为词条高亮。
     if (!annotation?.gloss?.trim()) return articleNotePath(path) ? Boolean(this.lookup(text, path, "", !library)) : false;
@@ -2735,6 +2861,7 @@ module.exports = { LibraryMethods, fastHash, entriesHash };
 },
 "hd/features/readingWords": function (module, exports, require) {
 const { normalize } = require("../dom");
+const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
 
@@ -2801,7 +2928,7 @@ class ReadingWordMethods {
           Decoration.replace({ widget: new AnswerBlank(r.number) }).range(r.from, r.to))];
         const passageMarks = ranges => ranges.map(r => {
           // 文章(阅读、听力)里以本篇表格是否收录判断; 其余笔记沿用「无注释即纯高亮」。
-          const isPlain = !r.para && (articleNotePath(this.path)
+          const isPlain = !r.para && !r.slot && (articleNotePath(this.path)
             ? !plugin.hasReadingEntry(r.text, r.annotation, this.path) && !plugin.lookup(r.text, this.path, "", true)
             : !r.annotation);
           // 补加 cm-highlight: 当上文存在未闭合的 <...> 占位符导致 Obsidian 原生解析跳过 ==...== 时仍保持高亮底色。
@@ -2834,22 +2961,34 @@ class ReadingWordMethods {
         if (this.live) this.hiddenAnnotations = Decoration.set([...hidden, ...blanks], true);
         const paras = ranges.filter(r => r.para).map(r =>
           Decoration.mark({ class: "hd-para-word", attributes: { "data-hd-para": r.para } }).range(r.from + 2, r.to - 2));
+        const slotRanges = ranges.filter(r => r.slot);
+        const slotMap = slotRanges.length ? parseSlotTables(view.state.doc.toString()) : null;
+        const slots = slotRanges.map(r => {
+          const hasTable = Boolean(slotMap?.get(r.slot.name)?.length);
+          return Decoration.mark({
+            class: hasTable ? "hd-slot-word hd-slot-has-table" : "hd-slot-word hd-slot-no-table",
+            attributes: {
+              "data-hd-slot-name": r.slot.name,
+              ...(r.slot.role ? { "data-hd-slot-role": r.slot.role } : {}),
+            },
+          }).range(r.from + 2, r.to - 2);
+        });
         const words = ranges
-          .filter(r => !r.para && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text) && plugin.hasReadingEntry(r.text, r.annotation, this.path))
+          .filter(r => !r.para && !r.slot && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text) && plugin.hasReadingEntry(r.text, r.annotation, this.path))
           .map(r => Decoration.mark({ class: "hd-reading-word" }).range(r.from + 2, r.to - 2));
-        // 关闭展示高亮: 两侧 == 标记隐藏, 高亮词不加底色; 纯高亮(无 search/para)不加隐藏 marker 保持原生展示; 悬浮卡片与朗读仍靠词标记工作, 源码模式同样生效。
+        // 关闭展示高亮: 两侧 == 标记隐藏, 高亮词不加底色; 纯高亮(无 search/para/slot)不加隐藏 marker 保持原生展示; 悬浮卡片与朗读仍靠词标记工作, 源码模式同样生效。
         if (typeof plugin.hideReadingHighlights === "function" && plugin.hideReadingHighlights()) {
-          const markers = ranges.filter(r => !r.para && (r.annotation || plugin.hasReadingEntry(r.text, null, this.path))).flatMap(r => [
+          const markers = ranges.filter(r => !r.para && (r.slot || r.annotation || plugin.hasReadingEntry(r.text, null, this.path))).flatMap(r => [
             Decoration.replace({}).range(r.from, r.from + 2),
             Decoration.replace({}).range(r.to - 2, r.to)]);
-          this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras], true);
+          this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras, ...slots], true);
           return;
         }
         if (!this.live) return;
         this.highlightRanges = ranges;
         this.activeKey = activeHighlightKey(ranges, view.state.selection);
         const markers = fallbackMarkers(ranges, view.state.selection);
-        this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras], true);
+        this.decorations = Decoration.set([...hidden, ...blanks, ...markers, ...passageMarks(ranges), ...words, ...paras, ...slots], true);
       }
     }, {
       decorations: instance => instance.decorations,
@@ -2876,7 +3015,9 @@ class ReadingWordMethods {
     }
     const mark = el.closest("mark");
     if (mark?.dataset.hdSensePath && mark.dataset.hdSensePath !== path) return null;
-    return mark ? { text: normalize(mark.textContent), annotation: mark.dataset.hdSenseWord
+    return mark ? { text: normalize(mark.textContent),
+      ...(mark.dataset.hdSlotName ? { slot: { name: mark.dataset.hdSlotName, role: mark.dataset.hdSlotRole || "" } } : {}),
+      annotation: mark.dataset.hdSenseWord
       ? { word: mark.dataset.hdSenseWord, gloss: mark.dataset.hdSenseGloss,
         surface: mark.dataset.hdSenseSurface ?? null,
         ...(mark.dataset.hdSenseReference ? { reference: mark.dataset.hdSenseReference } : {}),
@@ -3401,8 +3542,13 @@ class TooltipMethods {
     this.activeEl = el;
     this.activeCell = anchor || (el.matches("tr") ? wordCellOf(el) : el);
     if (el.matches("tr.hd-row") && el.closest(".hd-phrase-library.hd-context-card")) return this.showRowContext(el, anchor);
+    if (el.matches("tr.hd-row") && el.closest(".hd-writing-example-table")) return this.showWritingExample(el, anchor);
     const para = (el.closest?.("[data-hd-para]") || el.querySelector?.("[data-hd-para]"))?.dataset?.hdPara;
     if (para) return this.showParaphrase(el, anchor, para);
+    const slotNode = el.closest?.("[data-hd-slot-name]") || el.querySelector?.("[data-hd-slot-name]");
+    if (slotNode?.dataset?.hdSlotName) {
+      return this.showSlot(el, anchor, slotNode.dataset.hdSlotName, slotNode.dataset.hdSlotRole || "");
+    }
     if (el.matches("tr.hd-row") && el.closest(".hd-phrase-table, .hd-base-table")) return this.showPhrase(el, anchor);
     if (el.matches("tr.hd-row") && el.closest(".hd-column-table")) return this.showColumns(el, anchor);
     const isRow = el.matches("tr.hd-row");
@@ -3548,13 +3694,28 @@ class TooltipMethods {
     let row = el && el.matches("tr.hd-row") ? el : (target.closest ? target.closest("tr") : null);
     const pad = 4;
 
+    if (this.tip.querySelector(".hd-slot-card")) {
+      const r = target.getBoundingClientRect();
+      const gap = 4;
+      const edge = 8;
+      this.tip.style.width = "max-content";
+      this.tip.style.maxWidth = `${Math.min(360, window.innerWidth - edge * 2)}px`;
+      this.tip.style.top = `${r.bottom + gap}px`;
+      this.tip.style.maxHeight = "";
+      this.tip.style.overflowY = "visible";
+      const w = this.tip.offsetWidth || 0;
+      const left = Math.max(edge, Math.min(r.left, window.innerWidth - w - edge));
+      this.tip.style.left = `${left}px`;
+      return;
+    }
+
     if (row && row.cells.length >= 2) {
       const cell1 = row.cells[0];
       // 第二列可能是隐藏的音标列: 取第一个可见的非词头格。
       const cell2 = Array.from(row.cells).slice(1).find(cell => !cell.classList.contains("hd-hidden-col")) || cell1;
       const r1 = cell1.getBoundingClientRect();
       const r2 = cell2.getBoundingClientRect();
-      const tableRect = row.closest(".hd-decomp-table, .hd-context-card")?.getBoundingClientRect();
+      const tableRect = row.closest(".hd-decomp-table, .hd-context-card, .hd-writing-example-table")?.getBoundingClientRect();
       const left = tableRect ? tableRect.left : r1.left;
       const width = tableRect ? tableRect.width : r2.right - r1.left;
 
@@ -3615,6 +3776,46 @@ class TooltipMethods {
     this.tip.style.overflowY = "auto";
     const height = Math.min(this.tip.offsetHeight, room);
     this.tip.style.top = `${r.top - gap - height}px`;
+  }
+
+  // 写作卡槽表: 悬停行时以卡片展示隐藏的「例句」列, 并将例句中对应第一列短语的加粗/高亮片段标为高亮。
+  showWritingExample(row, anchor) {
+    const table = row.closest("table");
+    const headers = Array.from(table?.querySelector("thead tr, tr")?.cells || [], headerText);
+    const exCol = headers.indexOf("例句");
+    const exCell = exCol >= 0 ? row.cells[exCol] : null;
+    const md = exCell ? cellMarkdown(exCell).trim() : "";
+    if (!md) return this.hide();
+    this.tip.empty();
+    const card = this.tip.createDiv({ cls: "hd-writing-example-card" });
+    const lines = md.split(/<br\s*\/?>/i).map((s) => s.trim()).filter(Boolean);
+    lines.forEach((line, idx) => {
+      const p = card.createDiv({ cls: "hd-writing-example-line" });
+      if (idx > 0) p.classList.add("hd-writing-example-sep");
+      let bold = false;
+      let mark = false;
+      for (const part of line.split(/(\*\*|==)/)) {
+        if (part === "**") bold = !bold;
+        else if (part === "==") mark = !mark;
+        else if (part) {
+          if (bold || mark) p.createSpan({ cls: "hd-writing-ex-hl", text: part });
+          else p.appendText(part);
+        }
+      }
+    });
+    this.tip.show();
+    this.position(row, anchor);
+  }
+
+  // 写作范例卡槽: 悬停仅显示该片段的卡槽名与句法成分（紧凑浮层，不展开表格条目）。
+  showSlot(el, anchor, slotName, slotRole) {
+    this.tip.empty();
+    const card = this.tip.createDiv({ cls: "hd-slot-card" });
+    const head = card.createDiv({ cls: "hd-slot-head" });
+    head.createSpan({ cls: "hd-slot-name", text: slotName });
+    if (slotRole) head.createSpan({ cls: "hd-slot-role", text: slotRole });
+    this.tip.show();
+    this.position(el, anchor);
   }
 
   // 题目里的同义改写: 悬停显示原文表达（多个以 / 分隔, 每条后的【反】表示反义对立）。

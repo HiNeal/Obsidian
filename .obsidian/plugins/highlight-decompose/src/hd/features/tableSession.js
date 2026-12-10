@@ -64,7 +64,9 @@ class TableSessionMethods {
 
   markTableNow(table) {
     const leaf = this.app.workspace.getLeavesOfType("markdown").find((l) => l.view.containerEl.contains(table));
-    const path = (leaf && leaf.view.file && leaf.view.file.path) || "";
+    const path = (leaf && leaf.view.file && leaf.view.file.path)
+      || (!table.isConnected && this.app.workspace.getActiveFile()?.path)
+      || "";
     const settings = this.tableSound?.settings || {};
     markTable(table, path, settings);
     table._hdMarkSig = `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;

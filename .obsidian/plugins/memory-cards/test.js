@@ -1223,4 +1223,56 @@ test("中文第一列卡片: fit() 让上下中英文字号一致, 切回普通�
   assert.strictEqual(wordEl.style.fontSize, "30px");
 });
 
+test("写作卡槽表与重复子标题: 同名二级标题按一级标题消歧且释义不标紫色首词", () => {
+  const { hasDeckCards } = require("./src/parse");
+  const { headingScopes, tableScopes, scanTableScopes, scopeCards } = require("./src/tableScopes");
+  const md = [
+    "# 动态图",
+    "## Introduction",
+    "| 图表类型 | 释义 |",
+    "| :--- | :--- |",
+    "| line chart | 线图 |",
+    "# 静态图",
+    "## Introduction",
+    "| 图表类型 | 释义 |",
+    "| :--- | :--- |",
+    "| provided bar chart | 所给柱状图 |",
+    "",
+    "| 单词 | 释义 |",
+    "| :--- | :--- |",
+    "| depict | v. 描绘 |",
+  ].join("\n");
+  const opts = { path: "a. language/07. writing/01. 方法总论/小作文.md" };
+  const cards = parseDeck(md, opts);
+  assert.strictEqual(cards.length, 3);
+  assert.strictEqual(cards[0].plainMeaning, true);
+  assert.strictEqual(cards[1].plainMeaning, true);
+  assert.strictEqual(cards[2].plainMeaning, false);
+  const headings = headingScopes(cards);
+  const tables = tableScopes(cards);
+  assert.deepStrictEqual(headings.map((h) => h.label), ["动态图 · Introduction", "静态图 · Introduction"]);
+  assert.deepStrictEqual(tables.map((t) => t.label), [
+    "动态图 · Introduction",
+    "静态图 · Introduction · 图表类型",
+    "静态图 · Introduction · 单词",
+  ]);
+  assert.deepStrictEqual(scanTableScopes(md, opts), tables);
+  assert.deepStrictEqual(scopeCards(cards, headings[0].key).map((c) => c.word), ["line chart"]);
+  assert.deepStrictEqual(scopeCards(cards, headings[1].key).map((c) => c.word), ["provided bar chart", "depict"]);
+
+  const real = path.join(vault, "07. writing/01. 方法总论/小作文.md");
+  if (fs.existsSync(real)) {
+    const content = fs.readFileSync(real, "utf8");
+    assert.strictEqual(hasDeckCards(content, opts), true);
+    const realCards = parseDeck(content, opts);
+    assert.ok(realCards.length > 100);
+    assert.ok(realCards.every((c) => c.plainMeaning && c.word && c.meaning));
+    const realHeadings = headingScopes(realCards);
+    assert.strictEqual(realHeadings.length, 16);
+    assert.strictEqual(realHeadings[0].label, "动态图 · Introduction");
+    assert.strictEqual(realHeadings[4].label, "静态图 · Introduction");
+    assert.deepStrictEqual(scanTableScopes(content, opts), tableScopes(realCards));
+  }
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

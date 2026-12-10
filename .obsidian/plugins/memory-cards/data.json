@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/08-语言演化.md",
+  "lastDeck": "a. language/07. writing/01. 方法总论/小作文.md",
   "recent": [
-    "a. language/02. word/a. 雅思词汇真经/08-语言演化.md",
-    "a. language/09. speaking/造句练习/2026-12-08.md",
-    "a. language/09. speaking/常用口语/a. 常用英语500句.md",
-    "a. language/05. listening/01. 听力词汇/13. 答案词.md",
+    "a. language/07. writing/01. 方法总论/小作文.md",
+    "a. language/06. reading/04. 分项说明/Fishbourne Roman Palace.md",
+    "a. language/02. word/a. 雅思词汇真经/09-娱乐运动.md",
     "a. language/02. word/a. 雅思词汇真经/20-行为动作.md",
-    "a. language/02. word/a. 雅思词汇真经/01-自然地理.md"
+    "a. language/02. word/a. 雅思词汇真经/08-语言演化.md",
+    "a. language/09. speaking/造句练习/2026-12-08.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -60,10 +60,10 @@
       "progress": 10
     },
     "a. language/02. word/a. 雅思词汇真经/20-行为动作.md": {
-      "progress": 130,
+      "progress": 17,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "disregard",
+        "word": "integrate",
         "occurrence": 0
       }
     },
@@ -158,12 +158,13 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/09-娱乐运动.md": {
-      "progress": 7,
+      "progress": 78,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "flute",
+        "word": "role",
         "occurrence": 0
-      }
+      },
+      "order": "loop"
     },
     "a. language/02. word/a. 雅思词汇真经/10-物品材料.md": {
       "progress": 5,
@@ -863,6 +864,22 @@
       "bookmark": {
         "tableKey": "[\"2026-12-08\",\"中文\",1]",
         "word": "随着年龄的增长, 我越来越觉得保持健康比赚大钱更重要。",
+        "occurrence": 0
+      }
+    },
+    "a. language/06. reading/04. 分项说明/Fishbourne Roman Palace.md": {
+      "progress": 58,
+      "bookmark": {
+        "tableKey": "[\"同义改写\",\"题目表达\",1]",
+        "word": "surrounded",
+        "occurrence": 0
+      }
+    },
+    "a. language/07. writing/01. 方法总论/小作文.md": {
+      "progress": 45,
+      "bookmark": {
+        "tableKey": "[\"动态图 · Overview\",\"变化趋势\",1]",
+        "word": "witnessed a steady decline in ...",
         "occurrence": 0
       }
     }

@@ -714,6 +714,118 @@ body .cm-s-obsidian span.hd-para-word {
 }
 .hd-tooltip .hd-para-body { white-space: normal; }
 
+/* 写作范例句法卡槽: 有表格用浅绿色高亮, 无表格用浅紫色高亮, 悬停显示紧凑成分卡片 */
+body .markdown-rendered mark.hd-slot-word,
+body .cm-s-obsidian span.hd-slot-word {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 1px 3px;
+  text-decoration: none;
+  transition: background-color 140ms ease;
+}
+body .markdown-rendered mark.hd-slot-word.hd-slot-has-table,
+body .cm-s-obsidian span.hd-slot-word.hd-slot-has-table {
+  background-color: rgba(74, 174, 120, 0.16) !important;
+}
+body .markdown-rendered mark.hd-slot-word.hd-slot-has-table:hover,
+body .cm-s-obsidian span.hd-slot-word.hd-slot-has-table:hover {
+  background-color: rgba(74, 174, 120, 0.27) !important;
+}
+body .cm-s-obsidian .cm-highlight:has(> .hd-slot-word) {
+  background: transparent !important;
+  padding: 0 !important;
+}
+body .markdown-rendered mark.hd-slot-word.hd-slot-no-table,
+body .cm-s-obsidian span.hd-slot-word.hd-slot-no-table {
+  background-color: rgba(138, 118, 214, 0.16) !important;
+}
+body .markdown-rendered mark.hd-slot-word.hd-slot-no-table:hover,
+body .cm-s-obsidian span.hd-slot-word.hd-slot-no-table:hover {
+  background-color: rgba(138, 118, 214, 0.26) !important;
+}
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word, span.hd-slot-word) {
+  background-color: transparent !important;
+}
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-has-table:hover, span.hd-slot-word.hd-slot-has-table:hover) {
+  background-color: rgba(74, 174, 120, 0.22) !important;
+}
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-no-table:hover, span.hd-slot-word.hd-slot-no-table:hover) {
+  background-color: color-mix(in srgb, var(--hd-sense-lead) 22%, transparent) !important;
+}
+body .hd-tooltip.hd-tooltip:has(.hd-slot-card) {
+  padding: 7px 12px;
+  border-radius: 10px;
+}
+body .hd-tooltip.hd-tooltip .hd-slot-card {
+  display: flex;
+  align-items: center;
+}
+body .hd-tooltip.hd-tooltip .hd-slot-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/* 写作卡槽表例句悬浮卡片: 隐藏表中「例句」列, 悬停行时柔和展示完整例句并高亮对应短语 */
+body .hd-tooltip.hd-tooltip:has(.hd-writing-example-card) {
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+body .hd-tooltip.hd-tooltip .hd-writing-example-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+body .hd-tooltip.hd-tooltip .hd-writing-example-line {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--hd-peek-ink-2);
+  white-space: normal;
+  word-break: break-word;
+}
+body .hd-tooltip.hd-tooltip .hd-writing-example-line.hd-writing-example-sep {
+  padding-top: 6px;
+  border-top: 1px dashed var(--hd-peek-rule);
+}
+body .hd-tooltip.hd-tooltip .hd-writing-ex-hl {
+  background-color: var(--text-highlight-bg);
+  color: var(--text-normal);
+  font-weight: inherit;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+body .hd-writing-example-table tr.hd-row:hover {
+  cursor: pointer;
+}
+body .hd-tooltip.hd-tooltip .hd-slot-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--hd-peek-ink-2);
+  white-space: nowrap;
+}
+body .hd-tooltip.hd-tooltip .hd-slot-name::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--hd-sense-lead);
+  opacity: 0.85;
+  flex: none;
+}
+body .hd-tooltip.hd-tooltip .hd-slot-role {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--hd-sense-lead);
+  background: color-mix(in srgb, var(--hd-sense-lead) 10%, transparent);
+  padding: 2px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 /* Keep eight underscores in source; draw one unbroken answer line in preview. */
 .hd-answer-blank {
   display: inline-block;

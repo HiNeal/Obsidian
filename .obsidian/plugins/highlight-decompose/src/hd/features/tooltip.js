@@ -470,8 +470,13 @@ class TooltipMethods {
     this.activeEl = el;
     this.activeCell = anchor || (el.matches("tr") ? wordCellOf(el) : el);
     if (el.matches("tr.hd-row") && el.closest(".hd-phrase-library.hd-context-card")) return this.showRowContext(el, anchor);
+    if (el.matches("tr.hd-row") && el.closest(".hd-writing-example-table")) return this.showWritingExample(el, anchor);
     const para = (el.closest?.("[data-hd-para]") || el.querySelector?.("[data-hd-para]"))?.dataset?.hdPara;
     if (para) return this.showParaphrase(el, anchor, para);
+    const slotNode = el.closest?.("[data-hd-slot-name]") || el.querySelector?.("[data-hd-slot-name]");
+    if (slotNode?.dataset?.hdSlotName) {
+      return this.showSlot(el, anchor, slotNode.dataset.hdSlotName, slotNode.dataset.hdSlotRole || "");
+    }
     if (el.matches("tr.hd-row") && el.closest(".hd-phrase-table, .hd-base-table")) return this.showPhrase(el, anchor);
     if (el.matches("tr.hd-row") && el.closest(".hd-column-table")) return this.showColumns(el, anchor);
     const isRow = el.matches("tr.hd-row");
@@ -617,13 +622,28 @@ class TooltipMethods {
     let row = el && el.matches("tr.hd-row") ? el : (target.closest ? target.closest("tr") : null);
     const pad = 4;
 
+    if (this.tip.querySelector(".hd-slot-card")) {
+      const r = target.getBoundingClientRect();
+      const gap = 4;
+      const edge = 8;
+      this.tip.style.width = "max-content";
+      this.tip.style.maxWidth = `${Math.min(360, window.innerWidth - edge * 2)}px`;
+      this.tip.style.top = `${r.bottom + gap}px`;
+      this.tip.style.maxHeight = "";
+      this.tip.style.overflowY = "visible";
+      const w = this.tip.offsetWidth || 0;
+      const left = Math.max(edge, Math.min(r.left, window.innerWidth - w - edge));
+      this.tip.style.left = `${left}px`;
+      return;
+    }
+
     if (row && row.cells.length >= 2) {
       const cell1 = row.cells[0];
       // 第二列可能是隐藏的音标列: 取第一个可见的非词头格。
       const cell2 = Array.from(row.cells).slice(1).find(cell => !cell.classList.contains("hd-hidden-col")) || cell1;
       const r1 = cell1.getBoundingClientRect();
       const r2 = cell2.getBoundingClientRect();
-      const tableRect = row.closest(".hd-decomp-table, .hd-context-card")?.getBoundingClientRect();
+      const tableRect = row.closest(".hd-decomp-table, .hd-context-card, .hd-writing-example-table")?.getBoundingClientRect();
       const left = tableRect ? tableRect.left : r1.left;
       const width = tableRect ? tableRect.width : r2.right - r1.left;
 
@@ -684,6 +704,46 @@ class TooltipMethods {
     this.tip.style.overflowY = "auto";
     const height = Math.min(this.tip.offsetHeight, room);
     this.tip.style.top = `${r.top - gap - height}px`;
+  }
+
+  // 写作卡槽表: 悬停行时以卡片展示隐藏的「例句」列, 并将例句中对应第一列短语的加粗/高亮片段标为高亮。
+  showWritingExample(row, anchor) {
+    const table = row.closest("table");
+    const headers = Array.from(table?.querySelector("thead tr, tr")?.cells || [], headerText);
+    const exCol = headers.indexOf("例句");
+    const exCell = exCol >= 0 ? row.cells[exCol] : null;
+    const md = exCell ? cellMarkdown(exCell).trim() : "";
+    if (!md) return this.hide();
+    this.tip.empty();
+    const card = this.tip.createDiv({ cls: "hd-writing-example-card" });
+    const lines = md.split(/<br\s*\/?>/i).map((s) => s.trim()).filter(Boolean);
+    lines.forEach((line, idx) => {
+      const p = card.createDiv({ cls: "hd-writing-example-line" });
+      if (idx > 0) p.classList.add("hd-writing-example-sep");
+      let bold = false;
+      let mark = false;
+      for (const part of line.split(/(\*\*|==)/)) {
+        if (part === "**") bold = !bold;
+        else if (part === "==") mark = !mark;
+        else if (part) {
+          if (bold || mark) p.createSpan({ cls: "hd-writing-ex-hl", text: part });
+          else p.appendText(part);
+        }
+      }
+    });
+    this.tip.show();
+    this.position(row, anchor);
+  }
+
+  // 写作范例卡槽: 悬停仅显示该片段的卡槽名与句法成分（紧凑浮层，不展开表格条目）。
+  showSlot(el, anchor, slotName, slotRole) {
+    this.tip.empty();
+    const card = this.tip.createDiv({ cls: "hd-slot-card" });
+    const head = card.createDiv({ cls: "hd-slot-head" });
+    head.createSpan({ cls: "hd-slot-name", text: slotName });
+    if (slotRole) head.createSpan({ cls: "hd-slot-role", text: slotRole });
+    this.tip.show();
+    this.position(el, anchor);
   }
 
   // 题目里的同义改写: 悬停显示原文表达（多个以 / 分隔, 每条后的【反】表示反义对立）。

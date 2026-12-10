@@ -179,4 +179,39 @@ function cellHeadword(cell) {
   return (div.textContent || "").trim();
 }
 
-module.exports = { listeningSectionSource, CENTRAL_WORD_ROOT, LISTENING_WORD_ROOT, listeningMetadata, CENTRAL_CONTEXT_PHRASE_ROOT, CENTRAL_PHRASE_ROOT, libraryKind, libraryPriority, headwordOf, detailColumn, composeDecomp, parseTables, candidates, cellHeadword };
+function parseSlotTables(content) {
+  const map = new Map();
+  if (!content) return map;
+  const lines = String(content).split("\n");
+  let fence = null;
+  for (let i = 0; i + 1 < lines.length; i++) {
+    const marker = lines[i].match(/^ {0,3}(`{3,}|~{3,})(.*)$/);
+    if (fence) {
+      if (marker && marker[1][0] === fence.char && marker[1].length >= fence.length && !marker[2].trim()) fence = null;
+      continue;
+    }
+    if (marker) { fence = { char: marker[1][0], length: marker[1].length }; continue; }
+    if (!lines[i].trim().startsWith("|") || !/^\s*\|\s*:?-{3,}/.test(lines[i + 1])) continue;
+    const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
+    if (header.length < 2 || !header[0]) continue;
+    const slotName = header[0];
+    const meaningCol = header.indexOf("释义", 1);
+    const valCol = meaningCol >= 0 ? meaningCol : 1;
+    let rows = map.get(slotName);
+    if (!rows) { rows = []; map.set(slotName, rows); }
+    const seen = new Set(rows.map((r) => r.phrase));
+    let j = i + 2;
+    for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
+      const cells = splitCells(lines[j]);
+      const phrase = (cells[0] || "").replace(/==/g, "").trim();
+      const meaning = (cells[valCol] || "").replace(/==/g, "").trim();
+      if (!phrase || seen.has(phrase)) continue;
+      seen.add(phrase);
+      rows.push({ phrase, meaning });
+    }
+    i = j - 1;
+  }
+  return map;
+}
+
+module.exports = { listeningSectionSource, CENTRAL_WORD_ROOT, LISTENING_WORD_ROOT, listeningMetadata, CENTRAL_CONTEXT_PHRASE_ROOT, CENTRAL_PHRASE_ROOT, libraryKind, libraryPriority, headwordOf, detailColumn, composeDecomp, parseTables, parseSlotTables, candidates, cellHeadword };

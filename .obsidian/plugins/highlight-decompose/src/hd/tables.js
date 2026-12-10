@@ -53,12 +53,17 @@ function mobileHiddenColumns(headers, showMemoryColumn = false) {
   return names.map((_, i) => i).filter(i => !keep.has(i));
 }
 
+const isWritingPath = (path) => (path || "").replace(/^a\. language\//, "").startsWith("07. writing/");
+
 // settings: 单词表三列设置 (vocabColumn1/2/3) 与按评分排序 (sortTablesByScore), 见 audio/settings.js。
 function markTable(table, path, settings = {}) {
   // 所有含「评分」列的表 (含 Base 表、短语表、文章词表) 按配置决定是否 5 → 0 显示排序。
   sortTableByScore(table, Boolean(settings.sortTablesByScore));
+  const rawHeaderRow = table.querySelector("thead tr, tr");
+  const rawFirstHeader = rawHeaderRow ? headerText(rawHeaderRow.querySelector("th, td") || {}) : "";
+  const writingSlotTable = isWritingPath(path) && rawFirstHeader !== "单词" && rawFirstHeader !== "答案词";
   // 最佳释义排到最前: 所有带「释义」列的表同一规则; 紫色首词只给单词表。
-  markMeaningLeads(table, !["phrase", "context"].includes(libraryKind(path)));
+  markMeaningLeads(table, !writingSlotTable && !["phrase", "context"].includes(libraryKind(path)));
   if (isPluginExcludedNote(path)) return markBaseExampleTable(table);
   const headerRow = table.querySelector("thead tr, tr");
   if (!headerRow) return;
@@ -82,6 +87,21 @@ function markTable(table, path, settings = {}) {
     return;
   }
   const headers = Array.from(headerRow.querySelectorAll("th, td"));
+  // 写作卡槽表 (`| <卡槽> | 释义 |` 或 `| <卡槽> | 释义 | 例句 |`): 显示前两列, 隐藏「例句」列并在悬停行时以卡片展示例句。
+  if (writingSlotTable) {
+    table.classList.remove("hd-column-table");
+    delete table.dataset.hdHidden;
+    for (const lead of table.querySelectorAll(".hd-sense-lead")) lead.replaceWith(...lead.childNodes);
+    table.classList.add("hd-meaning-visible");
+    const hasExampleCol = headers.some((h) => headerText(h) === "例句");
+    table.classList.toggle("hd-writing-example-table", hasExampleCol);
+    for (const row of table.querySelectorAll("tr")) {
+      const isDataRow = row.cells[0]?.tagName === "TD";
+      row.classList.toggle("hd-row", hasExampleCol && isDataRow);
+    }
+    markHiddenColumns(table, []);
+    return;
+  }
   const hidden = hiddenColumnsFor(headers);
   if (hidden) {
     markColumnTable(table, Platform.isMobile ? headers.map((_, i) => i).filter(i => i > 1) : hidden);

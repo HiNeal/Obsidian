@@ -1,5 +1,5 @@
 const { TFile } = require("obsidian");
-const { libraryKind, libraryPriority, parseTables } = require("../library");
+const { libraryKind, libraryPriority, parseTables, parseSlotTables } = require("../library");
 const { articleNotePath, isInScope, isPluginExcludedNote } = require("../../shared/notes");
 
 const REINDEX_DEBOUNCE_MS = 250;
@@ -56,6 +56,7 @@ class LibraryMethods {
     if (!(file instanceof TFile) || file.extension !== "md") return;
     if (!isInScope(file) || isPluginExcludedNote(file)) {
       this.fileEntries.delete(file.path);
+      this.slotTables?.delete(file.path);
       this.sourceContents.delete(file.path);
       this.entrySignatures?.delete(file.path);
       return;
@@ -74,6 +75,7 @@ class LibraryMethods {
     if (!(file instanceof TFile) || file.extension !== "md") return;
     if (!isInScope(file) || isPluginExcludedNote(file)) {
       this.fileEntries.delete(file.path);
+      this.slotTables?.delete(file.path);
       this.sourceContents.delete(file.path);
       this.entrySignatures?.delete(file.path);
       return;
@@ -85,6 +87,10 @@ class LibraryMethods {
     const firstIndex = !this.sourceContents.has(file.path);
     if (!firstIndex && this.sourceContents.get(file.path) === contentHash) return;
     this.sourceContents.set(file.path, contentHash);
+    if (!this.slotTables) this.slotTables = new Map();
+    const slots = parseSlotTables(content);
+    if (slots.size) this.slotTables.set(file.path, slots);
+    else this.slotTables.delete(file.path);
     const entries = parseTables(content, file.path);
     const nextSig = entriesHash(entries);
     const entriesChanged = !firstIndex && this.entrySignatures.get(file.path) !== nextSig;
@@ -171,6 +177,19 @@ class LibraryMethods {
   async ensureIndex(file) {
     await this.loadLibraries();
     if (file && !this.sourceContents.has(file.path)) await this.reindex(file);
+  }
+
+  slotEntriesFor(path, slotName, liveContent = "") {
+    if (!slotName) return [];
+    if (liveContent) {
+      const hash = fastHash(liveContent);
+      if (!this.liveSlotCache || this.liveSlotCache.hash !== hash) {
+        this.liveSlotCache = { hash, map: parseSlotTables(liveContent) };
+      }
+      const hit = this.liveSlotCache.map.get(slotName);
+      if (hit) return hit;
+    }
+    return this.slotTables?.get(path)?.get(slotName) || [];
   }
 
   hasReadingEntry(text, annotation, path, library = false) {

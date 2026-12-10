@@ -44,6 +44,7 @@ module.exports.__test__ = {
   parseEnglishSenseId: reading.parseEnglishSenseId,
   englishSenseTarget: reading.englishSenseTarget,
   parseTables: library.parseTables,
+  parseSlotTables: library.parseSlotTables,
   libraryKind: library.libraryKind,
   candidates: library.candidates,
   listeningNotePath: library.listeningNotePath,
