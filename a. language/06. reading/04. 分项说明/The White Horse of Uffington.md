@@ -2,23 +2,23 @@
 
 ![[20. resource/06. reading/04. 分项说明/The White Horse of Uffington/audio/The White Horse of Uffington.mp3]]
 
-The ==cutting== of huge ==figures== or '==geoglyphs==' into the ==earth== of English ==hillsides== has taken place for more than 3,000 years. There are 56 hill figures ==scattered around== England, with the vast majority on the ==chalk== downlands of the country's southern ==counties==. The figures include ==giants==, horses, ==crosses== and ==regimental== badges. Although the majority of these geoglyphs date within the last 300 years or so, there are one or two that are much older.
+The ==cutting== of huge ==figures== or '==geoglyphs==' into the ==earth== of English ==hillsides== has taken place for more than 3,000 years. There are 56 hill figures <u>scattered around</u> England, with the vast majority on the ==chalk== downlands of the country's southern ==counties==. The figures include ==giants==, horses, ==crosses== and ==regimental== badges. Although the majority of these geoglyphs date within the last 300 years or so, there are one or two that are much older.
 
-The most famous of these figures is perhaps also the most mysterious – the Uffington White Horse in Oxfordshire. The White Horse has recently been re-dated and shown to be even older than its ==previously== ==assigned== ancient pre-Roman Iron Age* date. More ==controversial== is the date of the ==enigmatic== Long Man of Wilmington in Sussex. While many historians ==are convinced== the figure is ==prehistoric==, others believe that it was the work of an artistic ==monk== from a nearby priory and was created between the 11th and 15th centuries.
+The most famous of these figures is perhaps also the most mysterious – the Uffington White Horse in Oxfordshire. The White Horse has recently been re-dated and shown to be even older than its ==previously== ==assigned== ancient pre-Roman Iron Age* date. More ==controversial== is the date of the ==enigmatic== Long Man of Wilmington in Sussex. While many historians <u>are convinced</u> the figure is ==prehistoric==, others believe that it was the work of an artistic ==monk== from a nearby priory and was created between the 11th and 15th centuries.
 
-The method of cutting these huge figures was simply to ==remove== the ==overlying== grass to ==reveal== the ==gleaming== white chalk below. However, the grass would soon grow over the geoglyph again unless it was regularly cleaned or ==scoured== by a fairly large team of people. One reason that ==the vast majority of== hill figures have disappeared is that when the traditions ==associated with== the figures ==faded==, people no longer bothered or remembered to ==clear away== the grass to ==expose== the chalk ==outline==. Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a different shape to the original geoglyph. ==The fact that== any ancient hill figures survive at all in England today is testament to the ==strength== and ==continuity== of local ==customs== and beliefs which, ==in one case at least==, must ==stretch back== over millennia.
+The method of cutting these huge figures was simply to ==remove== the ==overlying== grass to ==reveal== the ==gleaming== white chalk below. However, the grass would soon grow over the geoglyph again unless it was regularly cleaned or ==scoured== by a fairly large team of people. One reason that <u>the vast majority of</u> hill figures have disappeared is that when the traditions <u>associated with</u> the figures ==faded==, people no longer bothered or remembered to <u>clear away</u> the grass to ==expose== the chalk ==outline==. Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a different shape to the original geoglyph. <u>The fact that</u> any ancient hill figures survive at all in England today is testament to the ==strength== and ==continuity== of local ==customs== and beliefs which, <u>in one case at least</u>, must <u>stretch back</u> over millennia.
 
-The Uffington White Horse is a unique, ==stylised== ==representation== of a horse consisting of a long, ==sleek== back, thin disjointed legs, a ==streaming== tail, and a bird-like ==beaked== head. The ==elegant== creature almost melts into the landscape. The horse is situated 2.5 km from Uffington village on a steep slope ==close to== the Late Bronze Age* (c. 7th century BCE) ==hillfort== of Uffington Castle and below the Ridgeway, a long-distance ==Neolithic== ==track==.
+The Uffington White Horse is a unique, ==stylised== ==representation== of a horse consisting of a long, ==sleek== back, thin disjointed legs, a ==streaming== tail, and a bird-like ==beaked== head. The ==elegant== creature almost melts into the landscape. The horse is situated 2.5 km from Uffington village on a steep slope <u>close to</u> the Late Bronze Age* (c. 7th century BCE) ==hillfort== of Uffington Castle and below the Ridgeway, a long-distance ==Neolithic== ==track==.
 
-The Uffington Horse is also surrounded by Bronze Age ==burial== ==mounds==. It is not far from the Bronze Age ==cemetery== of Lambourn Seven Barrows, which ==consists of== more than 30 well-preserved burial mounds. The ==carving== has been placed in such a way as to make it extremely difficult to see ==from close quarters==, and like many geoglyphs is best ==appreciated== from the air. ==Nevertheless==, there are certain areas of the ==Vale== of the White Horse, the valley containing and named after the enigmatic creature, from which an ==adequate== impression may be ==gained==. Indeed on a clear day the carving can be seen from up to 30 km away.
+The Uffington Horse is also surrounded by Bronze Age ==burial== ==mounds==. It is not far from the Bronze Age ==cemetery== of Lambourn Seven Barrows, which <u>consists of</u> more than 30 well-preserved burial mounds. The ==carving== has been placed in such a way as to make it extremely difficult to see <u>from close quarters</u>, and like many geoglyphs is best ==appreciated== from the air. ==Nevertheless==, there are certain areas of the ==Vale== of the White Horse, the valley containing and named after the enigmatic creature, from which an ==adequate== impression may be ==gained==. Indeed on a clear day the carving can be seen from up to 30 km away.
 
-The earliest ==evidence of== a horse at Uffington is from the 1070s CE when 'White Horse Hill' is mentioned in documents from the nearby Abbey of Abingdon, and the first reference to the horse itself is soon after, in 1190 CE. However, the carving ==is believed to== ==date back== much further than that. Due to ==the similarity of== the Uffington White Horse to the stylised ==depictions== of horses on 1st century BCE coins, ==it had been thought that== the creature must also date to that period.
+The earliest <u>evidence of</u> a horse at Uffington is from the 1070s CE when 'White Horse Hill' is mentioned in documents from the nearby Abbey of Abingdon, and the first reference to the horse itself is soon after, in 1190 CE. However, the carving <u>is believed to</u> <u>date back</u> much further than that. Due to <u>the similarity of</u> the Uffington White Horse to the stylised ==depictions== of horses on 1st century BCE coins, <u>it had been thought that</u> the creature must also date to that period.
 
-However, in 1995 Optically Stimulated Luminescence (OSL) testing ==was carried out== by the Oxford Archaeological Unit on soil from two of the lower ==layers== of the horse's body, and from another cut near the ==base==. The result was a date for the horse's ==construction== somewhere between 1400 and 600 BCE – ==in other words==, it had a Late Bronze Age or Early Iron Age origin.
+However, in 1995 Optically Stimulated Luminescence (OSL) testing <u>was carried out</u> by the Oxford Archaeological Unit on soil from two of the lower ==layers== of the horse's body, and from another cut near the ==base==. The result was a date for the horse's ==construction== somewhere between 1400 and 600 BCE – <u>in other words</u>, it had a Late Bronze Age or Early Iron Age origin.
 
-The latter end of this date range would tie the carving of the horse ==in with== ==occupation== of the nearby Uffington hillfort, indicating that it may represent a ==tribal== ==emblem== ==marking== the land of the ==inhabitants== of the hillfort. ==Alternatively==, the carving may have been carried out during a Bronze or Iron Age ==ritual==. Some researchers ==see the horse as== representing the Celtic* horse goddess Epona, who ==was worshipped as== a protector of horses, and for her ==associations with== ==fertility==. However, the ==cult== of Epona was not ==imported== from Gaul (France) until around the first century CE. This date is at least six centuries after the Uffington Horse was probably carved. Nevertheless, the horse had great ==ritual== and economic significance during the Bronze and Iron Ages, ==as attested by== its depictions on jewellery and other metal objects. It is possible that the carving represents a goddess in native mythology, such as Rhiannon, described in later Welsh mythology as a beautiful woman dressed in gold and riding a white horse.
+The latter end of this date range would tie the carving of the horse <u>in with</u> ==occupation== of the nearby Uffington hillfort, indicating that it may represent a ==tribal== ==emblem== ==marking== the land of the ==inhabitants== of the hillfort. ==Alternatively==, the carving may have been carried out during a Bronze or Iron Age ==ritual==. Some researchers <u>see the horse as</u> representing the Celtic* horse goddess Epona, who <u>was worshipped as</u> a protector of horses, and for her <u>associations with</u> ==fertility==. However, the ==cult== of Epona was not ==imported== from Gaul (France) until around the first century CE. This date is at least six centuries after the Uffington Horse was probably carved. Nevertheless, the horse had great ==ritual== and economic significance during the Bronze and Iron Ages, <u>as attested by</u> its depictions on jewellery and other metal objects. It is possible that the carving represents a goddess in native mythology, such as Rhiannon, described in later Welsh mythology as a beautiful woman dressed in gold and riding a white horse.
 
-The fact that geoglyphs can disappear easily, ==along with== their associated rituals and meaning, indicates that they were never intended to be anything more than temporary ==gestures==. But this does not lessen their importance. These giant carvings are a fascinating glimpse into the minds of their creators and how they viewed the landscape in which they lived.
+The fact that geoglyphs can disappear easily, <u>along with</u> their associated rituals and meaning, indicates that they were never intended to be anything more than temporary ==gestures==. But this does not lessen their importance. These giant carvings are a fascinating glimpse into the minds of their creators and how they viewed the landscape in which they lived.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -101,40 +101,40 @@ The fact that geoglyphs can disappear easily, ==along with== their associated ri
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| take place | 发生 | The cutting of huge figures or 'geoglyphs' into the earth of English hillsides has **taken place** for more than 3,000 years. | 0 |
-| stretch back | 向过去追溯 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must **stretch back** over millennia. | 1 |
 | melt into ... | 融入 ... | The elegant creature almost **melts into** the landscape. | 0 |
-| date back ... | 追溯到...; 历史可溯至... | the carving is believed to **date back** much further than that | 0 |
 | name after ... | 以 ... 命名 | Nevertheless, there are certain areas of the Vale of the White Horse, the valley containing and **named after** the enigmatic creature, from which an adequate impression may be gained. | 1 |
-| clear away ... | 清除...; 清理掉... | people no longer bothered or remembered to **clear away** the grass | 0 |
 | consist of ... | 由...组成; 包括... | which **consists of** more than 30 well-preserved burial mounds | 0 |
-| be carried out | 被实施; 被开展 | testing **was carried out** by the Oxford Archaeological Unit | 0 |
 | date within ... | 年代在 ... 这一时间范围内 | Although the majority of these geoglyphs **date within** the last 300 years or so, there are one or two that are much older. | 0 |
+| stretch back | 向过去追溯 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must **stretch back** over millennia. | 1 |
+| date back ... | 追溯到...; 历史可溯至... | the carving is believed to **date back** much further than that | 0 |
+| clear away ... | 清除...; 清理掉... | people no longer bothered or remembered to **clear away** the grass | 0 |
+| be carried out | 被实施; 被开展 | testing **was carried out** by the Oxford Archaeological Unit | 0 |
 | be convinced ... | 确信...; 深信... | While many historians **are convinced** the figure is prehistoric | 0 |
 | be believed to ... | 被认为...; 据信... | the carving **is believed to** date back much further than that | 0 |
 | be worshipped as ... | 被尊奉为...; 作为...受到崇拜 | who **was worshipped as** a protector of horses | 0 |
+| take place | 发生 | The cutting of huge figures or 'geoglyphs' into the earth of English hillsides has **taken place** for more than 3,000 years. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| ...or so | 大约 | Although the majority of these geoglyphs date within the last 300 years **or so**, there are one or two that are much older. | 0 |
-| close to ... | 靠近...; 接近... | on a steep slope **close to** the Late Bronze Age* (c. 7th century BCE) hillfort | 0 |
 | in other words | 换句话说; 也就是说 | **in other words**, it had a Late Bronze Age or Early Iron Age origin | 0 |
-| along with ... | 连同...一起; 伴随... | can disappear easily, **along with** their associated rituals and meaning | 0 |
-| differently shaped | 形状不同的 | Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a **different shape** to the original geoglyph. | 0 |
-| as attested by ... | 正如...所证明的; 据...印证 | **as attested by** its depictions on jewellery and other metal objects | 0 |
-| associated with ... | 与...相关的 | when the traditions **associated with** the figures faded | 0 |
 | from close quarters | 从近处; 近距离地 | make it extremely difficult to see **from close quarters** | 0 |
 | in one case at least | 至少在一个例子中 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, **in one case at least**, must stretch back over millennia. | 0 |
-| scattered around ... | 散布在...周围 | There are 56 hill figures **scattered around** England | 0 |
+| close to ... | 靠近...; 接近... | on a steep slope **close to** the Late Bronze Age* (c. 7th century BCE) hillfort | 0 |
+| along with ... | 连同...一起; 伴随... | can disappear easily, **along with** their associated rituals and meaning | 0 |
+| as attested by ... | 正如...所证明的; 据...印证 | **as attested by** its depictions on jewellery and other metal objects | 0 |
 | in such a way as to ... | 以能够 ... 的方式 | The carving has been placed **in such a way as to** make it extremely difficult to see from close quarters, and like many geoglyphs is best appreciated from the air. | 0 |
+| associated with ... | 与...相关的 | when the traditions **associated with** the figures faded | 0 |
+| scattered around ... | 散布在...周围 | There are 56 hill figures **scattered around** England | 0 |
+| differently shaped | 形状不同的 | Furthermore, over hundreds of years the outlines would sometimes change due to people not always cutting in exactly the same place, thus creating a **different shape** to the original geoglyph. | 0 |
 | the vast majority of ... | 绝大多数... | One reason that **the vast majority of** hill figures have disappeared | 0 |
+| ...or so | 大约 | Although the majority of these geoglyphs date within the last 300 years **or so**, there are one or two that are much older. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | see AAA as BBB | 将 AAA 视为 BBB; 把 AAA 看作 BBB | Some researchers **see** the horse **as** representing the Celtic* horse goddess Epona | 0 |
 | tie AAA in with BBB | 将 AAA 与 BBB 联系起来; 使 AAA 与 BBB 相吻合 | would **tie** the carving of the horse **in with** occupation of the nearby Uffington hillfort | 0 |
-| the similarity of AAA to BBB | AAA 与 BBB 的相似之处 | Due to **the similarity of** the Uffington White Horse **to** the stylised depictions of horses | 0 |
 | it had been thought that ... | 过去人们曾认为... | **it had been thought that** the creature must also date to that period | 0 |
+| the similarity of AAA to BBB | AAA 与 BBB 的相似之处 | Due to **the similarity of** the Uffington White Horse **to** the stylised depictions of horses | 0 |
 
 # 同义改写
 

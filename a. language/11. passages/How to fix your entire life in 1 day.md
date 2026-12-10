@@ -4,11 +4,11 @@
 
 If you're anything like me, you think new years ==resolutions== are stupid.
 
-Because most people go about changing their lives in the completely wrong way. They create these resolutions because everyone else does – we create a superficial meaning ==out of== ==status games== – but they don’t ==meet the requirements== for true change, which goes a lot deeper than convincing yourself you’re going to be more ==disciplined== or productive this year.
+Because most people go about changing their lives in the completely wrong way. They create these resolutions because everyone else does – we create a superficial meaning <u>out of</u> <u>status games</u> – but they don’t <u>meet the requirements</u> for true change, which goes a lot deeper than convincing yourself you’re going to be more ==disciplined== or productive this year.
 
-If you're one of these people, I'm not here to ==talk down on== you (I tend to be a bit ==harsh== in my writing). I’ve quit 10x more goals than I’ve achieved. I think that should be the case for most people. But the fact that people try to change their lives and ==utterly== fail almost every time holds true.
+If you're one of these people, I'm not here to <u>talk down on</u> you (I tend to be a bit ==harsh== in my writing). I’ve quit 10x more goals than I’ve achieved. I think that should be the case for most people. But the fact that people try to change their lives and ==utterly== fail almost every time holds true.
 
-However, ==as much as== I think new years resolutions are stupid, it’s always wise to reflect on the life you hate so you can launch yourself toward something that much better, as we will discuss.
+However, <u>as much as</u> I think new years resolutions are stupid, it’s always wise to reflect on the life you hate so you can launch yourself toward something that much better, as we will discuss.
 
 So whether you want to start the business, transform your body, or take the risk toward a more meaningful life without quitting after 2 weeks, I want to share 7 ideas you probably haven’t heard before on behavior change, psychology, and productivity so you can do just that in 2026.
 
@@ -16,7 +16,7 @@ This will be ==comprehensive==.
 
 This isn’t one of those letters that you read through and forget about.
 
-This is something you will want to bookmark, take notes on, and ==set aside== time to think about.
+This is something you will want to bookmark, take notes on, and <u>set aside</u> time to think about.
 
 The protocol at the end (to dig deep into your ==psyche== and uncover what you truly want in life) will take about a full day to complete, with effects that last far longer than that.
 
@@ -31,7 +31,7 @@ When it comes to setting big goals, people tend to focus on one of the two requi
 
 Most people set a surface-level goal, ==hype== themselves up to remain disciplined for the first few weeks, then go back to their old ways without much ==struggle==, because they were trying to build a great life on a ==rotting== foundation.
 
-If this doesn’t make sense, let’s ==run through== an example.
+If this doesn’t make sense, let’s <u>run through</u> an example.
 
 Think of somebody successful. It can be a ==bodybuilder== with a great ==physique==, a founder/CEO worth hundreds of millions, or a ==charismatic== ==dude== who can chat up a group without a ==shred== of anxiety entering his mind.
 
@@ -43,11 +43,11 @@ This next sentence may sound simple, but it is ==baffling== how many people don'
 
 If you want a specific outcome in life, you must have the lifestyle that creates that outcome long before you reach it.
 
-If someone says they want to lose 30 pounds, I often don’t believe them. Not because I don’t think they are capable, but because there are too many times when that same person says, “I can’t wait until I'm done losing weight so I can start to enjoy life again.” I hate to break it to you, but if you don’t adopt the lifestyle that led to you losing the weight, for life, and find a reason with a higher ==gravitational pull== than the one tying you to your previous ways, then you will go straight back to where you started, and you can unhappily say that you wasted the resource you will never get back: time.
+If someone says they want to lose 30 pounds, I often don’t believe them. Not because I don’t think they are capable, but because there are too many times when that same person says, “I can’t wait until I'm done losing weight so I can start to enjoy life again.” I hate to break it to you, but if you don’t adopt the lifestyle that led to you losing the weight, for life, and find a reason with a higher <u>gravitational pull</u> than the one tying you to your previous ways, then you will go straight back to where you started, and you can unhappily say that you wasted the resource you will never get back: time.
 
-When you truly change yourself, all of your habits that don’t ==move the needle== toward your goal become ==disgusting==, because you have a deep and profound awareness of what kind of life those actions compound into. You are okay with your current standards because you are not fully aware of what they are or what they lead to. We will discuss how to uncover this, but we need to build up to that.
+When you truly change yourself, all of your habits that don’t <u>move the needle</u> toward your goal become ==disgusting==, because you have a deep and profound awareness of what kind of life those actions compound into. You are okay with your current standards because you are not fully aware of what they are or what they lead to. We will discuss how to uncover this, but we need to build up to that.
 
-You say you want to change. You say you want to “become ==financially free==” and “get healthy,” but your actions show otherwise for a reason. And it goes a lot deeper than you think.
+You say you want to change. You say you want to “become <u>financially free</u>” and “get healthy,” but your actions show otherwise for a reason. And it goes a lot deeper than you think.
 
 ## II – You aren’t where you want to be because you don’t want to be there
 
@@ -71,7 +71,7 @@ If you say you want to quit your dead-end job, but stay in it without any real r
 
 The lesson here is that real change requires changing your goals.
 
-I don’t mean setting some surface-level goal because the act of doing that serves an unconscious goal that is actually harming you. That’s been ran through enough in the productivity space. I mean changing your point of view. Because that’s what a goal is. A goal is a projection into the future that acts as a ==lens of perception== which allows you to notice information, ideas, and resources that aid in you achieving that goal.
+I don’t mean setting some surface-level goal because the act of doing that serves an unconscious goal that is actually harming you. That’s been ran through enough in the productivity space. I mean changing your point of view. Because that’s what a goal is. A goal is a projection into the future that acts as a <u>lens of perception</u> which allows you to notice information, ideas, and resources that aid in you achieving that goal.
 
 Now let’s dig a bit deeper, because if you don’t understand this, it only becomes more difficult to get out.
 
@@ -102,13 +102,13 @@ But your parents have also gone through this process ==throughout== their entire
 
 To take it a layer deeper, once you fulfill your physical survival needs (which is quite easy to do in today’s world, you’re practically born into safety), you start to survive on the ==conceptual== or ==ideological== level. You may not try to protect and reproduce your body, but you absolutely protect and reproduce your mind. It’s not difficult to see the war of ideas on the internet, and the participants are individual and group identities.
 
-When your body feels threatened, you go into ==fight or flight==.
+When your body feels threatened, you go into <u>fight or flight</u>.
 
 When your identity feels threatened, the same thing happens.
 
-If you are heavily identified with a political ideology (by the process we talked about just before), you will feel threatened when someone challenges your beliefs. You ==literally== feel the stress. You feel, emotionally, like you were just ==slapped== in the face. Since most people don’t analyze their emotions for truth, you tend to get stuck in ==echo chambers== and ==double down== on claims that harm yourself and others.
+If you are heavily identified with a political ideology (by the process we talked about just before), you will feel threatened when someone challenges your beliefs. You ==literally== feel the stress. You feel, emotionally, like you were just ==slapped== in the face. Since most people don’t analyze their emotions for truth, you tend to get stuck in <u>echo chambers</u> and <u>double down</u> on claims that harm yourself and others.
 
-If you were raised in a religious household, and did not think for yourself, you will fight and attack others who threaten your psychological safety within that ==little bubble==.
+If you were raised in a religious household, and did not think for yourself, you will fight and attack others who threaten your psychological safety within that <u>little bubble</u>.
 
 The same thing happens when you unconsciously see yourself as a lawyer, a gamer, or somebody else who would not take the actions to achieve a better life.
 
@@ -118,7 +118,7 @@ The mind evolves through predictable stages over time.
 
 When you’re born, you’re like a little survival ==sponge== that absorbs whatever beliefs you can (which are heavily ==dictated== by your culture) so that you can feel safe and secure. And if you don’t be careful, your mind may ==crystalize== and it may make it difficult to live a meaningful life.
 
-This has been documented enough in models like Maslow’s ==Hierarchy==, Greuter’s stages of ==ego development==, Spiral Dynamics, and Integral Theory, each building off of one another, but it’s also not difficult to observe in society.
+This has been documented enough in models like Maslow’s ==Hierarchy==, Greuter’s stages of <u>ego development</u>, Spiral Dynamics, and Integral Theory, each building off of one another, but it’s also not difficult to observe in society.
 
 I’ve talked about these many times, and synthesized them into my own [Human 3.0 model](https://letters.thedankoe.com/p/human-30-a-map-to-reach-the-top-1?lli=1) with various AI prompts to uncover your level of development and a path forward (open in a tab to read after if you'd like), but here’s the 80/20 of the 9 stages of ego development as a refresher (because ==repetition== helps reveal things you didn’t notice before, and there are new people reading these letters):
 
@@ -129,9 +129,9 @@ I’ve talked about these many times, and synthesized them into my own [Human 3.
 3. **==Conformist==** — You are your group and its rules feel like reality itself. I.e. Someone who ==genuinely== cannot ==fathom== why anyone would vote differently than their family or group.
 4. **Self-Aware** — You notice you have an inner life that doesn’t match the ==exterior==. I.e. Sitting in church and realizing you’re not sure you believe what everyone around you seems to believe, but not knowing what to do with that feeling yet.
 5. **==Conscientious==** — You build your own system of principles and hold yourself ==accountable== to them. I.e. Leaving your family’s religion after careful study and adopting a personal philosophy you can defend, or building a career plan with clear milestones because you believe the right effort yields the right results.
-6. **Individualist** — You see that your principles were shaped by context and start holding them more ==loosely==. I.e. Realizing your political views ==have more to do with== where you grew up than objective truth, or noticing that your ambitious career goals were really about ==earning your father’s approval==.
-7. **Strategist** — You work with systems while aware of your own involvement in them. I.e. Leading an organization while actively questioning your own ==blind spots==, or engaging in politics knowing your perspective is ==partial== and shaped by ==bias== you can’t fully see.
-8. **Construct-Aware** — You see all frameworks, including your ==identity==, as useful fictions. I.e. Holding your ==spiritual beliefs== with ==metaphorically== not ==literally==, knowing the map is not the ==territory==, or watching yourself play the role of “founder” or “==thought== leader” with a kind of gentle ==amusement==.
+6. **Individualist** — You see that your principles were shaped by context and start holding them more ==loosely==. I.e. Realizing your political views <u>have more to do with</u> where you grew up than objective truth, or noticing that your ambitious career goals were really about <u>earning your father’s approval</u>.
+7. **Strategist** — You work with systems while aware of your own involvement in them. I.e. Leading an organization while actively questioning your own <u>blind spots</u>, or engaging in politics knowing your perspective is ==partial== and shaped by ==bias== you can’t fully see.
+8. **Construct-Aware** — You see all frameworks, including your ==identity==, as useful fictions. I.e. Holding your <u>spiritual beliefs</u> with ==metaphorically== not ==literally==, knowing the map is not the ==territory==, or watching yourself play the role of “founder” or “==thought== leader” with a kind of gentle ==amusement==.
 9. **==Unitive==** — Separation between self and life ==dissolves==. I.e. Work, rest, and play feel like the same thing. There’s no one left who needs to become something, just ==presence== responding to what ==arises==.
 
 For most people reading this, I would assume you ==hover== between 4 and 8, which is a huge gap. Those closer to 8 are reading this are doing so to either learn something or pass time in a non-destructive way. Those closer to 4 are really looking for a change. You feel like you are meant for more, but you can’t make sense of everything yet, because there’s obviously a lot at play.
@@ -474,16 +474,16 @@ The more you play the game, the stronger this force becomes, and soon enough it 
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| run through ... | 贯穿 ...; 浏览 ...; 排练 ...; **回顾 ...** | let’s **run through** an example | 0 |
 | set aside | **留出**; 搁置; 驳回 | you will want to bookmark, take notes on, and **set aside** time to think about | 0 |
 | double down | 加倍下注, 变本加厉; 更加坚持(己见) | you tend to get stuck in echo chambers and **double down** on claims that harm yourself and others | 0 |
-| run through ... | 贯穿 ...; 浏览 ...; 排练 ...; **回顾 ...** | let’s **run through** an example | 0 |
-| move the needle | 产生实质性影响; 取得明显进展 | habits that don’t **move the needle** toward your goal | 0 |
 | talk down on ... | 贬低 ...; 居高临下地指责 ... | I'm not here to **talk down on** you | 0 |
 | have more to do with ... | 与 ... 更有关系 | your political views **have more to do with** where you grew up than objective truth | 0 |
+| move the needle | 产生实质性影响; 取得明显进展 | habits that don’t **move the needle** toward your goal | 0 |
 | earning your father’s approval | 赢得父亲的认可 | your ambitious career goals were really about **earning your father’s approval** | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | out of ... | 由 ...; 从 ... 中 | we create a superficial meaning **out of** status games | 0 |
-| as much as ... | 尽管 ...; 虽然 ... | **as much as** I think new years resolutions are stupid, it’s always wise to reflect on the life you hate | 0 |
 | financially free | 财务自由的 | You say you want to “become **financially free**” | 0 |
+| as much as ... | 尽管 ...; 虽然 ... | **as much as** I think new years resolutions are stupid, it’s always wise to reflect on the life you hate | 0 |

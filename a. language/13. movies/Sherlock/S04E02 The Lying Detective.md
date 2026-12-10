@@ -6,7 +6,7 @@ Tell me about your morning.
 
 Start from the beginning.
 
-I ==woke up==. How did you sleep? I didn't. I don't. You just said you woke up. I stopped lying down. Alone?
+I <u>woke up</u>. How did you sleep? I didn't. I don't. You just said you woke up. I stopped lying down. Alone?
 
 Of course alone. I meant Rosie. Your daughter.
 
@@ -50,13 +50,13 @@ What's the very worst thing you can do to your very best friends?
 
 Something on your mind? Yes, Ivan. Oh, yes. Whatever you tell us stays in this room. I think I speak for everyone. Well, what is the worst thing you could do? Tell them your darkest secret. Because if you tell them and they decide they'd rather not know, you can't take it back. You can't ==unsay== it. Once you've opened your heart, you can't close it again.
 
-I'm kidding! Of course you can. Well, everyone, please ==roll up== your right sleeves. Roll up your right sleeves. Come on. Oh, it's, er... It's a bit of insurance. I don't understand. What is that? TD 12. One of ours. One of yours? We make it. My company, TD 12. Sells mainly to dentists and hospitals, for minor surgical procedures. Interferes with.....with the memory. The memory. Yes. I want to thank you, Ivan, for allowing me to use it. I didn't exactly know who you were going to be using it on. You mean you didn't ask? Is everyone ready?
+I'm kidding! Of course you can. Well, everyone, please <u>roll up</u> your right sleeves. Roll up your right sleeves. Come on. Oh, it's, er... It's a bit of insurance. I don't understand. What is that? TD 12. One of ours. One of yours? We make it. My company, TD 12. Sells mainly to dentists and hospitals, for minor surgical procedures. Interferes with.....with the memory. The memory. Yes. I want to thank you, Ivan, for allowing me to use it. I didn't exactly know who you were going to be using it on. You mean you didn't ask? Is everyone ready?
 
 No.
 
 Please, roll up your sleeves. Come on, roll up.
 
-This is ==obscene==. All I'm doing, Faith, dear.....is ==getting something off my chest==, without getting it on yours. What you're about to hear me say may ==horrify== you, but.....you will forget it. If you think about it, civilisation has always depended on a measure of elective ignorance.
+This is ==obscene==. All I'm doing, Faith, dear.....is <u>getting something off my chest</u>, without getting it on yours. What you're about to hear me say may ==horrify== you, but.....you will forget it. If you think about it, civilisation has always depended on a measure of elective ignorance.
 
 These ==drip== feeds will keep the drug in your bloodstreams at exactly the right levels. Nothing that is happening to you now will stay with you for more than a few minutes. I'm afraid that some of the memories you've had up to this point might also be...
 
@@ -88,7 +88,7 @@ I can't remember. I can't remember who my father wanted to kill.
 
 And I don't know if he ever did it.
 
-Well, you've changed, you no longer ==top up== your tan and your roots are showing. Letting yourself go? Do you ever look in the mirror and want to see someone else?
+Well, you've changed, you no longer <u>top up</u> your tan and your roots are showing. Letting yourself go? Do you ever look in the mirror and want to see someone else?
 
 No, do you own an American car?
 
@@ -124,7 +124,7 @@ Is "cup of tea"...code? It's a cup of tea. Because you might prefer some "coffee
 
 Your skirt.
 
-My skirt? Look at the hem of it, that's what I noticed. Sorry, I'm still ==catching up with== my brain. It's terribly fast. Those ==markings==, you see them? You only get marks like that by trapping the hem of your skirt in a car door, but they're on the left-hand side, so you weren't driving, you were in the passenger seat. I came in a taxi. There is no taxi waiting in the street outside, that's what I checked when I went to the window. And you've got all the way to the door and not made any move to phone for one. And look at you. You didn't even bring a coat, in this rain? Now, all that might mean nothing, except with the angle of the scars on your left forearm, you know, under that sleeve you keep pulling down. You never saw them. No, I didn't, so thank you for confirming my hypothesis. I don't really need to check
+My skirt? Look at the hem of it, that's what I noticed. Sorry, I'm still <u>catching up with</u> my brain. It's terribly fast. Those ==markings==, you see them? You only get marks like that by trapping the hem of your skirt in a car door, but they're on the left-hand side, so you weren't driving, you were in the passenger seat. I came in a taxi. There is no taxi waiting in the street outside, that's what I checked when I went to the window. And you've got all the way to the door and not made any move to phone for one. And look at you. You didn't even bring a coat, in this rain? Now, all that might mean nothing, except with the angle of the scars on your left forearm, you know, under that sleeve you keep pulling down. You never saw them. No, I didn't, so thank you for confirming my hypothesis. I don't really need to check
 
 that the angle is consistent with self-harm, do I?
 
@@ -152,7 +152,7 @@ Might be about Sherlock. Of course it's about Sherlock. Everything's about Sherl
 
 But, because the top section is ==unaffected==, we know the sunlight can only be entering the room at a steep angle. If the sunlight was able to ==penetrate== the room when the sun was lower in the sky, then the paper would be equally faded, top to bottom. But no - it only makes it when the sun is at its ==zenith==, so I'm betting that you live in a narrow street on the ground floor. Now, if ==steeply== angled sunlight manages to hit eye level on the wall opposite the window, then what do we know about the room?
 
-The room's small. Oh, Big Brother is watching you! Literally. We can keep tabs. You didn't have to come in. I was talking to the Prime Minister. Oh, I see. What's he doing? Why is he just wandering about like a fool? She died, Mycroft. He's probably still in shock. Everybody dies. It's the one thing human beings can be relied upon to do. How can it still come as a surprise to people? You sound cross. Am I going to be ==taken away== by security again? I have, I think, apologised extensively. You haven't made it up to me. And how am I supposed to do that?
+The room's small. Oh, Big Brother is watching you! Literally. We can keep tabs. You didn't have to come in. I was talking to the Prime Minister. Oh, I see. What's he doing? Why is he just wandering about like a fool? She died, Mycroft. He's probably still in shock. Everybody dies. It's the one thing human beings can be relied upon to do. How can it still come as a surprise to people? You sound cross. Am I going to be <u>taken away</u> by security again? I have, I think, apologised extensively. You haven't made it up to me. And how am I supposed to do that?
 
 Sex.
 
@@ -292,7 +292,7 @@ Where is it?!
 
 He's totally gone!
 
-Aah! Once more unto the ==breach==, dear friends! Once more! Or close the wall up with our English dead! Set the teeth and stretch the ==nostril== wide! Hold hard the breath and ==build up== every spirit to his full height! On! On, you noblest English Whose blood is fet from fathers of war-proof! And you, good yeoman, Whose limbs were made in England, Show us here The ==mettle== of your ==pasture== Which I doubt not For there is none of you here so mean and base That hath not noble lustre in your eyes! I see you standing like ==greyhounds== in the slips, Straining upon the start!
+Aah! Once more unto the ==breach==, dear friends! Once more! Or close the wall up with our English dead! Set the teeth and stretch the ==nostril== wide! Hold hard the breath and <u>build up</u> every spirit to his full height! On! On, you noblest English Whose blood is fet from fathers of war-proof! And you, good yeoman, Whose limbs were made in England, Show us here The ==mettle== of your ==pasture== Which I doubt not For there is none of you here so mean and base That hath not noble lustre in your eyes! I see you standing like ==greyhounds== in the slips, Straining upon the start!
 
 The game's ==afoot==.
 
@@ -344,7 +344,7 @@ How did you know?! How? On Monday, I decided to get a new therapist. Tuesday aft
 
 Can't everyone do that?
 
-How? Except the boot. The boot was mean! Never mind how, he's dying to tell us that. I want to know why? Because Mrs Hudson's right. I'm ==burning up==. I'm at the bottom of a pit and I'm still falling, and I'm never climbing out. I need you to know, John. I need you to see that up here, I've still got it. So, when I tell you that this is the most dangerous, the most ==despicable== human being that I have ever encountered, when I tell you that this, this monster must be ended, please remember where you are standing, because you're standing exactly where I said you would be two weeks ago. I'm a mess, I'm in hell, but I am not wrong, not about him. So, what has all this got to do with me? That creature, that ==rotting== thing is a living, breathing coagulation of human evil. And if the only thing I ever do in this world is drive him out of it, then my life will not have been wasted.
+How? Except the boot. The boot was mean! Never mind how, he's dying to tell us that. I want to know why? Because Mrs Hudson's right. I'm <u>burning up</u>. I'm at the bottom of a pit and I'm still falling, and I'm never climbing out. I need you to know, John. I need you to see that up here, I've still got it. So, when I tell you that this is the most dangerous, the most ==despicable== human being that I have ever encountered, when I tell you that this, this monster must be ended, please remember where you are standing, because you're standing exactly where I said you would be two weeks ago. I'm a mess, I'm in hell, but I am not wrong, not about him. So, what has all this got to do with me? That creature, that ==rotting== thing is a living, breathing coagulation of human evil. And if the only thing I ever do in this world is drive him out of it, then my life will not have been wasted.
 
 Look at me! Can't do it, not now. Not alone. All right.
 
@@ -356,7 +356,7 @@ Because you're a liar! You lie all the time, it's like your mission! I have been
 
 Apart from that!
 
-Listen, before I do anything, I need to know what state you're in. Well, you're a doctor, examine me. No, I need a second opinion. Oh, John, ==calm down==. When have you ever managed two opinions? You'd ==fall over==. I need the one person who, unlike me, learned to ==see through== your bullshit long ago. Who's that, then? I'm sure I would have noticed. The last person you'd think of. I want you to be examined by Molly Hooper. Do you hear me? I said Molly Hooper. You're really not going to like this.
+Listen, before I do anything, I need to know what state you're in. Well, you're a doctor, examine me. No, I need a second opinion. Oh, John, <u>calm down</u>. When have you ever managed two opinions? You'd <u>fall over</u>. I need the one person who, unlike me, learned to <u>see through</u> your bullshit long ago. Who's that, then? I'm sure I would have noticed. The last person you'd think of. I want you to be examined by Molly Hooper. Do you hear me? I said Molly Hooper. You're really not going to like this.
 
 Like what?
 
@@ -378,7 +378,7 @@ Is Molly the right person to be doing medicals? She's more used to dead people. 
 
 Mrs Hudson, as ever, you are amazing.
 
-No. You're going to have to ==buck up== a bit, John, you know that, don't you? The game is on. I'll do my best. Anything you need, any time, just ask, anything at all. Thank you.
+No. You're going to have to <u>buck up</u> a bit, John, you know that, don't you? The game is on. I'll do my best. Anything you need, any time, just ask, anything at all. Thank you.
 
 Er, sometimes, can I borrow your car?
 
@@ -504,7 +504,7 @@ No.
 
 Yes.
 
-Yes. Absolutely, yes. The main feature of interest in the field of criminal investigation is not the ==sensational== aspects of the crime itself, but rather the iron chain of ==reasoning==, from cause to effect, that reveals, step by step, the solution. That's the only truly remarkable aspect of the entire affair. Now, I will share with you the facts and evidence as they were available to me, and in this very room, you will all attempt to solve the case of Blessington The Poisoner. I think you slightly ==gave away== the ending.
+Yes. Absolutely, yes. The main feature of interest in the field of criminal investigation is not the ==sensational== aspects of the crime itself, but rather the iron chain of ==reasoning==, from cause to effect, that reveals, step by step, the solution. That's the only truly remarkable aspect of the entire affair. Now, I will share with you the facts and evidence as they were available to me, and in this very room, you will all attempt to solve the case of Blessington The Poisoner. I think you slightly <u>gave away</u> the ending.
 
 There were five main suspects.
 
@@ -544,7 +544,7 @@ So you've had another one of your little meetings? Oh, it's just a monthly top-u
 
 Sorry?
 
-I sent a text from your phone, remember? It was read almost immediately. Factoring in a degree of shock and emotional decision, and a journey time based on the associated address, I'd say that your life, as you know it, has 20 minutes left to run. Well, no, 17½ to be precise, but I ==rounded up== for dramatic effect. So, please do show us your favourite room. It'll give you a chance to say goodbye. Come along.
+I sent a text from your phone, remember? It was read almost immediately. Factoring in a degree of shock and emotional decision, and a journey time based on the associated address, I'd say that your life, as you know it, has 20 minutes left to run. Well, no, 17½ to be precise, but I <u>rounded up</u> for dramatic effect. So, please do show us your favourite room. It'll give you a chance to say goodbye. Come along.
 
 The game is on. Do you still miss me?
 
@@ -562,7 +562,7 @@ How can you do that? I mean, how are you even allowed in here? Oh, I can go anyw
 
 Don't do that!
 
-She's fine. She's dead. HH Holmes loved the dead. He mass-produced them. Serial killer, active during the Chicago Fair. Do you know what he did? He built a hotel, a special hotel just to kill people. You know, with a hanging room, gas chamber, specially adapted ==furnace==. You know, like Sweeney Todd... "Without the pies!" Stupid. So stupid. Why stupid? Well, all that effort. You don't build a beach if you want to hide a ==pebble==. You just find a beach. And if you want to hide a murder, if you want to hide lots and lots of murders, just find a.....hospital. Can we be clear? Are you confessing? To what? The way you're talking... Oh, sorry, yes. You mean, am I a serial killer? Or am I just trying to mess with your funny little head? Well, it's true. I do like to mess with people, and, yes, I am a bit ==creepy==. But that's just my USP. I use it to sell breakfast cereal. But am I what he says I am? Is that what you're asking? Yes. Hmm. Well, let me ask you this... are you really a doctor? Yeah, of course I am. Oh, no, a medical doctor? You know, not just feet or media studies or something? I'm a doctor. Are you serious? No, really, are you? Are you... are you actually serious? I've ==played along with== this joke, it's not funny any more. Look at him! Go ahead, look at him, Dr Watson! Hmm. Oh, no, I'll lay it out for you. There are two possible explanations for what's going on here. Either I'm a serial killer, or Sherlock Holmes is off his tits on drugs! Hmm? Delusional ==paranoia== about a public personality. That's not so special, it's not even new. I think you need to tell your faithful little friend how you're wasting his time, because you're too high to know what's real any more.
+She's fine. She's dead. HH Holmes loved the dead. He mass-produced them. Serial killer, active during the Chicago Fair. Do you know what he did? He built a hotel, a special hotel just to kill people. You know, with a hanging room, gas chamber, specially adapted ==furnace==. You know, like Sweeney Todd... "Without the pies!" Stupid. So stupid. Why stupid? Well, all that effort. You don't build a beach if you want to hide a ==pebble==. You just find a beach. And if you want to hide a murder, if you want to hide lots and lots of murders, just find a.....hospital. Can we be clear? Are you confessing? To what? The way you're talking... Oh, sorry, yes. You mean, am I a serial killer? Or am I just trying to mess with your funny little head? Well, it's true. I do like to mess with people, and, yes, I am a bit ==creepy==. But that's just my USP. I use it to sell breakfast cereal. But am I what he says I am? Is that what you're asking? Yes. Hmm. Well, let me ask you this... are you really a doctor? Yeah, of course I am. Oh, no, a medical doctor? You know, not just feet or media studies or something? I'm a doctor. Are you serious? No, really, are you? Are you... are you actually serious? I've <u>played along with</u> this joke, it's not funny any more. Look at him! Go ahead, look at him, Dr Watson! Hmm. Oh, no, I'll lay it out for you. There are two possible explanations for what's going on here. Either I'm a serial killer, or Sherlock Holmes is off his tits on drugs! Hmm? Delusional ==paranoia== about a public personality. That's not so special, it's not even new. I think you need to tell your faithful little friend how you're wasting his time, because you're too high to know what's real any more.
 
 I apologise. I...I've ==miscalculated==. I forgot to factor in the traffic. 19½ minutes. Ah, the ==footsteps== you're about to hear will be very familiar to you, not least because there'll be three impacts rather than two. The third, of course, will be the end of a walking ==cane==. Your daughter Faith's walking cane. And why would she be here? You invited her. You sent her a text.
 
@@ -618,7 +618,7 @@ I killed his wife.
 
 Yes, you did.
 
-Oh, hi. Just in to say hello? No. I'm just in to say goodbye. I'm sure he'll ==pull through==. And yeah, he's made a terrible mess of himself, but he's awfully strong. So, must look on the bright side.
+Oh, hi. Just in to say hello? No. I'm just in to say goodbye. I'm sure he'll <u>pull through</u>. And yeah, he's made a terrible mess of himself, but he's awfully strong. So, must look on the bright side.
 
 Hm.
 
@@ -662,7 +662,7 @@ He really is lying. Sherlock's not your only brother. There's another one, isn't
 
 No...
 
-Jesus! A secret brother. What is he, ==locked up== in a tower, or something? Mycroft Holmes! What are all these dreadful people doing in my house?! Mrs Hudson, I apologise for the interruption. As you know, my brother has embarked on a programme of self-destruction remarkable even by his standards, and I am endeavouring to find out what triggered it.
+Jesus! A secret brother. What is he, <u>locked up</u> in a tower, or something? Mycroft Holmes! What are all these dreadful people doing in my house?! Mrs Hudson, I apologise for the interruption. As you know, my brother has embarked on a programme of self-destruction remarkable even by his standards, and I am endeavouring to find out what triggered it.
 
 And that's what you're all looking for?
 
@@ -772,7 +772,7 @@ What would I be confessing to?
 
 You can listen to it later. Well, there is no confession to listen to. Oh, Mr Holmes, I don't know if this is relevant, but... we found three potential recording devices in the pockets of your coat. All your possessions were searched. Sorry!
 
-Must be something comforting about the number three, people always ==give up== after three.
+Must be something comforting about the number three, people always <u>give up</u> after three.
 
 What? What is it? What?
 
@@ -798,11 +798,11 @@ No. I'm just a cock.
 
 It's funny. I never realised confessing would be so enjoyable. I should have done it sooner. We'll carry on tomorrow. Well, we could carry on now, I'm not tired. There's loads more. Tomorrow. You know, I am going to be so famous now. You're already famous. Yeah, but with this.....I can break America.
 
-I had, of course, several other backup plans. Trouble is, I couldn't remember what they were. And, of course, I hadn't really anticipated that I'd hallucinated meeting his daughter. Basically, he trashed himself on drugs so that you'd help him, so that you'd have something to do, something doctory. You get that now? Still a bit troubled by the daughter. It did seem very real. She gave me information I couldn't have acquired elsewhere. But she wasn't ever here? Interesting, isn't it? I have theorised before that if one could attenuate to every available data stream in the world simultaneously, it would be possible to anticipate and deduce almost anything. Hmm. So, you ==dreamed up== a magic woman who told you things you didn't know? Well, sounds about right to me. Possibly, I'm biased. Perhaps the drugs opened certain doors in my mind.
+I had, of course, several other backup plans. Trouble is, I couldn't remember what they were. And, of course, I hadn't really anticipated that I'd hallucinated meeting his daughter. Basically, he trashed himself on drugs so that you'd help him, so that you'd have something to do, something doctory. You get that now? Still a bit troubled by the daughter. It did seem very real. She gave me information I couldn't have acquired elsewhere. But she wasn't ever here? Interesting, isn't it? I have theorised before that if one could attenuate to every available data stream in the world simultaneously, it would be possible to anticipate and deduce almost anything. Hmm. So, you <u>dreamed up</u> a magic woman who told you things you didn't know? Well, sounds about right to me. Possibly, I'm biased. Perhaps the drugs opened certain doors in my mind.
 
 I'm intrigued.
 
-I know you are. Which is why we're all taking it in turns to keep you off the sweeties. I thought we were just ==hanging out==.
+I know you are. Which is why we're all taking it in turns to keep you off the sweeties. I thought we were just <u>hanging out</u>.
 
 Molly will be here in 20 minutes. Oh, I do think I can last 20 minutes without supervision. Well, if you're sure. Christ, John, stay, talk! Uh, sorry, it's just, um, you know, Rosie. Yes, of course, Rosie. Go and solve a crime together, make him wear the hat.
 
@@ -820,7 +820,7 @@ Actually, he should wear the hat as a special tribute to me. I'm dead, I would r
 
 Sorry, what?
 
-Well, technically, it's entrapment, so it might get ==thrown out== as evidence. Not that that matters. Apparently he can't stop confessing.
+Well, technically, it's entrapment, so it might get <u>thrown out</u> as evidence. Not that that matters. Apparently he can't stop confessing.
 
 That's good.
 

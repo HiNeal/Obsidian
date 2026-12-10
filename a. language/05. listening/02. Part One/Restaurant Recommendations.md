@@ -4,7 +4,7 @@
 
 **Woman**: I’ve been meaning to ask you for some advice about restaurants. I need to book somewhere to celebrate my sister’s 30th ==birthday==, and I liked the sound of that place you went to for your mum’s 50th.
 
-**Man**: The Junction. Yeah, I’d definitely recommend that for a ==special occasion==. We had a great time there. Everyone really enjoyed it.
+**Man**: The Junction. Yeah, I’d definitely recommend that for a <u>special occasion</u>. We had a great time there. Everyone really enjoyed it.
 
 **Woman**: Where is it again? I can’t remember.
 
@@ -12,7 +12,7 @@
 
 **Woman**: Oh, that's good. I prefer not to have to ==drive== anywhere, but I don't want to have to walk too far either.
 
-**Man**: Yes, the location’s perfect, but that’s not necessarily why I’d recommend it. The food’s amazing. If you like ==fish==, it’s probably the best restaurant ==in town== for that. It’s always really fresh and there are lots of interesting dishes to choose from. But all the food is good there.
+**Man**: Yes, the location’s perfect, but that’s not necessarily why I’d recommend it. The food’s amazing. If you like ==fish==, it’s probably the best restaurant <u>in town</u> for that. It’s always really fresh and there are lots of interesting dishes to choose from. But all the food is good there.
 
 **Woman**: Is it really expensive?
 
@@ -28,7 +28,7 @@
 
 **Woman**: Oh, I think I know where you mean. Right beside the ==cinema==.
 
-**Man**: Yes, that’s it. I’ve only been there ==a couple of== times, but I was really impressed. The chef used to work at Don Felipe’s, apparently. I was really sorry when that ==closed down==.
+**Man**: Yes, that’s it. I’ve only been there <u>a couple of</u> times, but I was really impressed. The chef used to work at Don Felipe’s, apparently. I was really sorry when that <u>closed down</u>.
 
 **Woman**: So is all the food they serve ==Spanish==, then?
 
@@ -48,13 +48,13 @@
 
 **Man**: A-U-D-L-E-Y. You must have heard of it. There’s been a lot about it in the ==press==.
 
-**Woman**: I don’t tend to pay much attention to that ==kind of== thing. So where is it exactly?
+**Woman**: I don’t tend to pay much attention to that <u>kind of</u> thing. So where is it exactly?
 
 **Man**: It’s in that ==hotel== near Baxter Bridge, on the top floor.
 
 **Woman**: Oh, the views would be incredible from up there.
 
-**Man**: Yeah, I’d love to go. I can’t think of the chef’s name, but she was a judge on that TV ==cookery show== recently. And she’s written a couple of cookery books.
+**Man**: Yeah, I’d love to go. I can’t think of the chef’s name, but she was a judge on that TV <u>cookery show</u> recently. And she’s written a couple of cookery books.
 
 **Woman**: Oh, Angela Frayne.
 
@@ -64,13 +64,13 @@
 
 **Man**: Definitely. Obviously it’s worth going there just for the view, but the food is supposed to be really special.
 
-**Woman**: She only likes cooking with ==local products==, doesn't she?
+**Woman**: She only likes cooking with <u>local products</u>, doesn't she?
 
-**Man**: Yes. Everything at the restaurant has to be ==sourced== within a short distance and absolutely nothing ==flown in== from abroad.
+**Man**: Yes. Everything at the restaurant has to be ==sourced== within a short distance and absolutely nothing <u>flown in</u> from abroad.
 
 **Woman**: I imagine it’s really expensive, though.
 
-**Man**: Well, you could go for the ==set lunch==. That’s quite reasonable for a top-class restaurant. £30 ==a head==. In the evening, I think it’d be more like £50.
+**Man**: Well, you could go for the <u>set lunch</u>. That’s quite reasonable for a top-class restaurant. £30 <u>a head</u>. In the evening, I think it’d be more like £50.
 
 **Woman**: At least that, I should think. But I’m sure everyone would enjoy it. It’s not the kind of place you leave feeling hungry, though, is it? With tiny ==portions==?
 

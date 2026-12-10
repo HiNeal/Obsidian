@@ -2,29 +2,29 @@
 
 ![[20. resource/06. reading/05. 问题方案/Driverless cars/audio/Driverless cars.mp3]]
 
-The automotive sector is well used to adapting to ==automation== in ==manufacturing==. The ==implementation== of ==robotic== car manufacture from the 1970s onwards ==led to== significant cost savings and improvements in the reliability and ==flexibility== of ==vehicle== mass production. A new challenge to vehicle production is now on the horizon and, again, it comes from automation. However, this time ==it is not to do with== the manufacturing process, but with the vehicles themselves.
+The automotive sector is well used to adapting to ==automation== in ==manufacturing==. The ==implementation== of ==robotic== car manufacture from the 1970s onwards <u>led to</u> significant cost savings and improvements in the reliability and ==flexibility== of ==vehicle== mass production. A new challenge to vehicle production is now on the horizon and, again, it comes from automation. However, this time <u>it is not to do with</u> the manufacturing process, but with the vehicles themselves.
 
-Research projects on vehicle automation are not new. Vehicles with limited self-driving capabilities have been around for more than 50 years, ==resulting in== significant ==contributions towards== driver assistance systems. But since Google announced in 2010 that it had been ==trialling== self-driving cars on the streets of California, progress in this field has quickly ==gathered pace==.
+Research projects on vehicle automation are not new. Vehicles with limited self-driving capabilities have been around for more than 50 years, <u>resulting in</u> significant <u>contributions towards</u> driver assistance systems. But since Google announced in 2010 that it had been ==trialling== self-driving cars on the streets of California, progress in this field has quickly <u>gathered pace</u>.
 
-There are many reasons why technology is advancing so fast. One frequently cited ==motive== is safety; indeed, research at the UK's Transport Research Laboratory has ==demonstrated== that more than 90 percent of road ==collisions== involve human error as a contributory factor, and it is the ==primary cause== in the vast majority. Automation may help to reduce ==the incidence of== this.
+There are many reasons why technology is advancing so fast. One frequently cited ==motive== is safety; indeed, research at the UK's Transport Research Laboratory has ==demonstrated== that more than 90 percent of road ==collisions== involve human error as a contributory factor, and it is the <u>primary cause</u> in the vast majority. Automation may help to reduce <u>the incidence of</u> this.
 
-Another aim is to free the time people spend driving for other purposes. If the vehicle can do some or all of the driving, it may be possible to be ==productive==, to ==socialise== or simply to relax while automation systems ==have responsibility for== safe control of the vehicle. If the vehicle can do the driving, those who are challenged by existing ==mobility== models – such as older or disabled travellers – may be able to enjoy significantly greater travel ==autonomy==.
+Another aim is to free the time people spend driving for other purposes. If the vehicle can do some or all of the driving, it may be possible to be ==productive==, to ==socialise== or simply to relax while automation systems <u>have responsibility for</u> safe control of the vehicle. If the vehicle can do the driving, those who are challenged by existing ==mobility== models – such as older or disabled travellers – may be able to enjoy significantly greater travel ==autonomy==.
 
-Beyond these direct benefits, we can ==consider== the wider ==implications for== transport and society, and how manufacturing processes might need to respond as a result. At present, the average car spends more than 90 percent of its life parked. Automation means that ==initiatives== for car-sharing become much more ==viable==, particularly in urban areas with significant travel demand. If ==a significant proportion of== the population choose to use shared automated vehicles, mobility demand can be met by far fewer vehicles.
+Beyond these direct benefits, we can ==consider== the wider <u>implications for</u> transport and society, and how manufacturing processes might need to respond as a result. At present, the average car spends more than 90 percent of its life parked. Automation means that ==initiatives== for car-sharing become much more ==viable==, particularly in urban areas with significant travel demand. If <u>a significant proportion of</u> the population choose to use shared automated vehicles, mobility demand can be met by far fewer vehicles.
 
-The Massachusetts Institute of Technology ==investigated== automated mobility in Singapore, finding that fewer than 30 percent of the vehicles currently used would be required if fully automated car sharing could be ==implemented==. If this is the case, it might mean that we need to manufacture far fewer vehicles to ==meet demand==.
+The Massachusetts Institute of Technology ==investigated== automated mobility in Singapore, finding that fewer than 30 percent of the vehicles currently used would be required if fully automated car sharing could be ==implemented==. If this is the case, it might mean that we need to manufacture far fewer vehicles to <u>meet demand</u>.
 
 However, the number of ==trips== being taken would probably increase, partly because empty vehicles would have to be moved from one customer to the next.
 
-Modelling work by the University of Michigan Transportation Research Institute suggests automated vehicles might reduce vehicle ownership by 43 percent, but that vehicles' average annual ==mileage== would double as a result. ==As a consequence==, each vehicle would be used more ==intensively==, and might need replacing sooner. This faster rate of ==turnover== may mean that vehicle production will ==not necessarily== decrease.
+Modelling work by the University of Michigan Transportation Research Institute suggests automated vehicles might reduce vehicle ownership by 43 percent, but that vehicles' average annual ==mileage== would double as a result. <u>As a consequence</u>, each vehicle would be used more ==intensively==, and might need replacing sooner. This faster rate of ==turnover== may mean that vehicle production will <u>not necessarily</u> decrease.
 
-Automation may prompt other changes in vehicle manufacture. If we move to a model where ==consumers== are tending not to own a single vehicle but to ==purchase== access to ==a range of== vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, ==rather than== ==making a compromise== across all their requirements.
+Automation may prompt other changes in vehicle manufacture. If we move to a model where ==consumers== are tending not to own a single vehicle but to ==purchase== access to <u>a range of</u> vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, <u>rather than</u> <u>making a compromise</u> across all their requirements.
 
-Since, for most of the time, most of the seats in most cars are ==unoccupied==, this may ==boost== production of a smaller, more efficient range of vehicles that ==suit the needs of== individuals. ==Specialised== vehicles may then ==be available for== ==exceptional== journeys, such as going on a family camping trip or helping a son or daughter move to university.
+Since, for most of the time, most of the seats in most cars are ==unoccupied==, this may ==boost== production of a smaller, more efficient range of vehicles that <u>suit the needs of</u> individuals. ==Specialised== vehicles may then <u>be available for</u> ==exceptional== journeys, such as going on a family camping trip or helping a son or daughter move to university.
 
 There are a number of ==hurdles== to ==overcome== in delivering automated vehicles to our roads. These include the technical difficulties in ==ensuring== that the vehicle works reliably in the ==infinite== range of traffic, weather and road situations it might ==encounter==; the ==regulatory== challenges in understanding how ==liability== and ==enforcement== might change when drivers are no longer ==essential== for vehicle operation; and the societal changes that may be required for ==communities== to trust and accept automated vehicles as being a valuable part of the mobility landscape.
 
-==It's clear that== there are many challenges that need to be addressed but, through ==robust== and targeted research, these can most probably be conquered within the next 10 years. Mobility will change in such potentially significant ways and in association with so many other technological developments, such as ==telepresence== and virtual reality, that ==it is hard to== make concrete predictions about the future. However, one thing is certain: change is coming, and the need to be flexible ==in response to== this will be vital for those ==involved in== manufacturing the vehicles that will ==deliver== future mobility.
+<u>It's clear that</u> there are many challenges that need to be addressed but, through ==robust== and targeted research, these can most probably be conquered within the next 10 years. Mobility will change in such potentially significant ways and in association with so many other technological developments, such as ==telepresence== and virtual reality, that <u>it is hard to</u> make concrete predictions about the future. However, one thing is certain: change is coming, and the need to be flexible <u>in response to</u> this will be vital for those <u>involved in</u> manufacturing the vehicles that will ==deliver== future mobility.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -82,10 +82,10 @@ There are a number of ==hurdles== to ==overcome== in delivering automated vehicl
 | --- | --- | --- | --- |
 | cost savings | 成本节约 | The implementation of robotic car manufacture from the 1970s onwards led to significant **cost savings** and improvements in the reliability and flexibility of vehicle mass production. | 0 |
 | primary cause | 主要原因; 首要成因 | it is the **primary cause** in the vast majority | 0 |
-| hurdles to ... | 有待 ... 的障碍 | There are a number of **hurdles to** overcome in delivering automated vehicles to our roads. | 1 |
 | rate of turnover | 更替率 | This faster **rate of turnover** may mean that vehicle production will not necessarily decrease. | 0 |
 | societal changes | 社会变革 | These include the technical difficulties in ensuring that the vehicle works reliably in the infinite range of traffic, weather and road situations it might encounter; the regulatory challenges in understanding how liability and enforcement might change when drivers are no longer essential for vehicle operation; and the **societal changes** that may be required for communities to trust and accept automated vehicles as being a valuable part of the mobility landscape. | 0 |
 | contributory factor | 促成因素 | One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a **contributory factor**, and it is the primary cause in the vast majority. | 1 |
+| hurdles to ... | 有待 ... 的障碍 | There are a number of **hurdles to** overcome in delivering automated vehicles to our roads. | 1 |
 | implication for ... | 对...的影响; 对...的潜在意义 | consider the wider **implications for** transport and society | 0 |
 | association with ... | 与 ... 的联系 | Mobility will change in such potentially significant ways and in **association with** so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete predictions about the future. | 1 |
 | prediction about ... | 对 ... 的预测 | Mobility will change in such potentially significant ways and in association with so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete **predictions about** the future. | 0 |
@@ -95,30 +95,30 @@ There are a number of ==hurdles== to ==overcome== in delivering automated vehicl
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | lead to ... | 导致...; 带来... | The implementation of robotic car manufacture from the 1970s onwards **led to** significant cost savings | 0 |
-| gather pace | 加快步伐; 加速推进 | progress in this field has quickly **gathered pace** | 0 |
-| meet demand | 满足需求 | we need to manufacture far fewer vehicles to **meet demand** | 0 |
-| be met by ... | 被 ... 满足 | If a significant proportion of the population choose to use shared automated vehicles, mobility demand can be **met by** far fewer vehicles. | 0 |
-| be vital for ... | 对 ... 至关重要的 | However, one thing is certain: change is coming, and the need to be flexible in response to this will be **vital for** those involved in manufacturing the vehicles that will deliver future mobility. | 0 |
-| be adapted to ... | 适应 ... 的 | The automotive sector is well used to **adapting to** automation in manufacturing. | 0 |
-| make a compromise | 作出妥协; 折中 | rather than **making a compromise** across all their requirements | 0 |
-| be available for ... | 可用于...; 适合用于... | Specialised vehicles may then **be available for** exceptional journeys | 0 |
 | suit the needs of ... | 满足...的需求; 适合...的需要 | a smaller, more efficient range of vehicles that **suit the needs of** individuals | 0 |
 | purchase access to ... | 购买 ... 的使用权 | If we move to a model where consumers are tending not to own a single vehicle but to **purchase access to** a range of vehicles through a mobility provider, drivers will have the freedom to select one that best suits their needs for a particular journey, rather than making a compromise across all their requirements. | 0 |
 | have responsibility for ... | 对...负有责任; 负责... | automation systems **have responsibility for** safe control of the vehicle | 0 |
+| be met by ... | 被 ... 满足 | If a significant proportion of the population choose to use shared automated vehicles, mobility demand can be **met by** far fewer vehicles. | 0 |
+| be adapted to ... | 适应 ... 的 | The automotive sector is well used to **adapting to** automation in manufacturing. | 0 |
+| be vital for ... | 对 ... 至关重要的 | However, one thing is certain: change is coming, and the need to be flexible in response to this will be **vital for** those involved in manufacturing the vehicles that will deliver future mobility. | 0 |
+| be available for ... | 可用于...; 适合用于... | Specialised vehicles may then **be available for** exceptional journeys | 0 |
+| gather pace | 加快步伐; 加速推进 | progress in this field has quickly **gathered pace** | 0 |
+| meet demand | 满足需求 | we need to manufacture far fewer vehicles to **meet demand** | 0 |
+| make a compromise | 作出妥协; 折中 | rather than **making a compromise** across all their requirements | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| suited for ... | 适合于 ... 的 | If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best **suits their needs for** a particular journey, rather than making a compromise across all their requirements. | 0 |
 | on the horizon | 即将出现的 | A new challenge to vehicle production is now **on the horizon** and, again, it comes from automation. | 0 |
-| a range of ... | 一系列...; 多种... | purchase access to **a range of** vehicles through a mobility provider | 0 |
-| involved in ... | 参与...的; 从事...的 | those **involved in** manufacturing the vehicles | 0 |
-| not necessarily | 不一定; 未必 | vehicle production will **not necessarily** decrease | 0 |
-| rather than ... | 而不是...; 与其...不如... | **rather than** making a compromise across all their requirements | 0 |
-| resulting in ... | 从而导致...; 进而带来... | **resulting in** significant contributions towards driver assistance systems | 0 |
 | as a consequence | 因此; 结果 | **As a consequence**, each vehicle would be used more intensively | 0 |
-| in response to ... | 作为对...的回应; 应对... | the need to be flexible **in response to** this | 0 |
 | in the vast majority | 在绝大多数情况下 | One frequently cited motive is safety; indeed, research at the UK's Transport Research Laboratory has demonstrated that more than 90 percent of road collisions involve human error as a contributory factor, and it is the primary cause **in the vast majority**. | 0 |
+| rather than ... | 而不是...; 与其...不如... | **rather than** making a compromise across all their requirements | 0 |
+| in response to ... | 作为对...的回应; 应对... | the need to be flexible **in response to** this | 0 |
 | in association with ... | 与 ... 相关联 | Mobility will change in such potentially significant ways and **in association with** so many other technological developments, such as telepresence and virtual reality, that it is hard to make concrete predictions about the future. | 0 |
+| involved in ... | 参与...的; 从事...的 | those **involved in** manufacturing the vehicles | 0 |
+| resulting in ... | 从而导致...; 进而带来... | **resulting in** significant contributions towards driver assistance systems | 0 |
+| not necessarily | 不一定; 未必 | vehicle production will **not necessarily** decrease | 0 |
+| suited for ... | 适合于 ... 的 | If we move to a model where consumers are tending not to own a single vehicle but to purchase access to a range of vehicles through a mobility provider, drivers will have the freedom to select one that best **suits their needs for** a particular journey, rather than making a compromise across all their requirements. | 0 |
+| a range of ... | 一系列...; 多种... | purchase access to **a range of** vehicles through a mobility provider | 0 |
 | a significant proportion of ... | 相当大比例的... | **a significant proportion of** the population choose to use shared automated vehicles | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |

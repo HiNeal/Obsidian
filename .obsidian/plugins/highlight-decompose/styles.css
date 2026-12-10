@@ -71,6 +71,18 @@ body .cm-s-obsidian .cm-highlight .cm-highlight {
   border-radius: 0 !important;
 }
 
+/* 正文短语 <u>...</u>: 与 Baseline 主题的 mark 保持像素级一致的高度、圆角与字重(去除默认下划线)。 */
+body :is(.markdown-rendered, .cm-s-obsidian) u:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
+  text-decoration: none;
+  background-color: var(--text-highlight-bg);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  border-radius: var(--radius-s);
+  padding: 2px 4px;
+  color: var(--text-highlight, var(--text-normal));
+  font-weight: var(--font-medium);
+}
+
 /* 「隐藏原文高亮底色」开关: 只把本篇表格已收录词的正文高亮底色设为透明, 不隐藏 ==;
    未收录的纯高亮(hd-plain-highlight)保持底色, 表格内高亮不受影响。 */
 body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-plain-highlight, .hd-plain-highlight *, :has(.hd-plain-highlight)) {
@@ -79,6 +91,13 @@ body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-
   padding: 0 !important;
   border-radius: 0 !important;
 }
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) u:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-plain-highlight) {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  text-decoration: none !important;
+}
 
 /* 写作、口语隐藏全部正文高亮, 不要求词表收录; 表格与嵌入内容保持原样。 */
 body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
@@ -86,6 +105,13 @@ body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .c
   box-shadow: none !important;
   padding: 0 !important;
   border-radius: 0 !important;
+}
+body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) u:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  text-decoration: none !important;
 }
 
 .hd-current-sense {

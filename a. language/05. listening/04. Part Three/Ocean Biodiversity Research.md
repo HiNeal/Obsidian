@@ -42,25 +42,25 @@
 
 **Phil**: I watched the documentary on ==microplastics==, at least I started to, but then I found it was made ten years ago so I gave up.
 
-**Lucy**: I watched to the end but you're right, it was ==showing its age==. People had hardly heard of microplastics then, whereas now everyone knows about them and how dangerous they are.
+**Lucy**: I watched to the end but you're right, it was <u>showing its age</u>. People had hardly heard of microplastics then, whereas now everyone knows about them and how dangerous they are.
 
 **Phil**: Yeah. Did you listen to the podcast on ocean pollution?
 
-**Lucy**: Mm. I didn't get anything out of it though. Most of it was ==stating the obvious==.
+**Lucy**: Mm. I didn't get anything out of it though. Most of it was <u>stating the obvious</u>.
 
 **Phil**: Yes, it mentioned ==pesticides== and plastic and things, and it clearly made the point that they were a bad thing, but everybody knows that anyway.
 
 **Phil**: Did you read that book on coastal ==ecosystems==?
 
-**Lucy**: The one by John Harper? Yes, I found it ==hard going== at first, it went into a lot of detail about things like the effects of ==offshore windfarms== and ==fish farms==, but actually I ended up with a much better understanding of the issues.
+**Lucy**: The one by John Harper? Yes, I found it <u>hard going</u> at first, it went into a lot of detail about things like the effects of <u>offshore windfarms</u> and <u>fish farms</u>, but actually I ended up with a much better understanding of the issues.
 
 **Phil**: Yes, I agree and I thought it was a well-written ==summary== of those. And the diagrams helped a lot too.
 
-**Lucy**: The article on metal ==toxicity== was ==way above my head==, I didn't know anything about how metals from ==industrial emissions== react in the ocean... and I still don't understand it.
+**Lucy**: The article on metal ==toxicity== was <u>way above my head</u>, I didn't know anything about how metals from <u>industrial emissions</u> react in the ocean... and I still don't understand it.
 
 **Phil**: I gave up reading after the first chapter – I just couldn't follow it.
 
-**Lucy**: That podcast on ==floating marine cities== was interesting, though it presented a rather ==one-sided== picture, I thought.
+**Lucy**: That podcast on <u>floating marine cities</u> was interesting, though it presented a rather ==one-sided== picture, I thought.
 
 **Phil**: Yes, it focused on how this would benefit people and ignored the effects on the environment.
 

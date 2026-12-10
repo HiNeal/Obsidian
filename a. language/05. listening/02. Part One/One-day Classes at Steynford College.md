@@ -4,7 +4,7 @@
 
 **Staff**: Hello, Steynford College ==external== course registration, can I help you?
 
-**Caller**: Yeah, I'm ==ringing== to find out about one-day classes next year. I got a ==leaflet== about them in the post but I lost it, and I understand some of the classes are ==filling up== fast, so I might need to book quite soon if I want to go ahead.
+**Caller**: Yeah, I'm ==ringing== to find out about one-day classes next year. I got a ==leaflet== about them in the post but I lost it, and I understand some of the classes are <u>filling up</u> fast, so I might need to book quite soon if I want to go ahead.
 
 **Staff**: Sure. Can you remember which one you were considering?
 

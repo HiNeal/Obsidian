@@ -6,7 +6,7 @@
 
 **Applicant**: Um, I want to get a job in the USA this summer, and I saw an advert on your website, and it said I should call this number if I wanted more information.
 
-**Nicola**: Right. So you're interested in working in a ==summer camp==?
+**Nicola**: Right. So you're interested in working in a <u>summer camp</u>?
 
 **Applicant**: That's working with children, is it?
 
@@ -18,7 +18,7 @@
 
 **Nicola**: Everything. You'd be working with them, playing with them, teaching them, everything.
 
-**Applicant**: Your ad said there were ==different sorts of positions==, ==general and specialists==.
+**Applicant**: Your ad said there were <u>different sorts of positions</u>, <u>general and specialists</u>.
 
 **Nicola**: Yes. For the general counselors, they're asking for people who have experience of working with children, but it has to be as a ==leader== of some sort.
 
@@ -28,7 +28,7 @@
 
 **Applicant**: Would ==tennis== be okay for that?
 
-**Nicola**: Absolutely. You might find yourself coaching other sports as well, though. They do ==a big range== usually. That's what most of the kids are interested in, and of course, a lot of it's outdoor stuff.
+**Nicola**: Absolutely. You might find yourself coaching other sports as well, though. They do <u>a big range</u> usually. That's what most of the kids are interested in, and of course, a lot of it's outdoor stuff.
 
 **Applicant**: So they wouldn't be so interested in something like art?
 
@@ -44,21 +44,21 @@
 
 **Applicant**: That's perfect. Well, that all sounds great. But about the job, do I just pick it up as I go along?
 
-**Nicola**: No, you get there a week before the kids arrive, and that time's ==spent on== ==training==, so you'll learn all about the camp and working with American children and dealing with homesickness, all that kind of thing.
+**Nicola**: No, you get there a week before the kids arrive, and that time's <u>spent on</u> ==training==, so you'll learn all about the camp and working with American children and dealing with homesickness, all that kind of thing.
 
 **Applicant**: Right.
 
 **Applicant**: And I presume I'd be okay as far as my age goes. I'll be ==nineteen== by then.
 
-**Nicola**: That's the minimum age officially, though they do ==occasionally== accept people of eighteen if they have special skills that are ==in demand==.
+**Nicola**: That's the minimum age officially, though they do ==occasionally== accept people of eighteen if they have special skills that are <u>in demand</u>.
 
 **Applicant**: And how much would I actually get paid?
 
-**Nicola**: You get a total of ==nine hundred and eighty-five== US dollars. You get a couple of hundred dollars more if you're over twenty-one. But that won't apply to you, so you should end up with quite a bit of money to go traveling with when you're finished.
+**Nicola**: You get a total of <u>nine hundred and eighty-five</u> US dollars. You get a couple of hundred dollars more if you're over twenty-one. But that won't apply to you, so you should end up with quite a bit of money to go traveling with when you're finished.
 
 **Applicant**: Great. There's tons I want to see, New York, San Francisco, the Grand Canyon.
 
-**Nicola**: But you do have to pay for your own ==insurance== before you start out. That costs a hundred and ==thirty-eight pounds sterling==.
+**Nicola**: But you do have to pay for your own ==insurance== before you start out. That costs a hundred and <u>thirty-eight pounds sterling</u>.
 
 **Applicant**: That's in case I get ill or anything?
 
@@ -74,7 +74,7 @@
 
 **Applicant**: Right. Well, I'm definitely interested in the whole thing. So what should I do next?
 
-**Nicola**: Well, I'll give you our ==website address==, and you can fill in the application form. You can ==fill it in online== or...
+**Nicola**: Well, I'll give you our <u>website address</u>, and you can fill in the application form. You can <u>fill it in online</u> or...
 
 # 单词
 

@@ -1,20 +1,20 @@
 # 原文
 
-A We ==run risks==. Most of the time we ignore them; sometimes we stop and decide how to deal with them. That’s life. Risks arise in sports, in business, in personal relationships; they ==are present in== the laboratory, in ==political calculations==, everywhere. ==Acting individually==, we often prefer to gain some benefit by accepting some danger. ==Acting collectively==, we make similar ==trade-offs==.
+A We <u>run risks</u>. Most of the time we ignore them; sometimes we stop and decide how to deal with them. That’s life. Risks arise in sports, in business, in personal relationships; they <u>are present in</u> the laboratory, in <u>political calculations</u>, everywhere. <u>Acting individually</u>, we often prefer to gain some benefit by accepting some danger. <u>Acting collectively</u>, we make similar ==trade-offs==.
 
-B When society must assess risks, and those risks can be ==clarified==, ==at least in part==, by science, technology or mathematics, the responsibility of the ==research community== is to be clear and complete. But that is not always so easy. Furthermore, too few people ==pay full attention to== the ==best evidence==, ==much less== modify their behaviors as a result. Even when the evidence of high risk is clear – about smoking, for instance – many will deny the risk, or ==dispute== it, or accept that it exists and still go ahead. As a former cigarette smoker, I understand ==denial==.
+B When society must assess risks, and those risks can be ==clarified==, <u>at least in part</u>, by science, technology or mathematics, the responsibility of the <u>research community</u> is to be clear and complete. But that is not always so easy. Furthermore, too few people <u>pay full attention to</u> the <u>best evidence</u>, <u>much less</u> modify their behaviors as a result. Even when the evidence of high risk is clear – about smoking, for instance – many will deny the risk, or ==dispute== it, or accept that it exists and still go ahead. As a former cigarette smoker, I understand ==denial==.
 
-C Perhaps more important than the ==basic facts== of risk are the ==varied perception== of it. Hearing the prediction of 60% chance of rain, or recognizing the ==minuscule likelihood== of becoming ill from a ==flu shot==, most people understand the right responses: take your umbrella and get your flu shot. But some, fearfully but ==irrationally==, ==go to the extreme== and stay at home and avoid all contact with other people. Irrational decisions ==occasionally affect== us all. ==When it comes to== risks the best ==odds== do not always influence people to make the correct decision.
+C Perhaps more important than the <u>basic facts</u> of risk are the <u>varied perception</u> of it. Hearing the prediction of 60% chance of rain, or recognizing the <u>minuscule likelihood</u> of becoming ill from a <u>flu shot</u>, most people understand the right responses: take your umbrella and get your flu shot. But some, fearfully but ==irrationally==, <u>go to the extreme</u> and stay at home and avoid all contact with other people. Irrational decisions <u>occasionally affect</u> us all. <u>When it comes to</u> risks the best ==odds== do not always influence people to make the correct decision.
 
-D In her book, The Universe and the Teacup, the science writer K. C. Cole reminds us that the risks of losing something and gaining something appear to be calculated in our minds according to ==quite different scales==. People will risk a lot to prevent a loss, she notes; some people will rush into a burning building to save a pet. But they will usually risk very little if the only ==perceived outcome== is a possible gain; many people won’t even risk ==pursuing== an exciting job, if the current job, though ==unfulfilling==, remains comfortable. That ==psychological mechanism==, ==a desire to== maintain the ==status quo==, helps explain the high hurdles that any ==rational== ==risk assessment== must ==confront==.
+D In her book, The Universe and the Teacup, the science writer K. C. Cole reminds us that the risks of losing something and gaining something appear to be calculated in our minds according to <u>quite different scales</u>. People will risk a lot to prevent a loss, she notes; some people will rush into a burning building to save a pet. But they will usually risk very little if the only <u>perceived outcome</u> is a possible gain; many people won’t even risk ==pursuing== an exciting job, if the current job, though ==unfulfilling==, remains comfortable. That <u>psychological mechanism</u>, <u>a desire to</u> maintain the <u>status quo</u>, helps explain the high hurdles that any ==rational== <u>risk assessment</u> must ==confront==.
 
-E Organizations face the same hurdles whenever they must ==cope with== ==major shifts== in policy. In his ==classic examination== of the ==character== of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a ==perceptive account== of a crisis that took place during his ==tenure== as Chairman of the Intel Corporation. The business environment for Intel and its competitors ==was transformed by== ==a flood of== low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. Such a period of change in the outside world ==is filled with== danger, Grove notes, ==precisely== because it is so easy for ==executives== to try to ==disregard== it or ==misinterpret== the ==mounting evidence== showing the profound risks of not making change ==at the very core==. The ==distinction== Cole cites is ==instructive== here: ==one reason== management and staff may not act is that they ==tend to== focus on the ==potential gains== of risking change (which they characterize as small), rather than on the ==catastrophic losses== that risking change could prevent. The period becomes ==critical== for a company, according to Grove, and deadly when ==unattended== to.
+E Organizations face the same hurdles whenever they must <u>cope with</u> <u>major shifts</u> in policy. In his <u>classic examination</u> of the ==character== of high-tech industry, Only the Paranoid Survive, Andrew S. Grove gives a <u>perceptive account</u> of a crisis that took place during his ==tenure== as Chairman of the Intel Corporation. The business environment for Intel and its competitors <u>was transformed by</u> <u>a flood of</u> low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. Such a period of change in the outside world <u>is filled with</u> danger, Grove notes, ==precisely== because it is so easy for ==executives== to try to ==disregard== it or ==misinterpret== the <u>mounting evidence</u> showing the profound risks of not making change <u>at the very core</u>. The ==distinction== Cole cites is ==instructive== here: <u>one reason</u> management and staff may not act is that they <u>tend to</u> focus on the <u>potential gains</u> of risking change (which they characterize as small), rather than on the <u>catastrophic losses</u> that risking change could prevent. The period becomes ==critical== for a company, according to Grove, and deadly when ==unattended== to.
 
-F ==Likewise==, at the national level, and even the global one, institutions tend to be more willing to take a risk if it means avoiding a loss, than they are if it might ==confer== a gain. Almost everyone, for instance, sees the signs of ==ecological decay==. Reid J. Lifset’s article, ‘Full Accounting’, describes newly developed techniques for clarifying which ==critical decision== would have the highest ==pay-offs== for the environment. Once these ‘==leverage points==’ as he calls them, are located, many environmental organizations will be willing to risk the resources needed to prevent ==further deterioration==.
+F ==Likewise==, at the national level, and even the global one, institutions tend to be more willing to take a risk if it means avoiding a loss, than they are if it might ==confer== a gain. Almost everyone, for instance, sees the signs of <u>ecological decay</u>. Reid J. Lifset’s article, ‘Full Accounting’, describes newly developed techniques for clarifying which <u>critical decision</u> would have the highest ==pay-offs== for the environment. Once these ‘<u>leverage points</u>’ as he calls them, are located, many environmental organizations will be willing to risk the resources needed to prevent <u>further deterioration</u>.
 
-G More complicated are decisions by nations to ==invest broadly== in educational research. Some governmental leaders are ==oblivious== to the risks ==posed by== social ==underinvestment==, because the ==urgent needs== of the present ==take precedence== over actions that would ==give rise to== even more ==substantial gains== in the future. Their attitude is that today’s risks must be ==manageable==, and that tomorrow’s gains are ==at the very least== difficult to measure. Better ==consideration== and ==decision making== for what ==lies ahead== is essential.
+G More complicated are decisions by nations to <u>invest broadly</u> in educational research. Some governmental leaders are ==oblivious== to the risks <u>posed by</u> social ==underinvestment==, because the <u>urgent needs</u> of the present <u>take precedence</u> over actions that would <u>give rise to</u> even more <u>substantial gains</u> in the future. Their attitude is that today’s risks must be ==manageable==, and that tomorrow’s gains are <u>at the very least</u> difficult to measure. Better ==consideration== and <u>decision making</u> for what <u>lies ahead</u> is essential.
 
-H Nevertheless, I ==confess to== being an optimist. My glass is generally half full – though that may not help me handle risk. Whether one’s ==temperament== is optimistic or pessimistic, everyone in our scientific and engineering community has ==a social responsibility==: measure with care and ==portray== with honesty the level of risk ==involved in== any action or decision.
+H Nevertheless, I <u>confess to</u> being an optimist. My glass is generally half full – though that may not help me handle risk. Whether one’s ==temperament== is optimistic or pessimistic, everyone in our scientific and engineering community has <u>a social responsibility</u>: measure with care and ==portray== with honesty the level of risk <u>involved in</u> any action or decision.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -56,13 +56,11 @@ H Nevertheless, I ==confess to== being an optimist. My glass is generally half f
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | flu shot | 流感疫苗注射 | Hearing the prediction of 60% chance of rain, or recognizing the minuscule likelihood of becoming ill from a **flu shot**, most people understand the right responses: take your umbrella and get your flu shot. | 0 |
-| status quo | 现状 | That psychological mechanism, a desire to maintain the **status quo**, helps explain the high hurdles that any rational risk assessment must confront. | 0 |
 | basic facts | 基本事实 | Perhaps more important than the **basic facts** of risk are the varied perception of it. | 0 |
 | major shifts | 重大转变 | Organizations face the same hurdles whenever they must cope with **major shifts** in policy. | 0 |
 | urgent needs | 迫切需求 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the **urgent needs** of the present take precedence over actions that would give rise to even more substantial gains in the future. | 0 |
 | best evidence | 最佳证据 | Furthermore, too few people pay full attention to the **best evidence**, much less modify their behaviors as a result. | 0 |
 | leverage points | 杠杆点 | Once these ‘**leverage points**’ as he calls them, are located, many environmental organizations will be willing to risk the resources needed to prevent further deterioration. | 0 |
-| a desire to ... | 做...的愿望; ...的渴望 | **a desire to** maintain the status quo | 0 |
 | risk assessment | 风险评估 | the high hurdles that any rational **risk assessment** must confront. | 0 |
 | potential gains | 潜在收益; 潜在利益 | they tend to focus on the **potential gains** of risking change | 0 |
 | decision making | 决策; 做决定 | Better consideration and **decision making** for what lies ahead is essential. | 0 |
@@ -82,36 +80,38 @@ H Nevertheless, I ==confess to== being an optimist. My glass is generally half f
 | quite different scales | 相当不同的尺度 | In her book, The Universe and the Teacup, the science writer K. C. Cole reminds us that the risks of losing something and gaining something appear to be calculated in our minds according to **quite different scales**. | 0 |
 | psychological mechanism | 心理机制 | That **psychological mechanism**, a desire to maintain the status quo | 0 |
 | a social responsibility | 社会责任 | everyone in our scientific and engineering community has **a social responsibility** | 0 |
+| status quo | 现状 | That psychological mechanism, a desire to maintain the **status quo**, helps explain the high hurdles that any rational risk assessment must confront. | 0 |
+| a desire to ... | 做...的愿望; ...的渴望 | **a desire to** maintain the status quo | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| run risks | 冒风险 | We **run risks**. | 0 |
-| lies ahead | 位于前方 | Better consideration and decision making for what **lies ahead** is essential. | 0 |
-| tend to ... | 往往会...; 倾向于... | institutions **tend to** be more willing to take a risk | 0 |
 | cope with ... | 应对 ... | Organizations face the same hurdles whenever they must **cope with** major shifts in policy. | 0 |
-| invest broadly | 广泛投资 | More complicated are decisions by nations to **invest broadly** in educational research. | 0 |
 | confess to ... | 承认...; 坦承... | Nevertheless, I **confess to** being an optimist. | 0 |
-| take precedence | 优先 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present **take precedence** over actions that would give rise to even more substantial gains in the future. | 0 |
-| give rise to ... | 引起 ... | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present take precedence over actions that would **give rise to** even more substantial gains in the future. | 0 |
-| be present in ... | 存在于...; 在...中出现 | they **are present in** the laboratory | 0 |
+| lies ahead | 位于前方 | Better consideration and decision making for what **lies ahead** is essential. | 0 |
 | go to the extreme | 走极端; 采取极端做法 | fearfully but irrationally, **go to the extreme** and stay at home | 0 |
+| give rise to ... | 引起 ... | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present take precedence over actions that would **give rise to** even more substantial gains in the future. | 0 |
+| was transformed by ... | 被 ... 彻底改变 | The business environment for Intel and its competitors **was transformed by** a flood of low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. | 0 |
+| pay full attention to ... | 充分关注 ... | Furthermore, too few people **pay full attention to** the best evidence, much less modify their behaviors as a result. | 0 |
 | be filled with ... | 充满... | Such a period of change in the outside world **is filled with** danger | 0 |
+| be present in ... | 存在于...; 在...中出现 | they **are present in** the laboratory | 0 |
+| tend to ... | 往往会...; 倾向于... | institutions **tend to** be more willing to take a risk | 0 |
+| run risks | 冒风险 | We **run risks**. | 0 |
+| invest broadly | 广泛投资 | More complicated are decisions by nations to **invest broadly** in educational research. | 0 |
+| take precedence | 优先 | Some governmental leaders are oblivious to the risks posed by social underinvestment, because the urgent needs of the present **take precedence** over actions that would give rise to even more substantial gains in the future. | 0 |
 | acting individually | 个人行动 | **Acting individually**, we often prefer to gain some benefit by accepting some danger. | 0 |
 | acting collectively | 集体行动 | **Acting collectively**, we make similar trade-offs. | 0 |
 | occasionally affect | 偶尔影响 | Irrational decisions **occasionally affect** us all. | 0 |
-| was transformed by ... | 被 ... 彻底改变 | The business environment for Intel and its competitors **was transformed by** a flood of low-cost memory chips from Japan, and Intel made the difficult decision to abandon its chip-making business. | 0 |
-| pay full attention to ... | 充分关注 ... | Furthermore, too few people **pay full attention to** the best evidence, much less modify their behaviors as a result. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| posed by ... | 由...带来的; ...所构成的 | the risks **posed by** social underinvestment | 0 |
-| much less ... | 更不用说 ... | Furthermore, too few people pay full attention to the best evidence, **much less** modify their behaviors as a result. | 0 |
-| a flood of ... | 大量的...; 涌入的... | was transformed by **a flood of** low-cost memory chips from Japan | 0 |
-| involved in ... | 涉及...的; ...中所包含的 | the level of risk **involved in** any action or decision. | 0 |
 | at the very core | 在最核心之处 | Such a period of change in the outside world is filled with danger, Grove notes, precisely because it is so easy for executives to try to disregard it or misinterpret the mounting evidence showing the profound risks of not making change **at the very core**. | 0 |
-| at least in part | 至少部分地; 至少在某种程度上 | those risks can be clarified, **at least in part**, by science, technology or mathematics | 0 |
 | at the very least | 至少; 起码 | tomorrow’s gains are **at the very least** difficult to measure. | 0 |
 | when it comes to ... | 谈到...时; 在...方面 | **When it comes to** risks the best odds do not always influence people | 0 |
+| posed by ... | 由...带来的; ...所构成的 | the risks **posed by** social underinvestment | 0 |
+| involved in ... | 涉及...的; ...中所包含的 | the level of risk **involved in** any action or decision. | 0 |
+| much less ... | 更不用说 ... | Furthermore, too few people pay full attention to the best evidence, **much less** modify their behaviors as a result. | 0 |
+| a flood of ... | 大量的...; 涌入的... | was transformed by **a flood of** low-cost memory chips from Japan | 0 |
+| at least in part | 至少部分地; 至少在某种程度上 | those risks can be clarified, **at least in part**, by science, technology or mathematics | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

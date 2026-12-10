@@ -4,7 +4,7 @@
 
 **Speaker**: Good morning, everyone, and a big welcome to Biblio Stack.
 
-**Speaker**: Firstly, I'll explain the plan of the store to you. The building is on seven floors and is circular, as you can see, and we're here on the ground floor in its ==entrance hall==. Right in the ==centre== of this floor, but behind the bookshelf so you can't see it very well from here, is our main seating area, where people are encouraged to sit and read for as long as they like.
+**Speaker**: Firstly, I'll explain the plan of the store to you. The building is on seven floors and is circular, as you can see, and we're here on the ground floor in its <u>entrance hall</u>. Right in the ==centre== of this floor, but behind the bookshelf so you can't see it very well from here, is our main seating area, where people are encouraged to sit and read for as long as they like.
 
 **Speaker**: But they're under no pressure to buy what they're reading. That's not how we operate. And if you look to your ==immediate== left, past the first double row of shelves, you'll see piles of colourful ==cushions== in front of the window there.
 

@@ -2,19 +2,19 @@
 
 ![[20. resource/06. reading/07. 作者立论/Playing Soccer/audio/Playing Soccer.mp3]]
 
-(A) Street soccer, as its name implies, is an informal ==variation== of the sport, often played on the street, particularly in urban areas. There are many reasons for the widespread ==popularity== of street soccer. Unlike ==youth soccer==, its more formally organized ==counterpart==, no large space is needed, and goal posts, corner markers, and marked lines, ==associated with== the formal game, are typically absent, as are game officials or ==referees==. Another attraction of street soccer is that it is played frequently and competitively, but does not necessarily require standard 11-a-side teams or ==fixed== playing positions. Unlike in youth soccer, ==inexperienced== street soccer players rarely learn from ==repetitive== technical and ==tactical== ==drills==. Instead, they learn from their poor performance in competition, ==unconscious of== the skills they are ==nonetheless== developing, and without older adults or coaches present. Players learn without effort through playing the game, and soon attain an almost natural feeling for the sport.
+(A) Street soccer, as its name implies, is an informal ==variation== of the sport, often played on the street, particularly in urban areas. There are many reasons for the widespread ==popularity== of street soccer. Unlike <u>youth soccer</u>, its more formally organized ==counterpart==, no large space is needed, and goal posts, corner markers, and marked lines, <u>associated with</u> the formal game, are typically absent, as are game officials or ==referees==. Another attraction of street soccer is that it is played frequently and competitively, but does not necessarily require standard 11-a-side teams or ==fixed== playing positions. Unlike in youth soccer, ==inexperienced== street soccer players rarely learn from ==repetitive== technical and ==tactical== ==drills==. Instead, they learn from their poor performance in competition, <u>unconscious of</u> the skills they are ==nonetheless== developing, and without older adults or coaches present. Players learn without effort through playing the game, and soon attain an almost natural feeling for the sport.
 
-(B) However, there are lots of ==cities== in the world today where conditions ==are such that== street soccer is no longer possible. Congested traffic now ==dominates== where games were once played. Parks and open fields are used as hangouts for older teenagers with other interests. ==Add to this== the ==requirement== in many ==localities== for official permits to use public spaces and the ==managed== ==schedules== that many young people have today, and spontaneous play of any kind is hard to imagine.
+(B) However, there are lots of ==cities== in the world today where conditions <u>are such that</u> street soccer is no longer possible. Congested traffic now ==dominates== where games were once played. Parks and open fields are used as hangouts for older teenagers with other interests. <u>Add to this</u> the ==requirement== in many ==localities== for official permits to use public spaces and the ==managed== ==schedules== that many young people have today, and spontaneous play of any kind is hard to imagine.
 
-(C) ==In spite of== all these obstacles, which are probably solvable ==in most instances==, there is another sociological explanation of why in many places street soccer doesn’t enjoy the same popularity it once did. In his book How Soccer Explains the World, US writer Franklin Foer observes: But ==for all== the talk of freedom, the 1960s parenting style had a far less relaxed side too. Like the 1960s ==consumer== movement which brought seat belts and airbags to cars, the (youth) soccer movement felt like it could create a set of ... ==regulations== that would ==protect both the child’s body and mind from damage==. Soccer leagues like the one I played in as a child handed out ‘participation’ prizes to every player, ==no matter how== few games his (or her) team won. Where most of the world accepts ==the practice of== using your head to hit the ball as an essential ==element== of the game, some (youth) soccer parents have ==worried over== ==the potential for== injury to the brain. An entire industry grew up to manufacture protective ==headgear==. Even though very little medical evidence supports this fear, some youth leagues ==prohibited== heading the ball altogether.
+(C) <u>In spite of</u> all these obstacles, which are probably solvable <u>in most instances</u>, there is another sociological explanation of why in many places street soccer doesn’t enjoy the same popularity it once did. In his book How Soccer Explains the World, US writer Franklin Foer observes: But <u>for all</u> the talk of freedom, the 1960s parenting style had a far less relaxed side too. Like the 1960s ==consumer== movement which brought seat belts and airbags to cars, the (youth) soccer movement felt like it could create a set of ... ==regulations== that would <u>protect both the child’s body and mind from damage</u>. Soccer leagues like the one I played in as a child handed out ‘participation’ prizes to every player, <u>no matter how</u> few games his (or her) team won. Where most of the world accepts <u>the practice of</u> using your head to hit the ball as an essential ==element== of the game, some (youth) soccer parents have <u>worried over</u> <u>the potential for</u> injury to the brain. An entire industry grew up to manufacture protective ==headgear==. Even though very little medical evidence supports this fear, some youth leagues ==prohibited== heading the ball altogether.
 
-(D) ==A growing body of== people don’t believe street soccer ==involves== a ==legitimate== educational method. They argue that children need to be taught by experts. Youth soccer instruction now begins with four-year-olds, so that they will have an advantage as six- year-olds. This need to ==get ahead== ==brings with it== a fear of ==falling behind== that only expert ==instruction== can prevent. This type of instruction leaves no room for the trial-and-error approach of street soccer.
+(D) <u>A growing body of</u> people don’t believe street soccer ==involves== a ==legitimate== educational method. They argue that children need to be taught by experts. Youth soccer instruction now begins with four-year-olds, so that they will have an advantage as six- year-olds. This need to <u>get ahead</u> <u>brings with it</u> a fear of <u>falling behind</u> that only expert ==instruction== can prevent. This type of instruction leaves no room for the trial-and-error approach of street soccer.
 
-(E) One of the basic ideas of street soccer is that young players are assigned a particular role by a better player and are expected to play ==for the good of== the team. Such an assignment runs ==counter== to the idea of youth soccer that every child needs to learn every position and will ==benefit from== doing so. In street soccer, you fill the role that you are best able to at a particular time. While this role assignment can change from game to game, the purpose is always the same: to ==get the best out of== each individual ==at any given moment==.
+(E) One of the basic ideas of street soccer is that young players are assigned a particular role by a better player and are expected to play <u>for the good of</u> the team. Such an assignment runs ==counter== to the idea of youth soccer that every child needs to learn every position and will <u>benefit from</u> doing so. In street soccer, you fill the role that you are best able to at a particular time. While this role assignment can change from game to game, the purpose is always the same: to <u>get the best out of</u> each individual <u>at any given moment</u>.
 
-(F) In street soccer, children have to learn patience, to ==wait their turn==, to realize that they are not ==entitled to== make decisions, or even be listened to simply because they show up. Positions of responsibility are earned through ==competition== within the team. Younger players in street soccer must wait to attain those positions. In youth soccer, however, with its ==overly== ==democratic== values, youngsters are guaranteed their ==time in the spotlight==. Whether it’s their turn to be captain, to play a central position or to take a ==crucial== shot, youth soccer players come to believe that hard work and patience aren’t really necessary.
+(F) In street soccer, children have to learn patience, to <u>wait their turn</u>, to realize that they are not <u>entitled to</u> make decisions, or even be listened to simply because they show up. Positions of responsibility are earned through ==competition== within the team. Younger players in street soccer must wait to attain those positions. In youth soccer, however, with its ==overly== ==democratic== values, youngsters are guaranteed their <u>time in the spotlight</u>. Whether it’s their turn to be captain, to play a central position or to take a ==crucial== shot, youth soccer players come to believe that hard work and patience aren’t really necessary.
 
-(G) Not only does every youth soccer player get a chance, ==it is assumed that== each individual has played well. ‘Everyone’s a winner; no one’s a loser’ is a guiding principle of youth soccer. This ensures each individual goes away positive about themselves. No one can leave a game or a practice feeling bad. But, if there really are no losers, then why try at all? Since giving less than your ==best== receives ==the same reward as== giving your best, why go to any extra effort? In street soccer, every game ==results in== a winner and a loser and everyone knows who is who. Losing a game is a common experience and players learn early on how to handle this. As a result, unlike most youth soccer players, they acquire ==resilience==. A further difference between these ==two strands of== soccer is that in street soccer a formal record is not kept. You can lose one day and win the next. The results are only temporary and are forgotten within minutes of the end of the match. But in organized youth soccer, the position each person plays and the results are formally noted and maintained throughout a season.
+(G) Not only does every youth soccer player get a chance, <u>it is assumed that</u> each individual has played well. ‘Everyone’s a winner; no one’s a loser’ is a guiding principle of youth soccer. This ensures each individual goes away positive about themselves. No one can leave a game or a practice feeling bad. But, if there really are no losers, then why try at all? Since giving less than your ==best== receives <u>the same reward as</u> giving your best, why go to any extra effort? In street soccer, every game <u>results in</u> a winner and a loser and everyone knows who is who. Losing a game is a common experience and players learn early on how to handle this. As a result, unlike most youth soccer players, they acquire ==resilience==. A further difference between these <u>two strands of</u> soccer is that in street soccer a formal record is not kept. You can lose one day and win the next. The results are only temporary and are forgotten within minutes of the end of the match. But in organized youth soccer, the position each person plays and the results are formally noted and maintained throughout a season.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -58,49 +58,49 @@
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | youth soccer | 青少年足球 | As a result, unlike most **youth soccer** players, they acquire resilience. | 0 |
+| time in the spotlight | 备受瞩目的时刻; 成为焦点的机会 | youngsters are guaranteed their **time in the spotlight** | 0 |
 | element of ... | ... 的组成部分 | Where most of the world accepts the practice of using your head to hit the ball as an essential **element of** the game, some (youth) soccer parents have worried over the potential for injury to the brain. | 1 |
 | two strands of ... | ... 的两个分支 | A further difference between these **two strands of** soccer is that in street soccer a formal record is not kept. | 1 |
 | the practice of ... | ...的做法; ...的惯例 | accepts **the practice of** using your head to hit the ball | 0 |
 | the potential for ... | ...的可能性; ...的潜在风险 | worried over **the potential for** injury to the brain | 0 |
-| time in the spotlight | 备受瞩目的时刻; 成为焦点的机会 | youngsters are guaranteed their **time in the spotlight** | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| get ahead | 领先 | This need to **get ahead** brings with it a fear of falling behind that only expert instruction can prevent. | 0 |
 | add to ... | 增加 ... | **Add to** this the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
 | turn to ... | 转向 ... | Whether it’s their **turn to** be captain, to play a central position or to take a crucial shot, youth soccer players come to believe that hard work and patience aren’t really necessary. | 0 |
 | fall behind | 落后; 跟不上 | a fear of **falling behind** that only expert instruction can prevent | 0 |
 | result in ... | 导致...; 结果产生... | every game **results in** a winner and a loser | 0 |
-| argue that ... | 认为 ... | They **argue that** children need to be taught by experts. | 0 |
 | worry over ... | 为...而担忧; 对...感到忧虑 | some (youth) soccer parents have **worried over** the potential for injury | 0 |
-| add to this ... | 再加上 ... | **Add to this** the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
-| wait one's turn | 等待轮到自己 | children have to learn patience, to **wait their turn** | 0 |
-| be such that ... | 情况如此, 以致 ... | However, there are lots of cities in the world today where conditions **are such that** street soccer is no longer possible. | 0 |
 | benefit from ... | 从...中受益 | every child needs to learn every position and will **benefit from** doing so | 0 |
+| get ahead | 领先 | This need to **get ahead** brings with it a fear of falling behind that only expert instruction can prevent. | 0 |
+| add to this ... | 再加上 ... | **Add to this** the requirement in many localities for official permits to use public spaces and the managed schedules that many young people have today, and spontaneous play of any kind is hard to imagine. | 0 |
 | bring with it ... | 随之带来... | This need to get ahead **brings with it** a fear of falling behind | 0 |
 | leave room for ... | 为 ... 留有余地 | This type of instruction **leaves no room for** the trial-and-error approach of street soccer. | 0 |
 | run counter to ... | 与 ... 背道而驰 | Such an assignment **runs counter to** the idea of youth soccer that every child needs to learn every position and will benefit from doing so. | 0 |
-| be entitled to ... | 有权...; 有资格... | to realize that they **are** not **entitled to** make decisions | 0 |
 | get the best out of ... | 充分发挥...的潜能; 使...发挥出最佳水平 | to **get the best out of** each individual | 0 |
+| be entitled to ... | 有权...; 有资格... | to realize that they **are** not **entitled to** make decisions | 0 |
+| be such that ... | 情况如此, 以致 ... | However, there are lots of cities in the world today where conditions **are such that** street soccer is no longer possible. | 0 |
+| argue that ... | 认为 ... | They **argue that** children need to be taught by experts. | 0 |
+| wait one's turn | 等待轮到自己 | children have to learn patience, to **wait their turn** | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| for all ... | 尽管有...; 虽然... | But **for all** the talk of freedom | 0 |
-| counter to ... | 与 ... 相悖 | Such an assignment runs **counter to** the idea of youth soccer that every child needs to learn every position and will benefit from doing so. | 0 |
-| in spite of ... | 尽管 ... | In 2015, researchers reported that **in spite of** the impact farmers obtaining guard dogs had on cheetahs, the number of jackals killed by dogs and people actually increased. | 0 |
 | in most instances | 在大多数情况下 | which are probably solvable **in most instances** | 0 |
-| no matter how ... | 无论多么...; 不管多... | **no matter how** few games his (or her) team won | 0 |
-| unconscious of ... | 没有意识到...的; 未察觉...的 | **unconscious of** the skills they are nonetheless developing | 0 |
-| associated with ... | 与...相关的; 与...联系在一起的 | goal posts, corner markers, and marked lines, **associated with** the formal game | 0 |
-| for the good of ... | 为了...的利益; 为了...好 | are expected to play **for the good of** the team | 0 |
 | at any given moment | 在任何特定时刻; 在任何时候 | to get the best out of each individual **at any given moment** | 0 |
+| for all ... | 尽管有...; 虽然... | But **for all** the talk of freedom | 0 |
+| in spite of ... | 尽管 ... | In 2015, researchers reported that **in spite of** the impact farmers obtaining guard dogs had on cheetahs, the number of jackals killed by dogs and people actually increased. | 0 |
+| for the good of ... | 为了...的利益; 为了...好 | are expected to play **for the good of** the team | 0 |
+| no matter how ... | 无论多么...; 不管多... | **no matter how** few games his (or her) team won | 0 |
+| associated with ... | 与...相关的; 与...联系在一起的 | goal posts, corner markers, and marked lines, **associated with** the formal game | 0 |
 | a growing body of ... | 越来越多的...; 日益增多的... | **A growing body of** people don’t believe street soccer involves a legitimate educational method | 0 |
+| counter to ... | 与 ... 相悖 | Such an assignment runs **counter to** the idea of youth soccer that every child needs to learn every position and will benefit from doing so. | 0 |
+| unconscious of ... | 没有意识到...的; 未察觉...的 | **unconscious of** the skills they are nonetheless developing | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the same AAA as BBB | 与BBB相同的AAA | receives **the same** reward **as** giving your best | 0 |
 | protect AAA from BBB | 保护AAA免受BBB的伤害 | would **protect** both the child’s body and mind **from** damage | 0 |
 | it is assumed that ... | 人们认为...; 假定... | **it is assumed that** each individual has played well | 0 |
+| the same AAA as BBB | 与BBB相同的AAA | receives **the same** reward **as** giving your best | 0 |
 
 # 同义改写
 

@@ -121,15 +121,19 @@ function createMobileReadingDoubleTapState(options = {}) {
   };
 }
 
-// 双击正文切换所在高亮, 选中后点击只添加高亮, 不改动词表评分与表格编辑交互。
+// 双击正文切换单词高亮 ==...==, 拖选多词切换短语下划线 <u>...</u>, 拖选单词添加 ==...==, 支持 <u>... ==word== ...</u> 嵌套。
 function wordRange(text, offset) {
   for (const m of text.matchAll(/[A-Za-z]+(?:[’'-][A-Za-z]+)*/g)) {
     if (offset >= m.index && offset < m.index + m[0].length) return { from: m.index, to: m.index + m[0].length };
   }
   return null;
 }
+function isPhraseFragment(fragment) {
+  const plain = fragment.replace(/==|\*\*|<\/?u>/g, '').trim();
+  return /\s/.test(plain);
+}
 function highlightChange(text, range) {
-  // 已在高亮内就保持原状, 包括高亮短语中的单词。
+  // 已在 ==...== 高亮内就保持原状; 处于 <u>...</u> 内部时仍允许给单词加 ==...==。
   const lineStart = text.lastIndexOf('\n', range.from - 1) + 1;
   if ((text.slice(lineStart, range.from).match(/==/g) || []).length % 2) return null;
   return { from: range.from, to: range.to, insert: `==${text.slice(range.from, range.to)}==` };
@@ -147,15 +151,48 @@ function toggleHighlightChange(text, range) {
   }
   return highlightChange(text, range);
 }
+function toggleUnderlineChange(text, range) {
+  const lineStart = text.lastIndexOf('\n', range.from - 1) + 1;
+  const lineEnd = text.indexOf('\n', range.from);
+  const line = text.slice(lineStart, lineEnd < 0 ? text.length : lineEnd);
+  // 若选区已位于某个 <u>...</u> 内部(含嵌套 ==...==), 则取消该 <u>...</u> 保留内部文字与高亮。
+  for (const match of line.matchAll(/<u>([^\n]*?)<\/u>/g)) {
+    const from = lineStart + match.index;
+    const to = from + match[0].length;
+    if (range.from >= from && range.to <= to) {
+      return { from, to, insert: match[1] };
+    }
+  }
+  let { from, to } = range;
+  // 若选区起止刚好贴在已有 ==...== 的内侧, 自动外扩把 == 包进 <u>...</u>, 避免标签交叉。
+  if (from >= lineStart + 2 && text.slice(from - 2, from) === '==' && ((text.slice(lineStart, from).match(/==/g) || []).length % 2 === 1)) {
+    from -= 2;
+  }
+  const absLineEnd = lineEnd < 0 ? text.length : lineEnd;
+  if (to + 2 <= absLineEnd && text.slice(to, to + 2) === '==' && ((text.slice(lineStart, to).match(/==/g) || []).length % 2 === 1)) {
+    to += 2;
+  }
+  const slice = text.slice(from, to);
+  if (/<\/?u>/.test(slice)) return null;
+  if ((slice.match(/==/g) || []).length % 2) return null;
+  return { from, to, insert: `<u>${slice}</u>` };
+}
 function selectionChanges(text, range) {
   const changes = [];
   let offset = range.from;
   for (const line of text.slice(range.from, range.to).split('\n')) {
     const lead = line.length - line.trimStart().length;
     const end = line.trimEnd().length;
-    if (end > lead && !line.includes('==')) {
-      const change = highlightChange(text, { from: offset + lead, to: offset + end });
-      if (change) changes.push(change);
+    if (end > lead) {
+      const sub = { from: offset + lead, to: offset + end };
+      const fragment = text.slice(sub.from, sub.to);
+      if (isPhraseFragment(fragment)) {
+        const change = toggleUnderlineChange(text, sub);
+        if (change) changes.push(change);
+      } else if (!fragment.includes('==')) {
+        const change = highlightChange(text, sub);
+        if (change) changes.push(change);
+      }
     }
     offset += line.length + 1;
   }
@@ -170,14 +207,17 @@ function pointInsideRange(range, event, pad = 0) {
   );
 }
 
-// 阅读视图的正文不包含高亮和加粗标记。保留每个可见字符的源码位置,
-// 使口语母版中的 **加粗文字** 也能切换高亮, 且不删掉用户的加粗。
+// 阅读视图的正文不包含高亮、加粗和下划线标记。保留每个可见字符的源码位置,
+// 使口语母版中的 **加粗文字** 和 <u>短语下划线</u> 内的单词也能精准切换高亮。
 function previewHighlightChanges(source, specs, selected = false) {
   const hidden = new Set();
   for (const pattern of [/==([^\n]*?)==/g, /\*\*(?=\S)([^\n]+?)\*\*/g]) {
     for (const match of source.matchAll(pattern)) {
       for (const i of [match.index, match.index + 1, match.index + match[0].length - 2, match.index + match[0].length - 1]) hidden.add(i);
     }
+  }
+  for (const match of source.matchAll(/<u>|<\/u>/g)) {
+    for (let i = match.index; i < match.index + match[0].length; i++) hidden.add(i);
   }
   let plain = "";
   const offsets = [];
@@ -687,4 +727,4 @@ class DoubleClickHighlightMethods {
     doc.defaultView.getSelection()?.removeAllRanges();
   }
 }
-module.exports = { DoubleClickHighlightMethods, wordRange, highlightChange, toggleHighlightChange, selectionChanges, previewHighlightChanges, createMobileReadingDoubleTapState, MOBILE_GUARD_SKIP_SELECTOR };
+module.exports = { DoubleClickHighlightMethods, wordRange, isPhraseFragment, highlightChange, toggleHighlightChange, toggleUnderlineChange, selectionChanges, previewHighlightChanges, createMobileReadingDoubleTapState, MOBILE_GUARD_SKIP_SELECTOR };

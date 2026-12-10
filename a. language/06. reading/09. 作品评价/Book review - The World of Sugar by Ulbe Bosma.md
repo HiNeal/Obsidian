@@ -2,21 +2,21 @@
 
 ![[20. resource/06. reading/09. 作品评价/Book review - The World of Sugar by Ulbe Bosma/audio/Book review - The World of Sugar by Ulbe Bosma.mp3]]
 
-Ulbe Bosma's The World of Sugar is a ==genuinely== global history. Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century. But this is a history ==not just== of ==cane== sugar but also of ==beet== sugar, an equally important form of traded sugar over the last hundred years. Beet sugar is grown mainly in Europe and the United States. It has also been ==massively== ==subsidised== and sold at ==artificially== low prices on world markets, threatening the ==livelihood== of producers of cane sugar.
+Ulbe Bosma's The World of Sugar is a ==genuinely== global history. Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century. But this is a history <u>not just</u> of ==cane== sugar but also of ==beet== sugar, an equally important form of traded sugar over the last hundred years. Beet sugar is grown mainly in Europe and the United States. It has also been ==massively== ==subsidised== and sold at ==artificially== low prices on world markets, threatening the ==livelihood== of producers of cane sugar.
 
-Bosma's discussion of the sugar market in Britain ==gives a sense of== the book's range. The ==sweet-toothed== British first bought cane sugar from their own ==slavery-dependent== colonial ==plantations==. Following the ==abolition== of ==slavery== in the British Empire, cane sugar was imported to Britain from places which ==retained the practice==, such as Cuba and Brazil. ==Towards== the end of the 19th century, the British started to import beet sugar from ==continental== Europe. Only in the 20th century was there a move to develop a national beet sugar industry.
+Bosma's discussion of the sugar market in Britain <u>gives a sense of</u> the book's range. The ==sweet-toothed== British first bought cane sugar from their own ==slavery-dependent== colonial ==plantations==. Following the ==abolition== of ==slavery== in the British Empire, cane sugar was imported to Britain from places which <u>retained the practice</u>, such as Cuba and Brazil. ==Towards== the end of the 19th century, the British started to import beet sugar from ==continental== Europe. Only in the 20th century was there a move to develop a national beet sugar industry.
 
-The book provides a global ==labour== history, investigating the wide range of labour ==regimes== ==associated with== growing sugar. ==Contrary to popular belief==, cane sugar production was never just ==restricted to== large, ==dedicated== ==plantations== owned by rich men. For example, in Java, a huge ==exporter== of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers.
+The book provides a global ==labour== history, investigating the wide range of labour ==regimes== <u>associated with</u> growing sugar. <u>Contrary to popular belief</u>, cane sugar production was never just <u>restricted to</u> large, ==dedicated== ==plantations== owned by rich men. For example, in Java, a huge ==exporter== of sugar in the early 20th century, sugar cane was grown together with rice in an extraordinarily labour-intensive way by small farmers.
 
-The World of Sugar is also a story of ==similarity== and ==continuity== in sugar cultivation. For example, imported labour has been used for much ==larger-scale== production. German beet fields employed Polish workers; Mexicans and many others, including Sicilians, ==were vital to== US sugar production. Cane cutting, Bosma shows, remains a poorly paid and ==brutal== business ==to this day== in many places in the world. But as well as this, the book is about the continuity of the use of traditional methods on small farms. In the mid 20th-century, this type of sugar production ==dominated== in South Asia and Latin America.
+The World of Sugar is also a story of ==similarity== and ==continuity== in sugar cultivation. For example, imported labour has been used for much ==larger-scale== production. German beet fields employed Polish workers; Mexicans and many others, including Sicilians, <u>were vital to</u> US sugar production. Cane cutting, Bosma shows, remains a poorly paid and ==brutal== business <u>to this day</u> in many places in the world. But as well as this, the book is about the continuity of the use of traditional methods on small farms. In the mid 20th-century, this type of sugar production ==dominated== in South Asia and Latin America.
 
-This is also a history of ==capitalists== and sugar ==dynasties==, as well as ==corporations== that in some cases have remained influential over very long periods. Great ==firms== and great ==interests== ==have had profound influence on== the policies of states. In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar ==bourgeoisie== ==played a major role== in politics and their interests were ==consequently== protected by ==trade barriers== and subsidies. In the battle for control of the industry, it was inevitably the poor countries which ==came off== worse. All this is explored by Bosma with wonderful ==subtlety== and control.
+This is also a history of ==capitalists== and sugar ==dynasties==, as well as ==corporations== that in some cases have remained influential over very long periods. Great ==firms== and great ==interests== <u>have had profound influence on</u> the policies of states. In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar ==bourgeoisie== <u>played a major role</u> in politics and their interests were ==consequently== protected by <u>trade barriers</u> and subsidies. In the battle for control of the industry, it was inevitably the poor countries which <u>came off</u> worse. All this is explored by Bosma with wonderful ==subtlety== and control.
 
-But sugar production was never just ==a matter of== agriculture. It also involved the extraction, close to the place of harvest, of ==sucrose== from the sugar plant, a process which required machinery powered by humans, animals, wind or steam. Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the ==separation== of sugar from other materials in a process ==known as== ==refinement==. From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in ==refineries== in centres of ==consumption==, both small and large. The growth of the industry ==entailed== a very rapid ==diffusion of== ideas and techniques from one country to another. Cuba, for example, developed an extraordinarily dense system of ==railways== to transport workers and cane, as well as steam-powered sugar factories. Particular varieties of cane sugar and beet sugar spread very rapidly across the world, ==in accordance with== local needs and demands.
+But sugar production was never just <u>a matter of</u> agriculture. It also involved the extraction, close to the place of harvest, of ==sucrose== from the sugar plant, a process which required machinery powered by humans, animals, wind or steam. Further processes involved boiling (from the 19th century, this often involved vacuum systems) and the ==separation== of sugar from other materials in a process <u>known as</u> ==refinement==. From very early on, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in ==refineries== in centres of ==consumption==, both small and large. The growth of the industry ==entailed== a very rapid <u>diffusion of</u> ideas and techniques from one country to another. Cuba, for example, developed an extraordinarily dense system of ==railways== to transport workers and cane, as well as steam-powered sugar factories. Particular varieties of cane sugar and beet sugar spread very rapidly across the world, <u>in accordance with</u> local needs and demands.
 
-Where once only tiny ==quantities== of sugar could be produced, now new techniques, ==varieties==, ==fertilisers==, ==irrigation== systems and much more have ==turned gleaming white sugar into== a ==ubiquitous== ==chemical==. Over the same time, there has been a massive increase in consumption. Once regarded as a ==luxury==, sugar ==came to be== ==promoted== as a valuable source of energy. But ==as the consumption of sugar has increased, so has== the harm it does, whether to people's teeth or weight. ==In the face of== ==appalling== ==obstruction== from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about. The sugar industry ==has a history of== attacking its ==critics== and, ==when it comes to== obesity, of trying to blame fats, and ==lack of== exercise and self-control. And ==the recent past== has seen worrying new developments in mass sweetening. High-==fructose== corn ==syrup== made from ==maize== using an ==enzymatic== process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce. It is now widely consumed, having been adopted in the making of soft drinks and a large number of ==processed foods==, and is regarded as a ==leading cause== of obesity.
+Where once only tiny ==quantities== of sugar could be produced, now new techniques, ==varieties==, ==fertilisers==, ==irrigation== systems and much more have <u>turned gleaming white sugar into</u> a ==ubiquitous== ==chemical==. Over the same time, there has been a massive increase in consumption. Once regarded as a ==luxury==, sugar <u>came to be</u> ==promoted== as a valuable source of energy. But <u>as the consumption of sugar has increased, so has</u> the harm it does, whether to people's teeth or weight. <u>In the face of</u> ==appalling== ==obstruction== from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about. The sugar industry <u>has a history of</u> attacking its ==critics== and, <u>when it comes to</u> obesity, of trying to blame fats, and <u>lack of</u> exercise and self-control. And <u>the recent past</u> has seen worrying new developments in mass sweetening. High-==fructose== corn ==syrup== made from ==maize== using an ==enzymatic== process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce. It is now widely consumed, having been adopted in the making of soft drinks and a large number of <u>processed foods</u>, and is regarded as a <u>leading cause</u> of obesity.
 
-This is a wonderfully rich book, ==a model of== global history, the history of production and the history of ==capitalism==. Bosma avoids ==outbursts== of emotion, celebratory or critical, even if they might have made his analysis of the multiple ==tragedies== ==involving== sugar ==all the more== powerful. He shows that we could always have done without sugar and that today we have many alternative sources of sweetness. Yet many of the poorest people in the world still depend on it to ==make a living==.
+This is a wonderfully rich book, <u>a model of</u> global history, the history of production and the history of ==capitalism==. Bosma avoids ==outbursts== of emotion, celebratory or critical, even if they might have made his analysis of the multiple ==tragedies== ==involving== sugar <u>all the more</u> powerful. He shows that we could always have done without sugar and that today we have many alternative sources of sweetness. Yet many of the poorest people in the world still depend on it to <u>make a living</u>.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -90,15 +90,15 @@ This is a wonderfully rich book, ==a model of== global history, the history of p
 | --- | --- | --- | --- |
 | wide range | 广泛的范围 | The book provides a global labour history, investigating the **wide range** of labour regimes associated with growing sugar. | 0 |
 | soft drink | 软饮料 | It is now widely consumed, having been adopted in the making of **soft drinks** and a large number of processed foods, and is regarded as a leading cause of obesity. | 0 |
-| lack of ... | 缺乏...; ...的不足 | trying to blame fats, and **lack of** exercise and self-control | 0 |
 | trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
 | leading cause | 主要原因 | It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a **leading cause** of obesity. | 1 |
+| the recent past | 近来; 不久前 | And **the recent past** has seen worrying new developments | 0 |
+| processed foods | 加工食品 | in the making of soft drinks and a large number of **processed foods** | 0 |
+| lack of ... | 缺乏...; ...的不足 | trying to blame fats, and **lack of** exercise and self-control | 0 |
 | matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
 | a model of ... | ...的典范; ...的楷模 | **a model of** global history, the history of production | 0 |
 | a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
 | increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
-| the recent past | 近来; 不久前 | And **the recent past** has seen worrying new developments | 0 |
-| processed foods | 加工食品 | in the making of soft drinks and a large number of **processed foods** | 0 |
 | diffusion of ... | ...的传播; ...的扩散 | entailed a very rapid **diffusion of** ideas and techniques | 0 |
 | alternative sources of ... | ... 的替代来源 | He shows that we could always have done without sugar and that today we have many **alternative sources of** sweetness. | 1 |
 
@@ -106,37 +106,37 @@ This is a wonderfully rich book, ==a model of== global history, the history of p
 | --- | --- | --- | --- |
 | move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
 | come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
-| make a living | 谋生; 维持生计 | depend on it to **make a living** | 0 |
-| come to be ... | 逐渐成为...; 开始被... | sugar **came to be** promoted as a valuable source of energy | 0 |
-| be used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
-| be vital to ... | 对...至关重要 | including Sicilians, **were vital to** US sugar production | 0 |
 | play a role in ... | 在 ... 中发挥作用 | Yong's book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more **play a vital role in** maintaining our health. | 0 |
 | give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
-| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
-| be restricted to ... | 局限于...; 仅限于... | cane sugar production **was** never just **restricted to** large, dedicated plantations | 0 |
 | have a history of ... | 有...的历史; 向来... | The sugar industry **has a history of** attacking its critics | 0 |
 | have profound influence on ... | 对...产生深远影响 | Great firms and great interests **have had profound influence on** the policies of states | 0 |
+| be used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
+| be restricted to ... | 局限于...; 仅限于... | cane sugar production **was** never just **restricted to** large, dedicated plantations | 0 |
+| be vital to ... | 对...至关重要 | including Sicilians, **were vital to** US sugar production | 0 |
+| come to be ... | 逐渐成为...; 开始被... | sugar **came to be** promoted as a valuable source of energy | 0 |
+| make a living | 谋生; 维持生计 | depend on it to **make a living** | 0 |
+| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | to this day | 直到今天; 至今 | remains a poorly paid and brutal business **to this day** | 0 |
-| known as ... | 被称为...; 叫作... | in a process **known as** refinement | 0 |
-| regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
-| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
 | from very early on | 从很早的时候起 | **From very early on**, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large. | 0 |
-| over the same time | 在同一段时间内 | **Over the same time**, there has been a massive increase in consumption. | 0 |
+| contrary to popular belief | 与普遍认知相反 | **Contrary to popular belief**, cane sugar production was never just restricted to large, dedicated plantations | 0 |
 | in the face of ... | 面对...; 尽管面临... | **In the face of** appalling obstruction from the sugar industry | 0 |
-| associated with ... | 与...相关的 | the wide range of labour regimes **associated with** growing sugar | 0 |
-| when it comes to ... | 谈到...; 就...而言 | and, **when it comes to** obesity, of trying to blame fats | 0 |
 | towards the end of ... | 在 ... 接近结束时 | **Towards the end of** the 19th century, the British started to import beet sugar from continental Europe. | 0 |
 | in accordance with ... | 按照 ... | Particular varieties of cane sugar and beet sugar spread very rapidly across the world, **in accordance with** local needs and demands. | 0 |
-| contrary to popular belief | 与普遍认知相反 | **Contrary to popular belief**, cane sugar production was never just restricted to large, dedicated plantations | 0 |
+| when it comes to ... | 谈到...; 就...而言 | and, **when it comes to** obesity, of trying to blame fats | 0 |
+| known as ... | 被称为...; 叫作... | in a process **known as** refinement | 0 |
+| regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
+| associated with ... | 与...相关的 | the wide range of labour regimes **associated with** growing sugar | 0 |
+| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
+| over the same time | 在同一段时间内 | **Over the same time**, there has been a massive increase in consumption. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| as AAA, so BBB | 随着AAA, BBB也随之... | **as** the consumption of sugar has increased, **so** has the harm it does | 0 |
 | turn AAA into BBB | 把AAA变成BBB | have **turned** gleaming white sugar **into** a ubiquitous chemical | 0 |
 | where once AAA, now BBB | 曾经 AAA 的地方, 如今 BBB | **Where once** only tiny quantities of sugar could be produced, **now** new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical. | 0 |
+| as AAA, so BBB | 随着AAA, BBB也随之... | **as** the consumption of sugar has increased, **so** has the harm it does | 0 |
 | not just AAA but also BBB | 不仅AAA, 而且BBB | this is a history **not just** of cane sugar **but also** of beet sugar | 0 |
 
 # 同义改写

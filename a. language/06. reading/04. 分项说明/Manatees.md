@@ -2,25 +2,25 @@
 
 ![[20. resource/06. reading/04. 分项说明/Manatees/audio/Manatees.mp3]]
 
-Manatees, ==also known as== sea cows, are ==aquatic== mammals that belong to a group of animals called Sirenia. This group also contains dugongs. Dugongs and manatees look quite alike - they ==are similar in== size, colour and shape, and both have flexible ==flippers== for ==forelimbs==. However, the manatee has a ==broad==, rounded tail, whereas the dugong's is ==fluked==, like that of a whale. There are three species of manatees: the West Indian manatee (Trichechus manatus), the African manatee (Trichechus senegalensis) and the Amazonian manatee (Trichechus inunguis).
+Manatees, <u>also known as</u> sea cows, are ==aquatic== mammals that belong to a group of animals called Sirenia. This group also contains dugongs. Dugongs and manatees look quite alike - they <u>are similar in</u> size, colour and shape, and both have flexible ==flippers== for ==forelimbs==. However, the manatee has a ==broad==, rounded tail, whereas the dugong's is ==fluked==, like that of a whale. There are three species of manatees: the West Indian manatee (Trichechus manatus), the African manatee (Trichechus senegalensis) and the Amazonian manatee (Trichechus inunguis).
 
-Unlike most mammals, manatees have only six bones in their neck - most others, including humans and giraffes, have seven. This short neck ==allows a manatee to== move its head up and down, but not side to side. To see something on its left or its right, a manatee must turn its entire body, ==steering== with its flippers. Manatees have ==pectoral== flippers but no back ==limbs==, only a tail for ==propulsion==. They do have ==pelvic== bones, however - ==a leftover from== their evolution from a four-legged to a fully aquatic animal. Manatees share some visual ==similarities to== elephants. Like elephants, manatees have thick, ==wrinkled== skin. They also have some hairs covering their bodies which help them ==sense== ==vibrations== in the water around them.
+Unlike most mammals, manatees have only six bones in their neck - most others, including humans and giraffes, have seven. This short neck <u>allows a manatee to</u> move its head up and down, but not side to side. To see something on its left or its right, a manatee must turn its entire body, ==steering== with its flippers. Manatees have ==pectoral== flippers but no back ==limbs==, only a tail for ==propulsion==. They do have ==pelvic== bones, however - <u>a leftover from</u> their evolution from a four-legged to a fully aquatic animal. Manatees share some visual <u>similarities to</u> elephants. Like elephants, manatees have thick, ==wrinkled== skin. They also have some hairs covering their bodies which help them ==sense== ==vibrations== in the water around them.
 
-Seagrasses and other marine plants ==make up== most of a manatee's diet. Manatees spend about eight hours each day ==grazing== and ==uprooting== plants. They eat ==up to== 15% of their weight in food each day. African manatees are ==omnivorous== - studies have shown that ==molluscs== and fish make up a small part of their diets. West Indian and Amazonian manatees are both ==herbivores==.
+Seagrasses and other marine plants <u>make up</u> most of a manatee's diet. Manatees spend about eight hours each day ==grazing== and ==uprooting== plants. They eat <u>up to</u> 15% of their weight in food each day. African manatees are ==omnivorous== - studies have shown that ==molluscs== and fish make up a small part of their diets. West Indian and Amazonian manatees are both ==herbivores==.
 
-Manatees' teeth are all ==molars== - flat, rounded teeth for ==grinding== food. ==Due to== manatees' ==abrasive== aquatic plant diet, these teeth ==get worn down== and they eventually ==fall out==, so they continually grow new teeth that get pushed forward to replace the ones they lose. ==Instead of== having ==incisors== to grasp their food, manatees have lips which ==function like== a pair of hands to help ==tear food away from== the seafloor.
+Manatees' teeth are all ==molars== - flat, rounded teeth for ==grinding== food. <u>Due to</u> manatees' ==abrasive== aquatic plant diet, these teeth <u>get worn down</u> and they eventually <u>fall out</u>, so they continually grow new teeth that get pushed forward to replace the ones they lose. <u>Instead of</u> having ==incisors== to grasp their food, manatees have lips which <u>function like</u> a pair of hands to help <u>tear food away from</u> the seafloor.
 
-Manatees are fully aquatic, but as mammals, they need to come up to the surface to breathe. When awake, they typically surface every two to four minutes, but they can ==hold their breath== for much longer. Adult manatees sleep underwater for 10-12 hours a day, but they come up for air every 15-20 minutes. Active manatees need to breathe more frequently. ==It's thought that== manatees use their ==muscular== ==diaphragm== and breathing to adjust their ==buoyancy==. They may use diaphragm ==contractions== to ==compress== and store gas in folds in their large ==intestine== to help them float.
+Manatees are fully aquatic, but as mammals, they need to come up to the surface to breathe. When awake, they typically surface every two to four minutes, but they can <u>hold their breath</u> for much longer. Adult manatees sleep underwater for 10-12 hours a day, but they come up for air every 15-20 minutes. Active manatees need to breathe more frequently. <u>It's thought that</u> manatees use their ==muscular== ==diaphragm== and breathing to adjust their ==buoyancy==. They may use diaphragm ==contractions== to ==compress== and store gas in folds in their large ==intestine== to help them float.
 
-The West Indian manatee reaches about 3.5 metres long and weighs on average around 500 kilogrammes. It moves between fresh water and salt water, ==taking advantage of== coastal ==mangroves== and coral reefs, rivers, lakes and inland ==lagoons==. There are two ==subspecies== of West Indian manatee: the Antillean manatee is found in waters from the Bahamas to Brazil, whereas the Florida manatee is found in US waters, although some individuals have been recorded in the Bahamas. In winter, the Florida manatee is typically restricted to Florida. When the ==ambient== water temperature ==drops below== 20℃, it takes ==refuge== in naturally and artificially warmed water, such as at the warm-water ==outfalls== from ==powerplants==.
+The West Indian manatee reaches about 3.5 metres long and weighs on average around 500 kilogrammes. It moves between fresh water and salt water, <u>taking advantage of</u> coastal ==mangroves== and coral reefs, rivers, lakes and inland ==lagoons==. There are two ==subspecies== of West Indian manatee: the Antillean manatee is found in waters from the Bahamas to Brazil, whereas the Florida manatee is found in US waters, although some individuals have been recorded in the Bahamas. In winter, the Florida manatee is typically restricted to Florida. When the ==ambient== water temperature <u>drops below</u> 20℃, it takes ==refuge== in naturally and artificially warmed water, such as at the warm-water ==outfalls== from ==powerplants==.
 
 The African manatee is also about 3.5 metres long and found in the sea along the west coast of Africa, from Mauritania down to Angola. The species also makes use of rivers, with the mammals seen in ==landlocked== countries such as Mali and Niger.
 
 The Amazonian manatee is the smallest species, though it is still a big animal. It grows to about 2.5 metres long and 350 kilogrammes. Amazonian manatees ==favour== calm, shallow waters that are above 23℃. This species is found in fresh water in the Amazon Basin in Brazil, as well as in Colombia, Ecuador and Peru.
 
-All three manatee species are ==endangered== or ==at a heightened risk of== ==extinction==. The African manatee and Amazonian manatee are both listed as Vulnerable by the International Union for Conservation of Nature (IUCN). ==It is estimated that== 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather. ==In more recent years==, African manatee decline ==has been tied to== ==incidental== capture in fishing nets and hunting. Manatee hunting is now illegal in every country the African species is found in.
+All three manatee species are ==endangered== or <u>at a heightened risk of</u> ==extinction==. The African manatee and Amazonian manatee are both listed as Vulnerable by the International Union for Conservation of Nature (IUCN). <u>It is estimated that</u> 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather. <u>In more recent years</u>, African manatee decline <u>has been tied to</u> ==incidental== capture in fishing nets and hunting. Manatee hunting is now illegal in every country the African species is found in.
 
-The two subspecies of West Indian manatee ==are listed as== Endangered by the IUCN. Both are also expected to undergo a decline of 20% over the next 40 years. ==A review of== almost 1,800 cases of ==entanglement== in fishing nets and of plastic ==consumption== among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees. The ==chief== cause of death in Florida manatees is ==boat strikes==. However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond.
+The two subspecies of West Indian manatee <u>are listed as</u> Endangered by the IUCN. Both are also expected to undergo a decline of 20% over the next 40 years. <u>A review of</u> almost 1,800 cases of ==entanglement== in fishing nets and of plastic ==consumption== among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees. The ==chief== cause of death in Florida manatees is <u>boat strikes</u>. However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -84,32 +84,32 @@ The two subspecies of West Indian manatee ==are listed as== Endangered by the IU
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
+| drop below ... | 降至...以下; 跌破... | the ambient water temperature **drops below** 20℃ | 0 |
 | make up | 构成 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
 | fall out | 脱落; 掉落 | these teeth get worn down and they eventually **fall out** | 0 |
-| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
-| get worn down | 被磨损; 逐渐磨平 | these teeth **get worn down** | 0 |
-| drop below ... | 降至...以下; 跌破... | the ambient water temperature **drops below** 20℃ | 0 |
-| be tied to ... | 与...密切相关; 与...联系在一起 | African manatee decline **has been tied to** incidental capture | 0 |
 | make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
-| be listed as ... | 被列为... | **are listed as** Endangered by the IUCN | 0 |
-| be similar in ... | 在...方面相似 | they **are similar in** size, colour and shape | 0 |
-| function like ... | 起...的作用; 像...一样运作 | lips which **function like** a pair of hands | 0 |
-| hold one's breath | 屏住呼吸 | they can **hold their breath** for much longer | 0 |
 | take refuge in ... | 在 ... 避难 | When the ambient water temperature drops below 20℃, it **takes refuge in** naturally and artificially warmed water, such as at the warm-water outfalls from powerplants. | 1 |
-| be expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
-| be restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
 | take advantage of ... | 利用... | **taking advantage of** coastal mangroves and coral reefs | 0 |
 | undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
+| be tied to ... | 与...密切相关; 与...联系在一起 | African manatee decline **has been tied to** incidental capture | 0 |
+| be listed as ... | 被列为... | **are listed as** Endangered by the IUCN | 0 |
+| be expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
+| be restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
+| be similar in ... | 在...方面相似 | they **are similar in** size, colour and shape | 0 |
+| get worn down | 被磨损; 逐渐磨平 | these teeth **get worn down** | 0 |
+| function like ... | 起...的作用; 像...一样运作 | lips which **function like** a pair of hands | 0 |
+| hold one's breath | 屏住呼吸 | they can **hold their breath** for much longer | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| up to ... | 多达...; 高达... | They eat **up to** 15% of their weight | 0 |
 | on average | 平均而言 | The West Indian manatee reaches about 3.5 metres long and weighs **on average** around 500 kilogrammes. | 0 |
+| in more recent years | 近年来; 在最近几年里 | **In more recent years**, African manatee decline | 0 |
 | due to ... | 由于...; 因为... | **Due to** manatees' abrasive aquatic plant diet | 0 |
 | instead of ... | 而不是...; 代替... | **Instead of** having incisors to grasp their food | 0 |
-| also known as ... | 也被称为...; 亦称... | Manatees, **also known as** sea cows | 0 |
-| in more recent years | 近年来; 在最近几年里 | **In more recent years**, African manatee decline | 0 |
 | at a heightened risk of ... | 处于...的更高风险中; 面临更高的...风险 | **at a heightened risk of** extinction | 0 |
+| up to ... | 多达...; 高达... | They eat **up to** 15% of their weight | 0 |
+| also known as ... | 也被称为...; 亦称... | Manatees, **also known as** sea cows | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

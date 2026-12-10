@@ -2,31 +2,31 @@
 
 ![[20. resource/06. reading/02. 事物历程/Stadiums past present and future/audio/Stadiums past present and future.mp3]]
 
-==Stadiums== are among the oldest forms of urban ==architecture==: ==vast== stadiums where the public could watch sporting events were ==at the centre of== western city life ==as far back as== the ancient Greek and Roman Empires, well before the construction of the great ==medieval== cathedrals and the grand 19th- and 20th-century railway stations which ==dominated== urban skylines in later eras.
+==Stadiums== are among the oldest forms of urban ==architecture==: ==vast== stadiums where the public could watch sporting events were <u>at the centre of</u> western city life <u>as far back as</u> the ancient Greek and Roman Empires, well before the construction of the great ==medieval== cathedrals and the grand 19th- and 20th-century railway stations which ==dominated== urban skylines in later eras.
 
-Today, however, stadiums are regarded with growing ==scepticism==. Construction costs can soar above £1 billion, and stadiums finished for major events such as the Olympic Games or the FIFA World Cup have ==notably== ==fallen into== ==disuse== and ==disrepair==.
+Today, however, stadiums are regarded with growing ==scepticism==. Construction costs can soar above £1 billion, and stadiums finished for major events such as the Olympic Games or the FIFA World Cup have ==notably== <u>fallen into</u> ==disuse== and ==disrepair==.
 
-But this need not be the case. History shows that stadiums can drive urban development and ==adapt to== the culture of every age. Even today, architects and planners are finding new ways to adapt the mono-functional sports ==arenas== which became ==emblematic== of modernisation during the 20th century.
+But this need not be the case. History shows that stadiums can drive urban development and <u>adapt to</u> the culture of every age. Even today, architects and planners are finding new ways to adapt the mono-functional sports ==arenas== which became ==emblematic== of modernisation during the 20th century.
 
-The ==amphitheatre== of ==Arles== in southwest France, ==with a capacity of== 25,000 ==spectators==, is perhaps the best example of just how ==versatile== stadiums can be. Built by the Romans in 90 AD, it became a ==fortress== with four towers after the fifth century, and was then ==transformed== into a village containing more than 200 houses. With the growing interest in conservation during the 19th century, it was ==converted== back into an arena for the staging of ==bullfights==, thereby returning the structure to its original use as a ==venue== for public ==spectacles==.
+The ==amphitheatre== of ==Arles== in southwest France, <u>with a capacity of</u> 25,000 ==spectators==, is perhaps the best example of just how ==versatile== stadiums can be. Built by the Romans in 90 AD, it became a ==fortress== with four towers after the fifth century, and was then ==transformed== into a village containing more than 200 houses. With the growing interest in conservation during the 19th century, it was ==converted== back into an arena for the staging of ==bullfights==, thereby returning the structure to its original use as a ==venue== for public ==spectacles==.
 
 Another example is the ==imposing== arena of Verona in northern Italy, with space for 30,000 spectators, which was built 60 years before the Arles amphitheatre and 40 years before Rome's famous Colosseum. It has ==endured== the centuries and is ==currently== considered one of the world's ==prime== sites for opera, thanks to its ==outstanding== ==acoustics==.
 
-The area in the centre of the Italian town of ==Lucca==, known as the Piazza dell'Anfiteatro, is yet another ==impressive== example of an amphitheatre ==becoming absorbed into== ==the fabric of== the city. The site ==evolved== ==in a similar way to== Arles and was ==progressively== filled with buildings from the Middle Ages until the 19th century, ==variously== used as houses, a salt ==depot== and a ==prison==. But rather than ==reverting to== an arena, it became a market square, designed by Romanticist architect Lorenzo Nottolini. Today, the ==ruins== of the amphitheatre remain ==embedded== in the various shops and residences surrounding the public square.
+The area in the centre of the Italian town of ==Lucca==, known as the Piazza dell'Anfiteatro, is yet another ==impressive== example of an amphitheatre <u>becoming absorbed into</u> <u>the fabric of</u> the city. The site ==evolved== <u>in a similar way to</u> Arles and was ==progressively== filled with buildings from the Middle Ages until the 19th century, ==variously== used as houses, a salt ==depot== and a ==prison==. But rather than <u>reverting to</u> an arena, it became a market square, designed by Romanticist architect Lorenzo Nottolini. Today, the ==ruins== of the amphitheatre remain ==embedded== in the various shops and residences surrounding the public square.
 
-There are many similarities between modern stadiums and the ancient amphitheatres intended for games. But some of the flexibility was lost ==at the beginning of== the 20th century, as stadiums were developed using new products such as ==steel== and ==reinforced== ==concrete==, and made use of bright lights for night-time matches.
+There are many similarities between modern stadiums and the ancient amphitheatres intended for games. But some of the flexibility was lost <u>at the beginning of</u> the 20th century, as stadiums were developed using new products such as ==steel== and ==reinforced== ==concrete==, and made use of bright lights for night-time matches.
 
-Many such stadiums ==are situated in== ==suburban== areas, designed for sporting use only and ==surrounded by== parking lots. These factors mean that they may not be as ==accessible== to the general public, require more energy to run and ==contribute== to urban heat.
+Many such stadiums <u>are situated in</u> ==suburban== areas, designed for sporting use only and <u>surrounded by</u> parking lots. These factors mean that they may not be as ==accessible== to the general public, require more energy to run and ==contribute== to urban heat.
 
-But many of today's most ==innovative== architects ==see scope for== the stadium to help improve the city. Among the current strategies, two seem to be having particular success: the stadium as an urban ==hub==, and as a power ==plant==.
+But many of today's most ==innovative== architects <u>see scope for</u> the stadium to help improve the city. Among the current strategies, two seem to be having particular success: the stadium as an urban ==hub==, and as a power ==plant==.
 
-==There's a growing trend for== stadiums to ==be equipped with== public spaces and services that serve a function beyond sport, such as hotels, ==retail== ==outlets==, ==conference== centres, restaurants and bars, children's playgrounds and green space. Creating ==mixed-use== developments such as this reinforces ==compactness== and ==multi-functionality==, making more efficient use of land and helping to ==regenerate== urban spaces.
+<u>There's a growing trend for</u> stadiums to <u>be equipped with</u> public spaces and services that serve a function beyond sport, such as hotels, ==retail== ==outlets==, ==conference== centres, restaurants and bars, children's playgrounds and green space. Creating ==mixed-use== developments such as this reinforces ==compactness== and ==multi-functionality==, making more efficient use of land and helping to ==regenerate== urban spaces.
 
-This opens the space up to families and ==a wider cross-section of== society, instead of ==catering== only to sportspeople and supporters. There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have become a ==blueprint== for many other stadiums in the world.
+This opens the space up to families and <u>a wider cross-section of</u> society, instead of ==catering== only to sportspeople and supporters. There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have become a ==blueprint== for many other stadiums in the world.
 
-The ==phenomenon== of stadiums as power stations has ==arisen from== the idea that energy problems can be overcome by ==integrating== ==interconnected== buildings by means of a smart grid, which is an electricity supply network that uses digital communications technology to ==detect== and react to local changes in usage, without significant energy losses. Stadiums ==are ideal for== these purposes, because their ==canopies== have a large surface area for fitting ==photovoltaic== ==panels== and rise high enough (more than 40 metres) to ==make use of== ==micro== wind ==turbines==.
+The ==phenomenon== of stadiums as power stations has <u>arisen from</u> the idea that energy problems can be overcome by ==integrating== ==interconnected== buildings by means of a smart grid, which is an electricity supply network that uses digital communications technology to ==detect== and react to local changes in usage, without significant energy losses. Stadiums <u>are ideal for</u> these purposes, because their ==canopies== have a large surface area for fitting ==photovoltaic== ==panels== and rise high enough (more than 40 metres) to <u>make use of</u> ==micro== wind ==turbines==.
 
-Freiburg Mage Solar Stadium in Germany is the first of ==a new wave of== stadiums as power plants, which also includes the Amsterdam Arena and the ==Kaohsiung== Stadium. The latter, ==inaugurated== in 2009, has 8,844 photovoltaic panels producing up to 1.14 GWh of electricity annually. This reduces the annual ==output== of carbon dioxide by 660 tons and supplies up to 80 percent of the surrounding area when the stadium is not in use. This is proof that a stadium can serve its city, and have a ==decidedly== positive ==impact== ==in terms of== reduction of CO₂ emissions.
+Freiburg Mage Solar Stadium in Germany is the first of <u>a new wave of</u> stadiums as power plants, which also includes the Amsterdam Arena and the ==Kaohsiung== Stadium. The latter, ==inaugurated== in 2009, has 8,844 photovoltaic panels producing up to 1.14 GWh of electricity annually. This reduces the annual ==output== of carbon dioxide by 660 tons and supplies up to 80 percent of the surrounding area when the stadium is not in use. This is proof that a stadium can serve its city, and have a ==decidedly== positive ==impact== <u>in terms of</u> reduction of CO₂ emissions.
 
 Sporting arenas have always been central to the life and culture of cities. In every era, the stadium has ==acquired== new value and uses: from military fortress to residential village, public space to theatre and most recently a field for experimentation in advanced engineering. The stadium of today now brings together multiple functions, thus helping cities to create a ==sustainable== future.
 # 单词
@@ -126,35 +126,35 @@ Sporting arenas have always been central to the life and culture of cities. In e
 | adapt to ... | 适应...; 顺应... | drive urban development and **adapt to** the culture of every age | 0 |
 | fall into ... | 陷入...状态; 沦为... | have notably **fallen into** disuse and disrepair | 0 |
 | revert to ... | 恢复到...; 退回到... | rather than **reverting to** an arena | 0 |
-| bring together | 整合 | The stadium of today now **brings together** multiple functions, thus helping cities to create a sustainable future. | 0 |
 | arise from ... | 由...引起; 源于... | as power stations has **arisen from** the idea | 0 |
-| make use of ... | 利用...; 使用... | high enough (more than 40 metres) to **make use of** micro wind turbines | 0 |
-| be ideal for ... | 非常适合...; 是...的理想选择 | Stadiums **are ideal for** these purposes | 0 |
 | contribute to ... | 促成 ... | These factors mean that they may not be as accessible to the general public, require more energy to run and **contribute to** urban heat. | 0 |
-| be central to ... | 对 ... 至关重要的 | Sporting arenas have always been **central to** the life and culture of cities. | 0 |
 | transform into ... | 转变成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 0 |
-| be situated in ... | 位于...; 坐落于... | Many such stadiums **are situated in** suburban areas | 0 |
-| be regarded with ... | 被以 ... 的态度看待 | Today, however, stadiums are **regarded with** growing scepticism. | 1 |
-| be emblematic of ... | 象征 ... 的 | Even today, architects and planners are finding new ways to adapt the mono-functional sports arenas which became **emblematic of** modernisation during the 20th century. | 1 |
-| be accessible to ... | 向 ... 开放的 | These factors mean that they may not be as **accessible to** the general public, require more energy to run and contribute to urban heat. | 0 |
-| be equipped with ... | 配备有...; 装有... | for stadiums to **be equipped with** public spaces and services | 0 |
-| be transformed into ... | 被改造成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 1 |
+| bring together | 整合 | The stadium of today now **brings together** multiple functions, thus helping cities to create a sustainable future. | 0 |
+| make use of ... | 利用...; 使用... | high enough (more than 40 metres) to **make use of** micro wind turbines | 0 |
 | become absorbed into ... | 被纳入...; 融入... | an amphitheatre **becoming absorbed into** the fabric of the city | 0 |
 | become a blueprint for ... | 成为 ... 的蓝本 | There have been many examples of this in the UK: the mixed-use facilities at Wembley and Old Trafford have **become a blueprint for** many other stadiums in the world. | 0 |
-| be converted back into ... | 被转换回 ... | With the growing interest in conservation during the 19th century, it was **converted back into** an arena for the staging of bullfights, thereby returning the structure to its original use as a venue for public spectacles. | 1 |
 | serve a function beyond ... | 发挥超出 ... 的作用 | There's a growing trend for stadiums to be equipped with public spaces and services that **serve a function beyond** sport, such as hotels, retail outlets, conference centres, restaurants and bars, children's playgrounds and green space. | 0 |
 | return ... to its original use | 使 ... 恢复原来的用途 | With the growing interest in conservation during the 19th century, it was converted back into an arena for the staging of bullfights, thereby **returning the structure to its original use** as a venue for public spectacles. | 0 |
+| be situated in ... | 位于...; 坐落于... | Many such stadiums **are situated in** suburban areas | 0 |
+| be regarded with ... | 被以 ... 的态度看待 | Today, however, stadiums are **regarded with** growing scepticism. | 1 |
+| be equipped with ... | 配备有...; 装有... | for stadiums to **be equipped with** public spaces and services | 0 |
+| be transformed into ... | 被改造成 ... | Built by the Romans in 90 AD, it became a fortress with four towers after the fifth century, and was then **transformed into** a village containing more than 200 houses. | 1 |
+| be converted back into ... | 被转换回 ... | With the growing interest in conservation during the 19th century, it was **converted back into** an arena for the staging of bullfights, thereby returning the structure to its original use as a venue for public spectacles. | 1 |
+| be ideal for ... | 非常适合...; 是...的理想选择 | Stadiums **are ideal for** these purposes | 0 |
+| be central to ... | 对 ... 至关重要的 | Sporting arenas have always been **central to** the life and culture of cities. | 0 |
+| be emblematic of ... | 象征 ... 的 | Even today, architects and planners are finding new ways to adapt the mono-functional sports arenas which became **emblematic of** modernisation during the 20th century. | 1 |
+| be accessible to ... | 向 ... 开放的 | These factors mean that they may not be as **accessible to** the general public, require more energy to run and contribute to urban heat. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in terms of ... | 就...而言; 在...方面 | have a decidedly positive impact **in terms of** reduction of CO₂ emissions | 0 |
-| intended for ... | 打算用于 ... 的 | There are many similarities between modern stadiums and the ancient amphitheatres **intended for** games. | 0 |
-| surrounded by ... | 被...环绕; 四周是... | designed for sporting use only and **surrounded by** parking lots | 0 |
 | as far back as ... | 早在...时期; 追溯到... | western city life **as far back as** the ancient Greek and Roman Empires | 0 |
 | at the centre of ... | 在...的中心; 处于...的核心 | watch sporting events were **at the centre of** western city life | 0 |
 | with a capacity of ... | 拥有...的容量; 可容纳... | in southwest France, **with a capacity of** 25,000 spectators | 0 |
 | in a similar way to ... | 以与...类似的方式 | The site evolved **in a similar way to** Arles | 0 |
 | at the beginning of ... | 在...之初; 在...开始时 | some of the flexibility was lost **at the beginning of** the 20th century | 0 |
+| intended for ... | 打算用于 ... 的 | There are many similarities between modern stadiums and the ancient amphitheatres **intended for** games. | 0 |
+| surrounded by ... | 被...环绕; 四周是... | designed for sporting use only and **surrounded by** parking lots | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

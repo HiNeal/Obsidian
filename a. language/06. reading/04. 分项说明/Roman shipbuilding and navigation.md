@@ -2,17 +2,17 @@
 
 ![[20. resource/06. reading/04. 分项说明/Roman shipbuilding and navigation/audio/Roman shipbuilding and navigation.mp3]]
 
-Shipbuilding today ==is based on== science and ships are built using computers and ==sophisticated== tools. Shipbuilding in ancient Rome, however, ==was more of== an art relying on ==estimation==, ==inherited== techniques and personal experience. The Romans were not traditionally ==sailors== but mostly land-based people, who learned to build ships from the people that they conquered, ==namely== the Greeks and the Egyptians.
+Shipbuilding today <u>is based on</u> science and ships are built using computers and ==sophisticated== tools. Shipbuilding in ancient Rome, however, <u>was more of</u> an art relying on ==estimation==, ==inherited== techniques and personal experience. The Romans were not traditionally ==sailors== but mostly land-based people, who learned to build ships from the people that they conquered, ==namely== the Greeks and the Egyptians.
 
-==Warships== were built to be ==lightweight== and very speedy. They had to be able to ==sail== near the ==coast==, ==which is why== they had no ==ballast== or excess load and were built with a long, narrow hull. They did not ==sink== when damaged and often would lie ==crippled== on the sea's surface following ==naval== battles. They had a ==bronze== ==battering== ==ram==, which was used to ==pierce== the ==timber== hulls or break the ==oars== of enemy ==vessels==. Warships used both wind (==sails==) and human power (==oarsmen==) and were therefore very fast. Eventually, Rome's navy became the largest and most powerful in the Mediterranean, and the Romans had control over ==what they therefore called== Mare Nostrum meaning 'our sea'.
+==Warships== were built to be ==lightweight== and very speedy. They had to be able to ==sail== near the ==coast==, <u>which is why</u> they had no ==ballast== or excess load and were built with a long, narrow hull. They did not ==sink== when damaged and often would lie ==crippled== on the sea's surface following ==naval== battles. They had a ==bronze== ==battering== ==ram==, which was used to ==pierce== the ==timber== hulls or break the ==oars== of enemy ==vessels==. Warships used both wind (==sails==) and human power (==oarsmen==) and were therefore very fast. Eventually, Rome's navy became the largest and most powerful in the Mediterranean, and the Romans had control over <u>what they therefore called</u> Mare Nostrum meaning 'our sea'.
 
-There were many kinds of warship. The 'trireme' was the ==dominant== warship from the 7th to 4th century ==BCE==. It had ==rowers== in the top, middle and lower levels, and approximately 50 rowers in each ==bank==. The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were exposed to the water entering through the oar-holes. ==It is worth noting that== ==contrary to== popular perception, rowers were not ==slaves== but mostly Roman citizens ==enrolled in== the military. The ==trireme== ==was superseded by== larger ships with even more rowers.
+There were many kinds of warship. The 'trireme' was the ==dominant== warship from the 7th to 4th century ==BCE==. It had ==rowers== in the top, middle and lower levels, and approximately 50 rowers in each ==bank==. The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were exposed to the water entering through the oar-holes. <u>It is worth noting that</u> <u>contrary to</u> popular perception, rowers were not ==slaves== but mostly Roman citizens <u>enrolled in</u> the military. The ==trireme== <u>was superseded by</u> larger ships with even more rowers.
 
-Merchant ships were built to ==transport== lots of ==cargo== ==over long distances== and ==at a reasonable cost==. They had a wider hull, double ==planking== and a solid ==interior== for added stability. Unlike warships, their V-shaped hull was deep underwater, ==meaning that== they could not sail too close to the coast. They usually had two huge side ==rudders== located off the ==stern== and controlled by a small ==tiller== bar ==connected to== ==a system of== ==cables==. They had from one to three ==masts== with large ==square sails== and a small ==triangular sail== ==at the bow==. Just like warships, merchant ships used oarsmen, but ==coordinating== the hundreds of rowers in both types of ship was not an easy task. In order to ==assist== them, music would be played on an instrument, and oars would then keep time with this.
+Merchant ships were built to ==transport== lots of ==cargo== <u>over long distances</u> and <u>at a reasonable cost</u>. They had a wider hull, double ==planking== and a solid ==interior== for added stability. Unlike warships, their V-shaped hull was deep underwater, <u>meaning that</u> they could not sail too close to the coast. They usually had two huge side ==rudders== located off the ==stern== and controlled by a small ==tiller== bar <u>connected to</u> <u>a system of</u> ==cables==. They had from one to three ==masts== with large <u>square sails</u> and a small <u>triangular sail</u> <u>at the bow</u>. Just like warships, merchant ships used oarsmen, but ==coordinating== the hundreds of rowers in both types of ship was not an easy task. In order to ==assist== them, music would be played on an instrument, and oars would then keep time with this.
 
-The cargo on merchant ships included ==raw materials== (e.g. iron bars, ==copper==, ==marble== and ==granite==), and agricultural products (e.g. ==grain== from Egypt's Nile valley). During the ==Empire==, Rome was a huge city by ancient standards of about one million ==inhabitants==. Goods from all over the world would come to the city through the port of Pozzuoli situated west of the ==bay== of Naples in Italy and through the ==gigantic== port of Ostia situated ==at the mouth of== the Tiber River. Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would ==drag== them to the ==quay==.
+The cargo on merchant ships included <u>raw materials</u> (e.g. iron bars, ==copper==, ==marble== and ==granite==), and agricultural products (e.g. ==grain== from Egypt's Nile valley). During the ==Empire==, Rome was a huge city by ancient standards of about one million ==inhabitants==. Goods from all over the world would come to the city through the port of Pozzuoli situated west of the ==bay== of Naples in Italy and through the ==gigantic== port of Ostia situated <u>at the mouth of</u> the Tiber River. Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would ==drag== them to the ==quay==.
 
-The time of travel along the many sailing routes could ==vary widely==. ==Navigation== in ancient Rome ==did not rely on== sophisticated instruments such as ==compasses== but on experience, local knowledge and ==observation== of ==natural phenomena==. ==In conditions of== good ==visibility==, seamen in the Mediterranean often had the mainland or islands in sight, which ==greatly facilitated== navigation. They sailed by noting their position relative to ==a succession of== recognisable landmarks. When weather conditions were not good or where land was no longer visible, Roman ==mariners== estimated directions from the pole star or, with less accuracy, from the Sun at noon. They also estimated directions relative to the wind and ==swell==. Overall, shipping in ancient Roman times ==resembled== shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire.
+The time of travel along the many sailing routes could <u>vary widely</u>. ==Navigation== in ancient Rome <u>did not rely on</u> sophisticated instruments such as ==compasses== but on experience, local knowledge and ==observation== of <u>natural phenomena</u>. <u>In conditions of</u> good ==visibility==, seamen in the Mediterranean often had the mainland or islands in sight, which <u>greatly facilitated</u> navigation. They sailed by noting their position relative to <u>a succession of</u> recognisable landmarks. When weather conditions were not good or where land was no longer visible, Roman ==mariners== estimated directions from the pole star or, with less accuracy, from the Sun at noon. They also estimated directions relative to the wind and ==swell==. Overall, shipping in ancient Roman times ==resembled== shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -85,56 +85,56 @@ The time of travel along the many sailing routes could ==vary widely==. ==Naviga
 | excess load | 额外负载; 超重 | they had no ballast or **excess load** and were built with a long, narrow hull. | 0 |
 | square sails | 方形帆; 横帆 | They had from one to three masts with large **square sails** and a small triangular sail at the bow. | 0 |
 | raw materials | 原材料; 原料 | The cargo on merchant ships included **raw materials** (e.g. iron bars, copper, marble and granite) | 0 |
-| a system of ... | 一套...系统; ...体系 | controlled by a small tiller bar connected to **a system of** cables. | 0 |
 | triangular sail | 三角帆 | They had from one to three masts with large square sails and a small **triangular sail** at the bow. | 0 |
 | natural phenomena | 自然现象 | experience, local knowledge and observation of **natural phenomena**. | 0 |
 | popular perception | 大众认知; 普遍看法 | It is worth noting that contrary to **popular perception**, rowers were not slaves | 0 |
 | agricultural products | 农产品 | and **agricultural products** (e.g. grain from Egypt's Nile valley). | 0 |
+| a system of ... | 一套...系统; ...体系 | controlled by a small tiller bar connected to **a system of** cables. | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | rely on ... | 依赖...; 依靠... | Shipbuilding in ancient Rome, however, was more of an art **relying on** estimation, inherited techniques and personal experience. | 0 |
-| vary widely | 差异很大; 各不相同 | The time of travel along the many sailing routes could **vary widely**. | 0 |
 | expose to ... | 使暴露于 ... | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
-| be more of ... | 更像是...; 算得上是一种... | Shipbuilding in ancient Rome, however, **was more of** an art relying on estimation, inherited techniques and personal experience. | 0 |
-| be based on ... | 以...为基础; 基于... | Shipbuilding today **is based on** science and ships are built using computers and sophisticated tools. | 0 |
-| have ... in sight | 看得到 ... | In conditions of good visibility, seamen in the Mediterranean often **had the mainland or islands in sight**, which greatly facilitated navigation. | 0 |
-| be exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
 | keep time with ... | 与 ... 合拍 | In order to assist them, music would be played on an instrument, and oars would then **keep time with** this. | 0 |
-| be no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| have control over ... | 控制...; 掌控... | the Romans **had control over** what they therefore called Mare Nostrum meaning 'our sea'. | 0 |
+| have ... in sight | 看得到 ... | In conditions of good visibility, seamen in the Mediterranean often **had the mainland or islands in sight**, which greatly facilitated navigation. | 0 |
 | be superseded by ... | 被...所取代; 被...替代 | The trireme **was superseded by** larger ships with even more rowers. | 0 |
 | be intercepted by ... | 被 ... 拦截 | Large merchant ships would approach the destination port and, just like today, be **intercepted by** a number of towboats that would drag them to the quay. | 1 |
-| have control over ... | 控制...; 掌控... | the Romans **had control over** what they therefore called Mare Nostrum meaning 'our sea'. | 0 |
+| be based on ... | 以...为基础; 基于... | Shipbuilding today **is based on** science and ships are built using computers and sophisticated tools. | 0 |
+| be exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
+| be more of ... | 更像是...; 算得上是一种... | Shipbuilding in ancient Rome, however, **was more of** an art relying on estimation, inherited techniques and personal experience. | 0 |
+| be no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| vary widely | 差异很大; 各不相同 | The time of travel along the many sailing routes could **vary widely**. | 0 |
 | greatly facilitate ... | 极大地促进...; 为...提供极大便利 | often had the mainland or islands in sight, which **greatly facilitated** navigation. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in sight | 看得见的 | In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands **in sight**, which greatly facilitated navigation. | 0 |
 | at the bow | 在船头; 位于船艏 | a small triangular sail **at the bow**. | 0 |
-| for added ... | 为了增加...; 以获得额外的... | They had a wider hull, double planking and a solid interior **for added** stability. | 0 |
-| following ... | 在...之后 | often would lie crippled on the sea's surface **following** naval battles. | 0 |
-| relative to ... | 相对于 ... 的 | They also estimated directions **relative to** the wind and swell. | 1 |
-| contrary to ... | 与...相反; 违背... | It is worth noting that **contrary to** popular perception, rowers were not slaves | 0 |
-| enrolled in ... | 登记加入...的; 入伍...的 | rowers were not slaves but mostly Roman citizens **enrolled in** the military. | 0 |
-| situated at ... | 坐落于...; 位于... | through the gigantic port of Ostia **situated at** the mouth of the Tiber River. | 0 |
-| which is why ... | 这就是为什么...; 因此... | They had to be able to sail near the coast, **which is why** they had no ballast or excess load and were built with a long, narrow hull. | 0 |
-| meaning that ... | 这意味着...; 表明... | their V-shaped hull was deep underwater, **meaning that** they could not sail too close to the coast. | 0 |
-| connected to ... | 与...相连的; 连接到...的 | controlled by a small tiller bar **connected to** a system of cables. | 0 |
 | with less accuracy | 以较低的精度; 不那么准确地 | Roman mariners estimated directions from the pole star or, **with less accuracy**, from the Sun at noon. | 0 |
-| over long distances | 长距离地; 远途地 | Merchant ships were built to transport lots of cargo **over long distances** and at a reasonable cost. | 0 |
-| at the mouth of ... | 在...的河口; 在...的入口处 | through the gigantic port of Ostia situated **at the mouth of** the Tiber River. | 0 |
-| a succession of ... | 一连串的...; 一系列的... | They sailed by noting their position relative to **a succession of** recognisable landmarks. | 0 |
 | by ancient standards | 按古代的标准衡量 | During the Empire, Rome was a huge city **by ancient standards** of about one million inhabitants. | 0 |
 | at a reasonable cost | 以合理的成本; 价格适中地 | built to transport lots of cargo over long distances and **at a reasonable cost**. | 0 |
+| for added ... | 为了增加...; 以获得额外的... | They had a wider hull, double planking and a solid interior **for added** stability. | 0 |
+| relative to ... | 相对于 ... 的 | They also estimated directions **relative to** the wind and swell. | 1 |
+| contrary to ... | 与...相反; 违背... | It is worth noting that **contrary to** popular perception, rowers were not slaves | 0 |
+| at the mouth of ... | 在...的河口; 在...的入口处 | through the gigantic port of Ostia situated **at the mouth of** the Tiber River. | 0 |
 | in conditions of ... | 在...的条件下; 处于...状况下 | **In conditions of** good visibility, seamen in the Mediterranean often had the mainland or islands in sight | 0 |
+| which is why ... | 这就是为什么...; 因此... | They had to be able to sail near the coast, **which is why** they had no ballast or excess load and were built with a long, narrow hull. | 0 |
+| following ... | 在...之后 | often would lie crippled on the sea's surface **following** naval battles. | 0 |
+| enrolled in ... | 登记加入...的; 入伍...的 | rowers were not slaves but mostly Roman citizens **enrolled in** the military. | 0 |
+| situated at ... | 坐落于...; 位于... | through the gigantic port of Ostia **situated at** the mouth of the Tiber River. | 0 |
+| meaning that ... | 这意味着...; 表明... | their V-shaped hull was deep underwater, **meaning that** they could not sail too close to the coast. | 0 |
+| connected to ... | 与...相连的; 连接到...的 | controlled by a small tiller bar **connected to** a system of cables. | 0 |
+| over long distances | 长距离地; 远途地 | Merchant ships were built to transport lots of cargo **over long distances** and at a reasonable cost. | 0 |
+| a succession of ... | 一连串的...; 一系列的... | They sailed by noting their position relative to **a succession of** recognisable landmarks. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| not AAA but BBB | 不是 AAA 而是 BBB | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
 | estimate AAA from BBB | 根据 BBB 估算 AAA; 从 BBB 推算 AAA | Roman mariners **estimated** directions **from** the pole star or, with less accuracy, from the Sun at noon. | 0 |
-| not rely on AAA but on BBB | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
 | it is worth noting that ... | 值得注意的是... | **It is worth noting that** contrary to popular perception, rowers were not slaves | 0 |
 | what they therefore called ... | 他们因此称之为 ... 的事物; 他们因此称为 ... 的地方 | the Romans had control over **what they therefore called** Mare Nostrum meaning 'our sea'. | 0 |
+| not AAA but BBB | 不是 AAA 而是 BBB | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
+| not rely on AAA but on BBB | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
 
 # 同义改写
 

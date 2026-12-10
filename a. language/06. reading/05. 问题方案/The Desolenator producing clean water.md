@@ -2,21 +2,21 @@
 
 ![[20. resource/06. reading/05. 问题方案/The Desolenator producing clean water/audio/The Desolenator.mp3]]
 
-A  Travelling around Thailand in the 1990s, William Janssen ==was impressed with== the basic rooftop ==solar== heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water ==for domestic use==. Two decades later Janssen developed that basic idea he saw in Southeast Asia into a portable ==device== that uses the power from the sun to ==purify== water. 
+A  Travelling around Thailand in the 1990s, William Janssen <u>was impressed with</u> the basic rooftop ==solar== heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water <u>for domestic use</u>. Two decades later Janssen developed that basic idea he saw in Southeast Asia into a portable ==device== that uses the power from the sun to ==purify== water. 
 
-B  The Desolenator ==operates as== a ==mobile== ==desalination== ==unit== that can take water from different places, such as the sea, rivers, ==boreholes== and rain, and purify it ==for human consumption==. It is particularly valuable in regions where natural groundwater ==reserves== have been polluted, or where seawater is the only water source available. 
+B  The Desolenator <u>operates as</u> a ==mobile== ==desalination== ==unit== that can take water from different places, such as the sea, rivers, ==boreholes== and rain, and purify it <u>for human consumption</u>. It is particularly valuable in regions where natural groundwater ==reserves== have been polluted, or where seawater is the only water source available. 
 
-Janssen saw that there was ==a need for== a ==sustainable== way to clean water in both the developing and the developed countries when he moved to the United Arab Emirates and saw ==large-scale== water processing. 'I ==was confronted with== the ==enormous== ==carbon footprint== that the Gulf nations have because of all of the desalination that they do,' he says. 
+Janssen saw that there was <u>a need for</u> a ==sustainable== way to clean water in both the developing and the developed countries when he moved to the United Arab Emirates and saw ==large-scale== water processing. 'I <u>was confronted with</u> the ==enormous== <u>carbon footprint</u> that the Gulf nations have because of all of the desalination that they do,' he says. 
 
-C  The Desolenator can produce 15 ==litres== of drinking water per day, enough to sustain a family for cooking and drinking. Its main selling point is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. It measures 120 cm by 90 cm, and is easy to ==transport==, thanks to its two ==wheels==. Water enters through a ==pipe==, and flows as a thin ==film== between a sheet of double ==glazing== and the surface of a solar ==panel==, where it is heated by the sun. The warm water flows into a small ==boiler== (heated by a solar-powered battery) where it ==is converted to== steam. When the steam ==cools==, it becomes ==distilled== water. The device has a very simple ==filter== to trap ==particles==, and this can easily be ==shaken== to ==remove== them. There are two ==tubes== for ==liquid== coming out: one for the ==waste== - salt from seawater, ==fluoride==, etc. - and another for the distilled water. The performance of the unit is shown on an LCD screen and ==transmitted== to the company which provides ==servicing== ==when necessary==. 
+C  The Desolenator can produce 15 ==litres== of drinking water per day, enough to sustain a family for cooking and drinking. Its main selling point is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. It measures 120 cm by 90 cm, and is easy to ==transport==, thanks to its two ==wheels==. Water enters through a ==pipe==, and flows as a thin ==film== between a sheet of double ==glazing== and the surface of a solar ==panel==, where it is heated by the sun. The warm water flows into a small ==boiler== (heated by a solar-powered battery) where it <u>is converted to</u> steam. When the steam ==cools==, it becomes ==distilled== water. The device has a very simple ==filter== to trap ==particles==, and this can easily be ==shaken== to ==remove== them. There are two ==tubes== for ==liquid== coming out: one for the ==waste== - salt from seawater, ==fluoride==, etc. - and another for the distilled water. The performance of the unit is shown on an LCD screen and ==transmitted== to the company which provides ==servicing== <u>when necessary</u>. 
 
-D  A recent analysis found that at least two-thirds of the world's population lives with ==severe== ==water scarcity== for at least a month every year. Janssen says that by 2030 half of the world's population will be living with water stress - where ==the demand exceeds the supply== ==over a certain period of time==. 'It is really important that a sustainable solution is brought to the market that is able to help these people,' he says. Many countries don't have the money for desalination ==plants==, which are very expensive to build. They don't have the money to operate them, they are very maintenance intensive, and they dont have the money to buy the ==diesel== to run the desalination plants, so it is a really bad situation.' 
+D  A recent analysis found that at least two-thirds of the world's population lives with ==severe== <u>water scarcity</u> for at least a month every year. Janssen says that by 2030 half of the world's population will be living with water stress - where <u>the demand exceeds the supply</u> <u>over a certain period of time</u>. 'It is really important that a sustainable solution is brought to the market that is able to help these people,' he says. Many countries don't have the money for desalination ==plants==, which are very expensive to build. They don't have the money to operate them, they are very maintenance intensive, and they dont have the money to buy the ==diesel== to run the desalination plants, so it is a really bad situation.' 
 
-E  The device is aimed at ==a wide variety of== users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US. The first ==commercial== versions of the Desolenator ==are expected to== be in operation in India early next year, after field tests ==are carried out==. The market for the ==self-sufficient== devices in developing countries is ==twofold== - those who cannot afford the money for the device ==outright== and pay through ==microfinance==, and middle-income homes that can ==lease== their own equipment. 'People in India don't pay for a fridge outright; they pay for it over six months. They would put the Desolena tor on their roof and hook it up to their ==municipal== supply and they would get very reliable drinking water on a daily basis,' Janssen says. In the developed world, it is aimed at ==niche markets== where tap water is unavailable - for camping, on boats, or for the ==military==, for instance. 
+E  The device is aimed at <u>a wide variety of</u> users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US. The first ==commercial== versions of the Desolenator <u>are expected to</u> be in operation in India early next year, after field tests <u>are carried out</u>. The market for the ==self-sufficient== devices in developing countries is ==twofold== - those who cannot afford the money for the device ==outright== and pay through ==microfinance==, and middle-income homes that can ==lease== their own equipment. 'People in India don't pay for a fridge outright; they pay for it over six months. They would put the Desolena tor on their roof and hook it up to their ==municipal== supply and they would get very reliable drinking water on a daily basis,' Janssen says. In the developed world, it is aimed at <u>niche markets</u> where tap water is unavailable - for camping, on boats, or for the ==military==, for instance. 
 
-F  Prices will ==vary== according to where it is bought. In the developing world, the price will depend on what deal aid organisations can ==negotiate== . In developed countries, it is likely to ==come in at== $1,000 (£685) a unit , said Janssen. 'We are a ==venture== with a social mission. We ==are aware that== the product we have ==envisioned== is mainly ==finding application in== the developing world and ==humanitarian== sector and that this is the way we will ==proceed== . We do realise, though, that to be a ==viable== company there is a ==bottom line== to keep in mind,' he says. 
+F  Prices will ==vary== according to where it is bought. In the developing world, the price will depend on what deal aid organisations can ==negotiate== . In developed countries, it is likely to <u>come in at</u> $1,000 (£685) a unit , said Janssen. 'We are a ==venture== with a social mission. We <u>are aware that</u> the product we have ==envisioned== is mainly <u>finding application in</u> the developing world and ==humanitarian== sector and that this is the way we will ==proceed== . We do realise, though, that to be a ==viable== company there is a <u>bottom line</u> to keep in mind,' he says. 
 
-G  The company itself ==is based at== Imperial College London, although Janssen, its chief ==executive==, still lives in the UAE. It has raised £340,000 in funding so far. Within two years, he says, the company aims to be selling 1,000 units a month , mainly in the humanitarian field. They are expected to be sold in areas such as Australia, northern Chile, Peru, Texas and California.
+G  The company itself <u>is based at</u> Imperial College London, although Janssen, its chief ==executive==, still lives in the UAE. It has raised £340,000 in funding so far. Within two years, he says, the company aims to be selling 1,000 units a month , mainly in the humanitarian field. They are expected to be sold in areas such as Australia, northern Chile, Peru, Texas and California.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -83,9 +83,9 @@ G  The company itself ==is based at== Imperial College London, although Janssen
 | bottom line | 盈亏底线; 底线 | to be a viable company there is a **bottom line** to keep in mind | 0 |
 | niche market | 小众市场; 利基市场 | it is aimed at **niche markets** where tap water is unavailable | 0 |
 | selling point | 卖点 | Its main **selling point** is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. | 0 |
-| a need for ... | 对...的需求 | there was **a need for** a sustainable way to clean water | 0 |
 | water scarcity | 水资源短缺 | lives with severe **water scarcity** for at least a month every year. | 0 |
 | carbon footprint | 碳足迹 | the enormous **carbon footprint** that the Gulf nations have | 0 |
+| a need for ... | 对...的需求 | there was **a need for** a sustainable way to clean water | 0 |
 | constant supply of ... | ... 的持续供应 | E The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a **constant supply of** water to people living off the grid in rural parts of the US. | 1 |
 
 | 动作 | 释义 | 语块 | 评分 |
@@ -93,36 +93,36 @@ G  The company itself ==is based at== Imperial College London, although Janssen
 | aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
 | depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
 | operate as ... | 作为...运作; 充当... | The Desolenator **operates as** a mobile desalination unit | 0 |
-| be carried out | 被实施; 被开展 | after field tests **are carried out**. | 0 |
-| come in at ... | 价格或数量达到...; 定价在... | it is likely to **come in at** $1,000 (£685) a unit | 0 |
-| be based at ... | 总部设在...; 位于... | The company itself **is based at** Imperial College London | 0 |
 | live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
+| come in at ... | 价格或数量达到...; 定价在... | it is likely to **come in at** $1,000 (£685) a unit | 0 |
 | hook it up to ... | 把它连接到 ... | They would put the Desolena tor on their roof and **hook it up to** their municipal supply and they would get very reliable drinking water on a daily basis,' Janssen says. | 0 |
+| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
+| find application in ... | 在...中得到应用 | is mainly **finding application in** the developing world and humanitarian sector | 0 |
 | be absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
+| be carried out | 被实施; 被开展 | after field tests **are carried out**. | 0 |
+| be based at ... | 总部设在...; 位于... | The company itself **is based at** Imperial College London | 0 |
 | be expected to ... | 预计将...; 有望... | The first commercial versions of the Desolenator **are expected to** be in operation | 0 |
 | be converted to ... | 被转化为... | where it **is converted to** steam. | 0 |
-| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
 | be impressed with ... | 对...印象深刻 | William Janssen **was impressed with** the basic rooftop solar heating systems | 0 |
 | be confronted with ... | 面临...; 面对... | I **was confronted with** the enormous carbon footprint | 0 |
-| find application in ... | 在...中得到应用 | is mainly **finding application in** the developing world and humanitarian sector | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
 | in operation | 在运转的 | The first commercial versions of the Desolenator are expected to be **in operation** in India early next year, after field tests are carried out. | 0 |
-| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
-| when necessary | 在必要时; 需要的时候 | transmitted to the company which provides servicing **when necessary**. | 0 |
 | on a daily basis | 每天 | They would put the Desolena tor on their roof and hook it up to their municipal supply and they would get very reliable drinking water **on a daily basis**,' Janssen says. | 0 |
-| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
 | for domestic use | 供家庭使用; 供家用 | and then used to heat water **for domestic use**. | 0 |
 | for human consumption | 供人类饮用; 供人类食用 | and purify it **for human consumption**. | 0 |
+| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
+| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
+| when necessary | 在必要时; 需要的时候 | transmitted to the company which provides servicing **when necessary**. | 0 |
+| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
 | a wide variety of ... | 各种各样的...; 多种多样的... | The device is aimed at **a wide variety of** users | 0 |
 | over a certain period of time | 在特定的一段时间内 | where the demand exceeds the supply **over a certain period of time**. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the demand exceeds the supply | 供不应求; 需求超过供应 | where **the demand exceeds the supply** over a certain period of time. | 0 |
 | be aware that AAA and that BBB | 意识到AAA, 并且意识到BBB | We **are aware that** the product we have envisioned is mainly finding application in the developing world and humanitarian sector **and that** this is the way we will proceed | 0 |
+| the demand exceeds the supply | 供不应求; 需求超过供应 | where **the demand exceeds the supply** over a certain period of time. | 0 |
 
 # 同义改写
 

@@ -72,7 +72,7 @@ Perhaps that's all there is to it. Perhaps he was just trying to frighten you. N
 
 What are you going to do?
 
-Wait. Wait?! Of course wait. I'm the target - targets wait. Look, whatever's coming, whatever he's ==lined up==, I'll know when it begins. I always know when the game is on. Do you know why? Why? Because I love it.
+Wait. Wait?! Of course wait. I'm the target - targets wait. Look, whatever's coming, whatever he's <u>lined up</u>, I'll know when it begins. I always know when the game is on. Do you know why? Why? Because I love it.
 
 There was once a merchant, in the famous market at Baghdad. One day he saw a stranger looking at him in surprise, and he knew that the stranger was Death. Pale and trembling, the merchant fled the marketplace and made his way many, many miles, to the city of Samarra. For there he was sure Death could not find him. But when, at last, he came to Samarra, the merchant saw, waiting for him, the ==grim== figure of Death.
 
@@ -144,7 +144,7 @@ Sherlock - Mary! That's it, Mary - re...
 
 Don't you start!
 
-..lax. John, John... I think you have to ==pull over==!
+..lax. John, John... I think you have to <u>pull over</u>!
 
 Mary, Mary...
 
@@ -162,7 +162,7 @@ What about a name?
 
 Catherine.
 
-Uh, yeah, we've ==gone off== that.
+Uh, yeah, we've <u>gone off</u> that.
 
 Have we?
 
@@ -184,7 +184,7 @@ That's so lovely. And, uh...you too, Sherlock?
 
 You too what?
 
-==Godfather==, we'd like you to be godfather. God is a ludicrous fiction, ==dreamt up== by inadequates who abnegate all responsibility to an invisible magic friend. Yeah, but there'll be cake. Will you do it? I'll get back to you. Father, we ask you to send your blessings on this water and ==sanctify== it for our use this day. In Christ's name. Now, what name have you given your daughter? Rosamund Mary. Rosamund? It means "Rose of the world". Rosie for short. Didn't you get John's text? No. I delete his texts. I delete any text that begins "Hi." No idea why people think you're ==incapable== of human emotion.
+==Godfather==, we'd like you to be godfather. God is a ludicrous fiction, <u>dreamt up</u> by inadequates who abnegate all responsibility to an invisible magic friend. Yeah, but there'll be cake. Will you do it? I'll get back to you. Father, we ask you to send your blessings on this water and ==sanctify== it for our use this day. In Christ's name. Now, what name have you given your daughter? Rosamund Mary. Rosamund? It means "Rose of the world". Rosie for short. Didn't you get John's text? No. I delete his texts. I delete any text that begins "Hi." No idea why people think you're ==incapable== of human emotion.
 
 Sorry.
 
@@ -316,11 +316,11 @@ Oh, good, great. Yeah, amazing.
 
 Getting any sleep?
 
-Christ, no. You're at the ==beck== and call of a screaming, demanding baby, ==woken up== at all hours to obey its every whim.
+Christ, no. You're at the ==beck== and call of a screaming, demanding baby, <u>woken up</u> at all hours to obey its every whim.
 
 Must feel very different...
 
-Sorry, what? Yes, well, you know how it is. All you do is ==clean up== their mess, pat them on the head.
+Sorry, what? Yes, well, you know how it is. All you do is <u>clean up</u> their mess, pat them on the head.
 
 Are you two having a little joke?
 
@@ -332,7 +332,7 @@ I think he needs winding.
 
 You know, I think that really might be it.
 
-No, don't get it. Charlie's family are pretty ==cut up== about it, as you'd expect,
+No, don't get it. Charlie's family are pretty <u>cut up</u> about it, as you'd expect,
 
 so go easy on them, yeah?
 
@@ -512,7 +512,7 @@ Ha, I know. Why am I looking at this? That's her, John and Mary's baby. Oh, I se
 
 Babies?
 
-Humans. Moriarty - did he have any connection with Thatcher? Any interest in her? Why on earth would he? I don't know. You tell me. In the last year of his life, James Moriarty was involved with four political ==assassinations==, over 70 ==assorted== ==robberies== and terrorist attacks, including a chemical weapons factory in North Korea, and had latterly shown some interest in ==tracking down== the Black ==Pearl== of the Borgias, which is still missing, by the way, in case you feel like applying yourself to something practical. It's a pearl - get another one. There's something important about this. I'm sure. Maybe it's Moriarty. Maybe it's not. But something's coming. Are you having a ==premonition==, brother mine? The world is ==woven== from billions of lives, every ==strand== crossing every other. What we call premonition is just movement of the web. If you could ==attenuate== to every strand of quivering data, the future would be entirely calculable. As inevitable as mathematics.
+Humans. Moriarty - did he have any connection with Thatcher? Any interest in her? Why on earth would he? I don't know. You tell me. In the last year of his life, James Moriarty was involved with four political ==assassinations==, over 70 ==assorted== ==robberies== and terrorist attacks, including a chemical weapons factory in North Korea, and had latterly shown some interest in <u>tracking down</u> the Black ==Pearl== of the Borgias, which is still missing, by the way, in case you feel like applying yourself to something practical. It's a pearl - get another one. There's something important about this. I'm sure. Maybe it's Moriarty. Maybe it's not. But something's coming. Are you having a ==premonition==, brother mine? The world is ==woven== from billions of lives, every ==strand== crossing every other. What we call premonition is just movement of the web. If you could ==attenuate== to every strand of quivering data, the future would be entirely calculable. As inevitable as mathematics.
 
 Appointment In Samarra.
 
@@ -538,7 +538,7 @@ Right, right, right... Uh, you see a lot of each other, do you? It's nothing. I 
 
 No, no.
 
-I just pop round every now and again for a chat. Yeah, of course. I mean he loves a really ==tricky== case. Yeah, he does! So what you here for? Well, Interpol think the Borgia Pearl trail ==leads back to== London, so... The Borgia Pearl? They still after that, are they? Yeah. So, how did you two first meet? Oh, well, there was a case about, um, ten years ago. Nobody could figure it out. There was an old lady found dead in a ==sauna==.
+I just pop round every now and again for a chat. Yeah, of course. I mean he loves a really ==tricky== case. Yeah, he does! So what you here for? Well, Interpol think the Borgia Pearl trail <u>leads back to</u> London, so... The Borgia Pearl? They still after that, are they? Yeah. So, how did you two first meet? Oh, well, there was a case about, um, ten years ago. Nobody could figure it out. There was an old lady found dead in a ==sauna==.
 
 Oh, yeah? How did she die?
 
@@ -546,7 +546,7 @@ Oh, yeah? How did she die?
 
 Sorry.
 
-Sorry. Now, you haven't always been in life insurance, have you? You ==started out== in manual labour. Don't bother being astonished. Your right hand's almost an entire size bigger than your left - hard manual work does that. I was a ==carpenter==. Like me dad. You're trying to give up smoking - unsuccessfully - and you once had a Japanese girlfriend that meant a lot to you but now you feel ==indifferent== about. How the hell...? Ah...e-cigarettes. Not just that - ten individual e-cigarettes. If you just wanted to smoke indoors, you would've invested in one of those irritating electronic pipe things. But you're convinced you can give up, so you don't want to buy a pipe, because that means you're not serious about quitting. So instead, you buy individual cigarettes, always sure that each will be your last. Anything to add, John?
+Sorry. Now, you haven't always been in life insurance, have you? You <u>started out</u> in manual labour. Don't bother being astonished. Your right hand's almost an entire size bigger than your left - hard manual work does that. I was a ==carpenter==. Like me dad. You're trying to give up smoking - unsuccessfully - and you once had a Japanese girlfriend that meant a lot to you but now you feel ==indifferent== about. How the hell...? Ah...e-cigarettes. Not just that - ten individual e-cigarettes. If you just wanted to smoke indoors, you would've invested in one of those irritating electronic pipe things. But you're convinced you can give up, so you don't want to buy a pipe, because that means you're not serious about quitting. So instead, you buy individual cigarettes, always sure that each will be your last. Anything to add, John?
 
 John?
 
@@ -668,7 +668,7 @@ What?
 
 All right, Craig?
 
-All right, Sherlock? Craig's got a dog. So I see. Good boy! Hiya! Mary? What are you...? No, we, we agreed we would never bring Rosie out on a case. No, exactly. So...don't ==wait up==.
+All right, Sherlock? Craig's got a dog. So I see. Good boy! Hiya! Mary? What are you...? No, we, we agreed we would never bring Rosie out on a case. No, exactly. So...don't <u>wait up</u>.
 
 Hey, Sherlock.
 
@@ -890,7 +890,7 @@ He said you betrayed him.
 
 Oh, no, no, that's insane. Well, it's what he believes.
 
-I suppose I was always afraid this might happen. That something in my past would ==come back to haunt== me one day. Yes, well, he's a very tangible ghost. God, I just wanted a bit of peace, and I really thought I had it. No, Mary... You do. I made a vow, remember? To look after the three of you. Sherlock, the dragon-slayer. Stay close to me and I will keep you safe from him, I promise you. There's something I think you should read. What is it? I hoped I wouldn't have to do this.
+I suppose I was always afraid this might happen. That something in my past would <u>come back to haunt</u> me one day. Yes, well, he's a very tangible ghost. God, I just wanted a bit of peace, and I really thought I had it. No, Mary... You do. I made a vow, remember? To look after the three of you. Sherlock, the dragon-slayer. Stay close to me and I will keep you safe from him, I promise you. There's something I think you should read. What is it? I hoped I wouldn't have to do this.
 
 What are you...?
 
@@ -908,7 +908,7 @@ AGRA is an acronym. Oh, good, I love an acronym. All the best secret societies h
 
 Me?
 
-Well, I mean the British government, or whatever government you're currently ==propping up==. AGRA were very reliable. Then came the Tbilisi incident. They were sent in to free the hostages but it all went horribly wrong. And that was that, we stopped using freelancers.
+Well, I mean the British government, or whatever government you're currently <u>propping up</u>. AGRA were very reliable. Then came the Tbilisi incident. They were sent in to free the hostages but it all went horribly wrong. And that was that, we stopped using freelancers.
 
 Your initiative?
 
@@ -948,7 +948,7 @@ Everything OK, madam?
 
 I think I'm dying. I don't feel so good. You're all right. Oh, you're sweet. You have a very kind face. God will smile on you.
 
-'But I don't want you and Sherlock ==hanging off== my gun arm, 'I'm sorry, my love.'
+'But I don't want you and Sherlock <u>hanging off</u> my gun arm, 'I'm sorry, my love.'
 
 'I know you'll try to find me but there is no point. 'Every move is random and not even Sherlock Holmes can anticipate 'the roll of a dice.
 
@@ -996,7 +996,7 @@ In a way that was true. In a way? So many lies. I'm so sorry. And I don't just m
 
 Rosamund? Rosamund Mary. I always liked Mary. Yeah, me too.
 
-I used to. I just... I didn't know what else to do. You could have stayed, you could have talked to me. That's what couples are supposed to do. Work ==things through==. Yes. Yes, of course. Mary, I may not be a very good man.....but I think I'm a bit better than you give me credit for,
+I used to. I just... I didn't know what else to do. You could have stayed, you could have talked to me. That's what couples are supposed to do. Work <u>things through</u>. Yes. Yes, of course. Mary, I may not be a very good man.....but I think I'm a bit better than you give me credit for,
 
 most of the time.
 
@@ -1098,9 +1098,9 @@ Yes.
 
 And they were betrayed. Not by me.
 
-Mycroft, we have known each other a long time. I promise you, I haven't the foggiest idea what all this is about. You ==wound up== AGRA and all the other freelancers. I haven't done any of the things you're accusing me of. Not one. Not. One.
+Mycroft, we have known each other a long time. I promise you, I haven't the foggiest idea what all this is about. You <u>wound up</u> AGRA and all the other freelancers. I haven't done any of the things you're accusing me of. Not one. Not. One.
 
-Do you think she'll like bedtime stories? I'd like to do those. Yeah? Yeah. I just make a series of gurgling noises at the moment. Although she does seem to enjoy them. Well, I'll have to give that a go. Got a lot to ==catch up on==.
+Do you think she'll like bedtime stories? I'd like to do those. Yeah? Yeah. I just make a series of gurgling noises at the moment. Although she does seem to enjoy them. Well, I'll have to give that a go. Got a lot to <u>catch up on</u>.
 
 AJAY:
 
@@ -1160,9 +1160,9 @@ John?
 
 On his way. Let me introduce Ammo. You were Ammo? You were the person on the phone that time? Using AGRA as her private assassination unit. Why did you betray us? Why does anyone do anything? Hmm. Let me guess, selling secrets? Well, it would be churlish to refuse. Worked very well for a few years. I bought a nice cottage in Cornwall on the back of it. But... The ambassador in Tbilisi found out. I thought I'd had it. Then she was taken hostage in that coup.
 
-I couldn't believe my luck! That bought me a little time. But then you found out your boss had sent AGRA in. Very handy. They were always such reliable killers. What you didn't know, Mary, was that this one also ==tipped off== the hostage-takers. Lady Smallwood gave the order. But I sent another one to the terrorists, with a nice little clue about her code name, should anyone have an enquiring mind. Seemed to do the trick. And you thought your troubles were over. I was tired. Tired of the mess of it all. I just wanted some peace, some clarity. The hostages were killed. AGRA too. Or so I thought. My secret was safe. But...apparently not. Just a little peace. That's all you wanted too, wasn't it? A family? Home? Really, I understand.
+I couldn't believe my luck! That bought me a little time. But then you found out your boss had sent AGRA in. Very handy. They were always such reliable killers. What you didn't know, Mary, was that this one also <u>tipped off</u> the hostage-takers. Lady Smallwood gave the order. But I sent another one to the terrorists, with a nice little clue about her code name, should anyone have an enquiring mind. Seemed to do the trick. And you thought your troubles were over. I was tired. Tired of the mess of it all. I just wanted some peace, some clarity. The hostages were killed. AGRA too. Or so I thought. My secret was safe. But...apparently not. Just a little peace. That's all you wanted too, wasn't it? A family? Home? Really, I understand.
 
-So, just let me get out of here, right? Let me just ==walk away==. I'll vanish, I'll go forever. What do you say? After what you did?! Mary, no! OK.
+So, just let me get out of here, right? Let me just <u>walk away</u>. I'll vanish, I'll go forever. What do you say? After what you did?! Mary, no! OK.
 
 London Aquarium. Yes, now.
 

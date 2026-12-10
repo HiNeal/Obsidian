@@ -38,9 +38,9 @@
 
 **Fergus**: Well, I thought there were some problems with that, actually.
 
-**Tutor**: OK. And do you have any recommendations for new topics that we could ==include in== the course?
+**Tutor**: OK. And do you have any recommendations for new topics that we could <u>include in</u> the course?
 
-**Nadia**: Well, I'm interested in how ==crop yields== can be increased without damaging the environment.
+**Nadia**: Well, I'm interested in how <u>crop yields</u> can be increased without damaging the environment.
 
 **Fergus**: But we've already done quite a bit on that – but not so much on the seafood industry, where stocks are in danger of being ==overexploited== as a food source unless we can find ways of keeping stocks up.
 

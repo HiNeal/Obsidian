@@ -2,7 +2,7 @@
 
 ![[20. resource/05. listening/02. Part One/Ferry to Shetland Islands/audio/剑雅21-Test3-Part1.mp3]]
 
-**Tammy**: You know when you went to the Shetland Islands ==last year==, Paul? Did you go by ==ferry== or did you fly?
+**Tammy**: You know when you went to the Shetland Islands <u>last year</u>, Paul? Did you go by ==ferry== or did you fly?
 
 **Paul**: We went by ferry, Tammy. I prefer driving to flying – the ==journey== feels like part of the holiday.
 
@@ -20,7 +20,7 @@
 
 **Tammy**: Really? I was expecting it to be more like £400 during the peak season.
 
-**Paul**: So was I. It's great value. It's a good idea to book ==in advance== because I think they get booked up quite quickly – especially during the school holidays.    
+**Paul**: So was I. It's great value. It's a good idea to book <u>in advance</u> because I think they get booked up quite quickly – especially during the school holidays.    
 
 **Tammy**: Yes, I suppose so. I'm just not 100% sure of our plans yet. What if I had to canc el?
 
@@ -28,7 +28,7 @@
 
 **Tammy**: Right. Well we need to make up our minds quickly then.
 
-**Paul**: You'd want to book a cabin too. We booked too late to get a cabin with a ==window==. They're more expensive but much nicer than the inner cabins. You don't have to book a cabin at all but I think it's worth paying for. They also have ==luxury cabins==, which are only for two people and have a TV – but I wouldn't bother with those.
+**Paul**: You'd want to book a cabin too. We booked too late to get a cabin with a ==window==. They're more expensive but much nicer than the inner cabins. You don't have to book a cabin at all but I think it's worth paying for. They also have <u>luxury cabins</u>, which are only for two people and have a TV – but I wouldn't bother with those.
 
 **Tammy**: No, I agree.
 

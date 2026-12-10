@@ -2,21 +2,21 @@
 
 ![[20. resource/06. reading/07. 作者立论/Why we need to protect polar bears/audio/Why we need to protect polar bears.mp3]]
 
-==Polar== bears are being increasingly threatened by the effects of climate change, but their disappearance could have ==far-reaching consequences==. They ==are uniquely adapted to== the extreme ==conditions== of the Arctic Circle, where temperatures can reach -40°C. One reason for this is that they have up to 11 centimeters of fat ==underneath== their skin. Humans with comparative levels of ==adipose== ==tissue== would be considered ==obese== and would be likely to suffer from diabetes and heart disease. Yet the polar bear experiences no such consequences.
+==Polar== bears are being increasingly threatened by the effects of climate change, but their disappearance could have <u>far-reaching consequences</u>. They <u>are uniquely adapted to</u> the extreme ==conditions== of the Arctic Circle, where temperatures can reach -40°C. One reason for this is that they have up to 11 centimeters of fat ==underneath== their skin. Humans with comparative levels of ==adipose== ==tissue== would be considered ==obese== and would be likely to suffer from diabetes and heart disease. Yet the polar bear experiences no such consequences.
 
-A 2014 study by Shi Ping Liu and colleagues ==sheds light on== this mystery. They ==compared== the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears. This allowed them to ==determine== the genes that have allowed polar bears to survive in one of the toughest environments on Earth. Liu and his colleagues found the polar bears had a gene ==known as== APoB, which reduces levels of ==low-density== lipoproteins (LDLs) - a form of 'bad' ==cholesterol==. In humans, ==mutations== of this gene ==are associated with== increased risk of heart disease. Polar bears may therefore be an important study model to understand heart disease in humans.
+A 2014 study by Shi Ping Liu and colleagues <u>sheds light on</u> this mystery. They ==compared== the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears. This allowed them to ==determine== the genes that have allowed polar bears to survive in one of the toughest environments on Earth. Liu and his colleagues found the polar bears had a gene <u>known as</u> APoB, which reduces levels of ==low-density== lipoproteins (LDLs) - a form of 'bad' ==cholesterol==. In humans, ==mutations== of this gene <u>are associated with</u> increased risk of heart disease. Polar bears may therefore be an important study model to understand heart disease in humans.
 
-The ==genome== of the polar bear may also provide the solution for another condition, one that particularly ==affects== our older generation: ==osteoporosis==. This is a disease where bones show ==reduced== density, usually caused by ==insufficient== exercise, reduced ==calcium== ==intake== or food ==starvation==. Bone tissue is constantly being ==remodeled==, meaning that bone is added or removed, ==depending on== nutrient availability and the stress that the bone is under. Female polar bears, however, ==undergo== extreme conditions during every ==pregnancy==. Once autumn comes around, these females will dig ==maternity== dens in the snow and will remain there throughout the winter, both before and after the birth of their ==cubs==. This process ==results in== about six months of ==fasting==, where the female bears have to keep themselves and their cubs alive, ==depleting== their own calcium and ==calorie== ==reserves==. Despite this, their bones remain strong and ==dense==.
+The ==genome== of the polar bear may also provide the solution for another condition, one that particularly ==affects== our older generation: ==osteoporosis==. This is a disease where bones show ==reduced== density, usually caused by ==insufficient== exercise, reduced ==calcium== ==intake== or food ==starvation==. Bone tissue is constantly being ==remodeled==, meaning that bone is added or removed, <u>depending on</u> nutrient availability and the stress that the bone is under. Female polar bears, however, ==undergo== extreme conditions during every ==pregnancy==. Once autumn comes around, these females will dig ==maternity== dens in the snow and will remain there throughout the winter, both before and after the birth of their ==cubs==. This process <u>results in</u> about six months of ==fasting==, where the female bears have to keep themselves and their cubs alive, ==depleting== their own calcium and ==calorie== ==reserves==. Despite this, their bones remain strong and ==dense==.
 
-Physiologists Alanda Lennox and Allen Goodship found ==an explanation for== this ==paradox== in 2008. They discovered that pregnant bears were able to increase the density of their bones before they started to build dens. In addition, six months later, when they finally ==emerged from== the ==den== with their cubs, there was no ==evidence of== significant loss of bone density. ==Hibernating== brown bears do not have this ==capacity== and must therefore ==resort== to major bone reformation in the following spring. If the ==mechanism== of bone remodeling in polar bears can be understood, many ==bedridden== humans, and even astronauts, could ==potentially== benefit.
+Physiologists Alanda Lennox and Allen Goodship found <u>an explanation for</u> this ==paradox== in 2008. They discovered that pregnant bears were able to increase the density of their bones before they started to build dens. In addition, six months later, when they finally <u>emerged from</u> the ==den== with their cubs, there was no <u>evidence of</u> significant loss of bone density. ==Hibernating== brown bears do not have this ==capacity== and must therefore ==resort== to major bone reformation in the following spring. If the ==mechanism== of bone remodeling in polar bears can be understood, many ==bedridden== humans, and even astronauts, could ==potentially== benefit.
 
-The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors taken into consideration. We tend to want to protect animals we think are ==intelligent== and ==possess== emotions, such as elephants and ==primates==. Bears, ==on the other hand==, seem to be perceived as stupid and ==in many cases== violent. And yet ==anecdotal evidence== from the field challenges those ==assumptions==, suggesting for example that polar bears have good problem-solving abilities. A male bear called GoGo in Tennoji Zoo, Osaka, has even been ==observed== ==making use of== a tool to ==manipulate== his environment. The bear used a tree ==branch== on ==multiple== occasions to ==dislodge== a piece of meat hung out of his reach. Problem-solving ability has also been witnessed in wild polar bears, although not as obviously as with GoGo.
+The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors taken into consideration. We tend to want to protect animals we think are ==intelligent== and ==possess== emotions, such as elephants and ==primates==. Bears, <u>on the other hand</u>, seem to be perceived as stupid and <u>in many cases</u> violent. And yet <u>anecdotal evidence</u> from the field challenges those ==assumptions==, suggesting for example that polar bears have good problem-solving abilities. A male bear called GoGo in Tennoji Zoo, Osaka, has even been ==observed== <u>making use of</u> a tool to ==manipulate== his environment. The bear used a tree ==branch== on ==multiple== occasions to ==dislodge== a piece of meat hung out of his reach. Problem-solving ability has also been witnessed in wild polar bears, although not as obviously as with GoGo.
 
-In other studies, such as one by Alison Ames in 2008, polar bears showed ==deliberate== and focussed manipulation. For example, Ames observed bears putting ==objects== in ==piles== and then knocking them over in what appeared to be a game. The study ==demonstrates== that bears are capable of ==agile== and ==thought-out== behaviors. These examples suggest bears have greater creativity and problem-solving abilities ==than previously thought==.
+In other studies, such as one by Alison Ames in 2008, polar bears showed ==deliberate== and focussed manipulation. For example, Ames observed bears putting ==objects== in ==piles== and then knocking them over in what appeared to be a game. The study ==demonstrates== that bears are capable of ==agile== and ==thought-out== behaviors. These examples suggest bears have greater creativity and problem-solving abilities <u>than previously thought</u>.
 
-==As for== emotions, while the evidence is once again anecdotal, many bears have been seen to ==hit out at== ice and snow - seemingly out of frustration - when they have just missed out on a kill. Moreover, polar bears can form unusual relationships with other species, including playing with the dogs used to pull sleds in the Arctic. ==Remarkably==, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas to the point where they even swim together. This is even more ==astonishing== since polar bears ==are known to== actively hunt humans in the wild.
+<u>As for</u> emotions, while the evidence is once again anecdotal, many bears have been seen to <u>hit out at</u> ice and snow - seemingly out of frustration - when they have just missed out on a kill. Moreover, polar bears can form unusual relationships with other species, including playing with the dogs used to pull sleds in the Arctic. ==Remarkably==, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas to the point where they even swim together. This is even more ==astonishing== since polar bears <u>are known to</u> actively hunt humans in the wild.
 
-If climate change were to lead to their ==extinction==, this would mean ==not only== the loss of potential ==breakthroughs== in human medicine, but more importantly, the disappearance of an intelligent, ==majestic== animal.
+If climate change were to lead to their ==extinction==, this would mean <u>not only</u> the loss of potential ==breakthroughs== in human medicine, but more importantly, the disappearance of an intelligent, ==majestic== animal.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -86,39 +86,39 @@ If climate change were to lead to their ==extinction==, this would mean ==not on
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| evidence of ... | ...的证据; ...的迹象 | there was no **evidence of** significant loss of bone density | 0 |
 | anecdotal evidence | 轶事证据; 零星观察证据 | And yet **anecdotal evidence** from the field challenges those assumptions | 0 |
-| an explanation for ... | 对...的解释 | found **an explanation for** this paradox in 2008 | 0 |
 | far-reaching consequences | 深远的影响; 重大的后果 | their disappearance could have **far-reaching consequences** | 0 |
+| evidence of ... | ...的证据; ...的迹象 | there was no **evidence of** significant loss of bone density | 0 |
+| an explanation for ... | 对...的解释 | found **an explanation for** this paradox in 2008 | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | resort to ... | 诉诸 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
 | result in ... | 导致...; 造成...结果 | This process **results in** about six months of fasting | 0 |
-| hit out at ... | 猛击...; 猛烈攻击... | many bears have been seen to **hit out at** ice and snow | 0 |
 | suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
-| miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
 | emerge from ... | 从...中出现; 从...中走出 | when they finally **emerged from** the den with their cubs | 0 |
+| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
+| hit out at ... | 猛击...; 猛烈攻击... | many bears have been seen to **hit out at** ice and snow | 0 |
+| miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
 | make use of ... | 利用...; 使用... | has even been observed **making use of** a tool to manipulate his environment | 0 |
+| shed light on ... | 阐明...; 揭示... | A 2014 study by Shi Ping Liu and colleagues **sheds light on** this mystery | 0 |
+| form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |
 | be known to ... | 众所周知会...; 向来会... | polar bears **are known to** actively hunt humans in the wild | 0 |
 | be adapted to ... | 适应... | They **are** uniquely **adapted to** the extreme conditions of the Arctic Circle | 0 |
-| shed light on ... | 阐明...; 揭示... | A 2014 study by Shi Ping Liu and colleagues **sheds light on** this mystery | 0 |
 | be perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
 | be associated with ... | 与...相关; 与...有联系 | mutations of this gene **are associated with** increased risk of heart disease | 0 |
-| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
-| form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| as for ... | 至于...; 关于... | **As for** emotions, while the evidence is once again anecdotal | 0 |
-| despite ... | 尽管 ... | **Despite** this, their bones remain strong and dense. | 0 |
-| known as ... | 被称为...; 以...闻名 | found the polar bears had a gene **known as** APoB | 0 |
 | in many cases | 在许多情况下; 往往 | seem to be perceived as stupid and **in many cases** violent | 0 |
-| depending on ... | 取决于...; 视...而定 | bone is added or removed, **depending on** nutrient availability | 0 |
 | on the other hand | 另一方面 | Bears, **on the other hand**, seem to be perceived as stupid | 0 |
 | out of frustration | 出于挫败感 | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly **out of frustration** - when they have just missed out on a kill. | 0 |
 | on multiple occasions | 多次 | The bear used a tree branch **on multiple occasions** to dislodge a piece of meat hung out of his reach. | 0 |
+| as for ... | 至于...; 关于... | **As for** emotions, while the evidence is once again anecdotal | 0 |
+| despite ... | 尽管 ... | **Despite** this, their bones remain strong and dense. | 0 |
 | to the point where ... | 到了 ... 的地步 | Remarkably, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas **to the point where** they even swim together. | 0 |
+| known as ... | 被称为...; 以...闻名 | found the polar bears had a gene **known as** APoB | 0 |
+| depending on ... | 取决于...; 视...而定 | bone is added or removed, **depending on** nutrient availability | 0 |
 | than previously thought | 比先前认为的; 超出以往认知 | bears have greater creativity and problem-solving abilities **than previously thought** | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |

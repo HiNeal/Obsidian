@@ -1,24 +1,24 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/==The return of== the huarango/audio/The return of the huarango.mp3]]
+![[20. resource/06. reading/05. 问题方案/<u>The return of</u> the huarango/audio/The return of the huarango.mp3]]
 
 The ==arid== ==valleys== of southern Peru are welcoming the return of a native plant.
 
-The south coast of Peru is a narrow, 2,000-kilometre-long strip of desert ==squeezed between== the Andes and the Pacific Ocean. It is also one of the most ==fragile== ==ecosystems== on Earth. It hardly ever rains there, and the only ==year-round== source of water is located tens of metres ==below the surface==. ==This is why== the huarango tree is so suited to life there: it has the longest roots of any tree in the world. They ==stretch== down 50–80 metres and, ==as well as== sucking up water for the tree, they bring it into the higher subsoil, creating a water source for other plant life.
+The south coast of Peru is a narrow, 2,000-kilometre-long strip of desert <u>squeezed between</u> the Andes and the Pacific Ocean. It is also one of the most ==fragile== ==ecosystems== on Earth. It hardly ever rains there, and the only ==year-round== source of water is located tens of metres <u>below the surface</u>. <u>This is why</u> the huarango tree is so suited to life there: it has the longest roots of any tree in the world. They ==stretch== down 50–80 metres and, <u>as well as</u> sucking up water for the tree, they bring it into the higher subsoil, creating a water source for other plant life.
 
-Dr David Beresford-Jones, archaeobotanist at Cambridge University, has been studying the role of the huarango tree in landscape change in the Lower Ica Valley in southern Peru. He believes the huarango was key to the ancient people's diet and, because it could reach deep water sources, it allowed local people to withstand years of drought when their other ==crops== failed. But over the centuries huarango trees were gradually ==replaced with== crops. Cutting down native ==woodland== ==leads to== ==erosion==, as there is nothing to ==keep the soil in place==. So when the huarangos go, the land turns into a desert. Nothing grows at all in the Lower Ica Valley now.
+Dr David Beresford-Jones, archaeobotanist at Cambridge University, has been studying the role of the huarango tree in landscape change in the Lower Ica Valley in southern Peru. He believes the huarango was key to the ancient people's diet and, because it could reach deep water sources, it allowed local people to withstand years of drought when their other ==crops== failed. But over the centuries huarango trees were gradually <u>replaced with</u> crops. Cutting down native ==woodland== <u>leads to</u> ==erosion==, as there is nothing to <u>keep the soil in place</u>. So when the huarangos go, the land turns into a desert. Nothing grows at all in the Lower Ica Valley now.
 
-For centuries the huarango tree ==was vital to== the people of the neighbouring Middle Ica Valley too. They grew vegetables under it and ate products made from its seed pods. Its leaves and ==bark== were used for herbal ==remedies==, while its ==branches== were used for ==charcoal== for cooking and heating, and its ==trunk== was used to build houses. But now it is disappearing ==rapidly==. ==The majority of== the huarango forests in the valley have already been cleared for ==fuel== and agriculture – ==initially==, these were ==smallholdings==, but now they're huge farms producing crops for the international market.
+For centuries the huarango tree <u>was vital to</u> the people of the neighbouring Middle Ica Valley too. They grew vegetables under it and ate products made from its seed pods. Its leaves and ==bark== were used for herbal ==remedies==, while its ==branches== were used for ==charcoal== for cooking and heating, and its ==trunk== was used to build houses. But now it is disappearing ==rapidly==. <u>The majority of</u> the huarango forests in the valley have already been cleared for ==fuel== and agriculture – ==initially==, these were ==smallholdings==, but now they're huge farms producing crops for the international market.
 
-'Of the forests that were here 1,000 years ago, 99 per cent have already gone,' says ==botanist== Oliver Whaley from Kew Gardens in London, who, ==together with== ethnobotanist Dr William Milliken, is running a pioneering project to protect and restore the rapidly disappearing habitat. In order to succeed, Whaley needs to get the local people on board, and that has meant overcoming local prejudices. 'Increasingly aspirational communities think that if you plant food trees in your home or street, it shows you are poor, and still need to grow your own food,' he says. In order to stop the Middle Ica Valley ==going the same way as== the Lower Ica Valley, Whaley is encouraging locals to love the huarangos again. 'It's ==a process of== cultural resuscitation,' he says. He has already set up a huarango festival to ==reinstate== a sense of pride in their eco-heritage, and has helped local schoolchildren plant thousands of trees.
+'Of the forests that were here 1,000 years ago, 99 per cent have already gone,' says ==botanist== Oliver Whaley from Kew Gardens in London, who, <u>together with</u> ethnobotanist Dr William Milliken, is running a pioneering project to protect and restore the rapidly disappearing habitat. In order to succeed, Whaley needs to get the local people on board, and that has meant overcoming local prejudices. 'Increasingly aspirational communities think that if you plant food trees in your home or street, it shows you are poor, and still need to grow your own food,' he says. In order to stop the Middle Ica Valley <u>going the same way as</u> the Lower Ica Valley, Whaley is encouraging locals to love the huarangos again. 'It's <u>a process of</u> cultural resuscitation,' he says. He has already set up a huarango festival to ==reinstate== a sense of pride in their eco-heritage, and has helped local schoolchildren plant thousands of trees.
 
-'In order to ==get people interested in== habitat ==restoration==, you need to plant a tree that is useful to them,' says Whaley. So, he has been working with local families to attempt to create a ==sustainable== income from the huarangos by turning their products into foodstuffs. 'Boil up the beans and you get this ==thick== brown ==syrup== like ==molasses==. You can also use it in drinks, soups or ==stews==.' The pods can be ground into ==flour== to make cakes, and the seeds ==roasted== into a sweet, chocolatey 'coffee'. 'It's packed full of vitamins and minerals,' Whaley says.
+'In order to <u>get people interested in</u> habitat ==restoration==, you need to plant a tree that is useful to them,' says Whaley. So, he has been working with local families to attempt to create a ==sustainable== income from the huarangos by turning their products into foodstuffs. 'Boil up the beans and you get this ==thick== brown ==syrup== like ==molasses==. You can also use it in drinks, soups or ==stews==.' The pods can be ground into ==flour== to make cakes, and the seeds ==roasted== into a sweet, chocolatey 'coffee'. 'It's packed full of vitamins and minerals,' Whaley says.
 
-And some farmers are already planting huarangos. Alberto Benevides, owner of Ica Valley's only ==certified== organic farm, which Whaley helped set up, has been planting the tree for 13 years. He produces syrup and flour, and sells these products at an organic farmers' market in Lima. His farm is relatively small and doesn't yet ==provide him with== enough to live on, but he hopes this will change. 'The organic market is growing rapidly in Peru,' Benevides says. 'I am investing in the future.'
+And some farmers are already planting huarangos. Alberto Benevides, owner of Ica Valley's only ==certified== organic farm, which Whaley helped set up, has been planting the tree for 13 years. He produces syrup and flour, and sells these products at an organic farmers' market in Lima. His farm is relatively small and doesn't yet <u>provide him with</u> enough to live on, but he hopes this will change. 'The organic market is growing rapidly in Peru,' Benevides says. 'I am investing in the future.'
 
-But even if Whaley can convince the local people to ==fall in love with== the huarango again, there is still ==the threat of== the larger farms. Some of these cut across the forests and break up the ==corridors== that allow the essential movement of ==mammals==, birds and ==pollen== up and down the narrow forest strip. In the hope of ==counteracting== this, he's persuading farmers to let him plant forest corridors on their land. He believes the extra woodland will also benefit the farms by reducing their water usage through a lowering of ==evaporation== and providing ==a refuge for== bio-control insects.
+But even if Whaley can convince the local people to <u>fall in love with</u> the huarango again, there is still <u>the threat of</u> the larger farms. Some of these cut across the forests and break up the ==corridors== that allow the essential movement of ==mammals==, birds and ==pollen== up and down the narrow forest strip. In the hope of ==counteracting== this, he's persuading farmers to let him plant forest corridors on their land. He believes the extra woodland will also benefit the farms by reducing their water usage through a lowering of ==evaporation== and providing <u>a refuge for</u> bio-control insects.
 
-'If we can record ==biodiversity== and see how it all works, then we're in a good position to move on from there. Desert habitats can reduce down to very little,' Whaley explains. 'It's not like a rainforest that needs to have this huge ==expanse==. Life has always been confined to corridors and islands here. If you just have a few trees left, the population can grow up quickly because it's used to exploiting water when it arrives.' He ==sees his project as== a model that ==has the potential to== ==be rolled out== across other arid areas around the world. 'If we can do it here, in the most fragile system on Earth, then that's a real message of hope for lots of places, including Africa, where there is drought and they just ==can't afford to== wait for rain.'
+'If we can record ==biodiversity== and see how it all works, then we're in a good position to move on from there. Desert habitats can reduce down to very little,' Whaley explains. 'It's not like a rainforest that needs to have this huge ==expanse==. Life has always been confined to corridors and islands here. If you just have a few trees left, the population can grow up quickly because it's used to exploiting water when it arrives.' He <u>sees his project as</u> a model that <u>has the potential to</u> <u>be rolled out</u> across other arid areas around the world. 'If we can do it here, in the most fragile system on Earth, then that's a real message of hope for lots of places, including Africa, where there is drought and they just <u>can't afford to</u> wait for rain.'
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -76,36 +76,36 @@ But even if Whaley can convince the local people to ==fall in love with== the hu
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| lead to ... | 导致...; 引发... | Cutting down native woodland **leads to** erosion | 0 |
+| turn into ... | 变成 ... | So when the huarangos go, the land **turns into** a desert. | 0 |
+| invest in ... | 投资 ... | His farm is relatively small and doesn't yet provide him with enough to live on, but he hopes this will change. 'The organic market is growing rapidly in Peru,' Benevides says. 'I am **investing in** the future.' | 0 |
+| cut across ... | 横穿 ... | Some of these **cut across** the forests and break up the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 1 |
 | suck up | 吸入 | They stretch down 50–80 metres and, as well as **sucking up** water for the tree, they bring it into the higher subsoil, creating a water source for other plant life. | 0 |
 | boil up | 煮沸 | So, he has been working with local families to attempt to create a sustainable income from the huarangos by turning their products into foodstuffs. '**Boil up** the beans and you get this thick brown syrup like molasses. | 0 |
 | break up | 割裂 ... | Some of these cut across the forests and **break up** the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 0 |
-| lead to ... | 导致...; 引发... | Cutting down native woodland **leads to** erosion | 0 |
 | stretch down | 向下延伸 | They **stretch down** 50–80 metres and, as well as sucking up water for the tree, they bring it into the higher subsoil, creating a water source for other plant life. | 0 |
-| turn into ... | 变成 ... | So when the huarangos go, the land **turns into** a desert. | 0 |
-| invest in ... | 投资 ... | His farm is relatively small and doesn't yet provide him with enough to live on, but he hopes this will change. 'The organic market is growing rapidly in Peru,' Benevides says. 'I am **investing in** the future.' | 0 |
-| be rolled out | 被推广; 被正式推出; 全面铺开 | has the potential to **be rolled out** across other arid areas | 0 |
-| cut across ... | 横穿 ... | Some of these **cut across** the forests and break up the corridors that allow the essential movement of mammals, birds and pollen up and down the narrow forest strip. | 1 |
-| be vital to ... | 对...至关重要 | the huarango tree **was vital to** the people | 0 |
-| get ... on board | 争取 ... 参与或支持 | In order to succeed, Whaley needs to **get the local people on board**, and that has meant overcoming local prejudices. | 0 |
-| be suited to ... | 适合 ... 的 | This is why the huarango tree is so **suited to** life there: it has the longest roots of any tree in the world. | 0 |
-| keep ... in place | 使...固定在原位; 使...保持稳定 | nothing to **keep** the soil **in place** | 0 |
-| be confined to ... | 局限于 ... 的 | Life has always been **confined to** corridors and islands here. | 0 |
-| be replaced with ... | 被...取代; 被替换为... | huarango trees **were** gradually **replaced with** crops | 0 |
-| cannot afford to ... | 承担不起...; 禁不起... | they just **can't afford to** wait for rain | 0 |
-| be packed full of ... | 塞满 ... 的 | You can also use it in drinks, soups or stews.' The pods can be ground into flour to make cakes, and the seeds roasted into a sweet, chocolatey 'coffee'. 'It's **packed full of** vitamins and minerals,' Whaley says. | 0 |
 | fall in love with ... | 爱上...; 开始喜爱... | convince the local people to **fall in love with** the huarango again | 0 |
+| cannot afford to ... | 承担不起...; 禁不起... | they just **can't afford to** wait for rain | 0 |
 | go the same way as ... | 步...的后尘; 走上与...相同的道路 | stop the Middle Ica Valley **going the same way as** the Lower Ica Valley | 0 |
 | have the potential to ... | 有潜力...; 有可能... | a model that **has the potential to** be rolled out | 0 |
+| get ... on board | 争取 ... 参与或支持 | In order to succeed, Whaley needs to **get the local people on board**, and that has meant overcoming local prejudices. | 0 |
+| keep ... in place | 使...固定在原位; 使...保持稳定 | nothing to **keep** the soil **in place** | 0 |
+| be rolled out | 被推广; 被正式推出; 全面铺开 | has the potential to **be rolled out** across other arid areas | 0 |
+| be confined to ... | 局限于 ... 的 | Life has always been **confined to** corridors and islands here. | 0 |
+| be replaced with ... | 被...取代; 被替换为... | huarango trees **were** gradually **replaced with** crops | 0 |
+| be packed full of ... | 塞满 ... 的 | You can also use it in drinks, soups or stews.' The pods can be ground into flour to make cakes, and the seeds roasted into a sweet, chocolatey 'coffee'. 'It's **packed full of** vitamins and minerals,' Whaley says. | 0 |
+| be vital to ... | 对...至关重要 | the huarango tree **was vital to** the people | 0 |
+| be suited to ... | 适合 ... 的 | This is why the huarango tree is so **suited to** life there: it has the longest roots of any tree in the world. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| as well as ... | 除了...之外; 以及... | **as well as** sucking up water for the tree | 0 |
 | below the surface | 在地表以下; 在表面之下 | tens of metres **below the surface** | 0 |
+| as well as ... | 除了...之外; 以及... | **as well as** sucking up water for the tree | 0 |
 | together with ... | 连同...; 与...一起 | who, **together with** ethnobotanist Dr William Milliken, is running a pioneering project | 0 |
-| over the centuries | 历经数百年 | But **over the centuries** huarango trees were gradually replaced with crops. | 0 |
 | in the hope of ... | 希望 ... | **In the hope of** counteracting this, he's persuading farmers to let him plant forest corridors on their land. | 0 |
-| the majority of ... | 大多数...; 绝大多数... | **The majority of** the huarango forests in the valley | 0 |
 | squeezed between ... | 夹在...之间的 | a narrow, 2,000-kilometre-long strip of desert **squeezed between** the Andes and the Pacific Ocean | 0 |
+| over the centuries | 历经数百年 | But **over the centuries** huarango trees were gradually replaced with crops. | 0 |
+| the majority of ... | 大多数...; 绝大多数... | **The majority of** the huarango forests in the valley | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

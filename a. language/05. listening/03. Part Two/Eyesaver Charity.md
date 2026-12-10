@@ -6,7 +6,7 @@ Hello, everyone. Thanks for ==attending== tonight's ==event==. Let me start with
 
 Eye Saver was founded by a retired optometrist, Timothy Gaines. I have spent much of my working life at Eye Saver.
 
-I am sixty years old now, and I started working for this organization fifteen years ago when I left a corporate position to help people with eye problems. Now our charity has been helping people for ==three decades==.
+I am sixty years old now, and I started working for this organization fifteen years ago when I left a corporate position to help people with eye problems. Now our charity has been helping people for <u>three decades</u>.
 
 You may know that we are now doing ==various== other things to help people with eye problems. That includes medications for children with eye diseases and ==operational== help to those in the public who have eye problems.
 
@@ -36,7 +36,7 @@ Meanwhile, some of our staff has been sent to this organization for some special
 
 Also, we have had a long time cooperation with Sam's Eye Care Institution. Our relationship with it has given us the opportunity to link with many different academic institutions, including colleges and universities with good ==reputation==.
 
-And we have a similar friendship with a group called Youth Health. Our connection with that group allows us to link directly with young kids since this is a crucial stage in their growth. We plan to contact with some colleges and hope that with their help, more college students could get to know our program. So as you can see, we have all bases covered in linking with students as we have affiliations directly with both administrators and the students themselves. Thank you so much for your attention today. As we try to ==stamp out== eye problems, we will appreciate your donations, no matter how large or how small. We believe with our efforts, the world will be a ==brighter== and more beautiful...
+And we have a similar friendship with a group called Youth Health. Our connection with that group allows us to link directly with young kids since this is a crucial stage in their growth. We plan to contact with some colleges and hope that with their help, more college students could get to know our program. So as you can see, we have all bases covered in linking with students as we have affiliations directly with both administrators and the students themselves. Thank you so much for your attention today. As we try to <u>stamp out</u> eye problems, we will appreciate your donations, no matter how large or how small. We believe with our efforts, the world will be a ==brighter== and more beautiful...
 
 # 单词
 

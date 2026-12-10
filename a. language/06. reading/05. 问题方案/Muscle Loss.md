@@ -1,20 +1,20 @@
 # 原文
 
-(A) For people ==confined to== bed for long periods of time, or for astronauts in microgravity, muscle wasting is a serious problem. Wasting, or ==atrophy==, is a ==symptom== ==not only== of ==disuse== and injury, but of many diseases, including ==kidney== failure, cancer and AIDS. ==Once== enough muscle has been lost, ==a vicious cycle== ==sets in== as exercise becomes increasingly difficult, which ==in turn== leads to disuse and further atrophy.
+(A) For people <u>confined to</u> bed for long periods of time, or for astronauts in microgravity, muscle wasting is a serious problem. Wasting, or ==atrophy==, is a ==symptom== <u>not only</u> of ==disuse== and injury, but of many diseases, including ==kidney== failure, cancer and AIDS. ==Once== enough muscle has been lost, <u>a vicious cycle</u> <u>sets in</u> as exercise becomes increasingly difficult, which <u>in turn</u> leads to disuse and further atrophy.
 
-(B) Despite more than three decades of research into ==alternatives==, the only way to stop such ==patients== losing muscle is a long course of ==physiotherapy== involving weight-bearing exercise, but this ==is of little use to== the weakest and sickest—and in most cases, starts only after wasting has already set in. The use of ==anabolic== ==steroids== is being explored for some conditions. But these compounds have a huge range of effects on the body besides promoting muscle growth, some of them undesirable, and only ==appear== to work well in ==conjunction== with exercise.
+(B) Despite more than three decades of research into ==alternatives==, the only way to stop such ==patients== losing muscle is a long course of ==physiotherapy== involving weight-bearing exercise, but this <u>is of little use to</u> the weakest and sickest—and in most cases, starts only after wasting has already set in. The use of ==anabolic== ==steroids== is being explored for some conditions. But these compounds have a huge range of effects on the body besides promoting muscle growth, some of them undesirable, and only ==appear== to work well in ==conjunction== with exercise.
 
-(C) Alfred Goldberg, a cell biologist at Harvard University, began studying muscle atrophy in the late 1960s. What he and others discovered was that, ==rather than== being a passive side effect of disuse or disease, muscle wasting is an active process controlled by a complex genetic pathway. So, if someone found out how it was turned on, it ought to be possible to turn it off. “Back then we didn't know the ==pathway== for muscle breakdown,” says Goldberg, “but about five years ago our work showed that ==no matter what== the trigger—disuse, ==metabolic== disease or fasting—the same biochemical programme is responsible.”
+(C) Alfred Goldberg, a cell biologist at Harvard University, began studying muscle atrophy in the late 1960s. What he and others discovered was that, <u>rather than</u> being a passive side effect of disuse or disease, muscle wasting is an active process controlled by a complex genetic pathway. So, if someone found out how it was turned on, it ought to be possible to turn it off. “Back then we didn't know the ==pathway== for muscle breakdown,” says Goldberg, “but about five years ago our work showed that <u>no matter what</u> the trigger—disuse, ==metabolic== disease or fasting—the same biochemical programme is responsible.”
 
-(D) The process involves the ==ubiquitin-proteasome== pathway (UPP), the ==disposal== ==machinery== used to ==break down== unwanted proteins in the cell (New Scientist, 17 December 2005, p. 36). Once the system has been activated, ubiquitin “destroy me” labels are added to muscle ==proteins==. This breaks down the muscle ==filaments== within cells, but does not change the number of muscle cells. Instead, they become thinner and weaker. Further studies showed that at least 90 genes ==are involved in== atrophy; Goldberg calls them “atrogenes.” Although it is still unknown which of these genes triggers atrophy, it soon became clear that two of them ==are essential to== the process. Atrogin1 and muRF1 were first described in 2001 and are the only two ==atrogenes== active only during muscle atrophy. They code for ubiquitin ==ligases==, the ==enzymes== that attach the “destroy me” labels to proteins. The genes are barely active in normal muscle, but expression levels shoot up in sick animals. Knock out either, and muscle wasting ==all but== stops.
+(D) The process involves the ==ubiquitin-proteasome== pathway (UPP), the ==disposal== ==machinery== used to <u>break down</u> unwanted proteins in the cell (New Scientist, 17 December 2005, p. 36). Once the system has been activated, ubiquitin “destroy me” labels are added to muscle ==proteins==. This breaks down the muscle ==filaments== within cells, but does not change the number of muscle cells. Instead, they become thinner and weaker. Further studies showed that at least 90 genes <u>are involved in</u> atrophy; Goldberg calls them “atrogenes.” Although it is still unknown which of these genes triggers atrophy, it soon became clear that two of them <u>are essential to</u> the process. Atrogin1 and muRF1 were first described in 2001 and are the only two ==atrogenes== active only during muscle atrophy. They code for ubiquitin ==ligases==, the ==enzymes== that attach the “destroy me” labels to proteins. The genes are barely active in normal muscle, but expression levels shoot up in sick animals. Knock out either, and muscle wasting <u>all but</u> stops.
 
-(E) An experiment was ==conducted== on a “superboy” who was normal at birth, lacking fat; by the age of five, he was excellent at weightlifting, lifting ==as much as== three kilograms. The scientists found that this is ==closely related== to his mother, who is a professional runner, and that his extended family has unusually strong abilities. The boy's condition is caused by ==a lack of== ==myostatin==, a protein that normally limits muscle growth. Without it, muscles grow far larger and stronger than usual. But the drug can have a temporary effect.
+(E) An experiment was ==conducted== on a “superboy” who was normal at birth, lacking fat; by the age of five, he was excellent at weightlifting, lifting <u>as much as</u> three kilograms. The scientists found that this is <u>closely related</u> to his mother, who is a professional runner, and that his extended family has unusually strong abilities. The boy's condition is caused by <u>a lack of</u> ==myostatin==, a protein that normally limits muscle growth. Without it, muscles grow far larger and stronger than usual. But the drug can have a temporary effect.
 
-(F) There are still many gaps to be filled in, but those in the field agree that the question is ==no longer== if we can develop anti-wasting ==treatments==, but when. As researchers ==close in on== this target, excitement is ==mounting== about exactly what such treatments could achieve. Patients due to be confined to bed for more than a few days could be given the drug as soon as they begin bed rest to prevent muscle loss that would otherwise slow their recovery. ==Weaning== patients off ==respirators== would become easier as doctors could prevent wasting of the diaphragm. Disease need no longer lead to weakness, and broken bones would not mean long and painful physiotherapy sessions to rebuild muscle strength. And since loss of muscle mass is a major reason why we grow frail with age, an anti-wasting drug could keep older people on their feet and living independently for longer.
+(F) There are still many gaps to be filled in, but those in the field agree that the question is <u>no longer</u> if we can develop anti-wasting ==treatments==, but when. As researchers <u>close in on</u> this target, excitement is ==mounting== about exactly what such treatments could achieve. Patients due to be confined to bed for more than a few days could be given the drug as soon as they begin bed rest to prevent muscle loss that would otherwise slow their recovery. ==Weaning== patients off ==respirators== would become easier as doctors could prevent wasting of the diaphragm. Disease need no longer lead to weakness, and broken bones would not mean long and painful physiotherapy sessions to rebuild muscle strength. And since loss of muscle mass is a major reason why we grow frail with age, an anti-wasting drug could keep older people on their feet and living independently for longer.
 
-(G) ==The prospect of== preventing atrophy is also of great interest to NASA, particularly ==in view of== its much talked-about ==mission== to Mars. ==By the time== ==astronauts== reach the Red Planet, they can expect to lose up to 25 per cent of their ==muscle mass== and be ==too weak to== walk, ==let alone== put on a space ==suit== and carry out ==repairs==. That is why Goldberg's work is funded by the National Space Biomedical Research Institute in Houston, Texas, set up by NASA.
+(G) <u>The prospect of</u> preventing atrophy is also of great interest to NASA, particularly <u>in view of</u> its much talked-about ==mission== to Mars. <u>By the time</u> ==astronauts== reach the Red Planet, they can expect to lose up to 25 per cent of their <u>muscle mass</u> and be <u>too weak to</u> walk, <u>let alone</u> put on a space ==suit== and carry out ==repairs==. That is why Goldberg's work is funded by the National Space Biomedical Research Institute in Houston, Texas, set up by NASA.
 
-(H) While there are ==valid== medical and space applications for anti-wasting drugs, as a safer alternative to ==steroids== they will inevitably be hugely tempting for ==athletes== too, not to mention the lazy as well. Although Goldberg ==is keen to== point out that helping cheats and couch potatoes is not the focus of his work, he admits that it will undoubtedly happen sooner or later.
+(H) While there are ==valid== medical and space applications for anti-wasting drugs, as a safer alternative to ==steroids== they will inevitably be hugely tempting for ==athletes== too, not to mention the lazy as well. Although Goldberg <u>is keen to</u> point out that helping cheats and couch potatoes is not the focus of his work, he admits that it will undoubtedly happen sooner or later.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -61,38 +61,38 @@
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | muscle mass | 肌肉量 | they can expect to lose up to 25 per cent of their **muscle mass** and be too weak to walk | 3 |
-| a lack of ... | 缺乏...; 缺少... | caused by **a lack of** myostatin | 0 |
 | a vicious cycle | 恶性循环 | **a vicious cycle** sets in as exercise becomes increasingly difficult | 0 |
+| a lack of ... | 缺乏...; 缺少... | caused by **a lack of** myostatin | 0 |
 | the prospect of ... | ...的前景; ...的可能性 | **The prospect of** preventing atrophy is also of great interest to NASA | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | set in | （不良状态）开始; 到来; 形成 | a vicious cycle **sets in** as exercise becomes increasingly difficult | 0 |
 | break down ... | 分解...; 消除... | the disposal machinery used to **break down** unwanted proteins | 0 |
-| be keen to ... | 急切想...; 热衷于... | Although Goldberg **is keen to** point out that | 0 |
 | close in on ... | 逼近...; 逐步接近... | As researchers **close in on** this target | 0 |
-| be involved in ... | 参与...; 与...有关 | at least 90 genes **are involved in** atrophy | 0 |
-| be essential to ... | 对...至关重要; 是...所必需的 | two of them **are essential to** the process | 0 |
 | closely related to ... | 与 ... 密切相关的 | The scientists found that this is **closely related to** his mother, who is a professional runner | 3 |
+| be involved in ... | 参与...; 与...有关 | at least 90 genes **are involved in** atrophy | 0 |
+| be keen to ... | 急切想...; 热衷于... | Although Goldberg **is keen to** point out that | 0 |
+| be essential to ... | 对...至关重要; 是...所必需的 | two of them **are essential to** the process | 0 |
 | be of little use to ... | 对...几乎没有用处 | this **is of little use to** the weakest and sickest | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in turn | 转而; 反过来 | which **in turn** leads to disuse and further atrophy | 0 |
-| all but ... | 几乎; 差点就... | and muscle wasting **all but** stops | 0 |
-| let alone ... | 更不用说... | too weak to walk, **let alone** put on a space suit | 0 |
-| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
 | in view of ... | 鉴于 ... | The prospect of preventing atrophy is also of great interest to NASA, particularly **in view of** its much talked-about mission to Mars. | 3 |
 | by the time ... | 到 ... 的时候 | **By the time** astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass | 2 |
-| confined to ... | 被局限于...; 受限于... | For people **confined to** bed for long periods of time | 0 |
 | rather than ... | 而不是... | **rather than** being a passive side effect of disuse or disease | 0 |
 | no matter what ... | 无论什么...; 不管何种... | **no matter what** the trigger—disuse, metabolic disease or fasting | 0 |
+| confined to ... | 被局限于...; 受限于... | For people **confined to** bed for long periods of time | 0 |
+| all but ... | 几乎; 差点就... | and muscle wasting **all but** stops | 0 |
+| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
+| let alone ... | 更不用说... | too weak to walk, **let alone** put on a space suit | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| no longer AAA, but BBB | 不再是AAA, 而是BBB | the question is **no longer** if we can develop anti-wasting treatments, **but** when | 0 |
 | too AAA to BBB | 太AAA而不能BBB | be **too** weak **to** walk | 0 |
 | not only AAA, but BBB | 不仅AAA, 而且BBB | a symptom **not only** of disuse and injury, **but** of many diseases | 0 |
-| no longer AAA, but BBB | 不再是AAA, 而是BBB | the question is **no longer** if we can develop anti-wasting treatments, **but** when | 0 |
 
 # 同义改写
 

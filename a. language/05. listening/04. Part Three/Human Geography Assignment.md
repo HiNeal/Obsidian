@@ -2,9 +2,9 @@
 
 ![[20. resource/05. listening/04. Part Three/Human Geography Assignment/audio/剑雅20-Test2-Part3.mp3]]
 
-Colin, I'm really struggling to think of a topic for our ==human geography== assignment.
+Colin, I'm really struggling to think of a topic for our <u>human geography</u> assignment.
 
-Me too, Rosie. I'll tell you what, let's think about the different aspects of human geography, and see if we can ==narrow the topic down a bit== to help us decide.
+Me too, Rosie. I'll tell you what, let's think about the different aspects of human geography, and see if we can <u>narrow the topic down a bit</u> to help us decide.
 
 OK. So one aspect is population. That would be all about population density and migration and so on. Lots of facts and statistics … Maybe a bit boring?
 
@@ -12,15 +12,15 @@ Yeah, but quite ==straightforward== to find on the internet.
 
 Suppose so. How about health? I'd never thought about the links between that and geography until Professor Lee gave us that lecture on cholera.
 
-How in the nineteenth century a physician used street plans and plans of water supplies to find the source of a ==cholera epidemic==.
+How in the nineteenth century a physician used street plans and plans of water supplies to find the source of a <u>cholera epidemic</u>.
 
 Yes – ==fascinating==, wasn't it?
 
 Or we could do something more ==general== – like economies.
 
-So how ==financial and commercial factors== are linked to the physical environment?
+So how <u>financial and commercial factors</u> are linked to the physical environment?
 
-Yeah. I thought that ==had been taken off the syllabus== for this year.
+Yeah. I thought that <u>had been taken off the syllabus</u> for this year.
 
 Has it?
 
@@ -44,13 +44,13 @@ So what are we going to do our assignment on? I'll tell you what, one of the pos
 
 OK, good idea, Rosie. Let's do that. I love living in a big city, but of course there are problems.
 
-Things like ==theft and robbery==?
+Things like <u>theft and robbery</u>?
 
 Yes, but where I come from, that's linked to another more serious issue, which is that a lot of people don't have jobs. That's getting worse and worse. And we also still have quite a lot of people who are homeless, though that's not quite so bad as it was.
 
-It'd be nice to talk about some positive developments. Like some of the new developments ==on the outskirts of cities==.
+It'd be nice to talk about some positive developments. Like some of the new developments <u>on the outskirts of cities</u>.
 
-Yeah. They've opened some ==massive new shopping centres== outside my city.
+Yeah. They've opened some <u>massive new shopping centres</u> outside my city.
 
 Yeah, the same with mine – but it's meant a lot of the shops in the city centre are closing down. But the outskirts are ideal for buildings that need a lot of space, like for ==conferences==. They've opened a couple of big ones.
 
@@ -70,11 +70,11 @@ Have you read about Masdar City?
 
 In Abu Dhabi? Yes, it was designed to be a green city, wasn't it? That might be a good example of a city which set out to depend entirely on ==renewable== energy.
 
-Yes, we should say something about that. It was designed to be ==totally pedestrianised== too, wasn't it, with the transport underground.
+Yes, we should say something about that. It was designed to be <u>totally pedestrianised</u> too, wasn't it, with the transport underground.
 
 Yes, and they had big plans for recycling to reduce waste to the lowest possible level. But let's stick to talking about power sources.
 
-Then there's that ecotown in England, Greenhill Abbots. It set out to conform to ==the usual principles== – ==sustainability== and so on. A lot of people were against it at first; they said the plans were unrealistic. I'm not sure how far they've got with it – I'll check.
+Then there's that ecotown in England, Greenhill Abbots. It set out to conform to <u>the usual principles</u> – ==sustainability== and so on. A lot of people were against it at first; they said the plans were unrealistic. I'm not sure how far they've got with it – I'll check.
 
 Right. So it looks as …
 

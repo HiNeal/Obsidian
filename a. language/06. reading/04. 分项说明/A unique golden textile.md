@@ -4,17 +4,17 @@
 
 A two-man project to use spider silk is ==achieved== after 4 years
 
-A A rare ==textile== made from the silk of more than a million wild spiders has been on display at the American Museum of Natural History in New York City. To produce this golden cloth, 70 people ==spent four years collecting== golden-orb spiders from telephone ==poles== in Madagascar, while another ==dozen== workers carefully ==extracted== about 80 ==feet== of silk ==filament== from each of the ==arachnids==. The resulting 11-foot-by-4-foot textile is the only large piece of cloth made from natural spider silk in the world today.
+A A rare ==textile== made from the silk of more than a million wild spiders has been on display at the American Museum of Natural History in New York City. To produce this golden cloth, 70 people <u>spent four years collecting</u> golden-orb spiders from telephone ==poles== in Madagascar, while another ==dozen== workers carefully ==extracted== about 80 ==feet== of silk ==filament== from each of the ==arachnids==. The resulting 11-foot-by-4-foot textile is the only large piece of cloth made from natural spider silk in the world today.
 
-B Spider silk is very ==elastic== and strong ==compared with== steel or Kevlar, said textile ==expert== Simon Peers, who co-led the project. Kevlar is a lightweight ==synthetic== fabric, chemically ==related to== nylon, that is used in bullet-proof vests. Kevlar is ==resistant== to wear, ==tear== and heat and has virtually no melting point. But the ==tensile== strength of spider silk is even greater than Kevlar's ==aramid== filaments and higher than that of high-grade steel. Most importantly, spider silk is extremely lightweight: a ==strand== long enough to circle the Earth would weigh less than 500 grams (18 oz). It is also especially ==ductile==, able to ==stretch== up to 140 percent of its length without breaking and to ==retain== its strength below –40 °C, giving it ==toughness== ==equal to== that of leading ==commercial== fibres.
+B Spider silk is very ==elastic== and strong <u>compared with</u> steel or Kevlar, said textile ==expert== Simon Peers, who co-led the project. Kevlar is a lightweight ==synthetic== fabric, chemically <u>related to</u> nylon, that is used in bullet-proof vests. Kevlar is ==resistant== to wear, ==tear== and heat and has virtually no melting point. But the ==tensile== strength of spider silk is even greater than Kevlar's ==aramid== filaments and higher than that of high-grade steel. Most importantly, spider silk is extremely lightweight: a ==strand== long enough to circle the Earth would weigh less than 500 grams (18 oz). It is also especially ==ductile==, able to ==stretch== up to 140 percent of its length without breaking and to ==retain== its strength below –40 °C, giving it ==toughness== <u>equal to</u> that of leading ==commercial== fibres.
 
-C Researchers have long been ==intrigued== by the unique properties of spider silk. Unfortunately, spider silk is extremely hard to mass-produce. Unlike silkworms—easy to raise ==in captivity==—spiders have a ==habit== of biting off each other's heads when ==housed== together. According to Peers, there is intensive research worldwide ==aimed at== ==replicating== spider-silk tensile properties ==for use in== medicine and industry, but no-one has yet ==reproduced== all the qualities of natural silk.
+C Researchers have long been ==intrigued== by the unique properties of spider silk. Unfortunately, spider silk is extremely hard to mass-produce. Unlike silkworms—easy to raise <u>in captivity</u>—spiders have a ==habit== of biting off each other's heads when ==housed== together. According to Peers, there is intensive research worldwide <u>aimed at</u> ==replicating== spider-silk tensile properties <u>for use in</u> medicine and industry, but no-one has yet ==reproduced== all the qualities of natural silk.
 
-D Peers ==conceived the idea of== ==weaving== spider silk after reading about French ==missionary== Jacob Paul Camboué, who worked with spiders in Madagascar during the 1880s and 1890s. Camboué built a small hand-driven machine to ==extract silk from== up to 24 spiders ==at once==, without harming them: the spiders were briefly ==restrained==, their silk collected, then ==released==. Peers built ==a replica of== this 24-spider "silking" machine, said co-leader Nicholas Godley. As a test the pair collected about 20 spiders. "When we stuck them in the machine and started turning it, ==lo and behold==, this beautiful gold-coloured silk started coming out," Godley recalled.
+D Peers <u>conceived the idea of</u> ==weaving== spider silk after reading about French ==missionary== Jacob Paul Camboué, who worked with spiders in Madagascar during the 1880s and 1890s. Camboué built a small hand-driven machine to <u>extract silk from</u> up to 24 spiders <u>at once</u>, without harming them: the spiders were briefly ==restrained==, their silk collected, then ==released==. Peers built <u>a replica of</u> this 24-spider "silking" machine, said co-leader Nicholas Godley. As a test the pair collected about 20 spiders. "When we stuck them in the machine and started turning it, <u>lo and behold</u>, this beautiful gold-coloured silk started coming out," Godley recalled.
 
-E To make a textile of any ==significant== size, the ==scale== had to increase ==dramatically==. Fourteen thousand spiders ==yield== about an ounce of silk, Godley said, and the finished textile weighs about 2.6 pounds. By the end, ==handlers== had worked with more than one million female golden-orb spiders—==abundant in== Madagascar and famed for their golden thread. Because the spiders produce silk only in the rainy season, all were collected between October and June. An additional 12 workers used hand-powered machines to extract the silk and ==twist== it into 96-filament ==yarn==. After "silking", the spiders were released; within a week they ==regenerate== their silk, ==allowing the same individuals to== be used again—"the gift that never stops giving," said Godley.
+E To make a textile of any ==significant== size, the ==scale== had to increase ==dramatically==. Fourteen thousand spiders ==yield== about an ounce of silk, Godley said, and the finished textile weighs about 2.6 pounds. By the end, ==handlers== had worked with more than one million female golden-orb spiders—<u>abundant in</u> Madagascar and famed for their golden thread. Because the spiders produce silk only in the rainy season, all were collected between October and June. An additional 12 workers used hand-powered machines to extract the silk and ==twist== it into 96-filament ==yarn==. After "silking", the spiders were released; within a week they ==regenerate== their silk, <u>allowing the same individuals to</u> be used again—"the gift that never stops giving," said Godley.
 
-F Spending four years to produce a single piece of cloth is hardly ==practical== for scientists or companies hoping to ==exploit== spider silk in ==biomedicine== or as a Kevlar ==alternative==. Several groups have ==inserted spider genes into== bacteria and even goats to make silk, but results have been only partly successful. One reason is that spider silk ==begins as== a liquid ==protein== produced in a special ==gland== in the ==abdomen==. Using the ==spinneret==, the spider ==applies force== that ==rearranges== the protein's ==molecular structure==, ==transforming it into== ==solid== fibre. "When we talk about a spider spinning silk, we're talking about how it applies forces to ==convert liquid to== solid," explained spider-silk expert Todd Blackledge of the University of Akron, who ==was not involved in== the project. "Every year we get closer to ==mass production==, but we're not there yet." ==For now==, we must be ==content== with one extraordinarily beautiful cloth—courtesy of more than a million spiders.
+F Spending four years to produce a single piece of cloth is hardly ==practical== for scientists or companies hoping to ==exploit== spider silk in ==biomedicine== or as a Kevlar ==alternative==. Several groups have <u>inserted spider genes into</u> bacteria and even goats to make silk, but results have been only partly successful. One reason is that spider silk <u>begins as</u> a liquid ==protein== produced in a special ==gland== in the ==abdomen==. Using the ==spinneret==, the spider <u>applies force</u> that ==rearranges== the protein's <u>molecular structure</u>, <u>transforming it into</u> ==solid== fibre. "When we talk about a spider spinning silk, we're talking about how it applies forces to <u>convert liquid to</u> solid," explained spider-silk expert Todd Blackledge of the University of Akron, who <u>was not involved in</u> the project. "Every year we get closer to <u>mass production</u>, but we're not there yet." <u>For now</u>, we must be ==content== with one extraordinarily beautiful cloth—courtesy of more than a million spiders.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -81,39 +81,39 @@ F Spending four years to produce a single piece of cloth is hardly ==practical==
 | --- | --- | --- | --- |
 | melting point | 熔点 | Kevlar is resistant to wear, tear and heat and has virtually no **melting point**. | 0 |
 | mass production | 大规模生产; 批量生产 | get closer to **mass production** | 0 |
+| molecular structure | 分子结构 | rearranges the protein's **molecular structure** | 0 |
 | a replica of ... | ...的复制品; ...的仿制品 | built **a replica of** this 24-spider "silking" machine | 0 |
 | properties of ... | ... 的特性 | C Researchers have long been intrigued by the unique **properties of** spider silk. | 1 |
-| molecular structure | 分子结构 | rearranges the protein's **molecular structure** | 0 |
 | tensile strength of ... | ... 的抗拉强度 | But the **tensile strength of** spider silk is even greater than Kevlar's aramid filaments and higher than that of high-grade steel. | 1 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| apply force | 施加力; 用力 | the spider **applies force** that rearranges the protein's molecular structure | 0 |
 | begin as ... | 最初是...; 起初作为... | spider silk **begins as** a liquid protein | 0 |
 | get closer to ... | 越来越接近 ... | "Every year we **get closer to** mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
-| be involved in ... | 参与...; 涉及... | who **was** not **involved in** the project | 0 |
 | have a habit of ... | 有做 ... 的习惯 | Unlike silkworms—easy to raise in captivity—spiders **have a habit of** biting off each other's heads when housed together. | 0 |
-| be resistant to ... | 抵抗 ... 的 | Kevlar is **resistant to** wear, tear and heat and has virtually no melting point. | 1 |
-| be intrigued by ... | 对 ... 感兴趣的 | C Researchers have long been **intrigued by** the unique properties of spider silk. | 0 |
-| be content with ... | 满足于 ... 的 | "Every year we get closer to mass production, but we're not there yet." For now, we must be **content with** one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
 | conceive the idea of ... | 萌生...的想法; 构想出... | **conceived the idea of** weaving spider silk | 0 |
+| be intrigued by ... | 对 ... 感兴趣的 | C Researchers have long been **intrigued by** the unique properties of spider silk. | 0 |
+| be involved in ... | 参与...; 涉及... | who **was** not **involved in** the project | 0 |
+| be resistant to ... | 抵抗 ... 的 | Kevlar is **resistant to** wear, tear and heat and has virtually no melting point. | 1 |
+| be content with ... | 满足于 ... 的 | "Every year we get closer to mass production, but we're not there yet." For now, we must be **content with** one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
+| apply force | 施加力; 用力 | the spider **applies force** that rearranges the protein's molecular structure | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | at once | 同时; 一次 | extract silk from up to 24 spiders **at once** | 0 |
 | for now | 目前; 暂时 | **For now**, we must be content with one extraordinarily beautiful cloth | 0 |
-| equal to ... | 等于...; 与...相当 | giving it toughness **equal to** that of leading commercial fibres | 0 |
 | in captivity | 在圈养条件下; 被人工饲养 | easy to raise **in captivity** | 0 |
-| aimed at ... | 旨在...; 针对... | intensive research worldwide **aimed at** replicating spider-silk tensile properties | 0 |
-| famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
-| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
-| related to ... | 与...有关; 与...同属一类 | chemically **related to** nylon | 0 |
 | for use in ... | 用于...; 供...使用 | **for use in** medicine and industry | 0 |
-| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
-| abundant in ... | 在...中大量存在; 盛产于... | **abundant in** Madagascar | 0 |
-| partly successful | 只部分成功的 | Several groups have inserted spider genes into bacteria and even goats to make silk, but results have been only **partly successful**. | 0 |
 | on display at ... | 在 ... 展出 | A A rare textile made from the silk of more than a million wild spiders has been **on display at** the American Museum of Natural History in New York City. | 0 |
 | compared with ... | 与...相比 | very elastic and strong **compared with** steel or Kevlar | 0 |
+| aimed at ... | 旨在...; 针对... | intensive research worldwide **aimed at** replicating spider-silk tensile properties | 0 |
+| famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
+| related to ... | 与...有关; 与...同属一类 | chemically **related to** nylon | 0 |
+| partly successful | 只部分成功的 | Several groups have inserted spider genes into bacteria and even goats to make silk, but results have been only **partly successful**. | 0 |
+| equal to ... | 等于...; 与...相当 | giving it toughness **equal to** that of leading commercial fibres | 0 |
+| abundant in ... | 在...中大量存在; 盛产于... | **abundant in** Madagascar | 0 |
+| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
+| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

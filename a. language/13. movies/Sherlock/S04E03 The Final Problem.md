@@ -36,7 +36,7 @@ Adam and Eve.
 
 Oh, them.
 
-And that ==turned out== OK. 'You think so? 'I thought it was supposed to be the beginning of all human misery. 'Now, what was all that about arresting me?
+And that <u>turned out</u> OK. 'You think so? 'I thought it was supposed to be the beginning of all human misery. 'Now, what was all that about arresting me?
 
 'Well, maybe not arresting you.
 
@@ -194,7 +194,7 @@ No.
 
 They took her away.
 
-Why? You don't ==lock up== a child because a dog goes missing. Quite so. It was what happened immediately afterwards.
+Why? You don't <u>lock up</u> a child because a dog goes missing. Quite so. It was what happened immediately afterwards.
 
 FATHER: She knows where he is.
 
@@ -202,7 +202,7 @@ MOTHER:
 
 We can't make her tell us. We can't make her do anything!
 
-After that, our sister had to be ==taken away==.
+After that, our sister had to be <u>taken away</u>.
 
 Where? Oh, some suitable place, or so everyone thought. Not suitable enough, however.
 
@@ -246,7 +246,7 @@ You're faster. Speed ==differential== won't be as critical as the distance. Yes,
 
 Is a phone call possible?
 
-Phone call? John has a daughter, he may wish to say goodbye. I'm sorry, Dr Watson, any movement will ==set off== the grenade. I hope you understand. Oscar Wilde.
+Phone call? John has a daughter, he may wish to say goodbye. I'm sorry, Dr Watson, any movement will <u>set off</u> the grenade. I hope you understand. Oscar Wilde.
 
 What?
 
@@ -290,7 +290,7 @@ Hold it! Wait, wait, wait! Wait!
 
 Wait! In the sand! In the sand!
 
-I need to speak to Mycroft. He's in hospital, there was an explosion. Put me through to the hospital. He's not conscious. He's severely injured. No-one is even confident he's going to ==pull through==. Where's his brother? Where's Sherlock Holmes? Missing. No, he's not, he's here! Sir, we found two more from the boat. 'He stole our boat! Him and another fella, with guns!'
+I need to speak to Mycroft. He's in hospital, there was an explosion. Put me through to the hospital. He's not conscious. He's severely injured. No-one is even confident he's going to <u>pull through</u>. Where's his brother? Where's Sherlock Holmes? Missing. No, he's not, he's here! Sir, we found two more from the boat. 'He stole our boat! Him and another fella, with guns!'
 
 Where'd you find them?
 
@@ -320,11 +320,11 @@ Sir.
 
 I'm ==sparing== your ==blushes== because we're supposed to be on the same side. And frankly, this is embarrassing. Ooh. Doing a ==cavity== search? The true art of disguise, according to your famous friend, is not being looked at. But I am looking at you, aren't I, Mr Holmes? Yes, you are. But that is sort of the point, isn't it? You see, you should have been looking at the guy you just gave your pass to. Ah!
 
-That's the trouble with uniforms and name ==badges==, people stop looking at faces. We'd be ==better off with== ==clown== outfits. At least they'd be satirically relevant. Oh, you'll find the real Landers on the north shore, ==tied up with== two others.
+That's the trouble with uniforms and name ==badges==, people stop looking at faces. We'd be <u>better off with</u> ==clown== outfits. At least they'd be satirically relevant. Oh, you'll find the real Landers on the north shore, <u>tied up with</u> two others.
 
 Two others?
 
-Hm. Well, it was trial and error. We had to find the right ==waistband==. This is insane! This is unnecessary. No, your security is compromised and we don't know who to trust. And that justifies ==dressing up==? Yes, it does! It justifies dressing up or any damn thing I say it does! Now, listen to me, for your own physical safety, do not speak. Do not ==indulge== in any non-verbal signals suggestive of internal thought! If the safety of my sister is compromised, if the security of my sister is compromised, if the incarceration of my sister is compromised, in short, if I find any indication my sister has left this island at any time, I swear to you, you will not!
+Hm. Well, it was trial and error. We had to find the right ==waistband==. This is insane! This is unnecessary. No, your security is compromised and we don't know who to trust. And that justifies <u>dressing up</u>? Yes, it does! It justifies dressing up or any damn thing I say it does! Now, listen to me, for your own physical safety, do not speak. Do not ==indulge== in any non-verbal signals suggestive of internal thought! If the safety of my sister is compromised, if the security of my sister is compromised, if the incarceration of my sister is compromised, in short, if I find any indication my sister has left this island at any time, I swear to you, you will not!
 
 Say thank you to Dr Watson.
 
@@ -340,7 +340,7 @@ I presume the tapes are in my office.
 
 Your office?
 
-==Cast your mind back==. It used to be yours. You haven't been down here before, have you? Silence Of The Lambs, basically.
+<u>Cast your mind back</u>. It used to be yours. You haven't been down here before, have you? Silence Of The Lambs, basically.
 
 You what?
 
@@ -706,7 +706,7 @@ Is it big or small?
 
 Lots of people on it? Lots and lots, but they're all asleep, I can't wake them up.
 
-Where did you ==take off from==?
+Where did you <u>take off from</u>?
 
 'And the driver's asleep.' No, I understand, but where did you come from? 'Where did the plane take off?'
 
@@ -726,11 +726,11 @@ Am I being asked to prove my usefulness? Yes, I should think you are. I will not
 
 Justice?
 
-What will you do with them? Early release. You'll drop them into the sea. Sink or swim. They're tied up! Exactly! Now there is context. Please continue with your deductions. I'm now focusing on the difference to your mental capacity a specified consequence can make. Why should we bother? What if we're ==disinclined== to play your games, little sister? Hm-hm! I have, if you remember, ==provided you with some motivation==.
+What will you do with them? Early release. You'll drop them into the sea. Sink or swim. They're tied up! Exactly! Now there is context. Please continue with your deductions. I'm now focusing on the difference to your mental capacity a specified consequence can make. Why should we bother? What if we're ==disinclined== to play your games, little sister? Hm-hm! I have, if you remember, <u>provided you with some motivation</u>.
 
 GIRL:
 
-'We're ==going through== the clouds, like cotton wool.' Oh, that's nice. Try to tell me more about the plane. Why won't my mummy wake up? So it's got to be one of the other two. Now, Howard... Howard's a ==lifelong== drunk, ==pallor== of his skin, terminal gin blossoms on his red nose. And, terror ==notwithstanding==, a bad case of the DTs.
+'We're <u>going through</u> the clouds, like cotton wool.' Oh, that's nice. Try to tell me more about the plane. Why won't my mummy wake up? So it's got to be one of the other two. Now, Howard... Howard's a ==lifelong== drunk, ==pallor== of his skin, terminal gin blossoms on his red nose. And, terror ==notwithstanding==, a bad case of the DTs.
 
 There's no way he could have taken that shot from 300 metres way. So that leaves us with Alex. ==Indentations== on the temples suggest he habitually wears glasses. Frown lines suggest a lifetime of peering. He's short-sighted, or he was. His recent laser surgery has done the trick.
 
@@ -772,7 +772,7 @@ Are there ships on it?
 
 Is it a city?
 
-'I think so.' She's about to ==fly over== a city in a pilotless plane. We'll have to talk her through it.
+'I think so.' She's about to <u>fly over</u> a city in a pilotless plane. We'll have to talk her through it.
 
 Through what?
 
@@ -832,7 +832,7 @@ It's not about that. Well, quickly, then. Sherlock! What is it, what do you want
 
 Leave me alone.
 
-Molly, no, please, no! Don't ==hang up==! Do not hang up! Calmly, Sherlock, or I will finish her right now. Why are you doing this to me?! Why are you making fun of me?! Please, I swear, you just have to listen to me. Softer, Sherlock. Molly, this is for a case. It's...it's a sort of experiment. I'm not an experiment, Sherlock. No, I know you're not an experiment, you're my friend. We're friends, but, please, just say those words for me. Please don't do this. Just...just...don't do it. It's very important. I can't say why. But I promise you, it is. I can't say that, I can't...I can't say that to you. Of course you can. Why can't you? 'You know why.' No, I don't know why. Of course you do. 'Tick-tock, tick-tock, tick-tock, tick-tock, 'tick-tick-tick-tick-tick.' Please, just say it. 'I can't. Not to you.' Why? Because...because it's true. Because...it's true, Sherlock. It's always been true. Well, if it's true, just say it anyway.
+Molly, no, please, no! Don't <u>hang up</u>! Do not hang up! Calmly, Sherlock, or I will finish her right now. Why are you doing this to me?! Why are you making fun of me?! Please, I swear, you just have to listen to me. Softer, Sherlock. Molly, this is for a case. It's...it's a sort of experiment. I'm not an experiment, Sherlock. No, I know you're not an experiment, you're my friend. We're friends, but, please, just say those words for me. Please don't do this. Just...just...don't do it. It's very important. I can't say why. But I promise you, it is. I can't say that, I can't...I can't say that to you. Of course you can. Why can't you? 'You know why.' No, I don't know why. Of course you do. 'Tick-tock, tick-tock, tick-tock, tick-tock, 'tick-tick-tick-tick-tick.' Please, just say it. 'I can't. Not to you.' Why? Because...because it's true. Because...it's true, Sherlock. It's always been true. Well, if it's true, just say it anyway.
 
 You bastard! 'Say it anyway.' 'You say it. Go on. You say it first.'
 
@@ -870,7 +870,7 @@ Soldiers.
 
 MORIARTY:
 
-'Tick-tock! Tickets, please!' Hey, Sis, don't mean to complain, but this one's empty. What happened, did you ==run out of== ideas? It's not empty, Sherlock. You've still got the gun, haven't you? I told you you'd need it, because only two can play the next game. Just two of you go on from here. Your choice, it's make-your-mind-up time. Whose help do you need the most, John or Mycroft? It's an elimination round. You choose one and kill the other. You have to choose, family or friend. Mycroft or John Watson? 'Tick-tick-tick-tick-tick-tick...'
+'Tick-tock! Tickets, please!' Hey, Sis, don't mean to complain, but this one's empty. What happened, did you <u>run out of</u> ideas? It's not empty, Sherlock. You've still got the gun, haven't you? I told you you'd need it, because only two can play the next game. Just two of you go on from here. Your choice, it's make-your-mind-up time. Whose help do you need the most, John or Mycroft? It's an elimination round. You choose one and kill the other. You have to choose, family or friend. Mycroft or John Watson? 'Tick-tick-tick-tick-tick-tick...'
 
 Eurus, enough!
 

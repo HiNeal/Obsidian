@@ -96,7 +96,7 @@ class HighlightDecomposePlugin extends Plugin {
           bindParaphrase(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
           // 本篇表格里查不到的高亮标为纯高亮: 「隐藏原文高亮底色」开启时仍保留底色。
           await this.ensureIndex(file);
-          for (const mark of el.querySelectorAll("mark")) {
+          for (const mark of el.querySelectorAll("mark, u")) {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
             mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
           }
@@ -282,7 +282,7 @@ class HighlightDecomposePlugin extends Plugin {
       const meaningCell = e.target instanceof Element
         && e.target.closest(".hd-base-examples-table tr.hd-row > td:nth-child(2)");
       if (meaningCell) return pointerHitsText(e, meaningCell);
-      if (el.matches("mark, .cm-highlight, strong, em, b, i, a, code")) return true;
+      if (el.matches("mark, u, .cm-highlight, strong, em, b, i, a, code")) return true;
       // If hovering cell or row
       const targetCell = cell?.closest("td, th") || cell || (el.matches("td, th") ? el : null);
       if (!targetCell) return true;
@@ -328,7 +328,7 @@ class HighlightDecomposePlugin extends Plugin {
     if (Platform.isMobile) {
       this.registerDomEvent(document, "click", (e) => {
         const el = hoverElement(e.target);
-        const cell = e.target instanceof Element && e.target.closest("td, th, mark, .cm-highlight");
+        const cell = e.target instanceof Element && e.target.closest("td, th, mark, u, .cm-highlight");
         if (el && isOverActualContent(e, el, cell) && (el !== this.activeEl || cell !== this.activeCell)) this.show(el, cell);
         else if (!(e.target instanceof Element && e.target.closest(".hd-tooltip"))) this.hide();
       });
@@ -346,7 +346,7 @@ class HighlightDecomposePlugin extends Plugin {
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
       if (!target || target.closest(".audio-playback-btn, .hd-promote")) return this.hide();
       const el = hoverElement(target);
-      const cell = target.closest("td, th, mark, .cm-highlight");
+      const cell = target.closest("td, th, mark, u, .cm-highlight");
       if (!el || !isOverActualContent(e, el, cell)) return leaveCard();
       if (el !== this.activeEl || cell !== this.activeCell) this.show(el, cell);
       else this.cancelHide();
@@ -358,7 +358,7 @@ class HighlightDecomposePlugin extends Plugin {
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
       if (!target || target.closest(".audio-playback-btn, .hd-promote")) return this.hide();
       const next = hoverElement(target);
-      const cell = target.closest("td, th, mark, .cm-highlight");
+      const cell = target.closest("td, th, mark, u, .cm-highlight");
       // Moving between child elements of the same content keeps its card.
       if (next === this.activeEl && cell === this.activeCell) return this.cancelHide();
       leaveCard();

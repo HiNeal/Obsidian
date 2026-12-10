@@ -4,25 +4,25 @@
 
 The kākāpō is a ==nocturnal==, ==flightless== parrot that is ==critically== endangered and one of New Zealand's unique treasures
 
-The kākāpō, also ==known as== the owl parrot, is a large, forest-dwelling bird, with a ==pale== owl-like face. Up to 64 cm in length, it has ==predominantly== yellow-green feathers, forward-facing eyes, a large grey beak, large blue feet, and relatively short wings and tail. It is the world's only flightless parrot, and is also possibly one of the world's longest-living birds, with a reported ==lifespan== of up to 100 years.
+The kākāpō, also <u>known as</u> the owl parrot, is a large, forest-dwelling bird, with a ==pale== owl-like face. Up to 64 cm in length, it has ==predominantly== yellow-green feathers, forward-facing eyes, a large grey beak, large blue feet, and relatively short wings and tail. It is the world's only flightless parrot, and is also possibly one of the world's longest-living birds, with a reported ==lifespan== of up to 100 years.
 
-Kākāpō are ==solitary== birds and ==tend to== occupy the same home range for many years. They ==forage== on the ground and climb high into trees. They often ==leap== from trees and ==flap== their wings, but ==at best== ==manage== a controlled ==descent== to the ground. They are entirely vegetarian, with their diet including the leaves, roots and bark of trees ==as well as== ==bulbs==, and ==fern== ==fronds==.
+Kākāpō are ==solitary== birds and <u>tend to</u> occupy the same home range for many years. They ==forage== on the ground and climb high into trees. They often ==leap== from trees and ==flap== their wings, but <u>at best</u> ==manage== a controlled ==descent== to the ground. They are entirely vegetarian, with their diet including the leaves, roots and bark of trees <u>as well as</u> ==bulbs==, and ==fern== ==fronds==.
 
-Kākāpō breed in summer and autumn, but only in years when food is plentiful. Males play no part in ==incubation== or ==chick-rearing== - females alone ==incubate== eggs and feed the ==chicks==. The 1-4 eggs are laid in soil, which is repeatedly turned over before and during incubation. The female kākāpō has to spend long periods away from the nest searching for food, which leaves the ==unattended== eggs and chicks ==particularly vulnerable to== ==predators==.
+Kākāpō breed in summer and autumn, but only in years when food is plentiful. Males play no part in ==incubation== or ==chick-rearing== - females alone ==incubate== eggs and feed the ==chicks==. The 1-4 eggs are laid in soil, which is repeatedly turned over before and during incubation. The female kākāpō has to spend long periods away from the nest searching for food, which leaves the ==unattended== eggs and chicks <u>particularly vulnerable to</u> ==predators==.
 
-Before humans arrived, kākāpō were common ==throughout== New Zealand's forests. However, this all changed ==with the arrival of== the first Polynesian ==settlers== about 700 years ago. For the early settlers, the flightless kākāpō was easy prey. They ate its meat and used its feathers to make soft ==cloaks==. With them came the Polynesian dog and rat, which also preyed on kākāpō. ==By the time== European ==colonisers== arrived in the early 1800s, kākāpō had ==become confined to== the central North Island and forested parts of the South Island. The fall in kākāpō numbers was ==accelerated== by European ==colonisation==. ==A great deal of== habitat was lost through forest ==clearance==, and introduced species such as deer ==depleted the remaining forests of== food. Other predators such as cats, ==stoats== and two more species of rat were also introduced. The kākāpō were in serious trouble.
+Before humans arrived, kākāpō were common ==throughout== New Zealand's forests. However, this all changed <u>with the arrival of</u> the first Polynesian ==settlers== about 700 years ago. For the early settlers, the flightless kākāpō was easy prey. They ate its meat and used its feathers to make soft ==cloaks==. With them came the Polynesian dog and rat, which also preyed on kākāpō. <u>By the time</u> European ==colonisers== arrived in the early 1800s, kākāpō had <u>become confined to</u> the central North Island and forested parts of the South Island. The fall in kākāpō numbers was ==accelerated== by European ==colonisation==. <u>A great deal of</u> habitat was lost through forest ==clearance==, and introduced species such as deer <u>depleted the remaining forests of</u> food. Other predators such as cats, ==stoats== and two more species of rat were also introduced. The kākāpō were in serious trouble.
 
-In 1894, the New Zealand government launched its first attempt to save the kākāpō. Conservationist Richard Henry ==led an effort to== ==relocate== several hundred of the birds to predator-free Resolution Island in Fiordland. Unfortunately, the island didn't remain predator free - stoats arrived within six years, eventually destroying the kākāpō population. By the mid-1900s, the kākāpō was ==practically== a lost species. Only a few ==clung== to life in the most isolated parts of New Zealand.
+In 1894, the New Zealand government launched its first attempt to save the kākāpō. Conservationist Richard Henry <u>led an effort to</u> ==relocate== several hundred of the birds to predator-free Resolution Island in Fiordland. Unfortunately, the island didn't remain predator free - stoats arrived within six years, eventually destroying the kākāpō population. By the mid-1900s, the kākāpō was ==practically== a lost species. Only a few ==clung== to life in the most isolated parts of New Zealand.
 
-From 1949 to 1973, the newly formed New Zealand Wildlife Service made over 60 ==expeditions== to find kākāpō, ==focusing mainly on== Fiordland. Six were caught, but there were no females amongst them and ==all but one== died within a few months of ==captivity==. In 1974, a new ==initiative== was ==launched==, and by 1977, 18 more kākāpō were found in Fiordland. However, there were still no females. In 1977, a large population of males was ==spotted== in Rakiura - a large island ==free from== stoats, ferrets and weasels. There were about 200 individuals, and in 1980 it was confirmed females were also present. These birds ==have been the foundation of== all ==subsequent== work in managing the species.
+From 1949 to 1973, the newly formed New Zealand Wildlife Service made over 60 ==expeditions== to find kākāpō, <u>focusing mainly on</u> Fiordland. Six were caught, but there were no females amongst them and <u>all but one</u> died within a few months of ==captivity==. In 1974, a new ==initiative== was ==launched==, and by 1977, 18 more kākāpō were found in Fiordland. However, there were still no females. In 1977, a large population of males was ==spotted== in Rakiura - a large island <u>free from</u> stoats, ferrets and weasels. There were about 200 individuals, and in 1980 it was confirmed females were also present. These birds <u>have been the foundation of</u> all ==subsequent== work in managing the species.
 
-Unfortunately, predation by ==feral== cats on Rakiura Island led to a rapid decline in kākāpō numbers. ==As a result==, during 1980-97, the surviving population ==was evacuated to== three island ==sanctuaries==: Codfish Island, Maud Island and Little Barrier Island. However, breeding success was hard to achieve. Rats ==were found to be== a major predator of kākāpō chicks and an insufficient number of chicks survived to ==offset== adult ==mortality==. By 1995, although at least 12 chicks had been produced on the islands, only three had survived. The kākāpō population had ==dropped== to 51 birds. The ==critical== situation ==prompted an urgent review of== kākāpō management in New Zealand.
+Unfortunately, predation by ==feral== cats on Rakiura Island led to a rapid decline in kākāpō numbers. <u>As a result</u>, during 1980-97, the surviving population <u>was evacuated to</u> three island ==sanctuaries==: Codfish Island, Maud Island and Little Barrier Island. However, breeding success was hard to achieve. Rats <u>were found to be</u> a major predator of kākāpō chicks and an insufficient number of chicks survived to ==offset== adult ==mortality==. By 1995, although at least 12 chicks had been produced on the islands, only three had survived. The kākāpō population had ==dropped== to 51 birds. The ==critical== situation <u>prompted an urgent review of</u> kākāpō management in New Zealand.
 
-In 1996, a new Recovery Plan was launched, ==together with== a ==specialist== ==advisory== group called the Kākāpō Scientific and Technical Advisory ==Committee== and a higher amount of funding. ==Renewed== steps were taken to control predators on the three islands. Cats ==were eradicated from== Little Barrier Island in 1980, and ==possums== were ==eradicated== from Codfish Island by 1986. However, the population ==did not start to increase until== rats were removed from all three islands, and the birds were more intensively managed. This involved moving the birds between islands, ==supplementary== ==feeding== of adults and rescuing and ==hand-raising== any failing chicks.
+In 1996, a new Recovery Plan was launched, <u>together with</u> a ==specialist== ==advisory== group called the Kākāpō Scientific and Technical Advisory ==Committee== and a higher amount of funding. ==Renewed== steps were taken to control predators on the three islands. Cats <u>were eradicated from</u> Little Barrier Island in 1980, and ==possums== were ==eradicated== from Codfish Island by 1986. However, the population <u>did not start to increase until</u> rats were removed from all three islands, and the birds were more intensively managed. This involved moving the birds between islands, ==supplementary== ==feeding== of adults and rescuing and ==hand-raising== any failing chicks.
 
-After the first five years of the Recovery Plan, the population was on target. By 2000, five new females had been produced, and the total population had grown to 62 birds. For the first time, there was ==cautious== ==optimism== for the future of kākāpō and by June 2020, ==a total of== 210 birds was recorded.
+After the first five years of the Recovery Plan, the population was on target. By 2000, five new females had been produced, and the total population had grown to 62 birds. For the first time, there was ==cautious== ==optimism== for the future of kākāpō and by June 2020, <u>a total of</u> 210 birds was recorded.
 
-Today, kākāpō management continues to ==be guided by== the kākāpō Recovery Plan. Its key goals are: ==minimise== ==the loss of== ==genetic== ==diversity== in the kākāpō population, restore or maintain sufficient habitat to ==accommodate== the expected increase in the kākāpō population, and ensure ==stakeholders== continue to be fully engaged in ==the preservation of== the species.
+Today, kākāpō management continues to <u>be guided by</u> the kākāpō Recovery Plan. Its key goals are: ==minimise== <u>the loss of</u> ==genetic== ==diversity== in the kākāpō population, restore or maintain sufficient habitat to ==accommodate== the expected increase in the kākāpō population, and ensure ==stakeholders== continue to be fully engaged in <u>the preservation of</u> the species.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -97,49 +97,49 @@ Today, kākāpō management continues to ==be guided by== the kākāpō Recovery
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the loss of ... | ...的丧失; ...的减少 | minimise **the loss of** genetic diversity | 0 |
 | cautious optimism | 谨慎乐观 | For the first time, there was **cautious optimism** for the future of kākāpō and by June 2020, a total of 210 birds was recorded. | 1 |
+| the loss of ... | ...的丧失; ...的减少 | minimise **the loss of** genetic diversity | 0 |
 | rapid decline in ... | ... 的迅速下降 | Unfortunately, predation by feral cats on Rakiura Island led to a **rapid decline in** kākāpō numbers. | 0 |
 | the preservation of ... | 对...的保护; ...的保存 | fully engaged in **the preservation of** the species | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | prey on ... | 捕食 ... | With them came the Polynesian dog and rat, which also **preyed on** kākāpō. | 0 |
-| tend to ... | 往往会...; 倾向于... | **tend to** occupy the same home range | 0 |
 | cling to life | 顽强存活 | Only a few **clung to life** in the most isolated parts of New Zealand. | 0 |
-| be taken to ... | 被采取以 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
+| lead an effort to ... | 牵头努力 ... | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
+| become confined to ... | 局限于...; 活动范围缩减至... | kākāpō had **become confined to** the central North Island | 0 |
+| prompt an urgent review of ... | 促使对 ... 进行紧急审查 | The critical situation **prompted an urgent review of** kākāpō management in New Zealand. | 0 |
+| spend long periods away from ... | 长时间远离 ... | The female kākāpō has to **spend long periods away from** the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators. | 0 |
 | be guided by ... | 受...指导; 以...为指引 | continues to **be guided by** the kākāpō Recovery Plan | 0 |
+| be taken to ... | 被采取以 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
 | be spotted in ... | 在 ... 被发现 | In 1977, a large population of males was **spotted in** Rakiura - a large island free from stoats, ferrets and weasels. | 0 |
 | be found to be ... | 被发现是...; 经证实为... | Rats **were found to be** a major predator | 0 |
 | be evacuated to ... | 被疏散转移至...; 被撤离到... | the surviving population **was evacuated to** three island sanctuaries | 0 |
-| lead an effort to ... | 牵头努力 ... | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
-| become confined to ... | 局限于...; 活动范围缩减至... | kākāpō had **become confined to** the central North Island | 0 |
 | be eradicated from ... | 从...中被根除; 在...中被消灭 | Cats **were eradicated from** Little Barrier Island | 0 |
 | be the foundation of ... | 是...的基础; 构成...的基石 | These birds **have been the foundation of** all subsequent work | 0 |
-| prompt an urgent review of ... | 促使对 ... 进行紧急审查 | The critical situation **prompted an urgent review of** kākāpō management in New Zealand. | 0 |
-| spend long periods away from ... | 长时间远离 ... | The female kākāpō has to **spend long periods away from** the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators. | 0 |
+| tend to ... | 往往会...; 倾向于... | **tend to** occupy the same home range | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | at best | 充其量 | **At best**, Yong informs us, we are only 50 percent human. | 0 |
 | on target | 对准目标的 | After the first five years of the Recovery Plan, the population was **on target**. | 0 |
 | as a result | 因此 | **As a result**, queues are considerable at peak times. | 0 |
-| all but one | 除一个外全部; 几乎全部 | **all but one** died within a few months | 0 |
-| known as ... | 被称为...; 以...闻名 | also **known as** the owl parrot | 0 |
-| free from ... | 没有 ... 的 | In 1977, a large population of males was spotted in Rakiura - a large island **free from** stoats, ferrets and weasels. | 1 |
 | as well as ... | 以及...; 除...之外还... | the leaves, roots and bark of trees **as well as** bulbs | 0 |
-| a total of ... | 总计...; 总共... | **a total of** 210 birds was recorded | 0 |
 | by the time ... | 到...的时候 | **By the time** European colonisers arrived | 0 |
-| focusing on ... | 聚焦于...; 主要针对... | **focusing** mainly **on** Fiordland | 0 |
 | together with ... | 连同...; 以及... | a new Recovery Plan was launched, **together with** a specialist advisory group | 0 |
-| a great deal of ... | 大量的 ... | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
 | with the arrival of ... | 随着...的到来 | **with the arrival of** the first Polynesian settlers | 0 |
+| known as ... | 被称为...; 以...闻名 | also **known as** the owl parrot | 0 |
+| focusing on ... | 聚焦于...; 主要针对... | **focusing** mainly **on** Fiordland | 0 |
+| all but one | 除一个外全部; 几乎全部 | **all but one** died within a few months | 0 |
+| free from ... | 没有 ... 的 | In 1977, a large population of males was spotted in Rakiura - a large island **free from** stoats, ferrets and weasels. | 1 |
+| a total of ... | 总计...; 总共... | **a total of** 210 birds was recorded | 0 |
+| a great deal of ... | 大量的 ... | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| not AAA until BBB | 直到BBB才AAA | the population **did not** start to increase **until** rats were removed | 0 |
 | deplete AAA of BBB | 耗尽AAA中的BBB; 使AAA缺乏BBB | **depleted** the remaining forests **of** food | 0 |
 | leave AAA vulnerable to BBB | 使AAA易受BBB威胁; 使AAA容易遭到BBB的攻击 | which **leaves** the unattended eggs and chicks particularly **vulnerable to** predators | 0 |
+| not AAA until BBB | 直到BBB才AAA | the population **did not** start to increase **until** rats were removed | 0 |
 
 # 同义改写
 

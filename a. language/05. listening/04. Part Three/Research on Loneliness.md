@@ -18,7 +18,7 @@
 
 **Dev**: I think you're right.
 
-**Tamara**: Another possible reason is that people are having fewer children and don't live in large ==extended family== groups.
+**Tamara**: Another possible reason is that people are having fewer children and don't live in large <u>extended family</u> groups.
 
 **Dev**: But in this country anyway, that all changed decades ago. And yet loneliness is a more recent problem.
 
@@ -28,19 +28,19 @@
 
 **Tamara**: Looking at the studies on health risks and loneliness, there are claims that loneliness has as much impact as smoking 15 ==cigarettes== a day.
 
-**Dev**: Or ==similar to== the risks caused by ==obesity==. But I’m not sure there’s enough ==evidence== for some of these claims.
+**Dev**: Or <u>similar to</u> the risks caused by ==obesity==. But I’m not sure there’s enough ==evidence== for some of these claims.
 
 **Tamara**: Well, what about that one in Finland, which showed that loneliness increased the risk of ==cancer== by about 10%? And those findings have been supported by other studies too.
 
 **Dev**: You’re right about that one. I was actually thinking of the studies on ==dementia==. Some found no ==association== between loneliness and dementia, and others found the opposite.
 
-**Tamara**: Not exactly reliable, then. There’s been a lot of research on ==cardiovascular disease== and whether loneliness contributes to that.
+**Tamara**: Not exactly reliable, then. There’s been a lot of research on <u>cardiovascular disease</u> and whether loneliness contributes to that.
 
-**Dev**: Yes, I read that it was hard to reach a judgment, as the definition of loneliness varied quite a lot, and the responses from ==participants== were too ==subjective==. But there’s no doubt that loneliness contributes to a weakened ==immune system==.
+**Dev**: Yes, I read that it was hard to reach a judgment, as the definition of loneliness varied quite a lot, and the responses from ==participants== were too ==subjective==. But there’s no doubt that loneliness contributes to a weakened <u>immune system</u>.
 
 **Tamara**: Unquestionably. The data on that is ==sound==.
 
-**Dev**: What did you think about the ==evolutionary theory== of loneliness?
+**Dev**: What did you think about the <u>evolutionary theory</u> of loneliness?
 
 **Tamara**: Well I thought the idea that loneliness ==evolved== because it ==motivated== people to be with other people is quite convincing. Survival often depended on group ==cooperation==.
 
@@ -54,21 +54,21 @@
 
 **Dev**: Should we look at the relationship between loneliness and mental health now?
 
-**Tamara**: OK. So, loneliness and depression are clearly related and that’s been recognised by various governments around the world. But unlike depression, loneliness has no recognised ==clinical form==.
+**Tamara**: OK. So, loneliness and depression are clearly related and that’s been recognised by various governments around the world. But unlike depression, loneliness has no recognised <u>clinical form</u>.
 
 **Dev**: There’s no available ==diagnosis== or effective treatment and that’s not likely to change.
 
 **Tamara**: I don’t think so either. I was thinking we should start our presentation with an example from our own experience. I'd like to talk about how lonely I was when I started university being away from home for the first time and all that.
 
-**Dev**: Good idea. Everyone will be able to ==relate to== that although a lot of students were probably too ==embarrassed== to admit to it.
+**Dev**: Good idea. Everyone will be able to <u>relate to</u> that although a lot of students were probably too ==embarrassed== to admit to it.
 
 **Tamara**: Yeah. We could discuss ways of dealing with loneliness as well, like just talking to strangers.
 
-**Dev**: ==Loads of== studies have shown that interactions with shop assistants and bar staff make people feel more optimistic and relaxed.
+**Dev**: <u>Loads of</u> studies have shown that interactions with shop assistants and bar staff make people feel more optimistic and relaxed.
 
 **Tamara**: I don’t know about that, but it must make people feel more ==connected== with their ==community==.
 
-**Dev**: True, although you need to be a certain kind of person to be able to just ==strike up== a conversation.
+**Dev**: True, although you need to be a certain kind of person to be able to just <u>strike up</u> a conversation.
 
 **Tamara**: Good point. We should say something about ==solitude== and how being alone and being lonely aren’t the same thing. It’s strange the way some people can’t stand being by themselves while others love it.
 

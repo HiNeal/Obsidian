@@ -80,7 +80,7 @@
 
 **Michael**: And then there's the Just Go advertisement.
 
-**Janet**: Yes. That had lots of technical information about what the shampoo actually ==consists of==. I suppose they want customers to feel confident that when they buy Just Go, they are at least making an ==informed decision==.
+**Janet**: Yes. That had lots of technical information about what the shampoo actually <u>consists of</u>. I suppose they want customers to feel confident that when they buy Just Go, they are at least making an <u>informed decision</u>.
 
 **Michael**: Yes. They're buying something that will do the job they want it to.
 

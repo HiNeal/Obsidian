@@ -1,8 +1,10 @@
 const { isChunkHeader } = require("../shared/headers");
-const HIGHLIGHT_SELECTOR = "mark, .cm-highlight, tr.hd-row";
+const HIGHLIGHT_SELECTOR = "mark, u, .cm-highlight, tr.hd-row";
 
 const hoverElement = (target) => target instanceof Element
-  && !target.closest(".hd-tooltip") ? target.closest("tr.hd-row") || target.closest("mark, .cm-highlight") : null;
+  && !target.closest(".hd-tooltip")
+  ? target.closest("tr.hd-row") || target.closest("mark, .cm-highlight") || target.closest("u")
+  : null;
 
 const PROMOTE_CELL_SELECTOR = ".hd-decomp-table tr.hd-row > td.hd-word-cell, .hd-phrase-library tr.hd-row > td.hd-word-cell, .hd-base-examples-table tr.hd-row > td:first-child";
 
@@ -91,8 +93,12 @@ function splitCells(line) {
   return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
 }
 
+function cleanText(text) {
+  return (text || "").replace(/\*\*/g, "").replace(/==/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+}
+
 function normalize(text) {
-  return text.replace(/\*\*/g, "").replace(/==/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().toLowerCase();
+  return cleanText(text).toLowerCase();
 }
 
 // Leading <br>s only align a cell with multi-line neighbours; the headword is
@@ -111,4 +117,4 @@ function createSpan({ cls, text }) {
   return span;
 }
 
-module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };
+module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, cleanText, normalize, LEADING_BREAKS, firstLine };

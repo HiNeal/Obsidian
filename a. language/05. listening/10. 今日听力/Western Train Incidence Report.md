@@ -42,7 +42,7 @@
 
 **Staff**: What kind of distinctive features does it have? Like, is it a box type or a soft one? Does it contain any pockets?
 
-**Paul**: Well, it's a soft one on the ==rack==. What's more, there are ==two pockets== at the front. They have long straps and are made by nylon.
+**Paul**: Well, it's a soft one on the ==rack==. What's more, there are <u>two pockets</u> at the front. They have long straps and are made by nylon.
 
 **Staff**: Right. Got that. Did you lose any other things besides your bag?
 

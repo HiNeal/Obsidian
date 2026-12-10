@@ -12,17 +12,17 @@ Is that security?
 
 Hello?
 
-SYSTEM: Can the till supervisor please go to...? COMPUTER-GENERATED MESSAGE: Unexpected item in bagging area, please try again. Argh! THUD! Item not scanned. Please try again. Can you maybe ==keep your voice down==?
+SYSTEM: Can the till supervisor please go to...? COMPUTER-GENERATED MESSAGE: Unexpected item in bagging area, please try again. Argh! THUD! Item not scanned. Please try again. Can you maybe <u>keep your voice down</u>?
 
 Card not authorised. Yes, all right! I've got it. Please use an alternative method of payment. Card not authorised. Please use an alternative method of payment. Keep it. Keep that.
 
-You took your time. Yeah, I didn't get the shopping. What? Why not? Because I had a row in the shop with a chip and PIN machine. You... You had ==a row with== a machine?! Sort of. It sat there and I shouted ==abuse==. Have you got cash? Take my card.
+You took your time. Yeah, I didn't get the shopping. What? Why not? Because I had a row in the shop with a chip and PIN machine. You... You had <u>a row with</u> a machine?! Sort of. It sat there and I shouted ==abuse==. Have you got cash? Take my card.
 
 You could always go yourself, you know, you've been sitting there all morning, you've not even moved since I left. And what happened about that case you were offered - the Jaria diamond? Not interested. I sent them a message. THUD!
 
 Don't worry about me, I can manage.
 
-Is that my computer? Of course. What? Mine was in the bedroom. What? And you couldn't be bothered to get up? It's ==password== protected. ==In a manner of speaking==. Took me less than a minute to guess yours, not exactly Fort Knox. Right. Thank you.
+Is that my computer? Of course. What? Mine was in the bedroom. What? And you couldn't be bothered to get up? It's ==password== protected. <u>In a manner of speaking</u>. Took me less than a minute to guess yours, not exactly Fort Knox. Right. Thank you.
 
 Oh...
 
@@ -36,15 +36,15 @@ Sherlock, are you listening? I need to go to the bank.
 
 Yes, when you said we were going to the bank...
 
-Sherlock Holmes. Sherlock Holmes. Sebastian. Hiya, buddy. How long - eight years since I last ==clapped eyes on== you? This is my friend, John Watson. Friend? Colleague. Right. ==Grab a pew==. Do you need anything, coffee, water? No? We're all sorted here, thanks. So you're doing well. You've been abroad a lot. Well, so? Flying all the way around the world twice in a month. SCOFFS Right. You're doing that thing. We were at uni together, and this guy here had a trick he used to do. It's not a trick. He could look at you and tell you your whole life story. Yes, I've seen him do it. ==Put the wind up== everybody, we hated him. We'd come down to breakfast in the formal hall and this ==freak== would know you'd been shagging the previous night. I simply observed. Go on, ==enlighten== me. Two trips a month, flying all the way around the world, you're quite right. How could you tell? Are you going to tell me there's a ==stain== on my tie from some special kind of ==ketchup== you can only buy in Manhattan? No, I... Is it the mud on my shoes? I was just chatting with your secretary outside. She told me. LAUGHS
+Sherlock Holmes. Sherlock Holmes. Sebastian. Hiya, buddy. How long - eight years since I last <u>clapped eyes on</u> you? This is my friend, John Watson. Friend? Colleague. Right. <u>Grab a pew</u>. Do you need anything, coffee, water? No? We're all sorted here, thanks. So you're doing well. You've been abroad a lot. Well, so? Flying all the way around the world twice in a month. SCOFFS Right. You're doing that thing. We were at uni together, and this guy here had a trick he used to do. It's not a trick. He could look at you and tell you your whole life story. Yes, I've seen him do it. <u>Put the wind up</u> everybody, we hated him. We'd come down to breakfast in the formal hall and this ==freak== would know you'd been shagging the previous night. I simply observed. Go on, ==enlighten== me. Two trips a month, flying all the way around the world, you're quite right. How could you tell? Are you going to tell me there's a ==stain== on my tie from some special kind of ==ketchup== you can only buy in Manhattan? No, I... Is it the mud on my shoes? I was just chatting with your secretary outside. She told me. LAUGHS
 
 I'm glad you could make it over, we've had a break-in. Sir William's office - the bank's former chairman. The room's been left here like a sort of memorial. Someone broke in late last night. What did they steal? Nothing. Just left a little message.
 
 60 seconds apart.
 
-So, someone came up here in the middle of the night, splashed paint around and left within a minute. How many ways into that office? Well, that's where this gets really interesting. Every door that opens in this bank, it gets locked right here. Every walk-in cupboard, every toilet. That door didn't open last night? There's a hole in our security. Find it and we'll pay you - five figures. This is an advance. Tell me how he got in. There's a bigger one ==on its way==. I don't need an incentive, Sebastian. He's, er... CLEARS THROAT..he's kidding you, obviously. Shall I look after that for him? Thanks.
+So, someone came up here in the middle of the night, splashed paint around and left within a minute. How many ways into that office? Well, that's where this gets really interesting. Every door that opens in this bank, it gets locked right here. Every walk-in cupboard, every toilet. That door didn't open last night? There's a hole in our security. Find it and we'll pay you - five figures. This is an advance. Tell me how he got in. There's a bigger one <u>on its way</u>. I don't need an incentive, Sebastian. He's, er... CLEARS THROAT..he's kidding you, obviously. Shall I look after that for him? Thanks.
 
-Two trips around the world this month. You didn't ask his secretary, you said that just to ==irritate== him. How did you know? Did you see his watch? His watch? The time was right, but the date was wrong. Said two days ago. Crossed the date line twice and he didn't alter it. Within a month? How did you get that? New Breitling. Only came out this February. OK. So do you think we should ==sniff around== here for a bit longer? Got everything I need to know already, thanks. That ==graffiti== was a message. Someone at the bank, working on the trading floors. We find the intended recipient and... They'll lead us to the person who sent it? Obvious. Well, there's 300 people up there, who was it meant for? Pillars. What? ==Pillars and the screens==. Very few places you could see that graffiti from. That ==narrows the field== considerably. And, of course, the message was left at 11.34 last night. That tells us a lot. Does it? ==Traders== come to work ==at all hours==. Some trade with Hong Kong in the middle of the night. That message was intended for somebody who came in at midnight. Not many Van Coons in the phone book. Taxi!
+Two trips around the world this month. You didn't ask his secretary, you said that just to ==irritate== him. How did you know? Did you see his watch? His watch? The time was right, but the date was wrong. Said two days ago. Crossed the date line twice and he didn't alter it. Within a month? How did you get that? New Breitling. Only came out this February. OK. So do you think we should <u>sniff around</u> here for a bit longer? Got everything I need to know already, thanks. That ==graffiti== was a message. Someone at the bank, working on the trading floors. We find the intended recipient and... They'll lead us to the person who sent it? Obvious. Well, there's 300 people up there, who was it meant for? Pillars. What? <u>Pillars and the screens</u>. Very few places you could see that graffiti from. That <u>narrows the field</u> considerably. And, of course, the message was left at 11.34 last night. That tells us a lot. Does it? ==Traders== come to work <u>at all hours</u>. Some trade with Hong Kong in the middle of the night. That message was intended for somebody who came in at midnight. Not many Van Coons in the phone book. Taxi!
 
 BUZZES
 
@@ -54,9 +54,9 @@ WATSON: Sherlock? WATSON: Sherlock, are you OK?
 
 Yeah, any time you feel like letting me in(!)
 
-Do you think he'd lost a lot of money? Suicide is pretty common among City boys. We don't know that it was suicide. Come on. The door was locked from the inside, you had to climb down the balcony. Been away three days ==judging by== the laundry. Look at the case, there was something tightly packed inside it. Thanks. I'll ==take your word for it==. Problem? Yeah, I'm not desperate to ==root around== some ==bloke=='s dirty underwear. Those symbols at the bank, the graffiti, why were they put there? Some sort of code? Obviously. Why were they painted? Want to communicate, why not use e-mail? Well, maybe he wasn't answering. Oh, good, you follow. No. What kind of a message would everyone try to avoid? What about this morning? Those letters you were looking at? Bills? Yes. He was being threatened. Not by the Gas Board. DIMMOCK:...see if we can get prints off this glass. Sergeant, we haven't met. Yeah, I know who you are and I would prefer it if you didn't ==tamper== with any of the evidence.
+Do you think he'd lost a lot of money? Suicide is pretty common among City boys. We don't know that it was suicide. Come on. The door was locked from the inside, you had to climb down the balcony. Been away three days <u>judging by</u> the laundry. Look at the case, there was something tightly packed inside it. Thanks. I'll <u>take your word for it</u>. Problem? Yeah, I'm not desperate to <u>root around</u> some ==bloke=='s dirty underwear. Those symbols at the bank, the graffiti, why were they put there? Some sort of code? Obviously. Why were they painted? Want to communicate, why not use e-mail? Well, maybe he wasn't answering. Oh, good, you follow. No. What kind of a message would everyone try to avoid? What about this morning? Those letters you were looking at? Bills? Yes. He was being threatened. Not by the Gas Board. DIMMOCK:...see if we can get prints off this glass. Sergeant, we haven't met. Yeah, I know who you are and I would prefer it if you didn't ==tamper== with any of the evidence.
 
-I phoned Lestrade. Is he on his way? He's busy. I'm ==in charge==. And it's not Sergeant, it's Detective Inspector Dimmock.
+I phoned Lestrade. Is he on his way? He's busy. I'm <u>in charge</u>. And it's not Sergeant, it's Detective Inspector Dimmock.
 
 We're obviously looking at a suicide. It does seem the only explanation of all the facts. Wrong, it's one possible explanation of some of the facts. You've got a solution that you like, but you are choosing to ignore anything you see that doesn't comply with it. Like? Wound's on the right side of his head. And? Van Coon was left-handed. Requires quite a bit of ==contortion==. Left-handed? I'm amazed you didn't notice. All you have to do is look around this flat. Coffee table on the left-hand side, coffee mug handle pointing to the left. Power sockets, ==habitually== used the ones on the left. Pen and paper on the left of the phone. Picked up with his right, took messages with his left. D'you want me to go on? No, I think you've covered it. I might as well, I'm almost at the bottom of the list. There's a knife on the breadboard with butter on the right side of the blade because he used it with his left. It's highly unlikely that a left-handed man would shoot himself in the right of his head. Conclusion, someone broke in here and murdered him - only explanation of all of the facts. But the gun? He was waiting for the killer. He'd been threatened. What? Today at the bank, sort of a warning. He fired a shot when his attacker came in. And the bullet? Went through the open window. Oh, come on(!) What are the chances of that?! Wait until you get the ==ballistics== report. The bullet in his brain wasn't fired from his gun, I guarantee it. If his door was locked from the inside, how did the killer get in? Good, you're finally asking the right questions.
 
@@ -66,9 +66,9 @@ Harrow, Oxford...very bright guy. Worked in Asia for a while, so... You gave him
 
 It's my chairman. Police have been on to him. Apparently they're telling him it was a suicide. Well, they've got it wrong, Sebastian. He was murdered. Well, I'm afraid they don't see it like that. So? And neither does my boss. I hired you to do a job. Don't get ==sidetracked==. I thought bankers were all supposed to be ==heartless== bastards.
 
-I need you to ==get over to== Crispians. Two Ming vases ==up for auction== - Chenghua. Will you ==appraise== them? Soo Lin should go - she's the expert. Soo Lin has resigned her job. I need you.
+I need you to <u>get over to</u> Crispians. Two Ming vases <u>up for auction</u> - Chenghua. Will you ==appraise== them? Soo Lin should go - she's the expert. Soo Lin has resigned her job. I need you.
 
-Just locum work. No, that's fine. You're, um... Well, you're a bit over-qualified. Er, I ==could always do with== the money. Well, we've got two away on holiday this week and one's just left to have a baby. It might be a bit ==mundane== for you. Er, no, mundane is good, sometimes. Mundane works. It says here you were a soldier. And a doctor. Anything else you can do? I learned the clarinet at school. Oh... LAUGHS..well, I'll look forward to it.
+Just locum work. No, that's fine. You're, um... Well, you're a bit over-qualified. Er, I <u>could always do with</u> the money. Well, we've got two away on holiday this week and one's just left to have a baby. It might be a bit ==mundane== for you. Er, no, mundane is good, sometimes. Mundane works. It says here you were a soldier. And a doctor. Anything else you can do? I learned the clarinet at school. Oh... LAUGHS..well, I'll look forward to it.
 
 I said, could you pass me a pen? What? When? About an hour ago. Didn't notice I'd gone out then? I went to see about a job at that surgery. How was it? Great. She's great. Who? The job. She?! It. Yeah, have a look.
 
@@ -92,7 +92,7 @@ Know the author? I recognise the paint. It's like Michigan...hard-core propellan
 
 Bit of an ==enthusiast==, are we? She was right in the middle of an important piece of ==restoration==. Why would she suddenly resign? Family problems. She said so in her letter. But she doesn't have a family. She came to this country on her own. Andy! Look, those teapots, those ceramics. They've become her ==obsession==. She's been working on restoring them for weeks. I can't believe that she would just...abandon them. Perhaps she was getting a bit of ==unwanted== attention?
 
-You've been a while. Yeah, well, you know how it is. Custody sergeants don't really like to be hurried, do they? Just ==formalities==. Fingerprints, charge sheet, and I've got to be in ==magistrates==' court on Tuesday. What? Me, Sherlock! In court, on Tuesday! They're giving me an ASBO! Good, fine. You want to tell your little pal he's welcome to go and ==own up== any time. This symbol, I still can't place it. No, I need you to go to the police station and ask about the journalist. The personal effects will have been ==impounded==. ==Get hold of== his diary, or something that will tell us his movements. Go and see Van Coon's PA. If you ==retrace== their steps, somewhere they'll ==coincide==.
+You've been a while. Yeah, well, you know how it is. Custody sergeants don't really like to be hurried, do they? Just ==formalities==. Fingerprints, charge sheet, and I've got to be in ==magistrates==' court on Tuesday. What? Me, Sherlock! In court, on Tuesday! They're giving me an ASBO! Good, fine. You want to tell your little pal he's welcome to go and <u>own up</u> any time. This symbol, I still can't place it. No, I need you to go to the police station and ask about the journalist. The personal effects will have been ==impounded==. <u>Get hold of</u> his diary, or something that will tell us his movements. Go and see Van Coon's PA. If you ==retrace== their steps, somewhere they'll ==coincide==.
 
 Scotland Yard.
 
@@ -104,7 +104,7 @@ Look at this one. Got a taxi from him on the day he died, £18.50. That would ge
 
 Stopped on his way. He got ==peckish==.
 
-So you bought your lunch from here en route to the station but where were you headed from? Where did the taxi drop you? Oof! Right. Eddie Van Coon brought a package here the day he died. Whatever was hidden inside that case... I've managed to ==piece together== a picture using ==scraps== of information - credit card bills, receipts. He flew back from China, then he came here. Sherlock. Somewhere in this street, somewhere near. I don't know where, but... That shop, over there. How could you tell? Lukis' diary. He was here too. He wrote down the address. Oh.
+So you bought your lunch from here en route to the station but where were you headed from? Where did the taxi drop you? Oof! Right. Eddie Van Coon brought a package here the day he died. Whatever was hidden inside that case... I've managed to <u>piece together</u> a picture using ==scraps== of information - credit card bills, receipts. He flew back from China, then he came here. Sherlock. Somewhere in this street, somewhere near. I don't know where, but... That shop, over there. How could you tell? Lukis' diary. He was here too. He wrote down the address. Oh.
 
 Hello.
 
@@ -162,7 +162,7 @@ GRATING
 
 Fancy a biscuit with that? Centuries old. Don't want to break that.
 
-Hello. You saw the cipher. Then you know he is coming for me. You've been clever to avoid him so far. I had to finish. To finish this work. It's only ==a matter of time==. I know he will find me. Who is he? Have you met him before? When I was a girl, we met in China. I recognised his... signature. The cipher? Only he would do this. Zhi Zhu. Zhi Zhu? The spider.
+Hello. You saw the cipher. Then you know he is coming for me. You've been clever to avoid him so far. I had to finish. To finish this work. It's only <u>a matter of time</u>. I know he will find me. Who is he? Have you met him before? When I was a girl, we met in China. I recognised his... signature. The cipher? Only he would do this. Zhi Zhu. Zhi Zhu? The spider.
 
 You know this mark? Yes. It's the mark of a Tong. Huh? Ancient crime ==syndicate==, based in China. Every foot soldier bears the mark. Everyone who hauls for them. Hauls?
 
@@ -176,7 +176,7 @@ I managed to leave that life behind me. I came to England. They gave me a job, h
 
 Everything was good. New life. And he came looking for you. Yes. I hoped, after five years... maybe they would have forgotten me. But they never really let you leave. A small community like ours.....they are never very far away.
 
-He came to my flat. He asked me to help him to ==track down== something that was stolen. And you've no idea what it was? I refused to help. So, you knew him well when you were living back in China? Oh, yes. He's my brother.
+He came to my flat. He asked me to help him to <u>track down</u> something that was stolen. And you've no idea what it was? I refused to help. So, you knew him well when you were living back in China? Oh, yes. He's my brother.
 
 Two ==orphans==. We had no choice. We could work for the Black Lotus, or ==starve== on the streets, like beggars.
 
@@ -202,7 +202,7 @@ Oh, my God.
 
 GULPS
 
-How many murders is it going to take before you start believing that this maniac's out there? MUTTERS A young girl was gunned down tonight. That's three victims in three days. You're supposed to be finding him. Brian Lukis and Eddie Van Coon were working for a gang of international smugglers. A gang called the Black Lotus, operating here in London ==right under your nose==. Can you prove that?
+How many murders is it going to take before you start believing that this maniac's out there? MUTTERS A young girl was gunned down tonight. That's three victims in three days. You're supposed to be finding him. Brian Lukis and Eddie Van Coon were working for a gang of international smugglers. A gang called the Black Lotus, operating here in London <u>right under your nose</u>. Can you prove that?
 
 What are you thinking? Pork or pasta? Oh, it's you. I suppose it's never going to trouble Egon Ronay, is it? I'd stick with the pasta. Don't want to be doing roast pork, not if you're slicing up cadavers. What are you having? I don't eat when I'm working. Digesting slows me down. So you're working here tonight? Need to examine some bodies. Some? Eddie Van Coon and Brian Lukis. They're on my list. Could you wheel them out again for me? Well...their paperwork's already gone through.
 
@@ -230,7 +230,7 @@ Cigarette.
 
 Imagine.
 
-Oh... I'm sorry to ==keep you waiting==, but we haven't got anything now until next Thursday. WOMAN: This is taking ages. Sorry. WOMAN: What's the point of booking an appointment if they can't stick to it? Um, what's going on? That new doctor you hired, he hasn't buzzed the intercom for ages. Let me go and have a word. Excuse me. Sorry. John?
+Oh... I'm sorry to <u>keep you waiting</u>, but we haven't got anything now until next Thursday. WOMAN: This is taking ages. Sorry. WOMAN: What's the point of booking an appointment if they can't stick to it? Um, what's going on? That new doctor you hired, he hasn't buzzed the intercom for ages. Let me go and have a word. Excuse me. Sorry. John?
 
 John?
 
@@ -242,7 +242,7 @@ A book that everybody would own.
 
 I need to get some air. We're going out tonight. Actually, I've got a date. What? Where two people who like each other go out and have fun? That's what I was suggesting. No, it wasn't. At least, I hope not. Where are you taking her? Er, cinema. Dull, boring, predictable... Why don't you try this? In London for one night only. Thanks, but I don't come to you for dating advice. SARAH: It's years since anyone took me to the circus. Right, yes. A friend recommended it to me and I phoned up. Oh! What are they, a touring company or something? I don't know much about it. I think they're probably from China. I think so, yes. There's a coincidence(!) That's wonderful, thank you very much. Hi, I have two tickets reserved for tonight. And what's the name? Holmes.
 
-Actually, I have three in that name. No, I don't think so, we only booked two. Then I phoned back and got one for myself as well. I'm Sherlock. Hi. Hello. You couldn't let me have just one night off. Yellow Dragon Circus, in London for one day. It fits. The Tong sent an ==assassin== to England... Dressed as a ==tightrope== walker. Come on, Sherlock, behave! We're looking for a killer who can climb, who can shin up a rope. Where else would you find that level of ==dexterity==? Exit visas are scarce in China. They need a good reason to get out of that country. All I need to do is have a quick look around... Fine. You do that, I'll take Sarah for a pint. I need your help. I do have a couple of other things on my mind this evening. Like what? You are kidding? What's so important? Sherlock, I'm in the middle of a date. You're going to chase some killer while I'm trying to... What? While I'm trying to ==get off with== Sarah. Hey... Ready? Yeah.
+Actually, I have three in that name. No, I don't think so, we only booked two. Then I phoned back and got one for myself as well. I'm Sherlock. Hi. Hello. You couldn't let me have just one night off. Yellow Dragon Circus, in London for one day. It fits. The Tong sent an ==assassin== to England... Dressed as a ==tightrope== walker. Come on, Sherlock, behave! We're looking for a killer who can climb, who can shin up a rope. Where else would you find that level of ==dexterity==? Exit visas are scarce in China. They need a good reason to get out of that country. All I need to do is have a quick look around... Fine. You do that, I'll take Sarah for a pint. I need your help. I do have a couple of other things on my mind this evening. Like what? You are kidding? What's so important? Sherlock, I'm in the middle of a date. You're going to chase some killer while I'm trying to... What? While I'm trying to <u>get off with</u> Sarah. Hey... Ready? Yeah.
 
 You said circus. This is not a circus. Look at the size of this crowd. Sherlock, this is...art. This is not their day job. Sorry, I forgot, they're not a circus, they're a gang of international smugglers.
 
@@ -282,7 +282,7 @@ A book that everybody would own.
 
 Please, wait! Bitte! Was wollt er? Hey, du, was machst du? Minute! Gib mir doch mein Buch zuruck!
 
-Yeah. No, absolutely. I mean, a quiet night in is ==just what the doctor ordered==. I mean, I love to go out of an evening and wrestle a few Chinese gangsters generally, but a girl can get too much. OK.
+Yeah. No, absolutely. I mean, a quiet night in is <u>just what the doctor ordered</u>. I mean, I love to go out of an evening and wrestle a few Chinese gangsters generally, but a girl can get too much. OK.
 
 Er, shall we get a takeaway? Yeah. Page 15, entry 1... Page 15, entry 1.
 
@@ -292,7 +292,7 @@ Dead man. You were threatening to kill them. That's the first cipher.
 
 "Nine", "mill", "for"...
 
-Blimey, that was quick. I'll just ==pop down==. Do you want me to lay the table? Um...eat off trays? Yeah. 70...35...
+Blimey, that was quick. I'll just <u>pop down</u>. Do you want me to lay the table? Um...eat off trays? Yeah. 70...35...
 
 Jade... Jade. Sorry to keep you. How much do you want? Do you have it? What? Do you have the treasure? I don't understand.
 
@@ -328,13 +328,13 @@ It's all right. GRUNTS You're going to be all right. It's over now.
 
 Don't worry. Next date won't be like this.
 
-We'll just ==slip off==. No need to mention us in your report. Mr Holmes... I have high hopes for you, Inspector. A glittering career. I go where you point me. Exactly.
+We'll just <u>slip off</u>. No need to mention us in your report. Mr Holmes... I have high hopes for you, Inspector. A glittering career. I go where you point me. Exactly.
 
 WATSON: Ta. So, nine million. Million. Million, yes. Nine million for Jade pin dragon den black tramway. An instruction to all their London ==operatives==. A message. What they were trying to reclaim. What, a jade pin? Worth £9 million. Bring it to the Tramway, their London hideout. Hang on. A hairpin worth £9 million? Apparently. Why so much? Depends who owned it.
 
 Two operatives based in London. They travel over to Dalian to smuggle those vases. One of them helps himself to something, a little hairpin. Worth £9 million. Eddie Van Coon was the thief, he stole the treasure when he was in China. How do you know it was Van Coon, not Lukis? Even the killer didn't know that. Because of the soap.
 
-Amanda? HOLMES: He brought you a present. Oh, hello. A little gift when he came back from China. How do you know that? You weren't just his PA, were you? Someone's been gossiping. No. Then I don't understand why... ==Scented== hand soap in his apartment. 300ml of it. Bottle almost finished. Sorry...? I don't think Eddie Van Coon was the type of chap to buy himself hand soap, not unless he had a lady coming over. And it's the same brand as that hand cream there on your desk. Look, it wasn't serious between us. It was over in a flash, it couldn't last. He was my boss. What happened? Why did you end it? I thought he didn't appreciate me. Took me ==for granted==. ==Stood me up== once too often. We'd plan to go away for the weekend, and then he'd just leave. Fly off to China at a moment's notice. And he brought you a present from abroad to say sorry. Can I just have a look at it?
+Amanda? HOLMES: He brought you a present. Oh, hello. A little gift when he came back from China. How do you know that? You weren't just his PA, were you? Someone's been gossiping. No. Then I don't understand why... ==Scented== hand soap in his apartment. 300ml of it. Bottle almost finished. Sorry...? I don't think Eddie Van Coon was the type of chap to buy himself hand soap, not unless he had a lady coming over. And it's the same brand as that hand cream there on your desk. Look, it wasn't serious between us. It was over in a flash, it couldn't last. He was my boss. What happened? Why did you end it? I thought he didn't appreciate me. Took me <u>for granted</u>. <u>Stood me up</u> once too often. We'd plan to go away for the weekend, and then he'd just leave. Fly off to China at a moment's notice. And he brought you a present from abroad to say sorry. Can I just have a look at it?
 
 He really climbed up onto the balcony? Nail a ==plank== across the window and all your problems are over. Thanks. He said he bought it in a street market. Oh, I don't think that's true. I think he ==pinched== it. Yeah, that's Eddie. Didn't know its value, just thought it would suit you. Oh? What's it worth? £9 million.
 
@@ -344,7 +344,7 @@ Nine million?!
 
 Over 1,000 years old and it's sitting on her bedside table every night. He didn't know its value. Didn't know why they were chasing him. Should've just got her a lucky cat.
 
-You mind, don't you? What? That she escaped. General Shan. It's not enough that we got her two ==henchmen==. Must be a vast network, John. Thousands of operatives. You and I, we barely scratched the surface. You cracked the code though, Sherlock. And maybe Dimmock can track down all of them now he knows it. No. No, I ==crack this code==, all the smugglers have to do is pick up another book.
+You mind, don't you? What? That she escaped. General Shan. It's not enough that we got her two ==henchmen==. Must be a vast network, John. Thousands of operatives. You and I, we barely scratched the surface. You cracked the code though, Sherlock. And maybe Dimmock can track down all of them now he knows it. No. No, I <u>crack this code</u>, all the smugglers have to do is pick up another book.
 
 Without you... without your assistance, we would not have found passage into London.
 

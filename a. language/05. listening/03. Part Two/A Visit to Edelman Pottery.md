@@ -4,7 +4,7 @@
 
 **Heather**: Hello and welcome. My name’s Heather McCallum and I’m one of the potters who work here at Edelman ==Pottery==. Before we go into the workshop, I just want to say a bit about the ==craft== of pottery. Then we’ll have a look at the equipment and you can try making a pot of your own.
 
-**Heather**: Like many people, I’m sure you know that pottery as an art form is tens of thousands of years old. And we know this because it ==stands the test of time==. Things like ==baskets== and pictures don’t ==survive== in the earth in the same way that pots do, and even if ancient pots are found in small pieces they still provide a lot of information about the past.
+**Heather**: Like many people, I’m sure you know that pottery as an art form is tens of thousands of years old. And we know this because it <u>stands the test of time</u>. Things like ==baskets== and pictures don’t ==survive== in the earth in the same way that pots do, and even if ancient pots are found in small pieces they still provide a lot of information about the past.
 
 **Heather**: There's no doubt that pottery has given ==archaeologists== a fascinating ==insight== into how ancient people lived. The shape of an ==artefact== may have been lost but archaeologists can tell whether the pots were for, say, ==storage== or cooking by examining the ==impressions== on the clay, the ==scratches== from tools, and the clay itself can ==reveal== where the pots came from.
 
@@ -14,17 +14,17 @@
 
 **Heather**: Here at Edelman Pottery, we show you some of the basic pottery techniques so that you can use these to create whatever you wish. A gift for a friend, perhaps. Like nearly everyone who comes here, I’m sure this is the first time you will have tried the art. So we’ll keep things simple today.
 
-**Heather**: Now, before we move on, can I just say a word about what you’re wearing? As we said in our email, please ==remove== any watches necklaces etc and put them somewhere safe. If you have long hair do ==tie it back== now. We provide ==aprons== later but I trust your clothes are old but comfortable, not your favourite T-shirt or jeans.
+**Heather**: Now, before we move on, can I just say a word about what you’re wearing? As we said in our email, please ==remove== any watches necklaces etc and put them somewhere safe. If you have long hair do <u>tie it back</u> now. We provide ==aprons== later but I trust your clothes are old but comfortable, not your favourite T-shirt or jeans.
 
-**Heather**: So now we’re in the workshop. Have a look around. There’s a lot going on. To make pottery that will last, you need a ==potter’s wheel==, a ==kiln==, which is basically a very hot oven where you ==fire== the pottery, and some tools.
+**Heather**: So now we’re in the workshop. Have a look around. There’s a lot going on. To make pottery that will last, you need a <u>potter’s wheel</u>, a ==kiln==, which is basically a very hot oven where you ==fire== the pottery, and some tools.
 
-**Heather**: So, first, the kiln. If you look over in the far corner, you’ll see one of ours. Since their invention, kilns have changed very little, though in the past 20 years a lot of progress has been made in ==temperature control==. Basically, a kiln removes the water from clay at temperatures of around 1000 degrees ==Celsius==. This allows anything you’ve made to ==set permanently== in shape. It’s a pretty ugly heavy object that’s hard to keep in a house or flat, so most people don’t have one.
+**Heather**: So, first, the kiln. If you look over in the far corner, you’ll see one of ours. Since their invention, kilns have changed very little, though in the past 20 years a lot of progress has been made in <u>temperature control</u>. Basically, a kiln removes the water from clay at temperatures of around 1000 degrees ==Celsius==. This allows anything you’ve made to <u>set permanently</u> in shape. It’s a pretty ugly heavy object that’s hard to keep in a house or flat, so most people don’t have one.
 
-**Heather**: You may think, can’t I use my oven? Well, that’s possible, but ==domestic ovens== don’t really get hot enough and eventually the clay will ==crack== and fall apart. Some people fire pottery in a ==fire pit== outside, but bear in mind that can be dangerous. You also need to know about ==safety procedures== for kilns as they release ==toxic compounds== into the air.
+**Heather**: You may think, can’t I use my oven? Well, that’s possible, but <u>domestic ovens</u> don’t really get hot enough and eventually the clay will ==crack== and fall apart. Some people fire pottery in a <u>fire pit</u> outside, but bear in mind that can be dangerous. You also need to know about <u>safety procedures</u> for kilns as they release <u>toxic compounds</u> into the air.
 
 **Heather**: Every potter needs a potter’s wheel. This machine is used to shape the clay into an object with ==circular== walls or sides, such as a bowl. Its invention ==revolutionised== the pottery industry, allowing multiple items to be produced in a day.
 
-**Heather**: Lastly, there are a number of different tools that potters use, depending on what they want to make. When you start, your hands can make all kinds of shapes and curves without relying on a ==sculpting tool==. However, there are some ==basic== tools that you will need to handle the clay on the wheel. Some look very strange and have even odder names that you may find hard to remember. Rather than go through them all now, I’ll just name a few tools as we go along. We can ==provide== these and I wouldn’t recommend spending money on them yet. So, let’s try making a pot of your own. If you sit down…
+**Heather**: Lastly, there are a number of different tools that potters use, depending on what they want to make. When you start, your hands can make all kinds of shapes and curves without relying on a <u>sculpting tool</u>. However, there are some ==basic== tools that you will need to handle the clay on the wheel. Some look very strange and have even odder names that you may find hard to remember. Rather than go through them all now, I’ll just name a few tools as we go along. We can ==provide== these and I wouldn’t recommend spending money on them yet. So, let’s try making a pot of your own. If you sit down…
 
 # 单词
 

@@ -1,28 +1,28 @@
 # 原文
 
-(A) The findings of a study on ==verbal== and ==non-verbal== messages in communication by Albert Mehrabian and his colleagues at UCLA in 1967 have been quoted ==so frequently that== they are now often ==regarded as== a ==self-evident== truth.
+(A) The findings of a study on ==verbal== and ==non-verbal== messages in communication by Albert Mehrabian and his colleagues at UCLA in 1967 have been quoted <u>so frequently that</u> they are now often <u>regarded as</u> a ==self-evident== truth.
 
-(B) In the first experiment, subjects were asked to listen to a recording of a female saying the word “maybe” in three tones of voice to convey liking, ==neutrality==, and disliking. The ==subjects== were then shown photos of female faces expressing the same three emotions and were asked to guess the emotions in the recorded voice and the photos. ==It was found that== the photos received more accurate responses than the voices. In the second experiment, subjects listened to nine recorded words spoken in different tones of voice. Three words had positive meanings (e.g. honey), three were neutral (e.g. oh), and three were negative (e.g. terrible). Again, the subjects had to guess the speaker’s emotions. It was found that tone of voice carried more meaning than the individual words. From these experiments the researchers concluded that 7% of our feeling towards a speaker ==is based on== the actual words they use, 38% on their tone of voice, and 55% on their body language (e.g. facial expression).
+(B) In the first experiment, subjects were asked to listen to a recording of a female saying the word “maybe” in three tones of voice to convey liking, ==neutrality==, and disliking. The ==subjects== were then shown photos of female faces expressing the same three emotions and were asked to guess the emotions in the recorded voice and the photos. <u>It was found that</u> the photos received more accurate responses than the voices. In the second experiment, subjects listened to nine recorded words spoken in different tones of voice. Three words had positive meanings (e.g. honey), three were neutral (e.g. oh), and three were negative (e.g. terrible). Again, the subjects had to guess the speaker’s emotions. It was found that tone of voice carried more meaning than the individual words. From these experiments the researchers concluded that 7% of our feeling towards a speaker <u>is based on</u> the actual words they use, 38% on their tone of voice, and 55% on their body language (e.g. facial expression).
 
 Methodological Issues
 
-(C) However, a closer look at the study ==reveals== several limitations. The first is that the entire study involved only 62 subjects. Of these, 25 were used to select the word for the first experiment, while the key issue – comparing verbal and non-verbal communication – was determined by only the 37 remaining subjects. All were female ==undergraduates== who participated ==as part of== their ==introductory== ==psychology== course, and their ages and academic ==qualifications== seem remarkably ==uniform==. Thus, the findings may simply be ==a product of== ==the nature of== the sample.
+(C) However, a closer look at the study ==reveals== several limitations. The first is that the entire study involved only 62 subjects. Of these, 25 were used to select the word for the first experiment, while the key issue – comparing verbal and non-verbal communication – was determined by only the 37 remaining subjects. All were female ==undergraduates== who participated <u>as part of</u> their ==introductory== ==psychology== course, and their ages and academic ==qualifications== seem remarkably ==uniform==. Thus, the findings may simply be <u>a product of</u> <u>the nature of</u> the sample.
 
-(D) Critics have also ==pointed out that== the 7–38–55 formula is ==flawed== since it was pieced together from two different experiments, ==neither of which== involved all three channels (==verbal==, ==vocal==, and ==facial==). In addition, in the first experiment the single word “maybe” was used throughout so ==it was impossible for== the effects of changes in verbal input to be ==assessed==. The researchers intentionally used a “neutral” word so naturally the subjects found little meaning there. Clearly, such a methodology lacks ==validity==. In the real world, people communicate in a particular context and speak in phrases and full-blown sentences, ==making extensive use of== the multi-faceted ==vehicle== of language.
+(D) Critics have also <u>pointed out that</u> the 7–38–55 formula is ==flawed== since it was pieced together from two different experiments, <u>neither of which</u> involved all three channels (==verbal==, ==vocal==, and ==facial==). In addition, in the first experiment the single word “maybe” was used throughout so <u>it was impossible for</u> the effects of changes in verbal input to be ==assessed==. The researchers intentionally used a “neutral” word so naturally the subjects found little meaning there. Clearly, such a methodology lacks ==validity==. In the real world, people communicate in a particular context and speak in phrases and full-blown sentences, <u>making extensive use of</u> the multi-faceted ==vehicle== of language.
 
 (E) My concern is that ==interpretations== of this study have gained such ==prominence== in our ==pedagogical== literature. This 7–38–55 formula appears in many basic texts, used for training in public speaking, interpersonal communication, and organizational communication.
 
 Lessons to consider
 
-(F) Clearly, one appealing aspect of the Mehrabian study is its ==numerical== ==precision==. Communication is a complex phenomenon, but it seems ==less so== when we can ==rely on== these three magical numbers. ==In contrast to== the ==ambiguities== of language, numbers seem to ==possess== ==exactness==. And the popular appeal of the study has given the 7–38–55 formula enormous credibility. There is a certain ==mystique== about non-verbal communication, and the ==continued== ==references to== this research ==sustain== it, encouraging people to believe in the ==overwhelming== importance of the non-verbal message ==compared with== the verbal one. Yet we know that even one ==ill-chosen== word to a colleague or friend can ==make or break== a communicative effort. Words do matter. Bradley (1991), one of the few textbook writers to criticize the Mehrabian study, makes the same point when he observes, “If we could communicate 93% of information and attitudes with vocal and facial ==cues==, it would be wasteful to spend time learning a language.”
+(F) Clearly, one appealing aspect of the Mehrabian study is its ==numerical== ==precision==. Communication is a complex phenomenon, but it seems <u>less so</u> when we can <u>rely on</u> these three magical numbers. <u>In contrast to</u> the ==ambiguities== of language, numbers seem to ==possess== ==exactness==. And the popular appeal of the study has given the 7–38–55 formula enormous credibility. There is a certain ==mystique== about non-verbal communication, and the ==continued== <u>references to</u> this research ==sustain== it, encouraging people to believe in the ==overwhelming== importance of the non-verbal message <u>compared with</u> the verbal one. Yet we know that even one ==ill-chosen== word to a colleague or friend can <u>make or break</u> a communicative effort. Words do matter. Bradley (1991), one of the few textbook writers to criticize the Mehrabian study, makes the same point when he observes, “If we could communicate 93% of information and attitudes with vocal and facial ==cues==, it would be wasteful to spend time learning a language.”
 
-(G) Mehrabian himself believes his research should not be ==interpreted== to ==devalue== ==the role of== language in communication, saying: “Please remember that all my findings… dealt with communications of feelings and attitudes… ==it is absurd to== imply or suggest that the verbal ==portion== of all communication ==constitutes== only 7% of the message… anytime we communicate abstract relationships (e.g., x = y – the square of z) clearly 100% of the entire communication is verbal.” (Mehrabian, 1995)
+(G) Mehrabian himself believes his research should not be ==interpreted== to ==devalue== <u>the role of</u> language in communication, saying: “Please remember that all my findings… dealt with communications of feelings and attitudes… <u>it is absurd to</u> imply or suggest that the verbal ==portion== of all communication ==constitutes== only 7% of the message… anytime we communicate abstract relationships (e.g., x = y – the square of z) clearly 100% of the entire communication is verbal.” (Mehrabian, 1995)
 
-(H) ==To be fair==, many textbook writers attempt to ==be faithful to== the context of Mehrabian’s research. For example, Stewart and D’Angelo (1988) write: “Mehrabian argues that when we’re uncertain about what someone’s feeling, or about how much we like him or her, we rely… only 7% on the words that are spoken.” Others try to ==play down== the specific percentages, saying that ==an understanding of== the general importance of non-verbal cues is more important. ==Nonetheless==, other textbook authors simply use the numbers without ==placing any limits== on their meaning.
+(H) <u>To be fair</u>, many textbook writers attempt to <u>be faithful to</u> the context of Mehrabian’s research. For example, Stewart and D’Angelo (1988) write: “Mehrabian argues that when we’re uncertain about what someone’s feeling, or about how much we like him or her, we rely… only 7% on the words that are spoken.” Others try to <u>play down</u> the specific percentages, saying that <u>an understanding of</u> the general importance of non-verbal cues is more important. ==Nonetheless==, other textbook authors simply use the numbers without <u>placing any limits</u> on their meaning.
 
 Conclusion
 
-(I) Since this relatively small study was first published it has achieved an influence ==far beyond== its ==intended== scope. We need to put it into its proper perspective and learn some important lessons from it regarding social science research, communication pedagogy, and the forces which have created widespread misunderstanding about communication.
+(I) Since this relatively small study was first published it has achieved an influence <u>far beyond</u> its ==intended== scope. We need to put it into its proper perspective and learn some important lessons from it regarding social science research, communication pedagogy, and the forces which have created widespread misunderstanding about communication.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -80,34 +80,34 @@ Conclusion
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| play down | 淡化 | Others try to **play down** the specific percentages, saying that an understanding of the general importance of non-verbal cues is more important. | 0 |
 | look at ... | 查看 ... | However, a closer **look at** the study reveals several limitations. | 0 |
 | rely on ... | 依赖...; 依靠... | when we can **rely on** these three magical numbers | 0 |
+| play down | 淡化 | Others try to **play down** the specific percentages, saying that an understanding of the general importance of non-verbal cues is more important. | 0 |
 | piece together | 拼凑起来 | Critics have also pointed out that the 7–38–55 formula is flawed since it was **pieced together** from two different experiments, neither of which involved all three channels (verbal, vocal, and facial). | 0 |
-| be based on ... | 以...为基础; 基于... | 7% of our feeling towards a speaker **is based on** the actual words they use | 0 |
-| make or break ... | 决定...的成败; 造就或毁掉... | even one ill-chosen word to a colleague or friend can **make or break** a communicative effort | 0 |
-| be regarded as ... | 被视为...; 被看作... | they are now often **regarded as** a self-evident truth | 0 |
-| point out that ... | 指出... | Critics have also **pointed out that** the 7–38–55 formula is flawed | 0 |
-| be faithful to ... | 忠实于...; 如实反映... | many textbook writers attempt to **be faithful to** the context of Mehrabian’s research | 0 |
 | place limits on ... | 对 ... 施加限制 | Nonetheless, other textbook authors simply use the numbers without **placing any limits on** their meaning. | 0 |
 | make extensive use of ... | 广泛使用...; 充分利用... | **making extensive use of** the multi-faceted vehicle of language | 0 |
+| be based on ... | 以...为基础; 基于... | 7% of our feeling towards a speaker **is based on** the actual words they use | 0 |
+| be regarded as ... | 被视为...; 被看作... | they are now often **regarded as** a self-evident truth | 0 |
+| be faithful to ... | 忠实于...; 如实反映... | many textbook writers attempt to **be faithful to** the context of Mehrabian’s research | 0 |
+| point out that ... | 指出... | Critics have also **pointed out that** the 7–38–55 formula is flawed | 0 |
+| make or break ... | 决定...的成败; 造就或毁掉... | even one ill-chosen word to a colleague or friend can **make or break** a communicative effort | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
 | to be fair | 平心而论; 公平地说 | **To be fair**, many textbook writers attempt to be faithful to the context of Mehrabian’s research. | 0 |
 | as part of ... | 作为...的一部分 | who participated **as part of** their introductory psychology course | 0 |
-| far beyond ... | 远远超出... | it has achieved an influence **far beyond** its intended scope | 0 |
 | compared with ... | 与...相比 | the overwhelming importance of the non-verbal message **compared with** the verbal one | 0 |
 | in contrast to ... | 与 ... 形成对比 | **In contrast to** the ambiguities of language, numbers seem to possess exactness. | 0 |
+| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
+| far beyond ... | 远远超出... | it has achieved an influence **far beyond** its intended scope | 0 |
 | neither of which ... | 其中两者都不... | two different experiments, **neither of which** involved all three channels | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| so AAA that BBB | 如此 AAA, 以至于 BBB | have been quoted **so** frequently **that** they are now often regarded as a self-evident truth | 0 |
 | it is absurd to ... | ...是荒谬的 | **it is absurd to** imply or suggest that the verbal portion of all communication constitutes only 7% of the message | 0 |
 | it is found that ... | 研究发现...; 结果发现... | **It was found that** the photos received more accurate responses than the voices. | 0 |
 | it is impossible for AAA to BBB | 对 AAA 而言 BBB 是不可能的 | so **it was impossible for** the effects of changes in verbal input **to** be assessed | 0 |
+| so AAA that BBB | 如此 AAA, 以至于 BBB | have been quoted **so** frequently **that** they are now often regarded as a self-evident truth | 0 |
 
 # 同义改写
 

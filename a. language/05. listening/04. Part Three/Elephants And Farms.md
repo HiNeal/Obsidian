@@ -4,7 +4,7 @@
 
 **Ruth**: Right, Edward. I've got some ==notes== here for our conservation ==assignment==. I had a look at the research you mentioned in Kenya. I hadn't realized that farmers were having so many problems with elephants eating their crops there.
 
-**Edward**: Yes. The trouble is when elephants get into farmers' ==field== and destroy their ==crops==, that has all ==sorts of== other results.
+**Edward**: Yes. The trouble is when elephants get into farmers' ==field== and destroy their ==crops==, that has all <u>sorts of</u> other results.
 
 **Ruth**: I don't suppose the farmers can just get up and go somewhere else?
 
@@ -28,7 +28,7 @@
 
 **Ruth**: And they listened in trees without containers?
 
-**Edward**: And they found the elephants ==trampled down== the trees that didn't have any containers.
+**Edward**: And they found the elephants <u>trampled down</u> the trees that didn't have any containers.
 
 **Ruth**: And stayed well away from the ones with the bees in. Okay. So did you read the articles about the experiment where it was done with the audio recording of bees instead of real bees?
 
@@ -38,7 +38,7 @@
 
 **Edward**: They must have been really aware there was danger somewhere.
 
-**Ruth**: But not the sort of danger that they can face up to and charge. So they ==dashed off== in the ==opposite== direction. They kept turning their heads around.
+**Ruth**: But not the sort of danger that they can face up to and charge. So they <u>dashed off</u> in the ==opposite== direction. They kept turning their heads around.
 
 **Edward**: ==Presumably== looking for the swarm of bees, which wasn't there.
 

@@ -2,25 +2,25 @@
 
 ![[20. resource/06. reading/08. 多方观点/Palm oil/audio/Palm oil.mp3]]
 
-Palm oil is an ==edible== oil ==derived from== the fruit of the African oil palm tree, and is ==currently== the most ==consumed== ==vegetable== oil in the world. It's almost certainly in the soap we wash with in the morning, the sandwich we have for lunch, and the biscuits we snack on during the day. Why is palm oil so attractive for ==manufacturers==? Primarily because its unique properties – such as remaining solid at room temperature – make it an ideal ==ingredient== for ==long-term== ==preservation==, allowing many packaged foods on supermarket shelves to have 'best before' dates of months, even years, into the future.
+Palm oil is an ==edible== oil <u>derived from</u> the fruit of the African oil palm tree, and is ==currently== the most ==consumed== ==vegetable== oil in the world. It's almost certainly in the soap we wash with in the morning, the sandwich we have for lunch, and the biscuits we snack on during the day. Why is palm oil so attractive for ==manufacturers==? Primarily because its unique properties – such as remaining solid at room temperature – make it an ideal ==ingredient== for ==long-term== ==preservation==, allowing many packaged foods on supermarket shelves to have 'best before' dates of months, even years, into the future.
 
-Many farmers have ==seized== the opportunity to ==maximise== the planting of oil palm trees. Between 1990 and 2012, the global land area ==devoted== to growing oil palm trees grew from 6 to 17 million hectares, now ==accounting for== around ten percent of total ==cropland== in the entire world. From a mere two million tonnes of palm oil being produced annually globally 50 years ago, there are now around 60 million tonnes produced every single year, a figure looking likely to double or even triple by the middle of the century.
+Many farmers have ==seized== the opportunity to ==maximise== the planting of oil palm trees. Between 1990 and 2012, the global land area ==devoted== to growing oil palm trees grew from 6 to 17 million hectares, now <u>accounting for</u> around ten percent of total ==cropland== in the entire world. From a mere two million tonnes of palm oil being produced annually globally 50 years ago, there are now around 60 million tonnes produced every single year, a figure looking likely to double or even triple by the middle of the century.
 
-However, there are multiple reasons why ==conservationists== ==cite the rapid spread of oil palm plantations as== a major concern. There are ==countless== news stories of ==deforestation==, ==habitat== ==destruction== and ==dwindling== ==species== populations, all ==as a direct result of== land clearing to ==establish== oil palm tree ==monoculture== ==on an industrial scale==, particularly in Malaysia and Indonesia. ==Endangered== species – most famously the Sumatran orangutan, but also rhinos, elephants, tigers, and numerous other ==fauna== – have ==suffered from== the ==unstoppable== spread of oil palm plantations.
+However, there are multiple reasons why ==conservationists== <u>cite the rapid spread of oil palm plantations as</u> a major concern. There are ==countless== news stories of ==deforestation==, ==habitat== ==destruction== and ==dwindling== ==species== populations, all <u>as a direct result of</u> land clearing to ==establish== oil palm tree ==monoculture== <u>on an industrial scale</u>, particularly in Malaysia and Indonesia. ==Endangered== species – most famously the Sumatran orangutan, but also rhinos, elephants, tigers, and numerous other ==fauna== – have <u>suffered from</u> the ==unstoppable== spread of oil palm plantations.
 
-'Palm oil is surely one of the greatest ==threats to== global ==biodiversity==,' ==declares== Dr Farnon Ellwood of the University of the West of England, Bristol. 'Palm oil is ==replacing== rainforest, and rainforest is where all the species are. That's a problem.' This has led to some ==radical== questions among ==environmentalists==, such as whether consumers should try to ==boycott== palm oil entirely.
+'Palm oil is surely one of the greatest <u>threats to</u> global ==biodiversity==,' ==declares== Dr Farnon Ellwood of the University of the West of England, Bristol. 'Palm oil is ==replacing== rainforest, and rainforest is where all the species are. That's a problem.' This has led to some ==radical== questions among ==environmentalists==, such as whether consumers should try to ==boycott== palm oil entirely.
 
-Meanwhile Bhavani Shankar, Professor at London's School of Oriental and African Studies, argues, 'It's easy to say that palm oil is the enemy and we should be against it. It ==makes for== a more ==dramatic== story, and it's very ==intuitive==. But ==given== the ==complexity== of the argument, I think a much more ==nuanced== story is closer to the truth.'
+Meanwhile Bhavani Shankar, Professor at London's School of Oriental and African Studies, argues, 'It's easy to say that palm oil is the enemy and we should be against it. It <u>makes for</u> a more ==dramatic== story, and it's very ==intuitive==. But ==given== the ==complexity== of the argument, I think a much more ==nuanced== story is closer to the truth.'
 
-One response to the boycott movement has been the argument for the ==vital== role palm oil plays in ==lifting many millions of people in the developing world out of== ==poverty==. Is it desirable to have palm oil boycotted, replaced, ==eliminated== from the global supply chain, given how many low-income people in developing countries ==depend on it for== their ==livelihoods==? How best to strike a ==utilitarian== balance between these competing factors has become a serious bone of ==contention==.
+One response to the boycott movement has been the argument for the ==vital== role palm oil plays in <u>lifting many millions of people in the developing world out of</u> ==poverty==. Is it desirable to have palm oil boycotted, replaced, ==eliminated== from the global supply chain, given how many low-income people in developing countries <u>depend on it for</u> their ==livelihoods==? How best to strike a ==utilitarian== balance between these competing factors has become a serious bone of ==contention==.
 
 Even the deforestation argument isn't as ==straightforward== as it seems. Oil palm plantations produce at least four and ==potentially== up to ten times more oil per ==hectare== than soybean, rapeseed, sunflower or other competing oils. That ==immensely== high ==yield== – which is ==predominantly== what makes it so ==profitable== – is potentially also an ==ecological== benefit. If ten times more palm oil can be produced from a ==patch== of land than any competing oil, then ten times more land would need to be cleared in order to produce the same volume of oil from that competitor.
 
-As for the question of carbon ==emissions==, the issue really depends on what oil palm trees are replacing. Crops ==vary in== ==the degree to which== they ==sequester== carbon – ==in other words==, the amount of carbon they ==capture== from the ==atmosphere== and store within the plant. The more carbon a plant sequesters, the more it reduces the effect of climate change. As Shankar explains: '[Palm oil production] actually sequesters more carbon in some ways than other ==alternatives==. […] Of course, if you're cutting down ==virgin== forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to get out of hand. But if it's replacing rice, for example, it might actually sequester more carbon.'
+As for the question of carbon ==emissions==, the issue really depends on what oil palm trees are replacing. Crops <u>vary in</u> <u>the degree to which</u> they ==sequester== carbon – <u>in other words</u>, the amount of carbon they ==capture== from the ==atmosphere== and store within the plant. The more carbon a plant sequesters, the more it reduces the effect of climate change. As Shankar explains: '[Palm oil production] actually sequesters more carbon in some ways than other ==alternatives==. […] Of course, if you're cutting down ==virgin== forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to get out of hand. But if it's replacing rice, for example, it might actually sequester more carbon.'
 
-The industry is now ==regulated== by a group called the Roundtable on ==Sustainable== Palm Oil (RSPO), ==consisting of== palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has ==gradually== been reached ==regarding== standards that producers of palm oil have to meet in order for their product to ==be regarded as== officially 'sustainable'. The RSPO ==insists upon== no virgin forest clearing, ==transparency== and regular assessment of carbon stocks, among other ==criteria==. ==Only once== these requirements are fully satisfied is the oil allowed to be sold as ==certified== sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, ==equivalent== to roughly 21 percent of the world's total palm oil production.
+The industry is now ==regulated== by a group called the Roundtable on ==Sustainable== Palm Oil (RSPO), <u>consisting of</u> palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has ==gradually== been reached ==regarding== standards that producers of palm oil have to meet in order for their product to <u>be regarded as</u> officially 'sustainable'. The RSPO <u>insists upon</u> no virgin forest clearing, ==transparency== and regular assessment of carbon stocks, among other ==criteria==. <u>Only once</u> these requirements are fully satisfied is the oil allowed to be sold as ==certified== sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, ==equivalent== to roughly 21 percent of the world's total palm oil production.
 
-There is even hope that oil palm plantations might not need to be such ==sterile== monocultures, or 'green deserts', as Ellwood describes them. New research at Ellwood's lab hints at one plant which might make all the difference. The bird's nest fern (*Asplenium nidus*) grows on trees in an ==epiphytic== fashion (meaning it's dependent on the tree only for support, not for ==nutrients==), and ==is native to== many ==tropical== regions, where as a keystone species it performs a vital ecological role. Ellwood believes that reintroducing the bird's nest fern into oil palm plantations could potentially allow these areas to recover their biodiversity, providing a home for ==all manner of== species, from fungi and bacteria, to ==invertebrates== such as insects, ==amphibians==, ==reptiles== and even ==mammals==.
+There is even hope that oil palm plantations might not need to be such ==sterile== monocultures, or 'green deserts', as Ellwood describes them. New research at Ellwood's lab hints at one plant which might make all the difference. The bird's nest fern (*Asplenium nidus*) grows on trees in an ==epiphytic== fashion (meaning it's dependent on the tree only for support, not for ==nutrients==), and <u>is native to</u> many ==tropical== regions, where as a keystone species it performs a vital ecological role. Ellwood believes that reintroducing the bird's nest fern into oil palm plantations could potentially allow these areas to recover their biodiversity, providing a home for <u>all manner of</u> species, from fungi and bacteria, to ==invertebrates== such as insects, ==amphibians==, ==reptiles== and even ==mammals==.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -108,38 +108,38 @@ There is even hope that oil palm plantations might not need to be such ==sterile
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| a threat to ... | 对...的威胁 | one of the greatest **threats to** global biodiversity | 0 |
 | developing countries | 发展中国家 | Is it desirable to have palm oil boycotted, replaced, eliminated from the global supply chain, given how many low-income people in **developing countries** depend on it for their livelihoods? | 0 |
+| a threat to ... | 对...的威胁 | one of the greatest **threats to** global biodiversity | 0 |
 | the degree to which ... | ...的程度 | vary in **the degree to which** they sequester carbon | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | vary in ... | 在...方面存在差异; 在...上各不相同 | Crops **vary in** the degree to which they sequester carbon | 0 |
 | make for ... | 促成...; 造就... | It **makes for** a more dramatic story | 0 |
-| get out of hand | 失去控制 | Of course, if you're cutting down virgin forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to **get out of hand**. | 0 |
 | account for ... | 占...（比例）; 解释...的原因 | now **accounting for** around ten percent of total cropland | 0 |
 | suffer from ... | 遭受...; 受...之苦 | have **suffered from** the unstoppable spread of oil palm plantations | 0 |
 | insist upon ... | 坚持要求...; 坚决主张... | **insists upon** no virgin forest clearing | 0 |
-| be native to ... | 原产于...; 本土生长于... | **is native to** many tropical regions | 0 |
 | eliminate from ... | 从 ... 中消除 | Is it desirable to have palm oil boycotted, replaced, **eliminated from** the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? | 1 |
+| get out of hand | 失去控制 | Of course, if you're cutting down virgin forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to **get out of hand**. | 0 |
+| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
 | be regarded as ... | 被视为...; 被看作... | to **be regarded as** officially 'sustainable' | 0 |
+| be native to ... | 原产于...; 本土生长于... | **is native to** many tropical regions | 0 |
 | seize the opportunity | 抓住机会 | Many farmers have **seized the opportunity** to maximise the planting of oil palm trees. | 0 |
 | make all the difference | 起决定性作用 | New research at Ellwood's lab hints at one plant which might **make all the difference**. | 0 |
-| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| given ... | 考虑到...; 鉴于... | **given** the complexity of the argument | 0 |
-| as for ... | 至于 ... | **As for** the question of carbon emissions, the issue really depends on what oil palm trees are replacing. | 0 |
-| only once ... | 只有在...之后（主句常倒装） | **Only once** these requirements are fully satisfied is the oil allowed to be sold | 0 |
-| devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
 | in other words | 换句话说; 也就是说 | **in other words**, the amount of carbon they capture | 0 |
-| derived from ... | 源自...的; 从...提取的 | an edible oil **derived from** the fruit | 0 |
-| equivalent to ... | 相当于 ... 的 | Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, **equivalent to** roughly 21 percent of the world's total palm oil production. | 0 |
-| consisting of ... | 由...组成的 | **consisting of** palm growers, retailers, product manufacturers | 0 |
-| all manner of ... | 各种各样的...; 形形色色的... | providing a home for **all manner of** species | 0 |
 | on an industrial scale | 大规模地; 按工业化规模 | establish oil palm tree monoculture **on an industrial scale** | 0 |
+| as for ... | 至于 ... | **As for** the question of carbon emissions, the issue really depends on what oil palm trees are replacing. | 0 |
 | as a direct result of ... | 作为...的直接后果; 直接由于... | all **as a direct result of** land clearing | 0 |
+| given ... | 考虑到...; 鉴于... | **given** the complexity of the argument | 0 |
+| devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
+| derived from ... | 源自...的; 从...提取的 | an edible oil **derived from** the fruit | 0 |
+| consisting of ... | 由...组成的 | **consisting of** palm growers, retailers, product manufacturers | 0 |
+| only once ... | 只有在...之后（主句常倒装） | **Only once** these requirements are fully satisfied is the oil allowed to be sold | 0 |
+| all manner of ... | 各种各样的...; 形形色色的... | providing a home for **all manner of** species | 0 |
+| equivalent to ... | 相当于 ... 的 | Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, **equivalent to** roughly 21 percent of the world's total palm oil production. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

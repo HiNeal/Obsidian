@@ -10,7 +10,7 @@
 
 **Student**: Mm-hmm.
 
-**Agent**: The hostel is part of a city development, so there's no space for a garden. But the flat has a ==communal garden== that is ==shared== by all the ==tenants==. I would say that that's very good value for the price.
+**Agent**: The hostel is part of a city development, so there's no space for a garden. But the flat has a <u>communal garden</u> that is ==shared== by all the ==tenants==. I would say that that's very good value for the price.
 
 **Agent**: Have you got a car?
 
@@ -54,7 +54,7 @@
 
 **Agent**: If you stay on this side of the road and walk towards West Street, the house is not that far.
 
-**Agent**: It's ==next but one== to the swimming pool, just before West Street. It's very convenient because it's near the shops.
+**Agent**: It's <u>next but one</u> to the swimming pool, just before West Street. It's very convenient because it's near the shops.
 
 **Agent**: The hostel is on the corner of West Street and St. Anne's Road, near the ==roundabout==.
 
@@ -64,7 +64,7 @@
 
 **Student**: Mm-hmm.
 
-**Agent**: Although we're a bit outside the city center, the ==facilities== aren't bad. There's a post office just round the corner from here. You ==go down== the High Street and ==turn right== into West Street, and it's on your right.
+**Agent**: Although we're a bit outside the city center, the ==facilities== aren't bad. There's a post office just round the corner from here. You <u>go down</u> the High Street and <u>turn right</u> into West Street, and it's on your right.
 
 **Student**: Mm-hmm.
 

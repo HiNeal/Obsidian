@@ -753,11 +753,25 @@ function checkWritingSpeaking() {
     check(`阅读视图双击取消保留加粗 ${text}`, apply(marked, previewHighlightChanges(marked, spec)), text);
   }
   const phrase = "He is **a piece of cake**.";
-  check("阅读视图选中短语保留加粗", apply(phrase, previewHighlightChanges(phrase, [{visible: "He is a piece of cake.", offset: 6, length: 15}], true)), "He is **==a piece of cake==**.");
+  check("阅读视图选中多词短语加下划线并保留加粗", apply(phrase, previewHighlightChanges(phrase, [{visible: "He is a piece of cake.", offset: 6, length: 15}], true)), "He is **<u>a piece of cake</u>**.");
   check("重复段落不会误改", previewHighlightChanges("He is brilliant.\n\nHe is brilliant.", [{visible: "He is brilliant.", offset: 6, length: 9}]), []);
   const marked = "He is **==a piece of cake==**.";
   check("双击短语内单词取消整个高亮", apply(marked, [toggleHighlightChange(marked, {from: marked.indexOf("piece"), to: marked.indexOf("piece") + 5})]), phrase);
   check("已高亮选区不重复加标记", selectionChanges(marked, {from: marked.indexOf("piece"), to: marked.indexOf("piece") + 5}), []);
+  // 短语下划线 <u>...</u> 与单词高亮 ==...== 正交嵌套测试
+  const baseLine = "Manufacturers closely guarded the recipes.";
+  const wordFirst = apply(baseLine, previewHighlightChanges(baseLine, [{visible: baseLine, offset: 22, length: 7}], false));
+  check("先双击单词标 ==", wordFirst, "Manufacturers closely ==guarded== the recipes.");
+  const nested1 = apply(wordFirst, previewHighlightChanges(wordFirst, [{visible: baseLine, offset: 14, length: 15}], true));
+  check("再拖选含生词短语外包 <u>", nested1, "Manufacturers <u>closely ==guarded==</u> the recipes.");
+  const phraseFirst = apply(baseLine, previewHighlightChanges(baseLine, [{visible: baseLine, offset: 14, length: 15}], true));
+  check("先拖选短语标 <u>", phraseFirst, "Manufacturers <u>closely guarded</u> the recipes.");
+  const nested2 = apply(phraseFirst, previewHighlightChanges(phraseFirst, [{visible: baseLine, offset: 22, length: 7}], false));
+  check("再双击短语内单词内嵌 ==", nested2, "Manufacturers <u>closely ==guarded==</u> the recipes.");
+  const untoggleWord = apply(nested2, previewHighlightChanges(nested2, [{visible: baseLine, offset: 22, length: 7}], false));
+  check("双击取消嵌套单词保留 <u>", untoggleWord, phraseFirst);
+  const untogglePhrase = apply(nested2, previewHighlightChanges(nested2, [{visible: baseLine, offset: 14, length: 15}], true));
+  check("拖选取消嵌套短语保留 ==", untogglePhrase, wordFirst);
 }
 checkWritingSpeaking();
 

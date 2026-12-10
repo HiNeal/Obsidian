@@ -8,7 +8,7 @@
 
 **Woman**: Well, she is very ==cheerful==, but she needs a lot of help.
 
-**Man**: Have you tried to get any support from the ==local council==?
+**Man**: Have you tried to get any support from the <u>local council</u>?
 
 **Woman**: No, I didn’t know I could.
 
@@ -16,7 +16,7 @@
 
 **Woman**: Absolutely. OK, so tell me more. How do I go about getting this support?
 
-**Man**: Well, you’d have to ==have an assessment== of your mother’s needs. That means someone would come round and talk to you about the situation and what you need. So, for a start, they’d want to know the ==amount== of time you spend looking after your mother every day.
+**Man**: Well, you’d have to <u>have an assessment</u> of your mother’s needs. That means someone would come round and talk to you about the situation and what you need. So, for a start, they’d want to know the ==amount== of time you spend looking after your mother every day.
 
 **Woman**: OK.
 
@@ -36,15 +36,15 @@
 
 **Woman**: Yes, she’s quite heavy, and I’m afraid of hurting my back. I’d be in real trouble if that happened.
 
-**Man**: They can give you advice about that and also about how to avoid the possibility of your mum ==having a fall==.
+**Man**: They can give you advice about that and also about how to avoid the possibility of your mum <u>having a fall</u>.
 
 **Woman**: Great. So, once they’ve done this assessment, if I’m ==eligible==, what happens next?
 
 **Man**: Well, they might support you financially. So, they might help you with transport costs, like if you have to get a ==taxi== to take your mother for an appointment, for example.
 
-**Woman**: I usually drive her myself, actually. So, could I ==claim for the petrol==?
+**Woman**: I usually drive her myself, actually. So, could I <u>claim for the petrol</u>?
 
-**Man**: You could. And you can ==claim for the insurance==, too.
+**Man**: You could. And you can <u>claim for the insurance</u>, too.
 
 **Woman**: Oh, right.
 
@@ -54,7 +54,7 @@
 
 **Man**: Well, tell the council because they may be able to give you some advice on how to minimise it.
 
-**Woman**: Really? Though actually I feel so much better having talked to you. I’ll ==get in touch== with the council straight away. Now shall we go for coffee or something?
+**Woman**: Really? Though actually I feel so much better having talked to you. I’ll <u>get in touch</u> with the council straight away. Now shall we go for coffee or something?
 
 # 单词
 

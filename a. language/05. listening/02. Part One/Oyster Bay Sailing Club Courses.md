@@ -22,7 +22,7 @@
 
 **Caller**: No, it would just be me.
 
-**Staff**: Oh that's fine. You'd be in a small group, usually about eight people but ==no more than== ten – and everyone's always very friendly.
+**Staff**: Oh that's fine. You'd be in a small group, usually about eight people but <u>no more than</u> ten – and everyone's always very friendly.
 
 **Caller**: Uh huh. And are there any other suitable courses?
 
@@ -48,9 +48,9 @@
 
 **Caller**: And does the cost include everything?
 
-**Staff**: Yes, everything's included and you also get a really good ==dictionary== explaining all the ==sailing terminology==. A lot of people struggle with this at first. It's got lots of pictures, so I'm sure you'd find it really helpful.
+**Staff**: Yes, everything's included and you also get a really good ==dictionary== explaining all the <u>sailing terminology</u>. A lot of people struggle with this at first. It's got lots of pictures, so I'm sure you'd find it really helpful.
 
-**Staff**: And ==on completion of== the course you get a ==certificate==. Then you're ready to move on to the Level 2 course.
+**Staff**: And <u>on completion of</u> the course you get a ==certificate==. Then you're ready to move on to the Level 2 course.
 
 **Caller**: Sounds good.
 
@@ -58,7 +58,7 @@
 
 **Caller**: Yes, I'm pretty confident in the water.
 
-**Staff**: Great. The other thing I should tell you is that we provide ==wetsuits== and ==life jackets== but you need to bring ==swimming trunks== and some old ==trainers==.
+**Staff**: Great. The other thing I should tell you is that we provide ==wetsuits== and <u>life jackets</u> but you need to bring <u>swimming trunks</u> and some old ==trainers==.
 
 **Caller**: And a ==towel==?
 

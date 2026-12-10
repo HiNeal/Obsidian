@@ -2,27 +2,27 @@
 
 ![[20. resource/06. reading/05. 问题方案/The problems and benefits created by the spread of the water hyacinth in Kenya/audio/The problems and benefits created by the spread of the water hyacinth in Kenya.mp3]]
 
-Water hyacinth (Eichhornia crassipes), an ==aquatic== plant ==native to== South America, first appeared in countries in Africa in the early 1900s. Scientists there called it the 'world's worst aquatic ==weed==', after it spread from the southernmost tip of Africa in the early 1900s and started ==obstructing== major dams and rivers.
+Water hyacinth (Eichhornia crassipes), an ==aquatic== plant <u>native to</u> South America, first appeared in countries in Africa in the early 1900s. Scientists there called it the 'world's worst aquatic ==weed==', after it spread from the southernmost tip of Africa in the early 1900s and started ==obstructing== major dams and rivers.
 
 In east Africa the plant arrived with Belgian ==colonists== in Rwanda, who liked the look of its ==glossy== leaves and ==delicate== purple flowers floating in their ==ponds==. But by the 1980s, it had 'escaped' out of the country ==via== the Kagera river and made its way downstream to Lake Victoria. There, with no natural ==predators== and perfect temperature conditions, the plant began spreading in the open water, blocking fishing routes and providing a new habitat for disease-carrying mosquitoes.
 
-For the women who smoke fish from the lake to sell it has meant declining income, as the boats that once brought the fish to shore ==by the hundreds== ==struggle to== ==navigate== through the mass of plants. But water hyacinth isn't their only headache. In order to ==smoke== the fish that they buy, they must gather ==huge quantities of== firewood, sometimes walking ==as far as== 10km each way to collect enough to complete their work. And each day as they cook, they ==breathe in== the thick, grey smoke. About three out of four families in Kenya ==depend on== wood or charcoal to cook their daily meals, and the rate is even higher in rural areas, Kenya's latest ==demographic== and health survey shows. Using solid fuels like these for cooking increases indoor pollution. The World Health Organization estimates that about 14,300 Kenyans die ==annually== ==as a result of== indoor air pollution – ==most of which== is caused by cooking and heating sources.
+For the women who smoke fish from the lake to sell it has meant declining income, as the boats that once brought the fish to shore <u>by the hundreds</u> <u>struggle to</u> ==navigate== through the mass of plants. But water hyacinth isn't their only headache. In order to ==smoke== the fish that they buy, they must gather <u>huge quantities of</u> firewood, sometimes walking <u>as far as</u> 10km each way to collect enough to complete their work. And each day as they cook, they <u>breathe in</u> the thick, grey smoke. About three out of four families in Kenya <u>depend on</u> wood or charcoal to cook their daily meals, and the rate is even higher in rural areas, Kenya's latest ==demographic== and health survey shows. Using solid fuels like these for cooking increases indoor pollution. The World Health Organization estimates that about 14,300 Kenyans die ==annually== <u>as a result of</u> indoor air pollution – <u>most of which</u> is caused by cooking and heating sources.
 
-Some years ago, on the shores of Lake Victoria, huge piles of water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. But buried in those ==decaying== waxy leaves was a renewable energy gold mine. ==It turns out== the floating plant isn't just good at spreading – its ==foliage== also contains a high ratio of carbon to ==nitrogen==. It's a magic combination that has ==captivated== researchers' imaginations since as early as the 1980s when, across the world, they began to explore its ==potential as== a ==biofuel==. Just about 4kg of the dried plant would ==be enough to== cater for a large family's daily energy needs, early research predicted.
+Some years ago, on the shores of Lake Victoria, huge piles of water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. But buried in those ==decaying== waxy leaves was a renewable energy gold mine. <u>It turns out</u> the floating plant isn't just good at spreading – its ==foliage== also contains a high ratio of carbon to ==nitrogen==. It's a magic combination that has ==captivated== researchers' imaginations since as early as the 1980s when, across the world, they began to explore its <u>potential as</u> a ==biofuel==. Just about 4kg of the dried plant would <u>be enough to</u> cater for a large family's daily energy needs, early research predicted.
 
 In 2014, Nigerian academics announced they had got better yields of biofuel gas when they ==mixed== the plant with chicken ==manure==. A few years later, Kenyan scientists confirmed what their Nigerian ==peers== and others had already found: manure worked to improve the process of ==converting== the weed into gas.
 
-In 2018, the technology came to a village on the shore of Lake Victoria, called Dunga. The project promised a two-for-one solution to the ==dual== ==menaces== of the water hyacinth and ==dependence on== firewood. The community received a pair of donated biogas digesters – machines that would ==transform== ==a mix of== water hyacinth and cow dung into biogas for cooking.
+In 2018, the technology came to a village on the shore of Lake Victoria, called Dunga. The project promised a two-for-one solution to the ==dual== ==menaces== of the water hyacinth and <u>dependence on</u> firewood. The community received a pair of donated biogas digesters – machines that would ==transform== <u>a mix of</u> water hyacinth and cow dung into biogas for cooking.
 
-The digesters work a bit like a stomach. The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a ==fermentation== process and ==breaks down==, giving off gas that comes out the other end. From there, the clean- burning gas is passed through pipes to the point of use, just like traditional domestic gas. In Dunga, the machines produce enough gas to serve about 60% of the village's population. It is used in domestic ==stoves== and for other household tasks such as ==purifying== water and ==incubating== chicks.
+The digesters work a bit like a stomach. The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a ==fermentation== process and <u>breaks down</u>, giving off gas that comes out the other end. From there, the clean- burning gas is passed through pipes to the point of use, just like traditional domestic gas. In Dunga, the machines produce enough gas to serve about 60% of the village's population. It is used in domestic ==stoves== and for other household tasks such as ==purifying== water and ==incubating== chicks.
 
 The project is testing whether biogas can provide an effective alternative to firewood and charcoal in rural Kenyan communities. Results indicate that the programme seems to be working. The women who smoke the lake fish are already getting sick less often. Besides, they don't have to ==devote== a lot of time every day to gathering firewood, which is a great ==relief==. As a result, they're able to make more money for their families from other ==enterprises==.
 
 Kanyiva Muindi is an ==epidemiologist== and air pollution research ==fellow== at the African Population and Health Research Centre in Nairobi. She says families who switch to the smokeless cooking method could expect fewer ==respiratory== diseases. Women, young girls and children are particularly ==vulnerable== because they are the ones who cook in the kitchen or outside over fires.
 
-How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas International's chief executive. But unless the price of the machines drops, it's pretty clear that most communities will never be able to afford any, since they ==sell for== about $750.
+How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas International's chief executive. But unless the price of the machines drops, it's pretty clear that most communities will never be able to afford any, since they <u>sell for</u> about $750.
 
-Kanyiva says ==affordability== is a challenge worth addressing, ==given== the huge health and environmental dangers ==posed by== 'dirty' fuels such as wood, charcoal and kerosene. If biogas could become affordable on a large scale, she says it 'would be life-changing for millions on the African continent and beyond'.
+Kanyiva says ==affordability== is a challenge worth addressing, ==given== the huge health and environmental dangers <u>posed by</u> 'dirty' fuels such as wood, charcoal and kerosene. If biogas could become affordable on a large scale, she says it 'would be life-changing for millions on the African continent and beyond'.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -68,41 +68,41 @@ Kanyiva says ==affordability== is a challenge worth addressing, ==given== the hu
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | common sight | 常见的景象 | Some years ago, on the shores of Lake Victoria, huge piles of water hyacinth that villagers had taken out of the water in an attempt to clear it were a **common sight**. | 0 |
+| two-for-one solution | 一举两得的方案 | The project promised a **two-for-one solution** to the dual menaces of the water hyacinth and dependence on firewood. | 0 |
 | a mix of ... | ...的混合物 | **a mix of** water hyacinth and cow dung | 0 |
 | potential as ... | 作为...的潜力 | explore its **potential as** a biofuel | 0 |
 | dependence on ... | 对...的依赖 | the dual menaces of the water hyacinth and **dependence on** firewood | 0 |
-| two-for-one solution | 一举两得的方案 | The project promised a **two-for-one solution** to the dual menaces of the water hyacinth and dependence on firewood. | 0 |
 | effective alternative to ... | ... 的有效替代方案 | The project is testing whether biogas can provide an **effective alternative to** firewood and charcoal in rural Kenyan communities. | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| give off | 散发 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, **giving off** gas that comes out the other end. | 0 |
-| come out | 流出 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that **comes out** the other end. | 0 |
-| break down | 分解; 降解 | goes through a fermentation process and **breaks down** | 0 |
 | sell for ... | 售价为...; 以...价格出售 | since they **sell for** about $750 | 0 |
 | cater for ... | 满足 ... | Just about 4kg of the dried plant would be enough to **cater for** a large family's daily energy needs, early research predicted. | 1 |
-| indicate that | 表明 | Results **indicate that** the programme seems to be working. | 0 |
 | switch to ... | 转而使用 ... | She says families who **switch to** the smokeless cooking method could expect fewer respiratory diseases. | 0 |
 | depend on ... | 依赖...; 依靠... | **depend on** wood or charcoal to cook their daily meals | 0 |
 | breathe in ... | 吸入... | they **breathe in** the thick, grey smoke | 0 |
-| struggle to ... | 艰难地做...; 挣扎着做... | **struggle to** navigate through the mass of plants | 0 |
+| give off | 散发 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, **giving off** gas that comes out the other end. | 0 |
+| come out | 流出 | The mixture goes in one end – think of it as a mouth – and over the next 20 to 30 days, it goes through a fermentation process and breaks down, giving off gas that **comes out** the other end. | 0 |
+| break down | 分解; 降解 | goes through a fermentation process and **breaks down** | 0 |
 | be enough to ... | 足够做... | would **be enough to** cater for a large family's daily energy needs | 0 |
+| struggle to ... | 艰难地做...; 挣扎着做... | **struggle to** navigate through the mass of plants | 0 |
+| indicate that | 表明 | Results **indicate that** the programme seems to be working. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| given ... | 考虑到...; 鉴于... | **given** the huge health and environmental dangers | 0 |
-| piles of ... | 大量的 ... | Some years ago, on the shores of Lake Victoria, huge **piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
-| posed by ... | 由...带来的; 由...造成的 | health and environmental dangers **posed by** 'dirty' fuels | 0 |
-| native to ... | 原产于...的; 生于...的 | an aquatic plant **native to** South America | 0 |
-| as far as ... | 远至...; 高达... | walking **as far as** 10km each way | 0 |
-| most of which | 其中大部分... | **most of which** is caused by cooking and heating sources | 0 |
 | by the hundreds | 成百上千地; 大批地 | brought the fish to shore **by the hundreds** | 0 |
-| worth addressing | 值得应对的 | Kanyiva says affordability is a challenge **worth addressing**, given the huge health and environmental dangers posed by 'dirty' fuels such as wood, charcoal and kerosene. | 0 |
 | on a large scale | 大规模地 | If biogas could become affordable **on a large scale**, she says it 'would be life-changing for millions on the African continent and beyond'. | 0 |
-| three out of four | 每四个中有三个 | About **three out of four** families in Kenya depend on wood or charcoal to cook their daily meals, and the rate is even higher in rural areas, Kenya's latest demographic and health survey shows. | 0 |
-| huge piles of ... | 堆积如山的 ... | Some years ago, on the shores of Lake Victoria, **huge piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
+| as far as ... | 远至...; 高达... | walking **as far as** 10km each way | 0 |
 | as a result of ... | 由于...; 作为...的结果 | die annually **as a result of** indoor air pollution | 0 |
 | in an attempt to ... | 试图 ... | Some years ago, on the shores of Lake Victoria, huge piles of water hyacinth that villagers had taken out of the water **in an attempt to** clear it were a common sight. | 0 |
+| given ... | 考虑到...; 鉴于... | **given** the huge health and environmental dangers | 0 |
+| posed by ... | 由...带来的; 由...造成的 | health and environmental dangers **posed by** 'dirty' fuels | 0 |
+| native to ... | 原产于...的; 生于...的 | an aquatic plant **native to** South America | 0 |
+| worth addressing | 值得应对的 | Kanyiva says affordability is a challenge **worth addressing**, given the huge health and environmental dangers posed by 'dirty' fuels such as wood, charcoal and kerosene. | 0 |
+| most of which | 其中大部分... | **most of which** is caused by cooking and heating sources | 0 |
+| piles of ... | 大量的 ... | Some years ago, on the shores of Lake Victoria, huge **piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
+| three out of four | 每四个中有三个 | About **three out of four** families in Kenya depend on wood or charcoal to cook their daily meals, and the rate is even higher in rural areas, Kenya's latest demographic and health survey shows. | 0 |
+| huge piles of ... | 堆积如山的 ... | Some years ago, on the shores of Lake Victoria, **huge piles of** water hyacinth that villagers had taken out of the water in an attempt to clear it were a common sight. | 0 |
 | huge quantities of ... | 大量的... | gather **huge quantities of** firewood | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
@@ -110,8 +110,8 @@ Kanyiva says ==affordability== is a challenge worth addressing, ==given== the hu
 | it turns out ... | 结果证明...; 原来... | **It turns out** the floating plant isn't just good at spreading | 0 |
 | mix AAA with BBB | 将 AAA 与 BBB 混合 | when they **mixed** the plant **with** chicken manure | 0 |
 | devote AAA to BBB | 把 AAA 投入到 BBB | Besides, they don't have to **devote a lot of time every day to** gathering firewood, which is a great relief. | 1 |
-| ratio of AAA to BBB | AAA 与 BBB 的比率 | It turns out the floating plant isn't just good at spreading – its foliage also contains a high **ratio of carbon to** nitrogen. | 0 |
 | transform AAA into BBB | 将 AAA 转化为 BBB | **transform** a mix of water hyacinth and cow dung **into** biogas | 0 |
+| ratio of AAA to BBB | AAA 与 BBB 的比率 | It turns out the floating plant isn't just good at spreading – its foliage also contains a high **ratio of carbon to** nitrogen. | 0 |
 
 # 同义改写
 

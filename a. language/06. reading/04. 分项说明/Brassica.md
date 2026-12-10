@@ -1,22 +1,22 @@
 # 原文
 
-(A) The group of plants known as Brassicas ==comprises== ==a wide range of== common vegetables including cabbages, kale, broccoli, cauliflower, kohlrabi, Brussels sprouts, horseradish, rocket and mustard. Some are ==so familiar that== they have ==come to be seen as== ==rather== boring vegetables. But the Brassicas ==provide much more than== the greens on our plates, and have ==played their part in== plant-breeding, medicine and ==warfare==.
+(A) The group of plants known as Brassicas ==comprises== <u>a wide range of</u> common vegetables including cabbages, kale, broccoli, cauliflower, kohlrabi, Brussels sprouts, horseradish, rocket and mustard. Some are <u>so familiar that</u> they have <u>come to be seen as</u> ==rather== boring vegetables. But the Brassicas <u>provide much more than</u> the greens on our plates, and have <u>played their part in</u> plant-breeding, medicine and ==warfare==.
 
-(B) The diversity of Brassicas we see today ==is the result of== selective breeding at different times by different cultures, but they are all ==ultimately== ==descended from== one type of wild cabbage. ==The ease with which== wild cabbage can be adapted by selective breeding was ==demonstrated== in 1860, when researchers at Cirencester Agricultural College in the UK used simple selection experiments to produce broccoli and other cabbage-like species from wild cabbages found on the English coast. Variations in leaf form produced the tightly packed heads of today's cabbages and also other species with loose heads, while the development ==through== selective breeding of various flower ==formations== ==resulted in== cauliflowers and broccolis.
+(B) The diversity of Brassicas we see today <u>is the result of</u> selective breeding at different times by different cultures, but they are all ==ultimately== <u>descended from</u> one type of wild cabbage. <u>The ease with which</u> wild cabbage can be adapted by selective breeding was ==demonstrated== in 1860, when researchers at Cirencester Agricultural College in the UK used simple selection experiments to produce broccoli and other cabbage-like species from wild cabbages found on the English coast. Variations in leaf form produced the tightly packed heads of today's cabbages and also other species with loose heads, while the development ==through== selective breeding of various flower ==formations== <u>resulted in</u> cauliflowers and broccolis.
 
-(C) When the British ==naturalist== Charles Darwin came to investigate ==crop== origins in the mid-nineteenth century, he complained that botanists had generally ==neglected== cultivated ==varieties==. The ==leafy== parts of plants ==tend to== be poorly preserved in archaeological remains, but ==in the course of== the past hundred years or so, developments in areas ==as diverse as== ==physics==, ==genetics== and ==computing== have all ==contributed data to== ==the search for== the origins of Brassicas.
+(C) When the British ==naturalist== Charles Darwin came to investigate ==crop== origins in the mid-nineteenth century, he complained that botanists had generally ==neglected== cultivated ==varieties==. The ==leafy== parts of plants <u>tend to</u> be poorly preserved in archaeological remains, but <u>in the course of</u> the past hundred years or so, developments in areas <u>as diverse as</u> ==physics==, ==genetics== and ==computing== have all <u>contributed data to</u> <u>the search for</u> the origins of Brassicas.
 
-(D) Kales, with their dark green, loose leaves, are the most ancient Brassica species. They were ==among the first== to have been cultivated in the eastern Mediterranean and Asia Minor, where they ==are thought to== have originated. However, early Brassica ==domestication== also ==appears to== have extended into the southern parts of China, to provide the origin of Chinese kale and the ==multitude== of ==oriental== ==variations==.
+(D) Kales, with their dark green, loose leaves, are the most ancient Brassica species. They were <u>among the first</u> to have been cultivated in the eastern Mediterranean and Asia Minor, where they <u>are thought to</u> have originated. However, early Brassica ==domestication== also <u>appears to</u> have extended into the southern parts of China, to provide the origin of Chinese kale and the ==multitude== of ==oriental== ==variations==.
 
-(E) However, kales are not well suited to the continental climates of northern Europe, where headed cabbages, in which the leaves are tightly packed together ==in the form of== a ball, were found to be better at ==tolerating== cold conditions. Headed cabbages were apparently unknown in the ancient world, and since no ==accurate== descriptions have ==survived==, it is difficult to be sure whether or not they were known in the fourteenth and fifteenth centuries. But in 1536, the Frenchman Jean Ruel wrote about a species that was clearly a headed cabbage, and its western migration started soon after, when the French navigator Jacques Cartier introduced it to Canada in 1541. By the mid-seventeenth century, headed cabbage was being cultivated in the English colonies of North America.
+(E) However, kales are not well suited to the continental climates of northern Europe, where headed cabbages, in which the leaves are tightly packed together <u>in the form of</u> a ball, were found to be better at ==tolerating== cold conditions. Headed cabbages were apparently unknown in the ancient world, and since no ==accurate== descriptions have ==survived==, it is difficult to be sure whether or not they were known in the fourteenth and fifteenth centuries. But in 1536, the Frenchman Jean Ruel wrote about a species that was clearly a headed cabbage, and its western migration started soon after, when the French navigator Jacques Cartier introduced it to Canada in 1541. By the mid-seventeenth century, headed cabbage was being cultivated in the English colonies of North America.
 
-(F) Kohlrabi and Brussels sprouts are much more recent cultivated forms. Kohlrabi, which ==is distinguished from== other forms of Brassica by the greater width of its ==stem==, was known in late-fifteenth-century northern Europe, and was first described by the Italian botanist Pierandrea Mattioli. ==By the end of== the sixteenth century, it was being cultivated from the Iberian Peninsula in the west, Libya in the south and across the eastern Mediterranean, but it was not found ==extensively== in England until the late nineteenth century. Broccoli has become extremely popular in recent years; today the Calabrese type, with its large green head, is the type of broccoli most frequently consumed by westerners. Brussels sprouts, of which the part of the plant consumed are the large ==lateral== ==buds== on the plant ==stems==, only became widely known during the twentieth century.
+(F) Kohlrabi and Brussels sprouts are much more recent cultivated forms. Kohlrabi, which <u>is distinguished from</u> other forms of Brassica by the greater width of its ==stem==, was known in late-fifteenth-century northern Europe, and was first described by the Italian botanist Pierandrea Mattioli. <u>By the end of</u> the sixteenth century, it was being cultivated from the Iberian Peninsula in the west, Libya in the south and across the eastern Mediterranean, but it was not found ==extensively== in England until the late nineteenth century. Broccoli has become extremely popular in recent years; today the Calabrese type, with its large green head, is the type of broccoli most frequently consumed by westerners. Brussels sprouts, of which the part of the plant consumed are the large ==lateral== ==buds== on the plant ==stems==, only became widely known during the twentieth century.
 
-(G) Many people are surprised to find that the diverse Brassica genus includes such uncabbage-like members as turnip, horseradish, rocket and mustard. This last is ==a clue to== their common ==ancestry==: it is the chemicals in mustard oils, which were ==evolved== to protect the Brassicas from attack by insects, that give them their ==distinctive== smell and taste.
+(G) Many people are surprised to find that the diverse Brassica genus includes such uncabbage-like members as turnip, horseradish, rocket and mustard. This last is <u>a clue to</u> their common ==ancestry==: it is the chemicals in mustard oils, which were ==evolved== to protect the Brassicas from attack by insects, that give them their ==distinctive== smell and taste.
 
-(H) One last member of this varied genus remains: oilseed rape. A crop in Europe since medieval times, oilseed ==rape== ==emerged as== a twentieth-century global industrial commodity for oil and fodder, and fields of rape, with its bright yellow flowers, are now common in Europe. In the early 1960s, global oilseed rape production was just under 4 million tonnes; by 2012 this had risen to ==approximately== 65 million tonnes. Furthermore, oilseed rape has become important in research being carried out ==in the area of== plant breeding.
+(H) One last member of this varied genus remains: oilseed rape. A crop in Europe since medieval times, oilseed ==rape== <u>emerged as</u> a twentieth-century global industrial commodity for oil and fodder, and fields of rape, with its bright yellow flowers, are now common in Europe. In the early 1960s, global oilseed rape production was just under 4 million tonnes; by 2012 this had risen to ==approximately== 65 million tonnes. Furthermore, oilseed rape has become important in research being carried out <u>in the area of</u> plant breeding.
 
-(I) Through generations of selection, we have changed almost every part of wild cabbages to meet our varying needs. ==The fact that== cabbage can be developed in this way means that it ==is likely to== remain an important food source as climates change and new ==means of== producing food must be found.
+(I) Through generations of selection, we have changed almost every part of wild cabbages to meet our varying needs. <u>The fact that</u> cabbage can be developed in this way means that it <u>is likely to</u> remain an important food source as climates change and new <u>means of</u> producing food must be found.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -64,16 +64,16 @@
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| tend to ... | 往往会...; 倾向于... | The leafy parts of plants **tend to** be poorly preserved in archaeological remains | 0 |
 | result in ... | 导致; 产生... | the development through selective breeding of various flower formations **resulted in** cauliflowers and broccolis | 0 |
-| appear to ... | 似乎...; 看来... | early Brassica domestication also **appears to** have extended into the southern parts of China | 0 |
 | emerge as ... | 作为...兴起; 成为... | oilseed rape **emerged as** a twentieth-century global industrial commodity | 0 |
-| be likely to ... | 很可能... | it **is likely to** remain an important food source | 0 |
-| be thought to ... | 被认为... | where they **are thought to** have originated | 0 |
-| be the result of ... | 是...的结果; 由...造成 | The diversity of Brassicas we see today **is the result of** selective breeding | 0 |
-| be descended from ... | **由 ... 演变而来**; 是 ... 的后裔 | The diversity of Brassicas we see today is the result of selective breeding at different times by different cultures, but they are all ultimately **descended from** one type of wild cabbage. | 0 |
-| come to be seen as ... | 逐渐被视为 ... | Some are so familiar that they have **come to be seen as** rather boring vegetables. | 0 |
 | play one's part in ... | 在...中发挥作用; 参与... | have **played their part in** plant-breeding, medicine and warfare | 0 |
+| be thought to ... | 被认为... | where they **are thought to** have originated | 0 |
+| be descended from ... | **由 ... 演变而来**; 是 ... 的后裔 | The diversity of Brassicas we see today is the result of selective breeding at different times by different cultures, but they are all ultimately **descended from** one type of wild cabbage. | 0 |
+| be likely to ... | 很可能... | it **is likely to** remain an important food source | 0 |
+| be the result of ... | 是...的结果; 由...造成 | The diversity of Brassicas we see today **is the result of** selective breeding | 0 |
+| tend to ... | 往往会...; 倾向于... | The leafy parts of plants **tend to** be poorly preserved in archaeological remains | 0 |
+| appear to ... | 似乎...; 看来... | early Brassica domestication also **appears to** have extended into the southern parts of China | 0 |
+| come to be seen as ... | 逐渐被视为 ... | Some are so familiar that they have **come to be seen as** rather boring vegetables. | 0 |
 | provide much more than ... | 提供的远不止 ... | But the Brassicas **provide much more than** the greens on our plates, and have played their part in plant-breeding, medicine and warfare. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
@@ -82,15 +82,15 @@
 | by the end of ... | 到...末为止 | **By the end of** the sixteenth century | 0 |
 | in the form of ... | 以...的形式; 呈...状 | the leaves are tightly packed together **in the form of** a ball | 0 |
 | in the area of ... | 在...领域 | research being carried out **in the area of** plant breeding | 0 |
-| a wide range of ... | 各种各样的...; 广泛的... | comprises **a wide range of** common vegetables | 0 |
 | in the course of ... | 在 ... 期间 | **in the course of** the past hundred years or so, developments in areas as diverse as physics, genetics and computing have all contributed data to the search for the origins of Brassicas | 0 |
 | among the first to ... | 属于最早 ... 的一批 | They were **among the first to** have been cultivated in the eastern Mediterranean and Asia Minor, where they are thought to have originated. | 0 |
+| a wide range of ... | 各种各样的...; 广泛的... | comprises **a wide range of** common vegetables | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| so AAA that BBB | 如此AAA以至于BBB | Some are **so** familiar **that** they have come to be seen as rather boring vegetables | 0 |
 | contribute AAA to BBB | 为BBB提供/贡献AAA | have all **contributed** data **to** the search for the origins of Brassicas | 0 |
 | be distinguished from AAA by BBB | 凭借BBB与AAA区分开来; 因BBB而有别于AAA | Kohlrabi, which **is distinguished from** other forms of Brassica **by** the greater width of its stem | 0 |
+| so AAA that BBB | 如此AAA以至于BBB | Some are **so** familiar **that** they have come to be seen as rather boring vegetables | 0 |
 | the fact that AAA means that BBB | AAA这一事实意味着BBB | **The fact that** cabbage can be developed in this way **means that** it is likely to remain an important food source | 0 |
 
 # 同义改写

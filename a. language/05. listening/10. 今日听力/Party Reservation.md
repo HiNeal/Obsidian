@@ -16,7 +16,7 @@
 
 **Manager**: And what time would you like the room for?
 
-**Maria**: Oh, I'm not sure. Uh, ==seven forty-five==? Not too late.
+**Maria**: Oh, I'm not sure. Uh, <u>seven forty-five</u>? Not too late.
 
 **Manager**: Okay.
 

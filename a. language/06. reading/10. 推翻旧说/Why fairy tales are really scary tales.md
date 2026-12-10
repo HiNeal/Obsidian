@@ -2,27 +2,27 @@
 
 ![[20. resource/06. reading/10. 推翻旧说/Why fairy tales are really scary tales/audio/Why fairy tales are really scary tales.mp3]]
 
-Some people think that ==fairy== ==tales== are just stories to ==amuse== children, but their universal and ==enduring== appeal may ==be due to== more serious reasons.
+Some people think that ==fairy== ==tales== are just stories to ==amuse== children, but their universal and ==enduring== appeal may <u>be due to</u> more serious reasons.
 
-People of every culture tell each other fairy tales but the same story often takes a variety of forms in different parts of the world. In the story of Little Red Riding Hood that European children are familiar with, a young girl on the way to see her grandmother meets a wolf and tells him where she is going. The wolf runs on ahead and ==disposes== of the grandmother, then gets into bed ==dressed in== the grandmother's clothes to wait for Little Red Riding Hood. You may think you know the story – but which ==version==? In some versions, the wolf swallows up the grandmother, while in others it locks her in a ==cupboard==. In some stories Red Riding Hood gets the better of the wolf ==on her own==, while in others a hunter or a woodcutter hears her cries and comes to her rescue.
+People of every culture tell each other fairy tales but the same story often takes a variety of forms in different parts of the world. In the story of Little Red Riding Hood that European children are familiar with, a young girl on the way to see her grandmother meets a wolf and tells him where she is going. The wolf runs on ahead and ==disposes== of the grandmother, then gets into bed <u>dressed in</u> the grandmother's clothes to wait for Little Red Riding Hood. You may think you know the story – but which ==version==? In some versions, the wolf swallows up the grandmother, while in others it locks her in a ==cupboard==. In some stories Red Riding Hood gets the better of the wolf <u>on her own</u>, while in others a hunter or a woodcutter hears her cries and comes to her rescue.
 
-The universal appeal of these tales ==is frequently attributed to== the idea that they contain ==cautionary== messages: in the case of Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says ==anthropologist== Jamie Tehrani at Durham University in the UK. But his research ==suggests otherwise==. 'We have this huge ==gap in our knowledge== about the history and prehistory of storytelling, ==despite the fact that== we know this ==genre== is an incredibly ancient one,' he says. That hasn't stopped anthropologists, ==folklorists== and other academics ==devising== theories to explain the importance of fairy tales in human society. Now Tehrani has found a way to test these ideas, ==borrowing a technique from== evolutionary biologists.
+The universal appeal of these tales <u>is frequently attributed to</u> the idea that they contain ==cautionary== messages: in the case of Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says ==anthropologist== Jamie Tehrani at Durham University in the UK. But his research <u>suggests otherwise</u>. 'We have this huge <u>gap in our knowledge</u> about the history and prehistory of storytelling, <u>despite the fact that</u> we know this ==genre== is an incredibly ancient one,' he says. That hasn't stopped anthropologists, ==folklorists== and other academics ==devising== theories to explain the importance of fairy tales in human society. Now Tehrani has found a way to test these ideas, <u>borrowing a technique from</u> evolutionary biologists.
 
-To ==work out== the evolutionary history, development and relationships among groups of organisms, biologists compare the ==characteristics== of living species in a process called '==phylogenetic== analysis'. Tehrani has used the same ==approach== to compare related versions of fairy tales to discover how they have ==evolved== and which elements have survived longest.
+To <u>work out</u> the evolutionary history, development and relationships among groups of organisms, biologists compare the ==characteristics== of living species in a process called '==phylogenetic== analysis'. Tehrani has used the same ==approach== to compare related versions of fairy tales to discover how they have ==evolved== and which elements have survived longest.
 
-Tehrani's analysis focused on Little Red Riding Hood in its many forms, which include another Western fairy tale ==known as== The Wolf and the Kids. Checking for ==variants== of these two tales and similar stories from Africa, East Asia and other regions, he ==ended up with== 58 stories recorded from ==oral== traditions. Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and ==altered== over time.
+Tehrani's analysis focused on Little Red Riding Hood in its many forms, which include another Western fairy tale <u>known as</u> The Wolf and the Kids. Checking for ==variants== of these two tales and similar stories from Africa, East Asia and other regions, he <u>ended up with</u> 58 stories recorded from ==oral== traditions. Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and ==altered== over time.
 
-First he tested some assumptions about which aspects of the story ==alter== ==least== as it evolves, indicating their importance. Folklorists believe that what happens in a story is more central to the story than the ==characters== in it – that visiting a relative, ==only to== be met by a scary animal in ==disguise==, is more ==fundamental== than whether the visitor is a little girl or three ==siblings==, or the animal is a tiger instead of a wolf.
+First he tested some assumptions about which aspects of the story ==alter== ==least== as it evolves, indicating their importance. Folklorists believe that what happens in a story is more central to the story than the ==characters== in it – that visiting a relative, <u>only to</u> be met by a scary animal in ==disguise==, is more ==fundamental== than whether the visitor is a little girl or three ==siblings==, or the animal is a tiger instead of a wolf.
 
-However, Tehrani found ==no significant difference in== the ==rate== of evolution of ==incidents== compared with that of characters. 'Certain ==episodes== are very ==stable== because they ==are crucial to== the story, but there are lots of other details that can evolve quite freely,' he says. Neither did his analysis support the theory that the central section of a story is the most ==conserved== part. He found no significant difference in the ==flexibility== of events there compared with the beginning or the end.
+However, Tehrani found <u>no significant difference in</u> the ==rate== of evolution of ==incidents== compared with that of characters. 'Certain ==episodes== are very ==stable== because they <u>are crucial to</u> the story, but there are lots of other details that can evolve quite freely,' he says. Neither did his analysis support the theory that the central section of a story is the most ==conserved== part. He found no significant difference in the ==flexibility== of events there compared with the beginning or the end.
 
-But the really big surprise came when he looked at the cautionary elements of the story. 'Studies on hunter-gatherer folk tales suggest that these ==narratives== include really important information about the environment and the possible dangers that may be faced there – stuff that's relevant to survival,' he says. Yet in his analysis such elements were ==just as flexible as== seemingly ==trivial== details. What, then, is important enough to be reproduced from generation to generation?
+But the really big surprise came when he looked at the cautionary elements of the story. 'Studies on hunter-gatherer folk tales suggest that these ==narratives== include really important information about the environment and the possible dangers that may be faced there – stuff that's relevant to survival,' he says. Yet in his analysis such elements were <u>just as flexible as</u> seemingly ==trivial== details. What, then, is important enough to be reproduced from generation to generation?
 
-The answer, it would appear, is fear – ==blood-thirsty== and ==gruesome== aspects of the story, such as the eating of the grandmother by the wolf, ==turned out to be== the best preserved of all. Why are these details ==retained== by generations of storytellers, when other ==features== are not? Tehrani has an idea: 'In an oral context, a story won't survive because of one great teller. It also needs to be interesting when it's told by someone who's not necessarily a great storyteller.' Maybe being swallowed whole by a wolf, then cut out of its stomach alive is ==so gripping that== it helps the story remain popular, ==no matter how== badly it's told.
+The answer, it would appear, is fear – ==blood-thirsty== and ==gruesome== aspects of the story, such as the eating of the grandmother by the wolf, <u>turned out to be</u> the best preserved of all. Why are these details ==retained== by generations of storytellers, when other ==features== are not? Tehrani has an idea: 'In an oral context, a story won't survive because of one great teller. It also needs to be interesting when it's told by someone who's not necessarily a great storyteller.' Maybe being swallowed whole by a wolf, then cut out of its stomach alive is <u>so gripping that</u> it helps the story remain popular, <u>no matter how</u> badly it's told.
 
-Jack Zipes at the University of Minnesota, Minneapolis, is unconvinced by Tehrani's views on fairy tales. 'Even if they're gruesome, they won't ==stick== unless they matter,' he says. He believes the ==perennial== theme of women as ==victims== in stories like Little Red Riding Hood explains why they continue to feel relevant. But Tehrani ==points out that== although this is often the case in Western versions, it is not always true elsewhere. In Chinese and Japanese versions, often known as The Tiger Grandmother, the ==villain== is a woman, and in both Iran and Nigeria, the victim is a boy.
+Jack Zipes at the University of Minnesota, Minneapolis, is unconvinced by Tehrani's views on fairy tales. 'Even if they're gruesome, they won't ==stick== unless they matter,' he says. He believes the ==perennial== theme of women as ==victims== in stories like Little Red Riding Hood explains why they continue to feel relevant. But Tehrani <u>points out that</u> although this is often the case in Western versions, it is not always true elsewhere. In Chinese and Japanese versions, often known as The Tiger Grandmother, the ==villain== is a woman, and in both Iran and Nigeria, the victim is a boy.
 
-Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and ==morals== change, but the things that scare us, and the fact that we ==seek== out entertainment that's designed to scare us – those are ==constant==,' he says. Clasen believes that scary stories teach us what it feels like to be afraid ==without having to== experience real danger, and so build up ==resistance to== negative emotions.
+Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and ==morals== change, but the things that scare us, and the fact that we ==seek== out entertainment that's designed to scare us – those are ==constant==,' he says. Clasen believes that scary stories teach us what it feels like to be afraid <u>without having to</u> experience real danger, and so build up <u>resistance to</u> negative emotions.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -84,42 +84,42 @@ Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's find
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
 | seek out | 寻觅 | Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and morals change, but the things that scare us, and the fact that we **seek out** entertainment that's designed to scare us – those are constant,' he says. | 0 |
 | swallow up | 吞没 | In some versions, the wolf **swallows up** the grandmother, while in others it locks her in a cupboard. | 1 |
 | work out ... | 弄清...; 推算出... | To **work out** the evolutionary history, development and relationships | 0 |
-| be due to ... | 归因于...; 由...引起 | universal and enduring appeal may **be due to** more serious reasons | 0 |
-| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
 | alter over time | 随着时间推移而改变 | Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and **altered over time**. | 0 |
+| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
 | end up with ... | 最终得到...; 以...告终 | he **ended up with** 58 stories recorded from oral traditions | 0 |
-| suggest otherwise | 表明并非如此; 提出相反看法 | But his research **suggests otherwise**. | 0 |
-| be crucial to ... | 对...至关重要 | because they **are crucial to** the story | 0 |
 | turn out to be ... | 结果是...; 最终证明是... | **turned out to be** the best preserved of all | 0 |
-| point out that ... | 指出... | But Tehrani **points out that** although this is often the case | 0 |
-| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
-| be attributed to ... | 被归因于...; 被认为是...的结果 | The universal appeal of these tales **is** frequently **attributed to** the idea | 0 |
 | get the better of ... | 胜过 ... | In some stories Red Riding Hood **gets the better of** the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue. | 0 |
 | take a variety of forms in ... | 在 ... 中采取多种形式 | People of every culture tell each other fairy tales but the same story often **takes a variety of forms in** different parts of the world. | 0 |
-| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
+| be attributed to ... | 被归因于...; 被认为是...的结果 | The universal appeal of these tales **is** frequently **attributed to** the idea | 0 |
+| be due to ... | 归因于...; 由...引起 | universal and enduring appeal may **be due to** more serious reasons | 0 |
+| be crucial to ... | 对...至关重要 | because they **are crucial to** the story | 0 |
+| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
+| point out that ... | 指出... | But Tehrani **points out that** although this is often the case | 0 |
+| suggest otherwise | 表明并非如此; 提出相反看法 | But his research **suggests otherwise**. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in disguise | 经过伪装的 | Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal **in disguise**, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf. | 0 |
-| only to ... | 结果却...; 不料竟... | visiting a relative, **only to** be met by a scary animal | 0 |
 | on ...'s own | 独自地; 靠...自己 | gets the better of the wolf **on her own** | 0 |
-| known as ... | 被称为...; 以...闻名 | another Western fairy tale **known as** The Wolf and the Kids | 0 |
-| because of ... | 因为 ... | Tehrani has an idea: 'In an oral context, a story won't survive **because of** one great teller. | 0 |
-| dressed in ... | 穿着... | gets into bed **dressed in** the grandmother's clothes | 0 |
-| no matter how ... | 无论多么...; 不管怎样... | helps the story remain popular, **no matter how** badly it's told | 0 |
 | in the case of ... | 在 ... 的情况下 | The universal appeal of these tales is frequently attributed to the idea that they contain cautionary messages: **in the case of** Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says anthropologist Jamie Tehrani at Durham University in the UK. | 0 |
 | without having to ... | 无需...; 不必... | **without having to** experience real danger | 0 |
 | despite the fact that ... | 尽管...; 虽然... | **despite the fact that** we know this genre is an incredibly ancient one | 0 |
+| no matter how ... | 无论多么...; 不管怎样... | helps the story remain popular, **no matter how** badly it's told | 0 |
+| known as ... | 被称为...; 以...闻名 | another Western fairy tale **known as** The Wolf and the Kids | 0 |
+| dressed in ... | 穿着... | gets into bed **dressed in** the grandmother's clothes | 0 |
+| only to ... | 结果却...; 不料竟... | visiting a relative, **only to** be met by a scary animal | 0 |
+| because of ... | 因为 ... | Tehrani has an idea: 'In an oral context, a story won't survive **because of** one great teller. | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| so AAA that BBB | 如此 AAA 以至于 BBB | is **so** gripping **that** it helps the story remain popular | 0 |
 | compare AAA to BBB | 把 AAA 比作 BBB | Tehrani has used the same approach to **compare related versions of fairy tales to** discover how they have evolved and which elements have survived longest. | 0 |
 | just as AAA as BBB | 像 BBB 一样 AAA | such elements were **just as** flexible **as** seemingly trivial details | 0 |
 | borrow AAA from BBB | 从 BBB 借鉴 AAA; 向 BBB 借用 AAA | **borrowing** a technique **from** evolutionary biologists | 0 |
+| so AAA that BBB | 如此 AAA 以至于 BBB | is **so** gripping **that** it helps the story remain popular | 0 |
 
 # 同义改写
 

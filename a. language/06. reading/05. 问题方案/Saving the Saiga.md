@@ -2,23 +2,23 @@
 
 ![[20. resource/06. reading/05. 问题方案/Saving the Saiga/audio/Saving the Saiga.mp3]]
 
-The saiga, a ==species== of ==antelope== ==native to== Central Asia, once ==roamed== the ==vast== grasslands of this region in enormous ==herds==, many millions strong. ==Regrettably==, such ==spectacular== sights are a thing of the past. Today, the saiga is largely ==confined== to a single country: Kazakhstan. This country is ==estimated== to ==be home to== well over 90% of the global saiga ==population==, with Russia, Mongolia and Uzbekistan ==accounting for== the rest.
+The saiga, a ==species== of ==antelope== <u>native to</u> Central Asia, once ==roamed== the ==vast== grasslands of this region in enormous ==herds==, many millions strong. ==Regrettably==, such ==spectacular== sights are a thing of the past. Today, the saiga is largely ==confined== to a single country: Kazakhstan. This country is ==estimated== to <u>be home to</u> well over 90% of the global saiga ==population==, with Russia, Mongolia and Uzbekistan <u>accounting for</u> the rest.
 
-The saiga is perfectly ==adapted to== the tough conditions of the remote ==wilderness== of the ==steppes== of Central Asia. One such adaptation is its ==bizarre== ==bulbous== nose, which ==enables the animal to== survive the extreme seasonal temperature ==swings== of the region. The ==swollen== ==nostrils== of the nose serve several purposes: they ==filter out== dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. Other seasonal adaptations include a heavy winter coat that the saiga ==sheds== when the weather warms up.
+The saiga is perfectly <u>adapted to</u> the tough conditions of the remote ==wilderness== of the ==steppes== of Central Asia. One such adaptation is its ==bizarre== ==bulbous== nose, which <u>enables the animal to</u> survive the extreme seasonal temperature ==swings== of the region. The ==swollen== ==nostrils== of the nose serve several purposes: they <u>filter out</u> dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. Other seasonal adaptations include a heavy winter coat that the saiga ==sheds== when the weather warms up.
 
 Despite these ==superb== adaptations to ==harsh== conditions, the saiga has no defence against the threats posed by humans. It was almost driven to ==extinction== by hunters in the 19th century. Legal protection ==ensured== its survival for a while, and numbers ==steadily== recovered throughout most of the 20th century. But the ==respite== was only temporary. In the ten years following the break-up of the former Soviet Union in 1991, over 95% of the global population was lost – one of the fastest examples of species loss ever recorded for a mammal.
 
-The dramatic decline during this decade ==was due to== illegal ==poaching== on an industrial scale. Male saiga are a particular target, because their ==horns== are highly ==prized== by traditional medicine ==practitioners==. Poaching reached ==epidemic== levels after ==misguided== ==conservationists== tried to ==relieve== the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an ==alternative== to those of ==rhinos==. Male saiga were almost wiped out, ==leading to== a population ==crash== from which the species has been struggling to recover ever since.
+The dramatic decline during this decade <u>was due to</u> illegal ==poaching== on an industrial scale. Male saiga are a particular target, because their ==horns== are highly ==prized== by traditional medicine ==practitioners==. Poaching reached ==epidemic== levels after ==misguided== ==conservationists== tried to ==relieve== the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an ==alternative== to those of ==rhinos==. Male saiga were almost wiped out, <u>leading to</u> a population ==crash== from which the species has been struggling to recover ever since.
 
-Another ==threat to== the survival of the saiga is ==loss of habitat==, as a result of agricultural ==expansion== and human ==settlement==. Physical barriers such as railways, ==pipelines== and ==fences== can block the seasonal migration routes of this ==transboundary== species. In the worst cases, herds may ==starve to death== after being ==trapped==.
+Another <u>threat to</u> the survival of the saiga is <u>loss of habitat</u>, as a result of agricultural ==expansion== and human ==settlement==. Physical barriers such as railways, ==pipelines== and ==fences== can block the seasonal migration routes of this ==transboundary== species. In the worst cases, herds may <u>starve to death</u> after being ==trapped==.
 
-Then there is ==the risk of== disease. In 2015, an ==outbreak== of ==haemorrhagic== ==septicaemia==, ==caused by== the normally harmless ==bacterium== Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks. In 2017, 60% of the Mongolian saiga population – a ==subspecies== ==found nowhere else in== the world – was killed by a virus that spilled over from ==livestock==. These so-called mass ==mortality== events represent an ==unpredictable== and serious threat to the species.
+Then there is <u>the risk of</u> disease. In 2015, an ==outbreak== of ==haemorrhagic== ==septicaemia==, <u>caused by</u> the normally harmless ==bacterium== Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks. In 2017, 60% of the Mongolian saiga population – a ==subspecies== <u>found nowhere else in</u> the world – was killed by a virus that spilled over from ==livestock==. These so-called mass ==mortality== events represent an ==unpredictable== and serious threat to the species.
 
-Climate change poses a further threat. Although well adapted to cold winters and hot summers, saiga ==struggle to== ==cope== with temperature ==extremes== and unpredictable ==fluctuations== in climate. Experts believe that unusually warm weather may have ==triggered== the 2015 mass mortality event. The ==steppe== region has also become increasingly ==arid== in recent years, and many of the smaller ==streams== that the species normally ==depended on== have ==dried up== and ==vanished==.
+Climate change poses a further threat. Although well adapted to cold winters and hot summers, saiga <u>struggle to</u> ==cope== with temperature ==extremes== and unpredictable ==fluctuations== in climate. Experts believe that unusually warm weather may have ==triggered== the 2015 mass mortality event. The ==steppe== region has also become increasingly ==arid== in recent years, and many of the smaller ==streams== that the species normally <u>depended on</u> have <u>dried up</u> and ==vanished==.
 
-Recent ==efforts to== save the saiga have been ==spearheaded== by the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of ==Biodiversity== of Kazakhstan, working in ==partnership== with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation ==charity==. Its purpose is to protect and restore Kazakhstan's steppe, semi-desert and desert ecosystems and the many species they support, including the ==critically== ==endangered== saiga. In 2022 the United Nations ==recognised the initiative as== a World ==Restoration== ==Flagship== project, an ==accolade== ==reserved== for the ten best examples of large-scale ecosystem restoration around the globe.
+Recent <u>efforts to</u> save the saiga have been ==spearheaded== by the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of ==Biodiversity== of Kazakhstan, working in ==partnership== with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation ==charity==. Its purpose is to protect and restore Kazakhstan's steppe, semi-desert and desert ecosystems and the many species they support, including the ==critically== ==endangered== saiga. In 2022 the United Nations <u>recognised the initiative as</u> a World ==Restoration== ==Flagship== project, an ==accolade== ==reserved== for the ten best examples of large-scale ecosystem restoration around the globe.
 
-So, how many saiga are there now? By 2000, the global saiga population had hit an all- time low of just 21,000 individuals. There was some recovery in the first decade of the new ==millennium== but this was then ==crushed== by ==devastating== mass mortality events that saw the loss of hundreds of thousands of the species. But ==thanks to== the ==intervention== of the Altyn Dala Conservation Initiative, the most recent ==episodes== in the ongoing story of the saiga have been relatively ==uplifting==. Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga ==calves== in many years. An ==aerial== ==census== two years ago recorded an estimated 842,000 saiga across Kazakhstan as a whole, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now ==exceeds== 1.9 million. The world's strangest-looking antelope remains critically endangered, but the direction of travel is positive.
+So, how many saiga are there now? By 2000, the global saiga population had hit an all- time low of just 21,000 individuals. There was some recovery in the first decade of the new ==millennium== but this was then ==crushed== by ==devastating== mass mortality events that saw the loss of hundreds of thousands of the species. But <u>thanks to</u> the ==intervention== of the Altyn Dala Conservation Initiative, the most recent ==episodes== in the ongoing story of the saiga have been relatively ==uplifting==. Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga ==calves== in many years. An ==aerial== ==census== two years ago recorded an estimated 842,000 saiga across Kazakhstan as a whole, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now ==exceeds== 1.9 million. The world's strangest-looking antelope remains critically endangered, but the direction of travel is positive.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -107,50 +107,50 @@ So, how many saiga are there now? By 2000, the global saiga population had hit a
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| loss of habitat | 栖息地丧失 | Another threat to the survival of the saiga is **loss of habitat** | 0 |
+| a thing of the past | 过去的事 | Regrettably, such spectacular sights are **a thing of the past**. | 0 |
+| direction of travel | 前进方向 | The world's strangest-looking antelope remains critically endangered, but the **direction of travel** is positive. | 0 |
 | result of ... | ... 的结果 | Another threat to the survival of the saiga is loss of habitat, as a **result of** agricultural expansion and human settlement. | 0 |
 | threat to ... | 对...的威胁 | Another **threat to** the survival of the saiga | 0 |
 | efforts to ... | ...的努力 | Recent **efforts to** save the saiga | 0 |
 | break-up of ... | ... 的瓦解 | In the ten years following the **break-up of** the former Soviet Union in 1991, over 95% of the global population was lost – one of the fastest examples of species loss ever recorded for a mammal. | 0 |
 | outbreak of ... | ... 的爆发 | In 2015, an **outbreak of** haemorrhagic septicaemia, caused by the normally harmless bacterium Pasteurella multocida, killed over 75% of the global adult saiga population in just three weeks. | 0 |
 | the risk of ... | ...的风险 | Then there is **the risk of** disease. | 0 |
-| loss of habitat | 栖息地丧失 | Another threat to the survival of the saiga is **loss of habitat** | 0 |
-| a thing of the past | 过去的事 | Regrettably, such spectacular sights are **a thing of the past**. | 0 |
-| direction of travel | 前进方向 | The world's strangest-looking antelope remains critically endangered, but the **direction of travel** is positive. | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| dry up | 干涸; 枯竭 | many of the smaller streams that the species normally depended on have **dried up** and vanished | 0 |
-| warm up | 变暖 | Other seasonal adaptations include a heavy winter coat that the saiga sheds when the weather **warms up**. | 1 |
 | lead to ... | 导致...; 引发... | **leading to** a population crash | 0 |
 | cope with ... | 应对 ... | Although well adapted to cold winters and hot summers, saiga struggle to **cope with** temperature extremes and unpredictable fluctuations in climate. | 1 |
-| be due to ... | 由...引起; 归因于... | The dramatic decline during this decade **was due to** illegal poaching | 0 |
 | depend on ... | 依赖...; 依靠... | many of the smaller streams that the species normally **depended on** | 0 |
-| be home to ... | 是...的栖息地; 是...的家园 | estimated to **be home to** well over 90% of the global saiga population | 0 |
-| filter out ... | 过滤掉...; 滤除... | they **filter out** dust and cool the blood | 0 |
 | account for ... | 占...（比例）; 解释 | with Russia, Mongolia and Uzbekistan **accounting for** the rest | 0 |
-| struggle to ... | 艰难地...; 挣扎着... | saiga **struggle to** cope with temperature extremes | 0 |
+| dry up | 干涸; 枯竭 | many of the smaller streams that the species normally depended on have **dried up** and vanished | 0 |
+| warm up | 变暖 | Other seasonal adaptations include a heavy winter coat that the saiga sheds when the weather **warms up**. | 1 |
+| filter out ... | 过滤掉...; 滤除... | they **filter out** dust and cool the blood | 0 |
 | starve to death | 饿死 | herds may **starve to death** after being trapped | 0 |
-| be prized by ... | 被 ... 珍视的 | Male saiga are a particular target, because their horns are highly **prized by** traditional medicine practitioners. | 0 |
 | spill over from ... | 从 ... 蔓延出来 | In 2017, 60% of the Mongolian saiga population – a subspecies found nowhere else in the world – was killed by a virus that **spilled over from** livestock. | 0 |
-| be spearheaded by ... | 由 ... 带头 | Recent efforts to save the saiga have been **spearheaded by** the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working in partnership with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 1 |
-| serve several purposes | 发挥多种作用 | The swollen nostrils of the nose **serve several purposes**: they filter out dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. | 0 |
 | relieve the pressure on ... | 减轻 ... 的压力 | Poaching reached epidemic levels after misguided conservationists tried to **relieve the pressure on** threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine as an alternative to those of rhinos. | 0 |
+| be prized by ... | 被 ... 珍视的 | Male saiga are a particular target, because their horns are highly **prized by** traditional medicine practitioners. | 0 |
+| be spearheaded by ... | 由 ... 带头 | Recent efforts to save the saiga have been **spearheaded by** the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working in partnership with the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 1 |
+| be due to ... | 由...引起; 归因于... | The dramatic decline during this decade **was due to** illegal poaching | 0 |
+| be home to ... | 是...的栖息地; 是...的家园 | estimated to **be home to** well over 90% of the global saiga population | 0 |
+| struggle to ... | 艰难地...; 挣扎着... | saiga **struggle to** cope with temperature extremes | 0 |
+| serve several purposes | 发挥多种作用 | The swollen nostrils of the nose **serve several purposes**: they filter out dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | as a whole | 从整体来看 | An aerial census two years ago recorded an estimated 842,000 saiga across Kazakhstan **as a whole**, and according to an aerial survey earlier this year, the saiga population in Kazakhstan now exceeds 1.9 million. | 0 |
-| posed by ... | 由 ... 引起的 | Despite these superb adaptations to harsh conditions, the saiga has no defence against the threats **posed by** humans. | 0 |
 | in many years | 多年来 | Three years ago, the Ustyurt Plateau population in Kazakhstan experienced its largest mass birth of saiga calves **in many years**. | 0 |
-| well over ... | 远远超过 ... | This country is estimated to be home to **well over** 90% of the global saiga population, with Russia, Mongolia and Uzbekistan accounting for the rest. | 0 |
-| native to ... | 原产于...的 | a species of antelope **native to** Central Asia | 0 |
-| caused by ... | 由...引起的 | an outbreak of haemorrhagic septicaemia, **caused by** the normally harmless bacterium | 0 |
-| thanks to ... | 多亏了...; 由于... | **thanks to** the intervention of the Altyn Dala Conservation Initiative | 0 |
-| adapted to ... | 适应...的 | Although well **adapted to** cold winters and hot summers | 0 |
-| reserved for ... | 留给 ... 的 | In 2022 the United Nations recognised the initiative as a World Restoration Flagship project, an accolade **reserved for** the ten best examples of large-scale ecosystem restoration around the globe. | 0 |
 | on an industrial scale | 以工业化规模 | The dramatic decline during this decade was due to illegal poaching **on an industrial scale**. | 0 |
+| thanks to ... | 多亏了...; 由于... | **thanks to** the intervention of the Altyn Dala Conservation Initiative | 0 |
 | in partnership with ... | 与 ... 合作 | Recent efforts to save the saiga have been spearheaded by the Altyn Dala Conservation Initiative, a project led by the Association for the Conservation of Biodiversity of Kazakhstan, working **in partnership with** the Kazakh government's Committee for Forestry and Wildlife, Frankfurt Zoological Society and Fauna and Flora, an international conservation charity. | 0 |
 | as an alternative to ... | 作为 ... 的替代选择 | Poaching reached epidemic levels after misguided conservationists tried to relieve the pressure on threatened African rhinos by actively encouraging the use of saiga horns in traditional medicine **as an alternative to** those of rhinos. | 0 |
+| posed by ... | 由 ... 引起的 | Despite these superb adaptations to harsh conditions, the saiga has no defence against the threats **posed by** humans. | 0 |
+| caused by ... | 由...引起的 | an outbreak of haemorrhagic septicaemia, **caused by** the normally harmless bacterium | 0 |
+| adapted to ... | 适应...的 | Although well **adapted to** cold winters and hot summers | 0 |
+| reserved for ... | 留给 ... 的 | In 2022 the United Nations recognised the initiative as a World Restoration Flagship project, an accolade **reserved for** the ten best examples of large-scale ecosystem restoration around the globe. | 0 |
 | found nowhere else in ... | 在...其他任何地方都找不到; ...独有的 | a subspecies **found nowhere else in** the world | 0 |
+| well over ... | 远远超过 ... | This country is estimated to be home to **well over** 90% of the global saiga population, with Russia, Mongolia and Uzbekistan accounting for the rest. | 0 |
+| native to ... | 原产于...的 | a species of antelope **native to** Central Asia | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

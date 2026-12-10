@@ -165,7 +165,7 @@ class HighlightDecomposePlugin extends Plugin {
           bindParaphrase(el, lines.slice(section.lineStart, section.lineEnd + 1).join("\n"), question);
           // 本篇表格里查不到的高亮标为纯高亮: 「隐藏原文高亮底色」开启时仍保留底色。
           await this.ensureIndex(file);
-          for (const mark of el.querySelectorAll("mark")) {
+          for (const mark of el.querySelectorAll("mark, u")) {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
             mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
           }
@@ -351,7 +351,7 @@ class HighlightDecomposePlugin extends Plugin {
       const meaningCell = e.target instanceof Element
         && e.target.closest(".hd-base-examples-table tr.hd-row > td:nth-child(2)");
       if (meaningCell) return pointerHitsText(e, meaningCell);
-      if (el.matches("mark, .cm-highlight, strong, em, b, i, a, code")) return true;
+      if (el.matches("mark, u, .cm-highlight, strong, em, b, i, a, code")) return true;
       // If hovering cell or row
       const targetCell = cell?.closest("td, th") || cell || (el.matches("td, th") ? el : null);
       if (!targetCell) return true;
@@ -397,7 +397,7 @@ class HighlightDecomposePlugin extends Plugin {
     if (Platform.isMobile) {
       this.registerDomEvent(document, "click", (e) => {
         const el = hoverElement(e.target);
-        const cell = e.target instanceof Element && e.target.closest("td, th, mark, .cm-highlight");
+        const cell = e.target instanceof Element && e.target.closest("td, th, mark, u, .cm-highlight");
         if (el && isOverActualContent(e, el, cell) && (el !== this.activeEl || cell !== this.activeCell)) this.show(el, cell);
         else if (!(e.target instanceof Element && e.target.closest(".hd-tooltip"))) this.hide();
       });
@@ -415,7 +415,7 @@ class HighlightDecomposePlugin extends Plugin {
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
       if (!target || target.closest(".audio-playback-btn, .hd-promote")) return this.hide();
       const el = hoverElement(target);
-      const cell = target.closest("td, th, mark, .cm-highlight");
+      const cell = target.closest("td, th, mark, u, .cm-highlight");
       if (!el || !isOverActualContent(e, el, cell)) return leaveCard();
       if (el !== this.activeEl || cell !== this.activeCell) this.show(el, cell);
       else this.cancelHide();
@@ -427,7 +427,7 @@ class HighlightDecomposePlugin extends Plugin {
       if (target && target.closest(".hd-tooltip")) return rowCardActive() ? this.hide() : this.cancelHide();
       if (!target || target.closest(".audio-playback-btn, .hd-promote")) return this.hide();
       const next = hoverElement(target);
-      const cell = target.closest("td, th, mark, .cm-highlight");
+      const cell = target.closest("td, th, mark, u, .cm-highlight");
       // Moving between child elements of the same content keeps its card.
       if (next === this.activeEl && cell === this.activeCell) return this.cancelHide();
       leaveCard();
@@ -546,10 +546,12 @@ module.exports = { installMixins };
 },
 "hd/dom": function (module, exports, require) {
 const { isChunkHeader } = require("../shared/headers");
-const HIGHLIGHT_SELECTOR = "mark, .cm-highlight, tr.hd-row";
+const HIGHLIGHT_SELECTOR = "mark, u, .cm-highlight, tr.hd-row";
 
 const hoverElement = (target) => target instanceof Element
-  && !target.closest(".hd-tooltip") ? target.closest("tr.hd-row") || target.closest("mark, .cm-highlight") : null;
+  && !target.closest(".hd-tooltip")
+  ? target.closest("tr.hd-row") || target.closest("mark, .cm-highlight") || target.closest("u")
+  : null;
 
 const PROMOTE_CELL_SELECTOR = ".hd-decomp-table tr.hd-row > td.hd-word-cell, .hd-phrase-library tr.hd-row > td.hd-word-cell, .hd-base-examples-table tr.hd-row > td:first-child";
 
@@ -638,8 +640,12 @@ function splitCells(line) {
   return line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
 }
 
+function cleanText(text) {
+  return (text || "").replace(/\*\*/g, "").replace(/==/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+}
+
 function normalize(text) {
-  return text.replace(/\*\*/g, "").replace(/==/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().toLowerCase();
+  return cleanText(text).toLowerCase();
 }
 
 // Leading <br>s only align a cell with multi-line neighbours; the headword is
@@ -658,7 +664,7 @@ function createSpan({ cls, text }) {
   return span;
 }
 
-module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, normalize, LEADING_BREAKS, firstLine };
+module.exports = { createSpan, HIGHLIGHT_SELECTOR, hoverElement, PROMOTE_CELL_SELECTOR, headerText, wordColumnIndex, wordCellOf, cellMarkdown, pointerHitsText, pointerOnText, splitCells, cleanText, normalize, LEADING_BREAKS, firstLine };
 
 },
 "shared/headers": function (module, exports, require) {
@@ -675,7 +681,7 @@ module.exports = { CHUNK_HEADERS, PHRASE_CATEGORY_HEADERS, isChunkHeader, isPhra
 },
 "hd/library": function (module, exports, require) {
 const { isChunkHeader, isPhraseCategoryHeader } = require("../shared/headers");
-const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
+const { LEADING_BREAKS, cleanText, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
 const CENTRAL_WORD_ROOT = "02. word/b. 剑雅阅读真题/";
@@ -766,7 +772,9 @@ function parseTables(content, path) {
     let j = i + 2;
     for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
       const cells = splitCells(lines[j]);
-      const word = headwordOf(cells[wordIdx] || "");
+      const rawWord = firstLine(cells[wordIdx] || "");
+      const displayWord = cleanText(rawWord);
+      const word = displayWord.toLowerCase();
       let decomp = (cells[decompCol] || "").replace(LEADING_BREAKS, "");
       if (meaningCol >= 0 || memoryCol >= 0) {
         decomp = composeDecomp(meaningCol >= 0 ? cells[meaningCol] : "", decomp, memoryCol >= 0 ? cells[memoryCol] : "");
@@ -801,7 +809,7 @@ function parseTables(content, path) {
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
       const examples = exCol >= 0 ? (cells[exCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
+      entries.push({ word, ...(displayWord && displayWord !== word ? { displayWord } : {}), chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }
@@ -3073,7 +3081,7 @@ module.exports = { ReadingWordMethods };
 const { isChunkHeader, isPhraseCategoryHeader } = require("../../shared/headers");
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
-const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
+const { LEADING_BREAKS, cellMarkdown, cleanText, headerText, normalize, wordCellOf } = require("../dom");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind } = require("../library");
 const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
@@ -3114,7 +3122,7 @@ function articleFallback(local, text) {
     const inSentence = (" " + wordsOf(e.chunk).join(" ") + " ").includes(" " + target + " ");
     if (advOnly && !inSentence && !head.some(w => w.endsWith("ly"))) continue;
     const covered = content.length > 0 && shared === content.length;
-    const insideHead = inSentence && words.every(w => STOP.has(w) || head.includes(w));
+    const insideHead = inSentence && words.some(w => !STOP.has(w)) && words.every(w => STOP.has(w) || head.includes(w));
     if (!((inSentence && shared) || covered || insideHead)) continue;
     const score = (inSentence ? 100 : 0) + (covered ? 50 : 0) + shared * 10 - Math.abs(head.length - words.length);
     if (score > bestScore) { best = e; bestScore = score; }
@@ -3140,6 +3148,29 @@ function isSpellingVariant(a, b) {
     if (x.replace(p, q) === y.replace(p, q)) return true;
   }
   return false;
+}
+
+function sentenceAround(el) {
+  const block = el.closest("p, li, blockquote, .cm-line") || el.parentElement;
+  if (!block) return "";
+  const full = block.textContent || "";
+  try {
+    if (typeof document === "undefined" || !document.createRange) return full;
+    const range = document.createRange();
+    range.selectNodeContents(block);
+    range.setEndBefore(el);
+    const offset = range.toString().length;
+    const endOffset = offset + (el.textContent || "").length;
+    const before = full.slice(0, offset);
+    const after = full.slice(endOffset);
+    const startIdx = Math.max(before.lastIndexOf(". "), before.lastIndexOf("? "), before.lastIndexOf("! "), before.lastIndexOf("。"), before.lastIndexOf("？"), before.lastIndexOf("！"));
+    const endMatch = after.search(/[.?!](?:\s|$)|[。？！]/);
+    const start = startIdx >= 0 ? startIdx + 1 : 0;
+    const end = endMatch >= 0 ? endOffset + endMatch + 1 : full.length;
+    return full.slice(start, end).trim() || full;
+  } catch {
+    return full;
+  }
 }
 
 class TooltipMethods {
@@ -3333,6 +3364,10 @@ class TooltipMethods {
       // `harbour / harbor` 这类英美拼写词头仍算单词。
       const hits = singleWord ? bucket.filter((e) => !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))) : bucket;
       if (hits.length) return hits.find((e) => chunkMatchesContext(e, context)) || hits[0];
+      if (singleWord) {
+        const ctxHit = context ? bucket.find((e) => chunkMatchesContext(e, context)) : bucket[0];
+        if (ctxHit) return ctxHit;
+      }
     }
     return articleNotePath(path) ? articleFallback(local, text) : null;
   }
@@ -3568,11 +3603,12 @@ class TooltipMethods {
       return;
     }
     if (!annotation && text.length > 60) return this.hide();
-    const context = isRow ? "" : (el.closest("p, li, blockquote, .cm-line") || el.parentElement)?.textContent || "";
+    const context = isRow ? "" : sentenceAround(el);
+    const isInlineMark = el.matches("mark, .cm-highlight") || el.matches("u");
     let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
-      : el.matches("mark, .cm-highlight") ? this.lookup(occurrence?.text || text, path, context) : null;
-    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && el.matches("mark, .cm-highlight")) {
+      : isInlineMark ? this.lookup(occurrence?.text || text, path, context) : null;
+    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && isInlineMark) {
       entry = await this.lookupDictionary(occurrence?.text || text);
     }
     if (token !== this.hoverToken || this.activeEl !== el) return;
@@ -3580,7 +3616,7 @@ class TooltipMethods {
       if (isRow && el.closest(".hd-context-card")) return this.showRowContext(el, anchor);
       if (!annotation) return this.hide();
       this.tip.empty();
-      this.tip.createDiv({ cls: "hd-head-row" }).createDiv({ cls: "hd-headword", text: normalize(annotation.word) });
+      this.tip.createDiv({ cls: "hd-head-row" }).createDiv({ cls: "hd-headword", text: cleanText(annotation.word) });
       this.tip.createDiv({ cls: "hd-current-sense", text: parseSenseId(annotation.gloss) ? `本文义编号 ${annotation.gloss}, 词库未收录` : `本文义: ${annotation.gloss}` });
       this.highlightReadingOccurrence(el, path, occurrence);
       this.tip.show();
@@ -3625,7 +3661,7 @@ class TooltipMethods {
 
     this.tip.empty();
     const phText = ph ? (ph.startsWith("/") ? ph : `/${ph}/`) : "";
-    const headword = !isRow && readingNotePath(path) ? (annotation?.word ? normalize(annotation.word) : entry.word) : "";
+    const headword = !isRow && readingNotePath(path) ? (annotation?.word ? cleanText(annotation.word) : (entry.displayWord || entry.word)) : "";
     const libraryRow = isRow && !!el.closest(".hd-context-card");
     if (libraryRow) {
       const line = this.tip.createDiv({ cls: "hd-table-card-topline" });
@@ -3640,7 +3676,7 @@ class TooltipMethods {
     } else if (phText || entry.fromDictionary) {
       const head = this.tip.createDiv({ cls: "hd-head-row" });
       if (entry.fromDictionary) {
-        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.word || "" });
+        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.displayWord || entry.word || "" });
         titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
       }
       if (phText) head.createDiv({ cls: "hd-ph", text: phText });
@@ -5400,15 +5436,19 @@ function createMobileReadingDoubleTapState(options = {}) {
   };
 }
 
-// 双击正文切换所在高亮, 选中后点击只添加高亮, 不改动词表评分与表格编辑交互。
+// 双击正文切换单词高亮 ==...==, 拖选多词切换短语下划线 <u>...</u>, 拖选单词添加 ==...==, 支持 <u>... ==word== ...</u> 嵌套。
 function wordRange(text, offset) {
   for (const m of text.matchAll(/[A-Za-z]+(?:[’'-][A-Za-z]+)*/g)) {
     if (offset >= m.index && offset < m.index + m[0].length) return { from: m.index, to: m.index + m[0].length };
   }
   return null;
 }
+function isPhraseFragment(fragment) {
+  const plain = fragment.replace(/==|\*\*|<\/?u>/g, '').trim();
+  return /\s/.test(plain);
+}
 function highlightChange(text, range) {
-  // 已在高亮内就保持原状, 包括高亮短语中的单词。
+  // 已在 ==...== 高亮内就保持原状; 处于 <u>...</u> 内部时仍允许给单词加 ==...==。
   const lineStart = text.lastIndexOf('\n', range.from - 1) + 1;
   if ((text.slice(lineStart, range.from).match(/==/g) || []).length % 2) return null;
   return { from: range.from, to: range.to, insert: `==${text.slice(range.from, range.to)}==` };
@@ -5426,15 +5466,48 @@ function toggleHighlightChange(text, range) {
   }
   return highlightChange(text, range);
 }
+function toggleUnderlineChange(text, range) {
+  const lineStart = text.lastIndexOf('\n', range.from - 1) + 1;
+  const lineEnd = text.indexOf('\n', range.from);
+  const line = text.slice(lineStart, lineEnd < 0 ? text.length : lineEnd);
+  // 若选区已位于某个 <u>...</u> 内部(含嵌套 ==...==), 则取消该 <u>...</u> 保留内部文字与高亮。
+  for (const match of line.matchAll(/<u>([^\n]*?)<\/u>/g)) {
+    const from = lineStart + match.index;
+    const to = from + match[0].length;
+    if (range.from >= from && range.to <= to) {
+      return { from, to, insert: match[1] };
+    }
+  }
+  let { from, to } = range;
+  // 若选区起止刚好贴在已有 ==...== 的内侧, 自动外扩把 == 包进 <u>...</u>, 避免标签交叉。
+  if (from >= lineStart + 2 && text.slice(from - 2, from) === '==' && ((text.slice(lineStart, from).match(/==/g) || []).length % 2 === 1)) {
+    from -= 2;
+  }
+  const absLineEnd = lineEnd < 0 ? text.length : lineEnd;
+  if (to + 2 <= absLineEnd && text.slice(to, to + 2) === '==' && ((text.slice(lineStart, to).match(/==/g) || []).length % 2 === 1)) {
+    to += 2;
+  }
+  const slice = text.slice(from, to);
+  if (/<\/?u>/.test(slice)) return null;
+  if ((slice.match(/==/g) || []).length % 2) return null;
+  return { from, to, insert: `<u>${slice}</u>` };
+}
 function selectionChanges(text, range) {
   const changes = [];
   let offset = range.from;
   for (const line of text.slice(range.from, range.to).split('\n')) {
     const lead = line.length - line.trimStart().length;
     const end = line.trimEnd().length;
-    if (end > lead && !line.includes('==')) {
-      const change = highlightChange(text, { from: offset + lead, to: offset + end });
-      if (change) changes.push(change);
+    if (end > lead) {
+      const sub = { from: offset + lead, to: offset + end };
+      const fragment = text.slice(sub.from, sub.to);
+      if (isPhraseFragment(fragment)) {
+        const change = toggleUnderlineChange(text, sub);
+        if (change) changes.push(change);
+      } else if (!fragment.includes('==')) {
+        const change = highlightChange(text, sub);
+        if (change) changes.push(change);
+      }
     }
     offset += line.length + 1;
   }
@@ -5449,14 +5522,17 @@ function pointInsideRange(range, event, pad = 0) {
   );
 }
 
-// 阅读视图的正文不包含高亮和加粗标记。保留每个可见字符的源码位置,
-// 使口语母版中的 **加粗文字** 也能切换高亮, 且不删掉用户的加粗。
+// 阅读视图的正文不包含高亮、加粗和下划线标记。保留每个可见字符的源码位置,
+// 使口语母版中的 **加粗文字** 和 <u>短语下划线</u> 内的单词也能精准切换高亮。
 function previewHighlightChanges(source, specs, selected = false) {
   const hidden = new Set();
   for (const pattern of [/==([^\n]*?)==/g, /\*\*(?=\S)([^\n]+?)\*\*/g]) {
     for (const match of source.matchAll(pattern)) {
       for (const i of [match.index, match.index + 1, match.index + match[0].length - 2, match.index + match[0].length - 1]) hidden.add(i);
     }
+  }
+  for (const match of source.matchAll(/<u>|<\/u>/g)) {
+    for (let i = match.index; i < match.index + match[0].length; i++) hidden.add(i);
   }
   let plain = "";
   const offsets = [];
@@ -5966,7 +6042,7 @@ class DoubleClickHighlightMethods {
     doc.defaultView.getSelection()?.removeAllRanges();
   }
 }
-module.exports = { DoubleClickHighlightMethods, wordRange, highlightChange, toggleHighlightChange, selectionChanges, previewHighlightChanges, createMobileReadingDoubleTapState, MOBILE_GUARD_SKIP_SELECTOR };
+module.exports = { DoubleClickHighlightMethods, wordRange, isPhraseFragment, highlightChange, toggleHighlightChange, toggleUnderlineChange, selectionChanges, previewHighlightChanges, createMobileReadingDoubleTapState, MOBILE_GUARD_SKIP_SELECTOR };
 
 },
 "hd/features/audioSeek": function (module, exports, require) {

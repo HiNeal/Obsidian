@@ -1,7 +1,7 @@
 const { isChunkHeader, isPhraseCategoryHeader } = require("../../shared/headers");
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
-const { LEADING_BREAKS, cellMarkdown, headerText, normalize, wordCellOf } = require("../dom");
+const { LEADING_BREAKS, cellMarkdown, cleanText, headerText, normalize, wordCellOf } = require("../dom");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind } = require("../library");
 const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
@@ -42,7 +42,7 @@ function articleFallback(local, text) {
     const inSentence = (" " + wordsOf(e.chunk).join(" ") + " ").includes(" " + target + " ");
     if (advOnly && !inSentence && !head.some(w => w.endsWith("ly"))) continue;
     const covered = content.length > 0 && shared === content.length;
-    const insideHead = inSentence && words.every(w => STOP.has(w) || head.includes(w));
+    const insideHead = inSentence && words.some(w => !STOP.has(w)) && words.every(w => STOP.has(w) || head.includes(w));
     if (!((inSentence && shared) || covered || insideHead)) continue;
     const score = (inSentence ? 100 : 0) + (covered ? 50 : 0) + shared * 10 - Math.abs(head.length - words.length);
     if (score > bestScore) { best = e; bestScore = score; }
@@ -68,6 +68,29 @@ function isSpellingVariant(a, b) {
     if (x.replace(p, q) === y.replace(p, q)) return true;
   }
   return false;
+}
+
+function sentenceAround(el) {
+  const block = el.closest("p, li, blockquote, .cm-line") || el.parentElement;
+  if (!block) return "";
+  const full = block.textContent || "";
+  try {
+    if (typeof document === "undefined" || !document.createRange) return full;
+    const range = document.createRange();
+    range.selectNodeContents(block);
+    range.setEndBefore(el);
+    const offset = range.toString().length;
+    const endOffset = offset + (el.textContent || "").length;
+    const before = full.slice(0, offset);
+    const after = full.slice(endOffset);
+    const startIdx = Math.max(before.lastIndexOf(". "), before.lastIndexOf("? "), before.lastIndexOf("! "), before.lastIndexOf("。"), before.lastIndexOf("？"), before.lastIndexOf("！"));
+    const endMatch = after.search(/[.?!](?:\s|$)|[。？！]/);
+    const start = startIdx >= 0 ? startIdx + 1 : 0;
+    const end = endMatch >= 0 ? endOffset + endMatch + 1 : full.length;
+    return full.slice(start, end).trim() || full;
+  } catch {
+    return full;
+  }
 }
 
 class TooltipMethods {
@@ -261,6 +284,10 @@ class TooltipMethods {
       // `harbour / harbor` 这类英美拼写词头仍算单词。
       const hits = singleWord ? bucket.filter((e) => !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))) : bucket;
       if (hits.length) return hits.find((e) => chunkMatchesContext(e, context)) || hits[0];
+      if (singleWord) {
+        const ctxHit = context ? bucket.find((e) => chunkMatchesContext(e, context)) : bucket[0];
+        if (ctxHit) return ctxHit;
+      }
     }
     return articleNotePath(path) ? articleFallback(local, text) : null;
   }
@@ -496,11 +523,12 @@ class TooltipMethods {
       return;
     }
     if (!annotation && text.length > 60) return this.hide();
-    const context = isRow ? "" : (el.closest("p, li, blockquote, .cm-line") || el.parentElement)?.textContent || "";
+    const context = isRow ? "" : sentenceAround(el);
+    const isInlineMark = el.matches("mark, .cm-highlight") || el.matches("u");
     let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
-      : el.matches("mark, .cm-highlight") ? this.lookup(occurrence?.text || text, path, context) : null;
-    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && el.matches("mark, .cm-highlight")) {
+      : isInlineMark ? this.lookup(occurrence?.text || text, path, context) : null;
+    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && isInlineMark) {
       entry = await this.lookupDictionary(occurrence?.text || text);
     }
     if (token !== this.hoverToken || this.activeEl !== el) return;
@@ -508,7 +536,7 @@ class TooltipMethods {
       if (isRow && el.closest(".hd-context-card")) return this.showRowContext(el, anchor);
       if (!annotation) return this.hide();
       this.tip.empty();
-      this.tip.createDiv({ cls: "hd-head-row" }).createDiv({ cls: "hd-headword", text: normalize(annotation.word) });
+      this.tip.createDiv({ cls: "hd-head-row" }).createDiv({ cls: "hd-headword", text: cleanText(annotation.word) });
       this.tip.createDiv({ cls: "hd-current-sense", text: parseSenseId(annotation.gloss) ? `本文义编号 ${annotation.gloss}, 词库未收录` : `本文义: ${annotation.gloss}` });
       this.highlightReadingOccurrence(el, path, occurrence);
       this.tip.show();
@@ -553,7 +581,7 @@ class TooltipMethods {
 
     this.tip.empty();
     const phText = ph ? (ph.startsWith("/") ? ph : `/${ph}/`) : "";
-    const headword = !isRow && readingNotePath(path) ? (annotation?.word ? normalize(annotation.word) : entry.word) : "";
+    const headword = !isRow && readingNotePath(path) ? (annotation?.word ? cleanText(annotation.word) : (entry.displayWord || entry.word)) : "";
     const libraryRow = isRow && !!el.closest(".hd-context-card");
     if (libraryRow) {
       const line = this.tip.createDiv({ cls: "hd-table-card-topline" });
@@ -568,7 +596,7 @@ class TooltipMethods {
     } else if (phText || entry.fromDictionary) {
       const head = this.tip.createDiv({ cls: "hd-head-row" });
       if (entry.fromDictionary) {
-        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.word || "" });
+        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.displayWord || entry.word || "" });
         titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
       }
       if (phText) head.createDiv({ cls: "hd-ph", text: phText });

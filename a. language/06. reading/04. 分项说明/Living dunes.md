@@ -1,18 +1,18 @@
 # 原文
 
-A ==Armies of== giant sand ==dunes== are ==advancing== across the world’s deserts, ==engulfing== anything that crosses their path. They are tens of metres tall and hundreds of metres long. Fortunately, they aren’t going very fast. Even the smallest, speediest dunes only travel about 100 metres ==over the course of== a year, while the bigger ones, which weigh something ==in the order of== 10,000 tonnes, barely move one metre in that time. However, their ==insidious== ==creep== can have ==serious consequences== if there is an ==oil installation== or a railway line in their path.
+A <u>Armies of</u> giant sand ==dunes== are ==advancing== across the world’s deserts, ==engulfing== anything that crosses their path. They are tens of metres tall and hundreds of metres long. Fortunately, they aren’t going very fast. Even the smallest, speediest dunes only travel about 100 metres <u>over the course of</u> a year, while the bigger ones, which weigh something <u>in the order of</u> 10,000 tonnes, barely move one metre in that time. However, their ==insidious== ==creep== can have <u>serious consequences</u> if there is an <u>oil installation</u> or a railway line in their path.
 
-B About 47% of the world’s ==land mass==, including Antarctica, most of Australia and large areas of Africa, ==is classified as== arid or semi-arid desert. Only around 20% of that is sand-covered, however, and over half of that is classified as ‘linear’ sand dunes. These form in a long curving wave, ==as a result of== wind blowing strongly from ==several quarters==, ==flipping== them ==from side to side==. Although ==linear dunes== are static, sand blowing off them can ==cause problems for== desert villages, burying crops and buildings.
+B About 47% of the world’s <u>land mass</u>, including Antarctica, most of Australia and large areas of Africa, <u>is classified as</u> arid or semi-arid desert. Only around 20% of that is sand-covered, however, and over half of that is classified as ‘linear’ sand dunes. These form in a long curving wave, <u>as a result of</u> wind blowing strongly from <u>several quarters</u>, ==flipping== them <u>from side to side</u>. Although <u>linear dunes</u> are static, sand blowing off them can <u>cause problems for</u> desert villages, burying crops and buildings.
 
-C Moving ==dunes== ==make up== just a small percentage of the rest, but they are of the most interest to scientists. They ==are known as== ‘barchans’: heavy, ==crescent-shaped== sand piles with a ==ridged== ==crest== and two ==elongated== arms, one curving away to either side. ‘Barchan dunes only tend to form where you have one-directional winds ==on the edge of== sandy deserts near coastal areas,’ says Giles Wiggs, a geomorphologist at Oxford University, who has been studying the ==formation== and movement of sand dunes for more than a decade.
+C Moving ==dunes== <u>make up</u> just a small percentage of the rest, but they are of the most interest to scientists. They <u>are known as</u> ‘barchans’: heavy, ==crescent-shaped== sand piles with a ==ridged== ==crest== and two ==elongated== arms, one curving away to either side. ‘Barchan dunes only tend to form where you have one-directional winds <u>on the edge of</u> sandy deserts near coastal areas,’ says Giles Wiggs, a geomorphologist at Oxford University, who has been studying the ==formation== and movement of sand dunes for more than a decade.
 
-D But even with strong winds, how can entire ==barchans== move while ==retaining== their form? That question was first answered in the mid-20th century by British explorer Ralph Alger Bagnold, and his answer ==hinges on the fact that== dunes ==aren’t solid, but granular==. Bagnold ==figured out== how barchan dunes are able to move grain by grain. Imagine a single grain of sand being blown up the back of a dune by the wind and ==deposited== on the top. More grains follow the same pattern, until the ==accumulated== weight of piled-up sand finally pushes the top down the dune face. The grain ==tumbles==, then stops on the face until subsequent mini-avalanches bury it. Eventually, it ==reappears== at the back of the dune, ready to repeat the process. As this happens to every ==grain== of sand in the dune, the whole thing ==creeps== ==in the direction of== the ==prevailing== wind.
+D But even with strong winds, how can entire ==barchans== move while ==retaining== their form? That question was first answered in the mid-20th century by British explorer Ralph Alger Bagnold, and his answer <u>hinges on the fact that</u> dunes <u>aren’t solid, but granular</u>. Bagnold <u>figured out</u> how barchan dunes are able to move grain by grain. Imagine a single grain of sand being blown up the back of a dune by the wind and ==deposited== on the top. More grains follow the same pattern, until the ==accumulated== weight of piled-up sand finally pushes the top down the dune face. The grain ==tumbles==, then stops on the face until subsequent mini-avalanches bury it. Eventually, it ==reappears== at the back of the dune, ready to repeat the process. As this happens to every ==grain== of sand in the dune, the whole thing ==creeps== <u>in the direction of</u> the ==prevailing== wind.
 
-E The relationship between the wind and barchan dunes is complex. As a dune grows, it modifies the speed and course of the wind, which ==in turn== alters how that dune and its neighbours evolve. ‘Interestingly, the dune can ==regulate== its own shape, and maintain it as it moves,’ says Dr Stéphane Douady, a physicist at École Normale Supérieure (ENS) in France. ‘Even when two dunes collide, they quickly ==take on== their ==distinctive== shapes again. It’s like a living organism.’
+E The relationship between the wind and barchan dunes is complex. As a dune grows, it modifies the speed and course of the wind, which <u>in turn</u> alters how that dune and its neighbours evolve. ‘Interestingly, the dune can ==regulate== its own shape, and maintain it as it moves,’ says Dr Stéphane Douady, a physicist at École Normale Supérieure (ENS) in France. ‘Even when two dunes collide, they quickly <u>take on</u> their ==distinctive== shapes again. It’s like a living organism.’
 
-F Douady and his colleagues have also been studying an even ==odder== phenomenon than moving dunes: some barchans actually sing. Local ==legends== ==attributed the sounds to== dangerous ==spirits== which were trying to trap ==unwary== travellers. Douady is more ==pragmatic==. ‘It’s a strong ==booming== noise with a low frequency,’ he explains, making a noise like a ==foghorn== to demonstrate. ‘It can last for a long time – up to several minutes. It’s a very loud sound and you don’t understand where it’s coming from when you first hear it.’ There are about 50 dunes ==distributed across== 35 deserts round the world that are known to sing. Douady says the sound is caused by the way ==sand avalanches== down the faces of particular dunes. ==Rather than== ==tumbling== randomly, the sand grains flow ==in synchrony== and set each other vibrating like the ==membrane== on a ==gigantic== loudspeaker. The ==synchronisation== ==causes the air to== move in and out between the grains, creating a powerful sound wave.
+F Douady and his colleagues have also been studying an even ==odder== phenomenon than moving dunes: some barchans actually sing. Local ==legends== <u>attributed the sounds to</u> dangerous ==spirits== which were trying to trap ==unwary== travellers. Douady is more ==pragmatic==. ‘It’s a strong ==booming== noise with a low frequency,’ he explains, making a noise like a ==foghorn== to demonstrate. ‘It can last for a long time – up to several minutes. It’s a very loud sound and you don’t understand where it’s coming from when you first hear it.’ There are about 50 dunes <u>distributed across</u> 35 deserts round the world that are known to sing. Douady says the sound is caused by the way <u>sand avalanches</u> down the faces of particular dunes. <u>Rather than</u> ==tumbling== randomly, the sand grains flow <u>in synchrony</u> and set each other vibrating like the ==membrane== on a ==gigantic== loudspeaker. The ==synchronisation== <u>causes the air to</u> move in and out between the grains, creating a powerful sound wave.
 
-G What really surprised the scientists, however, was that they were able to take samples of the singing sand back to France and ==replicate== the sound at ENS, proving that ==it’s the sand, not the dune shape, that== causes the sound. Their studies show the grains are a uniform shape, well-rounded from years of striking each other, and that the ==variations in== size affect the tone. ==Crucially==, the grains ==are coated with== a special ==veneer==, which Douady calls ‘desert ==glaze==’, made from ==a precise combination of== ==minerals== from surrounding rocks including iron, aluminium, ==manganese==, silicon and calcium. The team found that after a month or so, the ==veneer== ==wore off== and the grains lost their ‘voice’. ‘We managed to ==reproduce== the desert glaze and then the grains started to sing again,’ says Douady. ‘We tried putting the coating onto different grains, but they weren’t round enough and it didn’t work. But some American ==colleagues== made some artificial grains and managed to make them sing, after covering them in desert glaze.’ Douady has now made recordings of dunesong from all over the world which are to be made into a CD.
+G What really surprised the scientists, however, was that they were able to take samples of the singing sand back to France and ==replicate== the sound at ENS, proving that <u>it’s the sand, not the dune shape, that</u> causes the sound. Their studies show the grains are a uniform shape, well-rounded from years of striking each other, and that the <u>variations in</u> size affect the tone. ==Crucially==, the grains <u>are coated with</u> a special ==veneer==, which Douady calls ‘desert ==glaze==’, made from <u>a precise combination of</u> ==minerals== from surrounding rocks including iron, aluminium, ==manganese==, silicon and calcium. The team found that after a month or so, the ==veneer== <u>wore off</u> and the grains lost their ‘voice’. ‘We managed to ==reproduce== the desert glaze and then the grains started to sing again,’ says Douady. ‘We tried putting the coating onto different grains, but they weren’t round enough and it didn’t work. But some American ==colleagues== made some artificial grains and managed to make them sing, after covering them in desert glaze.’ Douady has now made recordings of dunesong from all over the world which are to be made into a CD.
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -73,42 +73,42 @@ G What really surprised the scientists, however, was that they were able to take
 | sand avalanches | 沙崩 | Douady says the sound is caused by the way **sand avalanches** down the faces of particular dunes. | 0 |
 | oil installation | 石油设施 | However, their insidious creep can have serious consequences if there is an **oil installation** or a railway line in their path. | 0 |
 | several quarters | 多个方向; 各个方面 | wind blowing strongly from **several quarters** | 0 |
+| serious consequences | 严重后果 | their insidious creep can have **serious consequences** | 0 |
 | the fact that ... | ...这一事实 | hinges on **the fact that** dunes aren’t solid, but granular | 0 |
 | variations in ... | ...的差异; ...的变化 | the **variations in** size affect the tone | 0 |
-| serious consequences | 严重后果 | their insidious creep can have **serious consequences** | 0 |
 | a precise combination of ... | ...的精确组合 | made from **a precise combination of** minerals from surrounding rocks | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| take on ... | 呈现出...; 具有... | they quickly **take on** their distinctive shapes again | 0 |
 | wear off | 磨损(逐渐消失) | The team found that after a month or so, the veneer **wore off** and the grains lost their ‘voice’. | 0 |
 | make up ... | 构成...; 占... | Moving dunes **make up** just a small percentage of the rest | 0 |
-| take on ... | 呈现出...; 具有... | they quickly **take on** their distinctive shapes again | 0 |
 | figure out ... | 弄清楚...; 想出... | Bagnold **figured out** how barchan dunes are able to move | 0 |
-| be known as ... | 被称为...; 叫作... | They **are known as** ‘barchans’ | 0 |
 | are coated with ... | 表面覆有 ... | Crucially, the grains **are coated with** a special veneer, which Douady calls ‘desert glaze’, made from a precise combination of minerals from surrounding rocks including iron, aluminium, manganese, silicon and calcium. | 0 |
 | is classified as ... | 被归类为 ... | About 47% of the world’s land mass, including Antarctica, most of Australia and large areas of Africa, **is classified as** arid or semi-arid desert. | 0 |
 | cause problems for ... | 给...带来麻烦; 对...造成困扰 | sand blowing off them can **cause problems for** desert villages | 0 |
+| be known as ... | 被称为...; 叫作... | They **are known as** ‘barchans’ | 0 |
 | hinge on the fact that ... | 取决于...这一事实; 关键在于... | his answer **hinges on the fact that** dunes aren’t solid, but granular | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | in turn | 反过来; 转而; 依次 | which **in turn** alters how that dune and its neighbours evolve | 0 |
-| armies of ... | 大批的...; 成群的... | **Armies of** giant sand dunes are advancing across the world’s deserts | 0 |
-| rather than ... | 而不是... | **Rather than** tumbling randomly, the sand grains flow in synchrony | 0 |
 | from side to side | 左右来回地; 从一侧到另一侧 | flipping them **from side to side** | 0 |
+| rather than ... | 而不是... | **Rather than** tumbling randomly, the sand grains flow in synchrony | 0 |
 | as a result of ... | 由于; 作为...的结果 | **as a result of** wind blowing strongly from several quarters | 0 |
 | on the edge of ... | 在...的边缘 | **on the edge of** sandy deserts near coastal areas | 0 |
 | in the order of ... | 大约; 在...左右 | weigh something **in the order of** 10,000 tonnes | 0 |
-| over the course of ... | 在...期间; 在...的过程中 | only travel about 100 metres **over the course of** a year | 0 |
-| distributed across ... | 分布在...; 遍布于... | about 50 dunes **distributed across** 35 deserts round the world | 0 |
 | in the direction of ... | 朝...的方向 | the whole thing creeps **in the direction of** the prevailing wind | 0 |
+| distributed across ... | 分布在...; 遍布于... | about 50 dunes **distributed across** 35 deserts round the world | 0 |
+| over the course of ... | 在...期间; 在...的过程中 | only travel about 100 metres **over the course of** a year | 0 |
+| armies of ... | 大批的...; 成群的... | **Armies of** giant sand dunes are advancing across the world’s deserts | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| not AAA, but BBB | 不是AAA, 而是BBB | dunes **aren’t** solid, **but** granular | 0 |
 | cause AAA to BBB | 导致AAA去做BBB; 使AAA... | The synchronisation **causes** the air **to** move in and out between the grains | 0 |
 | attribute AAA to BBB | 把AAA归因于BBB | Local legends **attributed** the sounds **to** dangerous spirits | 0 |
 | it is AAA, not BBB, that ... | 正是AAA（而非BBB）才... | proving that **it’s** the sand, **not** the dune shape, **that** causes the sound | 0 |
+| not AAA, but BBB | 不是AAA, 而是BBB | dunes **aren’t** solid, **but** granular | 0 |
 
 # 同义改写
 

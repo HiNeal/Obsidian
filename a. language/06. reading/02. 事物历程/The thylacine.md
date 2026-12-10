@@ -2,21 +2,21 @@
 
 ![[20. resource/06. reading/02. 事物历程/The thylacine/audio/The thylacine.mp3]]
 
-The ==extinct== thylacine, also ==known as== the Tasmanian tiger, was a ==marsupial==* that ==bore== a ==superficial== ==resemblance== to a dog. Its most ==distinguishing== feature was the 13-19 dark brown ==stripes== over its back, beginning at the ==rear== of the body and extending onto the tail. The thylacine's average nose to tail length for adult males was 162.6 cm, compared to 153.7 cm for females.
+The ==extinct== thylacine, also <u>known as</u> the Tasmanian tiger, was a ==marsupial==* that ==bore== a ==superficial== ==resemblance== to a dog. Its most ==distinguishing== feature was the 13-19 dark brown ==stripes== over its back, beginning at the ==rear== of the body and extending onto the tail. The thylacine's average nose to tail length for adult males was 162.6 cm, compared to 153.7 cm for females.
 
-The thylacine ==appeared to== occupy most types of ==terrain== except dense rainforest, with open ==eucalyptus== forest thought to be its ==prime== habitat. ==In terms of== feeding, it was ==exclusively== ==carnivorous==, and its stomach was ==muscular== with an ability to ==distend== so that it could eat ==large amounts of== food at one time, probably an ==adaptation== to ==compensate== for long periods when hunting was ==unsuccessful== and food ==scarce==. The thylacine was not a fast runner and probably caught its prey by ==exhausting== it during a long ==pursuit==. During long-distance chases, thylacines were likely to have ==relied more on== ==scent== than any other sense. They ==emerged== to hunt during the evening, night and early morning and ==tended to== ==retreat== to the hills and forest for ==shelter== during the day. Despite the common name 'tiger', the thylacine had a shy, nervous ==temperament==. Although mainly ==nocturnal==, it was ==sighted== moving during the day and some ==individuals== were even recorded ==basking== in the sun.
+The thylacine <u>appeared to</u> occupy most types of ==terrain== except dense rainforest, with open ==eucalyptus== forest thought to be its ==prime== habitat. ==In terms of== feeding, it was ==exclusively== ==carnivorous==, and its stomach was ==muscular== with an ability to ==distend== so that it could eat <u>large amounts of</u> food at one time, probably an ==adaptation== to ==compensate== for long periods when hunting was ==unsuccessful== and food ==scarce==. The thylacine was not a fast runner and probably caught its prey by ==exhausting== it during a long ==pursuit==. During long-distance chases, thylacines were likely to have <u>relied more on</u> ==scent== than any other sense. They ==emerged== to hunt during the evening, night and early morning and <u>tended to</u> ==retreat== to the hills and forest for ==shelter== during the day. Despite the common name 'tiger', the thylacine had a shy, nervous ==temperament==. Although mainly ==nocturnal==, it was ==sighted== moving during the day and some ==individuals== were even recorded ==basking== in the sun.
 
 The thylacine had an ==extended== ==breeding== season from winter to spring, with ==indications== that some breeding took place throughout the year. The thylacine, like all marsupials, was tiny and hairless when born. ==Newborns== ==crawled== into the ==pouch== on the ==belly== of their mother, and ==attached== themselves to one of the four ==teats==, remaining there for up to three months. When old enough to leave the ==pouch==, the young stayed in a ==lair== such as a deep rocky cave, well-hidden nest or ==hollow== ==log==, ==whilst== the mother hunted.
 
-==Approximately== 4,000 years ago, the thylacine was ==widespread== throughout New Guinea and most of mainland Australia, as well as the island of Tasmania. The most recent, ==well-dated== ==occurrence== of a thylacine on the mainland is a carbon-dated ==fossil== from Murray Cave in Western Australia, which is around 3,100 years old. Its extinction ==coincided closely with== the arrival of wild dogs called dingoes in Australia and a similar predator in New Guinea. Dingoes never reached Tasmania, and most scientists see this as the main reason for the thylacine's ==survival== there.
+==Approximately== 4,000 years ago, the thylacine was ==widespread== throughout New Guinea and most of mainland Australia, as well as the island of Tasmania. The most recent, ==well-dated== ==occurrence== of a thylacine on the mainland is a carbon-dated ==fossil== from Murray Cave in Western Australia, which is around 3,100 years old. Its extinction <u>coincided closely with</u> the arrival of wild dogs called dingoes in Australia and a similar predator in New Guinea. Dingoes never reached Tasmania, and most scientists see this as the main reason for the thylacine's ==survival== there.
 
-The dramatic ==decline== of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally attributed to the ==relentless== efforts of sheep farmers and ==bounty== hunters with shotguns. While this ==determined== campaign ==undoubtedly== played a large part, ==it is likely that== various other factors also ==contributed== to the decline and eventual extinction of the species. These include ==competition with== wild dogs introduced by European settlers, loss of habitat ==along with== the ==disappearance== of prey species, and a ==distemper-like== ==disease== which may also have affected the thylacine.
+The dramatic ==decline== of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally attributed to the ==relentless== efforts of sheep farmers and ==bounty== hunters with shotguns. While this ==determined== campaign ==undoubtedly== played a large part, <u>it is likely that</u> various other factors also ==contributed== to the decline and eventual extinction of the species. These include <u>competition with</u> wild dogs introduced by European settlers, loss of habitat <u>along with</u> the ==disappearance== of prey species, and a ==distemper-like== ==disease== which may also have affected the thylacine.
 
-There was only one successful ==attempt to== breed a thylacine ==in captivity==, at Melbourne Zoo in 1899. This was despite the large numbers that went through some zoos, particularly London Zoo and Tasmania's Hobart Zoo. The famous ==naturalist== John Gould ==foresaw== the thylacine's ==demise== when he ==published== his Mammals of Australia between 1848 and 1863, writing, 'The numbers of this singular animal will ==speedily== ==diminish==, ==extermination== will have its full ==sway==, and it will then, like the wolf of England and Scotland, ==be recorded as== an animal of the past.'
+There was only one successful <u>attempt to</u> breed a thylacine <u>in captivity</u>, at Melbourne Zoo in 1899. This was despite the large numbers that went through some zoos, particularly London Zoo and Tasmania's Hobart Zoo. The famous ==naturalist== John Gould ==foresaw== the thylacine's ==demise== when he ==published== his Mammals of Australia between 1848 and 1863, writing, 'The numbers of this singular animal will ==speedily== ==diminish==, ==extermination== will have its full ==sway==, and it will then, like the wolf of England and Scotland, <u>be recorded as</u> an animal of the past.'
 
-However, ==there seems to have been== little public ==pressure to== preserve the thylacine, nor was much concern ==expressed== by scientists at the decline of this species in the decades that followed. A ==notable exception== was T.T. Flynn, Professor of Biology at the University of Tasmania. In 1914, he was ==sufficiently== concerned about the ==scarcity== of the thylacine to suggest that some should be captured and placed on a small island. But ==it was not until== 1929, with the species ==on the very edge of== extinction, that Tasmania's Animals and Birds ==Protection== Board passed a motion protecting thylacines only for the month of December, which was thought to be their prime breeding season. The last known wild thylacine to be killed was shot by a farmer in the north-east of Tasmania in 1930, leaving just captive ==specimens==. Official protection of the species by the Tasmanian government was introduced in July 1936, 59 days before the last known individual died in Hobart Zoo on 7th September, 1936.
+However, <u>there seems to have been</u> little public <u>pressure to</u> preserve the thylacine, nor was much concern ==expressed== by scientists at the decline of this species in the decades that followed. A <u>notable exception</u> was T.T. Flynn, Professor of Biology at the University of Tasmania. In 1914, he was ==sufficiently== concerned about the ==scarcity== of the thylacine to suggest that some should be captured and placed on a small island. But <u>it was not until</u> 1929, with the species <u>on the very edge of</u> extinction, that Tasmania's Animals and Birds ==Protection== Board passed a motion protecting thylacines only for the month of December, which was thought to be their prime breeding season. The last known wild thylacine to be killed was shot by a farmer in the north-east of Tasmania in 1930, leaving just captive ==specimens==. Official protection of the species by the Tasmanian government was introduced in July 1936, 59 days before the last known individual died in Hobart Zoo on 7th September, 1936.
 
-There have been numerous ==expeditions== and searches for the thylacine ==over the years==, ==none of which== has produced ==definitive== ==evidence that== thylacines still exist. The species ==was declared== extinct by the Tasmanian government in 1986.
+There have been numerous ==expeditions== and searches for the thylacine <u>over the years</u>, <u>none of which</u> has produced ==definitive== <u>evidence that</u> thylacines still exist. The species <u>was declared</u> extinct by the Tasmanian government in 1986.
 
 * marsupial: a mammal, such as a kangaroo, whose young are born incompletely developed and are typically carried and suckled in a
 * pouch on the mother's belly
@@ -108,38 +108,38 @@ There have been numerous ==expeditions== and searches for the thylacine ==over t
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| notable exception | 显著的例外; 值得注意的例外 | A **notable exception** was T.T. Flynn | 0 |
 | attempt to ... | 做...的尝试; 试图... | only one successful **attempt to** breed a thylacine in captivity | 0 |
 | pressure to ... | 做...的压力; 要求...的呼声 | little public **pressure to** preserve the thylacine | 0 |
 | extinction of ... | ... 的灭绝 | While this determined campaign undoubtedly played a large part, it is likely that various other factors also contributed to the decline and eventual **extinction of** the species. | 0 |
 | evidence that ... | ...的证据; 表明...的证据 | produced definitive **evidence that** thylacines still exist | 0 |
-| notable exception | 显著的例外; 值得注意的例外 | A **notable exception** was T.T. Flynn | 0 |
 | competition with ... | 与...的竞争 | **competition with** wild dogs introduced by European settlers | 0 |
 | factor contributing to ... | 促成 ... 的因素 | While this determined campaign undoubtedly played a large part, it is likely that various other **factors also contributed to** the decline and eventual extinction of the species. | 1 |
 | superficial resemblance to ... | 与 ... 的表面相似 | The extinct thylacine, also known as the Tasmanian tiger, was a marsupial* that bore a **superficial resemblance to** a dog. | 1 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| tend to ... | 往往...; 倾向于... | **tended to** retreat to the hills and forest for shelter | 0 |
-| appear to ... | 似乎...; 看起来... | The thylacine **appeared to** occupy most types of terrain | 0 |
-| be declared ... | 被宣布为...; 被宣告... | The species **was declared** extinct by the Tasmanian government | 0 |
-| play a large part | 起重要作用 | While this determined campaign undoubtedly **played a large part**, it is likely that various other factors also contributed to the decline and eventual extinction of the species. | 0 |
 | compensate for ... | 补偿 ... | In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time, probably an adaptation to **compensate for** long periods when hunting was unsuccessful and food scarce. | 0 |
+| coincide closely with ... | 与...密切吻合; 与...几乎同时发生 | Its extinction **coincided closely with** the arrival of wild dogs | 0 |
+| be declared ... | 被宣布为...; 被宣告... | The species **was declared** extinct by the Tasmanian government | 0 |
 | be recorded as ... | 被记载为...; 被记录为... | **be recorded as** an animal of the past | 0 |
 | be attributed to ... | 被归因于 ... | The dramatic decline of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally **attributed to** the relentless efforts of sheep farmers and bounty hunters with shotguns. | 1 |
 | be concerned about ... | 对 ... 担忧的 | In 1914, he was sufficiently **concerned about** the scarcity of the thylacine to suggest that some should be captured and placed on a small island. | 0 |
-| coincide closely with ... | 与...密切吻合; 与...几乎同时发生 | Its extinction **coincided closely with** the arrival of wild dogs | 0 |
+| tend to ... | 往往...; 倾向于... | **tended to** retreat to the hills and forest for shelter | 0 |
+| appear to ... | 似乎...; 看起来... | The thylacine **appeared to** occupy most types of terrain | 0 |
+| play a large part | 起重要作用 | While this determined campaign undoubtedly **played a large part**, it is likely that various other factors also contributed to the decline and eventual extinction of the species. | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| known as ... | 被称为...; 以...闻名 | The extinct thylacine, also **known as** the Tasmanian tiger | 0 |
 | in captivity | 在圈养状态下; 被囚禁地 | attempt to breed a thylacine **in captivity** | 0 |
 | along with ... | 连同...一起; 以及... | loss of habitat **along with** the disappearance of prey species | 0 |
-| over the years | 多年来; 历年来 | numerous expeditions and searches for the thylacine **over the years** | 0 |
 | compared to ... | 与 ... 相比的 | The thylacine's average nose to tail length for adult males was 162.6 cm, **compared to** 153.7 cm for females. | 0 |
 | in terms of ... | 就...而言; 在...方面 | **In terms of** feeding, it was exclusively carnivorous | 0 |
+| on the very edge of ... | 处于...的边缘; 濒临... | with the species **on the very edge of** extinction | 0 |
+| known as ... | 被称为...; 以...闻名 | The extinct thylacine, also **known as** the Tasmanian tiger | 0 |
+| over the years | 多年来; 历年来 | numerous expeditions and searches for the thylacine **over the years** | 0 |
 | none of which ... | 其中没有一个... | **none of which** has produced definitive evidence | 0 |
 | large amounts of ... | 大量的... | eat **large amounts of** food at one time | 0 |
-| on the very edge of ... | 处于...的边缘; 濒临... | with the species **on the very edge of** extinction | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

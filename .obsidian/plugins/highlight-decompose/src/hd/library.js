@@ -1,5 +1,5 @@
 const { isChunkHeader, isPhraseCategoryHeader } = require("../shared/headers");
-const { LEADING_BREAKS, firstLine, normalize, splitCells } = require("./dom");
+const { LEADING_BREAKS, cleanText, firstLine, normalize, splitCells } = require("./dom");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
 const CENTRAL_WORD_ROOT = "02. word/b. 剑雅阅读真题/";
@@ -90,7 +90,9 @@ function parseTables(content, path) {
     let j = i + 2;
     for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
       const cells = splitCells(lines[j]);
-      const word = headwordOf(cells[wordIdx] || "");
+      const rawWord = firstLine(cells[wordIdx] || "");
+      const displayWord = cleanText(rawWord);
+      const word = displayWord.toLowerCase();
       let decomp = (cells[decompCol] || "").replace(LEADING_BREAKS, "");
       if (meaningCol >= 0 || memoryCol >= 0) {
         decomp = composeDecomp(meaningCol >= 0 ? cells[meaningCol] : "", decomp, memoryCol >= 0 ? cells[memoryCol] : "");
@@ -125,7 +127,7 @@ function parseTables(content, path) {
       }
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
       const examples = exCol >= 0 ? (cells[exCol] || "").trim() : "";
-      entries.push({ word, chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
+      entries.push({ word, ...(displayWord && displayWord !== word ? { displayWord } : {}), chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }
