@@ -766,11 +766,15 @@ function checkWritingSpeaking() {
   check("再拖选含生词短语外包 <u>", nested1, "Manufacturers <u>closely ==guarded==</u> the recipes.");
   const phraseFirst = apply(baseLine, previewHighlightChanges(baseLine, [{visible: baseLine, offset: 14, length: 15}], true));
   check("先拖选短语标 <u>", phraseFirst, "Manufacturers <u>closely guarded</u> the recipes.");
-  const nested2 = apply(phraseFirst, previewHighlightChanges(phraseFirst, [{visible: baseLine, offset: 22, length: 7}], false));
-  check("再双击短语内单词内嵌 ==", nested2, "Manufacturers <u>closely ==guarded==</u> the recipes.");
-  const untoggleWord = apply(nested2, previewHighlightChanges(nested2, [{visible: baseLine, offset: 22, length: 7}], false));
-  check("双击取消嵌套单词保留 <u>", untoggleWord, phraseFirst);
-  const untogglePhrase = apply(nested2, previewHighlightChanges(nested2, [{visible: baseLine, offset: 14, length: 15}], true));
+  const nestedBySelect = apply(phraseFirst, previewHighlightChanges(phraseFirst, [{visible: baseLine, offset: 22, length: 7}], true));
+  check("拖选短语内单词内嵌 ==", nestedBySelect, "Manufacturers <u>closely ==guarded==</u> the recipes.");
+  const dblclickWordInNested = apply(nested1, previewHighlightChanges(nested1, [{visible: baseLine, offset: 22, length: 7}], false));
+  check("双击嵌套内的高亮单词只取消 ==", dblclickWordInNested, phraseFirst);
+  const dblclickPhraseInNested = apply(nested1, previewHighlightChanges(nested1, [{visible: baseLine, offset: 14, length: 7}], false));
+  check("双击嵌套内的短语区域只取消 <u>", dblclickPhraseInNested, wordFirst);
+  const dblclickPurePhrase = apply(phraseFirst, previewHighlightChanges(phraseFirst, [{visible: baseLine, offset: 14, length: 7}], false));
+  check("双击纯短语取消整个 <u>", dblclickPurePhrase, baseLine);
+  const untogglePhrase = apply(nested1, previewHighlightChanges(nested1, [{visible: baseLine, offset: 14, length: 15}], true));
   check("拖选取消嵌套短语保留 ==", untogglePhrase, wordFirst);
 }
 checkWritingSpeaking();

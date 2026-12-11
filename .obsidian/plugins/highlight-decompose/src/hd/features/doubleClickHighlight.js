@@ -142,10 +142,19 @@ function toggleHighlightChange(text, range) {
   const lineStart = text.lastIndexOf('\n', range.from - 1) + 1;
   const lineEnd = text.indexOf('\n', range.from);
   const line = text.slice(lineStart, lineEnd < 0 ? text.length : lineEnd);
+  // 1. 优先: 双击在 ==...== 单词内, 取消单词高亮(保留外层 <u>...</u>)。
   for (const match of line.matchAll(/==([^\n]*?)==/g)) {
     const from = lineStart + match.index;
     const to = from + match[0].length;
     if (range.from >= from + 2 && range.from < to - 2) {
+      return { from, to, insert: match[1] };
+    }
+  }
+  // 2. 其次: 双击在 <u>...</u> 短语内(非 ==...== 单词), 取消整个短语高亮(保留内部 ==...==)。
+  for (const match of line.matchAll(/<u>([^\n]*?)<\/u>/g)) {
+    const from = lineStart + match.index;
+    const to = from + match[0].length;
+    if (range.from >= from + 3 && range.from < to - 4) {
       return { from, to, insert: match[1] };
     }
   }
