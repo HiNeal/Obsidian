@@ -3634,7 +3634,7 @@ class TooltipMethods {
       if (resolved?.paths.length && this.tableSound?.settings?.listeningHoverAudio) {
         this.listeningHoverAudio = true;
         this.tableSound.stopCurrentAudio();
-        void this.tableSound.playResolvedAudio(el, resolved);
+        void this.tableSound.playResolvedAudio(el, resolved, { silent: true, owner: "listening-hover" });
       }
       return;
     }
@@ -3893,7 +3893,7 @@ class TooltipMethods {
   }
 
   stopListeningHover() {
-    if (this.listeningHoverAudio) this.tableSound?.stopCurrentAudio();
+    if (this.listeningHoverAudio) this.tableSound?.stopCurrentAudio("listening-hover");
     this.listeningHoverAudio = false;
   }
 }
@@ -3931,11 +3931,11 @@ class ReadingAudioMethods {
     if (!path || !this.tableSound?.settings?.[setting]) return;
     this.readingAudioOn = true;
     this.tableSound.stopCurrentAudio();
-    void this.tableSound.playResolvedAudio(el, { label: word, paths: [path], word });
+    void this.tableSound.playResolvedAudio(el, { label: word, paths: [path], word }, { silent: true, owner: "reading-hover" });
   }
 
   stopReadingAudio() {
-    if (this.readingAudioOn) this.tableSound?.stopCurrentAudio();
+    if (this.readingAudioOn) this.tableSound?.stopCurrentAudio("reading-hover");
     this.readingAudioOn = false;
   }
 }
@@ -6414,6 +6414,8 @@ class TableSoundPlugin extends Plugin {
     this.currentBlobUrl = null;
     this.currentPlayRequest = null;
     this.currentPlaybackResolve = null;
+    this.hoveredAudioCell = null;
+    this.audioOwner = null;
 
     this.addCommand({
       id: "toggle-playback-pause",
@@ -6435,6 +6437,40 @@ class TableSoundPlugin extends Plugin {
         }
       }
     });
+
+    // 桌面端：鼠标悬停到绑定音频的单元格（如单词格）直接发音；移到另一格立即切换，移开立即停止。
+    if (typeof document !== "undefined") {
+      const toHoverElement = (target) => (target && target.nodeType === 1 ? target : target && target.parentElement);
+      const resolveHoverAudioCell = (target) => {
+        if (document.body && document.body.classList.contains("is-mobile")) return null;
+        const el = toHoverElement(target);
+        if (!el || typeof el.closest !== "function") return null;
+        if (el.closest(".hd-tooltip")) return null;
+        const cell = el.closest("td[data-audio-bound], th[data-audio-bound]");
+        if (!cell || typeof cell.__tableSoundPlayFn !== "function") return null;
+        // 正在 Live Preview 编辑该单元格时不打断输入。
+        if (cell.querySelector(".cm-editor")) return null;
+        return cell;
+      };
+      this.hoverTableAudio = (target) => {
+        const cell = resolveHoverAudioCell(target);
+        if (cell === this.hoveredAudioCell) return;
+        this.hoveredAudioCell = cell;
+        if (!cell) {
+          this.stopCurrentAudio("table-hover");
+          return;
+        }
+        cell.__tableSoundPlayFn({ fromHover: true });
+      };
+      this.clearHoverTableAudio = () => {
+        if (!this.hoveredAudioCell) return;
+        this.hoveredAudioCell = null;
+        this.stopCurrentAudio("table-hover");
+      };
+      this.registerDomEvent(document, "mouseover", (e) => this.hoverTableAudio(e.target));
+      this.registerDomEvent(document, "mouseleave", () => this.clearHoverTableAudio());
+      this.registerDomEvent(window, "blur", () => this.clearHoverTableAudio());
+    }
 
     // 移动端表格模式：轻点有发音行的任意一列单元格都直接播放本行读音，不唤起软键盘（滑动滚动照常放行）
     if (typeof document !== "undefined") {
@@ -6600,6 +6636,7 @@ class TableSoundPlugin extends Plugin {
     this.requestUpdate(false);
   }
   onunload() {
+    this.hoveredAudioCell = null;
     this.stopCurrentAudio();
     invalidateAudioFileIndex();
     const tables = document.querySelectorAll("table");
@@ -7082,7 +7119,9 @@ class PlaybackMethods {
     }
   }
 
-  stopCurrentAudio() {
+  stopCurrentAudio(expectedOwner = null) {
+    if (expectedOwner && this.audioOwner !== expectedOwner) return;
+    this.audioOwner = null;
     // 停止会作废当前任务，因此必须先解除暂停并唤醒所有等待者。
     this.isPaused = false;
     this.wakePauseWaiters();
@@ -7123,18 +7162,27 @@ class PlaybackMethods {
     }
   }
 
-  async playSingleCellAudio(cell, type, context) {
-    // 同一格再次点击作为暂停 / 继续；点另一格则立即停止旧音频并播放新格。
-    if (this.isPlayingCell(cell) && (this.currentPlayingAudio || this.currentPlayRequest)) {
+  async playSingleCellAudio(cell, type, context, options = {}) {
+    const fromHover = Boolean(options && options.fromHover);
+    // 同一格再次点击作为暂停 / 继续；悬停触发不走暂停切换，点另一格则立即停止旧音频并播放新格。
+    if (!fromHover && this.isPlayingCell(cell) && (this.currentPlayingAudio || this.currentPlayRequest)) {
       this.togglePlaybackPause();
       return;
     }
 
+    const owner = fromHover ? "table-hover" : "manual";
     this.stopCurrentAudio();
+    this.audioOwner = owner;
 
     await ensureArticleAudioDirsListed(this.app, context && context.file);
+    // 悬停期间异步列出目录后，若鼠标已离开该格或被其他播放接管，直接放弃，避免滞后发声。
+    if (fromHover && (this.hoveredAudioCell !== cell || this.audioOwner !== owner)) return;
     const resolved = this.resolveAudioForCell(cell, type, context);
-    return this.playResolvedAudio(cell, resolved);
+    if (fromHover && (!resolved || !resolved.paths || resolved.paths.length === 0)) {
+      if (this.audioOwner === owner) this.audioOwner = null;
+      return;
+    }
+    return this.playResolvedAudio(cell, resolved, { silent: fromHover, owner });
   }
 
   resolveListeningAudio(entry) {
@@ -7146,13 +7194,16 @@ class PlaybackMethods {
     return { label: entry.word, paths: [...new Set([word, chunk].filter(Boolean))], word, chunk };
   }
 
-  async playResolvedAudio(cell, resolved) {
+  async playResolvedAudio(cell, resolved, options = {}) {
     if (!resolved || !resolved.paths || resolved.paths.length === 0) {
-      const label = resolved && resolved.label ? resolved.label : "当前单元格";
-      new Notice(`⚠️ [${label}] 未找到可播放音频`, 2000);
+      if (!options.silent) {
+        const label = resolved && resolved.label ? resolved.label : "当前单元格";
+        new Notice(`⚠️ [${label}] 未找到可播放音频`, 2000);
+      }
       return;
     }
 
+    if (options.owner) this.audioOwner = options.owner;
     const request = { aborted: false };
     this.currentPlayRequest = request;
     const isStillCurrent = () => !request.aborted && this.currentPlayRequest === request;
@@ -7187,7 +7238,10 @@ class PlaybackMethods {
     } catch (err) {
       console.error("[TableSound] 单元格音频播放失败:", err);
     } finally {
-      if (this.currentPlayRequest === request) this.currentPlayRequest = null;
+      if (this.currentPlayRequest === request) {
+        this.currentPlayRequest = null;
+        this.audioOwner = null;
+      }
       // 节点可能已被重建，因此凭令牌判断是否仍由本次播放负责收尾。
       if (this.playingCellToken === playingToken) this.clearPlayingCellHighlight();
     }
@@ -7586,7 +7640,7 @@ module.exports = { ResolveMethods };
 "audio/features/tables": function (module, exports, require) {
 const { isChunkHeader, isPhraseCategoryHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
-const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
+const { getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
 const { getAudioColumnLookup, getSettings } = require("../settings");
 const { isPluginExcludedNote } = require("../../shared/notes");
@@ -7805,44 +7859,27 @@ class TableMethods {
     if (!cell || !type) return;
 
     const bindingKey = getAudioBindingKey(cell, type, context);
-    const directBtn = cell.querySelector(":scope > .audio-playback-btn");
     if (
       cell.dataset.audioBound === type &&
       cell.dataset.audioSourceKey === bindingKey &&
-      directBtn
+      typeof cell.__tableSoundPlayFn === "function"
     ) {
       return;
     }
 
-    // 首次挂载和编辑刷新只解析文字；真正点击时再查找音频文件。
+    // 首次挂载和编辑刷新只解析文字；真正悬停或轻点时再查找音频文件。
     const metadata = this.resolveAudioMetadataForCell(cell, type, context);
     if (!metadata) {
       this.removeAudioFromCell(cell);
       return;
     }
 
-    const { label } = metadata;
-    const tooltip = metadata.followsChunk
-      ? `🎧 播放 [${label}] → 本行短语原声（播放时点它可暂停 / 继续）`
-      : `🎧 播放 [${label}]（播放时点它可暂停 / 继续）`;
-    cell.__tableSoundPlayFn = () => this.playSingleCellAudio(cell, type, context);
+    cell.__tableSoundPlayFn = (options) => this.playSingleCellAudio(cell, type, context, options);
 
-    // 清理旧按钮
+    // 清理可能残留的旧耳机按钮
     const existingDirectAudio = cell.querySelectorAll(":scope > .audio-playback-btn");
     for (const audioButton of existingDirectAudio) audioButton.remove();
 
-    const btn = createAudioBtn(tooltip, () => {
-      if (typeof cell.__tableSoundPlayFn === "function") cell.__tableSoundPlayFn();
-    });
-    cell.appendChild(btn);
-
-    // 绑定单元格点击事件；清理并重新挂载按钮时不重复注册监听器。
-    cell.style.position = "relative";
-    const wrapper = cell.querySelector(".table-cell-wrapper");
-    if (wrapper) wrapper.style.position = "relative";
-    // 正文区不挂任何监听：单元格本来就是编辑区域，点它就该正常进编辑模式。
-    // 播放与暂停全部收进 🎧 按钮，与编辑动作天然分开。
-    // 早期版本在这里留过 inline cursor:pointer，必须清掉，否则光标仍在暗示可点播放。
     cell.style.cursor = "";
     cell.dataset.audioBound = type;
     cell.dataset.audioSourceKey = bindingKey;
@@ -7862,18 +7899,10 @@ class TableMethods {
     }
   }
 
-  // Base reference notes only need the matching entry, not audio resolution.
+  // Base reference notes do not render headphone buttons.
   bindBaseReferenceEntry(table) {
     if (!table.classList.contains("hd-base-examples-table")) return;
-    table.classList.add("ts-word-led");
-    for (const row of getDataRows(table)) {
-      const cell = row.cells[0];
-      if (!cell || cell.querySelector(":scope > .audio-playback-btn")) continue;
-      const btn = createAudioBtn("耳机", () => {});
-      btn.setAttribute("aria-disabled", "true");
-      cell.appendChild(btn);
-      cell.dataset.audioBound = "base-reference";
-    }
+    for (const btn of table.querySelectorAll(".audio-playback-btn")) btn.remove();
   }
 
   bindAudioButtons(table, ctx = null) {

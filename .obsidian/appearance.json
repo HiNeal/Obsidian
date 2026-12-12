@@ -10,5 +10,6 @@
   "translucency": false,
   "autoFullScreen": true,
   "floatingNavigation": true,
-  "baseFontSizeAction": false
+  "baseFontSizeAction": false,
+  "showViewHeader": true
 }

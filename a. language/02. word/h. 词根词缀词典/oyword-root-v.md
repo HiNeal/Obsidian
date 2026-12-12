@@ -432,7 +432,7 @@
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
 | --- | :--- | --- | --- | --- | --- | --- | --- | --- |
-| viscoelasticity |  | n. 黏弹性 | n. the property of a substance of exhibiting both elastic and viscous behaviour, the application of stress causing temporary deformation if the stress is quickly removed but permanent deformation if it is maintained | **visco(黏)**, **elast(弹性)**, -icity(性质, 情况)<br>在前词基础上加“-ity”构成名词, 表示“黏弹性” | the **viscoelasticity** of soft tissue |  |  | 0 |
+| viscoelasticity | /ˈvɪskəʊˌelæsˈtɪsətɪ/ | n. 黏弹性 | n. the property of a substance of exhibiting both elastic and viscous behaviour, the application of stress causing temporary deformation if the stress is quickly removed but permanent deformation if it is maintained | **visco(黏)**, **elast(弹性)**, -icity(性质, 情况)<br>在前词基础上加“-ity”构成名词, 表示“黏弹性” | the **viscoelasticity** of soft tissue |  |  | 0 |
 | viscometer | /vɪˈskɒmɪtə/ | n. 黏滞计; 黏度计 |  n. an instrument for measuring the viscosity of liquids  | **visco(黏)**, -meter(测量器, 仪表)<br>测量“黏”的仪器或方法, 即“黏滞计, 黏度计” |  measure viscosity with a **viscometer**  |  |  | 0 |
 | viscose | /ˈvɪskəʊz/ /ˈvɪskəʊs/ | n. 黏胶 | n. a chemical made from cellulose, used to make fibres that can be used to make clothes, etc. | **visc(黏)**, -ose(糖, …的)<br>像“黏”胶般的, 即黏胶纤维 |  a lightweight **viscose** rayon fabric  |  | n. - | 0 |
 | viscosity | /vɪˈskɒsəti/ | n. (液体的)黏性, 粘度 | n. the quality in a liquid of being thick and sticky; the quality of not flowing freely | **visc(黏)**, -osity(性质, 状态)<br>在前词基础上加“-osity”构成名词, 表示“黏性” |  the **viscosity** of engine oil  |  | n. - | 0 |

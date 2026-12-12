@@ -396,8 +396,8 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .mc-pos { color: var(--mc-ink-3); white-space: nowrap; }
 .mc-def { min-width: 0; overflow-wrap: anywhere; }
 .mc-sense-lead { color: var(--mc-sense-lead); }
-.mc-best { font-weight: 700; color: var(--mc-ink); }
-.mc-best .mc-sense-lead { color: var(--mc-sense-lead); font-weight: 700; }
+.mc-best { font-weight: 800; color: var(--mc-ink); }
+.mc-best .mc-sense-lead { color: var(--mc-sense-lead); font-weight: 800; }
 .mc-exam {
   color: inherit;
   background: var(--mc-exam);
@@ -544,7 +544,7 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 .theme-dark .mc-peek-phrase strong { color: #b6a8ee; }
 /* 构词用纯文字上下对照, 靠字号和留白区分层次。 */
 .mc-peek-memory { font-size: 13px; line-height: 1.65; color: var(--mc-ink-2); }
-.mc-peek-memory :is(strong, b) { color: var(--mc-ink); font-weight: 700; }
+.mc-peek-memory :is(strong, b) { color: var(--mc-ink); font-weight: 800; }
 .mc-mem-parts {
   display: flex;
   flex-wrap: wrap;

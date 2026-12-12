@@ -554,7 +554,7 @@ class TooltipMethods {
       if (resolved?.paths.length && this.tableSound?.settings?.listeningHoverAudio) {
         this.listeningHoverAudio = true;
         this.tableSound.stopCurrentAudio();
-        void this.tableSound.playResolvedAudio(el, resolved);
+        void this.tableSound.playResolvedAudio(el, resolved, { silent: true, owner: "listening-hover" });
       }
       return;
     }
@@ -813,7 +813,7 @@ class TooltipMethods {
   }
 
   stopListeningHover() {
-    if (this.listeningHoverAudio) this.tableSound?.stopCurrentAudio();
+    if (this.listeningHoverAudio) this.tableSound?.stopCurrentAudio("listening-hover");
     this.listeningHoverAudio = false;
   }
 }

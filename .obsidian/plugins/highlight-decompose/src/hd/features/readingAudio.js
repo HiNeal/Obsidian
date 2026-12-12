@@ -27,11 +27,11 @@ class ReadingAudioMethods {
     if (!path || !this.tableSound?.settings?.[setting]) return;
     this.readingAudioOn = true;
     this.tableSound.stopCurrentAudio();
-    void this.tableSound.playResolvedAudio(el, { label: word, paths: [path], word });
+    void this.tableSound.playResolvedAudio(el, { label: word, paths: [path], word }, { silent: true, owner: "reading-hover" });
   }
 
   stopReadingAudio() {
-    if (this.readingAudioOn) this.tableSound?.stopCurrentAudio();
+    if (this.readingAudioOn) this.tableSound?.stopCurrentAudio("reading-hover");
     this.readingAudioOn = false;
   }
 }

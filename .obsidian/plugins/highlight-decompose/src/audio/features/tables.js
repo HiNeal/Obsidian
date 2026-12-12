@@ -1,6 +1,6 @@
 const { isChunkHeader, isPhraseCategoryHeader, CHUNK_HEADERS } = require("../../shared/headers");
 const { PLAYING_CELL_CLASS, PLUGIN_CHROME_SELECTOR, WORD_COL_CLASS } = require("../constants");
-const { createAudioBtn, getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
+const { getAudioBindingKey, getDataRows, isPhraseHeaderText, isVocabularyHeaderRow } = require("../dom");
 const { isKnownPhoneme, isPurePhonemeCell } = require("../extract");
 const { getAudioColumnLookup, getSettings } = require("../settings");
 const { isPluginExcludedNote } = require("../../shared/notes");
@@ -219,44 +219,27 @@ class TableMethods {
     if (!cell || !type) return;
 
     const bindingKey = getAudioBindingKey(cell, type, context);
-    const directBtn = cell.querySelector(":scope > .audio-playback-btn");
     if (
       cell.dataset.audioBound === type &&
       cell.dataset.audioSourceKey === bindingKey &&
-      directBtn
+      typeof cell.__tableSoundPlayFn === "function"
     ) {
       return;
     }
 
-    // 首次挂载和编辑刷新只解析文字；真正点击时再查找音频文件。
+    // 首次挂载和编辑刷新只解析文字；真正悬停或轻点时再查找音频文件。
     const metadata = this.resolveAudioMetadataForCell(cell, type, context);
     if (!metadata) {
       this.removeAudioFromCell(cell);
       return;
     }
 
-    const { label } = metadata;
-    const tooltip = metadata.followsChunk
-      ? `🎧 播放 [${label}] → 本行短语原声（播放时点它可暂停 / 继续）`
-      : `🎧 播放 [${label}]（播放时点它可暂停 / 继续）`;
-    cell.__tableSoundPlayFn = () => this.playSingleCellAudio(cell, type, context);
+    cell.__tableSoundPlayFn = (options) => this.playSingleCellAudio(cell, type, context, options);
 
-    // 清理旧按钮
+    // 清理可能残留的旧耳机按钮
     const existingDirectAudio = cell.querySelectorAll(":scope > .audio-playback-btn");
     for (const audioButton of existingDirectAudio) audioButton.remove();
 
-    const btn = createAudioBtn(tooltip, () => {
-      if (typeof cell.__tableSoundPlayFn === "function") cell.__tableSoundPlayFn();
-    });
-    cell.appendChild(btn);
-
-    // 绑定单元格点击事件；清理并重新挂载按钮时不重复注册监听器。
-    cell.style.position = "relative";
-    const wrapper = cell.querySelector(".table-cell-wrapper");
-    if (wrapper) wrapper.style.position = "relative";
-    // 正文区不挂任何监听：单元格本来就是编辑区域，点它就该正常进编辑模式。
-    // 播放与暂停全部收进 🎧 按钮，与编辑动作天然分开。
-    // 早期版本在这里留过 inline cursor:pointer，必须清掉，否则光标仍在暗示可点播放。
     cell.style.cursor = "";
     cell.dataset.audioBound = type;
     cell.dataset.audioSourceKey = bindingKey;
@@ -276,18 +259,10 @@ class TableMethods {
     }
   }
 
-  // Base reference notes only need the matching entry, not audio resolution.
+  // Base reference notes do not render headphone buttons.
   bindBaseReferenceEntry(table) {
     if (!table.classList.contains("hd-base-examples-table")) return;
-    table.classList.add("ts-word-led");
-    for (const row of getDataRows(table)) {
-      const cell = row.cells[0];
-      if (!cell || cell.querySelector(":scope > .audio-playback-btn")) continue;
-      const btn = createAudioBtn("耳机", () => {});
-      btn.setAttribute("aria-disabled", "true");
-      cell.appendChild(btn);
-      cell.dataset.audioBound = "base-reference";
-    }
+    for (const btn of table.querySelectorAll(".audio-playback-btn")) btn.remove();
   }
 
   bindAudioButtons(table, ctx = null) {

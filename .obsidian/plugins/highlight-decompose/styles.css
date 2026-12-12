@@ -476,178 +476,19 @@ body.is-mobile table.hd-phrase-library > tbody > tr > td:first-child .table-cell
   overflow-wrap: break-word !important;
 }
 
-/* Audio Playback: table-cell controls */
-
-
-/* 耳机按钮几何单一事实源：按钮尺寸与右偏移都从这里推导。 */
-body {
-  --sound-btn-size: 18px;
-  --sound-actions-offset: 4px;  /* 操作栏距单元格右内边 */
-  --sound-actions-gap: 0px;     /* 编辑区让给操作面板的净空 */
-}
-
-/* 按钮地盘 = 按钮实际占的宽度(--sound-actions-inset) + 让出的净空(--sound-actions-gap)，
-   正文据此留出右侧 padding，调净空只改 --sound-actions-gap 一处。 */
-td[data-audio-bound],
-th[data-audio-bound],
-td[data-sentence-audio-bound],
-th[data-sentence-audio-bound] {
-  position: relative !important;
-  --sound-actions-inset: calc(var(--sound-actions-offset) + var(--sound-btn-size));
-  --sound-actions-zone: calc(var(--sound-actions-inset) + var(--sound-actions-gap));
-  padding-right: var(--sound-actions-zone) !important;
-}
-
-td[data-audio-bound] .table-cell-wrapper,
-th[data-audio-bound] .table-cell-wrapper {
-  position: relative !important;
-}
+/* Audio Playback: table-cell hover playback (no headphone button) */
 
 .audio-playback-btn {
-  position: absolute !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  right: 4px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 18px !important;
-  height: 18px !important;
-  min-width: 18px !important;
-  min-height: 18px !important;
-  max-width: 18px !important;
-  max-height: 18px !important;
-  box-sizing: border-box !important;
-  cursor: pointer !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border-radius: 5px !important;
-  color: var(--text-muted, #8a8a8a) !important;
-  background: transparent !important;
-  user-select: none !important;
-  transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  z-index: 11 !important;
-}
-
-td[data-audio-bound] > .audio-playback-btn,
-th[data-audio-bound] > .audio-playback-btn {
-  z-index: 11 !important;
-}
-
-.audio-playback-btn svg,
-.audio-playback-btn .svg-icon {
-  width: 12px !important;
-  height: 12px !important;
-  stroke-width: 2.2 !important;
-  stroke: currentColor !important;
-  display: block !important;
-}
-
-.audio-playback-btn:hover {
-  color: var(--interactive-accent, #6366f1) !important;
-  background-color: color-mix(in srgb, var(--interactive-accent, #6366f1) 12%, transparent) !important;
-  transform: translateY(-50%) scale(1.12) !important;
-}
-
-.audio-playback-btn:active {
-  transform: translateY(-50%) scale(0.92) !important;
-}
-
-/* 播放 / 暂停只改变耳机图标(见下), 不再给单元格加底色、描边或呼吸动画。
-   状态类 audio-is-playing / audio-is-paused 仍挂在单元格上, 图标依赖它们。 */
-body {
-  --sound-playing-tint: 102, 163, 209;
-}
-
-body.theme-dark {
-  --sound-playing-tint: 138, 190, 232;
-}
-
-/* ==================== 播放中 / 暂停中的耳机图标 ==================== */
-/* 状态类挂在单元格上（播放推进与重渲染补写都已维护好），图标只跟着它走，
-   因此不需要任何 JS。图标直接换形，同时说明「现在什么状态」和「点下去会怎样」：
-   播放中显示暂停符，暂停中显示播放三角。
-
-   保持无彩——单元格底色已经在表达「在播这一格」了，按钮再上色就是重复喊话。
-   字形用 SVG 遮罩上色（background 走 currentColor），而不是 border 拼形状：
-   这样三角的尖角可以做圆角收边，两道竖条也能有真正的圆头，
-   在 18px 的按钮里才不显得毛糙。 */
-td.audio-is-playing .audio-playback-btn svg,
-th.audio-is-playing .audio-playback-btn svg,
-td.audio-is-playing .audio-playback-btn .svg-icon,
-th.audio-is-playing .audio-playback-btn .svg-icon,
-td.audio-is-paused .audio-playback-btn svg,
-th.audio-is-paused .audio-playback-btn svg,
-td.audio-is-paused .audio-playback-btn .svg-icon,
-th.audio-is-paused .audio-playback-btn .svg-icon {
   display: none !important;
 }
 
-td.audio-is-playing .audio-playback-btn,
-th.audio-is-playing .audio-playback-btn,
-td.audio-is-paused .audio-playback-btn,
-th.audio-is-paused .audio-playback-btn {
-  color: var(--text-normal, #3f4451) !important;
-  background: transparent !important;
-  border: 1px solid color-mix(in srgb, var(--text-normal, #3f4451) 20%, transparent) !important;
-  box-shadow: none !important;
-}
-
-td.audio-is-playing .audio-playback-btn::before,
-th.audio-is-playing .audio-playback-btn::before,
-td.audio-is-paused .audio-playback-btn::before,
-th.audio-is-paused .audio-playback-btn::before {
-  content: "" !important;
-  display: block !important;
-  width: 12px !important;
-  height: 12px !important;
-  background: currentColor !important;
-  -webkit-mask-repeat: no-repeat !important;
-  mask-repeat: no-repeat !important;
-  -webkit-mask-position: center !important;
-  mask-position: center !important;
-  -webkit-mask-size: contain !important;
-  mask-size: contain !important;
-}
-
-/* 播放中：两道圆头竖条 = 点它暂停 */
-td.audio-is-playing .audio-playback-btn::before,
-th.audio-is-playing .audio-playback-btn::before {
-  -webkit-mask-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect x='3.1' y='1.7' width='2' height='8.6' rx='1' fill='black'/%3E%3Crect x='6.9' y='1.7' width='2' height='8.6' rx='1' fill='black'/%3E%3C/svg%3E") !important;
-  mask-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect x='3.1' y='1.7' width='2' height='8.6' rx='1' fill='black'/%3E%3Crect x='6.9' y='1.7' width='2' height='8.6' rx='1' fill='black'/%3E%3C/svg%3E") !important;
-}
-
-/* 暂停中：圆角三角 = 点它继续。整体再压淡一档，与「在播」区分。 */
-td.audio-is-paused .audio-playback-btn,
-th.audio-is-paused .audio-playback-btn {
-  color: var(--text-muted, #6b7280) !important;
-}
-
-td.audio-is-paused .audio-playback-btn::before,
-th.audio-is-paused .audio-playback-btn::before {
-  -webkit-mask-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4.3 2.9 L9.3 6 L4.3 9.1 Z' fill='black' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
-  mask-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4.3 2.9 L9.3 6 L4.3 9.1 Z' fill='black' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
-}
-
-/* 悬停时略微加深，提示可点 */
-td.audio-is-playing .audio-playback-btn:hover,
-th.audio-is-playing .audio-playback-btn:hover,
-td.audio-is-paused .audio-playback-btn:hover,
-th.audio-is-paused .audio-playback-btn:hover {
-  color: var(--text-normal, #3f4451) !important;
-  background: color-mix(in srgb, var(--text-normal, #3f4451) 8%, transparent) !important;
-  border-color: color-mix(in srgb, var(--text-normal, #3f4451) 34%, transparent) !important;
-}
-
-/* 6. 音标矩阵单元格专属紧凑排版与右上角读音耳朵 */
+/* 6. 音标矩阵单元格专属紧凑排版 */
 td[data-audio-bound="phoneme"],
 th[data-audio-bound="phoneme"],
 td[data-audio-bound="phonetic"],
 th[data-audio-bound="phonetic"] {
   position: relative !important;
-  padding-right: 68px !important;
   min-width: 48px !important;
-  cursor: pointer !important;
   vertical-align: middle !important;
   transition: background-color 0.15s ease, box-shadow 0.15s ease !important;
 }
@@ -672,16 +513,6 @@ th[data-audio-bound="phonetic"]:hover {
   background-color: var(--background-modifier-hover, rgba(125, 125, 125, 0.16)) !important;
 }
 
-td[data-audio-bound="phoneme"]:hover .audio-playback-btn,
-th[data-audio-bound="phoneme"]:hover .audio-playback-btn,
-td[data-audio-bound="phonetic"]:hover .audio-playback-btn,
-th[data-audio-bound="phonetic"]:hover .audio-playback-btn {
-  opacity: 1 !important;
-  color: var(--interactive-accent, #6366f1) !important;
-  background-color: var(--background-modifier-active-hover, rgba(99, 102, 241, 0.22)) !important;
-  transform: translateY(-50%) scale(1.12) !important;
-}
-
 /* ==================== 设置面板 ==================== */
 /* 多行文本框在窄面板里横排会被挤扁，改为标题在上、编辑区独占一行。 */
 .sound-setting-stacked {
@@ -698,38 +529,6 @@ th[data-audio-bound="phonetic"]:hover .audio-playback-btn {
   width: 100% !important;
   resize: vertical !important;
   line-height: 1.5 !important;
-}
-
-
-/* 单词主导的词汇表（带「拆解」列）：耳机挂在单词格最右侧，平时隐藏，悬浮这一格（或
-   它的高亮按钮）时才出现，高亮按钮在它左边；正在播放时保持显示。 */
-/* 单词表的单词格右侧并排两个按钮（高亮 + 耳机），留出的地盘要容下两个，
-   否则编辑时高亮按钮会压在编辑区上。高亮按钮与耳机同尺寸，间距 = --sound-actions-offset。 */
-table.ts-word-led td[data-audio-bound] {
-  --sound-actions-inset: calc(var(--sound-actions-offset) * 2 + var(--sound-btn-size) * 2);
-}
-
-/* 表格重建后耳机推迟一帧才绑定，data-audio-bound 到之前单词格没留地盘，
-   单词列先缩一下、短语列被撑宽，看起来闪一下。按高亮插件当帧打上的类先留出同样地盘与不换行。 */
-.hd-decomp-table tr.hd-row > td.hd-word-cell,
-.hd-phrase-library tr.hd-row > td.hd-word-cell {
-  --sound-actions-inset: calc(var(--sound-actions-offset) * 2 + var(--sound-btn-size) * 2);
-  --sound-actions-zone: calc(var(--sound-actions-inset) + var(--sound-actions-gap));
-  padding-right: var(--sound-actions-zone) !important;
-}
-
-table.ts-word-led td .audio-playback-btn {
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* 词表的词头格(插件打了 hd-word-cell / hd-actions-zone): 只在鼠标移到右侧按钮区域时显示耳机;
-   其他单词主导表仍按整格悬浮显示。播放中始终显示。 */
-table.ts-word-led td:not(.hd-word-cell):hover .audio-playback-btn,
-table.ts-word-led td.hd-actions-zone .audio-playback-btn,
-table.ts-word-led td.audio-is-playing .audio-playback-btn {
-  opacity: 1;
-  pointer-events: auto;
 }
 
 /* 题目里的同义改写: 高亮短语悬停显示原文表达 */
@@ -1060,10 +859,10 @@ body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block) {
   line-height: 1.65;
 }
 body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block) { color: var(--hd-peek-ink-2); font-size: 13px; }
-body .hd-tooltip.hd-tooltip :is(strong, b) { font-weight: 700; }
-body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) { font-weight: 700; color: var(--hd-peek-ink); }
-body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) .hd-sense-lead { color: var(--hd-sense-lead); font-weight: 700; }
-body .hd-tooltip.hd-tooltip .hd-anchor :is(strong, b) { color: var(--hd-peek-ink); }
+body .hd-tooltip.hd-tooltip :is(strong, b) { font-weight: 800; }
+body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) { font-weight: 800; color: var(--hd-peek-ink); }
+body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) .hd-sense-lead { color: var(--hd-sense-lead); font-weight: 800; }
+body .hd-tooltip.hd-tooltip .hd-anchor :is(strong, b) { color: var(--hd-peek-ink); font-weight: 800; }
 body .hd-tooltip.hd-tooltip .hd-syn-pos { color: var(--hd-peek-ink-3); }
 body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block)::before {
   display: block;

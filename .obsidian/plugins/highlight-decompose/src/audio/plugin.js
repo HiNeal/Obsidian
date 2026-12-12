@@ -67,6 +67,8 @@ class TableSoundPlugin extends Plugin {
     this.currentBlobUrl = null;
     this.currentPlayRequest = null;
     this.currentPlaybackResolve = null;
+    this.hoveredAudioCell = null;
+    this.audioOwner = null;
 
     this.addCommand({
       id: "toggle-playback-pause",
@@ -88,6 +90,40 @@ class TableSoundPlugin extends Plugin {
         }
       }
     });
+
+    // 桌面端：鼠标悬停到绑定音频的单元格（如单词格）直接发音；移到另一格立即切换，移开立即停止。
+    if (typeof document !== "undefined") {
+      const toHoverElement = (target) => (target && target.nodeType === 1 ? target : target && target.parentElement);
+      const resolveHoverAudioCell = (target) => {
+        if (document.body && document.body.classList.contains("is-mobile")) return null;
+        const el = toHoverElement(target);
+        if (!el || typeof el.closest !== "function") return null;
+        if (el.closest(".hd-tooltip")) return null;
+        const cell = el.closest("td[data-audio-bound], th[data-audio-bound]");
+        if (!cell || typeof cell.__tableSoundPlayFn !== "function") return null;
+        // 正在 Live Preview 编辑该单元格时不打断输入。
+        if (cell.querySelector(".cm-editor")) return null;
+        return cell;
+      };
+      this.hoverTableAudio = (target) => {
+        const cell = resolveHoverAudioCell(target);
+        if (cell === this.hoveredAudioCell) return;
+        this.hoveredAudioCell = cell;
+        if (!cell) {
+          this.stopCurrentAudio("table-hover");
+          return;
+        }
+        cell.__tableSoundPlayFn({ fromHover: true });
+      };
+      this.clearHoverTableAudio = () => {
+        if (!this.hoveredAudioCell) return;
+        this.hoveredAudioCell = null;
+        this.stopCurrentAudio("table-hover");
+      };
+      this.registerDomEvent(document, "mouseover", (e) => this.hoverTableAudio(e.target));
+      this.registerDomEvent(document, "mouseleave", () => this.clearHoverTableAudio());
+      this.registerDomEvent(window, "blur", () => this.clearHoverTableAudio());
+    }
 
     // 移动端表格模式：轻点有发音行的任意一列单元格都直接播放本行读音，不唤起软键盘（滑动滚动照常放行）
     if (typeof document !== "undefined") {
@@ -253,6 +289,7 @@ class TableSoundPlugin extends Plugin {
     this.requestUpdate(false);
   }
   onunload() {
+    this.hoveredAudioCell = null;
     this.stopCurrentAudio();
     invalidateAudioFileIndex();
     const tables = document.querySelectorAll("table");

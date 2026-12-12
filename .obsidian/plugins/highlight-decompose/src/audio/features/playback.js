@@ -104,7 +104,9 @@ class PlaybackMethods {
     }
   }
 
-  stopCurrentAudio() {
+  stopCurrentAudio(expectedOwner = null) {
+    if (expectedOwner && this.audioOwner !== expectedOwner) return;
+    this.audioOwner = null;
     // 停止会作废当前任务，因此必须先解除暂停并唤醒所有等待者。
     this.isPaused = false;
     this.wakePauseWaiters();
@@ -145,18 +147,27 @@ class PlaybackMethods {
     }
   }
 
-  async playSingleCellAudio(cell, type, context) {
-    // 同一格再次点击作为暂停 / 继续；点另一格则立即停止旧音频并播放新格。
-    if (this.isPlayingCell(cell) && (this.currentPlayingAudio || this.currentPlayRequest)) {
+  async playSingleCellAudio(cell, type, context, options = {}) {
+    const fromHover = Boolean(options && options.fromHover);
+    // 同一格再次点击作为暂停 / 继续；悬停触发不走暂停切换，点另一格则立即停止旧音频并播放新格。
+    if (!fromHover && this.isPlayingCell(cell) && (this.currentPlayingAudio || this.currentPlayRequest)) {
       this.togglePlaybackPause();
       return;
     }
 
+    const owner = fromHover ? "table-hover" : "manual";
     this.stopCurrentAudio();
+    this.audioOwner = owner;
 
     await ensureArticleAudioDirsListed(this.app, context && context.file);
+    // 悬停期间异步列出目录后，若鼠标已离开该格或被其他播放接管，直接放弃，避免滞后发声。
+    if (fromHover && (this.hoveredAudioCell !== cell || this.audioOwner !== owner)) return;
     const resolved = this.resolveAudioForCell(cell, type, context);
-    return this.playResolvedAudio(cell, resolved);
+    if (fromHover && (!resolved || !resolved.paths || resolved.paths.length === 0)) {
+      if (this.audioOwner === owner) this.audioOwner = null;
+      return;
+    }
+    return this.playResolvedAudio(cell, resolved, { silent: fromHover, owner });
   }
 
   resolveListeningAudio(entry) {
@@ -168,13 +179,16 @@ class PlaybackMethods {
     return { label: entry.word, paths: [...new Set([word, chunk].filter(Boolean))], word, chunk };
   }
 
-  async playResolvedAudio(cell, resolved) {
+  async playResolvedAudio(cell, resolved, options = {}) {
     if (!resolved || !resolved.paths || resolved.paths.length === 0) {
-      const label = resolved && resolved.label ? resolved.label : "当前单元格";
-      new Notice(`⚠️ [${label}] 未找到可播放音频`, 2000);
+      if (!options.silent) {
+        const label = resolved && resolved.label ? resolved.label : "当前单元格";
+        new Notice(`⚠️ [${label}] 未找到可播放音频`, 2000);
+      }
       return;
     }
 
+    if (options.owner) this.audioOwner = options.owner;
     const request = { aborted: false };
     this.currentPlayRequest = request;
     const isStillCurrent = () => !request.aborted && this.currentPlayRequest === request;
@@ -209,7 +223,10 @@ class PlaybackMethods {
     } catch (err) {
       console.error("[TableSound] 单元格音频播放失败:", err);
     } finally {
-      if (this.currentPlayRequest === request) this.currentPlayRequest = null;
+      if (this.currentPlayRequest === request) {
+        this.currentPlayRequest = null;
+        this.audioOwner = null;
+      }
       // 节点可能已被重建，因此凭令牌判断是否仍由本次播放负责收尾。
       if (this.playingCellToken === playingToken) this.clearPlayingCellHighlight();
     }
