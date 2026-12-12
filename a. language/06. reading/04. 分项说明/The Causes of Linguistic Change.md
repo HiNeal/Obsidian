@@ -6,7 +6,7 @@
 
 (C) It is also possible that fashion <u>plays a part in</u> the process of change. It certainly plays a part in the spread of change: one person ==imitates== another, and people with the most ==prestige== are most likely to be imitated, so that a change that <u>takes place</u> in one social group may be imitated (<u>more or less</u> ==accurately==) by speakers in another group. When a social group <u>goes up or down in the world</u>, its pronunciation will <u>gain or lose prestige</u>. Some of the changes in accepted English pronunciation in the seventeenth and eighteenth centuries <u>have been shown to</u> <u>consist of</u> the replacement of one style of pronunciation by another style already existing, and <u>it is likely that</u> such ==substitutions== were a result of the great social changes of the period: the increased power and wealth of the middle classes, and their ==steady== ==infiltration== upwards into <u>the ranks of</u> the <u>landed ==gentry==</u> probably carried elements of middle class ==dialect== into upper class speech. However, besides spreading changes that have already taken place, fashion may actually cause changes in pronunciation. In a <u>==stratified== society</u>, the important thing about a fashion is that it is ==exclusive==: as soon as the fashion has ==penetrated== to a lower social group, it’s time to <u>move on</u>.
 
-(D) This can be seen in clothes: fashionable people may find it ==flattering== to be ==imitated==, but as soon as the new fashion has really <u>caught on</u> they must change to something else, to <u>mark themselves off as</u> different. It may be the same with language, for social groups use ==characteristic== styles of language to <u>mark themselves off from</u> other groups. A group that has high prestige may find that its style of speech is being imitated by other groups, and then its members may (perhaps ==subconsciously==) begin to change it, perhaps by ==exaggerating== its <u>==distinguishing== characteristics</u>.
+(D) This can be seen in clothes: fashionable people may find it ==flattering== to be ==imitated==, but as soon as the new fashion has really <u>caught on</u> they must change to something else, to <u>mark</u> themselves <u>off as</u> different. It may be the same with language, for social groups use ==characteristic== styles of language to <u>mark</u> themselves <u>off from</u> other groups. A group that has high prestige may find that its style of speech is being imitated by other groups, and then its members may (perhaps ==subconsciously==) begin to change it, perhaps by ==exaggerating== its <u>==distinguishing== characteristics</u>.
 
 (E) However, while interaction between different languages, and between the dialects of a single language, can explain some changes in pronunciation, it cannot explain them all.
 
@@ -42,6 +42,7 @@
 | consist of ... | 由...组成; 包括; **表现为... / 实质上是...**<br><br>**注意**：只能用主动（不可用 `is consisted of`）；区分 `consist in`（在于……，强调本质）<br>**词根**：con-(共同) + sist(站立) → 共同站在一起构成 | have been shown to **consist of** the replacement of one style of pronunciation by another style<br>The committee **consists of** ten members.（委员会由十名成员组成。）<br>对比：Happiness **consists in** contentment.（幸福在于知足。） | 0 |
 | catch on | 流行起来 | as soon as the new fashion has really **caught on** they must change to something else | 0 |
 | drop out | 脱落; 省去; 退出 | Sometimes a whole syllable is **dropped out** if it occurs twice running | 0 |
+| carry over | 延续; 遗留下来 | the very characteristic melody of Welsh English has been **carried over** from Welsh | 0 |
 | play a part in ... | 在...中起作用 | fashion **plays a part in** the process of change | 0 |
 | cancel one another out | 相互抵消 | they will **cancel one another out** | 0 |
 | take short cuts in ... | 在...中走捷径; 在...上图省事 | we tend to **take short cuts in** the movements of our speech organs | 0 |
@@ -55,6 +56,7 @@
 | take place | 发生 | a change that **takes place** in one social group may be imitated by speakers in another group | 0 |
 | reduce effort | 省力 | we change our pronunciation in order to **reduce effort** | 0 |
 | cause dispute | 引发争议; 引起争论 | The changes that have **caused most dispute** are those in pronunciation | 0 |
+| gain or lose prestige | 获得或失去声望 | When a social group goes up or down in the world, its pronunciation will **gain or lose prestige** | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

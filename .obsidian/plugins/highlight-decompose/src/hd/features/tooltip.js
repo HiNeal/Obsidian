@@ -50,6 +50,46 @@ function articleFallback(local, text) {
   return best;
 }
 
+function phraseContextFallback(local, text, context) {
+  if (!context) return null;
+  const expandContraction = (s) => String(s || "").replace(/\bit['’]s\b/gi, "it is");
+  const uWords = wordsOf(expandContraction(text));
+  if (!uWords.length) return null;
+  const ctxWords = new Set(wordsOf(context));
+  const uWordForms = uWords.map(w => new Set(parts([w]).flatMap(p => candidates(p))));
+  let best = null, bestScore = 0;
+  for (const e of local) {
+    if (!e.isPhrase) continue;
+    const exactCtx = chunkMatchesContext(e, context);
+    let relaxedCtx = false;
+    if (!exactCtx) {
+      const cWords = wordsOf(e.chunk).filter(w => !STOP.has(w));
+      if (cWords.length >= 3) {
+        const hit = cWords.filter(w => ctxWords.has(w)).length;
+        relaxedCtx = hit >= 3 && hit / cWords.length >= 0.6;
+      }
+    }
+    if (!exactCtx && !relaxedCtx) continue;
+    const head = wordsOf(e.word).filter(w => !PLACEHOLDER.test(w));
+    if (!head.length) continue;
+    const headForms = head.map(h => new Set(parts([h]).flatMap(p => candidates(p))));
+    let exactHits = 0;
+    const allMatch = uWords.every((uw, i) => {
+      for (let j = 0; j < head.length; j++) {
+        if (head[j] === uw) { exactHits++; return true; }
+        for (const f of uWordForms[i]) {
+          if (headForms[j].has(f) || sameRoot(head[j], f)) return true;
+        }
+      }
+      return false;
+    });
+    if (!allMatch) continue;
+    const score = (exactCtx ? 100 : 50) + uWords.length * 10 + exactHits * 5 - Math.abs(head.length - uWords.length);
+    if (score > bestScore) { best = e; bestScore = score; }
+  }
+  return best;
+}
+
 const DICT_SOURCES = [
   { dir: "a. language/20. resource/18. dict-index/01. 牛津高阶英汉双解词典第10版完美版", label: "牛津高阶" },
   { dir: "a. language/20. resource/18. dict-index/02. 剑桥在线英汉双解词典完美版", label: "剑桥" },
@@ -262,13 +302,21 @@ class TooltipMethods {
   }
 
   // 文章只查本篇自己的表; 找不到时在 show() 中直接回退本地词典检索。
-  lookup(text, path, context = "") {
-    return this.lookupLocal(text, path, context);
+  lookup(text, path, context = "", preferPhrase = false) {
+    return this.lookupLocal(text, path, context, preferPhrase);
   }
 
-  lookupLocal(text, path, context = "") {
+  lookupLocal(text, path, context = "", preferPhrase = false) {
     const keys = candidates(text);
     const { list: local, byWord, byKey } = this.lookupIndexFor(path);
+    const pick = (list) => {
+      if (!list.length) return null;
+      if (preferPhrase) {
+        const phrases = list.filter(e => e.isPhrase);
+        if (phrases.length) return phrases.find(e => chunkMatchesContext(e, context)) || phrases[0];
+      }
+      return list.find(e => chunkMatchesContext(e, context)) || list[0];
+    };
     // Prefer an actual headword over another entry's bold-example alias.
     // Otherwise sustainable can resolve to sustain, or negotiate to a phrase.
     const exact = [];
@@ -276,19 +324,33 @@ class TooltipMethods {
       const bucket = byWord.get(key);
       if (bucket) exact.push(...bucket);
     }
-    if (exact.length) return exact.find(e => chunkMatchesContext(e, context)) || exact[0];
+    if (exact.length) {
+      if (!preferPhrase || exact.some(e => e.isPhrase)) return pick(exact);
+    }
     const singleWord = !/\s/.test(normalize(text));
     for (const key of keys) {
       const bucket = byKey.get(key);
       if (!bucket) continue;
+      if (preferPhrase) {
+        const pHits = bucket.filter(e => e.isPhrase);
+        if (pHits.length) {
+          const ctxHit = context ? pHits.find(e => chunkMatchesContext(e, context)) : pHits[0];
+          if (ctxHit) return ctxHit;
+        }
+      }
       // `harbour / harbor` 这类英美拼写词头仍算单词。
       const hits = singleWord ? bucket.filter((e) => !/\s/.test(e.word.replace(/\s*\/\s*/g, "/"))) : bucket;
-      if (hits.length) return hits.find((e) => chunkMatchesContext(e, context)) || hits[0];
+      if (hits.length && (!preferPhrase || hits.some(e => e.isPhrase))) return pick(hits);
       if (singleWord) {
         const ctxHit = context ? bucket.find((e) => chunkMatchesContext(e, context)) : bucket[0];
-        if (ctxHit) return ctxHit;
+        if (ctxHit && (!preferPhrase || ctxHit.isPhrase)) return ctxHit;
       }
     }
+    if (preferPhrase && articleNotePath(path)) {
+      const ctxPhrase = phraseContextFallback(local, text, context);
+      if (ctxPhrase) return ctxPhrase;
+    }
+    if (exact.length) return pick(exact);
     return articleNotePath(path) ? articleFallback(local, text) : null;
   }
 
@@ -524,10 +586,11 @@ class TooltipMethods {
     }
     if (!annotation && text.length > 60) return this.hide();
     const context = isRow ? "" : sentenceAround(el);
-    const isInlineMark = el.matches("mark, .cm-highlight") || el.matches("u");
+    const isUnderline = el.matches("u");
+    const isInlineMark = el.matches("mark, .cm-highlight") || isUnderline;
     let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
-      : isInlineMark ? this.lookup(occurrence?.text || text, path, context) : null;
+      : isInlineMark ? this.lookup(occurrence?.text || text, path, context, isUnderline) : null;
     if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && isInlineMark) {
       entry = await this.lookupDictionary(occurrence?.text || text);
     }

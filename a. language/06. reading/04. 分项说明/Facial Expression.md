@@ -47,6 +47,7 @@ H Expressions Ekman found to be universal included those indicating ==anger==, d
 | at ease | 自在; 放松; 从容 | Blink rate can reveal how nervous or **at ease** a person may be. | 0 |
 | for certain | 确切地 | It can be nearly impossible to avoid expressions **for certain** emotions, even when it would be strongly desirable to do so; a person who is trying to avoid insulting an individual he or she finds highly unattractive might, nevertheless, show a brief expression of disgust before being able to reassume a neutral expression. | 0 |
 | to some extent | 在一定程度上 | Facial expressions and their significance in the perceiver can, **to some extent**, vary between cultures with evidence from descriptions in the works of Charles Darwin. | 0 |
+| in the proportion | 在比例上 | expressions rely upon fairly minuscule differences **in the proportion** and relative position of facial features | 0 |
 | to a large degree | 在很大程度上 | eventually supported Darwin’s belief **to a large degree**. | 0 |
 | in the other direction | 朝相反方向; 反向地 | The close link between emotion and expression can also work **in the other direction** | 0 |
 | contrary to ... | 与...相反 | Ekman showed that **contrary to** the belief of some anthropologists | 0 |

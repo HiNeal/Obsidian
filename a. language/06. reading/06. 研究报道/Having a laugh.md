@@ -18,7 +18,7 @@ The students then completed a task requiring ==persistence== in which they were 
 
 Cheng and Wang then replicated these results in a second study, <u>during which</u> they <u>had participants complete</u> long ==multiplication== questions by hand. Again, participants who watched the humorous video spent significantly more time working on this tedious task and completed more questions correctly than did the students in either of the other groups.
 
-'Although humour has been found to help relieve stress and facilitate social relationships, <u>the traditional view of</u> task performance ==implies== that individuals should avoid things such as humour that may distract them from the accomplicontentmentshment of task goals,' Cheng and Wang conclude. 'We suggest that humour is <u>not only enjoyable but more importantly</u>, ==energising==.'
+'Although humour has been found to help relieve stress and facilitate social relationships, <u>the traditional view of</u> task performance ==implies== that individuals should avoid things such as humour that may distract them from the accomplicontentmentshment of task goals,' Cheng and Wang conclude. 'We suggest that humour is <u>not only</u> enjoyable <u>but more importantly</u>, ==energising==.'
 # 语块
 
 | 对象 | 释义 | 语块 | 评分 |
@@ -66,6 +66,7 @@ Cheng and Wang then replicated these results in a second study, <u>during which<
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| have AAA do BBB | 让 AAA 做 BBB | during which they **had participants complete** long multiplication questions by hand | 0 |
 | have AAA do BBB | 让 AAA 做 BBB | they **had** participants **complete** long multiplication questions | 0 |
 | provide AAA with BBB | 向 AAA 提供 BBB | Like other human emotions and expressions, laughter and humour **provide psychological scientists with** rich resources for studying human psychology, ranging from the development of language to the neuroscience of social perception. | 0 |
 | distract AAA from BBB | 使 AAA 从 BBB 分心 | 'Although humour has been found to help relieve stress and facilitate social relationships, the traditional view of task performance implies that individuals should avoid things such as humour that may **distract them from** the accomplicontentmentshment of task goals,' Cheng and Wang conclude. 'We suggest that humour is not only enjoyable but more importantly, energising.' | 0 |

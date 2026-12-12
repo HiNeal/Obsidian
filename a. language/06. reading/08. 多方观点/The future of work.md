@@ -16,7 +16,7 @@ The algorithm – usually built by external designers – often becomes the keep
 
 Pachidi and colleagues even observed people developing strategies to make the algorithm work to their own advantage. 'We are seeing cases where workers feed the algorithm with false data to reach their targets,' she reports.
 
-<u>It's scenarios like these that</u> many researchers are working to avoid. Their ==objective== is to make AI technologies more ==trustworthy== and ==transparent==, so that organisations and individuals understand how AI decisions are made. <u>In the meantime</u>, says Pachidi, 'We need to make sure we fully understand the ==dilemmas== that this new world raises ==regarding== expertise, occupational boundaries and control.'
+<u>It's</u> scenarios like these <u>that</u> many researchers are working to avoid. Their ==objective== is to make AI technologies more ==trustworthy== and ==transparent==, so that organisations and individuals understand how AI decisions are made. <u>In the meantime</u>, says Pachidi, 'We need to make sure we fully understand the ==dilemmas== that this new world raises ==regarding== expertise, occupational boundaries and control.'
 
 Economist Professor Hamish Low believes that the future of work will ==involve== major transitions across the whole life ==course== for everyone: 'The traditional ==trajectory== of full-time education <u>followed by</u> full-time work followed by a pensioned retirement <u>is a thing of the past</u>,' says Low. Instead, he ==envisages== a ==multistage== employment life: one where retraining happens across the life course, and where ==multiple== jobs and no job happen <u>by choice</u> at different stages.
 

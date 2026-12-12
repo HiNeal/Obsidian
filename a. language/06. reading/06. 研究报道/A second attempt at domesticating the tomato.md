@@ -4,7 +4,7 @@
 
 A     It took at least 3,000 years for humans to learn how to ==domesticate== the wild tomato and ==cultivate== it for food. Now two separate teams in Brazil and China have done it all over again in less than three years. And they have done it better <u>in some ways</u>, as the re-domesticated tomatoes are more ==nutritious== than the ones we eat <u>at present</u>.
 
-This ==approach== <u>relies on</u> the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, allowing genetic material to be added, ==removed== or ==altered==. The technique could <u>not only improve existing crops, but could also</u> be used to <u>turn thousands of wild plants into</u> useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with <u>a relative of</u> the tomato called the groundcherry.
+This ==approach== <u>relies on</u> the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, allowing genetic material to be added, ==removed== or ==altered==. The technique could <u>not only improve existing crops, but could also</u> be used to <u>turn</u> thousands of wild plants <u>into</u> useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with <u>a relative of</u> the tomato called the groundcherry.
 
 This ==fast-track== domestication could help make the world's food ==supply== healthier and far more <u>resistant to</u> diseases, such as the rust fungus ==devastating== wheat crops.
 
@@ -16,11 +16,11 @@ B     Wild tomatoes, which <u>are native to</u> the Andes region in South Ame
 
 But every time a single plant with a mutation is taken from a larger population for breeding, much genetic diversity is lost. And sometimes the desirable mutations <u>come with</u> less desirable traits. For instance, the tomato ==strains== grown for supermarkets have lost much of their ==flavour==.
 
-By <u>comparing the genomes of modern plants to</u> those of their wild relatives, biologists have been <u>working out</u> what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes <u>from scratch</u> while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
+By <u>comparing</u> the genomes of modern plants <u>to</u> those of their wild relatives, biologists have been <u>working out</u> what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes <u>from scratch</u> while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
 
 C     Kudla's team made six changes altogether. For instance, they tripled the size of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per ==truss== by editing another called MULTIFLORA.
 
-While the historical domestication of tomatoes ==reduced== <u>levels of</u> the red ==pigment== lycopene - <u>thought to</u> have potential health benefits - the team in Brazil <u>managed to</u> ==boost== it instead. The wild tomato has <u>twice as much lycopene as</u> cultivated ones; the newly domesticated one has five times as much.
+While the historical domestication of tomatoes ==reduced== <u>levels of</u> the red ==pigment== lycopene - <u>thought to</u> have potential health benefits - the team in Brazil <u>managed to</u> ==boost== it instead. The wild tomato has <u>twice as much</u> lycopene <u>as</u> cultivated ones; the newly domesticated one has five times as much.
 
 ‘They are quite tasty,' says Kudla. 'A little bit ==strong==. And very ==aromatic==.'
 
@@ -30,7 +30,7 @@ D     Meanwhile, Joyce Van Eck at the Boyce Thompson Institute in New York st
 
 Groundcherries are already sold <u>to a limited extent</u> in the US but they are hard to produce because the plant has a ==sprawling== growth habit and the small fruits fall off the ==branches== when ==ripe==. Van Eck's team has edited the plants to increase fruit size, make their growth more ==compact== and to stop fruits dropping. ‘There's potential for this to be a commercial crop,' says Van Eck. But she adds that taking the work further would be expensive because of <u>the need to</u> pay for a licence for the CRISPR technology and get ==regulatory== approval.
 
-E     This approach could boost the use of many ==obscure== plants, says Jonathan Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow <u>so popular with farmers and consumers that</u> they become new ==staple== crops, he thinks.
+E     This approach could boost the use of many ==obscure== plants, says Jonathan Jones of the Sainsbury Lab in the UK. But it will be hard for new foods to grow <u>so</u> popular with farmers and consumers <u>that</u> they become new ==staple== crops, he thinks.
 
 The three teams already have their eye on other plants that could be '==catapulted== into the mainstream', including foxtail, oat-grass and cowpea. By choosing wild plants that are ==drought== or heat tolerant, says Gao, we could create crops that will thrive even as the planet warms.
 
