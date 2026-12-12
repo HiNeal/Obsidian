@@ -15,7 +15,7 @@
 (G) Private conversation with Mahy has always been a <u>wild ride</u> — ==marvellous==, <u>in the true sense of the word</u>, the product of a hungry head and an ==infinite== <u>capacity to</u> be astonished. She races away at one stage to ==consult== an ==encyclopaedia== for L. M. Montgomery's date of death, and <u>speculates about</u> the 'real' Montgomery, creator of the ever-popular Anne of Green Gables. Although I'd come to talk about her new book, I couldn't help but <u>be captivated by</u> her ==infectious== ==curiosity==.
 
 (H) A few years ago, the writer David Hill told a funny story. Though his writing was, he ==conceded==, very different from Mahy's, he had been ==affected== by her ==peculiarly== ==alert== <u>way of looking at</u> the world, particularly the ==mad==, ==slippery== life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: 'This door is alarmed.' Mahy would like that, thought Hill. She would enjoy the comedy just <u>below the surface of</u> the formal warning; she would ==leap== immediately to the possibilities for story and language play: 'Yes, and this window is concerned, this <u>light fitting</u> is ==irritated==.' His story was a wonderful comment on Mahy's vision.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

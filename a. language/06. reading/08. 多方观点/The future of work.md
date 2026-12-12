@@ -29,7 +29,7 @@ His recently published research answers <u>the question of whether</u> automatio
 He adds: 'If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments <u>seizing the opportunity to</u> improve policy to ==enforce== good <u>job security</u>. We can "reprogramme" the law to prepare for a fairer future of work and ==leisure==.' McGaughey's findings are a call to ==arms== to leaders of organisations, governments and banks to ==pre-empt== the coming changes with bold new policies that guarantee full employment, fair incomes and a ==thriving== economic ==democracy==.
 
 'The ==promises== of these new technologies are ==astounding==. They ==deliver== humankind <u>the capacity to</u> live in a way that nobody could have once imagined,' he adds. '<u>Just as</u> the industrial revolution brought people past ==subsistence== agriculture, and the corporate revolution enabled mass production, a third revolution has been ==pronounced==. But it will not only be one of technology. The next revolution will be social.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

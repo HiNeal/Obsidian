@@ -19,7 +19,7 @@ The study team used ==neuroimaging== equipment to ==contrast== the brain activit
 Carreiras says the origins of Silbo Gomero <u>remain obscure</u>, but that ==indigenous== Canary Islanders, who <u>were of North African origin</u>, already had a whistled language when Spain conquered the volcanic islands in the 15th century. Whistled languages survive today in Papua New Guinea, Mexico, Vietnam, Guyana, China, Nepal, Senegal, and a few mountainous ==pockets== in southern Europe. <u>There are thought to be</u> <u>as many as</u> 70 whistled languages still <u>in use</u>, though only 12 have been described and studied scientifically. This form of communication is an adaptation found among cultures where people <u>are often isolated from</u> each other, according to Julien Meyer, a researcher at the Institute of Human Sciences in Lyon, France. 'They are mostly used in mountains or dense forests,' he says. 'Whistled languages are quite clearly defined and ==represent== an <u>original adaptation</u> of the spoken language <u>for the needs of</u> isolated human groups.'
 
 But with modern communication technology now widely available, researchers say whistled languages like Silbo <u>are threatened with</u> ==extinction==. With <u>==dwindling== numbers</u> of Gomera islanders still <u>fluent in</u> the language, Canaries' authorities are <u>taking steps to</u> try to <u>ensure its survival</u>. Since 1999, Silbo Gomero has been taught in all of the island's elementary schools. <u>In addition</u>, locals are <u>seeking assistance from</u> the United Nations Educational, Scientific and Cultural Organization (UNESCO). 'The local authorities are trying to get an award from the organisation to ==declare== [Silbo Gomero] as something that should be ==preserved== for humanity,' Carreiras adds.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -44,11 +44,13 @@ But with modern communication technology now widely available, researchers say w
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | rely on ... | 依赖 ...; 依靠 ... | silbadores **rely on** repetition, as well as awareness of context | 0 |
-| respond to ... | 对...作出反应; 回应... | also **responded to** the whistles | 0 |
 | grab onto ... | 抓住 ... | They had nothing to **grab onto**, so multiple areas of their brains were activated.' | 1 |
+| respond to ... | 对...作出反应; 回应... | also **responded to** the whistles | 0 |
+| stay in touch | 保持联系 | their novel means of **staying in touch** allows them to communicate | 0 |
 | shed light on ... | 阐明...; 揭示...; 为...提供新线索 | is now **shedding light on** the language-processing abilities | 0 |
 | take steps to ... | 采取措施去... | Canaries' authorities are **taking steps to** try to ensure its survival | 0 |
 | seek assistance from ... | 向...寻求援助; 向...求助 | locals are **seeking assistance from** the United Nations | 0 |
+| ensure ... survival | 确保 ... 的存续; 保障 ... 的存活 | Canaries' authorities are taking steps to try to **ensure** its **survival**. | 0 |
 | be adapted to ... | 适应 ... | a means of transmitting information over long distances which **is** perfectly **adapted to** the extreme terrain of the island. | 0 |
 | be adapted for ... | 为 ... 而适应; 专为 ... 而演化 | 'Our results provide more evidence about the flexibility of human capacity for language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions **are** uniquely **adapted for** communicative purposes, independent of the modality of signal. | 1 |
 | be dedicated to ... | 专用于...; 致力于... | brain areas that **are dedicated to** language | 0 |
@@ -58,9 +60,7 @@ But with modern communication technology now widely available, researchers say w
 | be home to ... | 是 ... 的所在地; 拥有 ... | It **is** also **home to** the best known of the world's whistle 'languages' | 0 |
 | be of ... origin | 源自 ...; 具有 ... 血统 | indigenous Canary Islanders, who **were of** North African **origin** | 0 |
 | prove useful | 证明是有用的 | Silbo has **proved** particularly **useful** when fires have occurred on the island | 0 |
-| stay in touch | 保持联系 | their novel means of **staying in touch** allows them to communicate | 0 |
 | remain obscure | 仍然不明; 仍鲜为人知 | the origins of Silbo Gomero **remain obscure** | 0 |
-| ensure ... survival | 确保 ... 的存续; 保障 ... 的存活 | Canaries' authorities are taking steps to try to **ensure** its **survival**. | 0 |
 | transmit information | 传输信息 | a means of **transmitting information** over long distances | 0 |
 | make oneself understood | 让别人听懂自己的话; 清楚表达自己的意思 | to **make themselves understood** | 0 |
 
@@ -69,7 +69,6 @@ But with modern communication technology now widely available, researchers say w
 | in use | 在使用中 | There are thought to be as many as 70 whistled languages still **in use** | 0 |
 | in addition | 此外; 另外 | **In addition**, locals are seeking assistance from the United Nations | 0 |
 | in daily life | 在日常生活中 | '**In daily life** they use whistles to communicate short commands' | 0 |
-| over long distances | 长距离地; 跨越远距离 | a means of transmitting information **over long distances** | 0 |
 | in a variety of forms | 以多种形式 | 'Our results provide more evidence about the flexibility of human capacity for language **in a variety of forms**,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, independent of the modality of signal. | 0 |
 | in response to ... | 作为对...的反应; 响应... | those activated **in response to** sign language | 0 |
 | for the needs of ... | 为了满足...的需要; 针对...的需求 | **for the needs of** isolated human groups | 0 |
@@ -78,10 +77,11 @@ But with modern communication technology now widely available, researchers say w
 | situated in ... | 位于...的; 坐落于...的 | the Canary Islands **situated in** the Atlantic Ocean | 0 |
 | recoded into ... | 被重新编码为 ... | with individual words **recoded into** whistles which have high- and low-frequency tones. | 0 |
 | associated with ... | 与...相关的; 与...联系在一起的 | parts of the brain normally **associated with** spoken language | 0 |
-| fluent in ... | 流利掌握 ... 的; 精通 ... 的 | With dwindling numbers of Gomera islanders still **fluent in** the language | 0 |
 | independent of ... | 不受 ... 影响的 | 'Our results provide more evidence about the flexibility of human capacity for language in a variety of forms,' Corina says. 'These data suggest that left-hemisphere language regions are uniquely adapted for communicative purposes, **independent of** the modality of signal. | 1 |
 | up to ... | 多达 ...; 高达 ... | allows them to communicate over distances of **up to** 10 kilometres. | 0 |
 | as many as ... | 多达...; 多至... | **as many as** 70 whistled languages still in use | 0 |
+| over long distances | 长距离地; 跨越远距离 | a means of transmitting information **over long distances** | 0 |
+| fluent in ... | 流利掌握 ... 的; 精通 ... 的 | With dwindling numbers of Gomera islanders still **fluent in** the language | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

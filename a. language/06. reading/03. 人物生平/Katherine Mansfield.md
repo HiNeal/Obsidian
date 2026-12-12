@@ -15,7 +15,7 @@
 (F) Between 1915 and 1918, Mansfield moved between England and Bandol, France. She and Murry developed <u>close contact with</u> other well-known writers of the time such as D. H. Lawrence, Bertrand Russell and Aldous Huxley. By October 1918 Mansfield had become seriously ill; she <u>had been diagnosed with</u> ==tuberculosis== and was advised to enter a ==sanatorium==. She could no longer spend winters in London. In the autumn of 1918 she was <u>so ill that</u> she decided to go to Ospedaletti in Italy. It was the publication of Bliss and Other Stories in 1920 that was to ==solidify== Mansfield's reputation as a writer. Mansfield also spent time in Menton, France, as the ==tenant== of her father's cousin at “The Villa Isola Bella”. There she wrote eight stories including Miss Brill and The Daughters of the Late Colonel, <u>the latter of which</u> she pronounced to be “…the only story that satisfies me to any extent”.
 
 (G) Mansfield produced a great deal of work <u>in the final years of</u> her life, and much of her ==prose== and ==poetry== remained unpublished at her death in 1923. After her death, her husband, Murry, <u>took on the task of</u> editing and publishing her works. His efforts <u>resulted in</u> two additional volumes of short stories, The Doves' Nest and Something Childish, published in 1923 and 1924 ==respectively==; the publication of her ==Poems==; as well as a collection of critical writings (Novels and Novelists) and a number of editions of Mansfield's previously unpublished ==letters== and journals.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

@@ -25,7 +25,7 @@ In some ways, many of us now live as if we are in danger, constantly ready to ta
 <u>The fact that</u> stress increases the likelihood that we will focus more on alarming messages, <u>together with</u> the fact that it spreads extremely rapidly, can create ==collective== fear that is not always ==justified==. After a stressful public event, such as a natural disaster or major financial crash, there is often a wave of alarming information in traditional and social media, which individuals become very aware of. But that has the effect of ==exaggerating== existing danger. And so, a reliable pattern emerges - stress is triggered, spreading from one person to the next, which likelihood that people will take in negative reports, which increases stress further. As a result, trips are cancelled, even if the disaster took place across the globe; stocks are sold, even when holding on is the best thing to do.
 
 The good news, however, is that positive emotions, such as hope, are ==contagious== too, and are powerful in <u>inducing people to</u> act to find solutions. Being aware of the close <u>relationship between</u> people's emotional state and how they process information can help us frame our messages more effectively and become ==conscientious== agents of change.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

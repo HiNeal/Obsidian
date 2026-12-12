@@ -19,7 +19,7 @@
 (I) After a short period of time, the Prestige spill moved from the emergency phase—high profile, high pressure—to a long-term ==painstaking== project. Cleaning the beaches, for example, was a huge task. At Carnota, one of the most heavily affected areas of Galicia, dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, <u>scraping up</u> the small lumps of solidified oil. At other beaches nearby, people ==sifted== the sand and combed seaside plants by hand to remove the oil and stop it becoming buried.
 
 (J) Once workers there had done all they could, ==stubborn== ==patches== still remained on rocks and in ==crevices==. A possibility was to move oily rocks down the beach into the surf since this ==accelerates== the natural cleaning process, as can 'flushing'—i.e. pumping seawater over the shore and sifting the oil out of the run-off. But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage. The Galicians were then faced with perhaps their most difficult decision: when to stop. <u>As with</u> most such operations, this decision is usually taken by local ==politicians== rather than by ==environmentalists==.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

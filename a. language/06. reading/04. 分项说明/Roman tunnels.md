@@ -11,7 +11,7 @@ By the 6th century BCE,a second method of tunnel construction appeared called th
 The Romans dug tunnels for their roads using the counter-excavation method, whenever they encountered ==obstacles== such as hills or mountains that were <u>too high for roads to pass over</u>. An example is the 37-meter-long,6-meter-high, Furlo Pass Tunnel built in Italy in 69-79 CE. Remarkably,a modern road still uses this tunnel today. Tunnels were also built for <u>mineral extraction</u>. ==Miners== would locate a mineral vein and then ==pursue== it with shafts and tunnels underground. <u>Traces of</u> such tunnels used to mine gold can still be found at the Dolaucothi mines in Wales. When <u>the sole purpose of</u> a tunnel was mineral extraction, construction <u>required less</u> planning, as the tunnel route <u>was determined by</u> the mineral vein.
 
 Roman tunnel projects were carefully planned and <u>carried out</u>. <u>The length of time</u> it took to construct a tunnel <u>depended on</u> the method being used and the type of rock being excavated. The qanat construction method was usually faster than the counter-excavation method as it was more ==straightforward==. This was because the mountain could be excavated <u>not only</u> from the tunnel mouths <u>but also</u> from shafts. The type of rock could also influence construction times. When the rock was hard, the Romans <u>==employed== a technique</u> called fire quenching which consisted of heating the rock with fire, and then suddenly cooling it with cold water so that it would ==crack==. Progress through hard rock could be very slow, and <u>it was not uncommon for</u> tunnels to take years, <u>if not</u> decades, to be built. Construction ==marks== left on a Roman tunnel in Bologna show that <u>the rate of advance</u> through solid rock was 30 centimeters per day. <u>In contrast</u>, the rate of advance of the Claudius tunnel can <u>be calculated at</u> 1.4 meters per day. Most tunnels had inscriptions showing the names of ==patrons== who ==ordered== construction and sometimes the name of the ==architect==. For example, the 1.4-kilometer Cevlik tunnel in Turkey, built to <u>==divert== the floodwater</u> threatening the ==harbor== of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still ==visible== today, that also indicate that the tunnel was started in 69 CE and was completed in 81 CE.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ Roman tunnel projects were carefully planned and <u>carried out</u>. <u>The leng
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| it is not uncommon for AAA to do BBB | AAA 做 BBB 并不少见 | and **it was not uncommon for** tunnels **to** take years, if not decades, to be built. | 0 |
 | too AAA for BBB to do | 太AAA以至于BBB无法做某事 | hills or mountains that were **too** high **for** roads **to** pass over. | 0 |
 | not only AAA, but also BBB | 不仅 AAA 而且 BBB | This was because the mountain could be excavated **not only** from the tunnel mouths **but also** from shafts. | 0 |
-| it is not uncommon for AAA to do BBB | AAA 做 BBB 并不少见 | and **it was not uncommon for** tunnels **to** take years, if not decades, to be built. | 0 |
 
 # 单词
 

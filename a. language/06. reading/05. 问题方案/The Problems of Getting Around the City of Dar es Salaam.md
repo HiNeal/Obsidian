@@ -21,7 +21,7 @@ That is not the only problem. <u>A shortage of</u> buses after a serious flood a
 Morogoro Road to the north-west of the city was ==phase== I of the BRT project. Phases II and III will ==install== bus lanes along Nyerere Road to the south-west and Kilwa Road to the south. Construction on both routes is due to start ==imminently==. Phase IV, towards Bagamoyo in the north, is in the ==preliminary== design stage. 'Much of the city will <u>have access to</u> a world-class transport system within the space of a few years,' says Chris Kost, the Africa director of ITDP (the Institute for Transportation and Development Policy). All ==phases== are being planned to high standards and, <u>once complete</u>, a third of city residents will be within a short walk of the BRT network.
 
 The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an international firm will often just ==parachute== in its own system,' says Kost. 'Bus rapid transit allows existing ==stakeholders== to <u>get involved</u>. That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local ==operators== will look after tickets, fare collection and IT …Bus rapid transit has been ==transformational== for Dar es Salaam. For millions of people in African cities, this is their best hope of ever being connected.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

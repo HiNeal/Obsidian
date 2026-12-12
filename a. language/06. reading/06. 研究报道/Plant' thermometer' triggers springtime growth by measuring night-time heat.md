@@ -23,7 +23,7 @@ G   Some plants mainly use day length as <u>an indicator of</u> the season. Ot
 Wigge explains: 'Oak trees rely much more on temperature, likely using phytochromes as thermometers to dictate development, ==whereas== ash trees <u>rely on</u> measuring day length to determine their seasonal timing.A warmer spring, and consequently a higher ==likeliness== of a hot summer, will <u>result in</u> oak ==leafing== before ash. A cold spring will see the opposite. As the British know only too well,a colder summer is likely to be a ==rain-soaked== one.'
 
 H  The new findings are <u>the culmination of</u> twelve years of research involving scientists from Germany, Argentina and the US, as well as the Cambridge team. The work was done in a model system, using a ==mustard== plant called Arabidopsis, but Wigge says the phytochrome genes necessary for temperature sensing are found in crop plants as well.  ‘<u>Recent advances in</u> plant genetics now mean that scientists are able to rapidly ==identify== the genes controlling these processes in crop plants, and even ==alter== their activity using precise molecular"==scalpels==",' adds Wigge. 'Cambridge is uniquely well-positioned to do this kind of research as we have outstanding ==collaborators== nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

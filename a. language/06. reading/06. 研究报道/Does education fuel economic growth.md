@@ -19,7 +19,7 @@ F     Ogilvie hopes to start finding answers to these questions over the next
 ‘Early findings suggest that the potential benefits of education for the economy can be held back by other ==barriers==, and this <u>has implications for</u> today,' says Ogilvie. 'Huge amounts are spent improving education in developing countries, but this spending can fail to deliver economic growth if restrictions block people - especially women and the poor - from using their education in economically productive ways. If economic ==institutions== are poorly set up, for instance, education can't lead to growth.' 
 
 * guild: an association of artisans or merchants which ==oversees== the practice of their craft or trade in a particular area
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

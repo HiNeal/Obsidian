@@ -15,7 +15,7 @@ The public can do that by suing businesses for harming them, as happened after t
 Some readers may be disappointed or ==outraged== that I <u>place the ultimate responsibility</u> for business practices harming the public on the public itself. I also believe that the public must accept <u>the necessity for</u> higher prices for products to cover the added costs, <u>if any</u>, of sound environmental practices. My views may seem to ignore the belief that businesses should act <u>in accordance with</u> moral principles even if this leads to a reduction in their profits. But I think we have to recognize that, throughout human history, in all politically complex human societies, government regulation has arisen precisely because it was found that <u>not only did moral principles</u> need to be made ==explicit==, they also needed to be enforced.
 
 To me, the conclusion that the public has the ultimate responsibility for the behavior of even the biggest businesses is ==empowering== and hopeful, rather than disappointing. My conclusion is not a ==moralistic== one about who is right or wrong, admirable or selfish, a good guy or a bad guy. In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to make things difficult for businesses practicing behaviors that the public didn't want. I predict that in the future, just as in the past, changes in public attitudes will <u>be essential for</u> changes in businesses' environmental practices.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

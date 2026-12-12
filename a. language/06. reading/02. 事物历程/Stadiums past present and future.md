@@ -29,7 +29,7 @@ The ==phenomenon== of stadiums as power stations has <u>arisen from</u> the idea
 Freiburg Mage Solar Stadium in Germany is the first of <u>a new wave of</u> stadiums as power plants, which also includes the Amsterdam Arena and the ==Kaohsiung== Stadium. The latter, ==inaugurated== in 2009, has 8,844 photovoltaic panels producing up to 1.14 GWh of electricity annually. This reduces the annual ==output== of carbon dioxide by 660 tons and supplies up to 80 percent of the surrounding area when the stadium is not in use. This is proof that a stadium can serve its city, and have a ==decidedly== positive ==impact== <u>in terms of</u> reduction of CO₂ emissions.
 
 Sporting arenas have always been central to the life and culture of cities. In every era, the stadium has ==acquired== new value and uses: from military fortress to residential village, public space to theatre and most recently a field for experimentation in advanced engineering. The stadium of today now brings together multiple functions, thus helping cities to create a ==sustainable== future.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

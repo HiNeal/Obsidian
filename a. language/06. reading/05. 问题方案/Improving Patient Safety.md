@@ -19,7 +19,7 @@ Design principles and guidelines
 Innovation
 
 (F) <u>On a positive note</u>, a recent innovation exhibition revealed several new designs. 'The ==popper==' aims to help ==arthritis== sufferers remove tablets from blister packs , and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) <u>aimed at</u> ==overcoming== the fact that many patients do not carry their ==medication== due to its <u>prohibitive size</u>. <u>The aim of</u> good design is to try to make things more user-friendly as well as safer. The guidelines in Information Design for Patient Safety are not intended to be legally ==binding==. ==Rather==, the book's purpose is to create a basic design standard and to stimulate innovation. <u>The challenge for</u> the pharmaceutical industry is to adopt such a standard.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

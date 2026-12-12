@@ -27,7 +27,7 @@ Local people may have a further reason to be grateful to their bats. While the a
 Rocha points out that the relationship is complicated. When food is ==scarce==, bats become <u>a crucial source of</u> protein for local people. Even the children will hunt them. And as well as ==roosting== in trees, the bats sometimes roost in buildings, but are not welcomed there because they make them unclean. At the same time, however, they <u>are associated with</u> ==sacred== caves and the ancestors, so they can <u>be viewed as</u> beings between worlds, which makes them very significant in the culture of the people. And one potential problem is that while these bats are <u>benefiting from</u> farming, at the same time deforestation is reducing the places where they can roost, which could <u>have long-term effects on</u> their numbers. Rocha says, 'With the right help, we hope that farmers can ==promote== this <u>mutually beneficial</u> relationship by installing bat houses.'
 
 Rocha and his colleagues believe that maximising bat ==populations== can help to ==boost== crop yields and promote sustainable livelihoods. The team is now <u>calling for</u> further research to ==quantify== this contribution. 'I'm very optimistic,' says Rocha. 'If we give nature a hand, we can speed up the process of ==regeneration==.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

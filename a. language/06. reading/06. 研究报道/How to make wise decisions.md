@@ -21,7 +21,7 @@ In another study, couples in long-term romantic relationships were instructed to
 '==Ego-decentering== promotes greater focus on others and enables a bigger picture, ==conceptual== view of the experience, affording recognition of intellectual humility and change,' says Grossmann.
 
 We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and ==agreeableness==. 'It is ==remarkable== how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and ==affective== outcomes <u>as compared to</u> the ==generalized== "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves in a given situation is more ==informative== for understanding their emotions or ==likelihood== to forgive [or] ==retaliate== as compared to knowing whether the person may be wise "in general".'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

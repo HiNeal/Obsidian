@@ -23,7 +23,7 @@ The answer, it would appear, is fear – ==blood-thirsty== and ==gruesome== aspe
 Jack Zipes at the University of Minnesota, Minneapolis, is unconvinced by Tehrani's views on fairy tales. 'Even if they're gruesome, they won't ==stick== unless they matter,' he says. He believes the ==perennial== theme of women as ==victims== in stories like Little Red Riding Hood explains why they continue to feel relevant. But Tehrani <u>points out that</u> although this is often the case in Western versions, it is not always true elsewhere. In Chinese and Japanese versions, often known as The Tiger Grandmother, the ==villain== is a woman, and in both Iran and Nigeria, the victim is a boy.
 
 Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and ==morals== change, but the things that scare us, and the fact that we ==seek== out entertainment that's designed to scare us – those are ==constant==,' he says. Clasen believes that scary stories teach us what it feels like to be afraid <u>without having to</u> experience real danger, and so build up <u>resistance to</u> negative emotions.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

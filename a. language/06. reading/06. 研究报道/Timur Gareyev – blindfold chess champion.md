@@ -17,7 +17,7 @@ F     The scientists first had Gareyev perform some standard memory tests. Th
 G     It was not the only ==hint== of something special in Gareyev's brain. The scans also suggest that Gareyev's visual network is more highly connected to other brain parts than usual. ==Initial== results suggest that the areas of his brain that process visual images - such as chess boards - may have stronger links to other brain regions, and so be more powerful than normal. While the analyses are not finalised yet, they may hold the first <u>clues to</u> Gareyev's ==extraordinary== ability.
 
 H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold games at once in about 16 hours. He will need to win 80% to claim the title. 'I don't worry too much about the winning percentage, that's never been an issue for me,' he said. 'The most important part of blindfold chess for me is that I have found the one thing that I can fully ==dedicate== myself to. I miss having an ==obsession==.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

@@ -19,7 +19,7 @@ The students then completed a task requiring ==persistence== in which they were 
 Cheng and Wang then replicated these results in a second study, <u>during which</u> they <u>had participants complete</u> long ==multiplication== questions by hand. Again, participants who watched the humorous video spent significantly more time working on this tedious task and completed more questions correctly than did the students in either of the other groups.
 
 'Although humour has been found to help relieve stress and facilitate social relationships, <u>the traditional view of</u> task performance ==implies== that individuals should avoid things such as humour that may distract them from the accomplicontentmentshment of task goals,' Cheng and Wang conclude. 'We suggest that humour is <u>not only enjoyable but more importantly</u>, ==energising==.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

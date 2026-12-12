@@ -33,7 +33,7 @@ Like this. Only they are bigger. And there are lots of trees.
 (I) Through epistemology, Piaget explored multiple ways of knowing. He acknowledged them and examined them ==non-judgementally==, yet with a ==philosopher’s== analytic ==rigour==. Since Piaget, the ==territory== has been widely ==colonised== by those who write about women’s ways of knowing, ==Afrocentric== ways of knowing, even the computer’s ways of knowing. Indeed, artificial intelligence and the information-processing model of the mind owe more to Piaget than its ==proponents== may realise.
 
 (J) The core of Piaget is his belief that looking carefully at how knowledge develops in children will ==elucidate== the nature of knowledge in general. Whether this has in fact led to deeper understanding remains, like everything about Piaget, controversial. In the past decade, Piaget has been ==vigorously== challenged by the current fashion of viewing knowledge as <u>an intrinsic property of</u> the brain. ==Ingenious== experiments have demonstrated that newborn ==infants== already have some of the knowledge that Piaget believed children constructed. But for those, like me, who still see Piaget as the giant <u>in the field of</u> cognitive theory, the difference between what the baby brings and what the adult has is <u>so immense that</u> the new discoveries do not significantly reduce the gap, but only increase the mystery.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

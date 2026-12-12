@@ -25,7 +25,7 @@ Since, for most of the time, most of the seats in most cars are ==unoccupied==, 
 There are a number of ==hurdles== to ==overcome== in delivering automated vehicles to our roads. These include the technical difficulties in ==ensuring== that the vehicle works reliably in the ==infinite== range of traffic, weather and road situations it might ==encounter==; the ==regulatory== challenges in understanding how ==liability== and ==enforcement== might change when drivers are no longer ==essential== for vehicle operation; and the societal changes that may be required for ==communities== to trust and accept automated vehicles as being a valuable part of the mobility landscape.
 
 <u>It's clear that</u> there are many challenges that need to be addressed but, through ==robust== and targeted research, these can most probably be conquered within the next 10 years. Mobility will change in such potentially significant ways and in association with so many other technological developments, such as ==telepresence== and virtual reality, that <u>it is hard to</u> make concrete predictions about the future. However, one thing is certain: change is coming, and the need to be flexible <u>in response to</u> this will be vital for those <u>involved in</u> manufacturing the vehicles that will ==deliver== future mobility.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

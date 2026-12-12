@@ -21,7 +21,7 @@ Similarly, a report recently emerged of a sleeping octopus apparently having a n
 The trouble is that we will never be able to experience any animal's dreams. That goes for other humans' dreams too. But we can try to imagine what these dreamscapes are like by meeting animals on their own terms. For example, vision is the dominant sense for many humans, and so our dreams are heavily visual too. Dogs primarily navigate the world using smell while spiders rely much more on ==vibrations==.
 
 <u>It is likely that</u> dreaming has served multiple purposes since the first complex animals evolved. And <u>if this is the case</u>, it is possible that better understanding of these purposes might <u>shed light on</u> the true purpose of our own dreams.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

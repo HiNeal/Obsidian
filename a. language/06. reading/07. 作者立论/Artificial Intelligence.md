@@ -27,7 +27,7 @@ The medical profession has also recognised <u>the drawbacks to</u> AI. The IBM W
 Similar difficulties arose in the legal domain when algorithms were used in courts in the US to ==sentence== criminals. An algorithm calculated risk ==assessment== scores and ==advised== judges on the ==sentencing==. The system <u>was found to</u> ==amplify== structural racial discrimination and was later abandoned.
 
 There are some crucial lessons here for everyone aiming to boost investments in national AI programmes. These examples demonstrate that there is no AI solution for everything. Using AI simply for the sake of AI may not always be productive or useful, and not every issue is best addressed by ==applying== machine intelligence to it. All solutions come with a cost and not everything that can be ==automated== should be.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

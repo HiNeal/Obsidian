@@ -19,7 +19,7 @@ F    ==Neurobiologist== Tal Dotan Ben-Soussan is also <u>an advocate of</u> si
 Not everyone will benefit from silence to the same extent, but Ben-Soussan says one characteristic is key: the person must need to want to <u>engage in</u> the experience. 'We see from animal models and human studies that ==volition== and ==intentionality== is important,' she says. 'When people do not want silence, it can be very distressing.'
 
 G    Eric Pfeifer, a ==psychotherapy== researcher, also ==concedes== that some people may not benefit from silence, particularly those who are in a heightened state of stress. 'People in these states may not be able to relax or calm down in a silent condition,' he says. Professional ==guidance== can be useful, he adds, allowing people to approach silence slowly so that they can gradually enjoy the benefits. And Pfeifer <u>is convinced that</u> silence is more ==attainable== in everyday life than people think. First, complete silence isn't necessary. In a recent study, he found that participants reported more relaxation and less ==boredom== when they sat quietly in an outdoor garden <u>compared with</u> a completely silent room. Second, Pfeifer believes we don't need a lot of silence to gain benefits. 'You don't need to spend hours in silence,' he says. 'It is likely better to have more frequency of silence for a few minutes <u>at a time</u> than a longer period of silence only once a week. Just finding those places in your daily life where you can find some silence … can make a big difference.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

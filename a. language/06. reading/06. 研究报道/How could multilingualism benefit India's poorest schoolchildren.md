@@ -23,7 +23,7 @@ The project has already caught the attention of government ministers, who are ke
 'Language <u>is central to</u> the way knowledge is transferred – so the medium of instruction is obviously hugely influential. We hope to … show that problem solving, numeracy and literacy can and do improve in children who are educated in a language of instruction they know. The trick may be to bridge school skills with life skills and <u>make use of</u> the ==richness== of a child's life experience to help them learn in the most effective ways possible,' says Tsimpli.
 
 * slum: a very densely populated area in which the infrastructure is incomplete and services inadequate or non-existent
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

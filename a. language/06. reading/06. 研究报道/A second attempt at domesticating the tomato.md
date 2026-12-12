@@ -37,7 +37,7 @@ The three teams already have their eye on other plants that could be '==catapult
 But Kudla didn't want to ==reveal== which species were in his team's sights, because CRISPR has made the process so easy. 'Any one with the right skills could go to their lab and do this.'
 
 * mutations: changes in an organism's genetic structure that can be passed down to later generations
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

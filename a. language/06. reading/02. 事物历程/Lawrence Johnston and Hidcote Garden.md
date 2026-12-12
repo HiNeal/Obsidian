@@ -13,7 +13,7 @@
 (F) The discovery of the diaries has offered Hidcote a new direction <u>for the years ahead</u>. <u>Inspired by</u> them, an anonymous American has <u>donated £1.6 million to</u> the gardens. This remarkable chance has <u>been seized by</u> the Trust to fund crucial repair work on paths and the famous pool, as well as the reconstruction of the old summer house. However, the real <u>implications of</u> the discoveries made from the diaries are more challenging, as the Trust now ==possesses== information about the very plants that most appealed to Johnston during the garden's golden years. Today, these may not be easy to source or appealing to <u>contemporary tastes</u>.
 
 (G) ‘But isn’t it all so long ago?’ a non-gardening academic recently asked me. <u>On the contrary</u>, Hidcote is still with us, <u>a living legacy</u>. It includes the greatest central ==vista== in British gardening, a design I <u>regard as</u> the greatest in British art in the past century. It was the work of an American genius building an un-American garden <u>of his own</u>. I do not believe the <u>fashionable guess</u> that Johnston <u>was informed by</u> books on contemporary design by Britain’s Thomas Mawson, an ==altogether== less innovative mind. This is because so much in the garden reminds us how Johnston had travelled widely in Europe, which Mawson had not. Johnston’s own origins, the events of his life, and his individual design ==flair== all <u>contribute to</u> making Hidcote so unique.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

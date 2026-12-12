@@ -19,7 +19,7 @@ Ziming Liu from San Jose State University has ==conducted== <u>a series of</u> s
 The possibility that critical analysis, empathy and other deep reading processes could become the ==unintended== '<u>collateral damage</u>' of our digital culture is not a straightforward binary issue about print versus digital reading. It is about how we all have begun to read on various mediums and how that changes <u>not only</u> what we read, but also the purposes for which we read. Nor is it only about the young. The ==subtle== ==atrophy== of critical analysis and empathy ==affects== us all equally. It affects our ability to ==navigate== a constant ==bombardment== of information. It incentivizes a ==retreat== to the most familiar stores of unchecked information, which require and receive no analysis, leaving us <u>susceptible to</u> false information and ==irrational== ideas.
 
 There's an old rule in neuroscience that does not <u>alter with</u> age: use it or lose it. It is a very hopeful principle when applied to critical thought in the reading brain because it ==implies== choice. The story of the changing reading brain is hardly finished. We ==possess== both the science and the technology to ==identify== and ==redress== the changes in how we read before they <u>become entrenched</u>. If we work to understand exactly what we will lose, alongside the extraordinary new capacities that the digital world has brought us, there is <u>as much</u> reason for excitement as caution.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

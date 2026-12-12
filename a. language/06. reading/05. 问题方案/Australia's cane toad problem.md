@@ -15,7 +15,7 @@
 (F) Cane toads are large, heavily built amphibians. Average-sized adults are 10-15 cm long and weigh more than a kilo. They have large swellings on each ==shoulder== from which they ==squirt== poison when they are threatened. This venom contains 14 different chemicals, but they do not appear to be harmful to humans as no-one has died in Australia from cane toad poison. <u>Until recently</u> there was no <u>understanding of</u> the toxicity of cane toad poison, but it is now clear that freshwater ==crocodiles==, ==goannas== (large ==lizards==) and ==dingoes== (wild dogs) have died after eating cane toads. Cane toads <u>compete with</u> native Australian fauna for food, and eat the eggs and young of ground-nesting birds. As their numbers increase, they are <u>taking over</u> more and more of the land where native Australian fauna live.
 
 (G) The lesson that can be learned from the introduction of cane toads is important. It is wrong to think that such an awful biological event could not be repeated. <u>In this instance</u>, the ==catalyst== was the ==overwhelming== ==consensus== of support for introducing cane toads to Australia. The error was that there was <u>little or no</u> testing of these biological ==agents== before they were introduced to see what unplanned effects they might have on the environment.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

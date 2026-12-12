@@ -19,7 +19,7 @@ One way or another, the H. naledi story is going to be an example of letting our
 Perhaps the most dramatic was the ==demolition== of 'Man the Hunter'. This was the idea, promoted for decades, that in most prehistoric societies the men went out to hunt and the women looked after the home. However, a meta-analysis published in June 2023 <u>compiled data on</u> several ==dozen== ==foraging== societies and found women hunted in 80 per cent of them. In line with this, <u>it emerged that</u> an ancient ==spear-throwing== tool called an atlatl <u>enables women to</u> launch ==projectiles== at the same speed as men. We have also seen growing evidence of women occupying <u>positions of authority</u> in ancient societies. The Viking queen Thyra may have helped ==unify== Denmark in the 900s. <u>Going further back</u>, an Iberian leader from around 4000 years ago turned out to be female, not male as many had assumed, when ==proteins== in her teeth were analysed.
 
 It seems that <u>the more</u> we find out about past societies, the more our <u>preconceptions about</u> the ways society 'has to be' turn out to be wrong. ==Inequality==, ==authoritarianism== and ==patriarchy== aren't ==inevitable==. They're choices, and prehistory shows us that we can choose differently.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

@@ -21,7 +21,7 @@
 (H) Two centuries were to pass before the first recorded European females arrived in New Zealand, both having escaped from prison in Australia. Kathleen Hagerty and Charlotte Edgar <u>are known to</u> have reached the country in 1806. How then do we <u>account for</u> the Ruamahanga skull, which <u>appears to be</u> about 100 years older than that?
 
 (I) It is impossible to say <u>with certainty</u>, but the most likely explanation is that a Spanish or Portuguese trading ship was washed onto these wild shores <u>as a result of</u> a shipwreck and a woman got ashore. ==Implausible==, perhaps, but the Ruamahanga skull, today resting in the Wellington Museum, could be the kind of <u>concrete evidence</u> that demands such a ==drastic== re-evaluation of history.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

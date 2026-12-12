@@ -15,15 +15,15 @@
 (F) Dollmaking did <u>not become an industry in the United States until</u> after the Civil War in the 1860s. Doll production <u>was concentrated in</u> the ==New England== region of the United States, with dolls made from <u>a variety of</u> materials such as leather, ==rubber==, papier-mâché, and cloth. Celluloid was developed in the state of ==New Jersey== in the late 1860s and was used to manufacture dolls until the mid-1950s. German, French, American, and Japanese factories <u>churned out</u> cheaply produced celluloid dolls <u>in mass quantities</u>. However, celluloid <u>fell out of favour</u> because of its extreme ==flammability== and <u>==propensity== to</u> fade in bright light.
 
 (G) After World War I, dollmakers <u>experimented with</u> plastics. Hard plastic dolls were manufactured in the 1940s. They ==resembled== composition dolls, but they were much more durable. Other materials used in doll manufacturing included ==rubber==, ==foam== rubber, and ==vinyl== in the 1950s and 1960s. Vinyl changed dollmaking, <u>allowing dollmakers to</u> ==root== hair into the head, <u>rather than</u> using ==wigs== or painting the hair. Although most dolls are now mass manufactured using these modern materials, many modern dollmakers are still using the traditional materials of the past to make ==collectible== dolls.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| primitive materials | 原始材料 | early dolls were probably made from **primitive materials** such as clay, fur, or wood. | 0 |
 | a trend of ... | ... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
 | a subset of ... | ... 的子集 | 'Cloth doll' refers to **a subset of** rag dolls made of linen or cotton. | 0 |
 | propensity to ... | ... 的倾向 | because of its extreme flammability and **propensity to** fade in bright light. | 0 |
 | a major hub for ... | ... 的主要中心 | Europe became **a major hub for** doll production. | 0 |
-| primitive materials | 原始材料 | early dolls were probably made from **primitive materials** such as clay, fur, or wood. | 0 |
 | an alternative to ... | ... 的替代品 | **An alternative to** wood was developed in the 1800s. | 0 |
 | a representation of ... | ... 的再现 | Until then, most French dolls were **representations of** adults. | 0 |
 | a collective term for ... | ... 的总称 | 'Composition' is **a collective term for** mixtures of pulped wood or paper | 0 |

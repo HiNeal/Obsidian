@@ -23,7 +23,7 @@ F  What was surprising, according to Barrett, was the timing of these periods.
 G  Many of the artefacts Barrett's team ==recovered== <u>date from</u> the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were ==expanding== around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, <u>along with</u> export markets, would have created a booming <u>demand for</u> hides to <u>fight off</u> the cold, as well as ==antlers== to make useful things like ==combs==. Business must have been good for hunters.
 
 H    Norway's mountains are probably still hiding a lot of history -and prehistory-in ==remote== ice patches. When Barrett's team looked at the dates for their sample of 153 artefacts, they noticed a ==gap== with almost no artefacts from about 3,800 to 2,200 BCE. In fact, archaeological finds from that period are rare all over Norway. The researchers say that could be because many of those artefacts have already ==disintegrated== or are still ==frozen== in the ice. That means archaeologists could be <u>extracting some of those artefacts from</u> ==retreating== ice <u>in years to come</u>.*Viking Age: a period of European history from around 700 CE to around 1050 CE when Scandinavian Vikings migrated throughout Europe by means of trade and warfare The Stone Age: a period in early history that began about 3.4 million years ago
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

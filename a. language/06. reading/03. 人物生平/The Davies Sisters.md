@@ -23,7 +23,7 @@ It was ==tedious== and ==distressing== work, which would <u>have a permanent eff
 By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when faced with the ==poverty== and <u>social upheaval</u> created by the First World War. Her philanthropic pursuits then became focused almost ==exclusively== on <u>social causes</u> and the development of the sisters’ home at Gregynog Hall into a ==conference== center and ==venue== for the Gregynog Festival of Music and Poetry. Gwendoline made her final art purchase in March 1926. Margaret also stopped collecting around this time, but started again in the 1930s ==acquiring==, on a relatively small ==scale==, work by contemporary British artists.
 
 The sisters collected French Impressionist paintings <u>at a time</u> when such art was ==routinely== ignored by individuals and institutions alike. The Gwendoline and Margaret Davies collection, donated in 1951 and 1963 respectively to the National Museum Wales, contains major examples of work by leading French Impressionists. In collecting paintings that they loved, the sisters created a ==lasting== and meaningful <u>cultural legacy</u> for the people of Wales and beyond.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

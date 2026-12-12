@@ -17,7 +17,7 @@ Pearce-Kelly says that coral reefs have to survive really harsh conditions – w
 E    However, scientists are trying to ==pinpoint== ==hardy== types of coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. ‘Behind our … coral reef tank we have built laboratories where scientists will be studying coral species,’ said Pearce-Kelly. One aim will be to <u>carry out</u> research on species to find those that can survive best in warm, ==acidic== waters. Another will be to try to increase coral ==breeding== rates. ‘Coral ==spawn== just once a year,’ he added. ‘However, ==aquarium==-based research has <u>enabled some corals to</u> spawn artificially, which can assist coral reef ==restoration== efforts. And if this can be extended for all species, we could consider the launching of coral-spawning programmes several times a year. That would be a big help in restoring ==blighted== reefs.’
 
 F    Research in these ==fields== is being conducted in laboratories around the world, with the London Zoo centre <u>linked to</u> this global network. Studies carried out in one centre can then be tested in others. The resulting young coral can then be displayed in the tank in Tiny Giants. ‘<u>The crucial point is that</u> the progress we make in making coral better able to survive in a warming world can be shown to the public and encourage them to believe that we can do something to save the planet’s reefs,’ said Pearce-Kelly. ‘Saving our coral reefs is now a <u>critically important</u> ==ecological== goal.’
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

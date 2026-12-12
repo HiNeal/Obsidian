@@ -17,7 +17,7 @@
 (H) One last member of this varied genus remains: oilseed rape. A crop in Europe since medieval times, oilseed ==rape== <u>emerged as</u> a twentieth-century global industrial commodity for oil and fodder, and fields of rape, with its bright yellow flowers, are now common in Europe. In the early 1960s, global oilseed rape production was just under 4 million tonnes; by 2012 this had risen to ==approximately== 65 million tonnes. Furthermore, oilseed rape has become important in research being carried out <u>in the area of</u> plant breeding.
 
 (I) Through generations of selection, we have changed almost every part of wild cabbages to meet our varying needs. <u>The fact that</u> cabbage can be developed in this way means that it <u>is likely to</u> remain an important food source as climates change and new <u>means of</u> producing food must be found.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

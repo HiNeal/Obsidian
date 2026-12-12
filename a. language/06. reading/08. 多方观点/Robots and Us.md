@@ -31,7 +31,7 @@ Finally, on the question of science fiction, Richardson pointed out that in mode
 * terraforming: modifying a planet's atmosphere to suit human needs
 
  singularity: the point when robots will be able to start creating ever more sophisticated versions of themselves
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

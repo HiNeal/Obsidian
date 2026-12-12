@@ -15,7 +15,7 @@ The ==burial== ==chamber== of the tomb, where the king's body was <u>laid to res
 Unfortunately, all of the ==precautions== and <u>==intricate== design</u> of the underground network did not <u>prevent ancient robbers from</u> finding a way in. Djoser's grave goods, and even his body, were stolen <u>at some point</u> in the past and all archaeologists found were <u>a small number of</u> his ==valuables== <u>overlooked by</u> the thieves. There was enough left throughout the pyramid and its complex, however, to astonish and amaze the archaeologists who excavated it.
 
 Egyptologist Miroslav Verner writes, 'Few monuments <u>hold a place in</u> human history <u>as significant as that of</u> the Step Pyramid in Saqqara … It can be said <u>without exaggeration</u> that this pyramid complex <u>constitutes a milestone in</u> the evolution of monumental stone architecture in Egypt and in the world <u>as a whole</u>.' The Step Pyramid was a ==revolutionary== <u>advance in</u> architecture and became the archetype which all the other great pyramid builders of Egypt would ==follow==.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -30,10 +30,10 @@ Egyptologist Miroslav Verner writes, 'Few monuments <u>hold a place in</u> human
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | comment on ... | 评论 ... | Historian Marc Van de Mieroop **comments on** this, writing 'Much experimentation was involved, which is especially clear in the construction of the pyramid in the center of the complex. | 0 |
-| go through ... | 经历... | the building process **went through** many different stages | 0 |
-| argue about ... | 争论...; 讨论... | The evolution of the pyramid form has been written and **argued about** for centuries. | 0 |
 | conceive of ... | 设想 ... | For reasons which remain unclear, Djoser's main official, whose name was Imhotep, **conceived of** building a taller, more impressive tomb for his king by stacking stone slabs on top of one another, progressively making them smaller, to form the shape now known as the Step Pyramid. | 1 |
 | break up | 崩塌; 解体; 破裂 | in order to prevent the monument **breaking up** | 0 |
+| argue about ... | 争论...; 讨论... | The evolution of the pyramid form has been written and **argued about** for centuries. | 0 |
+| go through ... | 经历... | the building process **went through** many different stages | 0 |
 | hold a place in ... | 在...中占有一席之地 | Few monuments **hold a place in** human history as significant as that of the Step Pyramid | 0 |
 | hold interest for ... | 对 ... 有吸引力 | The pyramids are the most famous monuments of ancient Egypt and still **hold enormous interest for** people in the present day. | 1 |
 | become linked with ... | 与...联系在一起; 与...紧密相连 | have **become linked with** the country | 0 |
@@ -41,10 +41,10 @@ Egyptologist Miroslav Verner writes, 'Few monuments <u>hold a place in</u> human
 | constitute a milestone in ... | 构成...的里程碑; 成为...的重要节点 | this pyramid complex **constitutes a milestone in** the evolution of monumental stone architecture | 0 |
 | be ringed by ... | 被 ... 环绕 | The wall had 13 false doors cut into it with only one true entrance cut into the south-east corner; the entire wall was then **ringed by** a trench 750 meters long and 40 meters wide. | 0 |
 | be laid to rest | 被安葬 | The burial chamber of the tomb, where the king's body was **laid to rest**, was dug beneath the base of the pyramid, surrounded by a vast maze of long tunnels that had rooms off them to discourage robbers. | 0 |
-| be inscribed with ... | 刻有...; 铭刻着... | They **are inscribed with** the names of rulers from the First and Second Dynasties of Egypt | 0 |
-| be incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
 | be thought to ... | 被认为...; 据信... | Djoser **is thought to** have reigned for 19 years | 0 |
 | be supposed to ... | 本应 ...; 应该 ... | There is no agreement among scholars and archaeologists on why the vessels were placed in the tomb of Djoser or what they were **supposed to** represent. | 0 |
+| be inscribed with ... | 刻有...; 铭刻着... | They **are inscribed with** the names of rulers from the First and Second Dynasties of Egypt | 0 |
+| be incorporated into ... | 被并入 ... | The false doors and the trench were **incorporated into** the complex to discourage unwanted visitors. | 1 |
 | honor one's predecessors | 纪念先人; 致敬前辈 | given a 'proper burial' by Djoser in his pyramid to **honor his predecessors** | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |

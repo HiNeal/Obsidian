@@ -15,7 +15,7 @@ The Banda Islands were ruled by local sultans who <u>insisted on maintaining</u>
 Then, in 1770, a Frenchman named Pierre Poivre successfully ==smuggled== nutmeg plants to safety in ==Mauritius==, an island off the coast of Africa. Some of these were later exported to the Caribbean where they ==thrived==, especially on the island of Grenada. Next, in 1778, a ==volcanic== eruption in the Banda region caused a ==tsunami== that <u>wiped out</u> half the nutmeg ==groves==. Finally, in 1809, the British returned to Indonesia and seized the Banda Islands <u>by force</u>. They returned the islands to the Dutch in 1817, <u>but not before transplanting</u> hundreds of nutmeg ==seedlings== to plantations in several locations across southern Asia. The Dutch nutmeg monopoly was over.
 
 Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New Guinea and Sri Lanka, and world nutmeg production <u>is estimated to</u> average between 10,000 and 12,000 tonnes per year.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

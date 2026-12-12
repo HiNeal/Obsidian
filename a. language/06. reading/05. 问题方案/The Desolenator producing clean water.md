@@ -17,7 +17,7 @@ E  The device is aimed at <u>a wide variety of</u> users - from homeowners in t
 F  Prices will ==vary== according to where it is bought. In the developing world, the price will depend on what deal aid organisations can ==negotiate== . In developed countries, it is likely to <u>come in at</u> $1,000 (£685) a unit , said Janssen. 'We are a ==venture== with a social mission. We <u>are aware that</u> the product we have ==envisioned== is mainly <u>finding application in</u> the developing world and ==humanitarian== sector and that this is the way we will ==proceed== . We do realise, though, that to be a ==viable== company there is a <u>bottom line</u> to keep in mind,' he says. 
 
 G  The company itself <u>is based at</u> Imperial College London, although Janssen, its chief ==executive==, still lives in the UAE. It has raised £340,000 in funding so far. Within two years, he says, the company aims to be selling 1,000 units a month , mainly in the humanitarian field. They are expected to be sold in areas such as Australia, northern Chile, Peru, Texas and California.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

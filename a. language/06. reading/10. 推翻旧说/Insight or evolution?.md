@@ -25,7 +25,7 @@ The Law of Effect was ==advanced== by psychologist Edward Thorndike in 1898, som
 Of course, the origin of human innovation demands much further study. In particular, the ==provenance== of the raw material on which the Law of Effect ==operates== is <u>not as</u> clearly known as that of the genetic mutations on which the Law of Natural Selection operates. The generation of novel ideas and behaviors may not be entirely random, but ==constrained== by prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson).
 
 <u>The time seems right for</u> ==abandoning== the naive notions of ==intelligent== design and genius, and for scientifically exploring the true origins of creative behavior.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

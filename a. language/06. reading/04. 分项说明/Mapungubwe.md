@@ -19,7 +19,7 @@ F   Beautifully decorated artefacts made of gold have also been found at Mapun
 G   The kingdom of Mapungubwe was already in decline by the late 13th century, probably because ==overpopulation== placed too much stress on local resources, a situation that may have been brought to a ==crisis== point by <u>a series of</u> droughts. Trade routes may also have shifted northwards. Certainly, the areas that now ==prospered== were to the north, such as Great Zimbabwe.
 
 * palisade: typically a row of closely placed, high vertical wooden or iron posts used as a means of defence
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

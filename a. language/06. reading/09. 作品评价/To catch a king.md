@@ -13,7 +13,7 @@ Charles's adventures after losing the Battle of Worcester hide <u>the uncomforta
 Charles Spencer is the perfect person to pass the story on to a new generation. His ==pacey==, readable ==prose== steers ==deftly== clear of modern ==idioms== and ==elegantly== <u>brings to life</u> the details of the great tale. He has ==even-handed== <u>sympathy for</u> both the fugitive king and the ==fierce== ==republican== ==regime== that hunted him, and he ==succeeds== in his desire to ==explore== far more of the background of the story than previous books <u>on the subject</u> have done. Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be reason alone to read *To Catch a King*.
 
 The ==tantalising== question left, in the end, is that of what it all meant. Would Charles II have been a different king had these six weeks never happened? The days and nights spent <u>in hiding</u> must have affected him in some way. Did the need to assume disguises, to <u>survive on</u> wit and charm alone, to use ==trickery== and ==subterfuge== to escape from tight corners help form him? This is the one area where the book doesn't quite hit the mark. Instead its depiction of Charles II in his final years as an ==ineffective==, pleasure-loving ==monarch== doesn't do justice to the man (neither is it ==accurate==), or to <u>the complexity of</u> his character. But this one niggle aside, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they have a ==treat== in store.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

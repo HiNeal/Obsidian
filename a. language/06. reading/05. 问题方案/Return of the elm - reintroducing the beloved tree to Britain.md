@@ -19,7 +19,7 @@ F   Any <u>prospect of</u> the elm returning <u>relies heavily on</u> trees be
 G   All of this <u>raises questions of</u> social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native - are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more ==wary==. 'On the face of it, it seems like a good idea,' says Elliot. The problem, he suggests, is that, 'You're ==replacing== a native species with a ==horticultural== ==analogue==*. You're effectively cloning.' There's also <u>the risk of</u> introducing new diseases. <u>Rather than</u> plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently. 'Sometimes the best thing you can do is just give nature time to recover ... <u>over time</u>, you might get resistance,' says Elliot.
 
 * horticultural analogue: a cultivated plant species that is genetically similar to an existing species
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

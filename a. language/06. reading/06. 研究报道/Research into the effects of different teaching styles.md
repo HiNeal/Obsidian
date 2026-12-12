@@ -17,7 +17,7 @@
 (H) Beginning with Withall's work in 1949, there was much greater interest in interaction within the classroom. Withall used the term 'social-emotional climate' to describe the emotional tone created <u>as a result of</u> face-to-face interaction in groups, and, like many who followed him, ==concentrated== his analysis of this climate on the study of teachers' verbal behavior. Withall also <u>made efforts towards</u> increasing the reliability of analyses, and this important pioneering work in the development of classroom observation methodology was followed by many others during the 1950s.
 
 (I) Partly because of the disappointing results of the teacher-effectiveness research, and partly because of the general neglect in earlier work of the variables of actual classroom behavior, the decade 1960–70 produced a large number of studies of classroom processes, based on observation of teachers at work.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

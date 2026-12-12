@@ -17,7 +17,7 @@
 (G) The first attempt to manufacture graphite sticks from powdered graphite was in Nuremberg, Germany, in 1662, using <u>a mixture of</u> graphite together with the elements ==sulphur== and ==antimony==.
 
 (H) Today, pencils are manufactured around the world, using graphite from a ==number== of sources. Most manufacturers use a mix of graphite and clay as the core of their pencils. Each of these ==substances== <u>is ground into</u> a fine powder, which <u>goes on to</u> be cleaned in order to remove any ==impurities==. After the two types of powders have been dried, they are mixed ==together== using water. The amount of clay added to the mixture depends on how hard the pencil <u>is intended to</u> be — higher proportions of clay will make the pencil harder — and the amount of time spent grinding the mixture determines the quality of the core. The graphite-clay mixture is then shaped into long sticks, and after drying these are heated in a kiln to 1,200°C. In the next step in the process, the graphite-clay sticks <u>are immersed in</u> melted wax, which is absorbed into the mixture and helps to make it write more smoothly. In the next stage, the manufacturers use thin ==planks== of cedar wood or juniper wood. Several long parallel ==grooves== are cut into the planks, and the graphite-clay sticks are inserted into these. A second plank which has been prepared <u>in the same way</u> is then glued on top. The whole ==assembly== is then cut into separate pencils. The outside may then be ==varnished==, retaining the natural colour of the wood, or painted in different colours.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

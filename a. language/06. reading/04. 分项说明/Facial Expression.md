@@ -17,7 +17,7 @@ F Ekman’s work on facial expressions had its starting point in the work of psy
 G While the isolated South Fore people could identify emotions <u>with the same</u> accuracy as the non-isolated control group, problems <u>associated with</u> the study include the fact that both fear and surprise were constantly misidentified. The study concluded that certain facial expressions ==correspond== to particular emotions and can not be covered, <u>regardless of</u> cultural background, and regardless of whether or not the culture has been isolated or exposed to the mainstream.
 
 H Expressions Ekman found to be universal included those indicating ==anger==, disgust, fear, joy, sadness, and surprise (note that none of these emotions has a ==definitive== social ==component==, such as shame, pride, or ==schadenfreude==). Findings on ==contempt== (which is social) are less clear, though there is at least some <u>preliminary evidence that</u> this emotion and its expression are universally ==recognized==. This may suggest that the facial expressions <u>are largely related to</u> the mind and each parts on the face can express specific emotion.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

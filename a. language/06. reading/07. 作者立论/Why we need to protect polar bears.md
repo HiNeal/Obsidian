@@ -17,7 +17,7 @@ In other studies, such as one by Alison Ames in 2008, polar bears showed ==delib
 <u>As for</u> emotions, while the evidence is once again anecdotal, many bears have been seen to <u>hit out at</u> ice and snow - seemingly out of frustration - when they have just missed out on a kill. Moreover, polar bears can form unusual relationships with other species, including playing with the dogs used to pull sleds in the Arctic. ==Remarkably==, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas to the point where they even swim together. This is even more ==astonishing== since polar bears <u>are known to</u> actively hunt humans in the wild.
 
 If climate change were to lead to their ==extinction==, this would mean <u>not only</u> the loss of potential ==breakthroughs== in human medicine, but more importantly, the disappearance of an intelligent, ==majestic== animal.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

@@ -23,7 +23,7 @@ Bellerby's father finally did receive his eightieth birthday present, ==albeit==
 * cartographer: someone involved in the science or practice of drawing maps
 
  plaster of Paris: a quick-setting plaster consisting of a fine white powder that hardens when moistened and allowed to dry
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

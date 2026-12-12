@@ -11,7 +11,7 @@
 (E) Additional theories suggest that either Verica, a British king of the Roman Empire in the years ==preceding== the Claudian ==invasion==, was the owner of the palace, or Tiberius Claudius Catuarus, following the recent discovery of a gold ring belonging to him. The palace ==outlasted== the original owner, whoever he was, and was ==extensively== re-planned early in the 2nd century AD and <u>subdivided into</u> a series of smaller apartments. Further redevelopment was begun in the late 3rd century AD, but these alterations were incomplete when the north wing was destroyed in a fire in around 270 AD. The damage was too great to repair, and the palace was abandoned and later ==dismantled==.
 
 (F) A modern museum has been built by the Sussex Archaeological Society, ==incorporating== most of the visible remains, including one wing of the palace. The gardens have been ==replanted== using ==authentic== plants from the Roman period.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

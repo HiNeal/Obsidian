@@ -13,7 +13,7 @@
 (F) Alejandro Estrada, an ecologist at Estación de Biología Los Tuxtlas in Veracruz, Mexico, has been studying the ecology of a group of howler monkeys that thrive in a habitat totally altered by humans: a cacao plantation in Tabasco State, Mexico. Cacao plants need shade to grow, so 40 years ago the owners of Cholula Cacao Farm planted figs, monkey-pod and other tall trees to form a protective ==canopy== over their crop. The howlers moved in about 25 years ago after nearby forests were cut. This strange habitat seems to support about <u>as many monkeys as</u> would <u>a same-sized patch</u> of wild forest. The howlers eat the leaves and fruit of the shade trees, leaving the valuable cacao ==pods== alone.
 
 (G) Estrada believes the monkeys bring ==under-appreciated== benefits to such plantations, ==dispersing== the seeds of fruits such as fig and other shade trees, and ==fertilising== the soil. Spider monkeys also <u>forage for</u> fruit here, though they need nearby areas of forest to survive in the long term. He hopes that farmers will begin to see the advantages of <u>associating with</u> wild monkeys, which could include potential ==ecotourism== projects. 'Conservation is usually viewed as <u>a conflict between</u> farming practices and the need to preserve nature,' Estrada says. 'We're <u>moving away from</u> that vision and beginning to consider ways in which commercial activities may become <u>a tool for</u> the conservation of primates in ==human-modified== ==landscapes==.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

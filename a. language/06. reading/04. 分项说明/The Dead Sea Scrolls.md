@@ -15,26 +15,26 @@ The writing on the Dead Sea Scrolls is mostly <u>in black or ==occasionally== re
 Some of the Dead Sea Scrolls have been on interesting journeys. In 1948, a Syrian Orthodox ==archbishop== known as Mar Samuel ==acquired== four of the original seven scrolls from a Jerusalem ==shoemaker== and part-time <u>antiquity dealer</u>, paying less than $100 for them. He then travelled to the United States and unsuccessfully offered them to <u>a number of</u> universities, including Yale. Finally, in 1954, he <u>placed an advertisement</u> in the business newspaper The Wall Street Journal - <u>under the ==category==</u> '==Miscellaneous== Items for Sale' - that <u>read</u>: 'Biblical Manuscripts <u>dating back to</u> at least 200 B.C. are <u>for sale</u>. This would be an ideal gift to an educational or <u>religious ==institution==</u> by an individual or group.' Fortunately, Israeli archaeologist and ==statesman== Yigael Yadin <u>negotiated their purchase</u> and brought the scrolls back to Jerusalem, where they <u>remain to this day</u>.
 
 In 2017, researchers from the University of Haifa ==restored== and ==deciphered== one of the last untranslated scrolls. The university's Eshbal Ratson and Jonathan Ben-Dov <u>spent one year ==reassembling==</u> the 60 fragments that make up the scroll. Deciphered from <u>a band of</u> coded text on parchment, the find <u>provides insight into</u> the ==community== of people who wrote it and the 364-day calendar they would have used. The scroll ==names== celebrations that indicate <u>shifts in seasons</u> and ==details== two yearly religious events known from another Dead Sea Scroll. Only one more known scroll <u>remains untranslated</u>.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the passage of time | 时间的流逝 | Known as the Copper Scroll, this curious document features letters chiselled onto metal - perhaps, as some have theorized, to better withstand **the passage of time**. | 1 |
 | scholarly debate | 学术争论 | The origin of the Dead Sea Scrolls, which were written around 2,000 years ago between 150 BCE and 70 CE, is still the subject of **scholarly debate** even today. | 1 |
+| antiquity dealer | 古董商; 文物商人 | acquired four of the original seven scrolls from a Jerusalem shoemaker and part-time **antiquity dealer** | 0 |
+| shifts in seasons | 季节更替; 季节变化 | The scroll names celebrations that indicate **shifts in seasons** | 0 |
+| the only exception | 唯一的例外 | **The only exception** is the scroll numbered 3Q15 | 0 |
+| the passage of time | 时间的流逝 | Known as the Copper Scroll, this curious document features letters chiselled onto metal - perhaps, as some have theorized, to better withstand **the passage of time**. | 1 |
 | the prevailing theory | 主流理论; 普遍看法 | According to **the prevailing theory**, they are the work of a population | 0 |
+| sectarian regulations | 教派规章; 宗派规定 | Along with biblical texts, the scrolls include documents about **sectarian regulations** and religious writings | 0 |
+| religious institution | 宗教机构 | This would be an ideal gift to an educational or **religious institution** by an individual or group. | 0 |
+| translation of A into B | A的B语译本; 将A译成B的译本 | In addition, several texts feature **translations of** the Hebrew Bible **into** Greek. | 0 |
+| a combination of A and B | A与B的组合 | which was created out of **a combination of** copper **and** tin | 0 |
+| a band of ... | 一条...; 一长条... | Deciphered from **a band of** coded text on parchment, the find provides insight into the community | 0 |
+| the work of ... | ...的作品; ...的手笔 | According to the prevailing theory, they are **the work of** a population | 0 |
 | the origin of ... | ...的起源; ...的由来 | **The origin of** the Dead Sea Scrolls, which were written around 2,000 years ago | 0 |
 | the subject of ... | ...的主题; ...的对象 | is still **the subject of** scholarly debate even today | 0 |
-| an early form of ... | ...的早期形式; 早期的... | or **an early form of** paper called 'papyrus' | 0 |
-| a combination of A and B | A与B的组合 | which was created out of **a combination of** copper **and** tin | 0 |
-| the work of ... | ...的作品; ...的手笔 | According to the prevailing theory, they are **the work of** a population | 0 |
 | a collection of ... | 一批...; 一系列... | entered the cave and stumbled across **a collection of** large clay jars | 0 |
-| the only exception | 唯一的例外 | **The only exception** is the scroll numbered 3Q15 | 0 |
-| shifts in seasons | 季节更替; 季节变化 | The scroll names celebrations that indicate **shifts in seasons** | 0 |
-| translation of A into B | A的B语译本; 将A译成B的译本 | In addition, several texts feature **translations of** the Hebrew Bible **into** Greek. | 0 |
-| sectarian regulations | 教派规章; 宗派规定 | Along with biblical texts, the scrolls include documents about **sectarian regulations** and religious writings | 0 |
-| antiquity dealer | 古董商; 文物商人 | acquired four of the original seven scrolls from a Jerusalem shoemaker and part-time **antiquity dealer** | 0 |
-| religious institution | 宗教机构 | This would be an ideal gift to an educational or **religious institution** by an individual or group. | 0 |
-| a band of ... | 一条...; 一长条... | Deciphered from **a band of** coded text on parchment, the find provides insight into the community | 0 |
+| an early form of ... | ...的早期形式; 早期的... | or **an early form of** paper called 'papyrus' | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -42,26 +42,29 @@ In 2017, researchers from the University of Haifa ==restored== and ==deciphered=
 | stumble across ... | 偶然发现...; 无意中碰到... | entered the cave and **stumbled across** a collection of large clay jars | 0 |
 | make up ... | 构成...; 组成... | together they **make up** between 800 and 900 manuscripts | 0 |
 | fall out of use | 逐渐不再使用 | The majority of the texts on the Dead Sea Scrolls are in Hebrew, with some fragments written in an ancient version of its alphabet thought to have **fallen out of use** in the fifth century BCE. | 0 |
+| date back to ... | 追溯至...; 始于... | Biblical Manuscripts **dating back to** at least 200 B.C. are for sale | 0 |
+| rescue A from B | 从B中抢救/救出A | the treasure belonged to local people, or was **rescued from** the Second Temple before its destruction | 0 |
 | provide insight into ... | 提供对 ... 的深刻见解 | Deciphered from a band of coded text on parchment, the find **provides insight into** the community of people who wrote it and the 364-day calendar they would have used. | 0 |
-| be made of ... | 由...制成; 用...制作 | the scrolls themselves **are** nearly all **made of** either parchment (animal skin) | 0 |
 | word of ... spread | ……的消息传开 | **Word of** the find **spread**, and Bedouins and archaeologists eventually unearthed tens of thousands of additional scroll fragments | 0 |
+| be made of ... | 由...制成; 用...制作 | the scrolls themselves **are** nearly all **made of** either parchment (animal skin) | 0 |
 | be known as ... | 被称为……; 以……身份著称 | The area **was known as** Judea at that time / **Known as** the Copper Scroll | 0 |
 | be dated to ... | 测定年代为...; 追溯至... | this copy, **dated to** the first century BCE, is considered the earliest biblical manuscript | 0 |
 | be located on ... | 坐落于...; 位于...之上 | near the ancient settlement of Qumran, **located on** the northwest shore of the Dead Sea | 0 |
-| date back to ... | 追溯至...; 始于... | Biblical Manuscripts **dating back to** at least 200 B.C. are for sale | 0 |
 | be created out of ... | 由...制成; 用...打造 | the scroll numbered 3Q15, which **was created out of** a combination of copper and tin | 0 |
-| place an advertisement | 登广告; 刊登广告 | Finally, in 1954, he **placed an advertisement** in the business newspaper The Wall Street Journal | 0 |
-| read: '...' | （文字、告示等）写着…… | he placed an advertisement in the business newspaper The Wall Street Journal ... that **read**: 'Biblical Manuscripts...' | 0 |
-| negotiate the purchase (of ...) | 洽谈购买…… | Yigael Yadin **negotiated their purchase** and brought the scrolls back to Jerusalem | 0 |
-| rescue A from B | 从B中抢救/救出A | the treasure belonged to local people, or was **rescued from** the Second Temple before its destruction | 0 |
 | remain to this day | 留存至今; 延续至今 | brought the scrolls back to Jerusalem, where they **remain to this day**. | 0 |
+| read: '...' | （文字、告示等）写着…… | he placed an advertisement in the business newspaper The Wall Street Journal ... that **read**: 'Biblical Manuscripts...' | 0 |
+| place an advertisement | 登广告; 刊登广告 | Finally, in 1954, he **placed an advertisement** in the business newspaper The Wall Street Journal | 0 |
+| negotiate the purchase (of ...) | 洽谈购买…… | Yigael Yadin **negotiated their purchase** and brought the scrolls back to Jerusalem | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| for sale | 待售; 出售 | Biblical Manuscripts dating back to at least 200 B.C. are **for sale**. | 0 |
 | in addition | 此外 | **In addition**, several texts feature translations of the Hebrew Bible into Greek. | 0 |
 | in existence | 存在的 | The only entire book of the Hebrew Bible preserved among the manuscripts from Qumran is Isaiah; this copy, dated to the first century BCE, is considered the earliest biblical manuscript still **in existence**. | 0 |
 | to begin with | 本来就（不……）; 从一开始就 | According to various hypotheses, the treasure belonged to local people, or was rescued from the Second Temple before its destruction or never existed **to begin with**. | 0 |
 | for safekeeping | 为妥善保管 | Using an unconventional vocabulary and odd spelling, it describes 64 underground hiding places that supposedly contain riches buried **for safekeeping**. | 0 |
+| for a small sum | 以一小笔钱; 低价 | they were sold **for a small sum** to a local antiquities dealer | 0 |
+| in black / red ink | 用黑/红墨水 | The writing on the Dead Sea Scrolls is mostly **in black or occasionally red ink** | 0 |
 | except for ... | 除 ... 之外（排除例外） | The Dead Sea Scrolls include fragments from every book of the Old Testament of the Bible **except for** the Book of Esther. | 0 |
 | along with ... | 除...之外; 连同...一起 | **Along with** biblical texts, the scrolls include documents about sectarian regulations | 0 |
 | according to ... | 根据...; 按照... | **According to** the prevailing theory, they are the work of a population | 0 |
@@ -70,23 +73,20 @@ In 2017, researchers from the University of Haifa ==restored== and ==deciphered=
 | dozens of ... | 几十个 ... | One of the most intriguing manuscripts from Qumran, this is a sort of ancient treasure map that lists **dozens of** gold and silver caches. | 0 |
 | a number of ... | 许多...; 若干... | unsuccessfully offered them to **a number of** universities, including Yale | 0 |
 | the majority of ... | 大多数...; ...中的大部分 | **The majority of** the texts on the Dead Sea Scrolls are in Hebrew | 0 |
-| for sale | 待售; 出售 | Biblical Manuscripts dating back to at least 200 B.C. are **for sale**. | 0 |
-| a sort of ... | 一种……; 某种…… | this is **a sort of** ancient treasure map | 0 |
-| for a small sum | 以一小笔钱; 低价 | they were sold **for a small sum** to a local antiquities dealer | 0 |
-| tens of thousands of ... | 数以万计的...; 成千上万的... | unearthed **tens of thousands of** additional scroll fragments from 10 nearby caves | 0 |
 | under the category ... | 在……类别/栏目下 | **under the category** 'Miscellaneous Items for Sale' | 0 |
-| in black / red ink | 用黑/红墨水 | The writing on the Dead Sea Scrolls is mostly **in black or occasionally red ink** | 0 |
+| a sort of ... | 一种……; 某种…… | this is **a sort of** ancient treasure map | 0 |
+| tens of thousands of ... | 数以万计的...; 成千上万的... | unearthed **tens of thousands of** additional scroll fragments from 10 nearby caves | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | spend AAA doing BBB | 花费AAA做BBB | **spent** one year **reassembling** the 60 fragments that make up the scroll | 0 |
+| remain + adj. / 过去分词 | 仍然处于某种状态 | Only one more known scroll **remains untranslated**. | 0 |
+| 数量/代词 + of which/whom | 其中的……（引导非限制性定语从句） | stumbled across a collection of large clay jars, **seven of which** contained scrolls with writing on them. | 0 |
 | what is now known as ... | 如今被称为...的地方; 现今名为...的... | in **what is now known as** the West Bank | 0 |
 | it soon became clear that ... | 很快便显而易见...; 不久就清楚地表明... | **It soon became clear that** this was one of the greatest archaeological discoveries ever made. | 0 |
-| either AAA or BBB | 要么AAA要么BBB; 不是AAA就是BBB | made of **either** parchment (animal skin) **or** an early form of paper | 0 |
 | be thought to do / to have done | 被认为……; 被认为曾经…… | and the people **are thought to have** belonged to a group called the Essenes | 0 |
-| 数量/代词 + of which/whom | 其中的……（引导非限制性定语从句） | stumbled across a collection of large clay jars, **seven of which** contained scrolls with writing on them. | 0 |
 | one of the + 最高级 + n. + ever + 过去分词 | 有史以来最……的……之一 | It soon became clear that this was **one of the greatest archaeological discoveries ever made**. | 0 |
-| remain + adj. / 过去分词 | 仍然处于某种状态 | Only one more known scroll **remains untranslated**. | 0 |
+| either AAA or BBB | 要么AAA要么BBB; 不是AAA就是BBB | made of **either** parchment (animal skin) **or** an early form of paper | 0 |
 
 # 单词
 

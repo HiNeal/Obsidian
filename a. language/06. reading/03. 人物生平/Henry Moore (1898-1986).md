@@ -25,7 +25,7 @@ In 1944, Harlow, a town near London, offered Moore a ==commission== for a sculpt
 ==Critics== who had begun to think that Moore had become less ==revolutionary== <u>were proven wrong</u> by the appearance, in 1950, of the first of Moore's series of standing figures in bronze, with their ==harsh== and ==angular== ==pierced== forms and ==distinct== impression of ==menace==. Moore also ==varied== his subject matter in the 1950s with <u>such works as</u> *Warrior with Shield* and *Falling Warrior*. These were ==rare== examples of Moore's use of the male figure and ==owe== something to his visit to Greece in 1951, when he <u>had the opportunity to</u> study ancient works of art.
 
 <u>In his final years</u>, Moore created the Henry Moore Foundation to promote art appreciation and to display his work. Moore was the first modern English sculptor to achieve international ==critical== ==acclaim== and he <u>is still regarded as</u> one of the most important sculptors of the 20th century.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

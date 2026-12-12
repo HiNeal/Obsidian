@@ -17,7 +17,7 @@
 (G) These challenges are most ==keenly== ==felt== <u>in the area of</u> the ==temporary== exhibition. Entrance to the NGV permanent collection is now free, so the NGV needs something to keep the paying public coming back. The answer lies in the international ‘==blockbuster==’ exhibition. The Impressionists, for example, ==netted== a total of 380,000 visitors, making it one of the most popular exhibitions in Australian history. There has also been, <u>it needs to be said</u>, a ==commendable== attempt to ==leaven== the international masterpieces with selected highlights from the permanent collection. Overall, though, <u>the prevalence of</u> these ‘==rental==’ blockbusters <u>cannot but</u> help introduce a certain ‘<u>off the rack</u>’ feeling to the institution’s exhibition programme. More importantly perhaps, they clearly <u>narrow the options for</u> other ==worthy== but less ==glamorous== projects, and they <u>take energy away from</u> the ==curators==’ potential to do further work on and around the permanent collection itself.
 
 (H) Yet the show must go on, and shows can’t exist without the public. Even the most ==adroit== organisation, as the NGV ==assuredly== is, needs to be able to ==juggle== numerous, often <u>conflicting priorities</u>: the need to advance ==scholarship==, <u>on the one hand</u>, ==versus== <u>the imperative of</u> ==access== <u>on the other</u>; the need to introduce audiences to new areas, versus the necessity of ==luring== them in with ==instant== <u>brand recognition</u>. Nobody said it was going to be easy, and the effect of too much innovation in museums can be ==disastrous==.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

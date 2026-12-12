@@ -13,7 +13,7 @@ Merchant ships were built to ==transport== lots of ==cargo== <u>over long distan
 The cargo on merchant ships included <u>raw materials</u> (e.g. iron bars, ==copper==, ==marble== and ==granite==), and agricultural products (e.g. ==grain== from Egypt's Nile valley). During the ==Empire==, Rome was a huge city by ancient standards of about one million ==inhabitants==. Goods from all over the world would come to the city through the port of Pozzuoli situated west of the ==bay== of Naples in Italy and through the ==gigantic== port of Ostia situated <u>at the mouth of</u> the Tiber River. Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would ==drag== them to the ==quay==.
 
 The time of travel along the many sailing routes could <u>vary widely</u>. ==Navigation== in ancient Rome <u>did not rely on</u> sophisticated instruments such as ==compasses== but on experience, local knowledge and ==observation== of <u>natural phenomena</u>. <u>In conditions of</u> good ==visibility==, seamen in the Mediterranean often had the mainland or islands in sight, which <u>greatly facilitated</u> navigation. They sailed by noting their position relative to <u>a succession of</u> recognisable landmarks. When weather conditions were not good or where land was no longer visible, Roman ==mariners== estimated directions from the pole star or, with less accuracy, from the Sun at noon. They also estimated directions relative to the wind and ==swell==. Overall, shipping in ancient Roman times ==resembled== shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

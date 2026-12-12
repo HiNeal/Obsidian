@@ -19,7 +19,7 @@ And some farmers are already planting huarangos. Alberto Benevides, owner of Ica
 But even if Whaley can convince the local people to <u>fall in love with</u> the huarango again, there is still <u>the threat of</u> the larger farms. Some of these cut across the forests and break up the ==corridors== that allow the essential movement of ==mammals==, birds and ==pollen== up and down the narrow forest strip. In the hope of ==counteracting== this, he's persuading farmers to let him plant forest corridors on their land. He believes the extra woodland will also benefit the farms by reducing their water usage through a lowering of ==evaporation== and providing <u>a refuge for</u> bio-control insects.
 
 'If we can record ==biodiversity== and see how it all works, then we're in a good position to move on from there. Desert habitats can reduce down to very little,' Whaley explains. 'It's not like a rainforest that needs to have this huge ==expanse==. Life has always been confined to corridors and islands here. If you just have a few trees left, the population can grow up quickly because it's used to exploiting water when it arrives.' He <u>sees his project as</u> a model that <u>has the potential to</u> <u>be rolled out</u> across other arid areas around the world. 'If we can do it here, in the most fragile system on Earth, then that's a real message of hope for lots of places, including Africa, where there is drought and they just <u>can't afford to</u> wait for rain.'
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

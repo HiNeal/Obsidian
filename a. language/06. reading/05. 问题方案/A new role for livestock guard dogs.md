@@ -17,7 +17,7 @@ E    Looking at all the published evidence, Bethany Smith at Nottingham Trent 
 F    Another concern is whether there may be unintended ecological effects of using guard dogs. Studies suggest that reducing deaths of one type of predator may <u>have a negative impact on</u> other species. The ==extent== of this problem isn't known, but the consequences are clear in Namibia. Cheetahs aren't the only species that cause sheep and goat losses there: other predators also attack livestock. In 2015, researchers reported that <u>in spite of</u> the impact farmers obtaining guard dogs had on cheetahs, the number of ==jackals== killed by dogs and people actually increased. Guard dogs have other ecological impacts too. They have been found to spread diseases to wild animals, including endangered Ethiopian wolves. They may also compete with other ==carnivores== for food. And by creating a 'landscape of fear', their mere presence can influence the behaviour of prey animals.
 
 G    The evidence so far, however, ==indicates== that these consequences aren't always negative. Guard dogs can deliver unexpected benefits by <u>protecting vulnerable wildlife from</u> predators. For example, their presence has been found to protect birds which build their ==nests== on the ground in fields, where foxes would normally ==raid== them. Indeed, Australian researchers are now using dogs to enhance ==biodiversity== and create ==refuges== for species <u>threatened by</u> predation. So if we can get this right, there may be <u>a bright future for</u> guard dogs in ==promoting== ==harmonious== ==coexistence== between humans and wildlife.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

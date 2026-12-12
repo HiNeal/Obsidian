@@ -15,69 +15,69 @@
 (G) One such ==force==, which is often suggested, is known as <u>the principle of ease</u>. We are all naturally lazy, it is argued, and so we tend to <u>take short cuts in</u> the movements of our <u>speech organs</u>, to <u>replace</u> movements <u>calling for</u> great accuracy or energy <u>by</u> less demanding ones, to ==omit== sounds if they are not <u>essential for</u> understanding, and so on. For example, the word ==scant== was once skamt, but the m has been changed to n <u>under the influence of</u> the following t. An <u>economy of effort</u> has thereby been achieved, because n and t are ==articulated== in the same place (with <u>the tip of the tongue</u> against the teeth-ridge), whereas m is articulated elsewhere (with the two lips). The change from skamt to scant would be an example of ==assimilation==, which is a very common kind of change. Assimilation is the changing of a sound under the influence of a neighbouring sound.
 
 (H) Assimilation is not the only way in which we change our pronunciation in order to <u>reduce effort</u>. A sound may <u>come to</u> be pronounced less ==energetically==, wherever it occurs: the English r and h sounds are undoubtedly pronounced much less ==vigorously== now than they were a thousand years ago. In some positions a sound may disappear altogether. <u>At one time</u> the t was pronounced in words like ==castle== and Christmas, and the g in words like ==gnat== and ==gnaw==. Sometimes a whole syllable is <u>dropped out</u> if it occurs <u>twice running</u>. A modern example is ==temporary==, which in Britain is pronounced as if it were tempory.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | net change | 净变化 | there will be no **net change** in the language | 0 |
-| random variation | 随机变异 | some **random variations** to be selected at the expense of others | 0 |
-| economy of effort | 省力; 节约精力 | An **economy of effort** has thereby been achieved | 0 |
-| the principle of ease | 省力原则 | One such force, which is often suggested, is known as **the principle of ease** | 0 |
-| changes of various kinds | 各种各样的变化 | All living languages undergo **changes of various kinds** | 0 |
-| distinguishing characteristics | 显著特征; 辨别性特点 | perhaps by exaggerating its **distinguishing characteristics** | 0 |
-| speech organs | 发音器官 | take short cuts in the movements of our **speech organs** | 0 |
-| the tip of the tongue | 舌尖 | with **the tip of the tongue** against the teeth-ridge | 0 |
 | earlier age | 早期时代 | give us a very good idea of the pronunciation of an **earlier age** | 0 |
+| speech organs | 发音器官 | take short cuts in the movements of our **speech organs** | 0 |
 | earlier times | 早期时期; 古代 | sources of evidence for the pronunciations of **earlier times** | 0 |
 | mother tongue | 母语 | We learn our **mother tongue** very thoroughly | 0 |
 | landed gentry | 有产绅士阶层; 乡绅 | their steady infiltration upwards into the ranks of the **landed gentry** | 0 |
+| random variation | 随机变异 | some **random variations** to be selected at the expense of others | 0 |
+| economy of effort | 省力; 节约精力 | An **economy of effort** has thereby been achieved | 0 |
 | stratified society | 阶层分化的社会; 等级社会 | In a **stratified society**, the important thing about a fashion is that it is exclusive | 0 |
+| the principle of ease | 省力原则 | One such force, which is often suggested, is known as **the principle of ease** | 0 |
+| the tip of the tongue | 舌尖 | with **the tip of the tongue** against the teeth-ridge | 0 |
+| changes of various kinds | 各种各样的变化 | All living languages undergo **changes of various kinds** | 0 |
+| distinguishing characteristics | 显著特征; 辨别性特点 | perhaps by exaggerating its **distinguishing characteristics** | 0 |
 | the ranks of ... | ...的阶层; ...的行列 | their steady infiltration upwards into **the ranks of** the landed gentry | 0 |
 | sources of evidence for ... | ...的证据来源 | We have various **sources of evidence for** the pronunciations of earlier times | 0 |
 
 | 动作 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
+| move on | 转向新事物; 继续前进 | as soon as the fashion has penetrated to a lower social group, it’s time to **move on** | 0 |
 | call for ... | (去)接; **需要**; (公开)要求, 呼吁<br><br>**区分**：人作主语 → 呼吁/公开要求；事作主语 → 需要（≈ require） | to replace movements **calling for** great accuracy or energy by less demanding ones<br>Protesters **called for** a ban.（抗议者呼吁颁布禁令。）<br>I'll **call for** you at seven.（我七点来接你。） | 0 |
 | consist of ... | 由...组成; 包括; **表现为... / 实质上是...**<br><br>**注意**：只能用主动（不可用 `is consisted of`）；区分 `consist in`（在于……，强调本质）<br>**词根**：con-(共同) + sist(站立) → 共同站在一起构成 | have been shown to **consist of** the replacement of one style of pronunciation by another style<br>The committee **consists of** ten members.（委员会由十名成员组成。）<br>对比：Happiness **consists in** contentment.（幸福在于知足。） | 0 |
 | catch on | 流行起来 | as soon as the new fashion has really **caught on** they must change to something else | 0 |
+| drop out | 脱落; 省去; 退出 | Sometimes a whole syllable is **dropped out** if it occurs twice running | 0 |
 | play a part in ... | 在...中起作用 | fashion **plays a part in** the process of change | 0 |
 | cancel one another out | 相互抵消 | they will **cancel one another out** | 0 |
 | take short cuts in ... | 在...中走捷径; 在...上图省事 | we tend to **take short cuts in** the movements of our speech organs | 0 |
+| go up or down in the world | 社会地位上升或下降 | When a social group **goes up or down in the world**, its pronunciation will gain or lose prestige | 0 |
 | become second nature to ... | 成为...的第二天性; 对...来说习惯成自然 | acquire a whole set of speech habits which **become second nature to** us | 0 |
+| be shown to do ... | 已被证明...; 经研究表明...<br><br>**结构**：`show` 在学术语境中意为“证明/表明”（≈ prove），`have/has been shown to do` 为现在完成时被动语态，读作“事实证明/研究表明 X 会……” | Some of the changes ... **have been shown to** consist of the replacement of one style of pronunciation by another<br>Smoking **has been shown to** cause cancer.（吸烟已被证明会致癌。）<br>This method **has been shown to** be effective.（这种方法经证明是有效的。） | 0 |
 | be subject to ... | **易受...影响; 易发生...**; 取决于 / 视...而定; 须经...(批准/同意); 受...约束 / 需遵守; 需缴纳 / 适用(税费等)<br><br>**记忆技巧**：把 subject 理解为“臣民、服从者”，A is subject to B 就是“A 得听 B 的 / A 逃不过 B 的影响” | we find that it **is subject to** change<br>Prices **are subject to** change without notice.（价格可能会变动，恕不另行通知。）<br>The deal **is subject to** board approval.（该交易须经董事会批准。）<br>All users **are subject to** our Terms of Service.（所有用户均须遵守我们的服务条款。）<br>Income **is subject to** a 20% tax.（该收入需缴纳 20% 的税。）<br>This area **is subject to** heavy floods.（该地区容易遭受严重洪灾。） | 0 |
+| be essential for ... | 对...至关重要; 对...不可或缺 | to omit sounds if they are not **essential for** understanding | 0 |
+| tend to ... | 倾向于...; 往往会... | in bilingual situations the second language **tends to** be modified | 0 |
+| come to do ... | 逐渐变得...; 开始... | A sound may **come to** be pronounced less energetically | 0 |
 | take place | 发生 | a change that **takes place** in one social group may be imitated by speakers in another group | 0 |
 | reduce effort | 省力 | we change our pronunciation in order to **reduce effort** | 0 |
 | cause dispute | 引发争议; 引起争论 | The changes that have **caused most dispute** are those in pronunciation | 0 |
-| tend to ... | 倾向于...; 往往会... | in bilingual situations the second language **tends to** be modified | 0 |
-| go up or down in the world | 社会地位上升或下降 | When a social group **goes up or down in the world**, its pronunciation will gain or lose prestige | 0 |
-| move on | 转向新事物; 继续前进 | as soon as the fashion has penetrated to a lower social group, it’s time to **move on** | 0 |
-| be essential for ... | 对...至关重要; 对...不可或缺 | to omit sounds if they are not **essential for** understanding | 0 |
-| come to do ... | 逐渐变得...; 开始... | A sound may **come to** be pronounced less energetically | 0 |
-| drop out | 脱落; 省去; 退出 | Sometimes a whole syllable is **dropped out** if it occurs twice running | 0 |
-| be shown to do ... | 已被证明...; 经研究表明...<br><br>**结构**：`show` 在学术语境中意为“证明/表明”（≈ prove），`have/has been shown to do` 为现在完成时被动语态，读作“事实证明/研究表明 X 会……” | Some of the changes ... **have been shown to** consist of the replacement of one style of pronunciation by another<br>Smoking **has been shown to** cause cancer.（吸烟已被证明会致癌。）<br>This method **has been shown to** be effective.（这种方法经证明是有效的。） | 0 |
 
 | 修饰 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | at work | 在起作用; 在运作 | there must be further forces **at work** | 0 |
+| at one time | 曾经; 一度 | **At one time** the t was pronounced in words like castle and Christmas | 0 |
+| at the expense of ... | 以牺牲...为代价 | For some of these random variations to be selected **at the expense of** others | 0 |
 | for which | 对此; 对于这些... | All living languages undergo changes of various kinds, **for which** there are various reasons | 0 |
 | combined with ... | 与...相结合; 加上... | These, **combined with** a knowledge of the mechanism of speech production | 0 |
+| more or less | 或多或少; 大致上 | may be imitated (**more or less** accurately) by speakers in another group | 0 |
+| closely knit | 关系紧密的; 紧密结合的; 团结的<br><br>**结构**：副词 `closely` + 过去分词 `knit`（作形容词用），常写作 `closely-knit` / `close-knit` | if a large and **closely knit** group of people adopt a new language<br>a **closely knit** family / community / team（关系紧密的家庭/社区/团队） | 0 |
 | twice running | 连续两次 | a whole syllable is dropped out if it occurs **twice running** | 0 |
+| a whole set of ... | 一整套 ... | acquire **a whole set of** speech habits which become second nature to us | 0 |
 | over a period of time | 在一段时期内; 随着时间推移 | **over a period of time**, all the long a sounds in a language may change into long o sounds | 0 |
 | under the influence of ... | 在...的影响下 | the m has been changed to n **under the influence of** the following t | 0 |
-| more or less | 或多或少; 大致上 | may be imitated (**more or less** accurately) by speakers in another group | 0 |
-| a whole set of ... | 一整套 ... | acquire **a whole set of** speech habits which become second nature to us | 0 |
-| a certain amount of ... | 一定数量的...; 某种程度的... | even adults show **a certain amount of** random variation in their pronunciation | 0 |
-| at the expense of ... | 以牺牲...为代价 | For some of these random variations to be selected **at the expense of** others | 0 |
-| at one time | 曾经; 一度 | **At one time** the t was pronounced in words like castle and Christmas | 0 |
 | and so | 并且因此; 于是<br><br>**用法**：后可直接接谓语（与前文共用主语，易误读为祈使句），也可接完整分句（相当于 and therefore）；注意与 and so on（等等）区分 | we inevitably carry over some of these speech habits into it, **and so** do not speak it exactly like a native<br>It started to rain, **and so** we went home.（天开始下雨了，于是我们就回家了。） | 0 |
-| closely knit | 关系紧密的; 紧密结合的; 团结的<br><br>**结构**：副词 `closely` + 过去分词 `knit`（作形容词用），常写作 `closely-knit` / `close-knit` | if a large and **closely knit** group of people adopt a new language<br>a **closely knit** family / community / team（关系紧密的家庭/社区/团队） | 0 |
+| a certain amount of ... | 一定数量的...; 某种程度的... | even adults show **a certain amount of** random variation in their pronunciation | 0 |
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | replace AAA by BBB | 用 BBB 取代 AAA; 以 BBB 替换 AAA | to **replace** movements calling for great accuracy or energy **by** less demanding ones | 0 |
+| mark AAA off as BBB | 把 AAA 标示为 BBB; 使 AAA 显得与众不同 | they must change to something else, to **mark** themselves **off as** different | 0 |
 | it is likely that ... | 很可能... | **it is likely that** such substitutions were a result of the great social changes of the period | 0 |
 | mark AAA off from BBB | 把 AAA 与 BBB 区分开来 | social groups use characteristic styles of language to **mark** themselves **off from** other groups | 0 |
-| mark AAA off as BBB | 把 AAA 标示为 BBB; 使 AAA 显得与众不同 | they must change to something else, to **mark** themselves **off as** different | 0 |
 | carry over AAA into BBB | 把 AAA 带入 BBB; 将 AAA 延续到 BBB 中 | we inevitably **carry over** some of these speech habits **into** it | 0 |
 | give AAA a good idea of BBB | 让 AAA 对 BBB 有清楚的了解 | can often **give** us **a very good idea of** the pronunciation of an earlier age | 0 |
 

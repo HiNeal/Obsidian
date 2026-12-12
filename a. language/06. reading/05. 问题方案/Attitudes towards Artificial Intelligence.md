@@ -27,7 +27,7 @@ Another solution may be to ==reveal== more about the algorithms which AI uses an
 F Research suggests that allowing people some <u>control over</u> AI decision-making could also improve trust and <u>enable AI to</u> learn from human experience. For example, one study showed that when people were allowed the freedom to slightly ==modify== an algorithm, they felt more satisfied with its decisions, more likely to believe it was ==superior== and more likely to use it in the future.
 
 We don't need to understand the ==intricate== <u>inner workings of</u> AI systems, but if people are given <u>a degree of</u> responsibility for how they are ==implemented==, they will be more willing to accept AI into their lives.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

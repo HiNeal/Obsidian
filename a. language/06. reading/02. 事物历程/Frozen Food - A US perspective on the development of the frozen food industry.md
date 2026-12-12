@@ -25,7 +25,7 @@ Sales increased in the early 1940s, when World War II gave a ==boost== to the fr
 1950s families were also looking for convenience at mealtimes, so the moment was right for <u>the arrival of</u> the 'TV Dinner'. Swanson Foods was a large, nationally ==recognized== producer of canned and frozen ==poultry==. In 1954, the company ==adapted== some of Birdseye's freezing techniques, and <u>with the help of</u> a clever name and a huge advertising budget, it ==launched== the first 'TV Dinner'. This <u>consisted of</u> frozen turkey, potatoes and vegetables served in the same ==segmented== ==aluminum== ==tray== that was used by airlines. The product was an <u>instant success</u>. Within a year, Swanson had sold 13 million TV dinners. American consumers couldn't ==resist== <u>the combination of</u> a trusted brand name, a single-serving package and the convenience of a meal that could be ready after only 25 minutes in a hot oven. By 1959, Americans were <u>spending $2.7 billion annually on</u> frozen foods, and half a billion of that was spent on ready-prepared meals such as the TV Dinner.
 
 Today, the US frozen food industry <u>has a turnover of</u> over $67 billion annually, with $26.6 billion of that sold to consumers for home consumption. The remaining $40 billion in frozen food sales come through restaurants, ==cafeterias==, hospitals and schools, and that ==represents== a third of the total food service sales.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

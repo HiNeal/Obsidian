@@ -21,7 +21,7 @@ One native bird in New Zealand that has managed to ==survive== <u>the introducti
 (H) The New Zealand Department of Conservation is <u>taking steps to</u> ensure the ==preservation== of New Zealand’s only native owl. The department <u>is involved in</u> measuring the population of moreporks and has put ==transmitters== on a number of birds to ==determine== survival and mortality. As well as being New Zealand’s only native owl, the morepork has ==symbolic== and ==spiritual== importance, so in monitoring the birds <u>it is hoped that</u> the morepork will continue to survive and thrive.
 
 (I) At ==dusk==, the ==melancholy== sound of the morepork can be heard in forests and parks as it calls to other moreporks and claims territory. Its Māori name (ruru) echoes its two-part cry. <u>In the tradition of</u> the Māori people of New Zealand, the morepork, or ruru, was often seen as a careful guardian. A number of sayings referred to the bird’s ==alertness==. As a bird of the night, it <u>was associated with</u> the spirit world. Moreporks were believed to act as messengers to the gods in the heavens, flying along spiritual paths in the sky. They were the ==mediums== used to communicate with the gods. The ==occasional== high, ==piercing== call of the morepork signified bad news, but the lower-pitched and more common “ruru” call ==heralded== good news.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

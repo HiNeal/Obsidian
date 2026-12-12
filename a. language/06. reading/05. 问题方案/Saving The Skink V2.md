@@ -19,7 +19,7 @@
 (I) Getting the public to understand <u>the plight of</u> these creatures is essential. Without public support, their chances are ==slim==. Conservation <u>is as much driven by public opinion as</u> it is by political decisions. In New Zealand, the situation is more pressing than just about anywhere else on the planet because many of its native birds and lizards have simply not evolved to <u>defend themselves against</u> species introduced in the last few hundred years. In the once-isolated islands that form New Zealand, ecosystem collapse didn't happen 5000 years ago or even 500 years ago; it's happening now.
 
 (J) Fortunately, DOC no longer faces these problems alone. The challenge has been taken up by a group of conservationists ==representing== business, science and agriculture. Central Otago Ecological Trust (COET) aims to establish a ==refuge== for the ==reintroduction== of native species. It has identified suitable habitat and, with the generous support of a local farmer with ==grazing== land there, has begun the construction of a mammal-proof fence to protect a 24-hectare area. The recovery programme and COET provide hope that skinks might once again ==flourish==.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

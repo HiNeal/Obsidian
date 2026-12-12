@@ -21,7 +21,7 @@ Sword's team ==brainstormed== <u>potential fixes</u>. Any rule that existed, the
 I decided to email Alva Noë;, a professor at Berkeley University and a baseball fan, for his opinion. "<u>Hardly a day goes by that</u> I don't wake up and <u>run through</u> the reasons that this [robo-umpires] is such a terrible idea," he replied. He later told me, "This is part of <u>a movement to</u> use ==algorithms== to take the hard choices of living out of life." Perhaps he's right. We watch baseball to kill time, not to maximize it. Some players I have met <u>take a dissenting stance toward</u> the robots too, believing that accuracy is not the answer. According to Joe Russo, who plays for a New Jersey team, "With technology, people just want everything to be perfect. That's not reality. I think perfect would be ==weird==. Your teams are always winning, work is always just great, there's always money in your pocket, your car never <u>breaks down</u>. What is there to talk about?"
 
 * strike: a strike is when the batter swings at a ball and misses or when the batter does not swing at a ball that passes through the strike zone.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

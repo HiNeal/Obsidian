@@ -15,7 +15,7 @@
 (G) We now know that elephants can respond to <u>warning calls</u> in the air, but can they detect signals ==transmitted== solely through the ground? To investigate, the research team designed an experiment in 2002 that used electronic devices to send signals through the ground at Mushara. ‘<u>The outcomes of</u> our 2002 study revealed that elephants could indeed sense warning signals through the ground,’ O’ Connell-Rodwell observes.
 
 (H) Last year, an experiment was set up to pursue the problem further. It used three different recordings: the 1994 warning call from Mushara, an anti-predator call recorded by scientist Joyce Poole in Kenya, and a ==made-up== ==warble== tone. ‘The data I’ve observed so far imply that the elephants responded exactly as I expected. However, the fascinating finding is that the ==anti-predator== call from Kenya—<u>unfamiliar to</u> them—<u>caused them to</u> gather, tense up and ==rumble== ==aggressively== as well; but they didn’t always ==flee==. I didn’t expect the results to be that ==clear-cut==.’
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

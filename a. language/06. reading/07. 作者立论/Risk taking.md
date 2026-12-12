@@ -15,7 +15,7 @@ F ==Likewise==, at the national level, and even the global one, institutions ten
 G More complicated are decisions by nations to <u>invest broadly</u> in educational research. Some governmental leaders are ==oblivious== to the risks <u>posed by</u> social ==underinvestment==, because the <u>urgent needs</u> of the present <u>take precedence</u> over actions that would <u>give rise to</u> even more <u>substantial gains</u> in the future. Their attitude is that today’s risks must be ==manageable==, and that tomorrow’s gains are <u>at the very least</u> difficult to measure. Better ==consideration== and <u>decision making</u> for what <u>lies ahead</u> is essential.
 
 H Nevertheless, I <u>confess to</u> being an optimist. My glass is generally half full – though that may not help me handle risk. Whether one’s ==temperament== is optimistic or pessimistic, everyone in our scientific and engineering community has <u>a social responsibility</u>: measure with care and ==portray== with honesty the level of risk <u>involved in</u> any action or decision.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

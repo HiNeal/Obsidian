@@ -19,7 +19,7 @@ What then do these millions of ==organisms== do? The answer is pretty much every
 The most recent research actually turns accepted norms upside down. For example, there are studies indicating that the <u>excessive use of</u> household ==detergents== and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay. Other studies show that keeping a dog as a pet gives children early <u>exposure to</u> <u>a diverse range of</u> bacteria, which may help <u>protect them against</u> allergies later.
 
 The readers of Yong's book must be prepared for a ==decidedly== ==unglamorous== world. ==Among== the less appealing case studies is one about a ==fungus== that is <u>wiping out</u> entire populations of frogs and that can be ==halted== by a rare microbial bacterium. Another is about ==squid== that carry ==luminescent== bacteria that protect them against ==predators==. However, if you can ==overcome== your ==distaste== for some of the investigations, the reasons for Yong's enthusiasm become clear. The microbial world is a place of wonder. Already, <u>in an attempt to</u> stop mosquitoes spreading dengue fever – a disease that ==infects== 400 million people a year – mosquitoes are being loaded with a bacterium to ==block== the disease. In the future, our ability to ==manipulate== microbes means we could construct buildings with useful microbes built into their walls to <u>fight off</u> infections. Just imagine a ==neonatal== hospital ward coated in a specially mixed cocktail of microbes so that babies get the best start in life.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

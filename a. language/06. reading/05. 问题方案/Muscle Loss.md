@@ -15,7 +15,7 @@
 (G) <u>The prospect of</u> preventing atrophy is also of great interest to NASA, particularly <u>in view of</u> its much talked-about ==mission== to Mars. <u>By the time</u> ==astronauts== reach the Red Planet, they can expect to lose up to 25 per cent of their <u>muscle mass</u> and be <u>too weak to</u> walk, <u>let alone</u> put on a space ==suit== and carry out ==repairs==. That is why Goldberg's work is funded by the National Space Biomedical Research Institute in Houston, Texas, set up by NASA.
 
 (H) While there are ==valid== medical and space applications for anti-wasting drugs, as a safer alternative to ==steroids== they will inevitably be hugely tempting for ==athletes== too, not to mention the lazy as well. Although Goldberg <u>is keen to</u> point out that helping cheats and couch potatoes is not the focus of his work, he admits that it will undoubtedly happen sooner or later.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

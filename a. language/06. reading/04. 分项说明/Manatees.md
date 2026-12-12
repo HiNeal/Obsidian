@@ -21,7 +21,7 @@ The Amazonian manatee is the smallest species, though it is still a big animal. 
 All three manatee species are ==endangered== or <u>at a heightened risk of</u> ==extinction==. The African manatee and Amazonian manatee are both listed as Vulnerable by the International Union for Conservation of Nature (IUCN). <u>It is estimated that</u> 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather. <u>In more recent years</u>, African manatee decline <u>has been tied to</u> ==incidental== capture in fishing nets and hunting. Manatee hunting is now illegal in every country the African species is found in.
 
 The two subspecies of West Indian manatee <u>are listed as</u> Endangered by the IUCN. Both are also expected to undergo a decline of 20% over the next 40 years. <u>A review of</u> almost 1,800 cases of ==entanglement== in fishing nets and of plastic ==consumption== among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees. The ==chief== cause of death in Florida manatees is <u>boat strikes</u>. However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

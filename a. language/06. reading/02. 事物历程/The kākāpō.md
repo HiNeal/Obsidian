@@ -23,7 +23,7 @@ In 1996, a new Recovery Plan was launched, <u>together with</u> a ==specialist==
 After the first five years of the Recovery Plan, the population was on target. By 2000, five new females had been produced, and the total population had grown to 62 birds. For the first time, there was ==cautious== ==optimism== for the future of kākāpō and by June 2020, <u>a total of</u> 210 birds was recorded.
 
 Today, kākāpō management continues to <u>be guided by</u> the kākāpō Recovery Plan. Its key goals are: ==minimise== <u>the loss of</u> ==genetic== ==diversity== in the kākāpō population, restore or maintain sufficient habitat to ==accommodate== the expected increase in the kākāpō population, and ensure ==stakeholders== continue to be fully engaged in <u>the preservation of</u> the species.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

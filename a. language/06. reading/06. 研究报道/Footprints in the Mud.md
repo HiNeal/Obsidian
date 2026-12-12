@@ -19,7 +19,7 @@ The dinosaurs may have <u>risen to power</u> in <u>as little as 10,000 years</u>
 (H) That leaves <u>the question of</u> where the impact happened. No large hole in the Earth's crust seems to be 202 million years old. It may, of course, have been ==overlooked==. Old craters are eroded and buried, and not always easy to find. Alternatively, it may have vanished. Although continental crust is more or less permanent, the ocean floor is constantly recycled by the ==tectonic== processes that bring about continental ==drift==. There is no ocean floor left that is more than 200 million years old, so a crater that formed in the ocean would have been <u>swallowed up</u> by now.
 
 (I) There is a third possibility, however. This is that the crater is known, but has been ==misdated==. The Manicouagan ‘structure', a crater in Quebec, <u>is thought to</u> be 214 million years old. It is huge – some 100 kilometres across – and seems to be the largest of between three and five craters that formed within a few hours of each other as the ==lumps== of ==disintegrated== comet hit the Earth one by one. Such an impact would surely have had a ==perceptible== effect on the world, but the rocks from 214 million years ago do not record one. It is possible, therefore, that Manicouagan has been misdated. That will be the next thing to check.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

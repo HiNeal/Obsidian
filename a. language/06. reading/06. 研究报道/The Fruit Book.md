@@ -17,7 +17,7 @@
 (H) <u>This is not to say that</u> wild fruit trees were unimportant. <u>On the contrary,</u> argues Shanley, they <u>are critical for</u> subsistence, something that is often ignored in <u>much of</u> the current research on NTFPs, which tends to focus on their <u>commercial potential</u>. Geography was another factor preventing the Rio Capim caboclos from establishing a serious trade in wild fruit: villagers in remote areas could not compete with communities collecting NTFPs close to urban markets, although they could sell them to passing <u>river boats</u>.
 
 (I) But Shanley and her colleagues decided to do more than just report their results to the union. Together with two of her research colleagues, Shanley wrote the fruit book. This, the Bible and a publication on medicinal plants co-authored by Shanley and <u>designed for</u> people with minimal <u>literacy skills</u> are about the only books you will see along this stretch of the Rio Capim. The first print run was only 3,000 copies, but the fruit book has been remarkably influential, and is used by colleges, peasant unions, industries and the caboclos themselves. Its success is largely <u>due to the fact that</u> people with poor literacy skills can understand much of the information it contains about the non-timber forest products, thanks to its ==illustrations==, ==anecdotes==, stories and songs. “The book doesn’t tell people what to do,” says Shanley, “but it does <u>provide them with</u> choices.” The caboclos who have used the book now have a much better understanding of which trees to sell to the loggers, and which to protect.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

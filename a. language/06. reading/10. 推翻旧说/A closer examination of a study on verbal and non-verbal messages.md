@@ -23,7 +23,7 @@ Lessons to consider
 Conclusion
 
 (I) Since this relatively small study was first published it has achieved an influence <u>far beyond</u> its ==intended== scope. We need to put it into its proper perspective and learn some important lessons from it regarding social science research, communication pedagogy, and the forces which have created widespread misunderstanding about communication.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

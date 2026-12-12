@@ -23,7 +23,7 @@ Chapter seven ==tackles== the 'bedrock myth', the assumption that the ==absence=
 Chapters eight and nine focus on the birth of Midtown and the building ==boom== of the 1920s. Chapter eight contains ==lengthy== discussions of urban economic theory that may <u>serve as</u> a distraction to readers primarily interested in New York. However, they would <u>be well-suited for</u> undergraduates learning about the economics of cities. In the next chapter, Barr considers two of the primary explanations for the building boom of the 1920s – the first being ==exuberance==, and the second being ==financing==. He uses data to <u>assess the viability of</u> these two explanations and finds that <u>supply and demand</u> factors explain much of the development of the 1920s; though it enabled the boom, cheap credit was not, he argues, the primary ==cause==.
 
 In the final chapter (chapter 10), Barr discusses another of his empirical papers that ==estimates== Manhattan land values from the mid-19th century to the present day. The data work that went into these estimations is particularly impressive. <u>Toward the end of</u> the chapter, Barr assesses 'whether skyscrapers are a cause or an effect of high land values'. He finds that changes in land values predict future building height, but the reverse is not true. The book ends with an ==epilogue==, in which Barr discusses the impact of climate change on the city and makes policy suggestions for New York going forward.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

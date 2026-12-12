@@ -23,7 +23,7 @@ Kanyiva Muindi is an ==epidemiologist== and air pollution research ==fellow== at
 How much better the biogas stoves will be for the community's health still needs more research, says Dominic Kahumbu Wanjihia, Biogas International's chief executive. But unless the price of the machines drops, it's pretty clear that most communities will never be able to afford any, since they <u>sell for</u> about $750.
 
 Kanyiva says ==affordability== is a challenge worth addressing, ==given== the huge health and environmental dangers <u>posed by</u> 'dirty' fuels such as wood, charcoal and kerosene. If biogas could become affordable on a large scale, she says it 'would be life-changing for millions on the African continent and beyond'.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

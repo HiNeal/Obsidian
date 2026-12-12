@@ -7,7 +7,7 @@
 (C) However, <u>the role of</u> libraries has <u>expanded beyond</u> mere collection. Modern libraries also <u>function as</u> community hubs, offering public internet access, literacy programmes, and spaces for <u>civic engagement</u>. In many regions, libraries provide essential services such as <u>assistance with</u> job applications, legal guidance, and support for small businesses. Furthermore, librarians have <u>adapted to</u> the digital age by developing skills in data management, digital literacy training, and fact-checking – <u>all of which</u> help users ==navigate== an increasingly complex information landscape.
 
 (D) Nevertheless, libraries face significant challenges. Budget cuts in many countries have reduced opening hours and staff numbers. Some critics argue that physical libraries are ==obsolete==, <u>given that</u> so much information is now available online. Yet ==proponents== <u>maintain that</u> libraries offer something the internet cannot: ==curated==, trustworthy information and equitable access <u>regardless of</u> income or social status. <u>In conclusion</u>, while the format of materials has evolved, <u>the core mission of</u> libraries – to provide free and open <u>access to</u> knowledge – remains <u>as relevant today as</u> it was in ancient Alexandria.
-# 短语
+# 语块
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
