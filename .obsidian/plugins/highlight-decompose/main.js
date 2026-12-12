@@ -4182,7 +4182,7 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   }
 
   // 自然拼读只使用本篇已同步的录音，缺失时不跨文章借用。
-  if (articleAudioDirs.some((dir) => /\/01\. base\/d\.phonics\/audio$/i.test(`/${dir}`))) return null;
+  if (articleAudioDirs.some((dir) => /\/01\. base\/[de]\.phonics\/audio$/i.test(`/${dir}`))) return null;
 
   // 2. 音标为全库公共基础音库：在当前文章未找到时，回退到全局音标目录
   if (adapter) {
@@ -6991,7 +6991,7 @@ class RuleMethods {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = typeof file === "string" ? file : (file.path || "");
-    if (/(^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path)) return false;
+    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path)) return false;
     return /(^|\/)01\. base\//.test(path);
   }
 
@@ -7771,6 +7771,7 @@ class TableMethods {
         text.includes("答案词") ||
         text.includes("核心词") ||
         text.includes("考点词") ||
+        text.includes("词形") ||
         text.includes("词块") ||
         text.includes("介词") ||
         text.includes("连词") ||
@@ -8114,9 +8115,7 @@ class TableMethods {
     // 耳机挂到最后一个仍可见的列上，否则会跟着被收起的列一起消失。
     // 01. base 以外的笔记（以及任何带「拆解」列的词汇表）挂在单词列，
     // 悬浮该单词格时才显示（见 styles.css 的 table.ts-word-led）。
-    const isWordLed = !this.isBaseFile(contextFile) ||
-      this.isPhonemesFile(contextFile) ||
-      Array.from(headers).some((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim().match(/拆解|英意/));
+    const isWordLed = true;
     table.classList.toggle("ts-word-led", isWordLed && wordColIndex !== -1);
     const audioColIndex = isWordLed && wordColIndex !== -1
       ? wordColIndex

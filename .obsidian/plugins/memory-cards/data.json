@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/04. 分项说明/Roman shipbuilding and navigation.md",
+  "lastDeck": "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md",
   "recent": [
+    "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md",
     "a. language/06. reading/04. 分项说明/Roman shipbuilding and navigation.md",
     "a. language/06. reading/04. 分项说明/Mapungubwe.md",
     "a. language/06. reading/04. 分项说明/Library.md",
     "a. language/06. reading/04. 分项说明/Living dunes.md",
-    "a. language/07. writing/01. 方法总论/小作文.md",
-    "a. language/06. reading/04. 分项说明/Fishbourne Roman Palace.md"
+    "a. language/07. writing/01. 方法总论/小作文.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -249,11 +249,11 @@
       }
     },
     "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md": {
-      "progress": 1,
+      "progress": 4,
       "focus": false,
       "bookmark": {
-        "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "advent",
+        "tableKey": "[\"语块\",\"对象\",1]",
+        "word": "raw leg of lamb",
         "occurrence": 0
       }
     },

@@ -15,7 +15,7 @@ const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
 const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
-const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path);
+const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path);
 const isWritingDeck = (path = "") => (path || "").replace(/^a\. language\//, "").startsWith("07. writing/");
 const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
 

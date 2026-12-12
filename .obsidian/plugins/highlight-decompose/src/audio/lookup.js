@@ -173,7 +173,7 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   }
 
   // 自然拼读只使用本篇已同步的录音，缺失时不跨文章借用。
-  if (articleAudioDirs.some((dir) => /\/01\. base\/d\.phonics\/audio$/i.test(`/${dir}`))) return null;
+  if (articleAudioDirs.some((dir) => /\/01\. base\/[de]\.phonics\/audio$/i.test(`/${dir}`))) return null;
 
   // 2. 音标为全库公共基础音库：在当前文章未找到时，回退到全局音标目录
   if (adapter) {

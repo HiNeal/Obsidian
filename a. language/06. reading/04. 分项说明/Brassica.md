@@ -154,7 +154,7 @@
 
 | Species of Brassica | Description and features | History and use |
 | :--- | :--- | :--- |
-| Oilseed rape | has bright yellow flowers | <br>• \_\_\_\_\_\_\_\_ has recently increased<br>• used as a source of oil and to feed animals<br>• also used for \_\_\_\_\_\_\_\_ on plant breeding |
+| Oilseed rape | has bright yellow flowers | • \_\_\_\_\_\_\_\_ has recently increased<br>• used as a source of oil and to feed animals<br>• also used for \_\_\_\_\_\_\_\_ on plant breeding |
 
 > 正确: research
 > 错误: area

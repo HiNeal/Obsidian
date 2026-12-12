@@ -68,6 +68,7 @@ class TableMethods {
         text.includes("答案词") ||
         text.includes("核心词") ||
         text.includes("考点词") ||
+        text.includes("词形") ||
         text.includes("词块") ||
         text.includes("介词") ||
         text.includes("连词") ||
@@ -411,9 +412,7 @@ class TableMethods {
     // 耳机挂到最后一个仍可见的列上，否则会跟着被收起的列一起消失。
     // 01. base 以外的笔记（以及任何带「拆解」列的词汇表）挂在单词列，
     // 悬浮该单词格时才显示（见 styles.css 的 table.ts-word-led）。
-    const isWordLed = !this.isBaseFile(contextFile) ||
-      this.isPhonemesFile(contextFile) ||
-      Array.from(headers).some((h) => (h.textContent || "").replace(/[\*_~`#]/g, "").trim().match(/拆解|英意/));
+    const isWordLed = true;
     table.classList.toggle("ts-word-led", isWordLed && wordColIndex !== -1);
     const audioColIndex = isWordLed && wordColIndex !== -1
       ? wordColIndex

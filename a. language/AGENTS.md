@@ -222,7 +222,7 @@
 - **单词录音即时补齐, TTS 合成延后批处理**：
   - **单词音频（词典真人录音）**：凡本地词典可提取的单词录音, 录入或补录单词时**必须当场补齐 `${word}.mp3`**（调用 `.cache/fill_phonetic_audio.py --only <笔记名> --apply`）, 不再延后批处理; 仅词典无录音的词记账汇报。
   - **TTS 合成音频（短语 `chunk_*.mp3` 与篇章朗读）**：默认**不当场合成**, 统一由用户批处理; 缺失项只记账, 交付时汇报新增待合成数量与所在笔记。
-  - **免合成原则**：`01. base/b.connected.md`（语流音变）不合成 TTS；`01. base/d.phonics.md`（自然拼读）复用既有录音，默认不合成。
+  - **免合成原则**：`01. base/c*.connected-*.md`（语流音变）不合成 TTS；`01. base/e.phonics.md`（自然拼读）复用既有录音，默认不合成。
   - **耳机挂载原则**：`01. base/a.phonemes.md` 仅在元音总表、辅音总表及音标学习表挂载耳机；练习表耳机统一挂在最后一列；纯文本说明表严禁挂耳机。
   - **例外**：仅在用户当次明确要求时生成指定范围，不扩散至邻近文章。
 - **TTS 文本格式清理**：
@@ -436,5 +436,5 @@
 - **Part 3**：学术深入探讨，从社会大环境、正反对比、未来趋势等多维度纵深展开。
 
 ## 二、发音与语音语调
-- 严格遵循 [`01. base/c.prosody.md`](file:///Users/oyca168/Library/CloudStorage/Dropbox/Obsidian/a.%20language/01.%20base/c.prosody.md) 与 [`01. base/b.connected.md`](file:///Users/oyca168/Library/CloudStorage/Dropbox/Obsidian/a.%20language/01.%20base/b.connected.md) 的语音规律。
+- 严格遵循 [`01. base/b.prosody-重音节奏.md`](file:///Users/oyca168/Library/CloudStorage/Dropbox/Obsidian/a.%20language/01.%20base/b.prosody-%E9%87%8D%E9%9F%B3%E8%8A%82%E5%A5%8F.md)、[`01. base/d.prosody-语调.md`](file:///Users/oyca168/Library/CloudStorage/Dropbox/Obsidian/a.%20language/01.%20base/d.prosody-%E8%AF%AD%E8%B0%83.md) 与 `01. base/c*.connected-*.md` 的语音规律。
 - 练习与输出突出 Chunking（意群块状节奏）与地道连贯性，避免单字机械蹦词。

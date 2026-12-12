@@ -52,7 +52,7 @@
 | **基本助动词 · be 系列**（状态/被动） | **Be (am/is/are/was/were) + 主语 + 主语补语/doing/done?** | Is the library open? |
 | **基本助动词 · do 系列**（一般时态） | **Do / Does / Did + 主语 + 动词原形?** | Does the bus stop here? |
 | **基本助动词 · have 系列**（完成时态） | **Have / Has / Had + 主语 + 过去分词(done)?** | Have you finished the report? |
-| **情态助动词**                                                                        | **情态动词 (can/will/should) + 主语 + 动词原形?**<br>                                                                                      | Can you help me?<br>                                                               |
+| **情态助动词**                                                                        | **情态动词 (can/will/should) + 主语 + 动词原形?**                                                                                      | Can you help me?                                                               |
 
 ## 特殊疑问句
 

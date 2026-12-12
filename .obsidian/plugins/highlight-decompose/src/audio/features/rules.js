@@ -33,7 +33,7 @@ class RuleMethods {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = typeof file === "string" ? file : (file.path || "");
-    if (/(^|\/)01\. base\/(?:b\.connected|c\.prosody)\.md$/i.test(path)) return false;
+    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path)) return false;
     return /(^|\/)01\. base\//.test(path);
   }
 
