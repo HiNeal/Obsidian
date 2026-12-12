@@ -15,6 +15,50 @@
 (G) Private conversation with Mahy has always been a <u>wild ride</u> — ==marvellous==, <u>in the true sense of the word</u>, the product of a hungry head and an ==infinite== <u>capacity to</u> be astonished. She races away at one stage to ==consult== an ==encyclopaedia== for L. M. Montgomery's date of death, and <u>speculates about</u> the 'real' Montgomery, creator of the ever-popular Anne of Green Gables. Although I'd come to talk about her new book, I couldn't help but <u>be captivated by</u> her ==infectious== ==curiosity==.
 
 (H) A few years ago, the writer David Hill told a funny story. Though his writing was, he ==conceded==, very different from Mahy's, he had been ==affected== by her ==peculiarly== ==alert== <u>way of looking at</u> the world, particularly the ==mad==, ==slippery== life of language. Once, Hill said, in a motel room, a sign on a door caught his eye: 'This door is alarmed.' Mahy would like that, thought Hill. She would enjoy the comedy just <u>below the surface of</u> the formal warning; she would ==leap== immediately to the possibilities for story and language play: 'Yes, and this window is concerned, this <u>light fitting</u> is ==irritated==.' His story was a wonderful comment on Mahy's vision.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| wild ride | 惊险刺激的经历 | Private conversation with Mahy has always been a **wild ride** | 0 |
+| light fitting | 灯具 | this **light fitting** is irritated | 0 |
+| public appearances | 公开露面 | kept up a punishing schedule of **public appearances** | 0 |
+| linguistic fireworks | 语言上的炫目表现 | the **linguistic fireworks** of Mahy's children's fiction | 0 |
+| immediate environment | 周围环境 | finding inspiration from her **immediate environment** | 0 |
+| a matter of ... | ...的问题; ...的事情 | it has been **a matter of** going out and finding inspiration | 0 |
+| capacity to ... | ...的能力; ...的潜力 | an infinite **capacity to** be astonished | 0 |
+| affection for ... | 对...的喜爱; 对...的钟爱 | Mahy has a lifelong **affection for** characters | 0 |
+| a gold mine of ... | ...的宝库; 蕴含丰富...的源泉 | a romance, and **a gold mine of** Mahy literary preoccupations | 0 |
+| way of looking at ... | 看待...的方式; 观察...的角度 | her peculiarly alert **way of looking at** the world | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| go beyond ... | 超越...; 不止于... | Mahy's espousal of the act of reading **goes beyond** that | 0 |
+| venture into ... | 涉足...; 大胆进入... | Mahy, too, has **ventured into** imaginative territory | 0 |
+| work against ... | 对抗...; 打破...; 与...背道而驰 | **working against** comfortable stereotype | 0 |
+| throw up ... | 引出 ... | any consideration of the style of Mahy's novels and picture books **throws up** some irresistible theories | 0 |
+| serve up ... | 呈现 ... | a clown who **serves up** a joyous torrent of word-play and unexpected rhyme | 0 |
+| speculate about ... | 猜测...; 推测...; 思索... | and **speculates about** the 'real' Montgomery | 0 |
+| occupy a unique place in ... | 在...中占据独特地位 | has come to **occupy a unique place in** New Zealand writing | 0 |
+| have ... at their heart | 以 ... 为核心 | Her fictions often **have** a young adult burdened with special powers **at their heart** | 0 |
+| be captivated by ... | 被...迷住; 被...深深吸引 | I couldn't help but **be captivated by** her infectious curiosity | 0 |
+| be peppered with ... | 穿插着...; 点缀着...; 充斥着... | Her junior and picture books **are peppered with** pirates, robbers and lions | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at one point | 一度; 在某一时刻 | The story ballooned **at one point** to 800 pages | 0 |
+| in the true sense of the word | 从真正意义上来说; 名副其实地 | marvellous, **in the true sense of the word**, the product of a hungry head | 0 |
+| at the heart of ... | 在...的核心; 作为...的核心 | the explorations of human behaviour **at the heart of** her supernatural teenage fiction | 0 |
+| below the surface of ... | 在...的表面之下; 隐藏在...背后 | the comedy just **below the surface of** the formal warning | 0 |
+| committed to ... | 致力于...的; 全心投入...的 | As a writer **committed to** supporting herself through her art | 0 |
+| burdened with ... | 背负着...的; 受...所累的 | a young adult **burdened with** special powers | 0 |
+| resulting from ... | 由...引起的; 源于...的 | the moral questions **resulting from** our hero's powers | 0 |
+| unknown to ... | 不为...所知的; 对...而言陌生的 | imaginative territory **unknown to** other local writers | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| just as AAA, BBB | 正如 AAA 一样, BBB 也... | **Just as** there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory | 0 |
+| leave AAA feeling BBB | 使 AAA 感到 BBB | they **leave** the reader **feeling** absolutely complete | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -85,50 +129,6 @@
 | slippery | /ˈslɪpəri/ | adj. 滑的, 滑得抓不住(或站不稳, 难以行走)的; 油滑的, 滑头滑脑的, 靠不住的; **难以应对的**, 棘手的 | adj. difficult to hold or to stand or move on, because it is smooth, wet or polished<br>that you cannot trust<br>difficult to deal with and that you have to think about carefully | **slip(滑)**, p(连接成分), -ery(场所)<br><br>滑得让人站不稳、抓不住 | mad **slippery** life of language | adj. slithery, evasive, devious, greasy, oily, icy, glassy, smooth | adj. slippery like a fish; In places the path can be wet and slippery.; His hand was slippery with sweat.<br>Don't believe what he says—he's a slippery customer (= person).<br>Freedom is a slippery concept (= because its meaning changes according to your point of view).; International law is notoriously slippery. | 0 |
 | leap | /liːp/ | v. 跳, 跳跃, 跳越; 猛冲, **突然做(某事)**; 骤增, 剧增, 猛涨<br><br>n. 跳越, 跳跃, 跳高; 急剧上升, 飙升, 猛增; 快速转型, 突变, 飞跃 | v. to jump high or a long way<br>to move or do something suddenly and quickly<br>to increase suddenly and by a large amount<br>n. a long or high jump<br>a sudden large increase in something<br>a sudden change from one thing to another; very fast progress with something | 猛然纵身跳起 | **leap** immediately to the possibilities | v. jump over, spring, rush, accept eagerly, arrive at hastily, increase rapidly, jump, vault over<br>n. jump, sudden rise, vault, spring, bound, hop, skip, rapid increase | v. A dolphin leapt out of the water.; We leaped over the stream.; The horse leapt a five-foot wall.<br>She leapt out of bed.; He leaped across the room to answer the door.; I leapt to my feet (= stood up quickly).; They leapt into action immediately.; She was quick to leap to my defence (= speak in support of me).; The photo seemed to leap off the page (= it got your attention immediately).; His name leapt out at me (= I saw it immediately).<br>The shares leapt in value from 476p to close at 536p.; The company saw pre-tax profits leap to £14.5 million in 2004.<br>n. a leap of six metres; She took a flying leap and landed on the other side of the stream.; He made a flying leap at the ball.; His heart gave a sudden leap when he saw her.<br>a leap in prices/profits; a leap from $632 to $735<br>Few people successfully make the leap from television to the movies.; a great leap into the unknown; They've made a great leap forward with their building in the last few years. | 0 |
 | irritate | /ˈɪrɪteɪt/ | v. **使烦恼(尤指不断重复的事情)**; 刺激(皮肤或身体部位) | v. to annoy somebody, especially by something you continuously do or by something that continuously happens<br>to make your skin or a part of your body painful | **irr(生气)**, it(连接成分), -ate(做, 使)<br><br>使人心里冒火、烦躁生气的 | light fitting is **irritated** | v. annoy, inflame, vex, make angry, make cross, anger, exasperate, bother | v. The way she puts on that accent really irritates me.<br>Some drugs can irritate the lining of the stomach. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| wild ride | 惊险刺激的经历 | Private conversation with Mahy has always been a **wild ride** | 0 |
-| light fitting | 灯具 | this **light fitting** is irritated | 0 |
-| public appearances | 公开露面 | kept up a punishing schedule of **public appearances** | 0 |
-| linguistic fireworks | 语言上的炫目表现 | the **linguistic fireworks** of Mahy's children's fiction | 0 |
-| immediate environment | 周围环境 | finding inspiration from her **immediate environment** | 0 |
-| a matter of ... | ...的问题; ...的事情 | it has been **a matter of** going out and finding inspiration | 0 |
-| capacity to ... | ...的能力; ...的潜力 | an infinite **capacity to** be astonished | 0 |
-| affection for ... | 对...的喜爱; 对...的钟爱 | Mahy has a lifelong **affection for** characters | 0 |
-| a gold mine of ... | ...的宝库; 蕴含丰富...的源泉 | a romance, and **a gold mine of** Mahy literary preoccupations | 0 |
-| way of looking at ... | 看待...的方式; 观察...的角度 | her peculiarly alert **way of looking at** the world | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| go beyond ... | 超越...; 不止于... | Mahy's espousal of the act of reading **goes beyond** that | 0 |
-| venture into ... | 涉足...; 大胆进入... | Mahy, too, has **ventured into** imaginative territory | 0 |
-| work against ... | 对抗...; 打破...; 与...背道而驰 | **working against** comfortable stereotype | 0 |
-| throw up ... | 引出 ... | any consideration of the style of Mahy's novels and picture books **throws up** some irresistible theories | 0 |
-| serve up ... | 呈现 ... | a clown who **serves up** a joyous torrent of word-play and unexpected rhyme | 0 |
-| speculate about ... | 猜测...; 推测...; 思索... | and **speculates about** the 'real' Montgomery | 0 |
-| occupy a unique place in ... | 在...中占据独特地位 | has come to **occupy a unique place in** New Zealand writing | 0 |
-| have ... at their heart | 以 ... 为核心 | Her fictions often **have** a young adult burdened with special powers **at their heart** | 0 |
-| be captivated by ... | 被...迷住; 被...深深吸引 | I couldn't help but **be captivated by** her infectious curiosity | 0 |
-| be peppered with ... | 穿插着...; 点缀着...; 充斥着... | Her junior and picture books **are peppered with** pirates, robbers and lions | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at one point | 一度; 在某一时刻 | The story ballooned **at one point** to 800 pages | 0 |
-| in the true sense of the word | 从真正意义上来说; 名副其实地 | marvellous, **in the true sense of the word**, the product of a hungry head | 0 |
-| at the heart of ... | 在...的核心; 作为...的核心 | the explorations of human behaviour **at the heart of** her supernatural teenage fiction | 0 |
-| below the surface of ... | 在...的表面之下; 隐藏在...背后 | the comedy just **below the surface of** the formal warning | 0 |
-| committed to ... | 致力于...的; 全心投入...的 | As a writer **committed to** supporting herself through her art | 0 |
-| burdened with ... | 背负着...的; 受...所累的 | a young adult **burdened with** special powers | 0 |
-| resulting from ... | 由...引起的; 源于...的 | the moral questions **resulting from** our hero's powers | 0 |
-| unknown to ... | 不为...所知的; 对...而言陌生的 | imaginative territory **unknown to** other local writers | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| just as AAA, BBB | 正如 AAA 一样, BBB 也... | **Just as** there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory | 0 |
-| leave AAA feeling BBB | 使 AAA 感到 BBB | they **leave** the reader **feeling** absolutely complete | 0 |
 
 # 同义改写
 

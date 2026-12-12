@@ -19,6 +19,51 @@ F   Any <u>prospect of</u> the elm returning <u>relies heavily on</u> trees be
 G   All of this <u>raises questions of</u> social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native - are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more ==wary==. 'On the face of it, it seems like a good idea,' says Elliot. The problem, he suggests, is that, 'You're ==replacing== a native species with a ==horticultural== ==analogue==*. You're effectively cloning.' There's also <u>the risk of</u> introducing new diseases. <u>Rather than</u> plant new elms, the Woodland Trust emphasises providing space to those elms that have survived independently. 'Sometimes the best thing you can do is just give nature time to recover ... <u>over time</u>, you might get resistance,' says Elliot.
 
 * horticultural analogue: a cultivated plant species that is genetically similar to an existing species
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| prospect of ... | ...的前景; ...的可能性 | Any **prospect of** the elm returning | 0 |
+| the risk of ... | ...的风险 | **the risk of** introducing new diseases | 0 |
+| a key component of ... | ...的关键组成部分 | became **a key component of** birch, ash and hazel woodlands | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stay with ... | 令...难以忘怀; 留在...的记忆中 | really **stayed with** me | 0 |
+| derive from ... | 源自 ... | This means a widespread reintroduction would involve existing or new hybrid strains **derived from** resistant, generally non-native elm species. | 1 |
+| account for ... | 占...（比例）; 解释... | **accounting for** 90% of all elm trees | 0 |
+| contribute to ... | 促成...; 有助于... | appear to have **contributed to** their survival | 0 |
+| work out ... | 弄清楚...; 想出... | **work out** why they stood tall | 0 |
+| start from a very low base | 从很低的起点开始 | Any reintroduction will **start from a very low base**. | 0 |
+| go back to ... | 追溯到 ... | The use of elm is thought to **go back to** the Bronze Age, when it was widely used for tools. | 0 |
+| rely heavily on ... | 很大程度上依赖...; 主要取决于... | **relies heavily on** trees being either resistant to, or tolerant of, the disease | 0 |
+| raise questions of ... | 引发关于...的疑问 | **raises questions of** social acceptance | 0 |
+| be triggered by ... | 由...引发; 由...触发 | **was triggered by** shipments of elm | 0 |
+| be thought to ... | 被认为... | **is thought to** go back to the Bronze Age | 0 |
+| be tolerant of ... | 能容忍 ... 的 | F Any prospect of the elm returning relies heavily on trees being either resistant to, or **tolerant of**, the disease. | 0 |
+| appear to ... | 似乎 ... | Local factors **appear to** have contributed to their survival. | 0 |
+| take hold | 开始滋生 | Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to **take hold**. | 0 |
+| stand tall | 依然挺立 | The key, Russell says, is to identify and study those trees that have survived and work out why they **stood tall** when millions of others succumbed. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the aftermath | 在事件之后 | **In the aftermath**, the elm, once so dominant in the British landscape, was largely forgotten. | 1 |
+| on the face of it | 从表面上看 | G All of this raises questions of social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native - are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more wary. '**On the face of it**, it seems like a good idea,' says Elliot. | 0 |
+| in many instances | 在许多情况下 | was **in many instances** the most prominent tree | 0 |
+| rather than ... | 而不是...; 与其... | **Rather than** plant new elms | 0 |
+| in the form of ... | 以...的形式 | came **in the form of** logs | 0 |
+| given ... | 鉴于...; 考虑到... | **Given** how ingrained elm is in British culture | 0 |
+| destined for ... | 预定用于 ... 的 | The wood came in the form of logs **destined for** boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus. | 0 |
+| over time | 随着时间的推移; 久而久之 | **over time**, you might get resistance | 0 |
+| the vast majority of ... | 绝大多数... | destroyed **the vast majority of** British elms | 0 |
+| down to ... | 归因于 ... 的 | I don't see how it can be entirely **down to** luck.' | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| replace AAA with BBB | 用 BBB 取代 AAA | **replacing** a native species **with** a horticultural analogue | 0 |
+| it is only then that ... | 直到那时才...; 只有那时才... | **it's only then that** you realise the impact | 0 |
+| make it difficult for AAA to BBB | 使 AAA 难以 BBB | **make it difficult for** the determined elm bark beetle **to** attack this coastal city's elm population | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -72,51 +117,6 @@ G   All of this <u>raises questions of</u> social acceptance, acknowledges Rus
 | wary                         | /ˈweəri/ | adj. (对待人或事物时)小心的, **谨慎的**, 留神的, 小心翼翼的 | adj. careful when dealing with somebody/something because you think that there may be a danger or problem | **war(小心, 警惕)**, -y(充满…的, 有…特征的, 像…的)<br><br>警惕的、提防的 | **wary** of strangers                             | adj. cautious, suspicious, careful, circumspect, on one's guard, chary, alert, on the alert | adj. Be wary of strangers who offer you a ride.; She was wary of getting involved with him.; He gave her a wary look.; The police will need to keep a wary eye on this area of town (= watch it carefully, in case there is trouble). | 1   |
 | horticultural | /ˌhɔːtɪˈkʌltʃərəl/ | adj. 园艺学的, **园艺的** | adj. connected with the study or practice of growing flowers, fruit and vegetables | **hort(花园)**, i(连接元音), **cult(耕作, 培养)**, -ur(行为, 状态), -al(…的)<br><br>与园圃栽培和花木种植有关的 | local **horticultural** society              |  | adj. a horticultural show | 1 |
 | analogue      | /ˈænəlɒɡ/ | adj. 模拟的; 指针式的<br><br>n. **相似物**, 类似事情 | adj. using a continuously changing range of physical quantities to measure or store data<br>showing the time using hands on a dial and not with a display of numbers<br>n. a thing that is similar to another thing | ana-(相似, 类似), **logue(说, 言; 学)**<br><br>用连续变化的量来模拟 | a suitable horticultural **analogue**             |  | adj. an analogue circuit/computer/signal<br>-<br>n. Scientists are attempting to compare features of extinct animals with living analogues. | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| prospect of ... | ...的前景; ...的可能性 | Any **prospect of** the elm returning | 0 |
-| the risk of ... | ...的风险 | **the risk of** introducing new diseases | 0 |
-| a key component of ... | ...的关键组成部分 | became **a key component of** birch, ash and hazel woodlands | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| stay with ... | 令...难以忘怀; 留在...的记忆中 | really **stayed with** me | 0 |
-| derive from ... | 源自 ... | This means a widespread reintroduction would involve existing or new hybrid strains **derived from** resistant, generally non-native elm species. | 1 |
-| account for ... | 占...（比例）; 解释... | **accounting for** 90% of all elm trees | 0 |
-| contribute to ... | 促成...; 有助于... | appear to have **contributed to** their survival | 0 |
-| work out ... | 弄清楚...; 想出... | **work out** why they stood tall | 0 |
-| start from a very low base | 从很低的起点开始 | Any reintroduction will **start from a very low base**. | 0 |
-| go back to ... | 追溯到 ... | The use of elm is thought to **go back to** the Bronze Age, when it was widely used for tools. | 0 |
-| rely heavily on ... | 很大程度上依赖...; 主要取决于... | **relies heavily on** trees being either resistant to, or tolerant of, the disease | 0 |
-| raise questions of ... | 引发关于...的疑问 | **raises questions of** social acceptance | 0 |
-| be triggered by ... | 由...引发; 由...触发 | **was triggered by** shipments of elm | 0 |
-| be thought to ... | 被认为... | **is thought to** go back to the Bronze Age | 0 |
-| be tolerant of ... | 能容忍 ... 的 | F Any prospect of the elm returning relies heavily on trees being either resistant to, or **tolerant of**, the disease. | 0 |
-| appear to ... | 似乎 ... | Local factors **appear to** have contributed to their survival. | 0 |
-| take hold | 开始滋生 | Once the trunk of the elm reaches 10-15 centimetres or so in diameter, it becomes a perfect size for beetles to lay eggs and for the fungus to **take hold**. | 0 |
-| stand tall | 依然挺立 | The key, Russell says, is to identify and study those trees that have survived and work out why they **stood tall** when millions of others succumbed. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in the aftermath | 在事件之后 | **In the aftermath**, the elm, once so dominant in the British landscape, was largely forgotten. | 1 |
-| on the face of it | 从表面上看 | G All of this raises questions of social acceptance, acknowledges Russell. 'If we're putting elm back into the landscape, a small element of it is not native - are we bothered about that?' For her, the environmental case for reintroducing elm is strong. 'They will host wildlife, which is a good thing.' Others are more wary. '**On the face of it**, it seems like a good idea,' says Elliot. | 0 |
-| in many instances | 在许多情况下 | was **in many instances** the most prominent tree | 0 |
-| rather than ... | 而不是...; 与其... | **Rather than** plant new elms | 0 |
-| in the form of ... | 以...的形式 | came **in the form of** logs | 0 |
-| given ... | 鉴于...; 考虑到... | **Given** how ingrained elm is in British culture | 0 |
-| destined for ... | 预定用于 ... 的 | The wood came in the form of logs **destined for** boat building and its intact bark was perfect for the elm bark beetles that spread the deadly fungus. | 0 |
-| over time | 随着时间的推移; 久而久之 | **over time**, you might get resistance | 0 |
-| the vast majority of ... | 绝大多数... | destroyed **the vast majority of** British elms | 0 |
-| down to ... | 归因于 ... 的 | I don't see how it can be entirely **down to** luck.' | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| replace AAA with BBB | 用 BBB 取代 AAA | **replacing** a native species **with** a horticultural analogue | 0 |
-| it is only then that ... | 直到那时才...; 只有那时才... | **it's only then that** you realise the impact | 0 |
-| make it difficult for AAA to BBB | 使 AAA 难以 BBB | **make it difficult for** the determined elm bark beetle **to** attack this coastal city's elm population | 0 |
 
 # 同义改写
 

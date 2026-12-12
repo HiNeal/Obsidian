@@ -21,6 +21,50 @@ As for the question of carbon ==emissions==, the issue really depends on what oi
 The industry is now ==regulated== by a group called the Roundtable on ==Sustainable== Palm Oil (RSPO), <u>consisting of</u> palm growers, retailers, product manufacturers, and other interested parties. Over the past decade or so, an agreement has ==gradually== been reached ==regarding== standards that producers of palm oil have to meet in order for their product to <u>be regarded as</u> officially 'sustainable'. The RSPO <u>insists upon</u> no virgin forest clearing, ==transparency== and regular assessment of carbon stocks, among other ==criteria==. <u>Only once</u> these requirements are fully satisfied is the oil allowed to be sold as ==certified== sustainable palm oil (CSPO). Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, ==equivalent== to roughly 21 percent of the world's total palm oil production.
 
 There is even hope that oil palm plantations might not need to be such ==sterile== monocultures, or 'green deserts', as Ellwood describes them. New research at Ellwood's lab hints at one plant which might make all the difference. The bird's nest fern (*Asplenium nidus*) grows on trees in an ==epiphytic== fashion (meaning it's dependent on the tree only for support, not for ==nutrients==), and <u>is native to</u> many ==tropical== regions, where as a keystone species it performs a vital ecological role. Ellwood believes that reintroducing the bird's nest fern into oil palm plantations could potentially allow these areas to recover their biodiversity, providing a home for <u>all manner of</u> species, from fungi and bacteria, to ==invertebrates== such as insects, ==amphibians==, ==reptiles== and even ==mammals==.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| developing countries | 发展中国家 | Is it desirable to have palm oil boycotted, replaced, eliminated from the global supply chain, given how many low-income people in **developing countries** depend on it for their livelihoods? | 0 |
+| a threat to ... | 对...的威胁 | one of the greatest **threats to** global biodiversity | 0 |
+| the degree to which ... | ...的程度 | vary in **the degree to which** they sequester carbon | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| vary in ... | 在...方面存在差异; 在...上各不相同 | Crops **vary in** the degree to which they sequester carbon | 0 |
+| make for ... | 促成...; 造就... | It **makes for** a more dramatic story | 0 |
+| account for ... | 占...（比例）; 解释...的原因 | now **accounting for** around ten percent of total cropland | 0 |
+| suffer from ... | 遭受...; 受...之苦 | have **suffered from** the unstoppable spread of oil palm plantations | 0 |
+| insist upon ... | 坚持要求...; 坚决主张... | **insists upon** no virgin forest clearing | 0 |
+| eliminate from ... | 从 ... 中消除 | Is it desirable to have palm oil boycotted, replaced, **eliminated from** the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? | 1 |
+| get out of hand | 失去控制 | Of course, if you're cutting down virgin forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to **get out of hand**. | 0 |
+| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
+| be regarded as ... | 被视为...; 被看作... | to **be regarded as** officially 'sustainable' | 0 |
+| be native to ... | 原产于...; 本土生长于... | **is native to** many tropical regions | 0 |
+| seize the opportunity | 抓住机会 | Many farmers have **seized the opportunity** to maximise the planting of oil palm trees. | 0 |
+| make all the difference | 起决定性作用 | New research at Ellwood's lab hints at one plant which might **make all the difference**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in other words | 换句话说; 也就是说 | **in other words**, the amount of carbon they capture | 0 |
+| on an industrial scale | 大规模地; 按工业化规模 | establish oil palm tree monoculture **on an industrial scale** | 0 |
+| as for ... | 至于 ... | **As for** the question of carbon emissions, the issue really depends on what oil palm trees are replacing. | 0 |
+| as a direct result of ... | 作为...的直接后果; 直接由于... | all **as a direct result of** land clearing | 0 |
+| given ... | 考虑到...; 鉴于... | **given** the complexity of the argument | 0 |
+| devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
+| derived from ... | 源自...的; 从...提取的 | an edible oil **derived from** the fruit | 0 |
+| consisting of ... | 由...组成的 | **consisting of** palm growers, retailers, product manufacturers | 0 |
+| only once ... | 只有在...之后（主句常倒装） | **Only once** these requirements are fully satisfied is the oil allowed to be sold | 0 |
+| all manner of ... | 各种各样的...; 形形色色的... | providing a home for **all manner of** species | 0 |
+| equivalent to ... | 相当于 ... 的 | Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, **equivalent to** roughly 21 percent of the world's total palm oil production. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| cite AAA as BBB | 将AAA列为BBB; 把AAA视为BBB | **cite** the rapid spread of oil palm plantations **as** a major concern | 0 |
+| lift AAA out of BBB | 使AAA摆脱BBB | **lifting** many millions of people in the developing world **out of** poverty | 0 |
+| depend on AAA for BBB | 依赖AAA获取BBB | **depend on** it **for** their livelihoods | 0 |
+| the more AAA, the more BBB | 越 AAA 就越 BBB | **The more** carbon a plant sequesters, **the more** it reduces the effect of climate change. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -103,50 +147,6 @@ There is even hope that oil palm plantations might not need to be such ==sterile
 | amphibian              | /æmˈfɪbiən/ | n. 两栖动物 | n. any animal that can live both on land and in water. Amphibians have cold blood and skin without scales. Frogs, toads and newts are all amphibians. | amphi-(二者, 两种), **bi(生命, 生物)**, -an(…的)<br><br>水陆两栖、既能游也能爬的 | declining populations of **amphibians**         |  | n. - | 0   |
 | reptile             | /ˈreptaɪl/ | n. 爬行动物 | n. any animal that has cold blood and skin covered in scales, and that lays eggs. Snakes, crocodiles and tortoises are all reptiles. | **rept(爬行)**, -ile(…的, 物)<br><br>身披鳞甲、爬行的爬行动物 | conserve cold-blooded **reptiles**              |  | n. - | 3   |
 | mammal                     | /ˈmæml/ | n. 哺乳动物 | n. any animal that gives birth to live young, not eggs, and feeds its young on milk. Cows, humans and whales are all mammals. | **mamm(乳房)**, -al(物)<br><br>用乳汁哺育幼崽的哺乳动物 | protect marine **mammals** like whales          |  | n. deaths among marine mammals | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| developing countries | 发展中国家 | Is it desirable to have palm oil boycotted, replaced, eliminated from the global supply chain, given how many low-income people in **developing countries** depend on it for their livelihoods? | 0 |
-| a threat to ... | 对...的威胁 | one of the greatest **threats to** global biodiversity | 0 |
-| the degree to which ... | ...的程度 | vary in **the degree to which** they sequester carbon | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| vary in ... | 在...方面存在差异; 在...上各不相同 | Crops **vary in** the degree to which they sequester carbon | 0 |
-| make for ... | 促成...; 造就... | It **makes for** a more dramatic story | 0 |
-| account for ... | 占...（比例）; 解释...的原因 | now **accounting for** around ten percent of total cropland | 0 |
-| suffer from ... | 遭受...; 受...之苦 | have **suffered from** the unstoppable spread of oil palm plantations | 0 |
-| insist upon ... | 坚持要求...; 坚决主张... | **insists upon** no virgin forest clearing | 0 |
-| eliminate from ... | 从 ... 中消除 | Is it desirable to have palm oil boycotted, replaced, **eliminated from** the global supply chain, given how many low-income people in developing countries depend on it for their livelihoods? | 1 |
-| get out of hand | 失去控制 | Of course, if you're cutting down virgin forest it's terrible – that's what's happening in Indonesia and Malaysia, it's been allowed to **get out of hand**. | 0 |
-| strike a balance between ... | 在 ... 之间取得平衡 | How best to **strike a utilitarian balance between** these competing factors has become a serious bone of contention. | 0 |
-| be regarded as ... | 被视为...; 被看作... | to **be regarded as** officially 'sustainable' | 0 |
-| be native to ... | 原产于...; 本土生长于... | **is native to** many tropical regions | 0 |
-| seize the opportunity | 抓住机会 | Many farmers have **seized the opportunity** to maximise the planting of oil palm trees. | 0 |
-| make all the difference | 起决定性作用 | New research at Ellwood's lab hints at one plant which might **make all the difference**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in other words | 换句话说; 也就是说 | **in other words**, the amount of carbon they capture | 0 |
-| on an industrial scale | 大规模地; 按工业化规模 | establish oil palm tree monoculture **on an industrial scale** | 0 |
-| as for ... | 至于 ... | **As for** the question of carbon emissions, the issue really depends on what oil palm trees are replacing. | 0 |
-| as a direct result of ... | 作为...的直接后果; 直接由于... | all **as a direct result of** land clearing | 0 |
-| given ... | 考虑到...; 鉴于... | **given** the complexity of the argument | 0 |
-| devoted to ... | 专门用于 ... 的 | Between 1990 and 2012, the global land area **devoted to** growing oil palm trees grew from 6 to 17 million hectares, now accounting for around ten percent of total cropland in the entire world. | 0 |
-| derived from ... | 源自...的; 从...提取的 | an edible oil **derived from** the fruit | 0 |
-| consisting of ... | 由...组成的 | **consisting of** palm growers, retailers, product manufacturers | 0 |
-| only once ... | 只有在...之后（主句常倒装） | **Only once** these requirements are fully satisfied is the oil allowed to be sold | 0 |
-| all manner of ... | 各种各样的...; 形形色色的... | providing a home for **all manner of** species | 0 |
-| equivalent to ... | 相当于 ... 的 | Recent figures show that the RSPO now certifies around 12 million tonnes of palm oil annually, **equivalent to** roughly 21 percent of the world's total palm oil production. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| cite AAA as BBB | 将AAA列为BBB; 把AAA视为BBB | **cite** the rapid spread of oil palm plantations **as** a major concern | 0 |
-| lift AAA out of BBB | 使AAA摆脱BBB | **lifting** many millions of people in the developing world **out of** poverty | 0 |
-| depend on AAA for BBB | 依赖AAA获取BBB | **depend on** it **for** their livelihoods | 0 |
-| the more AAA, the more BBB | 越 AAA 就越 BBB | **The more** carbon a plant sequesters, **the more** it reduces the effect of climate change. | 0 |
 
 # 同义改写
 

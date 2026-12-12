@@ -17,6 +17,61 @@ But sugar production was never just <u>a matter of</u> agriculture. It also invo
 Where once only tiny ==quantities== of sugar could be produced, now new techniques, ==varieties==, ==fertilisers==, ==irrigation== systems and much more have <u>turned gleaming white sugar into</u> a ==ubiquitous== ==chemical==. Over the same time, there has been a massive increase in consumption. Once regarded as a ==luxury==, sugar <u>came to be</u> ==promoted== as a valuable source of energy. But <u>as the consumption of sugar has increased, so has</u> the harm it does, whether to people's teeth or weight. <u>In the face of</u> ==appalling== ==obstruction== from the sugar industry to attempts to reduce consumption, some countries have been forced to tax sugar in order to bring that about. The sugar industry <u>has a history of</u> attacking its ==critics== and, <u>when it comes to</u> obesity, of trying to blame fats, and <u>lack of</u> exercise and self-control. And <u>the recent past</u> has seen worrying new developments in mass sweetening. High-==fructose== corn ==syrup== made from ==maize== using an ==enzymatic== process invented in Japan in the 1960s has a similar number of calories to table sugar but is far cheaper to produce. It is now widely consumed, having been adopted in the making of soft drinks and a large number of <u>processed foods</u>, and is regarded as a <u>leading cause</u> of obesity.
 
 This is a wonderfully rich book, <u>a model of</u> global history, the history of production and the history of ==capitalism==. Bosma avoids ==outbursts== of emotion, celebratory or critical, even if they might have made his analysis of the multiple ==tragedies== ==involving== sugar <u>all the more</u> powerful. He shows that we could always have done without sugar and that today we have many alternative sources of sweetness. Yet many of the poorest people in the world still depend on it to <u>make a living</u>.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| wide range | 广泛的范围 | The book provides a global labour history, investigating the **wide range** of labour regimes associated with growing sugar. | 0 |
+| soft drink | 软饮料 | It is now widely consumed, having been adopted in the making of **soft drinks** and a large number of processed foods, and is regarded as a leading cause of obesity. | 0 |
+| trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
+| leading cause | 主要原因 | It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a **leading cause** of obesity. | 1 |
+| the recent past | 近来; 不久前 | And **the recent past** has seen worrying new developments | 0 |
+| processed foods | 加工食品 | in the making of soft drinks and a large number of **processed foods** | 0 |
+| lack of ... | 缺乏...; ...的不足 | trying to blame fats, and **lack of** exercise and self-control | 0 |
+| matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
+| a model of ... | ...的典范; ...的楷模 | **a model of** global history, the history of production | 0 |
+| a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
+| increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
+| diffusion of ... | ...的传播; ...的扩散 | entailed a very rapid **diffusion of** ideas and techniques | 0 |
+| alternative sources of ... | ... 的替代来源 | He shows that we could always have done without sugar and that today we have many **alternative sources of** sweetness. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
+| come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
+| play a role in ... | 在 ... 中发挥作用 | Yong's book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more **play a vital role in** maintaining our health. | 0 |
+| give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
+| have a history of ... | 有...的历史; 向来... | The sugar industry **has a history of** attacking its critics | 0 |
+| have profound influence on ... | 对...产生深远影响 | Great firms and great interests **have had profound influence on** the policies of states | 0 |
+| be used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
+| be restricted to ... | 局限于...; 仅限于... | cane sugar production **was** never just **restricted to** large, dedicated plantations | 0 |
+| be vital to ... | 对...至关重要 | including Sicilians, **were vital to** US sugar production | 0 |
+| come to be ... | 逐渐成为...; 开始被... | sugar **came to be** promoted as a valuable source of energy | 0 |
+| make a living | 谋生; 维持生计 | depend on it to **make a living** | 0 |
+| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| to this day | 直到今天; 至今 | remains a poorly paid and brutal business **to this day** | 0 |
+| from very early on | 从很早的时候起 | **From very early on**, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large. | 0 |
+| contrary to popular belief | 与普遍认知相反 | **Contrary to popular belief**, cane sugar production was never just restricted to large, dedicated plantations | 0 |
+| in the face of ... | 面对...; 尽管面临... | **In the face of** appalling obstruction from the sugar industry | 0 |
+| towards the end of ... | 在 ... 接近结束时 | **Towards the end of** the 19th century, the British started to import beet sugar from continental Europe. | 0 |
+| in accordance with ... | 按照 ... | Particular varieties of cane sugar and beet sugar spread very rapidly across the world, **in accordance with** local needs and demands. | 0 |
+| when it comes to ... | 谈到...; 就...而言 | and, **when it comes to** obesity, of trying to blame fats | 0 |
+| known as ... | 被称为...; 叫作... | in a process **known as** refinement | 0 |
+| regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
+| associated with ... | 与...相关的 | the wide range of labour regimes **associated with** growing sugar | 0 |
+| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
+| over the same time | 在同一段时间内 | **Over the same time**, there has been a massive increase in consumption. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn AAA into BBB | 把AAA变成BBB | have **turned** gleaming white sugar **into** a ubiquitous chemical | 0 |
+| where once AAA, now BBB | 曾经 AAA 的地方, 如今 BBB | **Where once** only tiny quantities of sugar could be produced, **now** new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical. | 0 |
+| as AAA, so BBB | 随着AAA, BBB也随之... | **as** the consumption of sugar has increased, **so** has the harm it does | 0 |
+| not just AAA but also BBB | 不仅AAA, 而且BBB | this is a history **not just** of cane sugar **but also** of beet sugar | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -83,61 +138,6 @@ This is a wonderfully rich book, <u>a model of</u> global history, the history o
 | outburst                  | /ˈaʊtbɜːst/ | n. **(感情的)爆发**, 迸发; (活动的)激增, (态度的)激化 | n. a sudden strong expression of an emotion<br>a sudden increase in a particular activity or attitude | **out(向外)**, **burst(爆发)**<br><br>感情突然迸发、爆发 | sudden emotional **outbursts**                    | n. eruption, explosion, burst, outbreak, flare-up, blow-up, blaze, attack | n. an outburst of anger; She was alarmed by his violent outburst.<br>an outburst of racism | 1   |
 | tragedy               | /ˈtrædʒədi/ | n. **悲惨的事**, 不幸, 灾难, 惨案; 悲剧, 悲剧作品 | n. a very sad event or situation, especially one that involves death<br>a serious play with a sad ending, especially one in which the main character dies; plays of this type | **trag(山羊)**, **ed(歌)**, -y(名词后缀)<br><br>结局悲惨的悲剧 | a classic Shakespearean **tragedy**                   | n. disaster, tragic drama, calamity, catastrophe, cataclysm, devastation, misfortune, misadventure | n. It's a tragedy that she died so young.; Tragedy struck the family when their son was hit by a car and killed.; The whole affair ended in tragedy.; Investigators are searching the wreckage of the plane to try to find the cause of the tragedy.<br>Shakespeare’s tragedies; Greek tragedy; Revenge tragedies were very popular in Elizabethan England. | 1   |
 | involve                     | /ɪnˈvɒlv/ | v. 包含, 需要, 有…的部分(或结果); **牵涉**, 牵连, 影响; 使参与, 使加入; 表明(某人参与了犯罪等) | v. if a situation, an event or an activity involves something, that thing is an important or necessary part or result of it<br>if a situation, an event or an activity involves somebody/something, they take part in it or are affected by it<br>to make somebody take part in something<br>to say or do something to show that somebody took part in something, especially a crime | in-(向内, 进入), **volve(滚, 转)**<br><br>把人卷进事情里 | **involve** transitions across various sectors       | v. require, entail, include, implicate, necessitate, demand, call for, mean | v. Any investment involves an element of risk.; The process involves using steam to sterilize the instruments.; The test will involve answering questions about a photograph.; The job involves me travelling all over the country.; The job involves my travelling all over the country.<br>There was a serious incident involving a group of youths.; cases involving the care of young children<br>We want to involve as many people as possible in the celebrations.; Parents should involve themselves in their child's education.<br>His confession involved a number of other politicians in the affair. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| wide range | 广泛的范围 | The book provides a global labour history, investigating the **wide range** of labour regimes associated with growing sugar. | 0 |
-| soft drink | 软饮料 | It is now widely consumed, having been adopted in the making of **soft drinks** and a large number of processed foods, and is regarded as a leading cause of obesity. | 0 |
-| trade barrier | 贸易壁垒 | In many places – not just the British Caribbean but Cuba and the Philippines too – a powerful sugar bourgeoisie played a major role in politics and their interests were consequently protected by **trade barriers** and subsidies. | 1 |
-| leading cause | 主要原因 | It is now widely consumed, having been adopted in the making of soft drinks and a large number of processed foods, and is regarded as a **leading cause** of obesity. | 1 |
-| the recent past | 近来; 不久前 | And **the recent past** has seen worrying new developments | 0 |
-| processed foods | 加工食品 | in the making of soft drinks and a large number of **processed foods** | 0 |
-| lack of ... | 缺乏...; ...的不足 | trying to blame fats, and **lack of** exercise and self-control | 0 |
-| matter of ... | ... 的问题 | But sugar production was never just a **matter of** agriculture. | 1 |
-| a model of ... | ...的典范; ...的楷模 | **a model of** global history, the history of production | 0 |
-| a matter of ... | ... 的问题 | But sugar production was never just **a matter of** agriculture. | 0 |
-| increase in ... | 在 ... 方面增加 | Over the same time, there has been a massive **increase in** consumption. | 0 |
-| diffusion of ... | ...的传播; ...的扩散 | entailed a very rapid **diffusion of** ideas and techniques | 0 |
-| alternative sources of ... | ... 的替代来源 | He shows that we could always have done without sugar and that today we have many **alternative sources of** sweetness. | 1 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| move to ... | 推动 ... 发展 | Only in the 20th century was there a **move to** develop a national beet sugar industry. | 0 |
-| come off ... | 结果处于 ... 境况 | In the battle for control of the industry, it was inevitably the poor countries which **came off** worse. | 0 |
-| play a role in ... | 在 ... 中发挥作用 | Yong's book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more **play a vital role in** maintaining our health. | 0 |
-| give a sense of ... | 让人感受到 ... | Bosma's discussion of the sugar market in Britain **gives a sense of** the book's range. | 0 |
-| have a history of ... | 有...的历史; 向来... | The sugar industry **has a history of** attacking its critics | 0 |
-| have profound influence on ... | 对...产生深远影响 | Great firms and great interests **have had profound influence on** the policies of states | 0 |
-| be used for ... | 用于 ... | For example, imported labour has been **used for** much larger-scale production. | 0 |
-| be restricted to ... | 局限于...; 仅限于... | cane sugar production **was** never just **restricted to** large, dedicated plantations | 0 |
-| be vital to ... | 对...至关重要 | including Sicilians, **were vital to** US sugar production | 0 |
-| come to be ... | 逐渐成为...; 开始被... | sugar **came to be** promoted as a valuable source of energy | 0 |
-| make a living | 谋生; 维持生计 | depend on it to **make a living** | 0 |
-| retain the practice | 保留这一做法 | Following the abolition of slavery in the British Empire, cane sugar was imported to Britain from places which **retained the practice**, such as Cuba and Brazil. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| to this day | 直到今天; 至今 | remains a poorly paid and brutal business **to this day** | 0 |
-| from very early on | 从很早的时候起 | **From very early on**, sugar production was an energy-intensive industrial process, mostly taking place in the countryside and in refineries in centres of consumption, both small and large. | 0 |
-| contrary to popular belief | 与普遍认知相反 | **Contrary to popular belief**, cane sugar production was never just restricted to large, dedicated plantations | 0 |
-| in the face of ... | 面对...; 尽管面临... | **In the face of** appalling obstruction from the sugar industry | 0 |
-| towards the end of ... | 在 ... 接近结束时 | **Towards the end of** the 19th century, the British started to import beet sugar from continental Europe. | 0 |
-| in accordance with ... | 按照 ... | Particular varieties of cane sugar and beet sugar spread very rapidly across the world, **in accordance with** local needs and demands. | 0 |
-| when it comes to ... | 谈到...; 就...而言 | and, **when it comes to** obesity, of trying to blame fats | 0 |
-| known as ... | 被称为...; 叫作... | in a process **known as** refinement | 0 |
-| regarded as ... | 被视作 ... | Once **regarded as** a luxury, sugar came to be promoted as a valuable source of energy. | 0 |
-| associated with ... | 与...相关的 | the wide range of labour regimes **associated with** growing sugar | 0 |
-| all the more ... | 更加 ... | This makes it **all the more** interesting that Charles II himself loved the story so much ever after. | 0 |
-| over the same time | 在同一段时间内 | **Over the same time**, there has been a massive increase in consumption. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn AAA into BBB | 把AAA变成BBB | have **turned** gleaming white sugar **into** a ubiquitous chemical | 0 |
-| where once AAA, now BBB | 曾经 AAA 的地方, 如今 BBB | **Where once** only tiny quantities of sugar could be produced, **now** new techniques, varieties, fertilisers, irrigation systems and much more have turned gleaming white sugar into a ubiquitous chemical. | 0 |
-| as AAA, so BBB | 随着AAA, BBB也随之... | **as** the consumption of sugar has increased, **so** has the harm it does | 0 |
-| not just AAA but also BBB | 不仅AAA, 而且BBB | this is a history **not just** of cane sugar **but also** of beet sugar | 0 |
 
 # 同义改写
 

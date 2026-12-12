@@ -25,6 +25,67 @@ The Law of Effect was ==advanced== by psychologist Edward Thorndike in 1898, som
 Of course, the origin of human innovation demands much further study. In particular, the ==provenance== of the raw material on which the Law of Effect ==operates== is <u>not as</u> clearly known as that of the genetic mutations on which the Law of Natural Selection operates. The generation of novel ideas and behaviors may not be entirely random, but ==constrained== by prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson).
 
 <u>The time seems right for</u> ==abandoning== the naive notions of ==intelligent== design and genius, and for scientifically exploring the true origins of creative behavior.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| Nobel prize | 诺贝尔奖 | Niels Bohr, the **Nobel prize**-winning father of modern atomic theory, jumped off from this interesting idea to conceive his now-famous model of the atom. | 0 |
+| fresh advances | 全新进展 | Plenty of other stories show that **fresh advances** can arise from error, misadventure, and also pure serendipity - a happy accident. | 1 |
+| trial and error | 试错 | Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of **trial and error**, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. | 1 |
+| laws of science | 科学定律 | Far more banal and mechanical forces may be at work; forces that are fundamentally connected to the **laws of science**. | 0 |
+| prior experience | 先前的经验; 过往经历 | often disregards the person's **prior experience** and the efforts of their lesser-known predecessors | 0 |
+| conventional wisdom | 普遍看法 | **Conventional wisdom** also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 1 |
+| origin of ... | ... 的起源 | Of course, the **origin of** human innovation demands much further study. | 0 |
+| claim that ... | ... 的断言 | Such examples give lie to the **claim that** ingenious, designing minds are responsible for human creativity and invention. | 0 |
+| support for ... | 对 ... 的支持 | **Support for** this evolutionary view of behavioral innovation comes from many domains. | 0 |
+| a process of ... | ...的过程 | innovation is more **a process of** trial and error | 0 |
+| the notion of ... | ...的概念; ...的观念 | undermines **the notion of** creative genius | 0 |
+| the solution to ... | ...的解决办法; ...的方案 | **The solution to** both these problems was the invention | 0 |
+| naive notions of ... | ... 的天真观念 | The time seems right for abandoning the **naive notions of** intelligent design and genius, and for scientifically exploring the true origins of creative behavior. | 1 |
+| the existence of ... | ...的存在 | postulated **the existence of** 'proto-elements' in outer space | 0 |
+| the structure of ... | ...的结构 | proposed a novel theory about **the structure of** atoms | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| make of ... | 看待 ... | What are we to **make of** this story? | 1 |
+| arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
+| result from ... | 由 ... 造成 | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
+| refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
+| pop into someone's head | 突然冒进某人的脑海; 灵光一现 | as if ideas spontaneously **pop into someone's head** | 0 |
+| jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
+| give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
+| place weight on ... | 重视 ... | Conventional wisdom also **places great weight on** insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
+| pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
+| be advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
+| be constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
+| be limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
+| be believed to ... | 被认为...; 据信... | **is believed to** confer important speed advantages when turning on oval tracks | 0 |
+| be at work | 在起作用; 在运作 | Far more banal and mechanical forces may **be at work** | 0 |
+| be wrong about ... | 对...判断有误; 在...上弄错了 | Nicholson **was wrong about** the presence of proto-elements | 0 |
+| be responsible for ... | 是...的原因; 对...负责 | ingenious, designing minds **are responsible for** human creativity and invention | 0 |
+| hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
+| propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in sight | 看得到的; 预期中的; 在望的 | without any end objective **in sight** | 0 |
+| as if ... | 仿佛 | Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, **as if** ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
+| setting aside ... | 暂且不论...; 抛开...不谈 | **Setting aside** such greats as Darwin and Einstein | 0 |
+| given the fact that ... | 考虑到...这一事实; 鉴于... | **given the fact that** Nicholson was wrong about the presence of proto-elements | 0 |
+| much as ... | 正如...一样; 就像...那样 | science is constantly evolving, **much as** species of animals do | 0 |
+| all the more ... | 更加...; 愈发... | These successes are **all the more** noteworthy | 0 |
+| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
+| unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
+| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| AAA rather than BBB | 是AAA而不是BBB | These notions merely label **rather than** explain the evolution of human innovations | 0 |
+| leave AAA unable to BBB | 使AAA无法BBB | which **left** him **unable to** fully bend his left knee | 0 |
+| such AAA as BBB | 诸如BBB之类的AAA | **such** greats **as** Darwin and Einstein | 0 |
+| not as AAA as BBB | 不像BBB那样AAA | is **not as** clearly known **as** that of the genetic mutations | 0 |
+| the time seems right for ... | 做...的时机似乎已经成熟 | **The time seems right for** abandoning the naive notions of intelligent design and genius | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -116,67 +177,6 @@ Of course, the origin of human innovation demands much further study. In particu
 | constrain                    | /kənˈstreɪn/ | v. 强迫, 强制, 迫使; **限制**, 限定, 约束 | v. to force somebody to do something or behave in a particular way<br>to limit somebody/something | con-(与, 共同), **strain(拉, 紧)**<br><br>用绳子勒紧、强行束缚 | severely **constrained** by costs                        | v. compel, restrict, confine, force, coerce, drive, impel, oblige | v. The evidence was so compelling that he felt constrained to accept it.; The company said that it was constrained to raise prices.<br>Research has been constrained by a lack of funds.; Men and women are becoming less constrained by stereotyped roles.; There are a number of factors that constrain agricultural development.; She felt constrained from continuing by the threat of losing her job. | 2   |
 | abandon          | /əˈbændən/ | v. (不顾责任, 义务等)离弃, 遗弃, 抛弃; (不得已而)舍弃, 丢弃, 离开; 中止, 放弃, 不再有; 停止(支持或帮助), **放弃(信念)**; 陷入, 沉湎于(某种情感)<br><br>n. 放任, 放纵 | v. to leave somebody, especially somebody you are responsible for, with no intention of returning<br>to leave a thing or place, especially because it is impossible or dangerous to stay<br>to stop doing something, especially before it is finished; to stop having something<br>to stop supporting or helping somebody; to stop believing in something<br>to feel an emotion so strongly that you can feel nothing else<br>n. a way of behaving that is not sensible and shows that you do not care about the possible results of your actions or what other people think | a-(到, 朝, 向), **band(控制, 约束)**, -on(名词后缀)<br><br>扔下不管、抛弃 | **abandon** heavy artillery during retreat          | v. renounce, desert, vacate, indulge in, relinquish, dispense with, forswear, disclaim<br>n. uninhibitedness, recklessness, lack of restraint, lack of inhibition, unruliness, wildness, impulsiveness, impetuosity | v. The baby had been abandoned by its mother.; People often simply abandon their pets when they go abroad.; ‘We have been abandoned to our fate,’ said one resident.; The study showed a deep fear among the elderly of being abandoned to the care of strangers.<br>Snow forced many drivers to abandon their vehicles.; He gave the order to abandon ship (= to leave the ship because it was sinking).; They had to abandon their lands to the invading forces.<br>They abandoned the match because of rain.; The plans for reform were quietly abandoned.; She abandoned hope of any reconciliation.; We had to abandon any further attempt at negotiation.<br>The country abandoned its political leaders after the war.; Critics accused him of abandoning his principles.; This principle has now been effectively abandoned.<br>He abandoned himself to despair.<br>n. He spent money with careless abandon. | 0 |
 | intelligent       | /ɪnˈtelɪdʒənt/ | adj. **有才智的**, 悟性强的, 聪明的; 有智力的, 有理解和学习能力的; 智能的 | adj. good at learning, understanding and thinking in a logical way about things; showing this ability<br>able to understand and learn things<br>able to store information and use it in new situations | intel-(在...之间), **lig(读, 言; 收, 选择)**, -ent(…的)<br><br>思维敏捷、聪明的 | highly **intelligent** marine animals           | adj. clever, rational, robotic, bright, brilliant, sharp, quick, quick-witted | adj. a highly intelligent child; She is clearly extremely intelligent.; to have an intelligent conversation/discussion/debate; to ask an intelligent question<br>Elephants are intelligent creatures and enjoy interacting with humans.; a search for intelligent life on other planets<br>intelligent robots/algorithms | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| Nobel prize | 诺贝尔奖 | Niels Bohr, the **Nobel prize**-winning father of modern atomic theory, jumped off from this interesting idea to conceive his now-famous model of the atom. | 0 |
-| fresh advances | 全新进展 | Plenty of other stories show that **fresh advances** can arise from error, misadventure, and also pure serendipity - a happy accident. | 1 |
-| trial and error | 试错 | Setting aside such greats as Darwin and Einstein - whose monumental contributions are duly celebrated - we suggest that innovation is more a process of **trial and error**, where two steps forward may sometimes come with one step back, as well as one or more steps to the right or left. | 1 |
-| laws of science | 科学定律 | Far more banal and mechanical forces may be at work; forces that are fundamentally connected to the **laws of science**. | 0 |
-| prior experience | 先前的经验; 过往经历 | often disregards the person's **prior experience** and the efforts of their lesser-known predecessors | 0 |
-| conventional wisdom | 普遍看法 | **Conventional wisdom** also places great weight on insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 1 |
-| origin of ... | ... 的起源 | Of course, the **origin of** human innovation demands much further study. | 0 |
-| claim that ... | ... 的断言 | Such examples give lie to the **claim that** ingenious, designing minds are responsible for human creativity and invention. | 0 |
-| support for ... | 对 ... 的支持 | **Support for** this evolutionary view of behavioral innovation comes from many domains. | 0 |
-| a process of ... | ...的过程 | innovation is more **a process of** trial and error | 0 |
-| the notion of ... | ...的概念; ...的观念 | undermines **the notion of** creative genius | 0 |
-| the solution to ... | ...的解决办法; ...的方案 | **The solution to** both these problems was the invention | 0 |
-| naive notions of ... | ... 的天真观念 | The time seems right for abandoning the **naive notions of** intelligent design and genius, and for scientifically exploring the true origins of creative behavior. | 1 |
-| the existence of ... | ...的存在 | postulated **the existence of** 'proto-elements' in outer space | 0 |
-| the structure of ... | ...的结构 | proposed a novel theory about **the structure of** atoms | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| make of ... | 看待 ... | What are we to **make of** this story? | 1 |
-| arise from ... | 因 ... 产生 | Plenty of other stories show that fresh advances can **arise from** error, misadventure, and also pure serendipity - a happy accident. | 1 |
-| result from ... | 由 ... 造成 | In biological systems, organisms may display new characteristics that **result from** random genetic mutations. | 1 |
-| refrain from ... | 避免做 ... | This simple law holds that organisms tend to repeat successful behaviors and to **refrain from** performing unsuccessful ones. | 1 |
-| pop into someone's head | 突然冒进某人的脑海; 灵光一现 | as if ideas spontaneously **pop into someone's head** | 0 |
-| jump off from ... | 以 ... 为起点 | Niels Bohr, the Nobel prize-winning father of modern atomic theory, **jumped off from** this interesting idea to conceive his now-famous model of the atom. | 0 |
-| give lie to ... | 揭穿 ... | Such examples **give lie to** the claim that ingenious, designing minds are responsible for human creativity and invention. | 0 |
-| place weight on ... | 重视 ... | Conventional wisdom also **places great weight on** insight in promoting breakthrough scientific achievements, as if ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
-| pave the way for ... | 为 ... 铺平道路 | In the same way, random, arbitrary or accidental mutations of ideas may help **pave the way for** advances in science. | 0 |
-| be advanced by ... | 被 ... 提出 | The Law of Effect was **advanced by** psychologist Edward Thorndike in 1898, some 40 years after Charles Darwin published his groundbreaking work on biological evolution, On the Origin of Species. | 1 |
-| be constrained by ... | 受 ... 限制 | The generation of novel ideas and behaviors may not be entirely random, but **constrained by** prior successes and failures - of the current individual (such as Bohr) or of predecessors (such as Nicholson). | 0 |
-| be limited to ... | 仅限于 ... 的 | There may be some **limited truth to** this view. | 0 |
-| be believed to ... | 被认为...; 据信... | **is believed to** confer important speed advantages when turning on oval tracks | 0 |
-| be at work | 在起作用; 在运作 | Far more banal and mechanical forces may **be at work** | 0 |
-| be wrong about ... | 对...判断有误; 在...上弄错了 | Nicholson **was wrong about** the presence of proto-elements | 0 |
-| be responsible for ... | 是...的原因; 对...负责 | ingenious, designing minds **are responsible for** human creativity and invention | 0 |
-| hold that ... | 认为 ... | This simple law **holds that** organisms tend to repeat successful behaviors and to refrain from performing unsuccessful ones. | 0 |
-| propose a novel theory | 提出一种新颖的理论 | Nicholson also **proposed a novel theory** about the structure of atoms. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in sight | 看得到的; 预期中的; 在望的 | without any end objective **in sight** | 0 |
-| as if ... | 仿佛 | Conventional wisdom also places great weight on insight in promoting breakthrough scientific achievements, **as if** ideas spontaneously pop into someone's head - fully formed and functional. | 0 |
-| setting aside ... | 暂且不论...; 抛开...不谈 | **Setting aside** such greats as Darwin and Einstein | 0 |
-| given the fact that ... | 考虑到...这一事实; 鉴于... | **given the fact that** Nicholson was wrong about the presence of proto-elements | 0 |
-| much as ... | 正如...一样; 就像...那样 | science is constantly evolving, **much as** species of animals do | 0 |
-| all the more ... | 更加...; 愈发... | These successes are **all the more** noteworthy | 0 |
-| phenomenally successful | 取得惊人成功的 | The solution to both these problems was the invention of the brilliantly simple yet **phenomenally successful** Post-It note. | 0 |
-| unique to ... | 为 ... 所独有的 | Our view of such **unique contributions to** science often disregards the person's prior experience and the efforts of their lesser-known predecessors. | 0 |
-| plenty of ... | 大量的 ... | **Plenty of** other stories show that fresh advances can arise from error, misadventure, and also pure serendipity - a happy accident. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| AAA rather than BBB | 是AAA而不是BBB | These notions merely label **rather than** explain the evolution of human innovations | 0 |
-| leave AAA unable to BBB | 使AAA无法BBB | which **left** him **unable to** fully bend his left knee | 0 |
-| such AAA as BBB | 诸如BBB之类的AAA | **such** greats **as** Darwin and Einstein | 0 |
-| not as AAA as BBB | 不像BBB那样AAA | is **not as** clearly known **as** that of the genetic mutations | 0 |
-| the time seems right for ... | 做...的时机似乎已经成熟 | **The time seems right for** abandoning the naive notions of intelligent design and genius | 0 |
 
 # 同义改写
 

@@ -15,6 +15,55 @@
 (F) Nicholas Gotelli, of the University of Vermont, is trying to figure out what evolutionary ==forces== pushed these plants towards meat. Carnivorous plants clearly benefit from eating animals; when scientists feed pitcher plants extra bugs, the plants get bigger. But <u>the benefits of</u> eating flesh are not the ones you might expect. Carnivorous animals, like ourselves, use the carbon in protein and the fat in meat to build muscles and store energy. Carnivorous plants, however, take ==nitrogen== and ==phosphorus== from the flesh in order to build light-harvesting enzymes. Eating animals, in other words, lets carnivorous plants do what all plants do: grow by taking energy directly from the sun. Unfortunately, they do a really bad job of it. That’s because they have to use a lot of energy to make the equipment they need to catch animals — the enzymes, the ==pumps==, the sticky tentacles, and so on. A pitcher or a flytrap is not very good at ==photosynthesis== because, unlike plants with ordinary leaves, it does not have flat solar panels that can absorb lots of sunlight. Gotelli ==suspects== that only under special conditions are the benefits of being carnivorous greater than the costs. The poor soil of ==bogs== and ==swamps==, where many carnivorous plants grow, offers little nitrogen and phosphorus, so carnivorous plants enjoy an advantage there over ‘conventional’ plants. Also, bogs are often flooded with sunshine, so even an inefficient carnivorous plant can carry out enough photosynthesis to survive. ‘They’re ==stuck==, and they’re <u>making the best of</u> it,’ says Aaron Ellison of Harvard University.
 
 (G) Unfortunately, the adaptations that enable carnivorous plants to survive in ==harsh== habitats also make them extremely <u>sensitive to</u> environmental changes. Chemical ==fertilizers== <u>used in</u> agriculture and pollution from power plants are adding extra nitrogen to many bogs in North America. Carnivorous plants are <u>so finely adapted to</u> <u>low levels of</u> nitrogen that this extra fertilizer is ==overloading== their systems. Humans also threaten carnivorous plants in other ways. The black market <u>trade in</u> exotic carnivorous plants is strong, but even if this can be prevented, carnivorous plants will continue to <u>suffer from</u> other dangers. Their habitat is disappearing, to be replaced by shopping centers and houses. The ==suppression== of ==wildfires== by government agencies allows other plants to grow quickly and ==outcompete== the Venus flytraps. Good news, perhaps, for flies. But a loss for all who ==delight== in the ==inventiveness== of evolution.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a false alarm | 虚惊一场; 误报 | To react to such **a false alarm**, he reasoned, would obviously be a great evil to the plant. | 0 |
+| trade in ... | ...贸易; ...交易 | The black market **trade in** exotic carnivorous plants is strong | 0 |
+| low levels of ... | 低水平的...; 少量的... | Carnivorous plants are so finely adapted to **low levels of** nitrogen | 0 |
+| the benefits of ... | ...的益处; ...的好处 | But **the benefits of** eating flesh are not the ones you might expect. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| react to ... | 对 ... 作出反应 | To **react to** such a false alarm, he reasoned, would obviously be a great evil to the plant. | 0 |
+| fall into ... | 落入 ... | Some of the largest have pitchers up to 30cm deep and can consume whole frogs unlucky enough to **fall into** them. | 1 |
+| come across ... | 偶然遇到; 无意中发现 | soon after he **came across** his first carnivorous plant | 0 |
+| suffer from ... | 遭受...; 因...而受损 | carnivorous plants will continue to **suffer from** other dangers. | 0 |
+| benefit from ... | 从 ... 中获益 | Carnivorous plants clearly **benefit from** eating animals; when scientists feed pitcher plants extra bugs, the plants get bigger. | 0 |
+| open up | 打开 | Volkov’s experiments reveal that the electric charge travels down fluid-filled tunnels in a leaf, which **opens up** pores in cell membranes. | 0 |
+| set off | 触发 | ‘This,’ Volkov declares, ‘is an electrical plant.’ When an insect brushes against a hair on the leaf of a Venus flytrap, the movement **sets off** an electric charge. | 1 |
+| build up | 积累 | Clasen believes that scary stories teach us what it feels like to be afraid without having to experience real danger, and so **build up** resistance to negative emotions. | 0 |
+| carry out | 执行 | Also, bogs are often flooded with sunshine, so even an inefficient carnivorous plant can **carry out** enough photosynthesis to survive. | 0 |
+| figure out | 弄明白 | Alexander Volkov, a plant physiologist at Oakwood University in Alabama, believes he has **figured out** the Venus flytrap’s secret. | 0 |
+| come about | 发生; 产生 | how these strange adaptations **came about** in the first place. | 0 |
+| bring about | 引起 | He thought it incredible that brushing a leaf with a single strand of human hair was enough to **bring about** a response. | 0 |
+| make the best of ... | 充分利用; 在不利条件下尽力利用好... | They’re stuck, and they’re **making the best of** it | 0 |
+| run experiments on ... | 对...进行实验 | He spent months **running experiments on** the plants. | 0 |
+| be fascinated by ... | 对...着迷; 被...深深吸引 | Charles Darwin, **was fascinated by** carnivorous plants. | 0 |
+| be likely to ... | 很可能会...; 倾向于... | An insect, however, **is likely to** brush a second hair | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in other words | 换句话说 | Eating animals, **in other words**, lets carnivorous plants do what all plants do: grow by taking energy directly from the sun. | 0 |
+| in the first place | 起初; 首先; 当初 | how these strange adaptations came about **in the first place**. | 0 |
+| for all ... | 尽管 ... | But a loss **for all** who delight in the inventiveness of evolution. | 0 |
+| along with ... | 连同 ... | The low pressure sucks water in, carrying the creature **along with** it. | 0 |
+| into which ... | ...进入其中的（引导定语从句） | growing long tube-shaped leaves **into which** insects fall. | 0 |
+| in order to ... | 为了 ... | Carnivorous plants, however, take nitrogen and phosphorus from the flesh **in order to** build light-harvesting enzymes. | 0 |
+| on the inside of ... | 在...的内部 | Water rushes from the cells **on the inside of** the leaf to those on the outside | 0 |
+| along the margin of ... | 沿着...的边缘 | the interlocking spines **along the margin of** the leaf allowed tiny insects to escape | 0 |
+| used in ... | 用于...的 | Chemical fertilizers **used in** agriculture and pollution from power plants | 0 |
+| soon after ... | 在 ... 之后不久 | One classic test measures how many numbers a person can repeat, both forwards and backwards, **soon after** hearing them. | 0 |
+| sensitive to ... | 对...敏感的 | also make them extremely **sensitive to** environmental changes. | 0 |
+| and so on | 等等 | That’s because they have to use a lot of energy to make the equipment they need to catch animals — the enzymes, the pumps, the sticky tentacles, **and so on**. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| keep AAA from doing BBB | 阻止AAA做BBB; 使AAA免于做BBB | which **keeps** the Venus flytrap **from** reacting to false alarms | 0 |
+| save AAA the expense of BBB | 为AAA省去BBB的代价; 免去AAA在BBB上的消耗 | **saving** the plant **the expense of** digesting an insufficient meal. | 0 |
+| so AAA that BBB | 如此AAA以至于BBB | Carnivorous plants are **so** finely adapted to low levels of nitrogen **that** this extra fertilizer is overloading their systems. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -65,55 +114,6 @@
 | outcompete                 | /ˌaʊtkəmˈpiːt/ | v. (在竞争中)胜过, 打败; **战胜(另一物种)** | v. to be more successful than someone or something<br>(of a type of plant or animal) to succeed in getting more food, space, etc. than another type of plant or animal | out-(超过, 胜过), com-(与, 共同), **pete(追求, 争夺)**<br><br>把对手挤到身后、竞争中超越 | **outcompete** their rivals                      |  | v. Two commodities have been able to outcompete all other goods.; Societies that do not organize themselves effectively are outcompeted by societies that do.<br>Shrubs seem to outcompete grass in dry times.; Mink have been wiping out waterfowl and outcompeting the native otter. | 0   |
 | delight                      | /dɪˈlaɪt/ | n. 高兴, 愉快, 快乐; 令人高兴的事, 乐事, 乐趣<br><br>v. **使高兴**, 使愉快, 使快乐 | n. a feeling of great pleasure<br>something that gives you great pleasure<br>v. to give somebody a lot of pleasure and joy | de-(加强), **light(诱惑, 愉悦)**<br><br>让人高兴得不得了 | bring great pleasure and **delight**                  | v. please greatly, take great pleasure, charm, enchant, captivate, entrance, bewitch, thrill<br>n. pleasure, happiness, joy, joyfulness, glee, gladness, gratification, relish | n. a feeling of sheer/pure delight; The children squealed with delight when they saw the puppy.; She won the game easily, to the delight of all her fans.; He takes (great) delight in (= enjoys) proving others wrong.; She took a simple delight in joys that we could all share.; She couldn't hide her delight at the news.; He expressed his delight at seeing us all again.<br>This guitar is a delight to play.; Sample the culinary delights of Morocco.; the delights of living in the country<br>v. This news will delight his fans all over the world.; a movie that will thrill and delight most audiences; Her lack of reserve delighted him.; She had a limitless capacity to astonish and delight. | 0   |
 | inventiveness         | /ɪnˈventɪvnəs/ | n. **创造力**, 创意 | n. the ability to think of new and interesting ideas; the fact of showing this ability | in-(向内, 进入), **vent(来)**, -ive(…的), -ness(性质, 状态)<br><br>善于想出新花样的劲头 | human **inventiveness** and creativity       | n. creativity, originality, innovation, invention, imagination, imaginativeness, creative power, creative talent | n. the inventiveness of modern advertising | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| a false alarm | 虚惊一场; 误报 | To react to such **a false alarm**, he reasoned, would obviously be a great evil to the plant. | 0 |
-| trade in ... | ...贸易; ...交易 | The black market **trade in** exotic carnivorous plants is strong | 0 |
-| low levels of ... | 低水平的...; 少量的... | Carnivorous plants are so finely adapted to **low levels of** nitrogen | 0 |
-| the benefits of ... | ...的益处; ...的好处 | But **the benefits of** eating flesh are not the ones you might expect. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| react to ... | 对 ... 作出反应 | To **react to** such a false alarm, he reasoned, would obviously be a great evil to the plant. | 0 |
-| fall into ... | 落入 ... | Some of the largest have pitchers up to 30cm deep and can consume whole frogs unlucky enough to **fall into** them. | 1 |
-| come across ... | 偶然遇到; 无意中发现 | soon after he **came across** his first carnivorous plant | 0 |
-| suffer from ... | 遭受...; 因...而受损 | carnivorous plants will continue to **suffer from** other dangers. | 0 |
-| benefit from ... | 从 ... 中获益 | Carnivorous plants clearly **benefit from** eating animals; when scientists feed pitcher plants extra bugs, the plants get bigger. | 0 |
-| open up | 打开 | Volkov’s experiments reveal that the electric charge travels down fluid-filled tunnels in a leaf, which **opens up** pores in cell membranes. | 0 |
-| set off | 触发 | ‘This,’ Volkov declares, ‘is an electrical plant.’ When an insect brushes against a hair on the leaf of a Venus flytrap, the movement **sets off** an electric charge. | 1 |
-| build up | 积累 | Clasen believes that scary stories teach us what it feels like to be afraid without having to experience real danger, and so **build up** resistance to negative emotions. | 0 |
-| carry out | 执行 | Also, bogs are often flooded with sunshine, so even an inefficient carnivorous plant can **carry out** enough photosynthesis to survive. | 0 |
-| figure out | 弄明白 | Alexander Volkov, a plant physiologist at Oakwood University in Alabama, believes he has **figured out** the Venus flytrap’s secret. | 0 |
-| come about | 发生; 产生 | how these strange adaptations **came about** in the first place. | 0 |
-| bring about | 引起 | He thought it incredible that brushing a leaf with a single strand of human hair was enough to **bring about** a response. | 0 |
-| make the best of ... | 充分利用; 在不利条件下尽力利用好... | They’re stuck, and they’re **making the best of** it | 0 |
-| run experiments on ... | 对...进行实验 | He spent months **running experiments on** the plants. | 0 |
-| be fascinated by ... | 对...着迷; 被...深深吸引 | Charles Darwin, **was fascinated by** carnivorous plants. | 0 |
-| be likely to ... | 很可能会...; 倾向于... | An insect, however, **is likely to** brush a second hair | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in other words | 换句话说 | Eating animals, **in other words**, lets carnivorous plants do what all plants do: grow by taking energy directly from the sun. | 0 |
-| in the first place | 起初; 首先; 当初 | how these strange adaptations came about **in the first place**. | 0 |
-| for all ... | 尽管 ... | But a loss **for all** who delight in the inventiveness of evolution. | 0 |
-| along with ... | 连同 ... | The low pressure sucks water in, carrying the creature **along with** it. | 0 |
-| into which ... | ...进入其中的（引导定语从句） | growing long tube-shaped leaves **into which** insects fall. | 0 |
-| in order to ... | 为了 ... | Carnivorous plants, however, take nitrogen and phosphorus from the flesh **in order to** build light-harvesting enzymes. | 0 |
-| on the inside of ... | 在...的内部 | Water rushes from the cells **on the inside of** the leaf to those on the outside | 0 |
-| along the margin of ... | 沿着...的边缘 | the interlocking spines **along the margin of** the leaf allowed tiny insects to escape | 0 |
-| used in ... | 用于...的 | Chemical fertilizers **used in** agriculture and pollution from power plants | 0 |
-| soon after ... | 在 ... 之后不久 | One classic test measures how many numbers a person can repeat, both forwards and backwards, **soon after** hearing them. | 0 |
-| sensitive to ... | 对...敏感的 | also make them extremely **sensitive to** environmental changes. | 0 |
-| and so on | 等等 | That’s because they have to use a lot of energy to make the equipment they need to catch animals — the enzymes, the pumps, the sticky tentacles, **and so on**. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| keep AAA from doing BBB | 阻止AAA做BBB; 使AAA免于做BBB | which **keeps** the Venus flytrap **from** reacting to false alarms | 0 |
-| save AAA the expense of BBB | 为AAA省去BBB的代价; 免去AAA在BBB上的消耗 | **saving** the plant **the expense of** digesting an insufficient meal. | 0 |
-| so AAA that BBB | 如此AAA以至于BBB | Carnivorous plants are **so** finely adapted to low levels of nitrogen **that** this extra fertilizer is overloading their systems. | 0 |
 
 # 同义改写
 

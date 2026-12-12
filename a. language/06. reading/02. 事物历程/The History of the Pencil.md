@@ -17,6 +17,48 @@
 (G) The first attempt to manufacture graphite sticks from powdered graphite was in Nuremberg, Germany, in 1662, using <u>a mixture of</u> graphite together with the elements ==sulphur== and ==antimony==.
 
 (H) Today, pencils are manufactured around the world, using graphite from a ==number== of sources. Most manufacturers use a mix of graphite and clay as the core of their pencils. Each of these ==substances== <u>is ground into</u> a fine powder, which <u>goes on to</u> be cleaned in order to remove any ==impurities==. After the two types of powders have been dried, they are mixed ==together== using water. The amount of clay added to the mixture depends on how hard the pencil <u>is intended to</u> be — higher proportions of clay will make the pencil harder — and the amount of time spent grinding the mixture determines the quality of the core. The graphite-clay mixture is then shaped into long sticks, and after drying these are heated in a kiln to 1,200°C. In the next step in the process, the graphite-clay sticks <u>are immersed in</u> melted wax, which is absorbed into the mixture and helps to make it write more smoothly. In the next stage, the manufacturers use thin ==planks== of cedar wood or juniper wood. Several long parallel ==grooves== are cut into the planks, and the graphite-clay sticks are inserted into these. A second plank which has been prepared <u>in the same way</u> is then glued on top. The whole ==assembly== is then cut into separate pencils. The outside may then be ==varnished==, retaining the natural colour of the wood, or painted in different colours.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| ease of use | 易用性; 使用方便 | wrapped in string for stability and **ease of use** | 0 |
+| a form of ... | 一种...; ...的一种形式 | It was thought to be **a form of** lead | 0 |
+| a method of ... | 一种...的方法 | until **a method of** reconstituting the graphite powder could be found | 0 |
+| a mixture of ... | ...的混合物 | using **a mixture of** graphite together with the elements | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| go on to ... | 继而...; 接着做... | which **goes on to** be cleaned in order to remove any impurities | 0 |
+| get rid of ... | 消除 ... | Although deposits of graphite existed in other parts of the world, they were not of the same exceptional purity and quality as Borrowdale graphite, and had to be crushed to a powder to **get rid of** the impurities. | 0 |
+| enjoy a monopoly on ... | 对...享有垄断权; 独占... | continued to **enjoy a monopoly on** the production of pencils | 0 |
+| attract the attention of ... | 引起...的注意; 吸引...的关注 | **attracting the attention of** artists throughout Europe | 0 |
+| smuggle ... out | 把 ... 偷运出去 | Because of this, there were occasions when supplies for use in pencils had to be **smuggled out** in secret. | 0 |
+| be intended to ... | 旨在...; 预定要...; 打算使... | how hard the pencil **is intended to** be | 0 |
+| be immersed in ... | 被浸入...中; 浸泡于... | the graphite-clay sticks **are immersed in** melted wax | 0 |
+| be thought to be ... | 被认为是... | It **was thought to be** a form of lead | 0 |
+| be referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
+| be ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
+| be ground into ... | 被研磨成... | Each of these substances **is ground into** a fine powder | 0 |
+| spread far and wide | 广泛传播; 传遍四方 | The news of the usefulness of these early pencils **spread far and wide** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in secret | 秘密地; 暗中 | had to be smuggled out **in secret** | 0 |
+| to this day | 直到今天; 至今 | essentially the same method in use **to this day** | 0 |
+| in the same way | 以同样的方式; 同样地 | which has been prepared **in the same way** | 0 |
+| for use in ... | 用于 ... 之中 | Because of this, there were occasions when supplies **for use in** pencils had to be smuggled out in secret. | 0 |
+| after which ... | 在那之后...; 此后... | into the 1860s, **after which** the design was modified | 0 |
+| based on ... | 以...为基础的; 基于...的 | a word **based on** the ancient Greek grapho | 0 |
+| deriving from ... | 源于...的; 衍生自...的 | a term **deriving from** the Latin name for that element | 0 |
+| shortly thereafter | 此后不久; 紧接着 | **Shortly thereafter**, a superior technique to that of the Bernacottis was adopted | 0 |
+| particularly for ... | 尤其是对于 ... | In England, the government soon realised the value of the Borrowdale find, **particularly for** national defence purposes, because graphite proved ideal for lining the moulds used in the making of cannon balls. | 0 |
+| superior to ... | 优于 ... 的 | Shortly thereafter, a **superior technique to** that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is known that ... | 众所周知...; 人们知道... | **It is known that** the ancient Egyptians, Greeks and Romans all used small pieces of metal | 0 |
+| the same AAA as BBB | 与BBB相同的AAA | they were not of **the same** exceptional purity and quality **as** Borrowdale graphite | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -67,48 +109,6 @@
 | groove      | /ɡruːv/ | n. 沟, **槽**, 辙, 纹; (某种)音乐节奏(或律动) | n. a long narrow cut in the surface of something hard<br>a particular type of musical rhythm | 刻在表面的一道凹槽 | a shallow **groove** | n. furrow, channel, trench, trough, canal, gouge, hollow, indentation | n. Cut a groove 3 cm from the top of the piece of wood.; If the stylus jumps, this may be due to dust collecting in the grooves of the record.; a deep groove in the surface of the rock<br>a jazz groove | 1 |
 | assembly | /əˈsembli/ | n. 立法机构, 会议, 议会; 集会, (统称)集会者; (全校师生的)晨会, 朝会; 装配, 组装, **总成** | n. a group of people who have been elected to meet together regularly and make decisions or laws for a particular region or country<br>the meeting together of a group of people for a particular purpose; a group of people who meet together for a particular purpose<br>a meeting of the teachers and students in a school, usually at the start of the day, to give information, discuss school events or say prayers together<br>the process of putting together the parts of something such as a vehicle or piece of furniture | as-(到, 朝, 向), **sembl(相同, 相似)**, -y(人, 物)<br><br>把零件装在一起形成的整体 | the whole **assembly** | n. gathering, construction, meeting, congregation, convention, rally, convocation, congress | n. state/legislative/federal/local assemblies; Power has been handed over to provincial and regional assemblies.; The national assembly has voted to adopt the budget.; the California Assembly; the UN General Assembly; assembly elections; an elected assembly<br>They were fighting for freedom of speech and freedom of assembly.; He was to address a public assembly on the issue.; an assembly point (= a place where people have been asked to meet)<br>The deputy head was taking (= leading) school assembly that day.<br>Putting the bookcase together should be a simple assembly job.; a car assembly plant; the correct assembly of the parts | 0 |
 | varnish | /ˈvɑːnɪʃ/ | n. 清漆<br><br>v. **给…涂清漆**, 上清漆, 涂指甲油 | n. a liquid that is painted onto wood, metal, etc. and that forms a hard shiny surface that you can see through when it is dry<br>v. to put varnish on the surface of something | **varn(光泽, 清漆)**, -ish(动词后缀)<br><br>刷在木头表面亮晶晶的清漆 | **varnish** the wooden surface | n. lacquer, lac, shellac, japan, enamel, glaze, polish, oil<br>v. lacquer, shellac, japan, enamel, glaze, polish, oil, resin | n. I’ll give the shelves a coat of varnish.<br>v. The doors are then stained and varnished.; Josie was sitting at her desk, varnishing her nails.; Her nails were varnished a brilliant shade of red. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| ease of use | 易用性; 使用方便 | wrapped in string for stability and **ease of use** | 0 |
-| a form of ... | 一种...; ...的一种形式 | It was thought to be **a form of** lead | 0 |
-| a method of ... | 一种...的方法 | until **a method of** reconstituting the graphite powder could be found | 0 |
-| a mixture of ... | ...的混合物 | using **a mixture of** graphite together with the elements | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| go on to ... | 继而...; 接着做... | which **goes on to** be cleaned in order to remove any impurities | 0 |
-| get rid of ... | 消除 ... | Although deposits of graphite existed in other parts of the world, they were not of the same exceptional purity and quality as Borrowdale graphite, and had to be crushed to a powder to **get rid of** the impurities. | 0 |
-| enjoy a monopoly on ... | 对...享有垄断权; 独占... | continued to **enjoy a monopoly on** the production of pencils | 0 |
-| attract the attention of ... | 引起...的注意; 吸引...的关注 | **attracting the attention of** artists throughout Europe | 0 |
-| smuggle ... out | 把 ... 偷运出去 | Because of this, there were occasions when supplies for use in pencils had to be **smuggled out** in secret. | 0 |
-| be intended to ... | 旨在...; 预定要...; 打算使... | how hard the pencil **is intended to** be | 0 |
-| be immersed in ... | 被浸入...中; 浸泡于... | the graphite-clay sticks **are immersed in** melted wax | 0 |
-| be thought to be ... | 被认为是... | It **was thought to be** a form of lead | 0 |
-| be referred to as ... | 被称为 ... | It was thought to be a form of lead, and so was **referred to as** plumbago, a term deriving from the Latin name for that element. | 1 |
-| be ideal for ... | 最适合 ... 的 | In England, the government soon realised the value of the Borrowdale find, particularly for national defence purposes, because graphite proved **ideal for** lining the moulds used in the making of cannon balls. | 0 |
-| be ground into ... | 被研磨成... | Each of these substances **is ground into** a fine powder | 0 |
-| spread far and wide | 广泛传播; 传遍四方 | The news of the usefulness of these early pencils **spread far and wide** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in secret | 秘密地; 暗中 | had to be smuggled out **in secret** | 0 |
-| to this day | 直到今天; 至今 | essentially the same method in use **to this day** | 0 |
-| in the same way | 以同样的方式; 同样地 | which has been prepared **in the same way** | 0 |
-| for use in ... | 用于 ... 之中 | Because of this, there were occasions when supplies **for use in** pencils had to be smuggled out in secret. | 0 |
-| after which ... | 在那之后...; 此后... | into the 1860s, **after which** the design was modified | 0 |
-| based on ... | 以...为基础的; 基于...的 | a word **based on** the ancient Greek grapho | 0 |
-| deriving from ... | 源于...的; 衍生自...的 | a term **deriving from** the Latin name for that element | 0 |
-| shortly thereafter | 此后不久; 紧接着 | **Shortly thereafter**, a superior technique to that of the Bernacottis was adopted | 0 |
-| particularly for ... | 尤其是对于 ... | In England, the government soon realised the value of the Borrowdale find, **particularly for** national defence purposes, because graphite proved ideal for lining the moulds used in the making of cannon balls. | 0 |
-| superior to ... | 优于 ... 的 | Shortly thereafter, a **superior technique to** that of the Bernacottis was adopted: two wooden halves were carved, a graphite stick inserted, and the halves then glued together — essentially the same method in use to this day. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is known that ... | 众所周知...; 人们知道... | **It is known that** the ancient Egyptians, Greeks and Romans all used small pieces of metal | 0 |
-| the same AAA as BBB | 与BBB相同的AAA | they were not of **the same** exceptional purity and quality **as** Borrowdale graphite | 0 |
 
 # 同义改写
 

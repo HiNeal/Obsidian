@@ -17,6 +17,79 @@
 (G) These challenges are most ==keenly== ==felt== <u>in the area of</u> the ==temporary== exhibition. Entrance to the NGV permanent collection is now free, so the NGV needs something to keep the paying public coming back. The answer lies in the international ‘==blockbuster==’ exhibition. The Impressionists, for example, ==netted== a total of 380,000 visitors, making it one of the most popular exhibitions in Australian history. There has also been, <u>it needs to be said</u>, a ==commendable== attempt to ==leaven== the international masterpieces with selected highlights from the permanent collection. Overall, though, <u>the prevalence of</u> these ‘==rental==’ blockbusters <u>cannot but</u> help introduce a certain ‘<u>off the rack</u>’ feeling to the institution’s exhibition programme. More importantly perhaps, they clearly <u>narrow the options for</u> other ==worthy== but less ==glamorous== projects, and they <u>take energy away from</u> the ==curators==’ potential to do further work on and around the permanent collection itself.
 
 (H) Yet the show must go on, and shows can’t exist without the public. Even the most ==adroit== organisation, as the NGV ==assuredly== is, needs to be able to ==juggle== numerous, often <u>conflicting priorities</u>: the need to advance ==scholarship==, <u>on the one hand</u>, ==versus== <u>the imperative of</u> ==access== <u>on the other</u>; the need to introduce audiences to new areas, versus the necessity of ==luring== them in with ==instant== <u>brand recognition</u>. Nobody said it was going to be easy, and the effect of too much innovation in museums can be ==disastrous==.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| room hire | 场地出租 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to generate additional funds via **room hire**. | 0 |
+| Great Hall | 大礼堂 | Furthermore, the **Great Hall** has for forty years provided an area for children to roam at large before being escorted through the much less spatially accommodating galleries themselves. | 0 |
+| global sweep | 全球风潮 | But herein lies the conundrum posed by the NGV renovation and by the **global sweep** of new museum projects more generally. | 1 |
+| temple of culture | 文化神殿 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a **temple of culture** set apart from the everyday world. | 0 |
+| brand recognition | 品牌识别度 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant **brand recognition**. | 1 |
+| a passing interest | 略微的兴趣 | As anyone with even **a passing interest** in cultural institutions will know, art museums are adapting to keep up with changes in society. | 1 |
+| permanent collection | 永久藏品 | Entrance to the NGV **permanent collection** is now free, so the NGV needs something to keep the paying public coming back. | 1 |
+| conflicting priorities | 相互冲突的优先事项 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often **conflicting priorities**: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant brand recognition. | 1 |
+| newly developed spaces | 新开发的空间 | Do any of these **newly developed spaces** indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? | 1 |
+| impact on ... | 对...的影响 | its **impact on** attendance cannot be overestimated | 0 |
+| avenues for ... | ...的途径; ...的渠道 | offer first-time visitors and seasoned members alike many new **avenues for** engagement | 0 |
+| impetus towards ... | 朝向...的推动力; 走向...的势头 | superseded by the growing **impetus towards** the alternative model | 0 |
+| the prevalence of ... | ...的盛行; ...的普遍存在 | **the prevalence of** these ‘rental’ blockbusters | 0 |
+| the imperative of ... | ...的迫切要求; ...的必然需要 | versus **the imperative of** access on the other | 0 |
+| a fundamental shift in ... | ...方面的根本转变 | indicate **a fundamental shift in** the ways we engage with art | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lie in ... | 在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
+| posed by ... | 由 ... 带来的 | But herein lies the conundrum **posed by** the NGV renovation and by the global sweep of new museum projects more generally. | 0 |
+| serve as ... | 充当...; 作为... | the original building that **served as** its template | 0 |
+| result in ... | 导致...; 造成... | this **results in** the construction of new buildings | 0 |
+| engage with ... | 与...互动; 接触...; 参与... | the ways we **engage with** art | 0 |
+| screen off | 遮挡住 | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
+| screen off ... | 遮挡 ... | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 0 |
+| open to the public | 向公众开放 | when it **opened to the public** in 1968 | 0 |
+| keep up with ... | 跟上 ... | As anyone with even a passing interest in cultural institutions will know, art museums are adapting to **keep up with** changes in society. | 0 |
+| set apart from ... | 与 ... 隔开的 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture **set apart from** the everyday world. | 0 |
+| do credit to ... | 为 ... 增光 | Her results **do credit to** the school.<br>The essay **does credit to** her hard work. | 1 |
+| take energy away from ... | 分散 ... 的精力 | More importantly perhaps, they clearly narrow the options for other worthy but less glamorous projects, and they **take energy away from** the curators’ potential to do further work on and around the permanent collection itself. | 0 |
+| withstand the test of time | 经受住时间的考验 | At the same time, other aspects of the 1968 NGV have not **withstood the test of time** so well. | 0 |
+| narrow the options for ... | 缩小...的选择范围; 限制...的余地 | they clearly **narrow the options for** other worthy but less glamorous projects | 0 |
+| place increasing emphasis on ... | 越来越重视 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to **place increasing emphasis on** corporate sponsorship, and on the need to generate additional funds via room hire. | 0 |
+| be greeted by ... | 迎接我们的是 ... | We are **greeted by** a hugely expanded cloakroom screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
+| be superseded by ... | 被...取代 | and **has been superseded by** the growing impetus towards the alternative model | 0 |
+| be designed to ... | 旨在...; 被设计用来... | Its entrance lobby **was designed to** facilitate the rapid and efficient circulation of visitors | 0 |
+| come to ... | 逐渐 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have **come to** place increasing emphasis on corporate sponsorship. | 0 |
+| cannot but ... | 不得不 ... | Overall, though, the prevalence of these ‘rental’ blockbusters **cannot but** help introduce a certain ‘off the rack’ feeling to the institution’s exhibition programme. | 0 |
+| cannot be overestimated | 怎么估计都不过分; 重要性再怎么强调也不为过 | its impact on attendance **cannot be overestimated** | 0 |
+| generate additional funds | 筹措额外资金 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to **generate additional funds** via room hire. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at large | 自由活动的 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and the world **at large**. | 0 |
+| off the rack | 现成的 | Overall, though, the prevalence of these ‘rental’ blockbusters cannot but help introduce a certain ‘**off the rack**’ feeling to the institution’s exhibition programme. | 0 |
+| for one thing | 首先; 一方面 | **For one thing**, the 1968 building signalled a strong sense of engagement | 0 |
+| at its most extreme | 在最极端的情况下 | **At its most extreme**, this results in the construction of new buildings that supplant the artworks inside them to become the major attractions themselves. | 0 |
+| in the years to come | 在未来的岁月里 | In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement **in the years to come**. | 0 |
+| with these considerations in mind | 考虑到这些因素 | **With these considerations in mind**, Mario Bellini’s redeveloped NGV opened in 2003 and his design reflects what the new, improved, twenty-first century global museum feels it should be emphasising to its visitors. | 0 |
+| apart from ... | 除 ... 之外（可表示排除或补充） | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture set **apart from** the everyday world. | 0 |
+| in ways that ... | 以 ... 所描述的方式 | We should not forget that it was also bold, entrepreneurial and innovative **in ways that** have done great credit to the vision and foresight of the architect, Roy Grounds. | 0 |
+| in the area of ... | 在...领域 | most keenly felt **in the area of** the temporary exhibition | 0 |
+| in the light of ... | 根据 ... | A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second largest city, **in the light of** the aspirations embodied in the original building that served as its template. | 0 |
+| open-ended | 开放式的 | Over time, this idea has been questioned, and has been superseded by the growing impetus towards the alternative model of the museum as a more **open-ended** and visitor-friendly forum that engages the public more effectively. | 0 |
+| embodied in ... | 体现在...中的 | the aspirations **embodied in** the original building | 0 |
+| followed by ... | 随后是...; 紧接着是... | **followed by** a large visitor information office | 0 |
+| much less ... | 更不用说 ... | Furthermore, the Great Hall has for forty years provided an area for children to roam at large before being escorted through the **much less** spatially accommodating galleries themselves. | 0 |
+| all too easily | 太容易地 | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
+| a series of ... | 一系列... | contained **a series of** greatly expanded temporary exhibition galleries | 0 |
+| ... all too easily | 太容易 ... | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| what of ... | 那 ... 怎么样呢? | And **what of** the redesigned galleries themselves? | 0 |
+| it needs to be said | 必须指出; 不得不说 | There has also been, **it needs to be said**, a commendable attempt | 0 |
+| foremost among AAA be BBB | 在 AAA 中最突出的是 BBB | **Foremost among** these **are** the huge expanse of the exterior’s windowless wall | 0 |
+| not so much AAA, as BBB | 与其说是 AAA 倒不如说是 BBB | Here the institution’s energies are focused, **not so much** on the technical subtleties of how to design the galleries themselves, **as** on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment and public knowledge. | 0 |
+| on the one hand AAA on the other BBB | 一方面 AAA 另一方面 BBB | **On the one hand** the price is high; **on the other** the quality is great. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -108,79 +181,6 @@
 | lure                  | /lʊə(r)/ | v. 劝诱, **引诱**, 诱惑<br><br>n. 吸引力, 诱惑力, 魅力; 鱼饵, 诱饵 | v. to persuade or trick somebody to go somewhere or to do something by promising them a reward<br>n. the attractive qualities of something<br>a thing that is used to attract fish or animals, so that they can be caught | 用饵把鱼引过来 | **lure** customers with discounts            | v. tempt, entice, attract, induce, coax, persuade, inveigle, allure<br>n. temptation, enticement, attraction, pull, draw, appeal, inducement, allurement | v. The child was lured into a car but managed to escape.; Young people are lured to the city by the prospect of a job and money.<br>n. Few can resist the lure of adventure.; She can’t resist the lure of the bright lights.<br>- | 0 |
 | instant              | /ˈɪnstənt/ | adj. **立即的**, 立刻的, 瞬间的; 速食的, 即食的, 速溶的, 方便的<br><br>n. 瞬间, 片刻; 某一时刻; 速溶咖啡 | adj. happening immediately<br>that can be made quickly and easily, usually by adding hot water<br>n. a very short period of time<br>a particular point in time<br>coffee that can be made quickly and easily by adding hot water | in-(向内, 进入), **st(站立)**, -ant(…的)<br><br>一眨眼的瞬间的 | hesitate for a brief **instant**                         | adj. immediate, pre-prepared, instantaneous, on-the-spot, prompt, direct, swift, speedy<br>n. moment, short time, time, point in time, moment in time, minute, second, hour | adj. This account gives you instant access to your money.; The show was an instant success.; People today seem to want instant gratification.<br>instant coffee<br>n. I'll be back in an instant.; Just for an instant I thought he was going to refuse.<br>At that (very) instant, the door opened.; I recognized her the instant (that) (= as soon as) I saw her.; Come here this instant (= immediately)!<br>Do you want some coffee? Is instant OK? | 0   |
 | disastrous               | /dɪˈzɑːstrəs/ | adj. 极糟糕的, **灾难性的**, 完全失败的 | adj. very bad, harmful or unsuccessful | dis-(否定, 相反), **astr(星, 天体)**, -ous(…的)<br><br>带来大灾难的 | suffer from **disastrous** consequences       | adj. catastrophic, calamitous, cataclysmic, tragic, devastating, ravaging, ruinous, harmful | adj. a disastrous harvest/fire/result; Lowering interest rates could have disastrous consequences for the economy.; It was a disastrous start to the season for the team. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| room hire | 场地出租 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to generate additional funds via **room hire**. | 0 |
-| Great Hall | 大礼堂 | Furthermore, the **Great Hall** has for forty years provided an area for children to roam at large before being escorted through the much less spatially accommodating galleries themselves. | 0 |
-| global sweep | 全球风潮 | But herein lies the conundrum posed by the NGV renovation and by the **global sweep** of new museum projects more generally. | 1 |
-| temple of culture | 文化神殿 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a **temple of culture** set apart from the everyday world. | 0 |
-| brand recognition | 品牌识别度 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often conflicting priorities: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant **brand recognition**. | 1 |
-| a passing interest | 略微的兴趣 | As anyone with even **a passing interest** in cultural institutions will know, art museums are adapting to keep up with changes in society. | 1 |
-| permanent collection | 永久藏品 | Entrance to the NGV **permanent collection** is now free, so the NGV needs something to keep the paying public coming back. | 1 |
-| conflicting priorities | 相互冲突的优先事项 | Even the most adroit organisation, as the NGV assuredly is, needs to be able to juggle numerous, often **conflicting priorities**: the need to advance scholarship, on the one hand, versus the imperative of access on the other; the need to introduce audiences to new areas, versus the necessity of luring them in with instant brand recognition. | 1 |
-| newly developed spaces | 新开发的空间 | Do any of these **newly developed spaces** indicate a fundamental shift in the ways we engage with art at the beginning of the twenty-first century? | 1 |
-| impact on ... | 对...的影响 | its **impact on** attendance cannot be overestimated | 0 |
-| avenues for ... | ...的途径; ...的渠道 | offer first-time visitors and seasoned members alike many new **avenues for** engagement | 0 |
-| impetus towards ... | 朝向...的推动力; 走向...的势头 | superseded by the growing **impetus towards** the alternative model | 0 |
-| the prevalence of ... | ...的盛行; ...的普遍存在 | **the prevalence of** these ‘rental’ blockbusters | 0 |
-| the imperative of ... | ...的迫切要求; ...的必然需要 | versus **the imperative of** access on the other | 0 |
-| a fundamental shift in ... | ...方面的根本转变 | indicate **a fundamental shift in** the ways we engage with art | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lie in ... | 在于 ... | The answer **lies in** the international ‘blockbuster’ exhibition. | 0 |
-| posed by ... | 由 ... 带来的 | But herein lies the conundrum **posed by** the NGV renovation and by the global sweep of new museum projects more generally. | 0 |
-| serve as ... | 充当...; 作为... | the original building that **served as** its template | 0 |
-| result in ... | 导致...; 造成... | this **results in** the construction of new buildings | 0 |
-| engage with ... | 与...互动; 接触...; 参与... | the ways we **engage with** art | 0 |
-| screen off | 遮挡住 | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
-| screen off ... | 遮挡 ... | We are greeted by a hugely expanded cloakroom **screening off** our vision to the right, followed by a large visitor information office leading to the ticket booths. | 0 |
-| open to the public | 向公众开放 | when it **opened to the public** in 1968 | 0 |
-| keep up with ... | 跟上 ... | As anyone with even a passing interest in cultural institutions will know, art museums are adapting to **keep up with** changes in society. | 0 |
-| set apart from ... | 与 ... 隔开的 | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture **set apart from** the everyday world. | 0 |
-| do credit to ... | 为 ... 增光 | Her results **do credit to** the school.<br>The essay **does credit to** her hard work. | 1 |
-| take energy away from ... | 分散 ... 的精力 | More importantly perhaps, they clearly narrow the options for other worthy but less glamorous projects, and they **take energy away from** the curators’ potential to do further work on and around the permanent collection itself. | 0 |
-| withstand the test of time | 经受住时间的考验 | At the same time, other aspects of the 1968 NGV have not **withstood the test of time** so well. | 0 |
-| narrow the options for ... | 缩小...的选择范围; 限制...的余地 | they clearly **narrow the options for** other worthy but less glamorous projects | 0 |
-| place increasing emphasis on ... | 越来越重视 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to **place increasing emphasis on** corporate sponsorship, and on the need to generate additional funds via room hire. | 0 |
-| be greeted by ... | 迎接我们的是 ... | We are **greeted by** a hugely expanded cloakroom screening off our vision to the right, followed by a large visitor information office leading to the ticket booths. | 1 |
-| be superseded by ... | 被...取代 | and **has been superseded by** the growing impetus towards the alternative model | 0 |
-| be designed to ... | 旨在...; 被设计用来... | Its entrance lobby **was designed to** facilitate the rapid and efficient circulation of visitors | 0 |
-| come to ... | 逐渐 ... | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have **come to** place increasing emphasis on corporate sponsorship. | 0 |
-| cannot but ... | 不得不 ... | Overall, though, the prevalence of these ‘rental’ blockbusters **cannot but** help introduce a certain ‘off the rack’ feeling to the institution’s exhibition programme. | 0 |
-| cannot be overestimated | 怎么估计都不过分; 重要性再怎么强调也不为过 | its impact on attendance **cannot be overestimated** | 0 |
-| generate additional funds | 筹措额外资金 | This last feature might have seemed excessive to some, yet how wise it has proven over the years as museums have come to place increasing emphasis on corporate sponsorship, and on the need to **generate additional funds** via room hire. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at large | 自由活动的 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and the world **at large**. | 0 |
-| off the rack | 现成的 | Overall, though, the prevalence of these ‘rental’ blockbusters cannot but help introduce a certain ‘**off the rack**’ feeling to the institution’s exhibition programme. | 0 |
-| for one thing | 首先; 一方面 | **For one thing**, the 1968 building signalled a strong sense of engagement | 0 |
-| at its most extreme | 在最极端的情况下 | **At its most extreme**, this results in the construction of new buildings that supplant the artworks inside them to become the major attractions themselves. | 0 |
-| in the years to come | 在未来的岁月里 | In fact, they represent a wonderfully elegant reframing of the permanent collections in ways that should offer first-time visitors and seasoned members alike many new avenues for engagement **in the years to come**. | 0 |
-| with these considerations in mind | 考虑到这些因素 | **With these considerations in mind**, Mario Bellini’s redeveloped NGV opened in 2003 and his design reflects what the new, improved, twenty-first century global museum feels it should be emphasising to its visitors. | 0 |
-| apart from ... | 除 ... 之外（可表示排除或补充） | Foremost among these are the huge expanse of the exterior’s windowless wall and the surrounding moat, which creates a rather unwelcoming expression of the museum as a temple of culture set **apart from** the everyday world. | 0 |
-| in ways that ... | 以 ... 所描述的方式 | We should not forget that it was also bold, entrepreneurial and innovative **in ways that** have done great credit to the vision and foresight of the architect, Roy Grounds. | 0 |
-| in the area of ... | 在...领域 | most keenly felt **in the area of** the temporary exhibition | 0 |
-| in the light of ... | 根据 ... | A clear sense of this can be gained by considering the 2003 redevelopment of the National Gallery of Victoria (NGV) in Melbourne, Australia’s second largest city, **in the light of** the aspirations embodied in the original building that served as its template. | 0 |
-| open-ended | 开放式的 | Over time, this idea has been questioned, and has been superseded by the growing impetus towards the alternative model of the museum as a more **open-ended** and visitor-friendly forum that engages the public more effectively. | 0 |
-| embodied in ... | 体现在...中的 | the aspirations **embodied in** the original building | 0 |
-| followed by ... | 随后是...; 紧接着是... | **followed by** a large visitor information office | 0 |
-| much less ... | 更不用说 ... | Furthermore, the Great Hall has for forty years provided an area for children to roam at large before being escorted through the **much less** spatially accommodating galleries themselves. | 0 |
-| all too easily | 太容易地 | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
-| a series of ... | 一系列... | contained **a series of** greatly expanded temporary exhibition galleries | 0 |
-| ... all too easily | 太容易 ... | The mainstay elements of a permanent collection can become **all too easily** lost in the increased prominence that these rebranding exercises tend to place on the more glamorously spectacular aspects of the institution itself. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| what of ... | 那 ... 怎么样呢? | And **what of** the redesigned galleries themselves? | 0 |
-| it needs to be said | 必须指出; 不得不说 | There has also been, **it needs to be said**, a commendable attempt | 0 |
-| foremost among AAA be BBB | 在 AAA 中最突出的是 BBB | **Foremost among** these **are** the huge expanse of the exterior’s windowless wall | 0 |
-| not so much AAA, as BBB | 与其说是 AAA 倒不如说是 BBB | Here the institution’s energies are focused, **not so much** on the technical subtleties of how to design the galleries themselves, **as** on presenting to the public a spectacular image of the museum itself as a welcoming yet efficient facilitator of social interaction, popular entertainment and public knowledge. | 0 |
-| on the one hand AAA on the other BBB | 一方面 AAA 另一方面 BBB | **On the one hand** the price is high; **on the other** the quality is great. | 0 |
 
 # 同义改写
 

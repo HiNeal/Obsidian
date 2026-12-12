@@ -37,6 +37,48 @@ The three teams already have their eye on other plants that could be '==catapult
 But Kudla didn't want to ==reveal== which species were in his team's sights, because CRISPR has made the process so easy. 'Any one with the right skills could go to their lab and do this.'
 
 * mutations: changes in an organism's genetic structure that can be passed down to later generations
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| desirable traits | 理想性状 | And sometimes the desirable mutations come with less **desirable traits**. | 1 |
+| levels of ... | ...的水平; ...的含量 | reduced **levels of** the red pigment lycopene | 0 |
+| licence for ... | ... 的许可 | But she adds that taking the work further would be expensive because of the need to pay for a **licence for** the CRISPR technology and get regulatory approval. | 1 |
+| the need to ... | 做...的需要; ...的必要性 | because of **the need to** pay for a licence | 0 |
+| a relative of ... | ...的近亲; ...的同类 | with **a relative of** the tomato | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rely on ... | 依赖...; 依靠... | This approach **relies on** the revolutionary CRISPR genome editing technique | 0 |
+| result in ... | 导致...; 造成... | which **resulted in** desirable traits | 0 |
+| come with ... | 伴随...而来; 附带... | the desirable mutations **come with** less desirable traits | 0 |
+| pass down | 传下去 | * mutations: changes in an organism's genetic structure that can be **passed down** to later generations | 0 |
+| work out ... | 弄清楚...; 算出...; 研究出... | biologists have been **working out** what genetic changes occurred | 0 |
+| be native to ... | 原产于...; 原生于... | which **are native to** the Andes region | 0 |
+| be similar to ... | 与 ... 相似的 | This fruit looks **similar to** the closely related Cape gooseberry (Physalis peruviana). | 1 |
+| manage to ... | 设法做到...; 成功完成... | the team in Brazil **managed to** boost it instead | 0 |
+| triple the size | 使大小增至原来的三倍 | For instance, they **tripled the size** of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per truss by editing another called MULTIFLORA. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at present | 目前; 现阶段 | the ones we eat **at present** | 0 |
+| in some ways | 在某些方面; 在某种程度上 | done it better **in some ways** | 0 |
+| from scratch | 从头开始; 从零开始 | reintroduce these changes **from scratch** | 0 |
+| to a limited extent | 在一定程度上; 有限地 | already sold **to a limited extent** in the US | 0 |
+| thought to ... | 被认为... | **thought to** have potential health benefits | 0 |
+| even as ... | 就在 ... 的同时 | By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive **even as** the planet warms. | 0 |
+| all over again | 重新来过 | Now two separate teams in Brazil and China have done it **all over again** in less than three years. | 0 |
+| resistant to ... | 对...有抵抗力的; 耐...的 | a strain **resistant to** a common disease | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn AAA into BBB | 把AAA变成BBB | **turn** thousands of wild plants **into** useful and appealing foods | 0 |
+| compare AAA to BBB | 将AAA与BBB作比较 | **comparing** the genomes of modern plants **to** those of their wild relatives | 0 |
+| catapult AAA into BBB | 使 AAA 迅速进入 BBB | The three teams already have their eye on other plants that could be '**catapulted into** the mainstream', including foxtail, oat-grass and cowpea. | 1 |
+| twice as much AAA as BBB | 有两倍于BBB的AAA | has **twice as much** lycopene **as** cultivated ones | 0 |
+| so AAA that BBB | 如此AAA以至于BBB | grow **so** popular with farmers and consumers **that** they become new staple crops | 0 |
+| not only AAA, but also BBB | 不仅AAA, 而且BBB | could **not only** improve existing crops, **but** could **also** be used to | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -84,48 +126,6 @@ But Kudla didn't want to ==reveal== which species were in his team's sights, bec
 | catapult           | /ˈkætəpʌlt/ | n. 弹弓; (旧时的)石弩, 弩炮; 弹射器(用以从舰船上弹射飞机升空)<br><br>v. **(被)猛掷**, 猛扔 | n. a stick that has the shape of a Y with a rubber band attached to it, used by children for shooting stones<br>a weapon used in the past to throw heavy stones<br>a machine used for sending planes up into the air from a ship<br>v. to throw somebody/something suddenly and violently through the air; to be thrown suddenly and violently through the air | cata-(向下, 猛烈), **pult(投掷)**<br><br>拉满弹臂、弹射出去的弹弓 | **catapulted** to fame                          | n. sling<br>v. propel, launch, hurl, hurtle, fling, send flying, send, let fly | n. -<br>-<br>-<br>v. She was catapulted out of the car as it hit the wall.; The movie catapulted him to international stardom. | 1   |
 | drought                        | /draʊt/ | n. **久旱**, 旱灾; 长期缺乏 | n. a long period of time when there is little or no rain<br>a long period of time when there is a lack of something that is needed or wanted | **droug(≈ dry 干燥)**, -ht(状态后缀)<br><br>长期无雨、土地干裂 | areas prone to severe **drought**             | n. dry spell, dry period, lack of rain, shortage of water | n. Farmers are facing ruin after two years of severe drought.; one of the worst droughts on record; The country’s entire grain harvest has been hit by drought.<br>The team is desperate to end a ten-game goal drought. | 0   |
 | reveal                        | /rɪˈviːl/ | v. 揭示, 显示, **透露**; 显出, 露出, 展示<br><br>n. 谜底揭晓的时刻, 真相大白的时候 | v. to make something known to somebody<br>to show something that previously could not be seen<br>n. the moment when a previously secret piece of information is made known, such as the winner of a prize, or the solution to a mystery in a film or TV drama | re-(去除, 相反), **veal(面纱, 遮盖)**<br><br>把遮挡去掉、显露出来 | **reveal** hidden structures                      | v. divulge, confess, show, bring to light, disclose, tell, let out, let slip | v. to reveal a secret; Her expression revealed nothing.; A series of flashbacks reveal the details of the tragedy.; The identity of the buyer has not been revealed.; The survey reveals some worrying statistics.; The doctors did not reveal the truth to him.; The report reveals that the company made a loss of £20 million last year.; It was revealed that important evidence had been suppressed.; Officers could not reveal how he died.; Salted peanuts were recently revealed to be the nation's favourite snack.; He has been revealed as a traitor.<br>He laughed, revealing a line of white teeth.; The door opened to reveal a cosy little room.; X-rays revealed a fracture.; Excavations at these sites have revealed impressive stone structures.; She crouched in the dark, too frightened to reveal herself.<br>n. The big reveal at the end of the movie answers all questions. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| desirable traits | 理想性状 | And sometimes the desirable mutations come with less **desirable traits**. | 1 |
-| levels of ... | ...的水平; ...的含量 | reduced **levels of** the red pigment lycopene | 0 |
-| licence for ... | ... 的许可 | But she adds that taking the work further would be expensive because of the need to pay for a **licence for** the CRISPR technology and get regulatory approval. | 1 |
-| the need to ... | 做...的需要; ...的必要性 | because of **the need to** pay for a licence | 0 |
-| a relative of ... | ...的近亲; ...的同类 | with **a relative of** the tomato | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| rely on ... | 依赖...; 依靠... | This approach **relies on** the revolutionary CRISPR genome editing technique | 0 |
-| result in ... | 导致...; 造成... | which **resulted in** desirable traits | 0 |
-| come with ... | 伴随...而来; 附带... | the desirable mutations **come with** less desirable traits | 0 |
-| pass down | 传下去 | * mutations: changes in an organism's genetic structure that can be **passed down** to later generations | 0 |
-| work out ... | 弄清楚...; 算出...; 研究出... | biologists have been **working out** what genetic changes occurred | 0 |
-| be native to ... | 原产于...; 原生于... | which **are native to** the Andes region | 0 |
-| be similar to ... | 与 ... 相似的 | This fruit looks **similar to** the closely related Cape gooseberry (Physalis peruviana). | 1 |
-| manage to ... | 设法做到...; 成功完成... | the team in Brazil **managed to** boost it instead | 0 |
-| triple the size | 使大小增至原来的三倍 | For instance, they **tripled the size** of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per truss by editing another called MULTIFLORA. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at present | 目前; 现阶段 | the ones we eat **at present** | 0 |
-| in some ways | 在某些方面; 在某种程度上 | done it better **in some ways** | 0 |
-| from scratch | 从头开始; 从零开始 | reintroduce these changes **from scratch** | 0 |
-| to a limited extent | 在一定程度上; 有限地 | already sold **to a limited extent** in the US | 0 |
-| thought to ... | 被认为... | **thought to** have potential health benefits | 0 |
-| even as ... | 就在 ... 的同时 | By choosing wild plants that are drought or heat tolerant, says Gao, we could create crops that will thrive **even as** the planet warms. | 0 |
-| all over again | 重新来过 | Now two separate teams in Brazil and China have done it **all over again** in less than three years. | 0 |
-| resistant to ... | 对...有抵抗力的; 耐...的 | a strain **resistant to** a common disease | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn AAA into BBB | 把AAA变成BBB | **turn** thousands of wild plants **into** useful and appealing foods | 0 |
-| compare AAA to BBB | 将AAA与BBB作比较 | **comparing** the genomes of modern plants **to** those of their wild relatives | 0 |
-| catapult AAA into BBB | 使 AAA 迅速进入 BBB | The three teams already have their eye on other plants that could be '**catapulted into** the mainstream', including foxtail, oat-grass and cowpea. | 1 |
-| twice as much AAA as BBB | 有两倍于BBB的AAA | has **twice as much** lycopene **as** cultivated ones | 0 |
-| so AAA that BBB | 如此AAA以至于BBB | grow **so** popular with farmers and consumers **that** they become new staple crops | 0 |
-| not only AAA, but also BBB | 不仅AAA, 而且BBB | could **not only** improve existing crops, **but** could **also** be used to | 0 |
 
 # 同义改写
 

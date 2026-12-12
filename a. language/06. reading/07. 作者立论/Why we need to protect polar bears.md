@@ -17,6 +17,51 @@ In other studies, such as one by Alison Ames in 2008, polar bears showed ==delib
 <u>As for</u> emotions, while the evidence is once again anecdotal, many bears have been seen to <u>hit out at</u> ice and snow - seemingly out of frustration - when they have just missed out on a kill. Moreover, polar bears can form unusual relationships with other species, including playing with the dogs used to pull sleds in the Arctic. ==Remarkably==, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas to the point where they even swim together. This is even more ==astonishing== since polar bears <u>are known to</u> actively hunt humans in the wild.
 
 If climate change were to lead to their ==extinction==, this would mean <u>not only</u> the loss of potential ==breakthroughs== in human medicine, but more importantly, the disappearance of an intelligent, ==majestic== animal.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| anecdotal evidence | 轶事证据; 零星观察证据 | And yet **anecdotal evidence** from the field challenges those assumptions | 0 |
+| far-reaching consequences | 深远的影响; 重大的后果 | their disappearance could have **far-reaching consequences** | 0 |
+| evidence of ... | ...的证据; ...的迹象 | there was no **evidence of** significant loss of bone density | 0 |
+| an explanation for ... | 对...的解释 | found **an explanation for** this paradox in 2008 | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| resort to ... | 诉诸 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
+| result in ... | 导致...; 造成...结果 | This process **results in** about six months of fasting | 0 |
+| suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
+| emerge from ... | 从...中出现; 从...中走出 | when they finally **emerged from** the den with their cubs | 0 |
+| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
+| hit out at ... | 猛击...; 猛烈攻击... | many bears have been seen to **hit out at** ice and snow | 0 |
+| miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
+| make use of ... | 利用...; 使用... | has even been observed **making use of** a tool to manipulate his environment | 0 |
+| shed light on ... | 阐明...; 揭示... | A 2014 study by Shi Ping Liu and colleagues **sheds light on** this mystery | 0 |
+| form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |
+| be known to ... | 众所周知会...; 向来会... | polar bears **are known to** actively hunt humans in the wild | 0 |
+| be adapted to ... | 适应... | They **are** uniquely **adapted to** the extreme conditions of the Arctic Circle | 0 |
+| be perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
+| be associated with ... | 与...相关; 与...有联系 | mutations of this gene **are associated with** increased risk of heart disease | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in many cases | 在许多情况下; 往往 | seem to be perceived as stupid and **in many cases** violent | 0 |
+| on the other hand | 另一方面 | Bears, **on the other hand**, seem to be perceived as stupid | 0 |
+| out of frustration | 出于挫败感 | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly **out of frustration** - when they have just missed out on a kill. | 0 |
+| on multiple occasions | 多次 | The bear used a tree branch **on multiple occasions** to dislodge a piece of meat hung out of his reach. | 0 |
+| as for ... | 至于...; 关于... | **As for** emotions, while the evidence is once again anecdotal | 0 |
+| despite ... | 尽管 ... | **Despite** this, their bones remain strong and dense. | 0 |
+| to the point where ... | 到了 ... 的地步 | Remarkably, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas **to the point where** they even swim together. | 0 |
+| known as ... | 被称为...; 以...闻名 | found the polar bears had a gene **known as** APoB | 0 |
+| depending on ... | 取决于...; 视...而定 | bone is added or removed, **depending on** nutrient availability | 0 |
+| than previously thought | 比先前认为的; 超出以往认知 | bears have greater creativity and problem-solving abilities **than previously thought** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| provide AAA for BBB | 为 BBB 提供 AAA | The genome of the polar bear may also **provide the solution for** another condition, one that particularly affects our older generation: osteoporosis. | 0 |
+| compare AAA with BBB | 将 AAA 与 BBB 进行比较 | They **compared** the genetic structure of polar bears **with** that of their closest relatives | 0 |
+| not only AAA, but more importantly, BBB | 不仅 AAA, 而且更重要的是 BBB | this would mean **not only** the loss of potential breakthroughs in human medicine, **but more importantly,** the disappearance of an intelligent, majestic animal | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -81,51 +126,6 @@ If climate change were to lead to their ==extinction==, this would mean <u>not o
 | extinction                | /ɪkˈstɪŋkʃn/ | n. **(植物, 动物, 生活方式等的)灭绝**, 绝种, 消亡 | n. a situation in which a plant, an animal, a way of life, etc. stops existing | ex-(出, 向外), **tinct(熄灭)**, -ion(行为, 物)<br><br>物种彻底消失的灭绝 | plant species threatened with **extinction**    | n. dying out, disappearance, vanishing, death, extermination, destruction, elimination, eradication | n. a tribe threatened with extinction/in danger of extinction; The island's way of life is doomed to extinction.; The mountain gorilla is on the verge of extinction.; We know of several mass extinctions in the earth's history.; a campaign to save wild koalas from extinction; Will technology in music drive creativity to extinction?; The dormouse in Britain may face extinction if ancient woodland continues to disappear.; A comet colliding with the earth may have caused the mass extinction of the dinosaurs. | 0   |
 | breakthrough               | /ˈbreɪkθruː/ | n. 重大进展, **突破**<br><br>adj. 突破性的 | n. an important development that may lead to an agreement or achievement<br>adj. in which a performer or type of product is successful for the first time, when it is likely to be even more successful in the future | **break(打破)**, **through(穿过)**<br><br>冲破阻碍、取得突破 | major scientific **breakthrough**                 | n. advance, development, step forward, leap forward, quantum leap, step in the right direction, success, discovery | n. to make/achieve a breakthrough; a significant breakthrough in negotiations; a major breakthrough in cancer research<br>adj. It was a breakthrough album for the band.; breakthrough technology/products; an award for the best breakthrough artist; Her breakthrough role came in 2022. | 0   |
 | majestic                 | /məˈdʒestɪk/ | adj. 雄伟的, **威严的**, 壮观的 | adj. impressive because of size or beauty | **maj(大)**, -est(最…), -ic(…的)<br><br>雄伟庄严的 | a truly **majestic** creature                     | adj. exalted, stately, august, great, awesome, elevated, sublime, lofty | adj. a majestic castle/river/view; The Rockies are majestic in size.; The college is close to Edinburgh’s majestic castle. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| anecdotal evidence | 轶事证据; 零星观察证据 | And yet **anecdotal evidence** from the field challenges those assumptions | 0 |
-| far-reaching consequences | 深远的影响; 重大的后果 | their disappearance could have **far-reaching consequences** | 0 |
-| evidence of ... | ...的证据; ...的迹象 | there was no **evidence of** significant loss of bone density | 0 |
-| an explanation for ... | 对...的解释 | found **an explanation for** this paradox in 2008 | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| resort to ... | 诉诸 ... | Hibernating brown bears do not have this capacity and must therefore **resort to** major bone reformation in the following spring. | 1 |
-| result in ... | 导致...; 造成...结果 | This process **results in** about six months of fasting | 0 |
-| suffer from ... | 患有 ... | Humans with comparative levels of adipose tissue would be considered obese and would be likely to **suffer from** diabetes and heart disease. | 1 |
-| emerge from ... | 从...中出现; 从...中走出 | when they finally **emerged from** the den with their cubs | 0 |
-| take into consideration | 把 ... 纳入考虑 | The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts, but these should not be the only factors **taken into consideration**. | 0 |
-| hit out at ... | 猛击...; 猛烈攻击... | many bears have been seen to **hit out at** ice and snow | 0 |
-| miss out on ... | 错过 ... | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just **missed out on** a kill. | 0 |
-| make use of ... | 利用...; 使用... | has even been observed **making use of** a tool to manipulate his environment | 0 |
-| shed light on ... | 阐明...; 揭示... | A 2014 study by Shi Ping Liu and colleagues **sheds light on** this mystery | 0 |
-| form unusual relationships with ... | 与 ... 建立不寻常的关系 | Moreover, polar bears can **form unusual relationships with** other species, including playing with the dogs used to pull sleds in the Arctic. | 0 |
-| be known to ... | 众所周知会...; 向来会... | polar bears **are known to** actively hunt humans in the wild | 0 |
-| be adapted to ... | 适应... | They **are** uniquely **adapted to** the extreme conditions of the Arctic Circle | 0 |
-| be perceived as ... | 被视为 ... | Bears, on the other hand, seem to be **perceived as** stupid and in many cases violent. | 1 |
-| be associated with ... | 与...相关; 与...有联系 | mutations of this gene **are associated with** increased risk of heart disease | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in many cases | 在许多情况下; 往往 | seem to be perceived as stupid and **in many cases** violent | 0 |
-| on the other hand | 另一方面 | Bears, **on the other hand**, seem to be perceived as stupid | 0 |
-| out of frustration | 出于挫败感 | As for emotions, while the evidence is once again anecdotal, many bears have been seen to hit out at ice and snow - seemingly **out of frustration** - when they have just missed out on a kill. | 0 |
-| on multiple occasions | 多次 | The bear used a tree branch **on multiple occasions** to dislodge a piece of meat hung out of his reach. | 0 |
-| as for ... | 至于...; 关于... | **As for** emotions, while the evidence is once again anecdotal | 0 |
-| despite ... | 尽管 ... | **Despite** this, their bones remain strong and dense. | 0 |
-| to the point where ... | 到了 ... 的地步 | Remarkably, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas **to the point where** they even swim together. | 0 |
-| known as ... | 被称为...; 以...闻名 | found the polar bears had a gene **known as** APoB | 0 |
-| depending on ... | 取决于...; 视...而定 | bone is added or removed, **depending on** nutrient availability | 0 |
-| than previously thought | 比先前认为的; 超出以往认知 | bears have greater creativity and problem-solving abilities **than previously thought** | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| provide AAA for BBB | 为 BBB 提供 AAA | The genome of the polar bear may also **provide the solution for** another condition, one that particularly affects our older generation: osteoporosis. | 0 |
-| compare AAA with BBB | 将 AAA 与 BBB 进行比较 | They **compared** the genetic structure of polar bears **with** that of their closest relatives | 0 |
-| not only AAA, but more importantly, BBB | 不仅 AAA, 而且更重要的是 BBB | this would mean **not only** the loss of potential breakthroughs in human medicine, **but more importantly,** the disappearance of an intelligent, majestic animal | 0 |
 
 # 同义改写
 

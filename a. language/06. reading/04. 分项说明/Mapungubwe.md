@@ -19,6 +19,55 @@ F   Beautifully decorated artefacts made of gold have also been found at Mapun
 G   The kingdom of Mapungubwe was already in decline by the late 13th century, probably because ==overpopulation== placed too much stress on local resources, a situation that may have been brought to a ==crisis== point by <u>a series of</u> droughts. Trade routes may also have shifted northwards. Certainly, the areas that now ==prospered== were to the north, such as Great Zimbabwe.
 
 * palisade: typically a row of closely placed, high vertical wooden or iron posts used as a means of defence
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| interregional connections | 区域间联系; 跨区域联系 | control and even monopolise these lucrative **interregional connections** | 0 |
+| evidence of ... | ...的证据; ...的迹象 | while additional **evidence of** local gold-working is a rhinoceros figurine | 0 |
+| the presence of ... | ...的存在; 出现... | **The presence of** glass beads, almost certainly from India | 0 |
+| the outskirts of ... | ...的外围; ...的郊区 | grander residences dotted around **the outskirts of** Babandyanalo | 0 |
+| a marked increase in ... | ...的显著增长 | shows **a marked increase in** the number of domesticated cattle | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| act as ... | 充当...; 担任... | local chiefs who **acted as** servants to the king | 0 |
+| date to ... | 被断定属于 ... 时期的 | These objects were all found at the royal burial site and **date to** c. | 0 |
+| lead to ... | 导致...; 引发... | trade links **led to** a strengthening of political authority | 0 |
+| dotted around | 散布在各处的 | There were some grander residences **dotted around** the outskirts of Babandyanalo, and these probably belonged to male relatives of the king. | 1 |
+| belong to ... | 属于... | these probably **belonged to** male relatives of the king | 0 |
+| trade with ... | 与...进行贸易 | who, in turn, **traded with** merchants travelling from India by sea | 0 |
+| benefit from ... | 受益于...; 从...中获益 | Mapungubwe also **benefitted from** locally-sourced copper and the gold trade | 0 |
+| spread out | 散开 | The rest of the community lived in mud and thatch housing **spread out** below the hill, although there is one stone structure here. | 1 |
+| place stress on ... | 给 ... 施加压力 | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
+| be formed by ... | 由...形成; 由...组成 | **was formed by** Bantu-speaking peoples who were farmers | 0 |
+| be surrounded by ... | 被...环绕; 四周围着... | the entire complex **was surrounded by** a wooden palisade | 0 |
+| be traded for ... | 被用来交换...; 换取... | a surplus that could **be traded for** needed goods | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in decline | 在衰落中的 | G The kingdom of Mapungubwe was already **in decline** by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
+| at its peak | 在鼎盛时期; 在高峰期 | The total population of Mapungubwe **at its peak** in the mid-13th century | 0 |
+| at its heart | 在其核心 | The area controlled by the rulers of Mapungubwe had **at its heart** a large sandstone plateau, which was easily defended due to its inaccessibility. | 0 |
+| due to ... | 由于...; 因为... | which was easily defended **due to** its inaccessibility | 0 |
+| as with ... | 与 ... 一样 | Problem-solving ability has also been witnessed in wild polar bears, although not as obviously **as with** GoGo. | 0 |
+| in order to ... | 为了...; 以便... | **in order to** control and even monopolise these lucrative interregional connections | 0 |
+| as opposed to ... | 而不是 ... | They are the first known indicators that gold had an intrinsic value of its own (**as opposed to** that of a currency) in southern Africa. | 0 |
+| to the north of ... | 在...以北 | situated **to the north of** Mapungubwe | 0 |
+| known as ... | 被称为...; 叫作... | This settlement, **known as** Babandyanalo, covers around 5 hectares | 0 |
+| made from ... | 由 ... 制成的 | Other discoveries include small jewellery items **made from** locally sourced copper. | 0 |
+| located in ... | 位于 ... 的 | **Located in** southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE | 0 |
+| opposed to ... | 反对 ... 的 | They are the first known indicators that gold had an intrinsic value of its own (as **opposed to** that of a currency) in southern Africa. | 0 |
+| composed of ... | 由...组成的 | a stone enclosure **composed of** stone walls and housing | 0 |
+| indicated by ... | 由 ... 表明的 | Occupation on the hill dates from the 11th century and the entire complex was surrounded by a wooden palisade, as **indicated by** postholes made in the rock. | 0 |
+| a series of ... | 一系列...; 一连串... | brought to a crisis point by **a series of** droughts | 0 |
+| many of which ... | 其中许多... | beakers, and bowls, **many of which** have decorative stamps | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is likely that ... | 很可能... | **It is likely that** trade links led to a strengthening of political authority | 0 |
+| anywhere from AAA to BBB | 从 AAA 到 BBB 不等; 在 AAA 至 BBB 之间 | which are located **anywhere from** 15 **to** 100 kilometres from the major hill site | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -98,55 +147,6 @@ G   The kingdom of Mapungubwe was already in decline by the late 13th century,
 | overpopulation    | /ˌəʊvəˌpɒpjuˈleɪʃn/ | n. 人口过多, **人口过剩** | n. the fact of a country or city having too many people living in it | over-(超过, 过分, 过度), **popul(人民)**, -ation(行为, 情况, 状态)<br><br>人口挤得超过了承载 | problems caused by **overpopulation**           |  | n. the problems of overpopulation | 0 |
 | crisis                 | /ˈkraɪsɪs/ | n. 危机, **危急关头**; 危难时刻, 病危期 | n. a time of great danger, difficulty or doubt when problems must be solved or important decisions must be made<br>a time when a problem, a bad situation or an illness is at its worst point | **cris(评断, 决定)**, -is(性质, 状态)<br><br>生死存亡的关键危机 | resolve the global financial **crisis**              | n. critical point, catastrophe, trouble, decisive point, turning point, crossroads, critical period, crux | n. an economic/a financial crisis; The government is attempting to solve the debt crisis through spending cuts.; The government is facing a political crisis.; a humanitarian crisis created by war and drought; a housing/an energy crisis; to resolve/solve/address a crisis; The business is still in crisis but it has survived the worst of the recession.; The Labour Party was facing an identity crisis.; an expert in crisis management; We provide help to families in crisis situations.; I know which friends I can turn to in times of crisis.; The party was suffering a crisis of confidence among its supporters (= they did not trust it any longer).<br>Their marriage has reached crisis point.; The fever has passed its crisis.; The team's dismal season has reached crisis point. | 3 |
 | prosper | /ˈprɒspə(r)/ | v. 繁荣, 兴旺, 成功, 发达 | v. to develop in a successful way; to be successful, especially in making money | pro-(向前, 前进), **sper(希望)**<br><br>一步步兴旺发达 | **prosper** through maritime commerce | v. do well, thrive, get on well, go well, fare well, flourish, flower, bloom | v. The economy prospered under his administration.; She seems to be prospering since she moved out of the city. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| interregional connections | 区域间联系; 跨区域联系 | control and even monopolise these lucrative **interregional connections** | 0 |
-| evidence of ... | ...的证据; ...的迹象 | while additional **evidence of** local gold-working is a rhinoceros figurine | 0 |
-| the presence of ... | ...的存在; 出现... | **The presence of** glass beads, almost certainly from India | 0 |
-| the outskirts of ... | ...的外围; ...的郊区 | grander residences dotted around **the outskirts of** Babandyanalo | 0 |
-| a marked increase in ... | ...的显著增长 | shows **a marked increase in** the number of domesticated cattle | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| act as ... | 充当...; 担任... | local chiefs who **acted as** servants to the king | 0 |
-| date to ... | 被断定属于 ... 时期的 | These objects were all found at the royal burial site and **date to** c. | 0 |
-| lead to ... | 导致...; 引发... | trade links **led to** a strengthening of political authority | 0 |
-| dotted around | 散布在各处的 | There were some grander residences **dotted around** the outskirts of Babandyanalo, and these probably belonged to male relatives of the king. | 1 |
-| belong to ... | 属于... | these probably **belonged to** male relatives of the king | 0 |
-| trade with ... | 与...进行贸易 | who, in turn, **traded with** merchants travelling from India by sea | 0 |
-| benefit from ... | 受益于...; 从...中获益 | Mapungubwe also **benefitted from** locally-sourced copper and the gold trade | 0 |
-| spread out | 散开 | The rest of the community lived in mud and thatch housing **spread out** below the hill, although there is one stone structure here. | 1 |
-| place stress on ... | 给 ... 施加压力 | G The kingdom of Mapungubwe was already in decline by the late 13th century, probably because overpopulation **placed too much stress on** local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
-| be formed by ... | 由...形成; 由...组成 | **was formed by** Bantu-speaking peoples who were farmers | 0 |
-| be surrounded by ... | 被...环绕; 四周围着... | the entire complex **was surrounded by** a wooden palisade | 0 |
-| be traded for ... | 被用来交换...; 换取... | a surplus that could **be traded for** needed goods | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in decline | 在衰落中的 | G The kingdom of Mapungubwe was already **in decline** by the late 13th century, probably because overpopulation placed too much stress on local resources, a situation that may have been brought to a crisis point by a series of droughts. | 0 |
-| at its peak | 在鼎盛时期; 在高峰期 | The total population of Mapungubwe **at its peak** in the mid-13th century | 0 |
-| at its heart | 在其核心 | The area controlled by the rulers of Mapungubwe had **at its heart** a large sandstone plateau, which was easily defended due to its inaccessibility. | 0 |
-| due to ... | 由于...; 因为... | which was easily defended **due to** its inaccessibility | 0 |
-| as with ... | 与 ... 一样 | Problem-solving ability has also been witnessed in wild polar bears, although not as obviously **as with** GoGo. | 0 |
-| in order to ... | 为了...; 以便... | **in order to** control and even monopolise these lucrative interregional connections | 0 |
-| as opposed to ... | 而不是 ... | They are the first known indicators that gold had an intrinsic value of its own (**as opposed to** that of a currency) in southern Africa. | 0 |
-| to the north of ... | 在...以北 | situated **to the north of** Mapungubwe | 0 |
-| known as ... | 被称为...; 叫作... | This settlement, **known as** Babandyanalo, covers around 5 hectares | 0 |
-| made from ... | 由 ... 制成的 | Other discoveries include small jewellery items **made from** locally sourced copper. | 0 |
-| located in ... | 位于 ... 的 | **Located in** southern Africa just below the Limpopo River, the kingdom of Mapungubwe, flourished between the 11th and 13th century CE | 0 |
-| opposed to ... | 反对 ... 的 | They are the first known indicators that gold had an intrinsic value of its own (as **opposed to** that of a currency) in southern Africa. | 0 |
-| composed of ... | 由...组成的 | a stone enclosure **composed of** stone walls and housing | 0 |
-| indicated by ... | 由 ... 表明的 | Occupation on the hill dates from the 11th century and the entire complex was surrounded by a wooden palisade, as **indicated by** postholes made in the rock. | 0 |
-| a series of ... | 一系列...; 一连串... | brought to a crisis point by **a series of** droughts | 0 |
-| many of which ... | 其中许多... | beakers, and bowls, **many of which** have decorative stamps | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is likely that ... | 很可能... | **It is likely that** trade links led to a strengthening of political authority | 0 |
-| anywhere from AAA to BBB | 从 AAA 到 BBB 不等; 在 AAA 至 BBB 之间 | which are located **anywhere from** 15 **to** 100 kilometres from the major hill site | 0 |
 
 # 同义改写
 

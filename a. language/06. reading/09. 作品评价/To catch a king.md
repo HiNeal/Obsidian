@@ -13,6 +13,72 @@ Charles's adventures after losing the Battle of Worcester hide <u>the uncomforta
 Charles Spencer is the perfect person to pass the story on to a new generation. His ==pacey==, readable ==prose== steers ==deftly== clear of modern ==idioms== and ==elegantly== <u>brings to life</u> the details of the great tale. He has ==even-handed== <u>sympathy for</u> both the fugitive king and the ==fierce== ==republican== ==regime== that hunted him, and he ==succeeds== in his desire to ==explore== far more of the background of the story than previous books <u>on the subject</u> have done. Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be reason alone to read *To Catch a King*.
 
 The ==tantalising== question left, in the end, is that of what it all meant. Would Charles II have been a different king had these six weeks never happened? The days and nights spent <u>in hiding</u> must have affected him in some way. Did the need to assume disguises, to <u>survive on</u> wit and charm alone, to use ==trickery== and ==subterfuge== to escape from tight corners help form him? This is the one area where the book doesn't quite hit the mark. Instead its depiction of Charles II in his final years as an ==ineffective==, pleasure-loving ==monarch== doesn't do justice to the man (neither is it ==accurate==), or to <u>the complexity of</u> his character. But this one niggle aside, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they have a ==treat== in store.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| tight corner | 困境 | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to escape from **tight corners** help form him? | 0 |
+| resounding defeat | 惨败; 彻底的失败 | after his **resounding defeat** at the Battle of Worcester | 0 |
+| sympathy for ... | 对...的同情; 对...的理解 | He has even-handed **sympathy for** both the fugitive king and the fierce republican regime | 0 |
+| the subject of ... | ...的对象; 成为...的目标 | found himself **the subject of** a national manhunt | 0 |
+| recollection of ... | ... 的回忆 | Over two three-hour sittings, the king related to him in great detail his personal **recollections of** the six weeks he had spent as a fugitive. | 1 |
+| reason alone to ... | 值得 ... 的充分理由 | Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be **reason alone to** read *To Catch a King*. | 1 |
+| the complexity of ... | ...的复杂性 | or to **the complexity of** his character. | 0 |
+| the lowest point in ... | ...中的最低谷; ...最艰难的时期 | marking **the lowest point in** their life so enthusiastically | 0 |
+| the uncomfortable truth that ... | ...这一令人不安的事实 | hide **the uncomfortable truth that** whilst almost everyone in England had been appalled | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hunt for ... | 搜捕 ... | Charles Spencer's latest book, *To Catch a King*, tells us the story of the **hunt for** King Charles II in the six weeks after his resounding defeat at the Battle of Worcester in September 1651. | 0 |
+| survive on ... | 靠...生存; 凭借...维持 | to **survive on** wit and charm alone | 0 |
+| escape from ... | 逃离 ... | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to **escape from** tight corners help form him? | 1 |
+| pull off | 成功做成 | It is hard to imagine many other kings marking the lowest point in their life so enthusiastically, or indeed **pulling off** such an escape in the first place. | 0 |
+| settle down | 安顿下来 | As the king and secretary **settled down** (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be beyond hope of recovery, I began to think of the best way of saving myself.' | 0 |
+| draw out ... | 引出...; 展现...; 揭示... | Spencer **draws out** both the humour | 0 |
+| set in train | 使开始进行 | As well as retelling it to anyone who would listen, causing eye-rolling among courtiers, he **set in train** a series of initiatives to memorialise it. | 0 |
+| bring to life ... | 使...栩栩如生; 生动再现... | and elegantly **brings to life** the details of the great tale. | 0 |
+| do justice to ... | 公正对待 ... | Instead its depiction of Charles II in his final years as an ineffective, pleasure-loving monarch doesn't **do justice to** the man (neither is it accurate), or to the complexity of his character. | 0 |
+| seek refuge in ... | 在 ... 寻求庇护 | Over the following six weeks he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before **seeking refuge in** France. | 1 |
+| steer clear of ... | 避开 ... | His pacey, readable prose **steers deftly clear of** modern idioms and elegantly brings to life the details of the great tale. | 0 |
+| have a treat in store | 有一份惊喜等待着 | But this one niggle aside, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they **have a treat in store**. | 0 |
+| request a meeting with ... | 请求与 ... 会面 | Years later, after his restoration as king, the 50-year-old Charles II **requested a meeting with** the writer and diarist Samuel Pepys. | 0 |
+| commit ... to paper | 把 ... 写下来 | His intention when asking Pepys to **commit his story to paper** was to ensure that this most extraordinary episode was never forgotten. | 0 |
+| be followed by ... | 随后是 ... 的 | This was **followed by** a Scottish invasion of England. | 0 |
+| be appalled by ... | 对...感到震惊; 对...感到骇然 | whilst almost everyone in England had **been appalled by** the execution of his father | 0 |
+| be desperate to ... | 急切地想要...; 渴望... | people **were desperate to** avoid it beginning again. | 0 |
+| be beneath one's dignity | 有失某人的尊严; 与某人的身份不相称 | on the grounds that it **was beneath his dignity** | 0 |
+| hit the mark | 达到预期效果 | This is the one area where the book doesn't quite **hit the mark**. | 0 |
+| face one another | 相互面对 | The two sides finally **faced one another** at Worcester in the west of England in 1651. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in hiding | 藏匿中; 躲藏起来 | The days and nights spent **in hiding** must have affected him | 0 |
+| on the run | 在逃的 | A series of enormous oil paintings depicting the episode were produced, including a two-metre-wide canvas of Boscobel Wood and a set of six similarly enormous paintings of the king **on the run**. | 0 |
+| in some way | 以某种方式 | The days and nights spent in hiding must have affected him **in some way**. | 0 |
+| on the subject | 关于该主题的; 就这一问题 | than previous books **on the subject** have done. | 0 |
+| in great detail | 非常详细地; 详尽地 | the king related to him **in great detail** his personal recollections | 0 |
+| in the first place | 起初; 从一开始; 首先 | or indeed pulling off such an escape **in the first place**. | 0 |
+| with only ... | 只有 ... 相伴 | For the next nine years, the penniless and defeated Charles wandered around Europe **with only** a small group of loyal supporters. | 0 |
+| in return for ... | 作为对 ... 的回报 | After his father was executed by the Parliamentarians in 1649, the young Charles II sacrificed one of the very principles his father had died for and did a deal with the Scots, thereby accepting Presbyterianism as the national religion **in return for** being crowned King of Scots. | 0 |
+| beyond hope of ... | 毫无 ... 希望的 | As the king and secretary settled down (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be **beyond hope of** recovery, I began to think of the best way of saving myself.' | 0 |
+| at the head of ... | 在 ... 前头 | This was partly because he rode **at the head of** what looked like a foreign invasion force and partly because, after almost a decade of civil war, people were desperate to avoid it beginning again. | 0 |
+| on the grounds ... | 以 ... 为理由 | Spencer draws out both the humour — such as the preposterous refusal of Charles's friend Henry Wilmot to adopt disguise **on the grounds** that it was beneath his dignity — and the emotional tension when the secret of the king's presence was cautiously revealed to his supporters. | 0 |
+| on the grounds that ... | 以 ... 为理由 | Spencer draws out both the humour — such as the preposterous refusal of Charles's friend Henry Wilmot to adopt disguise **on the grounds that** it was beneath his dignity — and the emotional tension when the secret of the king's presence was cautiously revealed to his supporters. | 0 |
+| ever after | 从此以后一直 | This makes it all the more interesting that Charles II himself loved the story so much **ever after**. | 0 |
+| not least of ... | 尤其是 ... | One of the joys of Spencer's book, a result **not least of** its use of Charles II's own narrative as well as those of his supporters, is just how close the reader gets to the action. | 0 |
+| all the more interesting | 更加有趣的 | This makes it **all the more interesting** that Charles II himself loved the story so much ever after. | 0 |
+| a series of ... | 一系列的...; 一连串的... | through **a series of** heart-poundingly close escapes | 0 |
+| over the following six weeks | 在随后的六周里 | **Over the following six weeks** he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before seeking refuge in France. | 0 |
+| this one niggle aside | 撇开这一处小瑕疵不谈 | But **this one niggle aside**, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they have a treat in store. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| prompt AAA to BBB | 促使AAA做BBB | His arrival in Edinburgh **prompted** the English Parliamentary army **to** invade Scotland | 0 |
+| pass AAA on to BBB | 把 AAA 传给 BBB | Charles Spencer is the perfect person to **pass the story on to** a new generation. | 0 |
+| it be hard to imagine ... | 很难想象... | **It is hard to imagine** many other kings marking the lowest point in their life | 0 |
+| come to AAA knowing little of BBB | 对 BBB 知之甚少地接触 AAA | But this one niggle aside, *To Catch a King* is an excellent read, and those who **come to it knowing little of** the famous tale will find they have a treat in store. | 0 |
+| partly because AAA and partly because BBB | 部分是因为AAA, 部分是因为BBB | This was **partly because** he rode at the head of what looked like a foreign invasion force **and partly because**, after almost a decade of civil war, people were desperate to avoid it beginning again. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -102,72 +168,6 @@ The ==tantalising== question left, in the end, is that of what it all meant. Wou
 | monarch          | /ˈmɒnək/ | n. **君主**, 帝王 | n. a person who rules a country, for example a king or a queen | mon-(单一, 独), **arch(为首; 统治)**<br><br>一国之首、掌握王位的君主 | an absolute **monarch**                   | n. sovereign, ruler, Crown, crowned head, potentate, king, queen, emperor | n. a new law which limited the power of the monarch; Queen Elizabeth II was England's longest reigning monarch.; The constitutional monarch, as head of state, has limited powers. | 1 |
 | accurate                     | /ˈækjərət/ | adj. 正确无误的; 精确的, **准确的**; 准确的(掷, 射, 击等) | adj. correct and true in every detail<br>able to give completely correct information or to do something in an exact way<br>an accurate throw, shot, weapon, etc. hits or reaches the thing that it was aimed at | ac-(到, 朝, 向), **cur(关心, 注意)**, -ate(…的)<br><br>精确无误的 | precise and **accurate**                          | adj. correct, factual, well aimed, precise, exact, right, errorless, error-free | adj. an accurate description/picture of something; Accurate measurements are essential.; I'm not convinced the reports are accurate.; The film is not historically accurate.; an accurate prediction/estimate/assessment; an accurate representation/portrayal; scientifically accurate information/data; reasonably/entirely/fairly accurate; The cost is an accurate reflection of the quality of our products.<br>a highly accurate electronic compass; My watch is not very accurate.; Scientists have found a more accurate way of dating cave paintings.; Huygens was able to build a clock accurate to within ten seconds in a day.<br>There were only two accurate shots on goal. | 0   |
 | treat                   | /triːt/ | v. 以…态度对待, 以…方式对待; 把…看作, 把…视为; 处理, 讨论; 医疗, 医治, 治疗; (利用化学物质或反应)处理, 保护, 保存<br><br>n. **乐事**, 乐趣, 款待 | v. to behave in a particular way towards somebody/something<br>to consider something in a particular way<br>to deal with or discuss something in a particular way<br>to give medical care or attention to a person, an illness, an injury, etc.<br>to use a chemical substance or process to clean, protect, preserve, etc. something<br>n. something very pleasant that somebody can enjoy, especially something that you give somebody or do for them | 用心招待、款待 | receive a delicious holiday **treat**         | v. behave towards, regard, attend to, cure, prime, buy, regale with, negotiate<br>n. celebration, present, pleasure, entertainment, amusement, diversion, surprise, party | v. to treat people with respect; to treat people with caution/suspicion/dignity; Treat your keyboard with care and it should last for years.; All candidates will be treated equally, regardless of age.; They treat their animals quite badly.; She felt unfairly treated.; My parents still treat me like a child.; He was treated as a hero on his release from prison.; They treat him as if he weren't even there.<br>I decided to treat his remark as a joke.<br>The question is treated in more detail in the next chapter.; These allegations are being treated very seriously indeed.; All cases involving children are treated as urgent.<br>She was treated for sunstroke.; The students involved were treated for head injuries.; The clinic has treated several thousand patients free of charge.; She was treated in hospital.; He was treated for depression with medication prescribed by his doctor.; to treat a disease/a condition/cancer; The hospital treated forty cases of malaria last year.; Antibiotics are used to treat bacterial infections.; The condition is usually treated with drugs and a strict diet.<br>to treat crops with insecticide; wood treated with preservative<br>n. When I was young chocolate was a treat.; We took the kids to the zoo as a special treat.; You've never been to this area before? Then you're in for a real treat.; Let's go out for lunch— my treat (= I will pay). | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| tight corner | 困境 | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to escape from **tight corners** help form him? | 0 |
-| resounding defeat | 惨败; 彻底的失败 | after his **resounding defeat** at the Battle of Worcester | 0 |
-| sympathy for ... | 对...的同情; 对...的理解 | He has even-handed **sympathy for** both the fugitive king and the fierce republican regime | 0 |
-| the subject of ... | ...的对象; 成为...的目标 | found himself **the subject of** a national manhunt | 0 |
-| recollection of ... | ... 的回忆 | Over two three-hour sittings, the king related to him in great detail his personal **recollections of** the six weeks he had spent as a fugitive. | 1 |
-| reason alone to ... | 值得 ... 的充分理由 | Indeed, the opening third of the book is about how Charles II found himself at Worcester in the first place, which for some will be **reason alone to** read *To Catch a King*. | 1 |
-| the complexity of ... | ...的复杂性 | or to **the complexity of** his character. | 0 |
-| the lowest point in ... | ...中的最低谷; ...最艰难的时期 | marking **the lowest point in** their life so enthusiastically | 0 |
-| the uncomfortable truth that ... | ...这一令人不安的事实 | hide **the uncomfortable truth that** whilst almost everyone in England had been appalled | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| hunt for ... | 搜捕 ... | Charles Spencer's latest book, *To Catch a King*, tells us the story of the **hunt for** King Charles II in the six weeks after his resounding defeat at the Battle of Worcester in September 1651. | 0 |
-| survive on ... | 靠...生存; 凭借...维持 | to **survive on** wit and charm alone | 0 |
-| escape from ... | 逃离 ... | Did the need to assume disguises, to survive on wit and charm alone, to use trickery and subterfuge to **escape from** tight corners help form him? | 1 |
-| pull off | 成功做成 | It is hard to imagine many other kings marking the lowest point in their life so enthusiastically, or indeed **pulling off** such an escape in the first place. | 0 |
-| settle down | 安顿下来 | As the king and secretary **settled down** (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be beyond hope of recovery, I began to think of the best way of saving myself.' | 0 |
-| draw out ... | 引出...; 展现...; 揭示... | Spencer **draws out** both the humour | 0 |
-| set in train | 使开始进行 | As well as retelling it to anyone who would listen, causing eye-rolling among courtiers, he **set in train** a series of initiatives to memorialise it. | 0 |
-| bring to life ... | 使...栩栩如生; 生动再现... | and elegantly **brings to life** the details of the great tale. | 0 |
-| do justice to ... | 公正对待 ... | Instead its depiction of Charles II in his final years as an ineffective, pleasure-loving monarch doesn't **do justice to** the man (neither is it accurate), or to the complexity of his character. | 0 |
-| seek refuge in ... | 在 ... 寻求庇护 | Over the following six weeks he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before **seeking refuge in** France. | 1 |
-| steer clear of ... | 避开 ... | His pacey, readable prose **steers deftly clear of** modern idioms and elegantly brings to life the details of the great tale. | 0 |
-| have a treat in store | 有一份惊喜等待着 | But this one niggle aside, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they **have a treat in store**. | 0 |
-| request a meeting with ... | 请求与 ... 会面 | Years later, after his restoration as king, the 50-year-old Charles II **requested a meeting with** the writer and diarist Samuel Pepys. | 0 |
-| commit ... to paper | 把 ... 写下来 | His intention when asking Pepys to **commit his story to paper** was to ensure that this most extraordinary episode was never forgotten. | 0 |
-| be followed by ... | 随后是 ... 的 | This was **followed by** a Scottish invasion of England. | 0 |
-| be appalled by ... | 对...感到震惊; 对...感到骇然 | whilst almost everyone in England had **been appalled by** the execution of his father | 0 |
-| be desperate to ... | 急切地想要...; 渴望... | people **were desperate to** avoid it beginning again. | 0 |
-| be beneath one's dignity | 有失某人的尊严; 与某人的身份不相称 | on the grounds that it **was beneath his dignity** | 0 |
-| hit the mark | 达到预期效果 | This is the one area where the book doesn't quite **hit the mark**. | 0 |
-| face one another | 相互面对 | The two sides finally **faced one another** at Worcester in the west of England in 1651. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in hiding | 藏匿中; 躲藏起来 | The days and nights spent **in hiding** must have affected him | 0 |
-| on the run | 在逃的 | A series of enormous oil paintings depicting the episode were produced, including a two-metre-wide canvas of Boscobel Wood and a set of six similarly enormous paintings of the king **on the run**. | 0 |
-| in some way | 以某种方式 | The days and nights spent in hiding must have affected him **in some way**. | 0 |
-| on the subject | 关于该主题的; 就这一问题 | than previous books **on the subject** have done. | 0 |
-| in great detail | 非常详细地; 详尽地 | the king related to him **in great detail** his personal recollections | 0 |
-| in the first place | 起初; 从一开始; 首先 | or indeed pulling off such an escape **in the first place**. | 0 |
-| with only ... | 只有 ... 相伴 | For the next nine years, the penniless and defeated Charles wandered around Europe **with only** a small group of loyal supporters. | 0 |
-| in return for ... | 作为对 ... 的回报 | After his father was executed by the Parliamentarians in 1649, the young Charles II sacrificed one of the very principles his father had died for and did a deal with the Scots, thereby accepting Presbyterianism as the national religion **in return for** being crowned King of Scots. | 0 |
-| beyond hope of ... | 毫无 ... 希望的 | As the king and secretary settled down (a scene that is surely a gift for a future scriptwriter), Charles commenced his story: 'After the battle was so absolutely lost as to be **beyond hope of** recovery, I began to think of the best way of saving myself.' | 0 |
-| at the head of ... | 在 ... 前头 | This was partly because he rode **at the head of** what looked like a foreign invasion force and partly because, after almost a decade of civil war, people were desperate to avoid it beginning again. | 0 |
-| on the grounds ... | 以 ... 为理由 | Spencer draws out both the humour — such as the preposterous refusal of Charles's friend Henry Wilmot to adopt disguise **on the grounds** that it was beneath his dignity — and the emotional tension when the secret of the king's presence was cautiously revealed to his supporters. | 0 |
-| on the grounds that ... | 以 ... 为理由 | Spencer draws out both the humour — such as the preposterous refusal of Charles's friend Henry Wilmot to adopt disguise **on the grounds that** it was beneath his dignity — and the emotional tension when the secret of the king's presence was cautiously revealed to his supporters. | 0 |
-| ever after | 从此以后一直 | This makes it all the more interesting that Charles II himself loved the story so much **ever after**. | 0 |
-| not least of ... | 尤其是 ... | One of the joys of Spencer's book, a result **not least of** its use of Charles II's own narrative as well as those of his supporters, is just how close the reader gets to the action. | 0 |
-| all the more interesting | 更加有趣的 | This makes it **all the more interesting** that Charles II himself loved the story so much ever after. | 0 |
-| a series of ... | 一系列的...; 一连串的... | through **a series of** heart-poundingly close escapes | 0 |
-| over the following six weeks | 在随后的六周里 | **Over the following six weeks** he managed, through a series of heart-poundingly close escapes, to evade the Parliamentarians before seeking refuge in France. | 0 |
-| this one niggle aside | 撇开这一处小瑕疵不谈 | But **this one niggle aside**, *To Catch a King* is an excellent read, and those who come to it knowing little of the famous tale will find they have a treat in store. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| prompt AAA to BBB | 促使AAA做BBB | His arrival in Edinburgh **prompted** the English Parliamentary army **to** invade Scotland | 0 |
-| pass AAA on to BBB | 把 AAA 传给 BBB | Charles Spencer is the perfect person to **pass the story on to** a new generation. | 0 |
-| it be hard to imagine ... | 很难想象... | **It is hard to imagine** many other kings marking the lowest point in their life | 0 |
-| come to AAA knowing little of BBB | 对 BBB 知之甚少地接触 AAA | But this one niggle aside, *To Catch a King* is an excellent read, and those who **come to it knowing little of** the famous tale will find they have a treat in store. | 0 |
-| partly because AAA and partly because BBB | 部分是因为AAA, 部分是因为BBB | This was **partly because** he rode at the head of what looked like a foreign invasion force **and partly because**, after almost a decade of civil war, people were desperate to avoid it beginning again. | 0 |
 
 # 同义改写
 

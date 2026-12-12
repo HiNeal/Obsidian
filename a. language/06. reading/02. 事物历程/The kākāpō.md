@@ -23,6 +23,54 @@ In 1996, a new Recovery Plan was launched, <u>together with</u> a ==specialist==
 After the first five years of the Recovery Plan, the population was on target. By 2000, five new females had been produced, and the total population had grown to 62 birds. For the first time, there was ==cautious== ==optimism== for the future of kākāpō and by June 2020, <u>a total of</u> 210 birds was recorded.
 
 Today, kākāpō management continues to <u>be guided by</u> the kākāpō Recovery Plan. Its key goals are: ==minimise== <u>the loss of</u> ==genetic== ==diversity== in the kākāpō population, restore or maintain sufficient habitat to ==accommodate== the expected increase in the kākāpō population, and ensure ==stakeholders== continue to be fully engaged in <u>the preservation of</u> the species.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| cautious optimism | 谨慎乐观 | For the first time, there was **cautious optimism** for the future of kākāpō and by June 2020, a total of 210 birds was recorded. | 1 |
+| the loss of ... | ...的丧失; ...的减少 | minimise **the loss of** genetic diversity | 0 |
+| rapid decline in ... | ... 的迅速下降 | Unfortunately, predation by feral cats on Rakiura Island led to a **rapid decline in** kākāpō numbers. | 0 |
+| the preservation of ... | 对...的保护; ...的保存 | fully engaged in **the preservation of** the species | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| prey on ... | 捕食 ... | With them came the Polynesian dog and rat, which also **preyed on** kākāpō. | 0 |
+| cling to life | 顽强存活 | Only a few **clung to life** in the most isolated parts of New Zealand. | 0 |
+| lead an effort to ... | 牵头努力 ... | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
+| become confined to ... | 局限于...; 活动范围缩减至... | kākāpō had **become confined to** the central North Island | 0 |
+| prompt an urgent review of ... | 促使对 ... 进行紧急审查 | The critical situation **prompted an urgent review of** kākāpō management in New Zealand. | 0 |
+| spend long periods away from ... | 长时间远离 ... | The female kākāpō has to **spend long periods away from** the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators. | 0 |
+| be guided by ... | 受...指导; 以...为指引 | continues to **be guided by** the kākāpō Recovery Plan | 0 |
+| be taken to ... | 被采取以 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
+| be spotted in ... | 在 ... 被发现 | In 1977, a large population of males was **spotted in** Rakiura - a large island free from stoats, ferrets and weasels. | 0 |
+| be found to be ... | 被发现是...; 经证实为... | Rats **were found to be** a major predator | 0 |
+| be evacuated to ... | 被疏散转移至...; 被撤离到... | the surviving population **was evacuated to** three island sanctuaries | 0 |
+| be eradicated from ... | 从...中被根除; 在...中被消灭 | Cats **were eradicated from** Little Barrier Island | 0 |
+| be the foundation of ... | 是...的基础; 构成...的基石 | These birds **have been the foundation of** all subsequent work | 0 |
+| tend to ... | 往往会...; 倾向于... | **tend to** occupy the same home range | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at best | 充其量 | **At best**, Yong informs us, we are only 50 percent human. | 0 |
+| on target | 对准目标的 | After the first five years of the Recovery Plan, the population was **on target**. | 0 |
+| as a result | 因此 | **As a result**, queues are considerable at peak times. | 0 |
+| as well as ... | 以及...; 除...之外还... | the leaves, roots and bark of trees **as well as** bulbs | 0 |
+| by the time ... | 到...的时候 | **By the time** European colonisers arrived | 0 |
+| together with ... | 连同...; 以及... | a new Recovery Plan was launched, **together with** a specialist advisory group | 0 |
+| with the arrival of ... | 随着...的到来 | **with the arrival of** the first Polynesian settlers | 0 |
+| known as ... | 被称为...; 以...闻名 | also **known as** the owl parrot | 0 |
+| focusing on ... | 聚焦于...; 主要针对... | **focusing** mainly **on** Fiordland | 0 |
+| all but one | 除一个外全部; 几乎全部 | **all but one** died within a few months | 0 |
+| free from ... | 没有 ... 的 | In 1977, a large population of males was spotted in Rakiura - a large island **free from** stoats, ferrets and weasels. | 1 |
+| a total of ... | 总计...; 总共... | **a total of** 210 birds was recorded | 0 |
+| a great deal of ... | 大量的 ... | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| deplete AAA of BBB | 耗尽AAA中的BBB; 使AAA缺乏BBB | **depleted** the remaining forests **of** food | 0 |
+| leave AAA vulnerable to BBB | 使AAA易受BBB威胁; 使AAA容易遭到BBB的攻击 | which **leaves** the unattended eggs and chicks particularly **vulnerable to** predators | 0 |
+| not AAA until BBB | 直到BBB才AAA | the population **did not** start to increase **until** rats were removed | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -92,54 +140,6 @@ Today, kākāpō management continues to <u>be guided by</u> the kākāpō Recov
 | diversity              | /daɪˈvɜːsəti/ | n. 差异(性), 不同(点); **多样性**, 多样化; 多样性 | n. a range of many people or things that are very different from each other<br>the quality or fact of including a range of many people or things<br>the practice or quality of including or involving people from a range of different social and ethnic backgrounds and of different genders, religions, etc. | di-(分开, 分离), **vers(转)**, -ity(性质, 状态)<br><br>形态各异的多样性 | preserve biological **diversity**               | n. variety, miscellany, assortment, mixture, mix, melange, range, array | n. the biological diversity of the rainforests; a great/wide/rich diversity of opinion<br>There is a need for greater diversity and choice in education.<br>People are being encouraged to celebrate the diversity of their communities.; The company is working to improve its profile in terms of diversity and inclusion. | 1   |
 | accommodate                  | /əˈkɒmədeɪt/ | v. 提供住宿(或膳宿, 座位等); **容纳**, 提供空间; 考虑到, 顾及; 帮忙, 给…提供方便; 顺应, 适应(新情况) | v. to provide somebody with a room or place to sleep, live or sit<br>to provide enough space for somebody/something<br>to consider something such as somebody’s opinion or a fact and be influenced by it when you are deciding what to do or explaining something<br>to help somebody by doing what they want<br>to change your behaviour so that you can deal with a new situation better | ac-(到, 朝, 向), com-(与, 共同), **mod(方式, 模式)**, -ate(做, 使)<br><br>把人安置进房间 | **accommodate** large groups                             | v. lodge, hold, help, adjust, provide, house, put up, billet | v. The hotel can accommodate up to 500 guests.; The aircraft is capable of accommodating 28 passengers.<br>The garage can accommodate three cars.; The old town hall now accommodates a Folk Museum.<br>Our proposal tries to accommodate the special needs of minority groups.; She modified her views so as to accommodate the objections of American feminists.<br>I have accommodated the press a great deal, giving numerous interviews.; I’m sure the bank will be able to accommodate you.<br>I needed to accommodate to the new schedule. | 3   |
 | stakeholder         | /ˈsteɪkhəʊldə(r)/ | n. (某组织, 工程, 体系等的)参与人, 参与方, **利益相关者**; 赌金保管人 | n. a person or company that is involved in a particular organization, project, system, etc., especially because they have invested money in it<br>a person who holds all the bets placed on a game or race and who pays the money to the winner | **stake(股本, 赌注, 利害关系)**, **hold(持有)**, -er(人)<br><br>押着赌注、共担利益的利益相关者 | consult key project **stakeholders**                |  | n. All our employees are stakeholders in the company.; The government has said it wants to create a stakeholder economy in which all members of society feel that they have an interest in its success.<br>- | 4 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| cautious optimism | 谨慎乐观 | For the first time, there was **cautious optimism** for the future of kākāpō and by June 2020, a total of 210 birds was recorded. | 1 |
-| the loss of ... | ...的丧失; ...的减少 | minimise **the loss of** genetic diversity | 0 |
-| rapid decline in ... | ... 的迅速下降 | Unfortunately, predation by feral cats on Rakiura Island led to a **rapid decline in** kākāpō numbers. | 0 |
-| the preservation of ... | 对...的保护; ...的保存 | fully engaged in **the preservation of** the species | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| prey on ... | 捕食 ... | With them came the Polynesian dog and rat, which also **preyed on** kākāpō. | 0 |
-| cling to life | 顽强存活 | Only a few **clung to life** in the most isolated parts of New Zealand. | 0 |
-| lead an effort to ... | 牵头努力 ... | Conservationist Richard Henry **led an effort to** relocate several hundred of the birds to predator-free Resolution Island in Fiordland. | 0 |
-| become confined to ... | 局限于...; 活动范围缩减至... | kākāpō had **become confined to** the central North Island | 0 |
-| prompt an urgent review of ... | 促使对 ... 进行紧急审查 | The critical situation **prompted an urgent review of** kākāpō management in New Zealand. | 0 |
-| spend long periods away from ... | 长时间远离 ... | The female kākāpō has to **spend long periods away from** the nest searching for food, which leaves the unattended eggs and chicks particularly vulnerable to predators. | 0 |
-| be guided by ... | 受...指导; 以...为指引 | continues to **be guided by** the kākāpō Recovery Plan | 0 |
-| be taken to ... | 被采取以 ... | Renewed steps were **taken to** control predators on the three islands. | 0 |
-| be spotted in ... | 在 ... 被发现 | In 1977, a large population of males was **spotted in** Rakiura - a large island free from stoats, ferrets and weasels. | 0 |
-| be found to be ... | 被发现是...; 经证实为... | Rats **were found to be** a major predator | 0 |
-| be evacuated to ... | 被疏散转移至...; 被撤离到... | the surviving population **was evacuated to** three island sanctuaries | 0 |
-| be eradicated from ... | 从...中被根除; 在...中被消灭 | Cats **were eradicated from** Little Barrier Island | 0 |
-| be the foundation of ... | 是...的基础; 构成...的基石 | These birds **have been the foundation of** all subsequent work | 0 |
-| tend to ... | 往往会...; 倾向于... | **tend to** occupy the same home range | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at best | 充其量 | **At best**, Yong informs us, we are only 50 percent human. | 0 |
-| on target | 对准目标的 | After the first five years of the Recovery Plan, the population was **on target**. | 0 |
-| as a result | 因此 | **As a result**, queues are considerable at peak times. | 0 |
-| as well as ... | 以及...; 除...之外还... | the leaves, roots and bark of trees **as well as** bulbs | 0 |
-| by the time ... | 到...的时候 | **By the time** European colonisers arrived | 0 |
-| together with ... | 连同...; 以及... | a new Recovery Plan was launched, **together with** a specialist advisory group | 0 |
-| with the arrival of ... | 随着...的到来 | **with the arrival of** the first Polynesian settlers | 0 |
-| known as ... | 被称为...; 以...闻名 | also **known as** the owl parrot | 0 |
-| focusing on ... | 聚焦于...; 主要针对... | **focusing** mainly **on** Fiordland | 0 |
-| all but one | 除一个外全部; 几乎全部 | **all but one** died within a few months | 0 |
-| free from ... | 没有 ... 的 | In 1977, a large population of males was spotted in Rakiura - a large island **free from** stoats, ferrets and weasels. | 1 |
-| a total of ... | 总计...; 总共... | **a total of** 210 birds was recorded | 0 |
-| a great deal of ... | 大量的 ... | **A great deal of** habitat was lost through forest clearance, and introduced species such as deer depleted the remaining forests of food. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| deplete AAA of BBB | 耗尽AAA中的BBB; 使AAA缺乏BBB | **depleted** the remaining forests **of** food | 0 |
-| leave AAA vulnerable to BBB | 使AAA易受BBB威胁; 使AAA容易遭到BBB的攻击 | which **leaves** the unattended eggs and chicks particularly **vulnerable to** predators | 0 |
-| not AAA until BBB | 直到BBB才AAA | the population **did not** start to increase **until** rats were removed | 0 |
 
 # 同义改写
 

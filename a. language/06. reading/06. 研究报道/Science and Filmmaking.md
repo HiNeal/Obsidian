@@ -11,6 +11,44 @@
 (E) Unfortunately, the scientists understood that <u>at this point in time</u> they could not use ==computerized== ==tomography== on skin, because a very high-intensity X-ray is needed to show the kind of detail they wanted and this would be very dangerous for human skin. They have, however, had some success with fabric. Using this new method of imaging, they are able to accurately record the three-<u>dimensional structure</u> of all the fibers in a number of small pieces of fabric. These same pieces of fabric, <u>through the use of</u> CGI, can then <u>be patched together</u> to form an entire ==garment== inside a computer, <u>in the same way that</u> a small group of actors can be made to look like hundreds of people gathered together. A ==garment== created through CGI is therefore <u>made up of</u> pieces of fabric whose <u>internal structure</u> has been pre-recorded. This means that the way light is reflected by the garment can be calculated far more realistically than if the scientists just made a computer model of what they thought the interior of the fabric looked like. ==Cinematography== will benefit from this because, although it may take some years to be able to use computerized tomographic imaging of skin, for the moment the movement of a virtual ==cloak== or the ==lifting== of a computerized hat should look far more realistic.
 
 (F) <u>In the meantime</u>, according to Marschner’s colleague Kavita Bala, the technology might <u>have an application in</u> online ==retailing==. At the moment, people buying clothes over the internet have only a standard photograph to help them choose their purchases. <u>It is hoped that</u> if online shoppers can view items which have been presented through the use of computerized tomography graphics, they will have a much better understanding of what the material the item is made of is really like. Marschner is now working on the way light is scattered from individual hairs. He says, ‘I feel lucky to be working in this ==niche==. I’m a visual person and to be able to spend my time ==scrutinizing== the world around me, trying to understand why it looks the way it does, is very ==rewarding==’.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| special effects | 特效 | all the major **special-effects** studios had incorporated it into their digital rendering systems | 0 |
+| internal structure | 内部结构 | whose **internal structure** has been pre-recorded | 0 |
+| three-dimensional structure | 三维结构 | accurately record the **three-dimensional structure** of all the fibers | 0 |
+| the field of ... | ...领域; ...学科 | were from **the field of** Computer Graphics | 0 |
+| the difficulty of ... | ...的难点; ...的困难 | because **the difficulty of** recreating the textures | 0 |
+| a growing cohort of ... | 日益壮大的...群体 | part of **a growing cohort of** computer scientists | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| result in ... | 导致; 造成...结果 | **resulted in** characters with a plastic appearance | 0 |
+| look in detail at ... | 详细研究; 仔细审视... | began to **look in detail at** the way | 0 |
+| become fundamental to ... | 对...变得至关重要 | has **become fundamental to** moviemaking | 0 |
+| have an application in ... | 在...中有应用; 适用于... | might **have an application in** online retailing | 0 |
+| bring ... to life | 使...栩栩如生; 赋予...生命 | in **bringing** digital characters **to life** | 0 |
+| be made up of ... | 由...组成; 由...构成 | **is** therefore **made up of** pieces of fabric | 0 |
+| be patched together | 被拼接在一起; 拼合起来 | can then **be patched together** to form an entire garment | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the meantime | 在此期间; 与此同时 | **In the meantime**, according to Marschner’s colleague | 0 |
+| at this point in time | 在当前阶段; 此时此刻 | understood that **at this point in time** they could not | 0 |
+| rather than ... | 而不是...; 而非... | **rather than** a single exposure on photographic film | 0 |
+| through the use of ... | 通过使用...; 借助... | presented **through the use of** computerized tomography graphics | 0 |
+| in the same way that ... | 以与...相同的方式; 正如...一样 | **in the same way that** a small group of actors | 0 |
+| that is to say | 也就是说; 换言之 | **that is to say**, it is semi-transparent | 0 |
+| led by ... | 由...领导的; 在...带领下 | These researchers, **led by** Steve Marschner | 0 |
+| known as ... | 被称为...的; 以...著称 | in a ceremony **known as** the Oscars | 0 |
+| close up | 近距离地 | the effect is less convincing when seen **close up** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is hoped that ... | 人们希望...; 有望... | **It is hoped that** if online shoppers can view items | 0 |
+| incorporate AAA into BBB | 将AAA纳入BBB中; 把AAA融入BBB | had **incorporated** it **into** their digital rendering systems | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -51,44 +89,6 @@
 | niche | /niːʃ/ /nɪtʃ/ | n. **舒适或称心的工作(或生活等)**; 细分市场, 利基市场; 壁龛, (山体)凹进的地方; 生态位(一种生物在群落中的地位或作用)<br><br>adj. 细分的, 利基(市场)的, 小众的 | n. a comfortable or suitable role, job, way of life, etc.<br>a small section of the market for a particular kind of product or service<br>a small hollow place, especially in a wall to contain a statue, etc., or in the side of a hill<br>a position or role taken by a kind of living thing within its community. Different living things may have the same niche in different places, for example antelopes in Africa and kangaroos in Australia.<br>adj. appealing to only a small section of the population | 墙上嵌进去的壁龛, 恰好的位置 | working in this **niche** | n. recess, ideal position, alcove, nook, cranny, slot, slit, hollow | n. He eventually found his niche in sports journalism.<br>They spotted a niche in the market, with no serious competition.; There's a niche for a small stylish car.<br>The niche was just big enough to hold two small candles.; I found a niche in the rock and sat and watched while the sun rose and filled the valley with light.<br>Within each niche, similar animals avoid competing with each other.; Mammals moved into the niche left vacant by the disappearance of the dinosaurs.<br>adj. Enthusiast markets will always exist but they are niche.; a niche market; We see niche products as one of our strengths.; the development of niche marketing (= aiming products at particular groups); a film intended for a niche audience | 0 |
 | scrutinize | /ˈskruːtənaɪz/ | v. **仔细查看**, 认真检查, 细致审查 | v. to look at or examine somebody/something carefully | **scrut(检查)**, in(连接成分), -ize(…化, 使成)<br><br>仔细检查、一寸寸看过 | **scrutinizing** the world around me | v. examine carefully, inspect, survey, scan, study, look over, peruse, search | v. She leaned forward to scrutinize their faces.; The statement was carefully scrutinized before publication. | 0 |
 | rewarding | /rɪˈwɔːdɪŋ/ | adj. **值得做的**, 有益的; 报酬高的 | adj. worth doing; that makes you happy because you think it is useful or important<br>producing a lot of money | re-(回, 向后), **ward(看守, 守护)**, -ing(…的)<br><br>值得付出的、有收获的 | a **rewarding** career | adj. satisfying, gratifying, pleasing, fulfilling, enriching, edifying, beneficial, illuminating | adj. a rewarding experience/job<br>Teaching is not very financially rewarding (= is not very well paid).; a satisfying as well as a financially rewarding career | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| special effects | 特效 | all the major **special-effects** studios had incorporated it into their digital rendering systems | 0 |
-| internal structure | 内部结构 | whose **internal structure** has been pre-recorded | 0 |
-| three-dimensional structure | 三维结构 | accurately record the **three-dimensional structure** of all the fibers | 0 |
-| the field of ... | ...领域; ...学科 | were from **the field of** Computer Graphics | 0 |
-| the difficulty of ... | ...的难点; ...的困难 | because **the difficulty of** recreating the textures | 0 |
-| a growing cohort of ... | 日益壮大的...群体 | part of **a growing cohort of** computer scientists | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| result in ... | 导致; 造成...结果 | **resulted in** characters with a plastic appearance | 0 |
-| look in detail at ... | 详细研究; 仔细审视... | began to **look in detail at** the way | 0 |
-| become fundamental to ... | 对...变得至关重要 | has **become fundamental to** moviemaking | 0 |
-| have an application in ... | 在...中有应用; 适用于... | might **have an application in** online retailing | 0 |
-| bring ... to life | 使...栩栩如生; 赋予...生命 | in **bringing** digital characters **to life** | 0 |
-| be made up of ... | 由...组成; 由...构成 | **is** therefore **made up of** pieces of fabric | 0 |
-| be patched together | 被拼接在一起; 拼合起来 | can then **be patched together** to form an entire garment | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in the meantime | 在此期间; 与此同时 | **In the meantime**, according to Marschner’s colleague | 0 |
-| at this point in time | 在当前阶段; 此时此刻 | understood that **at this point in time** they could not | 0 |
-| rather than ... | 而不是...; 而非... | **rather than** a single exposure on photographic film | 0 |
-| through the use of ... | 通过使用...; 借助... | presented **through the use of** computerized tomography graphics | 0 |
-| in the same way that ... | 以与...相同的方式; 正如...一样 | **in the same way that** a small group of actors | 0 |
-| that is to say | 也就是说; 换言之 | **that is to say**, it is semi-transparent | 0 |
-| led by ... | 由...领导的; 在...带领下 | These researchers, **led by** Steve Marschner | 0 |
-| known as ... | 被称为...的; 以...著称 | in a ceremony **known as** the Oscars | 0 |
-| close up | 近距离地 | the effect is less convincing when seen **close up** | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is hoped that ... | 人们希望...; 有望... | **It is hoped that** if online shoppers can view items | 0 |
-| incorporate AAA into BBB | 将AAA纳入BBB中; 把AAA融入BBB | had **incorporated** it **into** their digital rendering systems | 0 |
 
 # 同义改写
 

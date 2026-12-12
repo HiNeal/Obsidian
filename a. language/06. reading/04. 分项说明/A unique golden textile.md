@@ -15,6 +15,55 @@ D Peers <u>conceived the idea of</u> ==weaving== spider silk after reading about
 E To make a textile of any ==significant== size, the ==scale== had to increase ==dramatically==. Fourteen thousand spiders ==yield== about an ounce of silk, Godley said, and the finished textile weighs about 2.6 pounds. By the end, ==handlers== had worked with more than one million female golden-orb spiders—<u>abundant in</u> Madagascar and famed for their golden thread. Because the spiders produce silk only in the rainy season, all were collected between October and June. An additional 12 workers used hand-powered machines to extract the silk and ==twist== it into 96-filament ==yarn==. After "silking", the spiders were released; within a week they ==regenerate== their silk, <u>allowing the same individuals to</u> be used again—"the gift that never stops giving," said Godley.
 
 F Spending four years to produce a single piece of cloth is hardly ==practical== for scientists or companies hoping to ==exploit== spider silk in ==biomedicine== or as a Kevlar ==alternative==. Several groups have <u>inserted spider genes into</u> bacteria and even goats to make silk, but results have been only partly successful. One reason is that spider silk <u>begins as</u> a liquid ==protein== produced in a special ==gland== in the ==abdomen==. Using the ==spinneret==, the spider <u>applies force</u> that ==rearranges== the protein's <u>molecular structure</u>, <u>transforming it into</u> ==solid== fibre. "When we talk about a spider spinning silk, we're talking about how it applies forces to <u>convert liquid to</u> solid," explained spider-silk expert Todd Blackledge of the University of Akron, who <u>was not involved in</u> the project. "Every year we get closer to <u>mass production</u>, but we're not there yet." <u>For now</u>, we must be ==content== with one extraordinarily beautiful cloth—courtesy of more than a million spiders.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| melting point | 熔点 | Kevlar is resistant to wear, tear and heat and has virtually no **melting point**. | 0 |
+| mass production | 大规模生产; 批量生产 | get closer to **mass production** | 0 |
+| molecular structure | 分子结构 | rearranges the protein's **molecular structure** | 0 |
+| a replica of ... | ...的复制品; ...的仿制品 | built **a replica of** this 24-spider "silking" machine | 0 |
+| properties of ... | ... 的特性 | C Researchers have long been intrigued by the unique **properties of** spider silk. | 1 |
+| tensile strength of ... | ... 的抗拉强度 | But the **tensile strength of** spider silk is even greater than Kevlar's aramid filaments and higher than that of high-grade steel. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| begin as ... | 最初是...; 起初作为... | spider silk **begins as** a liquid protein | 0 |
+| get closer to ... | 越来越接近 ... | "Every year we **get closer to** mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
+| have a habit of ... | 有做 ... 的习惯 | Unlike silkworms—easy to raise in captivity—spiders **have a habit of** biting off each other's heads when housed together. | 0 |
+| conceive the idea of ... | 萌生...的想法; 构想出... | **conceived the idea of** weaving spider silk | 0 |
+| be intrigued by ... | 对 ... 感兴趣的 | C Researchers have long been **intrigued by** the unique properties of spider silk. | 0 |
+| be involved in ... | 参与...; 涉及... | who **was** not **involved in** the project | 0 |
+| be resistant to ... | 抵抗 ... 的 | Kevlar is **resistant to** wear, tear and heat and has virtually no melting point. | 1 |
+| be content with ... | 满足于 ... 的 | "Every year we get closer to mass production, but we're not there yet." For now, we must be **content with** one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
+| apply force | 施加力; 用力 | the spider **applies force** that rearranges the protein's molecular structure | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at once | 同时; 一次 | extract silk from up to 24 spiders **at once** | 0 |
+| for now | 目前; 暂时 | **For now**, we must be content with one extraordinarily beautiful cloth | 0 |
+| in captivity | 在圈养条件下; 被人工饲养 | easy to raise **in captivity** | 0 |
+| for use in ... | 用于...; 供...使用 | **for use in** medicine and industry | 0 |
+| on display at ... | 在 ... 展出 | A A rare textile made from the silk of more than a million wild spiders has been **on display at** the American Museum of Natural History in New York City. | 0 |
+| compared with ... | 与...相比 | very elastic and strong **compared with** steel or Kevlar | 0 |
+| aimed at ... | 旨在...; 针对... | intensive research worldwide **aimed at** replicating spider-silk tensile properties | 0 |
+| famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
+| related to ... | 与...有关; 与...同属一类 | chemically **related to** nylon | 0 |
+| partly successful | 只部分成功的 | Several groups have inserted spider genes into bacteria and even goats to make silk, but results have been only **partly successful**. | 0 |
+| equal to ... | 等于...; 与...相当 | giving it toughness **equal to** that of leading commercial fibres | 0 |
+| abundant in ... | 在...中大量存在; 盛产于... | **abundant in** Madagascar | 0 |
+| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
+| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| allow AAA to BBB | 使AAA能够BBB; 让AAA得以BBB | **allowing** the same individuals **to** be used again | 0 |
+| convert AAA to BBB | 将AAA转化为BBB | applies forces to **convert** liquid **to** solid | 0 |
+| spend AAA doing BBB | 花费AAA做BBB | 70 people **spent** four years **collecting** golden-orb spiders | 0 |
+| insert AAA into BBB | 将AAA插入BBB中; 将AAA植入BBB内 | have **inserted** spider genes **into** bacteria and even goats | 0 |
+| extract AAA from BBB | 从BBB中提取AAA | to **extract** silk **from** up to 24 spiders at once | 0 |
+| transform AAA into BBB | 将AAA转化为BBB | **transforming** it **into** solid fibre | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -74,55 +123,6 @@ F Spending four years to produce a single piece of cloth is hardly ==practical==
 | solid                   | /ˈsɒlɪd/ | adj. **固体的**, 坚硬的; 无空隙的, 非中空的, 实心的; 连续的, 实的; 纯质的, 纯…的, 全…的; 结实的, 坚固的, 牢固的<br><br>n. 固体; 立体图形 | adj. hard; not in the form of a liquid or gas<br>having no holes or spaces inside; not hollow<br>without spaces; continuous<br>made completely of the material mentioned (that is, the material is not only on the surface)<br>strong and made well<br>n. a substance or an object that is solid, not a liquid or a gas<br>a shape that has length, width and height, such as a cube | 形状固定、不会流动的固态的 | condense into a **solid** mass                     | adj. hard, pure, continuous, well built, well founded, dependable, sensible, financially sound | adj. The planet Jupiter may have no solid surface at all.; The boat bumped against a solid object.; She had refused all solid food.; the collection and disposal of solid waste; It was so cold that the stream had frozen solid.; The boiler uses solid fuel (= for example, coal).<br>They were drilling through solid rock.; He flung open the solid wood door.; The stores are packed solid (= very full and crowded) at this time of year.<br>The national boundary is shown on the map as a solid line.<br>a solid gold bracelet; Each piece is individually made in solid silver.<br>These chains seem fairly solid.; The door was solid as rock.<br>n. liquids and solids; The baby is not yet on solids (= eating solid food).; Is calcium carbonate normally a solid or a liquid?<br>- | 0   |
 | convert                                    | /kənˈvɜːt/ /ˈkɒnvɜːt/ | v. (使)转变, 转换, **转化**; 可转变为, 可变换成; (使)改变(宗教或信仰), (使)皈依, 归附; 改变(观点, 习惯等); (在持球过对方球门线触地或达阵后)获得附加分<br><br>n. 改变宗教(或信仰, 观点)的人, 皈依者 | v. to change or make something change from one form, purpose, system, etc. to another<br>to be able to be changed from one form, purpose, or system to another<br>to change your religion or beliefs; to make somebody change their religion or beliefs<br>to change an opinion, a habit, etc.<br>to score extra points after a try or a touchdown<br>n. a person who has changed their religion, beliefs or opinions | con-(与, 共同), **vert(转)**<br><br>把一样东西转变成另一样 | **convert** solar energy into electricity         | v. change, change into, adapt, proselytize, turn, transform, metamorphose, transfigure<br>n. proselyte, neophyte, new believer | v. They took just nine months to convert the building.; You need to ensure that you've converted the data properly.; The pub is a converted warehouse.; The hotel is going to be converted into a nursing home.; What rate will I get if I convert my dollars into euros?; The system is eco-friendly because the waste heat is converted to electricity.; Japan was at the time still converting from an agricultural economy.; A lot of conventional farmers have converted to organic production.; We've converted from oil to gas central heating.<br>a sofa that converts into a bed; In fruits, starch converts into sugar.<br>He converted from Catholicism 20 years ago.; She converted to Judaism to marry him.; He converted from Christianity to Islam.; Evangelical Christian groups tried to convert local people from their indigenous religions.; She was soon converted to the socialist cause.; Mongolia was converted from shamanism to Buddhism in the late 16th century.<br>I've converted to organic food.; I didn't use to like opera but my husband has converted me.<br>-<br>n. a convert to Islam; converts from other faiths; a convert to the cause | 0   |
 | content                                    | /ˈkɒntent/ /kənˈtent/ | n. 所容纳之物, 所含之物, 内容; (书的)目录, 目次; (书, 讲话, 节目等的)主题, 主要内容; 含量, 容量; (网站或其他数字媒介上的)内容<br><br>adj. 满意, **满足**; 愿意<br><br>v. 满足, 满意, 知足; 使满意, 使满足<br><br>n. 满意, 满足 | n. the things that are contained in something<br>the different sections that are contained in a book<br>the subject matter of a book, speech, programme, etc.<br>the amount of a substance that is contained in something else<br>the information or other material contained on a website or other digital media<br>adj. happy and satisfied with what you have<br>willing to do something<br>v. to accept and be satisfied with something and not try to have or do something better<br>to make somebody feel happy or satisfied<br>n. a feeling of being happy or satisfied | con-(与, 共同), **tent(伸)**<br><br>心满意足、知足的 | review course **content**                      | adj. contented, satisfied, pleased, gratified, fulfilled, happy, cheerful, cheery<br>v. soothe, pacify, placate, appease, please, mollify, make happy, satisfy<br>n. contentment, amount, proportion, subject matter, things inside, chapters, contentedness, satisfaction | n. He tipped the contents of the bag onto the table.; Fire has caused severe damage to the contents of the building.; She hadn't read the letter and so was unaware of its contents.; She picked up the glass and drank the contents.<br>a table of contents (= the list at the front of a book); a contents page<br>Her poetry has a good deal of political content.; Your tone of voice is as important as the content of what you have to say.; The content of the course depends on what the students would like to study.; This study is based on a content analysis of press coverage of the president during his time in office.<br>food with a high fat content; water/moisture/protein/DNA content; the alcohol content of a drink<br>digital/video/online content; We plan to spend more on creating content for the website.; delivering premium content to users; a method of sharing content over the internet; to stream/access/consume/view content; content management<br>adj. He seemed more content, less bitter.; He had to be content with third place.; Not content with stealing my boyfriend (= not thinking that this was enough), she has turned all my friends against me.<br>I was content to wait.; I'm perfectly content just to lie in the sun.<br>v. Martina contented herself with a bowl of soup.; The crowd contented themselves with shouting insults.<br>My apology seemed to content him.; Nothing would content her.<br>n. She stood for a moment looking with content at her husband. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| melting point | 熔点 | Kevlar is resistant to wear, tear and heat and has virtually no **melting point**. | 0 |
-| mass production | 大规模生产; 批量生产 | get closer to **mass production** | 0 |
-| molecular structure | 分子结构 | rearranges the protein's **molecular structure** | 0 |
-| a replica of ... | ...的复制品; ...的仿制品 | built **a replica of** this 24-spider "silking" machine | 0 |
-| properties of ... | ... 的特性 | C Researchers have long been intrigued by the unique **properties of** spider silk. | 1 |
-| tensile strength of ... | ... 的抗拉强度 | But the **tensile strength of** spider silk is even greater than Kevlar's aramid filaments and higher than that of high-grade steel. | 1 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| begin as ... | 最初是...; 起初作为... | spider silk **begins as** a liquid protein | 0 |
-| get closer to ... | 越来越接近 ... | "Every year we **get closer to** mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
-| have a habit of ... | 有做 ... 的习惯 | Unlike silkworms—easy to raise in captivity—spiders **have a habit of** biting off each other's heads when housed together. | 0 |
-| conceive the idea of ... | 萌生...的想法; 构想出... | **conceived the idea of** weaving spider silk | 0 |
-| be intrigued by ... | 对 ... 感兴趣的 | C Researchers have long been **intrigued by** the unique properties of spider silk. | 0 |
-| be involved in ... | 参与...; 涉及... | who **was** not **involved in** the project | 0 |
-| be resistant to ... | 抵抗 ... 的 | Kevlar is **resistant to** wear, tear and heat and has virtually no melting point. | 1 |
-| be content with ... | 满足于 ... 的 | "Every year we get closer to mass production, but we're not there yet." For now, we must be **content with** one extraordinarily beautiful cloth—courtesy of more than a million spiders. | 0 |
-| apply force | 施加力; 用力 | the spider **applies force** that rearranges the protein's molecular structure | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at once | 同时; 一次 | extract silk from up to 24 spiders **at once** | 0 |
-| for now | 目前; 暂时 | **For now**, we must be content with one extraordinarily beautiful cloth | 0 |
-| in captivity | 在圈养条件下; 被人工饲养 | easy to raise **in captivity** | 0 |
-| for use in ... | 用于...; 供...使用 | **for use in** medicine and industry | 0 |
-| on display at ... | 在 ... 展出 | A A rare textile made from the silk of more than a million wild spiders has been **on display at** the American Museum of Natural History in New York City. | 0 |
-| compared with ... | 与...相比 | very elastic and strong **compared with** steel or Kevlar | 0 |
-| aimed at ... | 旨在...; 针对... | intensive research worldwide **aimed at** replicating spider-silk tensile properties | 0 |
-| famed for ... | 以 ... 闻名的 | By the end, handlers had worked with more than one million female golden-orb spiders—abundant in Madagascar and **famed for** their golden thread. | 0 |
-| related to ... | 与...有关; 与...同属一类 | chemically **related to** nylon | 0 |
-| partly successful | 只部分成功的 | Several groups have inserted spider genes into bacteria and even goats to make silk, but results have been only **partly successful**. | 0 |
-| equal to ... | 等于...; 与...相当 | giving it toughness **equal to** that of leading commercial fibres | 0 |
-| abundant in ... | 在...中大量存在; 盛产于... | **abundant in** Madagascar | 0 |
-| lo and behold | 没想到 | "When we stuck them in the machine and started turning it, **lo and behold**, this beautiful gold-coloured silk started coming out," Godley recalled. | 0 |
-| courtesy of ... | 得益于 ... | "Every year we get closer to mass production, but we're not there yet." For now, we must be content with one extraordinarily beautiful cloth—**courtesy of** more than a million spiders. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| allow AAA to BBB | 使AAA能够BBB; 让AAA得以BBB | **allowing** the same individuals **to** be used again | 0 |
-| convert AAA to BBB | 将AAA转化为BBB | applies forces to **convert** liquid **to** solid | 0 |
-| spend AAA doing BBB | 花费AAA做BBB | 70 people **spent** four years **collecting** golden-orb spiders | 0 |
-| insert AAA into BBB | 将AAA插入BBB中; 将AAA植入BBB内 | have **inserted** spider genes **into** bacteria and even goats | 0 |
-| extract AAA from BBB | 从BBB中提取AAA | to **extract** silk **from** up to 24 spiders at once | 0 |
-| transform AAA into BBB | 将AAA转化为BBB | **transforming** it **into** solid fibre | 0 |
 
 # 同义改写
 

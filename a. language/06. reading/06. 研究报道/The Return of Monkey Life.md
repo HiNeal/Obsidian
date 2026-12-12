@@ -13,6 +13,43 @@
 (F) Alejandro Estrada, an ecologist at Estación de Biología Los Tuxtlas in Veracruz, Mexico, has been studying the ecology of a group of howler monkeys that thrive in a habitat totally altered by humans: a cacao plantation in Tabasco State, Mexico. Cacao plants need shade to grow, so 40 years ago the owners of Cholula Cacao Farm planted figs, monkey-pod and other tall trees to form a protective ==canopy== over their crop. The howlers moved in about 25 years ago after nearby forests were cut. This strange habitat seems to support about <u>as many monkeys as</u> would <u>a same-sized patch</u> of wild forest. The howlers eat the leaves and fruit of the shade trees, leaving the valuable cacao ==pods== alone.
 
 (G) Estrada believes the monkeys bring ==under-appreciated== benefits to such plantations, ==dispersing== the seeds of fruits such as fig and other shade trees, and ==fertilising== the soil. Spider monkeys also <u>forage for</u> fruit here, though they need nearby areas of forest to survive in the long term. He hopes that farmers will begin to see the advantages of <u>associating with</u> wild monkeys, which could include potential ==ecotourism== projects. 'Conservation is usually viewed as <u>a conflict between</u> farming practices and the need to preserve nature,' Estrada says. 'We're <u>moving away from</u> that vision and beginning to consider ways in which commercial activities may become <u>a tool for</u> the conservation of primates in ==human-modified== ==landscapes==.'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| home range | 活动范围 | Howlers are very adaptable feeders and need only a comparatively small **home range** | 3 |
+| a same-sized patch | 同样大小的一片区域 | This strange habitat seems to support about as many monkeys as would **a same-sized patch** of wild forest | 5 |
+| a tool for ... | 用于...的工具; 实现...的手段 | may become **a tool for** the conservation of primates | 0 |
+| exposure to ... | 暴露于...; 接触... | long-term **exposure to** a specific plant toxin | 0 |
+| a subject of ... | ...的对象; ...的主题 | is also **a subject of** study | 0 |
+| the fact that ... | ...的事实 | Also crucial is **the fact that** the leaves howlers eat hold plenty of water | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| thrive on ... | 靠...茁壮成长; 以...为生而繁盛 | howlers' ability to **thrive on** leaves loaded with toxins | 0 |
+| forage for ... | 觅食...; 搜寻... | Spider monkeys also **forage for** fruit here | 0 |
+| associate with ... | 与...共处; 与...产生联系 | see the advantages of **associating with** wild monkeys | 0 |
+| move away from ... | 摒弃...; 逐渐脱离... | We're **moving away from** that vision | 0 |
+| make space for ... | 为...腾出空间 | had at one time been burnt to **make space for** cattle ranching and coffee farming | 0 |
+| be home to ... | 是...的栖息地; 是...的家园 | has for decades **been home to** a community of mantled howler monkeys | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the process | 在此过程中; 与此同时 | **In the process**, the farmer unwittingly founded a unique laboratory | 0 |
+| on the other hand | 另一方面 | Spider monkeys, **on the other hand**, need to occupy | 0 |
+| compared with ... | 与...相比 | at about 3.5 years of age, **compared with** seven years for capuchins | 0 |
+| in an effort to ... | 为了...; 试图... | studying La Pacifica's monkeys **in an effort to** understand the relationship | 0 |
+| loaded with ... | 富含...的; 装满...的 | leaves **loaded with** toxins | 0 |
+| designed to ... | 旨在...的; 用来...的 | poisonous substances **designed to** protect the plants | 0 |
+| followed by ... | 紧随其后的是...; 随后是... | the first to begin using the reborn forests, **followed by** howlers | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| put AAA into BBB | 把AAA投入到BBB中 | trees **put** most of their limited energy **into** growing wood, leaves and fruit | 0 |
+| protect AAA from BBB | 保护AAA免受BBB的侵害 | to **protect** both cattle and their food crops **from** dry-season winds | 0 |
+| as many AAA as BBB | 与BBB一样多的AAA | support about **as many** monkeys **as** would a same-sized patch of wild forest | 0 |
+| a conflict between AAA and BBB | AAA与BBB之间的冲突 | viewed as **a conflict between** farming practices **and** the need to preserve nature | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -51,43 +88,6 @@
 | ecotourism | /ˈiːkəʊtʊərɪzəm/ /ˈiːkəʊtɔːrɪzəm/ | n. 生态旅游 | n. organized holidays that are designed so that the tourists damage the environment as little as possible, especially when some of the money they pay is used to protect the local environment and animals | **eco(生态)**, **tour(转, 巡回)**, -ism(主义, 语言)<br><br>不破坏生态的旅游 | potential **ecotourism** projects |  | n. Ecotourism is financing rainforest preservation. | 4 |
 | human-modified |  | adj. 经人类改造的 | adj. altered or reshaped by human activity | **human(人类)**, **mod(方式, 模式)**, -ify(…化, 做…), -ed(…的)<br><br>被人类活动改变原貌的 | conserve **human-modified** landscapes | adj. man-made, anthropogenic, altered, transformed |  | 4 |
 | landscape | /ˈlændskeɪp/ | n. **(陆上, 尤指乡村的)风景**, 景色; 乡村风景画, 乡村风景画的风格; 风貌, 景象; (文件的)横向打印格式<br><br>v. 对…做景观美化, 给…做园林美化, 美化…的环境 | n. everything you can see when you look across a large area of land, especially in the country<br>a painting of a view of the countryside; this style of painting<br>the characteristic features of an area of activity<br>the way of printing a document in which the top of the page is one of the longer sides<br>v. to improve the appearance of an area of land by changing the design and planting trees, flowers, etc. | **land(土地)**, **scape(景色)**<br><br>一幅展开的乡村风景画 | conserve human-modified **landscapes** | n. scenery, countryside, topography, country, land, terrain, environment, outlook | n. the woods and fields that are typical features of the English landscape; an urban landscape; the bleak/barren/rugged landscape of the area; The mountains dominate the landscape.<br>an artist famous for his landscapes; She specializes in landscapes.; a landscape painter/painting<br>We can expect changes in the political landscape.; Their songs altered the landscape of popular music.<br>Select the landscape option when printing the file.<br>v. landscaped gardens | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| home range | 活动范围 | Howlers are very adaptable feeders and need only a comparatively small **home range** | 3 |
-| a same-sized patch | 同样大小的一片区域 | This strange habitat seems to support about as many monkeys as would **a same-sized patch** of wild forest | 5 |
-| a tool for ... | 用于...的工具; 实现...的手段 | may become **a tool for** the conservation of primates | 0 |
-| exposure to ... | 暴露于...; 接触... | long-term **exposure to** a specific plant toxin | 0 |
-| a subject of ... | ...的对象; ...的主题 | is also **a subject of** study | 0 |
-| the fact that ... | ...的事实 | Also crucial is **the fact that** the leaves howlers eat hold plenty of water | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| thrive on ... | 靠...茁壮成长; 以...为生而繁盛 | howlers' ability to **thrive on** leaves loaded with toxins | 0 |
-| forage for ... | 觅食...; 搜寻... | Spider monkeys also **forage for** fruit here | 0 |
-| associate with ... | 与...共处; 与...产生联系 | see the advantages of **associating with** wild monkeys | 0 |
-| move away from ... | 摒弃...; 逐渐脱离... | We're **moving away from** that vision | 0 |
-| make space for ... | 为...腾出空间 | had at one time been burnt to **make space for** cattle ranching and coffee farming | 0 |
-| be home to ... | 是...的栖息地; 是...的家园 | has for decades **been home to** a community of mantled howler monkeys | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in the process | 在此过程中; 与此同时 | **In the process**, the farmer unwittingly founded a unique laboratory | 0 |
-| on the other hand | 另一方面 | Spider monkeys, **on the other hand**, need to occupy | 0 |
-| compared with ... | 与...相比 | at about 3.5 years of age, **compared with** seven years for capuchins | 0 |
-| in an effort to ... | 为了...; 试图... | studying La Pacifica's monkeys **in an effort to** understand the relationship | 0 |
-| loaded with ... | 富含...的; 装满...的 | leaves **loaded with** toxins | 0 |
-| designed to ... | 旨在...的; 用来...的 | poisonous substances **designed to** protect the plants | 0 |
-| followed by ... | 紧随其后的是...; 随后是... | the first to begin using the reborn forests, **followed by** howlers | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| put AAA into BBB | 把AAA投入到BBB中 | trees **put** most of their limited energy **into** growing wood, leaves and fruit | 0 |
-| protect AAA from BBB | 保护AAA免受BBB的侵害 | to **protect** both cattle and their food crops **from** dry-season winds | 0 |
-| as many AAA as BBB | 与BBB一样多的AAA | support about **as many** monkeys **as** would a same-sized patch of wild forest | 0 |
-| a conflict between AAA and BBB | AAA与BBB之间的冲突 | viewed as **a conflict between** farming practices **and** the need to preserve nature | 0 |
 
 # 同义改写
 

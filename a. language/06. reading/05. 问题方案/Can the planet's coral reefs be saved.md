@@ -17,6 +17,49 @@ Pearce-Kelly says that coral reefs have to survive really harsh conditions – w
 E    However, scientists are trying to ==pinpoint== ==hardy== types of coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. ‘Behind our … coral reef tank we have built laboratories where scientists will be studying coral species,’ said Pearce-Kelly. One aim will be to <u>carry out</u> research on species to find those that can survive best in warm, ==acidic== waters. Another will be to try to increase coral ==breeding== rates. ‘Coral ==spawn== just once a year,’ he added. ‘However, ==aquarium==-based research has <u>enabled some corals to</u> spawn artificially, which can assist coral reef ==restoration== efforts. And if this can be extended for all species, we could consider the launching of coral-spawning programmes several times a year. That would be a big help in restoring ==blighted== reefs.’
 
 F    Research in these ==fields== is being conducted in laboratories around the world, with the London Zoo centre <u>linked to</u> this global network. Studies carried out in one centre can then be tested in others. The resulting young coral can then be displayed in the tank in Tiny Giants. ‘<u>The crucial point is that</u> the progress we make in making coral better able to survive in a warming world can be shown to the public and encourage them to believe that we can do something to save the planet’s reefs,’ said Pearce-Kelly. ‘Saving our coral reefs is now a <u>critically important</u> ==ecological== goal.’
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| habitat destruction | 栖息地破坏 | while the climate crisis is also increasing **habitat destruction** | 0 |
+| conservation efforts | 保护工作; 保育努力 | the research and **conservation efforts** that are now being carried out | 0 |
+| symbiotic relationship | 共生关系 | This comfortable **symbiotic relationship** has led to | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lead to ... | 导致...; 引发... | symbiotic relationship has **led to** the growth of coral reefs | 0 |
+| thrive in ... | 在 ... 中茁壮成长 | Samples of the planet’s most spectacular corals – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant tank along with fish that **thrive in** their presence: blue tang, clownfish and many others. | 1 |
+| carry out ... | 开展...; 实施... | One aim will be to **carry out** research on species | 0 |
+| take action to ... | 采取行动去... | unless urgent **action is taken to** tackle global heating | 0 |
+| form the core of ... | 构成...的核心 | its seven-metre-wide window **form the core of** the exhibition | 0 |
+| pinpoint hardy types of ... | 准确找出耐受力强的 ... 类型 | E However, scientists are trying to **pinpoint hardy types of** coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. | 0 |
+| put the final touches to ... | 对 ... 做最后的润色 | A Conservationists have **put the final touches to** a giant artificial reef they have been assembling at the world-renowned Zoological Society of London (London Zoo). | 0 |
+| be dismissed by ... | 遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
+| be composed of ... | 由 ... 构成 | B Corals are **composed of** tiny animals, known as polyps, with tentacles for capturing small marine creatures in the sea water. | 1 |
+| be dedicated to ... | 致力于 ... 的 | The reef is in the zoo’s new gallery, Tiny Giants, which is **dedicated to** the minuscule invertebrate creatures that sustain life across the planet. | 0 |
+| be described as ... | 被描述为...; 被称为... | coral reefs are often **described as** the ‘rainforests of the sea’ | 0 |
+| be the first to ... | 率先...; 第一个... | then corals will **be the first to** react | 0 |
+| go wrong | 出问题; 发生故障 | when things start to **go wrong** in the oceans | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 转而; 反过来 | which **in turn** get protection | 0 |
+| as a result | 结果; 因此 | **As a result**, coral reefs are often described as | 0 |
+| along with ... | 连同...一起; 与...一道 | have been added to the giant tank **along with** fish | 0 |
+| in the form of ... | 以...的形式 | the most immediate problem coming **in the form of** thermal stress | 0 |
+| known as ... | 被称为...; 以...著称 | composed of tiny animals, **known as** polyps | 0 |
+| linked to ... | 与...相联系; 与...相连 | with the London Zoo centre **linked to** this global network | 0 |
+| critically important | 至关重要的; 极其重要的 | Saving our coral reefs is now a **critically important** ecological goal | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| strip AAA of BBB | 剥夺AAA的BBB; 使AAA失去BBB | bleaching events that **strip** reefs **of** their colour | 0 |
+| save AAA from BBB | 使AAA免遭BBB; 从BBB中拯救AAA | to try to **save** them **from** the threat | 0 |
+| enable AAA to BBB | 使AAA能够BBB | aquarium-based research has **enabled** some corals **to** spawn artificially | 0 |
+| provide AAA for BBB | 为BBB提供AAA | **provides** nutrients **for** the polyps | 0 |
+| all is not well with ... | ... 情况不妙 | Coral reefs are dying and they are telling us that **all is not well with** our planet.’ | 0 |
+| the crucial point is that ... | 关键在于... | **The crucial point is that** the progress we make | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -64,49 +107,6 @@ F    Research in these ==fields== is being conducted in laboratories around th
 | blight        | /blaɪt/ | v. **损害**, 妨害, 贻害<br><br>n. (农作物等的)疫病; (对局势, 生活或环境)有害的事物, 不利因素 | v. to have a bad effect on something, especially by causing a lot of problems<br>n. any disease that kills plants, especially crops<br>something that has a bad effect on a situation, a person’s life or the environment | 病害侵蚀, 作物一片片枯死 | restore damaged **blighted** reefs           | n. disease, affliction, canker, infestation, fungus, mildew, mould, rot<br>v. infect, ruin, wither, shrivel, blast, mildew, nip in the bud, kill | v. His career has been blighted by injuries.; an area blighted by unemployment<br>n. potato blight; Many areas have been devastated by blights which destroyed cereal crops and vines.<br>His death cast a blight on the whole of that year.; urban blight (= areas in a city that are ugly or not cared for well); Is it not a blight on this country that we cannot provide homes for all homeless families? | 1 |
 | field                            | /fiːld/ | n. 田, 地, 牧场; **(作某种用途的)场地**; (覆盖…的或有…的)大片地方; 运动场; 守队<br><br>v. 使参加竞选, 使参加比赛; 担任守场员, 任守方; 接守, 接防; 处理, 应付(问题或意见) | n. an area of land in the country used for growing crops or keeping animals in, usually surrounded by a fence, etc.<br>an area of land used for the purpose mentioned<br>a large area of land covered with the thing mentioned; an area from which the thing mentioned is obtained<br>an area of land used for playing a sport on<br>the team that is trying to catch the ball rather than hit it<br>v. to provide a candidate, speaker, team, etc. to represent you in an election, a competition, etc.<br>to be the person or the team that catches the ball and throws it back after somebody has hit it<br>to catch the ball and throw it back<br>to receive and deal with questions or comments | 一块田地、专业领域                                                                                                        | cultivate lush green **fields**                 | n. meadow, sports field, area, sphere, scope, competitors, pasture, paddock<br>v. catch, return, put in the team, deploy, deal with, stop, retrieve, throw back<br>adj. practical, mobile, hands-on, applied, actual, active, experiential, empirical | n. We had to walk across a ploughed field.; We camped in a field near the village.; People were working in the fields.; We saw golden fields of wheat.; He planted a field of beans.; a rice/wheat field; The house overlooks the sugar cane fields.<br>a landing field<br>The territory is covered with snow, bare rock and ice fields.; the discovery of the oil and gas fields in the North Sea<br>a football/soccer/sports field; a baseball/cricket/rugby field; Every player on the field did their best today.; Players need discipline both on and off the field (= when they are playing and also in their free time).; There was huge excitement as the teams came onto the field.; Today they take the field (= go on to the field to play a game) against county champions Essex.<br>He took the ball early and hit it through a gap in the field.<br>v. Each of the main parties fielded more than 300 candidates.; England fielded a young side in the World Cup.<br>He won the toss and chose to field first.<br>She fielded the ball expertly.<br>The BBC had to field more than 300 phone calls after last night's programme. | 0   |
 | ecological               | /ˌiːkəˈlɒdʒɪkl/ | adj. **生态的**, 生态学的; 关注生态环境的, 主张生态保护的 | adj. connected with the relation of plants and living creatures to each other and to their environment<br>interested in and concerned about the ecology of a place | **eco(家, 环境)**, -logical(…学的)<br><br>与生物环境相互依存相关的 | maintain the **ecological** balance             |  | adj. We risk upsetting the ecological balance of the area.; an ecological disaster (= one that alters the whole balance of ecology in an area)<br>the ecological movement | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| habitat destruction | 栖息地破坏 | while the climate crisis is also increasing **habitat destruction** | 0 |
-| conservation efforts | 保护工作; 保育努力 | the research and **conservation efforts** that are now being carried out | 0 |
-| symbiotic relationship | 共生关系 | This comfortable **symbiotic relationship** has led to | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lead to ... | 导致...; 引发... | symbiotic relationship has **led to** the growth of coral reefs | 0 |
-| thrive in ... | 在 ... 中茁壮成长 | Samples of the planet’s most spectacular corals – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant tank along with fish that **thrive in** their presence: blue tang, clownfish and many others. | 1 |
-| carry out ... | 开展...; 实施... | One aim will be to **carry out** research on species | 0 |
-| take action to ... | 采取行动去... | unless urgent **action is taken to** tackle global heating | 0 |
-| form the core of ... | 构成...的核心 | its seven-metre-wide window **form the core of** the exhibition | 0 |
-| pinpoint hardy types of ... | 准确找出耐受力强的 ... 类型 | E However, scientists are trying to **pinpoint hardy types of** coral that could survive our overheated oceans, and some of this research will be carried out at London Zoo. | 0 |
-| put the final touches to ... | 对 ... 做最后的润色 | A Conservationists have **put the final touches to** a giant artificial reef they have been assembling at the world-renowned Zoological Society of London (London Zoo). | 0 |
-| be dismissed by ... | 遭 ... 摒弃 | C As a result, coral reefs are often described as the ‘rainforests of the sea’, though the comparison is **dismissed by** some naturalists, including David Attenborough. | 1 |
-| be composed of ... | 由 ... 构成 | B Corals are **composed of** tiny animals, known as polyps, with tentacles for capturing small marine creatures in the sea water. | 1 |
-| be dedicated to ... | 致力于 ... 的 | The reef is in the zoo’s new gallery, Tiny Giants, which is **dedicated to** the minuscule invertebrate creatures that sustain life across the planet. | 0 |
-| be described as ... | 被描述为...; 被称为... | coral reefs are often **described as** the ‘rainforests of the sea’ | 0 |
-| be the first to ... | 率先...; 第一个... | then corals will **be the first to** react | 0 |
-| go wrong | 出问题; 发生故障 | when things start to **go wrong** in the oceans | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in turn | 转而; 反过来 | which **in turn** get protection | 0 |
-| as a result | 结果; 因此 | **As a result**, coral reefs are often described as | 0 |
-| along with ... | 连同...一起; 与...一道 | have been added to the giant tank **along with** fish | 0 |
-| in the form of ... | 以...的形式 | the most immediate problem coming **in the form of** thermal stress | 0 |
-| known as ... | 被称为...; 以...著称 | composed of tiny animals, **known as** polyps | 0 |
-| linked to ... | 与...相联系; 与...相连 | with the London Zoo centre **linked to** this global network | 0 |
-| critically important | 至关重要的; 极其重要的 | Saving our coral reefs is now a **critically important** ecological goal | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| strip AAA of BBB | 剥夺AAA的BBB; 使AAA失去BBB | bleaching events that **strip** reefs **of** their colour | 0 |
-| save AAA from BBB | 使AAA免遭BBB; 从BBB中拯救AAA | to try to **save** them **from** the threat | 0 |
-| enable AAA to BBB | 使AAA能够BBB | aquarium-based research has **enabled** some corals **to** spawn artificially | 0 |
-| provide AAA for BBB | 为BBB提供AAA | **provides** nutrients **for** the polyps | 0 |
-| all is not well with ... | ... 情况不妙 | Coral reefs are dying and they are telling us that **all is not well with** our planet.’ | 0 |
-| the crucial point is that ... | 关键在于... | **The crucial point is that** the progress we make | 0 |
 
 # 同义改写
 

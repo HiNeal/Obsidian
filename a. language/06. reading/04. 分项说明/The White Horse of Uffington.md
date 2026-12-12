@@ -19,6 +19,64 @@ However, in 1995 Optically Stimulated Luminescence (OSL) testing <u>was carried 
 The latter end of this date range would <u>tie</u> the carving of the horse <u>in with</u> ==occupation== of the nearby Uffington hillfort, indicating that it may represent a ==tribal== ==emblem== ==marking== the land of the ==inhabitants== of the hillfort. ==Alternatively==, the carving may have been carried out during a Bronze or Iron Age ==ritual==. Some researchers <u>see the horse as</u> representing the Celtic* horse goddess Epona, who <u>was worshipped as</u> a protector of horses, and for her <u>associations with</u> ==fertility==. However, the ==cult== of Epona was <u>not</u> ==imported== from Gaul (France) <u>until</u> around the first century CE. This date is at least six centuries after the Uffington Horse was probably carved. Nevertheless, the horse had great ==ritual== and economic significance during the Bronze and Iron Ages, <u>as attested by</u> its depictions on jewellery and other metal objects. It is possible that the carving represents a goddess in native mythology, such as Rhiannon, <u>described</u> in later Welsh mythology <u>as</u> a beautiful woman dressed in gold and riding a white horse.
 
 <u>The fact that</u> geoglyphs can disappear easily, <u>along with</u> their associated rituals and meaning, indicates that they were never intended to be anything more than temporary ==gestures==. But this does not lessen their importance. These giant carvings are <u>a fascinating glimpse into</u> the minds of their creators and how they viewed the landscape in which they lived.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| chalk downlands | 白垩丘陵地带; 白垩高地 | with the vast majority on the **chalk downlands** of the country's southern counties | 0 |
+| evidence of ... | ...的证据; ...的迹象 | The earliest **evidence of** a horse at Uffington | 0 |
+| testament to ... | ... 的证明 | The fact that any ancient hill figures survive at all in England today is **testament to** the strength and continuity of local customs and beliefs which, in one case at least, must stretch back over millennia. | 1 |
+| reference to ... | 对 ... 的提及 | The earliest evidence of a horse at Uffington is from the 1070s CE when 'White Horse Hill' is mentioned in documents from the nearby Abbey of Abingdon, and the first **reference to** the horse itself is soon after, in 1190 CE. | 1 |
+| the fact that ... | ...这一事实 | **The fact that** geoglyphs can disappear easily | 0 |
+| representation of ... | ... 的描绘 | The Uffington White Horse is a unique, stylised **representation of** a horse consisting of a long, sleek back, thin disjointed legs, a streaming tail, and a bird-like beaked head. | 1 |
+| associations with ... | 与...的关联; 与...的联系 | for her **associations with** fertility | 0 |
+| a fascinating glimpse into ... | 对...的迷人一瞥; 窥见...的迷人窗口 | These giant carvings are **a fascinating glimpse into** the minds of their creators and how they viewed the landscape in which they lived. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| date to ... | 追溯到...; 始于...时期 | it had been thought that the creature must also **date to** that period | 0 |
+| melt into ... | 融入 ... | The elegant creature almost **melts into** the landscape. | 0 |
+| consist of ... | 由...组成; 包括... | which **consists of** more than 30 well-preserved burial mounds | 0 |
+| date within ... | 年代在 ... 这一时间范围内 | Although the majority of these geoglyphs **date within** the last 300 years or so, there are one or two that are much older. | 0 |
+| stretch back | 向过去追溯 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must **stretch back** over millennia. | 1 |
+| date back ... | 追溯到...; 历史可溯至... | the carving is believed to **date back** much further than that | 0 |
+| clear away ... | 清除...; 清理掉... | people no longer bothered or remembered to **clear away** the grass | 0 |
+| be surrounded by ... | 被...环绕; 被...包围 | The Uffington Horse **is** also **surrounded by** Bronze Age burial mounds | 0 |
+| be carried out | 被实施; 被开展 | testing **was carried out** by the Oxford Archaeological Unit | 0 |
+| be shown to ... | 被证明...; 显示出... | has recently been re-dated and **shown to** be even older | 0 |
+| be believed to ... | 被认为...; 据信... | the carving **is believed to** date back much further than that | 0 |
+| be worshipped as ... | 被尊奉为...; 作为...受到崇拜 | who **was worshipped as** a protector of horses | 0 |
+| be convinced ... | 确信...; 深信... | While many historians **are convinced** the figure is prehistoric | 0 |
+| take place | 发生 | The cutting of huge figures or 'geoglyphs' into the earth of English hillsides has **taken place** for more than 3,000 years. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in other words | 换句话说; 也就是说 | **in other words**, it had a Late Bronze Age or Early Iron Age origin | 0 |
+| from close quarters | 从近处; 近距离地 | make it extremely difficult to see **from close quarters** | 0 |
+| in one case at least | 至少在一个例子中 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, **in one case at least**, must stretch back over millennia. | 0 |
+| up to ... | 多达...; 高达... | on a clear day the carving can be seen from **up to** 30 km away | 0 |
+| due to ... | 由于... | the outlines would sometimes change **due to** people not always cutting in exactly the same place | 0 |
+| close to ... | 靠近...; 接近... | on a steep slope **close to** the Late Bronze Age* (c. 7th century BCE) hillfort | 0 |
+| along with ... | 连同...一起; 伴随... | can disappear easily, **along with** their associated rituals and meaning | 0 |
+| not far from ... | 离...不远 | It is **not far from** the Bronze Age cemetery of Lambourn Seven Barrows | 0 |
+| in such a way as to ... | 以能够 ... 的方式 | The carving has been placed **in such a way as to** make it extremely difficult to see from close quarters, and like many geoglyphs is best appreciated from the air. | 0 |
+| from which | 从中; 由此 | the valley containing and named after the enigmatic creature, **from which** an adequate impression may be gained | 0 |
+| as attested by ... | 正如...所证明的; 据...印证 | **as attested by** its depictions on jewellery and other metal objects | 0 |
+| named after ... | 以...命名的 | the valley containing and **named after** the enigmatic creature | 1 |
+| described as ... | 被描述为...的 | such as Rhiannon, **described** in later Welsh mythology **as** a beautiful woman | 0 |
+| associated with ... | 与...相关的 | when the traditions **associated with** the figures faded | 0 |
+| scattered around ... | 散布在...周围 | There are 56 hill figures **scattered around** England | 0 |
+| the vast majority of ... | 绝大多数... | One reason that **the vast majority of** hill figures have disappeared | 0 |
+| ... or so | 大约 | Although the majority of these geoglyphs date within the last 300 years **or so**, there are one or two that are much older. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| see AAA as BBB | 将 AAA 视为 BBB; 把 AAA 看作 BBB | Some researchers **see** the horse **as** representing the Celtic* horse goddess Epona | 0 |
+| tie AAA in with BBB | 将 AAA 与 BBB 联系起来; 使 AAA 与 BBB 相吻合 | would **tie** the carving of the horse **in with** occupation of the nearby Uffington hillfort | 0 |
+| it had been thought that ... | 过去人们曾认为... | **it had been thought that** the creature must also date to that period | 0 |
+| the similarity of AAA to BBB | AAA 与 BBB 的相似之处 | Due to **the similarity of** the Uffington White Horse **to** the stylised depictions of horses | 0 |
+| not AAA until BBB | 直到 BBB 才 AAA | the cult of Epona was **not** imported from Gaul **until** around the first century CE | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -88,64 +146,6 @@ The latter end of this date range would <u>tie</u> the carving of the horse <u>i
 | cult                  | /kʌlt/ | n. (对生活方式, 态度, 观念等的)狂热, 时尚, 崇拜; (有极端宗教信仰的)异教团体; **宗教信仰**, 宗教习俗<br><br>adj. 受特定群体推崇的, 非主流经典的 | n. a way of life, an attitude, an idea, etc. that has become very popular<br>a small group of people who have extreme religious beliefs and who are not part of any established religion<br>a system of religious beliefs and practices<br>adj. very popular with a particular group of people | 围绕某个人或信仰聚成的狂热团体 | the **cult** of personality                  | n. sect, obsession with, craze, religious group, denomination, religious order, church, faith | n. the cult of physical fitness; the cult of youth<br>Their son ran away from home and joined a cult.; the members of a religious cult<br>the ancient cult of ancestor worship<br>adj. a cult movie/book; The singer has become a cult figure in America.; The cartoon has achieved cult status.; The TV series has a cult following among young people. | 1 |
 | import                                   | /ˈɪmpɔːt/ /ɪmˈpɔːt/ | n. 进口品, 输入的产品(或服务); (产品, 劳务的)进口, 输入, 引进; 重要性; 意思, 含意<br><br>v. 进口, 输入, **引进**; 传入; 导入, 输入, 移入 | n. a product or service that is brought into one country from another<br>the act of bringing a product or service into one country from another<br>importance<br>the meaning of something, especially when it is not immediately clear<br>v. to bring a product or service into one country from another<br>to bring an idea into one country or region from another<br>to get data from another program, changing its form so that the program you are using can read it | im-(向内, 进入), **port(携带, 运送)**<br><br>把货物运进本国 | luxury goods **imported** from overseas              | v. buy from abroad, bring from abroad, bring in, buy in, ship in, source from abroad<br>n. imported commodity, importation, importance, meaning, foreign commodity, non-domestic commodity, importing, introduction | n. food imports from abroad; cheap imports into the United States<br>The report calls for a ban on the import of hazardous waste.; imports of oil; import duties/tariffs; import controls/restrictions/quotas; an import licence; A restricted import quota was set for meat products.; the UK's net imports of food; Most of their oil revenues are used to finance imports of consumer and capital goods.<br>matters of great import<br>It is difficult to understand the full import of this statement.<br>v. The country has to import most of its raw materials.; the cost of importing petroleum products into the country; goods imported from Japan into the US<br>customs imported from the West<br>- | 0   |
 | gesture                  | /ˈdʒestʃə(r)/ | n. 手势, 姿势, 示意动作; **(表明感情或意图的)姿态**, 表示<br><br>v. 做手势, 用手势表示, 用动作示意 | n. a movement that you make with your hands, your head or your face to show a particular meaning<br>something that you do or say to show a particular feeling or intention<br>v. to move your hands, head, face, etc. as a way of expressing what you mean or want | **gest(做, 管理; 携带, 承担)**, -ure(行为, 结果)<br><br>用手势比划出的动作 | make a polite welcoming **gesture**                   | n. signal, action, signalling, sign, signing, motion, motioning, wave<br>v. signal, make a gesture, make a sign, give a sign, sign, motion, wave, indicate | n. He made a rude gesture at the driver of the other car.; She finished what she had to say with a gesture of despair.; They communicated entirely by gesture.<br>They sent some flowers as a gesture of sympathy to the parents of the child.; It was a nice gesture (= it was kind) to invite his wife too.; We do not accept responsibility but we will refund the money as a gesture of goodwill.; His speech was at least a gesture towards improving relations between the two countries.; The government has made a gesture towards public opinion (= has tried to do something that the public will like).<br>v. ‘I see you read a lot,’ he said, gesturing at the wall of books.; He gestured to the guards and they withdrew.; She gestured for them to come in.; He gestured (to me) that it was time to go.; They gestured that I should follow. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| chalk downlands | 白垩丘陵地带; 白垩高地 | with the vast majority on the **chalk downlands** of the country's southern counties | 0 |
-| evidence of ... | ...的证据; ...的迹象 | The earliest **evidence of** a horse at Uffington | 0 |
-| testament to ... | ... 的证明 | The fact that any ancient hill figures survive at all in England today is **testament to** the strength and continuity of local customs and beliefs which, in one case at least, must stretch back over millennia. | 1 |
-| reference to ... | 对 ... 的提及 | The earliest evidence of a horse at Uffington is from the 1070s CE when 'White Horse Hill' is mentioned in documents from the nearby Abbey of Abingdon, and the first **reference to** the horse itself is soon after, in 1190 CE. | 1 |
-| the fact that ... | ...这一事实 | **The fact that** geoglyphs can disappear easily | 0 |
-| representation of ... | ... 的描绘 | The Uffington White Horse is a unique, stylised **representation of** a horse consisting of a long, sleek back, thin disjointed legs, a streaming tail, and a bird-like beaked head. | 1 |
-| associations with ... | 与...的关联; 与...的联系 | for her **associations with** fertility | 0 |
-| a fascinating glimpse into ... | 对...的迷人一瞥; 窥见...的迷人窗口 | These giant carvings are **a fascinating glimpse into** the minds of their creators and how they viewed the landscape in which they lived. | 1 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| date to ... | 追溯到...; 始于...时期 | it had been thought that the creature must also **date to** that period | 0 |
-| melt into ... | 融入 ... | The elegant creature almost **melts into** the landscape. | 0 |
-| consist of ... | 由...组成; 包括... | which **consists of** more than 30 well-preserved burial mounds | 0 |
-| date within ... | 年代在 ... 这一时间范围内 | Although the majority of these geoglyphs **date within** the last 300 years or so, there are one or two that are much older. | 0 |
-| stretch back | 向过去追溯 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, in one case at least, must **stretch back** over millennia. | 1 |
-| date back ... | 追溯到...; 历史可溯至... | the carving is believed to **date back** much further than that | 0 |
-| clear away ... | 清除...; 清理掉... | people no longer bothered or remembered to **clear away** the grass | 0 |
-| be surrounded by ... | 被...环绕; 被...包围 | The Uffington Horse **is** also **surrounded by** Bronze Age burial mounds | 0 |
-| be carried out | 被实施; 被开展 | testing **was carried out** by the Oxford Archaeological Unit | 0 |
-| be shown to ... | 被证明...; 显示出... | has recently been re-dated and **shown to** be even older | 0 |
-| be believed to ... | 被认为...; 据信... | the carving **is believed to** date back much further than that | 0 |
-| be worshipped as ... | 被尊奉为...; 作为...受到崇拜 | who **was worshipped as** a protector of horses | 0 |
-| be convinced ... | 确信...; 深信... | While many historians **are convinced** the figure is prehistoric | 0 |
-| take place | 发生 | The cutting of huge figures or 'geoglyphs' into the earth of English hillsides has **taken place** for more than 3,000 years. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in other words | 换句话说; 也就是说 | **in other words**, it had a Late Bronze Age or Early Iron Age origin | 0 |
-| from close quarters | 从近处; 近距离地 | make it extremely difficult to see **from close quarters** | 0 |
-| in one case at least | 至少在一个例子中 | The fact that any ancient hill figures survive at all in England today is testament to the strength and continuity of local customs and beliefs which, **in one case at least**, must stretch back over millennia. | 0 |
-| up to ... | 多达...; 高达... | on a clear day the carving can be seen from **up to** 30 km away | 0 |
-| due to ... | 由于... | the outlines would sometimes change **due to** people not always cutting in exactly the same place | 0 |
-| close to ... | 靠近...; 接近... | on a steep slope **close to** the Late Bronze Age* (c. 7th century BCE) hillfort | 0 |
-| along with ... | 连同...一起; 伴随... | can disappear easily, **along with** their associated rituals and meaning | 0 |
-| not far from ... | 离...不远 | It is **not far from** the Bronze Age cemetery of Lambourn Seven Barrows | 0 |
-| in such a way as to ... | 以能够 ... 的方式 | The carving has been placed **in such a way as to** make it extremely difficult to see from close quarters, and like many geoglyphs is best appreciated from the air. | 0 |
-| from which | 从中; 由此 | the valley containing and named after the enigmatic creature, **from which** an adequate impression may be gained | 0 |
-| as attested by ... | 正如...所证明的; 据...印证 | **as attested by** its depictions on jewellery and other metal objects | 0 |
-| named after ... | 以...命名的 | the valley containing and **named after** the enigmatic creature | 1 |
-| described as ... | 被描述为...的 | such as Rhiannon, **described** in later Welsh mythology **as** a beautiful woman | 0 |
-| associated with ... | 与...相关的 | when the traditions **associated with** the figures faded | 0 |
-| scattered around ... | 散布在...周围 | There are 56 hill figures **scattered around** England | 0 |
-| the vast majority of ... | 绝大多数... | One reason that **the vast majority of** hill figures have disappeared | 0 |
-| ... or so | 大约 | Although the majority of these geoglyphs date within the last 300 years **or so**, there are one or two that are much older. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| see AAA as BBB | 将 AAA 视为 BBB; 把 AAA 看作 BBB | Some researchers **see** the horse **as** representing the Celtic* horse goddess Epona | 0 |
-| tie AAA in with BBB | 将 AAA 与 BBB 联系起来; 使 AAA 与 BBB 相吻合 | would **tie** the carving of the horse **in with** occupation of the nearby Uffington hillfort | 0 |
-| it had been thought that ... | 过去人们曾认为... | **it had been thought that** the creature must also date to that period | 0 |
-| the similarity of AAA to BBB | AAA 与 BBB 的相似之处 | Due to **the similarity of** the Uffington White Horse **to** the stylised depictions of horses | 0 |
-| not AAA until BBB | 直到 BBB 才 AAA | the cult of Epona was **not** imported from Gaul **until** around the first century CE | 0 |
 
 # 同义改写
 

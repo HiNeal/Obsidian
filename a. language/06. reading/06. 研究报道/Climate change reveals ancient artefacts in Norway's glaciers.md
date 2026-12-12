@@ -23,6 +23,50 @@ F  What was surprising, according to Barrett, was the timing of these periods.
 G  Many of the artefacts Barrett's team ==recovered== <u>date from</u> the beginning of the Viking Age, the 700s through to the 900s CE. Trade networks connecting Scandinavia with Europe and the Middle East were ==expanding== around this time. Although we usually think of ships when we think of Scandinavian expansion, these recent discoveries show that plenty of goods travelled on overland routes, like the mountain passes of Oppland. And growing Norwegian towns, <u>along with</u> export markets, would have created a booming <u>demand for</u> hides to <u>fight off</u> the cold, as well as ==antlers== to make useful things like ==combs==. Business must have been good for hunters.
 
 H    Norway's mountains are probably still hiding a lot of history -and prehistory-in ==remote== ice patches. When Barrett's team looked at the dates for their sample of 153 artefacts, they noticed a ==gap== with almost no artefacts from about 3,800 to 2,200 BCE. In fact, archaeological finds from that period are rare all over Norway. The researchers say that could be because many of those artefacts have already ==disintegrated== or are still ==frozen== in the ice. That means archaeologists could be <u>extracting some of those artefacts from</u> ==retreating== ice <u>in years to come</u>.*Viking Age: a period of European history from around 700 CE to around 1050 CE when Scandinavian Vikings migrated throughout Europe by means of trade and warfare The Stone Age: a period in early history that began about 3.4 million years ago
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| signs of ... | ...的迹象; ...的痕迹 | there were few or no **signs of** activity during other periods | 0 |
+| demand for ... | 对...的需求 | created a booming **demand for** hides to fight off the cold | 0 |
+| approach to ... | 对 ... 的处理方式 | The unpredictability means that glacial archaeologists have to be systematic in their **approach to** fieldwork. | 0 |
+| insights into ... | 对...的见解; 对...的深入了解 | some surprising **insights into** how ancient Norwegians made their livings | 0 |
+| the timing of ... | ...的时间节点; ...的时机 | compared those dates to **the timing of** major environmental changes | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stick to ... | 停留在...; 局限于...; 坚持... | people would **stick to** lower elevations | 0 |
+| date from ... | 追溯到...; 始于... | Many of the artefacts Barrett's team recovered **date from** the beginning of the Viking Age | 0 |
+| venture into ... | 冒险进入 ... | But it turned out that hunters kept regularly **venturing into** the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. | 0 |
+| associate with ... | 与 ... 联系 | Many of the artefacts are **associated with** hunting. | 0 |
+| give up | 交出 | As the ice has vanished, it has been **giving up** the treasures it has preserved in cold storage for the last 6,000 years - items such as ancient arrows and skis from Viking Age* traders. | 0 |
+| fight off ... | 抵御...; 击退... | a booming demand for hides to **fight off** the cold | 0 |
+| lead up to ... | 为 ... 做铺垫 | E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks **leading up to** the Viking Age. | 0 |
+| make up for ... | 弥补 ... | A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to **make up for** those losses. | 0 |
+| be lost to ... | 从...中流失; 对...而言永久丧失 | it might very soon **be lost to** science | 0 |
+| be associated with ... | 与 ... 有关联的 | Many of the artefacts are **associated with** hunting. | 0 |
+| be home to ... | 是...的所在地; 拥有... | an area of south-central Norway that **is home to** some of the country's highest mountains | 0 |
+| tend to ... | 往往会...; 倾向于... | The slow but steady movement of glaciers **tends to** destroy anything at their bases | 0 |
+| race the clock | 争分夺秒 | With climate change shrinking ice cover around the world, glacial archaeologists need to **race the clock** to find newly revealed artefacts, preserve them, and study them. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in years to come | 在未来的岁月里; 在今后几年里 | from retreating ice **in years to come** | 0 |
+| along with ... | 连同...一起; 以及... | growing Norwegian towns, **along with** export markets, would have created a booming demand | 0 |
+| rather than ... | 而不是...; 宁愿...也不... | discarded broken bows **rather than** take them all the way home | 0 |
+| in times of ... | 在...时期; 在...的时候 | to supplement failing agricultural harvests **in times of** low temperatures | 0 |
+| at the edge of ... | 在...的边缘 | **At the edges of** the contracting ice patches | 0 |
+| unless ... | 除非 ... | This is because **unless** they' re protected from the microorganisms that cause decay, they tend not to last long. | 0 |
+| based on ... | 基于...; 根据... | **based on** the amount of stuff they had apparently dropped there | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| link AAA to BBB | 将 AAA 与 BBB 连接起来 | **linking** settlements in Norway **to** the rest of Europe | 0 |
+| compare AAA to BBB | 将 AAA 与 BBB 进行对比 | **compared** those dates **to** the timing of major environmental changes | 0 |
+| provide AAA with BBB | 为 AAA 提供 BBB | those artefacts have **provided** archaeologists **with** some surprising insights | 0 |
+| extract AAA from BBB | 从 BBB 中提取 AAA; 从 BBB 中发掘 AAA | archaeologists could be **extracting** some of those artefacts **from** retreating ice | 0 |
+| it turns out that ... | 结果发现...; 事实证明... | But **it turned out that** hunters kept regularly venturing into the mountains | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -88,50 +132,6 @@ H    Norway's mountains are probably still hiding a lot of history -and prehis
 | frozen           | /ˈfrəʊzn/ | adj. 冷冻的, 冷藏的; 冻僵, 极冷; **冰封的**, 封冻的, 结冰的; 结冰的, 冻硬的; 吓呆, 惊呆 | adj. kept at a very low temperature in order to preserve it<br>extremely cold<br>with a layer of ice on the surface<br>covered with ice; so cold that it has become very hard<br>unable to move because of a strong emotion such as fear or horror | **froz(冻)**, -en(过去分词)<br><br>水结成冰、冻住了的 | **frozen** in the ice                    | adj. ice-cold, chilled, bitterly cold, freezing, ice-covered, icy, ice-bound, frosted | adj. frozen peas/fish/pizza; frozen yogurt/desserts; a major producer of canned and frozen foods<br>I'm absolutely frozen!; My hands are frozen.; He fumbled in his pocket with frozen fingers.; You look frozen stiff.<br>There were skaters on the frozen river.; The surface of the lake is permanently frozen.<br>The ground was frozen solid.; They adapted to the harsh conditions of the frozen north.<br>She stared at him, frozen with shock.; His white face was frozen in fear.; I stood frozen to the spot, unable to speak. | 0 |
 | extract                                    | /ˈekstrækt/ /ɪkˈstrækt/ | n. 摘录, 选录, 选曲, 节录; 提取物, 浓缩物, 精, 汁<br><br>v. 提取, 提炼; 索取, 设法得到(对方不愿提供的信息, 钱财等); 选取, 摘录, 选录; **(用力)取出**, 拔出; 获得, 得到(某种感觉或品质) | n. a short passage from a book, piece of music, etc. that gives you an idea of what the whole thing is like<br>a substance that has been obtained from something else using a particular process<br>v. to remove or obtain a substance from something, for example by using an industrial or a chemical process<br>to obtain information, money, etc., often by taking it from somebody who is unwilling to give it<br>to choose information, etc. from a book, a computer, etc. to be used for a particular purpose<br>to take or pull something out, especially when this needs force or effort<br>to get a particular feeling or quality from a situation | ex-(出, 向外), **tract(拖, 引)**<br><br>从整体中取出来的部分 | a short **extract**                            | v. take out, wrest, squeeze out, excerpt, derive, draw out, bring out, pull out<br>n. excerpt, decoction, passage, abstract, citation, selection, quotation, cutting | n. The following extract is taken from her new novel.<br>yeast extract; face cream containing natural plant extracts; vanilla extract; extract of apricot<br>v. a machine that extracts excess moisture from the air; The Egyptians used a primitive form of distillation to extract the essential oils from plants.; Animals take in food and extract nutrients from it.<br>Journalists managed to extract all kinds of information about her private life.<br>This article is extracted from his new book.<br>The dentist may decide that the wisdom teeth need to be extracted.; He rifled through his briefcase and extracted a file.; I tried extracting the rusty nails with a claw hammer.<br>They are unlikely to extract much benefit from the trip. | 0   |
 | retreat      | /rɪˈtriːt/ | n. 撤退, 退却; 逃避, 退避, 躲避; (由于批评或环境过于恶劣)改变决定, 退缩; 僻静处, 隐居处; 静修期间(或活动)<br><br>v. 退却, 撤退; 离开, 离去, **退去**, 后退; 隐退, 逃避, 躲避; (由于批评或环境过于恶劣)改变主意, 退缩; 跌价 | n. a movement away from a place or an enemy because of danger or defeat<br>an act of trying to escape from a particular situation to one that you think is safer or more pleasant<br>an act of changing a decision because of criticism or because a situation has become too difficult<br>a quiet, private place that you go to in order to get away from your usual life<br>a period of time when somebody stops their usual activities and goes to a quiet place for prayer and thought; an organized event when people can do this<br>v. to move away from a place or an enemy because you are in danger or because you have been defeated<br>to move away or back<br>to escape to a place that is quieter or safer<br>to change your mind about something because of criticism or because a situation has become too difficult<br>to lose value | re-(回, 向后), **treat(拉, 处理)**<br><br>向后退、撤退 | order an orderly tactical **retreat**               | v. withdraw, go out, change one's decision, back down, retire, draw back, pull back, pull out<br>n. withdrawal, climbdown, refuge, seclusion, pulling back, flight, backdown, retraction | n. Napoleon’s retreat from Moscow; The army was in full retreat (= retreating very quickly).; to sound the retreat (= to give a loud signal for an army to move away)<br>Is watching television a retreat from reality?; her retreat into a fantasy world of her own<br>The Senator made an embarrassing retreat from his earlier position.<br>a country retreat<br>He went into retreat and tried to resolve the conflicts within himself.; He went on a Buddhist retreat.<br>v. The army was forced to retreat after suffering heavy losses.; We retreated back down the mountain.; They retreated to a safe distance from the fighting.<br>He watched her retreating figure.; The flood waters slowly retreated.<br>Bored with the conversation, she retreated to her bedroom.; He retreated into a world of fantasy.<br>The government had retreated from its pledge to reduce class sizes.; He told them not to retreat in the face of opposition from the public.; He retreated in the face of strong opposition.<br>Share prices retreated 45p to 538p. | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| signs of ... | ...的迹象; ...的痕迹 | there were few or no **signs of** activity during other periods | 0 |
-| demand for ... | 对...的需求 | created a booming **demand for** hides to fight off the cold | 0 |
-| approach to ... | 对 ... 的处理方式 | The unpredictability means that glacial archaeologists have to be systematic in their **approach to** fieldwork. | 0 |
-| insights into ... | 对...的见解; 对...的深入了解 | some surprising **insights into** how ancient Norwegians made their livings | 0 |
-| the timing of ... | ...的时间节点; ...的时机 | compared those dates to **the timing of** major environmental changes | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| stick to ... | 停留在...; 局限于...; 坚持... | people would **stick to** lower elevations | 0 |
-| date from ... | 追溯到...; 始于... | Many of the artefacts Barrett's team recovered **date from** the beginning of the Viking Age | 0 |
-| venture into ... | 冒险进入 ... | But it turned out that hunters kept regularly **venturing into** the mountains even when the climate turned cold, based on the amount of stuff they had apparently dropped there.'Remarkably, though, the finds from the ice may have continued through this period, perhaps suggesting that the importance of mountain hunting increased to supplement failing agricultural harvests in times of low temperatures,' says Barrett. | 0 |
-| associate with ... | 与 ... 联系 | Many of the artefacts are **associated with** hunting. | 0 |
-| give up | 交出 | As the ice has vanished, it has been **giving up** the treasures it has preserved in cold storage for the last 6,000 years - items such as ancient arrows and skis from Viking Age* traders. | 0 |
-| fight off ... | 抵御...; 击退... | a booming demand for hides to **fight off** the cold | 0 |
-| lead up to ... | 为 ... 做铺垫 | E Barrett's team radiocarbon-dated 153 of the artefacts and compared those dates to the timing of major environmental changes in the region-such as periods of cooling or warming-and major social and economic shifts-such as the growth of farming settlements and the spread of international trade networks **leading up to** the Viking Age. | 0 |
-| make up for ... | 弥补 ... | A colder turn in the Scandinavian climate would likely have meant widespread crop failures, so more people would have depended on hunting to **make up for** those losses. | 0 |
-| be lost to ... | 从...中流失; 对...而言永久丧失 | it might very soon **be lost to** science | 0 |
-| be associated with ... | 与 ... 有关联的 | Many of the artefacts are **associated with** hunting. | 0 |
-| be home to ... | 是...的所在地; 拥有... | an area of south-central Norway that **is home to** some of the country's highest mountains | 0 |
-| tend to ... | 往往会...; 倾向于... | The slow but steady movement of glaciers **tends to** destroy anything at their bases | 0 |
-| race the clock | 争分夺秒 | With climate change shrinking ice cover around the world, glacial archaeologists need to **race the clock** to find newly revealed artefacts, preserve them, and study them. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in years to come | 在未来的岁月里; 在今后几年里 | from retreating ice **in years to come** | 0 |
-| along with ... | 连同...一起; 以及... | growing Norwegian towns, **along with** export markets, would have created a booming demand | 0 |
-| rather than ... | 而不是...; 宁愿...也不... | discarded broken bows **rather than** take them all the way home | 0 |
-| in times of ... | 在...时期; 在...的时候 | to supplement failing agricultural harvests **in times of** low temperatures | 0 |
-| at the edge of ... | 在...的边缘 | **At the edges of** the contracting ice patches | 0 |
-| unless ... | 除非 ... | This is because **unless** they' re protected from the microorganisms that cause decay, they tend not to last long. | 0 |
-| based on ... | 基于...; 根据... | **based on** the amount of stuff they had apparently dropped there | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| link AAA to BBB | 将 AAA 与 BBB 连接起来 | **linking** settlements in Norway **to** the rest of Europe | 0 |
-| compare AAA to BBB | 将 AAA 与 BBB 进行对比 | **compared** those dates **to** the timing of major environmental changes | 0 |
-| provide AAA with BBB | 为 AAA 提供 BBB | those artefacts have **provided** archaeologists **with** some surprising insights | 0 |
-| extract AAA from BBB | 从 BBB 中提取 AAA; 从 BBB 中发掘 AAA | archaeologists could be **extracting** some of those artefacts **from** retreating ice | 0 |
-| it turns out that ... | 结果发现...; 事实证明... | But **it turned out that** hunters kept regularly venturing into the mountains | 0 |
 
 # 同义改写
 

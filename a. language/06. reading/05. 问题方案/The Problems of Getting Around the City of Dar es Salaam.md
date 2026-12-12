@@ -21,6 +21,58 @@ That is not the only problem. <u>A shortage of</u> buses after a serious flood a
 Morogoro Road to the north-west of the city was ==phase== I of the BRT project. Phases II and III will ==install== bus lanes along Nyerere Road to the south-west and Kilwa Road to the south. Construction on both routes is due to start ==imminently==. Phase IV, towards Bagamoyo in the north, is in the ==preliminary== design stage. 'Much of the city will <u>have access to</u> a world-class transport system within the space of a few years,' says Chris Kost, the Africa director of ITDP (the Institute for Transportation and Development Policy). All ==phases== are being planned to high standards and, <u>once complete</u>, a third of city residents will be within a short walk of the BRT network.
 
 The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an international firm will often just ==parachute== in its own system,' says Kost. 'Bus rapid transit allows existing ==stakeholders== to <u>get involved</u>. That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local ==operators== will look after tickets, fare collection and IT …Bus rapid transit has been ==transformational== for Dar es Salaam. For millions of people in African cities, this is their best hope of ever being connected.'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| reliance on ... | 对...的依赖 | Dar es Salaam's **reliance on** four arterial roads into the city | 0 |
+| a legacy of ... | ...的遗留产物; ...的遗产 | is **a legacy of** the colonial government | 0 |
+| a shortage of ... | ...的短缺 | **A shortage of** buses after a serious flood at the main depot | 0 |
+| obsession with ... | 对 ... 的痴迷 | The ITDP regrets Africa's **obsession with** metros. 'With a metro, an international firm will often just parachute in its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 0 |
+| an alternative to ... | ...的替代方案 | giving them **an alternative to** a future controlled by the private car | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stand by | 随时待命 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
+| swell by ... | 增长了 ... | Its population has increased eightfold since 1980 and **swells by** half a million people every year. | 1 |
+| queue for ... | 排队等候 ... | It is not unusual for cars and minibuses to **queue for** 20 minutes at a key intersection. | 0 |
+| cater for ... | 满足...的需求; 容纳... | planned the city at the start of the 20th century to **cater for** a population of 35,000 | 0 |
+| look after ... | 照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
+| parachute in ... | 从外部直接引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
+| make up ... | 构成...; 占... | potholed mud roads that **make up** much of the metropolis | 0 |
+| slow to a stop | 减速停下; 停滞下来 | traffic frequently **slows to a stop** without warning | 0 |
+| have access to ... | 有机会使用...; 享有... | Much of the city will **have access to** a world-class transport system | 0 |
+| cut ... by two-thirds | 把 ... 削减三分之二 | He takes the bus every day and it has **cut his journey time by two-thirds**. | 0 |
+| be made up of ... | 由...组成 | Most of the current growth **is made up of** young people arriving from the countryside | 0 |
+| be due to ... | 由 ... 造成的 | Construction on both routes is **due to** start imminently. | 0 |
+| be home to ... | 是...的所在地; 容纳... | the city could **be home to** an incredible 73.7 million people by 2100 | 0 |
+| be accessible to ... | 可供...使用; 对...无障碍 | the entire route **is accessible to** people using wheelchairs | 0 |
+| be transformational for ... | 对 ... 带来巨大变革的 | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will look after tickets, fare collection and IT …Bus rapid transit has been **transformational for** Dar es Salaam. | 1 |
+| refuse to ... | 拒绝 ... | He says it is not perfect, though, complaining that drivers often **refuse to** turn on the air conditioning to save fuel. | 1 |
+| take place | 发生; 进行 | nearly all **takes place** informally without any agreed strategy | 0 |
+| get involved | 参与其中; 介入 | Bus rapid transit allows existing stakeholders to **get involved** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as a result | 因此; 结果 | **As a result**, queues are considerable at peak times | 0 |
+| without warning | 毫无预警地; 突然地 | traffic frequently slows to a stop **without warning** | 0 |
+| on the periphery | 在边缘地带 | Nearly all the expansion is happening **on the periphery**, and nearly all takes place informally without any agreed strategy. | 1 |
+| to high standards | 按高标准 | All phases are being planned **to high standards** and, once complete, a third of city residents will be within a short walk of the BRT network. | 0 |
+| due to ... | 由于 ... | Construction on both routes is **due to** start imminently. | 0 |
+| prior to ... | 在...之前 | takes place at stations **prior to** boarding | 0 |
+| at the start of ... | 在...之初 | planned the city **at the start of** the 20th century | 0 |
+| in the context of ... | 在 ... 的背景下 | A single suburban rail line serves residents in a few areas to the south but is tiny **in the context of** the wider city. | 0 |
+| within the space of ... | 在 ... 这段时间内 | Phase IV, towards Bagamoyo in the north, is in the preliminary design stage. 'Much of the city will have access to a world-class transport system **within the space of** a few years,' says Chris Kost, the Africa director of ITDP (the Institute for Transportation and Development Policy). | 0 |
+| within a short walk of ... | 距离 ... 步行不远 | All phases are being planned to high standards and, once complete, a third of city residents will be **within a short walk of** the BRT network. | 0 |
+| once complete | 一旦完工; 一旦完成 | and, **once complete**, a third of city residents | 0 |
+| separate from ... | 与 ... 分开的 | The DART bus rapid transit (BRT) system runs on bus lanes **separated from** other traffic, mostly in the middle of the road to reduce stoppages. | 0 |
+| four out of five | 每五个中有四个 | Today, **four out of five** of its people live in single-storey informal settlements on the spreading edges of the city, where the journey to and from the centre regularly takes over two hours. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rely on AAA to BBB | 依靠AAA去BBB; 依赖AAA做BBB | many **rely on** boda boda (motorbike taxis) **to** navigate the narrow side streets | 0 |
+| it is not unusual for AAA to BBB | AAA做BBB并不罕见; 对AAA来说BBB很常见 | **It is not unusual for** cars and minibuses **to** queue for 20 minutes at a key intersection | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -81,58 +133,6 @@ The ITDP regrets Africa's ==obsession== with metros. 'With a metro, an internati
 | stakeholder         | /ˈsteɪkhəʊldə(r)/ | n. (某组织, 工程, 体系等的)参与人, 参与方, **利益相关者**; 赌金保管人 | n. a person or company that is involved in a particular organization, project, system, etc., especially because they have invested money in it<br>a person who holds all the bets placed on a game or race and who pays the money to the winner | **stake(股本, 赌注, 利害关系)**, **hold(持有)**, -er(人)<br><br>押着赌注、共担利益的利益相关者 | consult key project **stakeholders**                |  | n. All our employees are stakeholders in the company.; The government has said it wants to create a stakeholder economy in which all members of society feel that they have an interest in its success.<br>- | 1 |
 | operator         | /ˈɒpəreɪtə(r)/ | n. 操作人员, 技工; **(某企业的)经营者**, 专业公司; 电话员, 接线员; 投机取巧者, 善于钻营的人, 骗子; 算子 | n. a person who operates equipment or a machine<br>a person or company that runs a particular business<br>a person who works on the phone switchboard of a large company or organization, especially at a telephone exchange<br>a person who shows skill at getting what they want, especially when this involves behaving in a dishonest way<br>a symbol or function which represents an operation in mathematics | **oper(工作)**, -ator(人)<br><br>操控机器或接线的人 | local tour **operators**                      | n. machinist, contractor, manipulator, mechanic, operative, engineer, driver, worker | n. a computer/machine operator<br>a tour operator; a bus operator; a train operator that runs services between London and Scotland<br>Dial 100 and ask for the operator.<br>a smooth/slick/shrewd operator<br>- | 1 |
 | transformational | /ˌtrænsfəˈmeɪʃənl/ | adj. **变革性的**, 变化巨大的 | adj. connected with a complete change in somebody/something, especially a positive change | trans-(转变), **form(形状, 形式)**, -ation(行为, 结果), -al(…的)<br><br>改变形态的 | a **transformational** infrastructure project            |  | adj. a transformational moment in the country's history; Transformational leadership is about inspiring others to achieve greater things themselves. | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| reliance on ... | 对...的依赖 | Dar es Salaam's **reliance on** four arterial roads into the city | 0 |
-| a legacy of ... | ...的遗留产物; ...的遗产 | is **a legacy of** the colonial government | 0 |
-| a shortage of ... | ...的短缺 | **A shortage of** buses after a serious flood at the main depot | 0 |
-| obsession with ... | 对 ... 的痴迷 | The ITDP regrets Africa's **obsession with** metros. 'With a metro, an international firm will often just parachute in its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 0 |
-| an alternative to ... | ...的替代方案 | giving them **an alternative to** a future controlled by the private car | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| stand by | 随时待命 | Staff **stand by** the gates and tear tickets as people enter. | 0 |
-| swell by ... | 增长了 ... | Its population has increased eightfold since 1980 and **swells by** half a million people every year. | 1 |
-| queue for ... | 排队等候 ... | It is not unusual for cars and minibuses to **queue for** 20 minutes at a key intersection. | 0 |
-| cater for ... | 满足...的需求; 容纳... | planned the city at the start of the 20th century to **cater for** a population of 35,000 | 0 |
-| look after ... | 照看 ... | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will **look after** tickets, fare collection and IT …Bus rapid transit has been transformational for Dar es Salaam. | 0 |
-| parachute in ... | 从外部直接引入 ... | The ITDP regrets Africa's obsession with metros. 'With a metro, an international firm will often just **parachute in** its own system,' says Kost. 'Bus rapid transit allows existing stakeholders to get involved. | 1 |
-| make up ... | 构成...; 占... | potholed mud roads that **make up** much of the metropolis | 0 |
-| slow to a stop | 减速停下; 停滞下来 | traffic frequently **slows to a stop** without warning | 0 |
-| have access to ... | 有机会使用...; 享有... | Much of the city will **have access to** a world-class transport system | 0 |
-| cut ... by two-thirds | 把 ... 削减三分之二 | He takes the bus every day and it has **cut his journey time by two-thirds**. | 0 |
-| be made up of ... | 由...组成 | Most of the current growth **is made up of** young people arriving from the countryside | 0 |
-| be due to ... | 由 ... 造成的 | Construction on both routes is **due to** start imminently. | 0 |
-| be home to ... | 是...的所在地; 容纳... | the city could **be home to** an incredible 73.7 million people by 2100 | 0 |
-| be accessible to ... | 可供...使用; 对...无障碍 | the entire route **is accessible to** people using wheelchairs | 0 |
-| be transformational for ... | 对 ... 带来巨大变革的 | That's what we did in Dar es Salaam and what we're planning in Nairobi, where the bus bodies will be built in the city and local operators will look after tickets, fare collection and IT …Bus rapid transit has been **transformational for** Dar es Salaam. | 1 |
-| refuse to ... | 拒绝 ... | He says it is not perfect, though, complaining that drivers often **refuse to** turn on the air conditioning to save fuel. | 1 |
-| take place | 发生; 进行 | nearly all **takes place** informally without any agreed strategy | 0 |
-| get involved | 参与其中; 介入 | Bus rapid transit allows existing stakeholders to **get involved** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| as a result | 因此; 结果 | **As a result**, queues are considerable at peak times | 0 |
-| without warning | 毫无预警地; 突然地 | traffic frequently slows to a stop **without warning** | 0 |
-| on the periphery | 在边缘地带 | Nearly all the expansion is happening **on the periphery**, and nearly all takes place informally without any agreed strategy. | 1 |
-| to high standards | 按高标准 | All phases are being planned **to high standards** and, once complete, a third of city residents will be within a short walk of the BRT network. | 0 |
-| due to ... | 由于 ... | Construction on both routes is **due to** start imminently. | 0 |
-| prior to ... | 在...之前 | takes place at stations **prior to** boarding | 0 |
-| at the start of ... | 在...之初 | planned the city **at the start of** the 20th century | 0 |
-| in the context of ... | 在 ... 的背景下 | A single suburban rail line serves residents in a few areas to the south but is tiny **in the context of** the wider city. | 0 |
-| within the space of ... | 在 ... 这段时间内 | Phase IV, towards Bagamoyo in the north, is in the preliminary design stage. 'Much of the city will have access to a world-class transport system **within the space of** a few years,' says Chris Kost, the Africa director of ITDP (the Institute for Transportation and Development Policy). | 0 |
-| within a short walk of ... | 距离 ... 步行不远 | All phases are being planned to high standards and, once complete, a third of city residents will be **within a short walk of** the BRT network. | 0 |
-| once complete | 一旦完工; 一旦完成 | and, **once complete**, a third of city residents | 0 |
-| separate from ... | 与 ... 分开的 | The DART bus rapid transit (BRT) system runs on bus lanes **separated from** other traffic, mostly in the middle of the road to reduce stoppages. | 0 |
-| four out of five | 每五个中有四个 | Today, **four out of five** of its people live in single-storey informal settlements on the spreading edges of the city, where the journey to and from the centre regularly takes over two hours. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| rely on AAA to BBB | 依靠AAA去BBB; 依赖AAA做BBB | many **rely on** boda boda (motorbike taxis) **to** navigate the narrow side streets | 0 |
-| it is not unusual for AAA to BBB | AAA做BBB并不罕见; 对AAA来说BBB很常见 | **It is not unusual for** cars and minibuses **to** queue for 20 minutes at a key intersection | 0 |
 
 # 同义改写
 

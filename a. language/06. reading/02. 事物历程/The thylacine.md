@@ -21,6 +21,50 @@ There have been numerous ==expeditions== and searches for the thylacine <u>over 
 * marsupial: a mammal, such as a kangaroo, whose young are born incompletely developed and are typically carried and suckled in a
 * pouch on the mother's belly
 * bounty hunters: people who are paid a reward for killing a wild animal
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| notable exception | 显著的例外; 值得注意的例外 | A **notable exception** was T.T. Flynn | 0 |
+| attempt to ... | 做...的尝试; 试图... | only one successful **attempt to** breed a thylacine in captivity | 0 |
+| pressure to ... | 做...的压力; 要求...的呼声 | little public **pressure to** preserve the thylacine | 0 |
+| extinction of ... | ... 的灭绝 | While this determined campaign undoubtedly played a large part, it is likely that various other factors also contributed to the decline and eventual **extinction of** the species. | 0 |
+| evidence that ... | ...的证据; 表明...的证据 | produced definitive **evidence that** thylacines still exist | 0 |
+| competition with ... | 与...的竞争 | **competition with** wild dogs introduced by European settlers | 0 |
+| factor contributing to ... | 促成 ... 的因素 | While this determined campaign undoubtedly played a large part, it is likely that various other **factors also contributed to** the decline and eventual extinction of the species. | 1 |
+| superficial resemblance to ... | 与 ... 的表面相似 | The extinct thylacine, also known as the Tasmanian tiger, was a marsupial* that bore a **superficial resemblance to** a dog. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| compensate for ... | 补偿 ... | In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time, probably an adaptation to **compensate for** long periods when hunting was unsuccessful and food scarce. | 0 |
+| coincide closely with ... | 与...密切吻合; 与...几乎同时发生 | Its extinction **coincided closely with** the arrival of wild dogs | 0 |
+| be declared ... | 被宣布为...; 被宣告... | The species **was declared** extinct by the Tasmanian government | 0 |
+| be recorded as ... | 被记载为...; 被记录为... | **be recorded as** an animal of the past | 0 |
+| be attributed to ... | 被归因于 ... | The dramatic decline of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally **attributed to** the relentless efforts of sheep farmers and bounty hunters with shotguns. | 1 |
+| be concerned about ... | 对 ... 担忧的 | In 1914, he was sufficiently **concerned about** the scarcity of the thylacine to suggest that some should be captured and placed on a small island. | 0 |
+| tend to ... | 往往...; 倾向于... | **tended to** retreat to the hills and forest for shelter | 0 |
+| appear to ... | 似乎...; 看起来... | The thylacine **appeared to** occupy most types of terrain | 0 |
+| play a large part | 起重要作用 | While this determined campaign undoubtedly **played a large part**, it is likely that various other factors also contributed to the decline and eventual extinction of the species. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in captivity | 在圈养状态下; 被囚禁地 | attempt to breed a thylacine **in captivity** | 0 |
+| along with ... | 连同...一起; 以及... | loss of habitat **along with** the disappearance of prey species | 0 |
+| compared to ... | 与 ... 相比的 | The thylacine's average nose to tail length for adult males was 162.6 cm, **compared to** 153.7 cm for females. | 0 |
+| in terms of ... | 就...而言; 在...方面 | **In terms of** feeding, it was exclusively carnivorous | 0 |
+| on the very edge of ... | 处于...的边缘; 濒临... | with the species **on the very edge of** extinction | 0 |
+| known as ... | 被称为...; 以...闻名 | The extinct thylacine, also **known as** the Tasmanian tiger | 0 |
+| over the years | 多年来; 历年来 | numerous expeditions and searches for the thylacine **over the years** | 0 |
+| none of which ... | 其中没有一个... | **none of which** has produced definitive evidence | 0 |
+| large amounts of ... | 大量的... | eat **large amounts of** food at one time | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is likely that ... | 很可能... | **it is likely that** various other factors also contributed to the decline | 0 |
+| rely more on AAA than BBB | 更多地依赖 AAA 而非 BBB; 依赖 AAA 胜过 BBB | thylacines were likely to have **relied more on** scent **than** any other sense | 0 |
+| it is not until AAA that BBB | 直到 AAA 才 BBB | **it was not until** 1929, with the species on the very edge of extinction, **that** Tasmania's Animals and Birds Protection Board passed a motion | 0 |
+| there seems to have been ... | 似乎曾有... | **there seems to have been** little public pressure to preserve the thylacine | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -103,50 +147,6 @@ There have been numerous ==expeditions== and searches for the thylacine <u>over 
 | specimen             | /ˈspesɪmən/ | n. 样品, 样本, 标本; **(尤指动植物的)单一实例**; (化验的)抽样, 血样, 尿样 | n. a small amount of something that shows what the rest of it is like<br>a single example of something, especially an animal or a plant<br>a small quantity of blood, urine, etc. that is taken from somebody and tested by a doctor | **speci(种类; 外观)**, -men(行为的结果)<br><br>供研究用的标本样本 | collect rock **specimens** from Mars               | n. sample, example, bit, snippet, illustration, demonstration, exemplification, instance | n. Astronauts have brought back specimens of rock from the moon.; Can you give me a specimen of your handwriting?<br>The aquarium has some interesting specimens of unusual tropical fish.; Redwood trees can live for a long time; one specimen is 4 000 years old.; They were fine specimens of British youth!<br>to provide/take a specimen | 0   |
 | expedition         | /ˌekspəˈdɪʃn/ | n. 远征, 探险, **考察**; 远征队, 探险队, 考察队; (短途的)旅行, 出行 | n. an organized journey with a particular purpose, especially to find out about a place that is not well known<br>the people who go on an expedition<br>a short trip that you make when you want or need something | ex-(出, 向外), **ped(脚; 教育)**, -ition(行为, 结果)<br><br>远征探险的行动 | a space **expedition**                             | n. journey, trip, group, speed, voyage, tour, odyssey, undertaking | n. to plan/lead/go on an expedition; Captain Scott's expedition to the South Pole; Hawkins had died on the same expedition a few weeks earlier.<br>Five members of Scott's expedition made it to the South Pole.<br>Win a fantastic shopping expedition to New York! | 4 |
 | definitive                | /dɪˈfɪnətɪv/ | adj. 最后的, **决定性的**, 不可更改的; 最佳的, 最完整可靠的 | adj. final; not able to be changed<br>considered to be the best of its kind and almost impossible to improve | de-(一再等加强意义), **fin(终结, 界限)**, -itive(…的)<br><br>终结争议、定下最终标准的 | provide clear **definitive** evidence        | adj. conclusive, decisive, authoritative, final, ultimate, unconditional, unqualified, absolute | adj. a definitive agreement/answer/statement; The definitive version of the text is ready to be published.<br>the definitive biography of Einstein; the definitive guide to the golf courses of Europe | 5 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| notable exception | 显著的例外; 值得注意的例外 | A **notable exception** was T.T. Flynn | 0 |
-| attempt to ... | 做...的尝试; 试图... | only one successful **attempt to** breed a thylacine in captivity | 0 |
-| pressure to ... | 做...的压力; 要求...的呼声 | little public **pressure to** preserve the thylacine | 0 |
-| extinction of ... | ... 的灭绝 | While this determined campaign undoubtedly played a large part, it is likely that various other factors also contributed to the decline and eventual **extinction of** the species. | 0 |
-| evidence that ... | ...的证据; 表明...的证据 | produced definitive **evidence that** thylacines still exist | 0 |
-| competition with ... | 与...的竞争 | **competition with** wild dogs introduced by European settlers | 0 |
-| factor contributing to ... | 促成 ... 的因素 | While this determined campaign undoubtedly played a large part, it is likely that various other **factors also contributed to** the decline and eventual extinction of the species. | 1 |
-| superficial resemblance to ... | 与 ... 的表面相似 | The extinct thylacine, also known as the Tasmanian tiger, was a marsupial* that bore a **superficial resemblance to** a dog. | 1 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| compensate for ... | 补偿 ... | In terms of feeding, it was exclusively carnivorous, and its stomach was muscular with an ability to distend so that it could eat large amounts of food at one time, probably an adaptation to **compensate for** long periods when hunting was unsuccessful and food scarce. | 0 |
-| coincide closely with ... | 与...密切吻合; 与...几乎同时发生 | Its extinction **coincided closely with** the arrival of wild dogs | 0 |
-| be declared ... | 被宣布为...; 被宣告... | The species **was declared** extinct by the Tasmanian government | 0 |
-| be recorded as ... | 被记载为...; 被记录为... | **be recorded as** an animal of the past | 0 |
-| be attributed to ... | 被归因于 ... | The dramatic decline of the thylacine in Tasmania, which began in the 1830s and continued for a century, is generally **attributed to** the relentless efforts of sheep farmers and bounty hunters with shotguns. | 1 |
-| be concerned about ... | 对 ... 担忧的 | In 1914, he was sufficiently **concerned about** the scarcity of the thylacine to suggest that some should be captured and placed on a small island. | 0 |
-| tend to ... | 往往...; 倾向于... | **tended to** retreat to the hills and forest for shelter | 0 |
-| appear to ... | 似乎...; 看起来... | The thylacine **appeared to** occupy most types of terrain | 0 |
-| play a large part | 起重要作用 | While this determined campaign undoubtedly **played a large part**, it is likely that various other factors also contributed to the decline and eventual extinction of the species. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in captivity | 在圈养状态下; 被囚禁地 | attempt to breed a thylacine **in captivity** | 0 |
-| along with ... | 连同...一起; 以及... | loss of habitat **along with** the disappearance of prey species | 0 |
-| compared to ... | 与 ... 相比的 | The thylacine's average nose to tail length for adult males was 162.6 cm, **compared to** 153.7 cm for females. | 0 |
-| in terms of ... | 就...而言; 在...方面 | **In terms of** feeding, it was exclusively carnivorous | 0 |
-| on the very edge of ... | 处于...的边缘; 濒临... | with the species **on the very edge of** extinction | 0 |
-| known as ... | 被称为...; 以...闻名 | The extinct thylacine, also **known as** the Tasmanian tiger | 0 |
-| over the years | 多年来; 历年来 | numerous expeditions and searches for the thylacine **over the years** | 0 |
-| none of which ... | 其中没有一个... | **none of which** has produced definitive evidence | 0 |
-| large amounts of ... | 大量的... | eat **large amounts of** food at one time | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is likely that ... | 很可能... | **it is likely that** various other factors also contributed to the decline | 0 |
-| rely more on AAA than BBB | 更多地依赖 AAA 而非 BBB; 依赖 AAA 胜过 BBB | thylacines were likely to have **relied more on** scent **than** any other sense | 0 |
-| it is not until AAA that BBB | 直到 AAA 才 BBB | **it was not until** 1929, with the species on the very edge of extinction, **that** Tasmania's Animals and Birds Protection Board passed a motion | 0 |
-| there seems to have been ... | 似乎曾有... | **there seems to have been** little public pressure to preserve the thylacine | 0 |
 
 # 同义改写
 

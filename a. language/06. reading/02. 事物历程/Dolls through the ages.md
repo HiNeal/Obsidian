@@ -15,6 +15,59 @@
 (F) Dollmaking did <u>not become an industry in the United States until</u> after the Civil War in the 1860s. Doll production <u>was concentrated in</u> the ==New England== region of the United States, with dolls made from <u>a variety of</u> materials such as leather, ==rubber==, papier-mâché, and cloth. Celluloid was developed in the state of ==New Jersey== in the late 1860s and was used to manufacture dolls until the mid-1950s. German, French, American, and Japanese factories <u>churned out</u> cheaply produced celluloid dolls <u>in mass quantities</u>. However, celluloid <u>fell out of favour</u> because of its extreme ==flammability== and <u>==propensity== to</u> fade in bright light.
 
 (G) After World War I, dollmakers <u>experimented with</u> plastics. Hard plastic dolls were manufactured in the 1940s. They ==resembled== composition dolls, but they were much more durable. Other materials used in doll manufacturing included ==rubber==, ==foam== rubber, and ==vinyl== in the 1950s and 1960s. Vinyl changed dollmaking, <u>allowing dollmakers to</u> ==root== hair into the head, <u>rather than</u> using ==wigs== or painting the hair. Although most dolls are now mass manufactured using these modern materials, many modern dollmakers are still using the traditional materials of the past to make ==collectible== dolls.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a trend of ... | ... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
+| a subset of ... | ... 的子集 | 'Cloth doll' refers to **a subset of** rag dolls made of linen or cotton. | 0 |
+| propensity to ... | ... 的倾向 | because of its extreme flammability and **propensity to** fade in bright light. | 0 |
+| a major hub for ... | ... 的主要中心 | Europe became **a major hub for** doll production. | 0 |
+| primitive materials | 原始材料 | early dolls were probably made from **primitive materials** such as clay, fur, or wood. | 0 |
+| an alternative to ... | ... 的替代品 | **An alternative to** wood was developed in the 1800s. | 0 |
+| a representation of ... | ... 的再现 | Until then, most French dolls were **representations of** adults. | 0 |
+| a collective term for ... | ... 的总称 | 'Composition' is **a collective term for** mixtures of pulped wood or paper | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lead to ... | 导致 ... | That ideal **led to** the creation of dolls with movable limbs and removable garments | 0 |
+| refer to ... | 提到 ...; ==指的是 ...==; 查阅 ... | Porcelain is used generically to **refer to** both china and bisque dolls; china is glazed, whereas bisque is unglazed. | 0 |
+| experiment with ... | 试验 ... | After World War I, dollmakers **experimented with** plastics. | 0 |
+| churn out ... | 大量生产 ... | factories **churned out** cheaply produced celluloid dolls in mass quantities. | 0 |
+| grow in popularity | 越来越受欢迎 | wax dolls **grew in popularity** in the 17th and 18th centuries. | 0 |
+| fall out of favour | 不再受欢迎 | However, celluloid **fell out of favour** because of its extreme flammability and propensity to fade in bright light. | 5 |
+| be replaced by ... | 被 ... 取代 | These china heads **were replaced** in the 1860s **by** ones made of bisque. | 0 |
+| be unrivalled in ... | 在 ... 方面无可匹敌 | Although the French dolls **were unrivalled in** their artistry | 0 |
+| be concentrated in ... | 集中在 ... | Doll production **was concentrated in** the New England region of the United States | 0 |
+| closely guard ... | 严密保守 ... | Manufacturers **closely guarded** the recipes for their mixtures | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| until then | 在那之前 | **Until then**, most French dolls were representations of adults. | 0 |
+| in mass quantities | 大批量地 | German, French, American, and Japanese factories churned out cheaply produced celluloid dolls **in mass quantities**. | 1 |
+| around the same time | 大约在同一时期 | **Around the same time**, porcelain became popular. | 0 |
+| rather than ... | 而不是 ... | allowing dollmakers to root hair into the head, **rather than** using wigs or painting the hair. | 0 |
+| in addition to ... | 除 ... 之外还 | **In addition to** wooden dolls, wax dolls grew in popularity in the 17th and 18th centuries. | 5 |
+| at the beginning of ... | 在 ... 之初 | was made in England from wax **at the beginning of** the 19th century. | 0 |
+| constructed of ... | 由 ... 制成的 | Dolls **constructed of** flat pieces of wood | 0 |
+| dating back to ... | 追溯到 ... 的 | have often been found in Egyptian graves **dating back to** 2000 BC. | 0 |
+| no more than ... | 不超过 ... | The wax for the head would be very thin, **no more than** 3 mm. | 0 |
+| highly sought-after | 备受追捧的 | it has become a **highly sought-after** doll today. | 0 |
+| commercially produced | 商业化生产的 | **Commercially produced** rag dolls were first introduced in the 1850s by English and American manufacturers. | 0 |
+| fewer than ... | 少于 ... | **Fewer than** 30 examples of primitive wooden stump dolls from England survive today. | 0 |
+| under pressure | 在压力下 | These mixtures were moulded **under pressure**, creating a durable doll | 0 |
+| a variety of ... | 各种各样的 ... | with dolls made from **a variety of** materials such as leather, rubber, papier-mâché, and cloth. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| pour AAA into BBB | 把 AAA 倒入 BBB | Then they would **pour** melted wax **into** the cast. | 1 |
+| cover AAA with BBB | 用 BBB 覆盖 AAA | and then **cover** it **with** plaster to create a mould. | 0 |
+| allow AAA to do BBB | 使 AAA 能够做 BBB | **allowing** dollmakers **to** root hair into the head | 0 |
+| lead AAA to believe that BBB | 使 AAA 相信 BBB | Dolls being placed in these graves **leads** some **to believe that** they were cherished possessions. | 0 |
+| not as AAA as BBB | 不像 BBB 那样 AAA | Although **not as** sophisticated **as** dolls made from other materials | 0 |
+| not AAA until BBB | 直到 BBB 才 AAA | Dollmaking did **not** become an industry in the United States **until** after the Civil War in the 1860s. | 0 |
+| as AAA as possible | 尽可能 AAA | The main goal was to make the doll **as** lifelike **as possible**. | 0 |
+
 # 单词
 
 | 单词             | 音标                           | 释义                                                                                                                                              | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | 记忆                                                                              | 语块                                            | 同义词                                                                                                                                                                                                                                                           | 例句 | 评分  |
@@ -83,59 +136,6 @@
 | root           | /ruːt/                       | n. 根, 根茎; 根, 根部; 根源, 起因; 起源, 基础, 根基; 根(指与出生地或原籍相关联的情感或联系)<br><br>v. **(使)生根**; 翻寻; (与某人)发生性关系                                                   | n. the part of a plant that grows under the ground and takes in water and minerals that it sends to the rest of the plant<br>the part of a hair, tooth, nail or tongue that attaches it to the rest of the body<br>the main cause of something, such as a problem or difficult situation<br>the origin or basis of something<br>the feelings or connections that you have with a place because you have lived there or your family came from there<br>v. to grow roots; to cause or encourage a plant to grow roots<br>to search for something by moving things or turning things over<br>to have sex with somebody                                                                                                                                                                                                                                                                                                                                                                                                                                             | 扎进土里的树根                                                                         | absorb nutrients through plant **roots**      | n. radicle, source, cause, origins, rhizome, rootstock, tuber, tap root<br>v. take root, plant, rummage, grow roots, become established, establish, strike, take                                                                                              | n. deep spreading roots; Tree roots can cause damage to buildings.; I pulled the plant up by the roots (= including the roots).; root vegetables/crops (= plants whose roots you can eat, such as carrots); Good soil promotes strong root growth.; Root tips die quickly when exposed to light and air.<br>hair that is blonde at the ends and dark at the roots<br>Money, or love of money, is said to be the root of all evil.; We have to get to the root of the problem.; What lies at the root of his troubles is a sense of insecurity.; What would you say was the root cause of the problem?<br>Flamenco may have its roots in Arabic music.; The festival has ancient and deep roots in English culture.; Her last three albums have seen her return to her bluegrass roots; We wanted to remain true to our creative roots.<br>I'm proud of my Italian roots.; After 20 years in America, I still feel my roots are in England.; We have made lifelong friendships and put down roots.<br>v. -<br>pigs rooting for food; Who's been rooting around in my desk?; ‘It must be here somewhere,’ she said, rooting through the suitcase.; Cats had been rooting in the garbage bags again.<br>- | 2   |
 | wig            | /wɪɡ/                        | n. 假发                                                                                                                                           | n. a piece of artificial hair that is worn on the head, for example to hide the fact that a person is bald, to cover somebody’s own hair, or by a judge and some other lawyers in some courts of law                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 由 periwig 截短形成<br><br>戴在头上的假发                                                   | a white powdered **wig**                      |                                                                                                                                                                                                                                                               | n. Do you think she was wearing a wig?; The wig seemed to perch on his head.; Who's that man in the wig? | 5   |
 | collectible    | /kəˈlektəbl/                 | n. 收藏品<br><br>adj. **值得收藏(或收集, 采集)的**                                                                                                           | n. an object that is worth collecting because it is beautiful or may become valuable<br>adj. worth collecting because it is beautiful or may become valuable                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | col-(与, 共同), **lect(读, 言; 收, 选择)**, -ible(可…的)<br><br>值得收藏、被人珍藏的                | rare **collectible** dolls                    |                                                                                                                                                                                                                                                               | n. collectables such as paintings or rare books<br>adj. - | 3   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| a trend of ... | ... 的趋势 | Kammer & Reinhardt introduced a bisque character doll in the 1900s, starting **a trend of** creating realistic dolls. | 0 |
-| a subset of ... | ... 的子集 | 'Cloth doll' refers to **a subset of** rag dolls made of linen or cotton. | 0 |
-| propensity to ... | ... 的倾向 | because of its extreme flammability and **propensity to** fade in bright light. | 0 |
-| a major hub for ... | ... 的主要中心 | Europe became **a major hub for** doll production. | 0 |
-| primitive materials | 原始材料 | early dolls were probably made from **primitive materials** such as clay, fur, or wood. | 0 |
-| an alternative to ... | ... 的替代品 | **An alternative to** wood was developed in the 1800s. | 0 |
-| a representation of ... | ... 的再现 | Until then, most French dolls were **representations of** adults. | 0 |
-| a collective term for ... | ... 的总称 | 'Composition' is **a collective term for** mixtures of pulped wood or paper | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lead to ... | 导致 ... | That ideal **led to** the creation of dolls with movable limbs and removable garments | 0 |
-| refer to ... | 提到 ...; ==指的是 ...==; 查阅 ... | Porcelain is used generically to **refer to** both china and bisque dolls; china is glazed, whereas bisque is unglazed. | 0 |
-| experiment with ... | 试验 ... | After World War I, dollmakers **experimented with** plastics. | 0 |
-| churn out ... | 大量生产 ... | factories **churned out** cheaply produced celluloid dolls in mass quantities. | 0 |
-| grow in popularity | 越来越受欢迎 | wax dolls **grew in popularity** in the 17th and 18th centuries. | 0 |
-| fall out of favour | 不再受欢迎 | However, celluloid **fell out of favour** because of its extreme flammability and propensity to fade in bright light. | 5 |
-| be replaced by ... | 被 ... 取代 | These china heads **were replaced** in the 1860s **by** ones made of bisque. | 0 |
-| be unrivalled in ... | 在 ... 方面无可匹敌 | Although the French dolls **were unrivalled in** their artistry | 0 |
-| be concentrated in ... | 集中在 ... | Doll production **was concentrated in** the New England region of the United States | 0 |
-| closely guard ... | 严密保守 ... | Manufacturers **closely guarded** the recipes for their mixtures | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| until then | 在那之前 | **Until then**, most French dolls were representations of adults. | 0 |
-| in mass quantities | 大批量地 | German, French, American, and Japanese factories churned out cheaply produced celluloid dolls **in mass quantities**. | 1 |
-| around the same time | 大约在同一时期 | **Around the same time**, porcelain became popular. | 0 |
-| rather than ... | 而不是 ... | allowing dollmakers to root hair into the head, **rather than** using wigs or painting the hair. | 0 |
-| in addition to ... | 除 ... 之外还 | **In addition to** wooden dolls, wax dolls grew in popularity in the 17th and 18th centuries. | 5 |
-| at the beginning of ... | 在 ... 之初 | was made in England from wax **at the beginning of** the 19th century. | 0 |
-| constructed of ... | 由 ... 制成的 | Dolls **constructed of** flat pieces of wood | 0 |
-| dating back to ... | 追溯到 ... 的 | have often been found in Egyptian graves **dating back to** 2000 BC. | 0 |
-| no more than ... | 不超过 ... | The wax for the head would be very thin, **no more than** 3 mm. | 0 |
-| highly sought-after | 备受追捧的 | it has become a **highly sought-after** doll today. | 0 |
-| commercially produced | 商业化生产的 | **Commercially produced** rag dolls were first introduced in the 1850s by English and American manufacturers. | 0 |
-| fewer than ... | 少于 ... | **Fewer than** 30 examples of primitive wooden stump dolls from England survive today. | 0 |
-| under pressure | 在压力下 | These mixtures were moulded **under pressure**, creating a durable doll | 0 |
-| a variety of ... | 各种各样的 ... | with dolls made from **a variety of** materials such as leather, rubber, papier-mâché, and cloth. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| pour AAA into BBB | 把 AAA 倒入 BBB | Then they would **pour** melted wax **into** the cast. | 1 |
-| cover AAA with BBB | 用 BBB 覆盖 AAA | and then **cover** it **with** plaster to create a mould. | 0 |
-| allow AAA to do BBB | 使 AAA 能够做 BBB | **allowing** dollmakers **to** root hair into the head | 0 |
-| lead AAA to believe that BBB | 使 AAA 相信 BBB | Dolls being placed in these graves **leads** some **to believe that** they were cherished possessions. | 0 |
-| not as AAA as BBB | 不像 BBB 那样 AAA | Although **not as** sophisticated **as** dolls made from other materials | 0 |
-| not AAA until BBB | 直到 BBB 才 AAA | Dollmaking did **not** become an industry in the United States **until** after the Civil War in the 1860s. | 0 |
-| as AAA as possible | 尽可能 AAA | The main goal was to make the doll **as** lifelike **as possible**. | 0 |
 
 # 同义改写
 

@@ -33,6 +33,41 @@ Like this. Only they are bigger. And there are lots of trees.
 (I) Through epistemology, Piaget explored multiple ways of knowing. He acknowledged them and examined them ==non-judgementally==, yet with a ==philosopher’s== analytic ==rigour==. Since Piaget, the ==territory== has been widely ==colonised== by those who write about women’s ways of knowing, ==Afrocentric== ways of knowing, even the computer’s ways of knowing. Indeed, artificial intelligence and the information-processing model of the mind owe more to Piaget than its ==proponents== may realise.
 
 (J) The core of Piaget is his belief that looking carefully at how knowledge develops in children will ==elucidate== the nature of knowledge in general. Whether this has in fact led to deeper understanding remains, like everything about Piaget, controversial. In the past decade, Piaget has been ==vigorously== challenged by the current fashion of viewing knowledge as <u>an intrinsic property of</u> the brain. ==Ingenious== experiments have demonstrated that newborn ==infants== already have some of the knowledge that Piaget believed children constructed. But for those, like me, who still see Piaget as the giant <u>in the field of</u> cognitive theory, the difference between what the baby brings and what the adult has is <u>so immense that</u> the new discoveries do not significantly reduce the gap, but only increase the mystery.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the key to ... | ...的关键; 通往...的钥匙 | **the key to** human knowledge might be discovered | 0 |
+| a branch of ... | ...的一个分支; ...的分支学科 | was considered **a branch of** philosophy | 0 |
+| a fascination with ... | 对...的着迷; 对...的浓厚兴趣 | indeed **a fascination with**—children’s primitive laws of physics | 0 |
+| an intrinsic property of ... | ...的内在属性 | viewing knowledge as **an intrinsic property of** the brain | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| pore over ... | 仔细研读...; 专心审阅... | watching children and **poring over** reports of researchers around the world | 0 |
+| laid down | 规定 | Piaget was not an educator and never **laid down** rules about how to intervene in such situations. | 0 |
+| provide the foundation for ... | 为...奠定基础 | a way of thinking about children that **provided the foundation for** today’s education-reform movements | 0 |
+| take ... seriously | 认真对待...; 重视... | Piaget was the first to **take** children’s thinking **seriously** | 0 |
+| be revered by ... | 受到...的敬仰; 受...推崇 | He **has been revered by** generations of teachers | 0 |
+| be intrigued by ... | 对...感到好奇; 被...吸引 | Einstein **was intrigued by** Piaget’s findings | 0 |
+| miss the point | 没抓住要点; 不得要领 | Classifying them as ‘true’ or ‘false’ **misses the point** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the field of ... | 在...领域 | who still see Piaget as the giant **in the field of** cognitive theory | 0 |
+| on one's return to ... | 在返回...时; 回到...后 | **On his return to** Switzerland he began watching children play | 0 |
+| within the framework of ... | 在...的框架内 | sensible and coherent **within the framework of** the child’s way of knowing | 0 |
+| inspired by ... | 受...启发的; 受...鼓舞的 | generations of teachers **inspired by** the belief that children are not empty vessels | 0 |
+| less well known | 较少为人所知的 | the greater part of Piaget’s work is **less well known** | 0 |
+| comparable to ... | 可与...相提并论的; 类似于...的 | It was a shift **comparable to** the way modern anthropology displaced stories | 0 |
+| the greater part of ... | ...的大部分 | **the greater part of** Piaget’s work | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| keep AAA from BBB | 阻止 AAA 做 BBB | each time that we try to teach them something too quickly, we **keep** them **from** inventing it themselves | 0 |
+| regard AAA as BBB | 把 AAA 视为 BBB; 认为 AAA 是 BBB | because schools of education **regard** it **as** ‘too deep’ for teachers | 0 |
+| so AAA that BBB | 如此 AAA 以至于 BBB | the difference between what the baby brings and what the adult has is **so** immense **that** the new discoveries do not significantly reduce the gap | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -72,41 +107,6 @@ Like this. Only they are bigger. And there are lots of trees.
 | ingenious | /ɪnˈdʒiːniəs/ | adj. 精巧的, 新颖独特的, **巧妙的**; 心灵手巧的, 机敏的, 善于创造发明的 | adj. very suitable for a particular purpose and resulting from clever new ideas<br>having a lot of clever new ideas and good at inventing things | in-(向内, 进入), **gen(族, 种类; 出生, 产生)**, -ious(…的)<br><br>心灵手巧、聪明灵巧的 | an **ingenious** experimental design | adj. inventive, creative, imaginative, original, innovative, resourceful, enterprising, insightful | adj. an ingenious device/invention/experiment; ingenious ways of saving energy; His plots are always very ingenious.<br>an ingenious cook; She's very ingenious when it comes to finding excuses. | 0 |
 | infant | /ˈɪnfənt/ | n. **婴儿**, 幼儿; 四岁到七岁之间的学童<br><br>adj. 供婴幼儿用的; 初期的, 初创期的 | n. a baby or very young child<br>a child at school between the ages of four and seven<br>adj. designed to be used by infants<br>new and not yet developed | in-(无, 不, 非), **fant(说话)**<br><br>刚出生不久的婴儿 | care for newborn **infants** | n. baby, newborn, young child, little child, little one<br>adj. developing, emergent, emerging, dawning, embryonic, nascent, new, fledgling | n. a nursery for infants under two; their infant son; She was seriously ill as an infant.; Mozart was an infant prodigy (= a young child with unusual ability).<br>The majority of infant teachers are women.; I've known her since we were in the infants (= at infant school).<br>adj. infant formula (= milk for babies)<br>infant industries | 0 |
 | immense | /ɪˈmens/ | adj. 极大的, **巨大的** | adj. extremely large or great | im-(无, 不, 非), **mense(测量)**<br><br>大得望不到边的 | an **immense** difference | adj. huge, vast, massive, enormous, gigantic, colossal, cosmic, great | adj. There is still an immense amount of work to be done.; The benefits are immense.; a project of immense importance; To my immense relief, he didn’t notice my mistake. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| the key to ... | ...的关键; 通往...的钥匙 | **the key to** human knowledge might be discovered | 0 |
-| a branch of ... | ...的一个分支; ...的分支学科 | was considered **a branch of** philosophy | 0 |
-| a fascination with ... | 对...的着迷; 对...的浓厚兴趣 | indeed **a fascination with**—children’s primitive laws of physics | 0 |
-| an intrinsic property of ... | ...的内在属性 | viewing knowledge as **an intrinsic property of** the brain | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| pore over ... | 仔细研读...; 专心审阅... | watching children and **poring over** reports of researchers around the world | 0 |
-| laid down | 规定 | Piaget was not an educator and never **laid down** rules about how to intervene in such situations. | 0 |
-| provide the foundation for ... | 为...奠定基础 | a way of thinking about children that **provided the foundation for** today’s education-reform movements | 0 |
-| take ... seriously | 认真对待...; 重视... | Piaget was the first to **take** children’s thinking **seriously** | 0 |
-| be revered by ... | 受到...的敬仰; 受...推崇 | He **has been revered by** generations of teachers | 0 |
-| be intrigued by ... | 对...感到好奇; 被...吸引 | Einstein **was intrigued by** Piaget’s findings | 0 |
-| miss the point | 没抓住要点; 不得要领 | Classifying them as ‘true’ or ‘false’ **misses the point** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in the field of ... | 在...领域 | who still see Piaget as the giant **in the field of** cognitive theory | 0 |
-| on one's return to ... | 在返回...时; 回到...后 | **On his return to** Switzerland he began watching children play | 0 |
-| within the framework of ... | 在...的框架内 | sensible and coherent **within the framework of** the child’s way of knowing | 0 |
-| inspired by ... | 受...启发的; 受...鼓舞的 | generations of teachers **inspired by** the belief that children are not empty vessels | 0 |
-| less well known | 较少为人所知的 | the greater part of Piaget’s work is **less well known** | 0 |
-| comparable to ... | 可与...相提并论的; 类似于...的 | It was a shift **comparable to** the way modern anthropology displaced stories | 0 |
-| the greater part of ... | ...的大部分 | **the greater part of** Piaget’s work | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| keep AAA from BBB | 阻止 AAA 做 BBB | each time that we try to teach them something too quickly, we **keep** them **from** inventing it themselves | 0 |
-| regard AAA as BBB | 把 AAA 视为 BBB; 认为 AAA 是 BBB | because schools of education **regard** it **as** ‘too deep’ for teachers | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | the difference between what the baby brings and what the adult has is **so** immense **that** the new discoveries do not significantly reduce the gap | 0 |
 
 # 同义改写
 

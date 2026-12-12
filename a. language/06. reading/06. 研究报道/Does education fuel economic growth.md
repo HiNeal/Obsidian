@@ -19,6 +19,49 @@ F     Ogilvie hopes to start finding answers to these questions over the next
 ‘Early findings suggest that the potential benefits of education for the economy can be held back by other ==barriers==, and this <u>has implications for</u> today,' says Ogilvie. 'Huge amounts are spent improving education in developing countries, but this spending can fail to deliver economic growth if restrictions block people - especially women and the poor - from using their education in economically productive ways. If economic ==institutions== are poorly set up, for instance, education can't lead to growth.' 
 
 * guild: an association of artisans or merchants which ==oversees== the practice of their craft or trade in a particular area
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| causal link | 因果联系 | Ogilvie, who discovered the inventories in the archives of two German communities 30 years ago, believes they may hold the answer to a conundrum that has long puzzled economists: the lack of evidence for a **causal link** between education and a country's economic growth. | 1 |
+| tipping point | 临界点 | Was there a threshold level - a **tipping point** - that needed to be reached to affect economic performance? | 1 |
+| access to ... | 进入...的机会; 获得...的途径 | regulated people's **access to** labour markets | 0 |
+| estimate of ... | ... 的估计 | In addition, the tax lists included in the database record the value of farms, workshops, assets and debts; signatures and people's **estimates of** their age indicate literacy and numeracy levels; and court records reveal obstacles (such as the activities of the guilds*) that stifled industry. | 0 |
+| the lack of ... | ...的缺乏; 缺少... | **the lack of** evidence for a causal link | 0 |
+| the presence of ... | ...的存在; ...的出现 | **the presence of** schools and printing presses | 0 |
+| the adoption of ... | 对...的采用; 采纳... | or to **the adoption of** industrial innovations like sewing machines | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lead to ... | 导致 ... | If economic institutions are poorly set up, for instance, education can't **lead to** growth.' | 0 |
+| legislate against ... | 立法禁止 ... | It was also the case that local guilds and merchant associations were extremely powerful and **legislated against** anything that undermined their monopolies. | 1 |
+| set up | 建立 | If economic institutions are poorly **set up**, for instance, education can't lead to growth.' | 0 |
+| hold back ... | 阻碍...; 抑制...的发展 | **held back** even the simplest industrial innovation | 0 |
+| hold the answer to ... | 掌握...的答案; 揭开...的谜底 | believes they may **hold the answer to** a conundrum | 0 |
+| make it possible to ... | 使...成为可能 | **making it possible to** analyse links between literacy, numeracy, wealth, and industriousness | 0 |
+| have implications for ... | 对...产生影响; 对...具有启示意义 | and this **has implications for** today | 0 |
+| struggle to ... | 难以...; 竭力却难以... | Modern cross-country analyses have also **struggled to** find evidence | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| for instance | 例如 | Was it, **for instance**, literacy, numeracy, book ownership, years of schooling? | 0 |
+| far from ... | 远非...; 绝不... | the relationship between education and economic growth is **far from** straightforward | 0 |
+| on top of ... | 在...的基础上; 除...之外 | building the vast database of material possessions **on top of** their full demographic reconstruction | 0 |
+| by ... standards | 按照...的标准; 以...的标准来看 | a small act of defiance **by** today's **standards** | 0 |
+| belonging to ... | 属于...的 | personal possessions **belonging to** ordinary women and men | 0 |
+| reserved for ... | 留给...的; 专供...使用的 | taking jobs **reserved for** male guild members | 0 |
+| equivalent to ... | 相当于...的; 等值于...的 | pay a fine **equivalent to** one third of a servant's annual wage | 0 |
+| over the long term | 从长远来看; 在长期内 | for individual women and men **over the long term** | 0 |
+| over the last decade | 在过去十年间 | A **Over the last decade**, a huge database about the lives of southwest German villagers between 1600 and 1900 has been compiled by a team led by Professor Sheilagh Ogilvie at Cambridge University's Faculty of Economics. | 0 |
+| over a period of ... | 在 ... 这段时间内 | This involves following the lives of different people with the same level of wealth **over a period of** time. | 0 |
+| counter to ... | 违背...; 与...相悖 | weaving cloth and combing wool, **counter to** the guild ordinance | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| link AAA with BBB | 将AAA与BBB联系起来 | just one way of **linking** education **with** economic growth | 0 |
+| prevent AAA from BBB | 阻止AAA做BBB; 使AAA无法BBB | **prevented** people **from** using their skills | 0 |
+| not only AAA, but also BBB | 不仅AAA, 而且BBB | **not only** prevented people from using their skills, **but also** held back even the simplest industrial innovation | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -82,49 +125,6 @@ F     Ogilvie hopes to start finding answers to these questions over the next
 | implication     | /ˌɪmplɪˈkeɪʃn/ | n. **可能的影响(或作用, 结果)**; 含意, 暗指; (被)牵连, 牵涉 | n. a possible effect or result of an action or a decision<br>something that is suggested or indirectly stated (= something that is implied)<br>the fact of being involved, or of involving somebody, in something, especially a crime | im-(向内, 进入), **plic(折, 折叠)**, -ation(行为, 结果)<br><br>把道理折进事情里、隐含的意味 | wider social **implications**                      | n. suggestion, consequence, incrimination, inference, insinuation, innuendo, hint, intimation | n. They failed to consider the wider implications of their actions.; The development of the site will have implications for the surrounding countryside.<br>I resent the implication that I don't care about my father.; He criticized the Director and, by implication, the whole of the organization.<br>He resigned after his implication in a sex scandal. | 1 |
 | institution          | /ˌɪnstɪˈtjuːʃn/ | n. (大学, 银行等规模大的)机构; 慈善机构, 社会福利机构; (由来已久的)风俗习惯, **制度**; 建立, 设立, 制定; (某地或某工作领域)出名的人 | n. a large important organization that has a particular purpose, for example a university or bank<br>a hospital, prison or other building where people are made to stay and are cared for<br>a custom or system that has existed for a long time among a particular group of people<br>the act of starting or introducing something such as a system or a law<br>a person who is well known because they have been in a particular place or job for a long time | in-(向内, 进入), **stitut(站立, 设立)**, -ion(行为, 结果)<br><br>确立下来的机构、制度 | higher education **institutions**              | n. organization, home, installation, practice, establishment, institute, foundation, centre | n. The deal is backed by one of the country's largest financial institutions.; He has worked as a visiting lecturer for various educational institutions.; The system is targeted mainly at academic and research institutions.; the Smithsonian Institution; The region boasts several institutions of higher education.<br>They had him committed to an institution.; We want this to be like a home, not an institution.<br>He claimed this threatened ‘the sacred institution of marriage’.; Fish and chips became a national institution in Britain.<br>the institution of new safety procedures<br>You must know him—he's an institution around here! | 0   |
 | oversee               | /ˌəʊvəˈsiː/ | v. **监督**, 监视 | v. to watch somebody/something and make sure that a job or an activity is done correctly | over-(在上), **see(看)**<br><br>从上面看着、监督 | **oversee** implementation of judicial reforms       | v. supervise, superintend, be in charge of, be responsible for, run, look after, keep an eye on, inspect | v. United Nations observers oversaw the elections. | 4 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| causal link | 因果联系 | Ogilvie, who discovered the inventories in the archives of two German communities 30 years ago, believes they may hold the answer to a conundrum that has long puzzled economists: the lack of evidence for a **causal link** between education and a country's economic growth. | 1 |
-| tipping point | 临界点 | Was there a threshold level - a **tipping point** - that needed to be reached to affect economic performance? | 1 |
-| access to ... | 进入...的机会; 获得...的途径 | regulated people's **access to** labour markets | 0 |
-| estimate of ... | ... 的估计 | In addition, the tax lists included in the database record the value of farms, workshops, assets and debts; signatures and people's **estimates of** their age indicate literacy and numeracy levels; and court records reveal obstacles (such as the activities of the guilds*) that stifled industry. | 0 |
-| the lack of ... | ...的缺乏; 缺少... | **the lack of** evidence for a causal link | 0 |
-| the presence of ... | ...的存在; ...的出现 | **the presence of** schools and printing presses | 0 |
-| the adoption of ... | 对...的采用; 采纳... | or to **the adoption of** industrial innovations like sewing machines | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lead to ... | 导致 ... | If economic institutions are poorly set up, for instance, education can't **lead to** growth.' | 0 |
-| legislate against ... | 立法禁止 ... | It was also the case that local guilds and merchant associations were extremely powerful and **legislated against** anything that undermined their monopolies. | 1 |
-| set up | 建立 | If economic institutions are poorly **set up**, for instance, education can't lead to growth.' | 0 |
-| hold back ... | 阻碍...; 抑制...的发展 | **held back** even the simplest industrial innovation | 0 |
-| hold the answer to ... | 掌握...的答案; 揭开...的谜底 | believes they may **hold the answer to** a conundrum | 0 |
-| make it possible to ... | 使...成为可能 | **making it possible to** analyse links between literacy, numeracy, wealth, and industriousness | 0 |
-| have implications for ... | 对...产生影响; 对...具有启示意义 | and this **has implications for** today | 0 |
-| struggle to ... | 难以...; 竭力却难以... | Modern cross-country analyses have also **struggled to** find evidence | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| for instance | 例如 | Was it, **for instance**, literacy, numeracy, book ownership, years of schooling? | 0 |
-| far from ... | 远非...; 绝不... | the relationship between education and economic growth is **far from** straightforward | 0 |
-| on top of ... | 在...的基础上; 除...之外 | building the vast database of material possessions **on top of** their full demographic reconstruction | 0 |
-| by ... standards | 按照...的标准; 以...的标准来看 | a small act of defiance **by** today's **standards** | 0 |
-| belonging to ... | 属于...的 | personal possessions **belonging to** ordinary women and men | 0 |
-| reserved for ... | 留给...的; 专供...使用的 | taking jobs **reserved for** male guild members | 0 |
-| equivalent to ... | 相当于...的; 等值于...的 | pay a fine **equivalent to** one third of a servant's annual wage | 0 |
-| over the long term | 从长远来看; 在长期内 | for individual women and men **over the long term** | 0 |
-| over the last decade | 在过去十年间 | A **Over the last decade**, a huge database about the lives of southwest German villagers between 1600 and 1900 has been compiled by a team led by Professor Sheilagh Ogilvie at Cambridge University's Faculty of Economics. | 0 |
-| over a period of ... | 在 ... 这段时间内 | This involves following the lives of different people with the same level of wealth **over a period of** time. | 0 |
-| counter to ... | 违背...; 与...相悖 | weaving cloth and combing wool, **counter to** the guild ordinance | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| link AAA with BBB | 将AAA与BBB联系起来 | just one way of **linking** education **with** economic growth | 0 |
-| prevent AAA from BBB | 阻止AAA做BBB; 使AAA无法BBB | **prevented** people **from** using their skills | 0 |
-| not only AAA, but also BBB | 不仅AAA, 而且BBB | **not only** prevented people from using their skills, **but also** held back even the simplest industrial innovation | 0 |
 
 # 同义改写
 

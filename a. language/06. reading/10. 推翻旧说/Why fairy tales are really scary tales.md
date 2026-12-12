@@ -23,6 +23,54 @@ The answer, it would appear, is fear – ==blood-thirsty== and ==gruesome== aspe
 Jack Zipes at the University of Minnesota, Minneapolis, is unconvinced by Tehrani's views on fairy tales. 'Even if they're gruesome, they won't ==stick== unless they matter,' he says. He believes the ==perennial== theme of women as ==victims== in stories like Little Red Riding Hood explains why they continue to feel relevant. But Tehrani <u>points out that</u> although this is often the case in Western versions, it is not always true elsewhere. In Chinese and Japanese versions, often known as The Tiger Grandmother, the ==villain== is a woman, and in both Iran and Nigeria, the victim is a boy.
 
 Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and ==morals== change, but the things that scare us, and the fact that we ==seek== out entertainment that's designed to scare us – those are ==constant==,' he says. Clasen believes that scary stories teach us what it feels like to be afraid <u>without having to</u> experience real danger, and so build up <u>resistance to</u> negative emotions.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| resistance to ... | 对...的抵抗力; 对...的耐受力 | and so build up **resistance to** negative emotions | 0 |
+| assumption about ... | 对 ... 的设想 | First he tested some **assumptions about** which aspects of the story alter least as it evolves, indicating their importance. | 0 |
+| gap in ...'s knowledge | ...知识上的空白 | We have this huge **gap in our knowledge** about the history | 0 |
+| no significant difference in ... | 在...方面没有显著差异 | Tehrani found **no significant difference in** the rate of evolution | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
+| seek out | 寻觅 | Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and morals change, but the things that scare us, and the fact that we **seek out** entertainment that's designed to scare us – those are constant,' he says. | 0 |
+| swallow up | 吞没 | In some versions, the wolf **swallows up** the grandmother, while in others it locks her in a cupboard. | 1 |
+| work out ... | 弄清...; 推算出... | To **work out** the evolutionary history, development and relationships | 0 |
+| alter over time | 随着时间推移而改变 | Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and **altered over time**. | 0 |
+| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
+| end up with ... | 最终得到...; 以...告终 | he **ended up with** 58 stories recorded from oral traditions | 0 |
+| turn out to be ... | 结果是...; 最终证明是... | **turned out to be** the best preserved of all | 0 |
+| get the better of ... | 胜过 ... | In some stories Red Riding Hood **gets the better of** the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue. | 0 |
+| take a variety of forms in ... | 在 ... 中采取多种形式 | People of every culture tell each other fairy tales but the same story often **takes a variety of forms in** different parts of the world. | 0 |
+| be attributed to ... | 被归因于...; 被认为是...的结果 | The universal appeal of these tales **is** frequently **attributed to** the idea | 0 |
+| be due to ... | 归因于...; 由...引起 | universal and enduring appeal may **be due to** more serious reasons | 0 |
+| be crucial to ... | 对...至关重要 | because they **are crucial to** the story | 0 |
+| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
+| point out that ... | 指出... | But Tehrani **points out that** although this is often the case | 0 |
+| suggest otherwise | 表明并非如此; 提出相反看法 | But his research **suggests otherwise**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in disguise | 经过伪装的 | Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal **in disguise**, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf. | 0 |
+| on ...'s own | 独自地; 靠...自己 | gets the better of the wolf **on her own** | 0 |
+| in the case of ... | 在 ... 的情况下 | The universal appeal of these tales is frequently attributed to the idea that they contain cautionary messages: **in the case of** Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says anthropologist Jamie Tehrani at Durham University in the UK. | 0 |
+| without having to ... | 无需...; 不必... | **without having to** experience real danger | 0 |
+| despite the fact that ... | 尽管...; 虽然... | **despite the fact that** we know this genre is an incredibly ancient one | 0 |
+| no matter how ... | 无论多么...; 不管怎样... | helps the story remain popular, **no matter how** badly it's told | 0 |
+| known as ... | 被称为...; 以...闻名 | another Western fairy tale **known as** The Wolf and the Kids | 0 |
+| dressed in ... | 穿着... | gets into bed **dressed in** the grandmother's clothes | 0 |
+| only to ... | 结果却...; 不料竟... | visiting a relative, **only to** be met by a scary animal | 0 |
+| because of ... | 因为 ... | Tehrani has an idea: 'In an oral context, a story won't survive **because of** one great teller. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| compare AAA to BBB | 把 AAA 比作 BBB | Tehrani has used the same approach to **compare related versions of fairy tales to** discover how they have evolved and which elements have survived longest. | 0 |
+| just as AAA as BBB | 像 BBB 一样 AAA | such elements were **just as** flexible **as** seemingly trivial details | 0 |
+| borrow AAA from BBB | 从 BBB 借鉴 AAA; 向 BBB 借用 AAA | **borrowing** a technique **from** evolutionary biologists | 0 |
+| so AAA that BBB | 如此 AAA 以至于 BBB | is **so** gripping **that** it helps the story remain popular | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -72,54 +120,6 @@ Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's find
 | seek                           | /siːk/ | v. **寻找**; 要求, 寻求, 谋求, 争取; 试图, 设法; 寻求(或追求)…的, 对…的寻求(或追求) | v. to look for something/somebody<br>to ask somebody for something; to try to obtain or achieve something<br>to try to do something<br>looking for or trying to get the thing mentioned; the activity of doing this | 四处寻觅、努力找寻                                                                                                | **seek** asylum in neighbouring countries            | v. search for, try to obtain, ask for, try, try to find, look for, look about for, look round for | v. Drivers are advised to seek alternative routes.; Police are not seeking anyone else in connection with the deaths.; They sought in vain for somewhere to shelter.<br>I think it's time we sought legal advice.; They sought refuge in the mountain villages.; She fled the country and is now seeking asylum in Sweden.; The pilot sought permission to land.; EU citizens have the right to seek employment in any member state.; He has not sought medical treatment for his condition.; She was determined to seek revenge.; She managed to calm him down and seek help from a neighbour.; We need to seek approval from the local council.; They came seeking for the truth.<br>He sought to establish himself as a writer.; They quickly sought to distance themselves from the protesters.<br>attention-seeking behaviour; Voluntary work can provide a framework for job-seeking. | 0   |
 | constant                 | /ˈkɒnstənt/ | adj. 连续发生的, 不断的, 重复的; **不变的**, 固定的, 恒定的<br><br>n. 常数, 常量 | adj. happening all the time or repeatedly<br>that does not change<br>n. a number or quantity that does not vary | con-(与, 共同), **stant(站立)**<br><br>持续的、不变的 | remain **constant** over time                            | adj. continual, consistent, faithful, continuous, persistent, sustained, abiding, round-the-clock<br>n. unchanging factor, unchanging state of affairs, unchanging situation, given | adj. There were constant interruptions.; a constant stream of visitors all day; The ruined buildings serve as a constant reminder of the war.; The constant threat of violence from the other inmates was hard to deal with.; Doctors are under constant pressure to treat more and more patients.; Babies need constant attention.; This entrance is in constant use.<br>The car was travelling at a constant speed of 50 mph.; The samples need to be stored at a constant temperature.; Crime levels remain constant.; Ross was his most constant and loyal friend.<br>n. fundamental physical constants | 3   |
 | resistance       | /rɪˈzɪstəns/ | n. 反对, 抵制, 抗拒; 抵抗, 反抗; 抗力, **抵抗力**; 阻力; 电阻 | n. dislike of or opposition to a plan, an idea, etc.; the act of refusing to obey<br>the act of using force to oppose somebody/something<br>the power not to be affected by something<br>a force that stops something moving or makes it move more slowly<br>the opposition of a substance or device to the flow of an electrical current | re-(反对, 相反), **sist(立)**, -ance(性质, 状态)<br><br>抵挡压力的抵抗 | mount fierce armed **resistance**                   | n. opposition to, opposition, ability to fight off, underground, hostility to, aversion to, refusal to accept, unwillingness to accept | n. As with all new ideas it met with resistance.; There has been a lot of resistance to this new law.; Resistance to change has nearly destroyed the industry.<br>There were a number of episodes of armed resistance during the early years of occupation.; The defenders put up a strong resistance.; The demonstrators offered little or no resistance to the police.<br>AIDS lowers the body's resistance to infection.<br>wind/air resistance (= in the design of planes or cars)<br>- | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| resistance to ... | 对...的抵抗力; 对...的耐受力 | and so build up **resistance to** negative emotions | 0 |
-| assumption about ... | 对 ... 的设想 | First he tested some **assumptions about** which aspects of the story alter least as it evolves, indicating their importance. | 0 |
-| gap in ...'s knowledge | ...知识上的空白 | We have this huge **gap in our knowledge** about the history | 0 |
-| no significant difference in ... | 在...方面没有显著差异 | Tehrani found **no significant difference in** the rate of evolution | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| dispose of ... | 处理掉 ... | The wolf runs on ahead and **disposes of** the grandmother, then gets into bed dressed in the grandmother's clothes to wait for Little Red Riding Hood. | 1 |
-| seek out | 寻觅 | Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's findings. 'Habits and morals change, but the things that scare us, and the fact that we **seek out** entertainment that's designed to scare us – those are constant,' he says. | 0 |
-| swallow up | 吞没 | In some versions, the wolf **swallows up** the grandmother, while in others it locks her in a cupboard. | 1 |
-| work out ... | 弄清...; 推算出... | To **work out** the evolutionary history, development and relationships | 0 |
-| alter over time | 随着时间推移而改变 | Once his phylogenetic analysis had established that they were indeed related, he used the same methods to explore how they have developed and **altered over time**. | 0 |
-| reproduce from generation to generation | 一代代传承 | What, then, is important enough to be **reproduced from generation to generation**? | 0 |
-| end up with ... | 最终得到...; 以...告终 | he **ended up with** 58 stories recorded from oral traditions | 0 |
-| turn out to be ... | 结果是...; 最终证明是... | **turned out to be** the best preserved of all | 0 |
-| get the better of ... | 胜过 ... | In some stories Red Riding Hood **gets the better of** the wolf on her own, while in others a hunter or a woodcutter hears her cries and comes to her rescue. | 0 |
-| take a variety of forms in ... | 在 ... 中采取多种形式 | People of every culture tell each other fairy tales but the same story often **takes a variety of forms in** different parts of the world. | 0 |
-| be attributed to ... | 被归因于...; 被认为是...的结果 | The universal appeal of these tales **is** frequently **attributed to** the idea | 0 |
-| be due to ... | 归因于...; 由...引起 | universal and enduring appeal may **be due to** more serious reasons | 0 |
-| be crucial to ... | 对...至关重要 | because they **are crucial to** the story | 0 |
-| come to ...'s rescue | 前来营救 ... | In some stories Red Riding Hood gets the better of the wolf on her own, while in others a hunter or a woodcutter hears her cries and **comes to her rescue**. | 0 |
-| point out that ... | 指出... | But Tehrani **points out that** although this is often the case | 0 |
-| suggest otherwise | 表明并非如此; 提出相反看法 | But his research **suggests otherwise**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in disguise | 经过伪装的 | Folklorists believe that what happens in a story is more central to the story than the characters in it – that visiting a relative, only to be met by a scary animal **in disguise**, is more fundamental than whether the visitor is a little girl or three siblings, or the animal is a tiger instead of a wolf. | 0 |
-| on ...'s own | 独自地; 靠...自己 | gets the better of the wolf **on her own** | 0 |
-| in the case of ... | 在 ... 的情况下 | The universal appeal of these tales is frequently attributed to the idea that they contain cautionary messages: **in the case of** Little Red Riding Hood, to listen to your mother, and avoid talking to strangers. 'It might be what we find interesting about this story is that it's got this survival-relevant information in it,' says anthropologist Jamie Tehrani at Durham University in the UK. | 0 |
-| without having to ... | 无需...; 不必... | **without having to** experience real danger | 0 |
-| despite the fact that ... | 尽管...; 虽然... | **despite the fact that** we know this genre is an incredibly ancient one | 0 |
-| no matter how ... | 无论多么...; 不管怎样... | helps the story remain popular, **no matter how** badly it's told | 0 |
-| known as ... | 被称为...; 以...闻名 | another Western fairy tale **known as** The Wolf and the Kids | 0 |
-| dressed in ... | 穿着... | gets into bed **dressed in** the grandmother's clothes | 0 |
-| only to ... | 结果却...; 不料竟... | visiting a relative, **only to** be met by a scary animal | 0 |
-| because of ... | 因为 ... | Tehrani has an idea: 'In an oral context, a story won't survive **because of** one great teller. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| compare AAA to BBB | 把 AAA 比作 BBB | Tehrani has used the same approach to **compare related versions of fairy tales to** discover how they have evolved and which elements have survived longest. | 0 |
-| just as AAA as BBB | 像 BBB 一样 AAA | such elements were **just as** flexible **as** seemingly trivial details | 0 |
-| borrow AAA from BBB | 从 BBB 借鉴 AAA; 向 BBB 借用 AAA | **borrowing** a technique **from** evolutionary biologists | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | is **so** gripping **that** it helps the story remain popular | 0 |
 
 # 同义改写
 

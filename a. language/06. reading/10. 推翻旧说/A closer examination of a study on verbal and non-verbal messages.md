@@ -23,6 +23,48 @@ Lessons to consider
 Conclusion
 
 (I) Since this relatively small study was first published it has achieved an influence <u>far beyond</u> its ==intended== scope. We need to put it into its proper perspective and learn some important lessons from it regarding social science research, communication pedagogy, and the forces which have created widespread misunderstanding about communication.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the role of ... | ...的作用; ...的角色 | should not be interpreted to devalue **the role of** language in communication | 0 |
+| a product of ... | ...的产物; ...的结果 | the findings may simply be **a product of** the nature of the sample | 0 |
+| reference to ... | 对...的提及; 对...的引用 | the continued **references to** this research sustain it | 0 |
+| the nature of ... | ...的性质; ...的本质 | a product of **the nature of** the sample | 0 |
+| interpretation of ... | ... 的解读 | My concern is that **interpretations of** this study have gained such prominence in our pedagogical literature. | 1 |
+| an understanding of ... | 对...的理解; 对...的认识 | saying that **an understanding of** the general importance of non-verbal cues is more important | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| look at ... | 查看 ... | However, a closer **look at** the study reveals several limitations. | 0 |
+| rely on ... | 依赖...; 依靠... | when we can **rely on** these three magical numbers | 0 |
+| play down | 淡化 | Others try to **play down** the specific percentages, saying that an understanding of the general importance of non-verbal cues is more important. | 0 |
+| piece together | 拼凑起来 | Critics have also pointed out that the 7–38–55 formula is flawed since it was **pieced together** from two different experiments, neither of which involved all three channels (verbal, vocal, and facial). | 0 |
+| place limits on ... | 对 ... 施加限制 | Nonetheless, other textbook authors simply use the numbers without **placing any limits on** their meaning. | 0 |
+| make extensive use of ... | 广泛使用...; 充分利用... | **making extensive use of** the multi-faceted vehicle of language | 0 |
+| be based on ... | 以...为基础; 基于... | 7% of our feeling towards a speaker **is based on** the actual words they use | 0 |
+| be regarded as ... | 被视为...; 被看作... | they are now often **regarded as** a self-evident truth | 0 |
+| be faithful to ... | 忠实于...; 如实反映... | many textbook writers attempt to **be faithful to** the context of Mehrabian’s research | 0 |
+| point out that ... | 指出... | Critics have also **pointed out that** the 7–38–55 formula is flawed | 0 |
+| make or break ... | 决定...的成败; 造就或毁掉... | even one ill-chosen word to a colleague or friend can **make or break** a communicative effort | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| to be fair | 平心而论; 公平地说 | **To be fair**, many textbook writers attempt to be faithful to the context of Mehrabian’s research. | 0 |
+| as part of ... | 作为...的一部分 | who participated **as part of** their introductory psychology course | 0 |
+| compared with ... | 与...相比 | the overwhelming importance of the non-verbal message **compared with** the verbal one | 0 |
+| in contrast to ... | 与 ... 形成对比 | **In contrast to** the ambiguities of language, numbers seem to possess exactness. | 0 |
+| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
+| far beyond ... | 远远超出... | it has achieved an influence **far beyond** its intended scope | 0 |
+| neither of which ... | 其中两者都不... | two different experiments, **neither of which** involved all three channels | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is absurd to ... | ...是荒谬的 | **it is absurd to** imply or suggest that the verbal portion of all communication constitutes only 7% of the message | 0 |
+| it is found that ... | 研究发现...; 结果发现... | **It was found that** the photos received more accurate responses than the voices. | 0 |
+| it is impossible for AAA to BBB | 对 AAA 而言 BBB 是不可能的 | so **it was impossible for** the effects of changes in verbal input **to** be assessed | 0 |
+| so AAA that BBB | 如此 AAA, 以至于 BBB | have been quoted **so** frequently **that** they are now often regarded as a self-evident truth | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -66,48 +108,6 @@ Conclusion
 | constitute            | /ˈkɒnstɪtjuːt/ | v. (被认为或看作)是, 被算作; 组成, **构成**; (合法或正式地)成立, 设立 | v. to be considered to be something<br>to be the parts that together form something<br>to form a group legally or officially | con-(与, 共同), **stitu(站立, 设立)**, te(连接成分)<br><br>合在一起组成整体 | **constitutes** a milestone                  | v. amount to, be equivalent to, inaugurate, add up to, account for, form, make up, compose | v. Does such an activity constitute a criminal offence?; Climate change constitutes a major threat to life.; to constitute a danger/crime/breach/nuisance; His action was interpreted as constituting a threat to the community.<br>Female workers constitute the majority of the labour force.; People under the age of 40 constitute the majority of the labour force.<br>The committee was constituted in 1974 by an Act of Parliament. | 1 |
 | nonetheless                      | /ˌnʌnðəˈles/ | adv. 尽管如此 | adv. despite this fact | **none(没有)**, **the(这)**, **less(更少)**<br><br>尽管如此、然而 | **nonetheless** important for us                         | adv. in spite of that/everything, nevertheless, even so, however, but, still, yet, though | adv. The book is too long but, nonetheless, informative and entertaining.; The problems are not serious. Nonetheless, we shall need to tackle them soon. | 0   |
 | intended | /ɪnˈtendɪd/ | adj. **意欲达到的**, 打算的, 计划的; 为…打算(或设计)的 | adj. that you are trying to achieve or reach<br>planned or designed for somebody/something | in-(向), **tend(伸)**, -ed(…的)<br><br>预定的、有意图的 | beyond its **intended** scope | adj. deliberate, intentional, calculated, conscious, done on purpose, planned, considered, studied<br>n. fiancée, fiancé, wife-to-be, husband-to-be, bride-to-be, future wife/husband, prospective wife/husband, prospective spouse | adj. the intended purpose; the intended audience; The bullet missed its intended target.; The intended victims were selected because they seemed vulnerable.; We got lost and ended up miles away from our intended destination.<br>The book is intended for children.; The rooms were intended for use as laboratories.; The notes are intended as an introduction to the course.; This list is not intended to be a complete catalogue. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| the role of ... | ...的作用; ...的角色 | should not be interpreted to devalue **the role of** language in communication | 0 |
-| a product of ... | ...的产物; ...的结果 | the findings may simply be **a product of** the nature of the sample | 0 |
-| reference to ... | 对...的提及; 对...的引用 | the continued **references to** this research sustain it | 0 |
-| the nature of ... | ...的性质; ...的本质 | a product of **the nature of** the sample | 0 |
-| interpretation of ... | ... 的解读 | My concern is that **interpretations of** this study have gained such prominence in our pedagogical literature. | 1 |
-| an understanding of ... | 对...的理解; 对...的认识 | saying that **an understanding of** the general importance of non-verbal cues is more important | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| look at ... | 查看 ... | However, a closer **look at** the study reveals several limitations. | 0 |
-| rely on ... | 依赖...; 依靠... | when we can **rely on** these three magical numbers | 0 |
-| play down | 淡化 | Others try to **play down** the specific percentages, saying that an understanding of the general importance of non-verbal cues is more important. | 0 |
-| piece together | 拼凑起来 | Critics have also pointed out that the 7–38–55 formula is flawed since it was **pieced together** from two different experiments, neither of which involved all three channels (verbal, vocal, and facial). | 0 |
-| place limits on ... | 对 ... 施加限制 | Nonetheless, other textbook authors simply use the numbers without **placing any limits on** their meaning. | 0 |
-| make extensive use of ... | 广泛使用...; 充分利用... | **making extensive use of** the multi-faceted vehicle of language | 0 |
-| be based on ... | 以...为基础; 基于... | 7% of our feeling towards a speaker **is based on** the actual words they use | 0 |
-| be regarded as ... | 被视为...; 被看作... | they are now often **regarded as** a self-evident truth | 0 |
-| be faithful to ... | 忠实于...; 如实反映... | many textbook writers attempt to **be faithful to** the context of Mehrabian’s research | 0 |
-| point out that ... | 指出... | Critics have also **pointed out that** the 7–38–55 formula is flawed | 0 |
-| make or break ... | 决定...的成败; 造就或毁掉... | even one ill-chosen word to a colleague or friend can **make or break** a communicative effort | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| to be fair | 平心而论; 公平地说 | **To be fair**, many textbook writers attempt to be faithful to the context of Mehrabian’s research. | 0 |
-| as part of ... | 作为...的一部分 | who participated **as part of** their introductory psychology course | 0 |
-| compared with ... | 与...相比 | the overwhelming importance of the non-verbal message **compared with** the verbal one | 0 |
-| in contrast to ... | 与 ... 形成对比 | **In contrast to** the ambiguities of language, numbers seem to possess exactness. | 0 |
-| less so | 没那么……, 程度较低 | it seems **less so** when we can rely on these three magical numbers | 0 |
-| far beyond ... | 远远超出... | it has achieved an influence **far beyond** its intended scope | 0 |
-| neither of which ... | 其中两者都不... | two different experiments, **neither of which** involved all three channels | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is absurd to ... | ...是荒谬的 | **it is absurd to** imply or suggest that the verbal portion of all communication constitutes only 7% of the message | 0 |
-| it is found that ... | 研究发现...; 结果发现... | **It was found that** the photos received more accurate responses than the voices. | 0 |
-| it is impossible for AAA to BBB | 对 AAA 而言 BBB 是不可能的 | so **it was impossible for** the effects of changes in verbal input **to** be assessed | 0 |
-| so AAA that BBB | 如此 AAA, 以至于 BBB | have been quoted **so** frequently **that** they are now often regarded as a self-evident truth | 0 |
 
 # 同义改写
 

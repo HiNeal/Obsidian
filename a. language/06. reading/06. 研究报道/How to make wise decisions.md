@@ -21,6 +21,57 @@ In another study, couples in long-term romantic relationships were instructed to
 '==Ego-decentering== promotes greater focus on others and enables a bigger picture, ==conceptual== view of the experience, affording recognition of intellectual humility and change,' says Grossmann.
 
 We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and ==agreeableness==. 'It is ==remarkable== how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and ==affective== outcomes <u>as compared to</u> the ==generalized== "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves in a given situation is more ==informative== for understanding their emotions or ==likelihood== to forgive [or] ==retaliate== as compared to knowing whether the person may be wise "in general".'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the control group | 对照组 | than did participants in **the control group** | 0 |
+| contextual factors | 情境因素 | Understanding the role of such **contextual factors** offers unique insights into understanding wisdom in daily life, as well as how it can be enhanced and taught.' | 1 |
+| empirical findings | 实证研究结果; 经验性发现 | Recent **empirical findings** from cognitive, developmental, social, and personality psychology | 0 |
+| expansive viewpoint | 开阔的视角 | Looking at problems from this more **expansive viewpoint** appears to foster cognitive processes related to wise decisions. | 0 |
+| cognitive processes | 认知过程 | appears to foster **cognitive processes** related to wise decisions | 0 |
+| insights into ... | 对...的深刻见解; 对...的洞察 | offers unique **insights into** understanding wisdom in daily life | 0 |
+| the limits of ... | ...的局限性; ...的界限 | recognition of **the limits of** our own knowledge | 0 |
+| sensitivity to ... | 对 ... 的敏感度 | **Sensitivity to** the possibility of change in social relations is also key, along with compromise or integration of different attitudes and beliefs. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rely on ... | 依赖...; 依靠... | were significantly more likely to **rely on** wise reasoning | 0 |
+| focus on ... | 专注于...; 聚焦于... | we **focus on** 'the focal features of the environment' | 0 |
+| depend on ... | 取决于...; 依赖... | our ability to reason wisely **depends on** a variety of external factors | 0 |
+| reflect on ... | 思考 ... | For example, in one experiment that took place during the peak of a recent economic recession, graduating college seniors were asked to **reflect on** their job prospects. | 0 |
+| confront with ... | 使面对 ... | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
+| come up with ... | 想出 ... | **Coming up with** a definition of wisdom is challenging, but Grossmann and his colleagues have identified four key characteristics as part of a framework of wise reasoning. | 0 |
+| be instructed to ... | 被指示去...; 按要求做... | The students **were instructed to** imagine their career | 0 |
+| be considered one of ... | 被视为 ... 之一 | Across cultures, wisdom has been **considered one of** the most revered human qualities. | 1 |
+| take place | 发生; 举行 | in one experiment that **took place** during the peak of a recent economic recession | 0 |
+| take a personal stake | 亲自投入并承担利害关系 | What are we to do, then, when confronted with situations like a disagreement with a spouse or negotiating a contract at work, that require us to **take a personal stake**? | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at hand | 手头的 | One is intellectual humility or recognition of the limits of our own knowledge, and another is appreciation of perspectives wider than the issue **at hand**. | 0 |
+| in a given situation | 在某个特定情境中 | We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves **in a given situation** is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
+| after which ... | 在那之后...; 随后... | discussed the incident with their partner for 10 minutes, **after which** they wrote down their thoughts about it | 0 |
+| as compared to ... | 与...相比 | its social and affective outcomes **as compared to** the generalized "traits" | 0 |
+| as a function of ... | 随 ... 而变化 | It seems that it's not so much that some people simply possess wisdom and others lack it, but that our ability to reason wisely depends on a variety of external factors. 'It is impossible to characterize thought processes attributed to wisdom without considering the role of contextual factors,' explains Grossmann. 'In other words, wisdom is not solely an "inner quality" but rather unfolds **as a function of** situations people happen to be in. | 0 |
+| during the peak of ... | 在...的高峰期; 在...最严重时期 | took place **during the peak of** a recent economic recession | 0 |
+| through the eyes of ... | 从...的视角; 通过...的眼光 | visualize an unresolved relationship conflict either **through the eyes of** an outsider | 0 |
+| given ... | 考虑到...; 如果具备... | have the ability to make wise decisions, **given** the right context | 0 |
+| attributed to ... | 归因于...的; 被认为属于...的 | characterize thought processes **attributed to** wisdom | 0 |
+| confronted with ... | 面对 ... 的 | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
+| a small handful of ... | 少数 ... | Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn't an exceptional trait possessed by **a small handful of** bearded philosophers after all – in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context. | 0 |
+| few and far between | 寥寥无几; 极为罕见 | Although the truly wise may seem **few and far between** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| place AAA on BBB | 把 AAA 放在 BBB 上 | For example, in one experiment that took **place during the peak of a recent economic recession**, graduating college seniors were asked to reflect on their job prospects. | 0 |
+| it appears that ... | 似乎...; 看来... | **It appears that** experiential, situational, and cultural factors are even more powerful | 0 |
+| condition AAA to BBB | 使 AAA 形成 BBB 的习惯 | Couples in the 'other's eyes' **condition were significantly more likely to** rely on wise reasoning – recognizing others' perspectives and searching for a compromise – compared to the couples in the egocentric condition. | 1 |
+| associate AAA with BBB | 把 AAA 与 BBB 联系起来 | We might **associate wisdom with** intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves in a given situation is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
+| either AAA or BBB | 要么AAA, 要么BBB; 是AAA还是BBB | visualize an unresolved relationship conflict **either** through the eyes of an outsider **or** from their own perspective | 0 |
+| not so much AAA, but BBB | 与其说是AAA, 不如说是BBB | it's **not so much** that some people simply possess wisdom and others lack it, **but** that our ability to reason wisely depends on a variety of external factors | 0 |
+| not solely AAA but rather BBB | 并非仅仅是AAA, 而是BBB | wisdom is **not solely** an "inner quality" **but rather** unfolds as a function of situations people happen to be in | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -79,57 +130,6 @@ We might associate wisdom with intelligence or particular personality traits, bu
 | informative     | /ɪnˈfɔːmətɪv/ | adj. **提供有用信息的**, 给予知识的 | adj. giving useful information | in-(无, 不, 非), **form(形状, 形式)**, -ative(…的)<br><br>传递了有用信息的 | **informative** and well-researched articles | adj. instructive, instructional, illuminating, enlightening, revealing, explanatory, telling, communicative | adj. The talk was both informative and entertaining.; Findings suggest that while television is more informative than the press, it is less persuasive. | 1 |
 | likelihood          | /ˈlaɪklihʊd/ | n. 可能, **可能性** | n. the chance of something happening; how likely something is to happen | **like(相似)**, -ly(…的, …地), -hood(性质, 状态)<br><br>可能发生的程度 | increase the **likelihood** of illness             | n. probability, chance, prospect, possibility, likeliness, odds, feasibility, plausibility | n. There is very little likelihood of that happening.; In all likelihood (= very probably) the meeting will be cancelled.; The likelihood is that (= it is likely that) unemployment figures will continue to fall.; This reduces the likelihood that the treatment will be successful. | 0 |
 | retaliate         | /rɪˈtælieɪt/ | v. **报复**, 反击, 复仇 | v. to do something harmful to somebody because they have harmed you first | re-(回, 向后), **tali(同样)**, -ate(做, 使)<br><br>以牙还牙、回敬报复 | **retaliate** against the attack                | v. fight back, have/get/take one's revenge, strike back, hit back, respond, react, reply, reciprocate | v. to retaliate against an attack; The boy hit his sister, who retaliated by kicking him. | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| the control group | 对照组 | than did participants in **the control group** | 0 |
-| contextual factors | 情境因素 | Understanding the role of such **contextual factors** offers unique insights into understanding wisdom in daily life, as well as how it can be enhanced and taught.' | 1 |
-| empirical findings | 实证研究结果; 经验性发现 | Recent **empirical findings** from cognitive, developmental, social, and personality psychology | 0 |
-| expansive viewpoint | 开阔的视角 | Looking at problems from this more **expansive viewpoint** appears to foster cognitive processes related to wise decisions. | 0 |
-| cognitive processes | 认知过程 | appears to foster **cognitive processes** related to wise decisions | 0 |
-| insights into ... | 对...的深刻见解; 对...的洞察 | offers unique **insights into** understanding wisdom in daily life | 0 |
-| the limits of ... | ...的局限性; ...的界限 | recognition of **the limits of** our own knowledge | 0 |
-| sensitivity to ... | 对 ... 的敏感度 | **Sensitivity to** the possibility of change in social relations is also key, along with compromise or integration of different attitudes and beliefs. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| rely on ... | 依赖...; 依靠... | were significantly more likely to **rely on** wise reasoning | 0 |
-| focus on ... | 专注于...; 聚焦于... | we **focus on** 'the focal features of the environment' | 0 |
-| depend on ... | 取决于...; 依赖... | our ability to reason wisely **depends on** a variety of external factors | 0 |
-| reflect on ... | 思考 ... | For example, in one experiment that took place during the peak of a recent economic recession, graduating college seniors were asked to **reflect on** their job prospects. | 0 |
-| confront with ... | 使面对 ... | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
-| come up with ... | 想出 ... | **Coming up with** a definition of wisdom is challenging, but Grossmann and his colleagues have identified four key characteristics as part of a framework of wise reasoning. | 0 |
-| be instructed to ... | 被指示去...; 按要求做... | The students **were instructed to** imagine their career | 0 |
-| be considered one of ... | 被视为 ... 之一 | Across cultures, wisdom has been **considered one of** the most revered human qualities. | 1 |
-| take place | 发生; 举行 | in one experiment that **took place** during the peak of a recent economic recession | 0 |
-| take a personal stake | 亲自投入并承担利害关系 | What are we to do, then, when confronted with situations like a disagreement with a spouse or negotiating a contract at work, that require us to **take a personal stake**? | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at hand | 手头的 | One is intellectual humility or recognition of the limits of our own knowledge, and another is appreciation of perspectives wider than the issue **at hand**. | 0 |
-| in a given situation | 在某个特定情境中 | We might associate wisdom with intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves **in a given situation** is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
-| after which ... | 在那之后...; 随后... | discussed the incident with their partner for 10 minutes, **after which** they wrote down their thoughts about it | 0 |
-| as compared to ... | 与...相比 | its social and affective outcomes **as compared to** the generalized "traits" | 0 |
-| as a function of ... | 随 ... 而变化 | It seems that it's not so much that some people simply possess wisdom and others lack it, but that our ability to reason wisely depends on a variety of external factors. 'It is impossible to characterize thought processes attributed to wisdom without considering the role of contextual factors,' explains Grossmann. 'In other words, wisdom is not solely an "inner quality" but rather unfolds **as a function of** situations people happen to be in. | 0 |
-| during the peak of ... | 在...的高峰期; 在...最严重时期 | took place **during the peak of** a recent economic recession | 0 |
-| through the eyes of ... | 从...的视角; 通过...的眼光 | visualize an unresolved relationship conflict either **through the eyes of** an outsider | 0 |
-| given ... | 考虑到...; 如果具备... | have the ability to make wise decisions, **given** the right context | 0 |
-| attributed to ... | 归因于...的; 被认为属于...的 | characterize thought processes **attributed to** wisdom | 0 |
-| confronted with ... | 面对 ... 的 | What are we to do, then, when **confronted with** situations like a disagreement with a spouse or negotiating a contract at work, that require us to take a personal stake? | 0 |
-| a small handful of ... | 少数 ... | Although the truly wise may seem few and far between, empirical research examining wisdom suggests that it isn't an exceptional trait possessed by **a small handful of** bearded philosophers after all – in fact, the latest studies suggest that most of us have the ability to make wise decisions, given the right context. | 0 |
-| few and far between | 寥寥无几; 极为罕见 | Although the truly wise may seem **few and far between** | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| place AAA on BBB | 把 AAA 放在 BBB 上 | For example, in one experiment that took **place during the peak of a recent economic recession**, graduating college seniors were asked to reflect on their job prospects. | 0 |
-| it appears that ... | 似乎...; 看来... | **It appears that** experiential, situational, and cultural factors are even more powerful | 0 |
-| condition AAA to BBB | 使 AAA 形成 BBB 的习惯 | Couples in the 'other's eyes' **condition were significantly more likely to** rely on wise reasoning – recognizing others' perspectives and searching for a compromise – compared to the couples in the egocentric condition. | 1 |
-| associate AAA with BBB | 把 AAA 与 BBB 联系起来 | We might **associate wisdom with** intelligence or particular personality traits, but research shows only a small positive relationship between wise thinking and crystallized intelligence and the personality traits of openness and agreeableness. 'It is remarkable how much people can vary in their wisdom from one situation to the next, and how much stronger such contextual effects are for understanding the relationship between wise judgment and its social and affective outcomes as compared to the generalized "traits",' Grossmann explains. 'That is, knowing how wisely a person behaves in a given situation is more informative for understanding their emotions or likelihood to forgive [or] retaliate as compared to knowing whether the person may be wise "in general".' | 0 |
-| either AAA or BBB | 要么AAA, 要么BBB; 是AAA还是BBB | visualize an unresolved relationship conflict **either** through the eyes of an outsider **or** from their own perspective | 0 |
-| not so much AAA, but BBB | 与其说是AAA, 不如说是BBB | it's **not so much** that some people simply possess wisdom and others lack it, **but** that our ability to reason wisely depends on a variety of external factors | 0 |
-| not solely AAA but rather BBB | 并非仅仅是AAA, 而是BBB | wisdom is **not solely** an "inner quality" **but rather** unfolds as a function of situations people happen to be in | 0 |
 
 # 同义改写
 

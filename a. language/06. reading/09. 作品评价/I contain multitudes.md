@@ -19,6 +19,60 @@ What then do these millions of ==organisms== do? The answer is pretty much every
 The most recent research actually turns accepted norms upside down. For example, there are studies indicating that the <u>excessive use of</u> household ==detergents== and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay. Other studies show that keeping a dog as a pet gives children early <u>exposure to</u> <u>a diverse range of</u> bacteria, which may help <u>protect them against</u> allergies later.
 
 The readers of Yong's book must be prepared for a ==decidedly== ==unglamorous== world. ==Among== the less appealing case studies is one about a ==fungus== that is <u>wiping out</u> entire populations of frogs and that can be ==halted== by a rare microbial bacterium. Another is about ==squid== that carry ==luminescent== bacteria that protect them against ==predators==. However, if you can ==overcome== your ==distaste== for some of the investigations, the reasons for Yong's enthusiasm become clear. The microbial world is a place of wonder. Already, <u>in an attempt to</u> stop mosquitoes spreading dengue fever – a disease that ==infects== 400 million people a year – mosquitoes are being loaded with a bacterium to ==block== the disease. In the future, our ability to ==manipulate== microbes means we could construct buildings with useful microbes built into their walls to <u>fight off</u> infections. Just imagine a ==neonatal== hospital ward coated in a specially mixed cocktail of microbes so that babies get the best start in life.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| naked eye | 肉眼 | Invisible to the **naked eye**, they are ubiquitous. | 0 |
+| case study | 案例研究 | Among the less appealing **case studies** is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium. | 1 |
+| accepted norms | 公认规范 | The most recent research actually turns **accepted norms** upside down. | 1 |
+| the world at large | 整个世界 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and **the world at large**. | 1 |
+| symbiotic relationship | 共生关系 | we have a **symbiotic relationship** | 0 |
+| a plea for ... | 对...的呼吁; 对...的恳求 | Yong's book is in many ways **a plea for** microbial tolerance | 0 |
+| cocktail of ... | ... 的混合物 | Just imagine a neonatal hospital ward coated in a specially mixed **cocktail of** microbes so that babies get the best start in life. | 1 |
+| exposure to ... | 接触...; 暴露于... | gives children early **exposure to** a diverse range of bacteria | 0 |
+| obsession with ... | 对...的执迷; 对...的过度迷恋 | Our **obsession with** hygiene | 0 |
+| attitude towards ... | 对 ... 的态度 | The book also acknowledges that our **attitude towards** bacteria is not a simple one. | 0 |
+| excessive use of ... | 对...的过度使用 | the **excessive use of** household detergents | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| mess with ... | 招惹 ... | And, as Yong explains in his utterly absorbing and hugely important book, we **mess with** them at our peril. | 0 |
+| wipe out ... | 彻底消灭...; 摧毁... | a fungus that is **wiping out** entire populations of frogs | 0 |
+| fight off ... | 抵御...; 击退... | built into their walls to **fight off** infections | 0 |
+| find one's way into ... | 进入...; 设法到达... | if they **find their way into** the bloodstream | 0 |
+| play a vital role in ... | 在...中起至关重要的作用 | many thousands more **play a vital role in** maintaining our health | 0 |
+| keep ... at bay | 阻止 ... 靠近或侵扰 | For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally **keep the more dangerous germs at bay**. | 0 |
+| turn ... upside down | 把 ... 彻底颠倒 | The most recent research actually **turns accepted norms upside down**. | 0 |
+| be loaded with ... | 装满 ... 的 | Already, in an attempt to stop mosquitoes spreading dengue fever – a disease that infects 400 million people a year – mosquitoes are being **loaded with** a bacterium to block the disease. | 0 |
+| be present within ... | 存在于 ... 之中的 | They inhabit the soil, air, rocks and water and are **present within** every form of life, from seaweed and coral to dogs and humans. | 0 |
+| be responsible for ... | 是...的原因; 对...负有责任 | and may **be responsible for** soaring rates of allergies | 0 |
+| outlive us | 比我们活得更久 | Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will **outlive us**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at bay | 被挡在外 | For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs **at bay**. | 0 |
+| at best | 充其量; 往好了说 | **At best**, Yong informs us | 0 |
+| by and large | 总体而言 | In each human there are microbes that live only in the stomach, the mouth or the armpit and **by and large** they do so peacefully. | 0 |
+| on a mission | 肩负使命的 | Yong is **on a mission**. | 0 |
+| out of context | 脱离语境 | So 'bad' microbes are just microbes **out of context**. | 0 |
+| in a bid to ... | 为了...; 企图... | **in a bid to** persuade us to love them | 0 |
+| in an attempt to ... | 试图...; 为了... | **in an attempt to** stop mosquitoes spreading dengue fever | 0 |
+| dubbed ... | 被称作 ... | Indeed, some scientists even suggest we should think of each species and its microbes as a single unit, **dubbed** a 'holobiont'. | 0 |
+| posed by ... | 由...带来的; 由...造成的 | see the dangers **posed by** bacteria | 0 |
+| coated in ... | 被 ... 覆盖的 | Just imagine a neonatal hospital ward **coated in** a specially mixed cocktail of microbes so that babies get the best start in life. | 0 |
+| teeming with ... | 充满...的; 挤满...的 | found it **teeming with** tiny creatures | 0 |
+| mutually beneficial | 互利的 | Instead we should realise we have a symbiotic relationship, that can be **mutually beneficial** or mutually destructive. | 0 |
+| a diverse range of ... | 各种各样的... | exposure to **a diverse range of** bacteria | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| view AAA as BBB | 把 AAA 视为 BBB | In reality, says Yong, bacteria should not be **viewed as** either friends or foes, villains or heroes. | 0 |
+| it is AAA that BBB | 正是AAA才BBB | **It was** Pasteur's 'germ theory' **that** gave bacteria the poor image | 0 |
+| protect AAA against BBB | 保护AAA免受BBB侵害 | help **protect** them **against** allergies | 0 |
+| it wasn't until AAA that BBB | 直到 AAA 才 BBB | **It wasn't until** nearly two hundred years later **that** the research of French biologist Louis Pasteur indicated that some microbes caused disease. | 0 |
+| not only AAA but also BBB | 不仅AAA, 而且BBB | these microbes vary **not only** between species **but also** between individuals | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -83,60 +137,6 @@ The readers of Yong's book must be prepared for a ==decidedly== ==unglamorous== 
 | block                         | /blɒk/ | n. (方形或长方形)大块, 立方体, 长方体; (公寓, 办公, 教学, 医院等)大楼, (成组建筑中的)一栋楼房; (两条街道之间的)一段街区; 街道围成的楼群, 街区; 一大片土地<br><br>v. 堵塞, 阻塞; 堵住(某人的路等), 挡住(某人的视线等); 妨碍, **阻碍**; 拦截, 挡住(球, 打击等); 锁定, 禁用(被盗的手机等) | n. a large piece of a solid material that is square or rectangular in shape and usually has flat sides<br>a tall building that contains flats or offices; buildings that form part of a school, hospital, etc. which are used for a particular purpose<br>the length of one side of a piece of land or group of buildings, from the place where one street crosses it to the next<br>a group of buildings with streets on all sides<br>a large area of land<br>v. to stop something from moving or flowing through a pipe, a passage, a road, etc. by putting something in it or across it<br>to stop somebody from going somewhere or seeing something by standing in front of them or in their way<br>to prevent something from happening, developing or making progress<br>to stop a ball, hit, etc. from reaching somewhere by moving in front of it<br>to stop a mobile/cell phone from being used, for example after it has been stolen | 一整块的街区                                                                                                                              | a multi-storey apartment **block**              | n. chunk, building, batch, pad, obstacle, blockage, hunk, brick<br>v. clog (up), hinder, parry, stop up, choke, plug, obstruct, gum up | n. The houses are made of concrete blocks with tin roofs.; a block of ice/wood; The wall was made from massive blocks of stone.<br>a block of flats; a tower block; an office block; She lives in a modern apartment block.; the university’s science block<br>His apartment is three blocks away from the police station.; They walked a few blocks down the street.<br>She took the dog for a walk around the block.; The downtown area covers four city blocks.<br>-<br>v. After today's heavy snow, many roads are still blocked.; a blocked sink; A truck had overturned and was completely blocking traffic.<br>One of the guards moved to block her path.; An ugly new building blocked the view from the window.; His way was blocked by two large bouncers.; She had her back to the door, blocking his exit.<br>The proposed merger has been blocked by the government.; Firewalls can block unauthorized access to a computer.<br>His shot was blocked by the goalie.; We learned some basic punching and blocking techniques.<br>Police have accused mobile networks of failing to block stolen phones. | 0   |
 | manipulate         | /məˈnɪpjuleɪt/ | v. (暗中)控制, 操纵, 影响; **(熟练地)操作**, 使用, 改变; 正骨, 治疗脱臼 | v. to control or influence somebody/something, often in a dishonest way so that they do not realize it<br>to control, use or change something with skill<br>to move a person’s bones or joints into the correct position | **mani(手)**, **pul(一把, 充满)**, -ate(做, 使)<br><br>用手摆弄、操纵 | **manipulate** public opinion through media          | v. operate, massage, exploit, falsify, handle, work, control, use | v. She uses her charm to manipulate people.; As a politician, he knows how to manipulate public opinion.; They managed to manipulate us into agreeing to help.<br>to manipulate the gears and levers of a machine; Computers are very efficient at manipulating information.; genetically manipulated organisms; digitally manipulated images<br>- | 3 |
 | neonatal             | /ˌniːəʊˈneɪtl/ | adj. 新生儿的 | adj. connected with a child that has just been born | neo-(新), **nat(出生; 漂, 游)**, -al(…的)<br><br>与新生儿相关的 | **neonatal** intensive care                       |  | adj. the hospital’s neonatal unit; neonatal care | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| naked eye | 肉眼 | Invisible to the **naked eye**, they are ubiquitous. | 0 |
-| case study | 案例研究 | Among the less appealing **case studies** is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium. | 1 |
-| accepted norms | 公认规范 | The most recent research actually turns **accepted norms** upside down. | 1 |
-| the world at large | 整个世界 | Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and **the world at large**. | 1 |
-| symbiotic relationship | 共生关系 | we have a **symbiotic relationship** | 0 |
-| a plea for ... | 对...的呼吁; 对...的恳求 | Yong's book is in many ways **a plea for** microbial tolerance | 0 |
-| cocktail of ... | ... 的混合物 | Just imagine a neonatal hospital ward coated in a specially mixed **cocktail of** microbes so that babies get the best start in life. | 1 |
-| exposure to ... | 接触...; 暴露于... | gives children early **exposure to** a diverse range of bacteria | 0 |
-| obsession with ... | 对...的执迷; 对...的过度迷恋 | Our **obsession with** hygiene | 0 |
-| attitude towards ... | 对 ... 的态度 | The book also acknowledges that our **attitude towards** bacteria is not a simple one. | 0 |
-| excessive use of ... | 对...的过度使用 | the **excessive use of** household detergents | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| mess with ... | 招惹 ... | And, as Yong explains in his utterly absorbing and hugely important book, we **mess with** them at our peril. | 0 |
-| wipe out ... | 彻底消灭...; 摧毁... | a fungus that is **wiping out** entire populations of frogs | 0 |
-| fight off ... | 抵御...; 击退... | built into their walls to **fight off** infections | 0 |
-| find one's way into ... | 进入...; 设法到达... | if they **find their way into** the bloodstream | 0 |
-| play a vital role in ... | 在...中起至关重要的作用 | many thousands more **play a vital role in** maintaining our health | 0 |
-| keep ... at bay | 阻止 ... 靠近或侵扰 | For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally **keep the more dangerous germs at bay**. | 0 |
-| turn ... upside down | 把 ... 彻底颠倒 | The most recent research actually **turns accepted norms upside down**. | 0 |
-| be loaded with ... | 装满 ... 的 | Already, in an attempt to stop mosquitoes spreading dengue fever – a disease that infects 400 million people a year – mosquitoes are being **loaded with** a bacterium to block the disease. | 0 |
-| be present within ... | 存在于 ... 之中的 | They inhabit the soil, air, rocks and water and are **present within** every form of life, from seaweed and coral to dogs and humans. | 0 |
-| be responsible for ... | 是...的原因; 对...负有责任 | and may **be responsible for** soaring rates of allergies | 0 |
-| outlive us | 比我们活得更久 | Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will **outlive us**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at bay | 被挡在外 | For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs **at bay**. | 0 |
-| at best | 充其量; 往好了说 | **At best**, Yong informs us | 0 |
-| by and large | 总体而言 | In each human there are microbes that live only in the stomach, the mouth or the armpit and **by and large** they do so peacefully. | 0 |
-| on a mission | 肩负使命的 | Yong is **on a mission**. | 0 |
-| out of context | 脱离语境 | So 'bad' microbes are just microbes **out of context**. | 0 |
-| in a bid to ... | 为了...; 企图... | **in a bid to** persuade us to love them | 0 |
-| in an attempt to ... | 试图...; 为了... | **in an attempt to** stop mosquitoes spreading dengue fever | 0 |
-| dubbed ... | 被称作 ... | Indeed, some scientists even suggest we should think of each species and its microbes as a single unit, **dubbed** a 'holobiont'. | 0 |
-| posed by ... | 由...带来的; 由...造成的 | see the dangers **posed by** bacteria | 0 |
-| coated in ... | 被 ... 覆盖的 | Just imagine a neonatal hospital ward **coated in** a specially mixed cocktail of microbes so that babies get the best start in life. | 0 |
-| teeming with ... | 充满...的; 挤满...的 | found it **teeming with** tiny creatures | 0 |
-| mutually beneficial | 互利的 | Instead we should realise we have a symbiotic relationship, that can be **mutually beneficial** or mutually destructive. | 0 |
-| a diverse range of ... | 各种各样的... | exposure to **a diverse range of** bacteria | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| view AAA as BBB | 把 AAA 视为 BBB | In reality, says Yong, bacteria should not be **viewed as** either friends or foes, villains or heroes. | 0 |
-| it is AAA that BBB | 正是AAA才BBB | **It was** Pasteur's 'germ theory' **that** gave bacteria the poor image | 0 |
-| protect AAA against BBB | 保护AAA免受BBB侵害 | help **protect** them **against** allergies | 0 |
-| it wasn't until AAA that BBB | 直到 AAA 才 BBB | **It wasn't until** nearly two hundred years later **that** the research of French biologist Louis Pasteur indicated that some microbes caused disease. | 0 |
-| not only AAA but also BBB | 不仅AAA, 而且BBB | these microbes vary **not only** between species **but also** between individuals | 0 |
 
 # 同义改写
 

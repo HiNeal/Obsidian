@@ -17,6 +17,62 @@ The Metropolitan line, which opened on 10 January 1863, was the world's first un
 Despite the extension of the underground railway, by the 1880s, congestion on London's streets had become worse. The problem was partly that the existing underground lines formed a ==circuit== around the centre of London and extended to the suburbs, but did not cross the capital's centre. The 'cut and cover' method of construction <u>was not an option</u> in this part of the capital. The only alternative was to tunnel deep underground.
 
 Although the ==technology== to create these tunnels existed, steam locomotives could not be used in such <u>a confined space</u>. <u>It wasn't until</u> the development of a ==reliable== electric ==motor==, and <u>a means of</u> ==transferring== power from the ==generator== to a moving train, that the world's first deep-level electric railway, the City & South London, became possible. The line opened in 1890, and ran from the City to ==Stockwell==, south of the River ==Thames==. The trains were made up of three carriages and driven by electric engines. The carriages were ==narrow== and had tiny windows just below the roof because <u>it was thought that</u> passengers would not want to look out at the tunnel walls. The line <u>was not without</u> its problems, mainly <u>caused by</u> an ==unreliable== power ==supply==. Although the City & South London Railway was a great technical ==achievement==, it did not <u>make a profit</u>. Then, in 1900, the Central London Railway, known as the 'Tuppenny ==Tube==', began operation using new electric locomotives. It was very popular and soon afterwards new railways and extensions were added to the growing tube network. By 1907, the heart of today's Underground system was <u>in place</u>.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| vocal advocates | 直言不讳的倡导者 | Amongst the most **vocal advocates** for a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
+| a confined space | 狭小空间; 受限空间 | steam locomotives could not be used in such **a confined space** | 0 |
+| a means of ... | 一种...的方法; ...的手段 | **a means of** transferring power from the generator to a moving train | 0 |
+| distance of ... | ... 的距离 | The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at Paddington to the edge of the City at Farringdon Street — a **distance of** almost 5 km. | 0 |
+| the edge of ... | ...的边缘 | to **the edge of** the City at Farringdon Street | 0 |
+| the heart of ... | ...的中心; ...的核心地带 | run trains into **the heart of** the City | 0 |
+| a solution to ... | ...的解决方案 | Amongst the most vocal advocates for **a solution to** London's traffic problems | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| run into ... | 驶入 ... | The GWR, aware that the new line would finally enable them to **run trains into** the heart of the City, invested almost £250,000 in the scheme. | 1 |
+| extend to ... | 延伸到 ... | The problem was partly that the existing underground lines formed a circuit around the centre of London and **extended to** the suburbs, but did not cross the capital's centre. | 1 |
+| result in ... | 导致 ... | Large deviations could happen, and they could **result in** one end of the tunnel not being usable. | 0 |
+| consist of ... | 由 ... 组成 | It **consisted of** a hollow drum, turned by means of a crank. | 1 |
+| advocate for ... | 倡导 ... | Amongst the most vocal **advocates for** a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
+| look out | 向外看 | The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to **look out** at the tunnel walls. | 0 |
+| have difficulty in ... | 在...方面有困难; 做...遇到困难 | The organisation **had difficulty in** raising the funding for such a radical and expensive scheme | 0 |
+| be driven by ... | 由 ... 驱动 | The trains were made up of three carriages and **driven by** electric engines. | 0 |
+| be added to ... | 被添加到...中; 增设到... | ventilation shafts **were added to** the tunnels | 0 |
+| be made up of ... | 由 ... 组成 | The trains were **made up of** three carriages and driven by electric engines. | 1 |
+| be fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
+| be laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
+| be full of ... | 充满 ... 的 | The area within consisted of poorly built, overcrowded slums and the streets were **full of** horse-drawn traffic. | 0 |
+| be not an option | 不是可行选择; 行不通 | The 'cut and cover' method of construction **was not an option** in this part of the capital | 0 |
+| be not without ... | 并非没有...; 也存在... | The line **was not without** its problems, mainly caused by an unreliable power supply | 0 |
+| gain support | 获得支持 | Pearson's ideas **gained support** amongst some businessmen | 0 |
+| make a profit | 盈利; 赚取利润 | Although the City & South London Railway was a great technical achievement, it did not **make a profit** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in place | 已就位的 | By 1907, the heart of today's Underground system was **in place**. | 0 |
+| at an astonishing rate | 以惊人的速度 | London's population grew **at an astonishing rate** | 0 |
+| on top of ... | 在 ... 上面 | A two-metre-deep layer of soil was laid **on top of** the tunnel and the road above rebuilt. | 0 |
+| by the end of ... | 到 ... 结束时 | **By the end of** the Metropolitan's first year of operation, 9.5 million journeys had been made. | 0 |
+| in the first half of ... | 在...的前半叶; 在...的前半段 | **In the first half of** the 1800s, London's population grew at an astonishing rate | 0 |
+| known as ... | 被称为 ... 的 | It was built just below street level using a technique **known as** 'cut and cover'. | 0 |
+| caused by ... | 由...引起的; 因...造成的 | The line was not without its problems, mainly **caused by** an unreliable power supply | 0 |
+| scheduled to ... | 原定要...; 按计划将... | Originally **scheduled to** be completed in 21 months, the construction of the underground line took three years | 0 |
+| even as ... | 正当...之时; 就在...的同时 | **Even as** the Metropolitan began operation, the first extensions to the line were being authorised | 0 |
+| more and more ... | 越来越 ... | In addition, the expansion of the overground railway network resulted in **more and more** passengers arriving in the capital. | 0 |
+| not least because of ... | 尤其是因为 ... | The organisation had difficulty in raising the funding for such a radical and expensive scheme, **not least because of** the critical articles printed by the press. | 0 |
+| aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
+| under the weight of ... | 在 ... 的重压下 | Objectors argued that the tunnels would collapse **under the weight of** traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| submit AAA to BBB | 向 BBB 提交 AAA | in 1851 he **submitted** a plan **to** Parliament | 0 |
+| enable AAA to BBB | 使 AAA 能够 BBB | aware that the new line would finally **enable** them **to** run trains into the heart of the City | 0 |
+| relocate AAA to BBB | 将 AAA 迁移到 BBB; 把 AAA 安置到 BBB | His idea was to **relocate** the poor workers who lived in the inner-city slums **to** newly constructed suburbs | 0 |
+| it is thought that ... | 人们认为...; 据认为... | because **it was thought that** passengers would not want to look out at the tunnel walls | 0 |
+| it is not until AAA that BBB | 直到 AAA 才 BBB | **It wasn't until** the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, **that** the world's first deep-level electric railway, the City & South London, became possible | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -94,62 +150,6 @@ Although the ==technology== to create these tunnels existed, steam locomotives c
 | supply                      | /səˈplaɪ/ | n. 供应量, 供给量, 储备; (军队或探险队等的)补给, 补给品; 提供, 补给, (接受)供应, **供给**<br><br>v. (尤指大量)供应, 供给, 提供 | n. an amount of something that is provided or available to be used<br>the things such as food, medicines, fuel, etc. that are needed by a group of people, for example an army or expedition<br>the act of supplying something; the fact of receiving something that is being supplied<br>v. to provide somebody/something with something that they need or want, especially in large quantities | sup-(在下, 向下), **pl(满, 全)**, y(连接字母)<br><br>把东西供给给人 | ensure a steady water **supply**                     | v. give, satisfy, contribute, provide, furnish, donate, bestow, grant<br>n. stock, provision, store, reserve, reservoir, stockpile, heap, pile<br>adj. substitute, stand-in, fill-in, locum, temporary, stopgap | n. Advances in agriculture increased the food supply.; Demand for skilled labour outstrips supply.; We ordered a month's supply of oil.; We cannot guarantee adequate supplies of raw materials.<br>Our supplies were running out.; food and medical supplies for refugees<br>the electricity/energy/gas supply; The storm disrupted the town's power supply.; A stroke is caused by disruption to the blood supply to the brain.; the supply of goods and services; a contract for the supply of timber<br>v. The company supplied sports equipment to schools.; The company supplied schools with sports equipment.; The well stopped supplying water for the village many years ago.; foods supplying our daily vitamin needs; This information was kindly supplied by the manufacturer.; Please supply your email address.; He was charged with intent to supply (= planning to sell) class A drugs. | 0   |
 | achievement             | /əˈtʃiːvmənt/ | n. **成就**, 成绩, 功绩; 达到, 完成; 成就(电子游戏完成挑战或过关后得到的奖励) | n. a thing that somebody has done successfully, especially using their own effort and skill<br>the act or process of achieving something<br>a reward that you can earn in some video games by completing a challenge or level | a-(到, 朝, 向), **chieve(头)**, -ment(行为, 结果)<br><br>努力获得的成就 | outstanding academic **achievements**          | n. attainment, triumph, reaching, gaining, winning, acquirement, procurement, realization | n. the greatest scientific achievement of the decade; sporting/artistic/academic achievements; It was a remarkable achievement for such a young player.; an outstanding achievement; This work is the crowning achievement (= the greatest achievement) of her career.; They were proud of their children's achievements.<br>the need to raise standards of academic/educational achievement; He won a lifetime achievement award for cinematography.; Even a small success gives you a sense of achievement (= a feeling of pride).<br>If you complete the game in less than twelve hours, you are awarded an achievement at the end. | 0   |
 | tube                  | /tjuːb/ | n. (金属, 塑料, 橡皮等制成的)管, 管子; **管状物**; (由软金属或塑料制成的带盖的, 盛膏状物的)软管; 一罐啤酒; 管状器官, 管, 道 | n. a long, hollow pipe made of metal, plastic, rubber, etc., through which liquids or gases move from one place to another<br>a hollow object in the shape of a pipe or tube<br>a long, narrow container made of soft metal or plastic, with a lid (= cover), used for holding thick liquids that can be forced out of it by pressing<br>a can of beer<br>a part inside the body that is like a tube in shape and through which air, liquid, etc. passes | 中空的管状物 | squeeze a **tube** of toothpaste              |  | n. He had to be fed through a feeding tube for several months.; She poured the liquid down the tube.<br>the cardboard tube from the centre of a toilet roll; I put the poster back into its tube.<br>a tube of toothpaste; a tube of glue<br>a tube of lager<br>bronchial tubes; The oesophagus is the tube leading from the throat to the stomach. | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| vocal advocates | 直言不讳的倡导者 | Amongst the most **vocal advocates** for a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
-| a confined space | 狭小空间; 受限空间 | steam locomotives could not be used in such **a confined space** | 0 |
-| a means of ... | 一种...的方法; ...的手段 | **a means of** transferring power from the generator to a moving train | 0 |
-| distance of ... | ... 的距离 | The company's plan was to construct an underground railway line from the Great Western Railway's (GWR) station at Paddington to the edge of the City at Farringdon Street — a **distance of** almost 5 km. | 0 |
-| the edge of ... | ...的边缘 | to **the edge of** the City at Farringdon Street | 0 |
-| the heart of ... | ...的中心; ...的核心地带 | run trains into **the heart of** the City | 0 |
-| a solution to ... | ...的解决方案 | Amongst the most vocal advocates for **a solution to** London's traffic problems | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| run into ... | 驶入 ... | The GWR, aware that the new line would finally enable them to **run trains into** the heart of the City, invested almost £250,000 in the scheme. | 1 |
-| extend to ... | 延伸到 ... | The problem was partly that the existing underground lines formed a circuit around the centre of London and **extended to** the suburbs, but did not cross the capital's centre. | 1 |
-| result in ... | 导致 ... | Large deviations could happen, and they could **result in** one end of the tunnel not being usable. | 0 |
-| consist of ... | 由 ... 组成 | It **consisted of** a hollow drum, turned by means of a crank. | 1 |
-| advocate for ... | 倡导 ... | Amongst the most vocal **advocates for** a solution to London's traffic problems was Charles Pearson, who worked as a solicitor for the City of London. | 1 |
-| look out | 向外看 | The carriages were narrow and had tiny windows just below the roof because it was thought that passengers would not want to **look out** at the tunnel walls. | 0 |
-| have difficulty in ... | 在...方面有困难; 做...遇到困难 | The organisation **had difficulty in** raising the funding for such a radical and expensive scheme | 0 |
-| be driven by ... | 由 ... 驱动 | The trains were made up of three carriages and **driven by** electric engines. | 0 |
-| be added to ... | 被添加到...中; 增设到... | ventilation shafts **were added to** the tunnels | 0 |
-| be made up of ... | 由 ... 组成 | The trains were **made up of** three carriages and driven by electric engines. | 1 |
-| be fitted with ... | 装有 ... 的 | Instead, the line used specially designed locomotives that were **fitted with** water tanks in which steam could be condensed. | 0 |
-| be laid on top of ... | 铺在 ... 上面的 | A two-metre-deep layer of soil was **laid on top of** the tunnel and the road above rebuilt. | 0 |
-| be full of ... | 充满 ... 的 | The area within consisted of poorly built, overcrowded slums and the streets were **full of** horse-drawn traffic. | 0 |
-| be not an option | 不是可行选择; 行不通 | The 'cut and cover' method of construction **was not an option** in this part of the capital | 0 |
-| be not without ... | 并非没有...; 也存在... | The line **was not without** its problems, mainly caused by an unreliable power supply | 0 |
-| gain support | 获得支持 | Pearson's ideas **gained support** amongst some businessmen | 0 |
-| make a profit | 盈利; 赚取利润 | Although the City & South London Railway was a great technical achievement, it did not **make a profit** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in place | 已就位的 | By 1907, the heart of today's Underground system was **in place**. | 0 |
-| at an astonishing rate | 以惊人的速度 | London's population grew **at an astonishing rate** | 0 |
-| on top of ... | 在 ... 上面 | A two-metre-deep layer of soil was laid **on top of** the tunnel and the road above rebuilt. | 0 |
-| by the end of ... | 到 ... 结束时 | **By the end of** the Metropolitan's first year of operation, 9.5 million journeys had been made. | 0 |
-| in the first half of ... | 在...的前半叶; 在...的前半段 | **In the first half of** the 1800s, London's population grew at an astonishing rate | 0 |
-| known as ... | 被称为 ... 的 | It was built just below street level using a technique **known as** 'cut and cover'. | 0 |
-| caused by ... | 由...引起的; 因...造成的 | The line was not without its problems, mainly **caused by** an unreliable power supply | 0 |
-| scheduled to ... | 原定要...; 按计划将... | Originally **scheduled to** be completed in 21 months, the construction of the underground line took three years | 0 |
-| even as ... | 正当...之时; 就在...的同时 | **Even as** the Metropolitan began operation, the first extensions to the line were being authorised | 0 |
-| more and more ... | 越来越 ... | In addition, the expansion of the overground railway network resulted in **more and more** passengers arriving in the capital. | 0 |
-| not least because of ... | 尤其是因为 ... | The organisation had difficulty in raising the funding for such a radical and expensive scheme, **not least because of** the critical articles printed by the press. | 0 |
-| aware that ... | 意识到 ... 的 | The GWR, **aware that** the new line would finally enable them to run trains into the heart of the City, invested almost £250,000 in the scheme. | 0 |
-| under the weight of ... | 在 ... 的重压下 | Objectors argued that the tunnels would collapse **under the weight of** traffic overhead, buildings would be shaken and passengers would be poisoned by the emissions from the train engines. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| submit AAA to BBB | 向 BBB 提交 AAA | in 1851 he **submitted** a plan **to** Parliament | 0 |
-| enable AAA to BBB | 使 AAA 能够 BBB | aware that the new line would finally **enable** them **to** run trains into the heart of the City | 0 |
-| relocate AAA to BBB | 将 AAA 迁移到 BBB; 把 AAA 安置到 BBB | His idea was to **relocate** the poor workers who lived in the inner-city slums **to** newly constructed suburbs | 0 |
-| it is thought that ... | 人们认为...; 据认为... | because **it was thought that** passengers would not want to look out at the tunnel walls | 0 |
-| it is not until AAA that BBB | 直到 AAA 才 BBB | **It wasn't until** the development of a reliable electric motor, and a means of transferring power from the generator to a moving train, **that** the world's first deep-level electric railway, the City & South London, became possible | 0 |
 
 # 同义改写
 

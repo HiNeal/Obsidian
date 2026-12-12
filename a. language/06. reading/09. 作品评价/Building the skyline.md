@@ -23,6 +23,53 @@ Chapter seven ==tackles== the 'bedrock myth', the assumption that the ==absence=
 Chapters eight and nine focus on the birth of Midtown and the building ==boom== of the 1920s. Chapter eight contains ==lengthy== discussions of urban economic theory that may <u>serve as</u> a distraction to readers primarily interested in New York. However, they would <u>be well-suited for</u> undergraduates learning about the economics of cities. In the next chapter, Barr considers two of the primary explanations for the building boom of the 1920s – the first being ==exuberance==, and the second being ==financing==. He uses data to <u>assess the viability of</u> these two explanations and finds that <u>supply and demand</u> factors explain much of the development of the 1920s; though it enabled the boom, cheap credit was not, he argues, the primary ==cause==.
 
 In the final chapter (chapter 10), Barr discusses another of his empirical papers that ==estimates== Manhattan land values from the mid-19th century to the present day. The data work that went into these estimations is particularly impressive. <u>Toward the end of</u> the chapter, Barr assesses 'whether skyscrapers are a cause or an effect of high land values'. He finds that changes in land values predict future building height, but the reverse is not true. The book ends with an ==epilogue==, in which Barr discusses the impact of climate change on the city and makes policy suggestions for New York going forward.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| limiting factor | 限制因素 | Later in the book, Barr makes the claim that the depth of bedrock was not a **limiting factor** for developers, as foundation costs were a small fraction of the cost of development. | 0 |
+| supply and demand | 供求关系; 供需 | finds that **supply and demand** factors explain much of the development of the 1920s | 0 |
+| a general audience | 普通大众; 一般读者 | it is probably more technical than would be preferred by **a general audience**. | 0 |
+| return on investment | 投资回报率 | In chapter five, Barr distinguishes between engineering height, economic height, and developer height – where engineering height is the tallest building that can be safely made at a given time, economic height is the height that is most efficient from society's point of view, and developer height is the actual height chosen by the developer, who is attempting to maximize **return on investment**. | 1 |
+| assumption that ... | ... 的设想 | Chapter seven tackles the 'bedrock myth', the **assumption that** the absence of bedrock close to the surface between Downtown and Midtown New York is the reason for skyscrapers not being built between the two urban centers. | 1 |
+| a compilation of ... | ...的汇编; ...的合集 | is **a compilation of** chapters commenting on different aspects of New York's urban development. | 0 |
+| the introduction of ... | ...的引入; ...的采用 | For example, **the introduction of** iron and steel skeletal frames made thick, load-bearing walls unnecessary | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| come through | 流露出来; 显现出来 | His love of the city **comes through** as he describes various fun facts | 0 |
+| serve as ... | 充当...; 起到...的作用 | urban economic theory that may **serve as** a distraction to readers primarily interested in New York. | 0 |
+| expand on ... | 展开详述 ... | The author **expands on** this idea in chapter four. | 1 |
+| distinguish between ... | 区分...; 辨别... | In chapter five, Barr **distinguishes between** engineering height, economic height, and developer height | 0 |
+| move on to ... | 接着转入...; 继而讨论... | He then **moves on to** a subterranean walking tour of the city | 0 |
+| set the stage for ... | 为 ... 做好铺垫 | Both chapters are informative and well researched and **set the stage for** the economic analysis that comes later in the book. | 0 |
+| assess the viability of ... | 评估...的可行性 | He uses data to **assess the viability of** these two explanations | 0 |
+| be located on ... | 位于 ... 之上的 | Most of these enclaves were **located on** the least valuable land, between the industries located on the waterfront and the wealthy neighborhoods bordering Central Park. | 0 |
+| be organized into ... | 被划分为...; 被编排成... | *Building the Skyline* **is organized into** two distinct parts. | 0 |
+| be well-suited for ... | 非常适合...; 很适合... | However, they would **be well-suited for** undergraduates learning about the economics of cities. | 0 |
+| make the claim that ... | 声称...; 提出...的主张 | Barr **makes the claim that** the depth of bedrock was not a limiting factor for developers | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| to the present | 直到现在 | In the final chapter (chapter 10), Barr discusses another of his empirical papers that estimates Manhattan land values from the mid-19th century **to the present** day. | 0 |
+| at first glance | 乍一看 | **At first glance**, it is not obvious why slum clearance would be limiting, while more expensive foundations would not. | 0 |
+| at a given time | 在特定时间; 在某一既定时间 | where engineering height is the tallest building that can be safely made **at a given time** | 0 |
+| in terms of ... | 就...而言; 从...方面来说 | analyzes their locations **in terms of** the amenities available in the area. | 0 |
+| compared to ... | 与...相比 | nor were they large **compared to** the overall cost of building a skyscraper. | 0 |
+| toward the end of ... | 在...接近尾声时; 快到...结束时 | **Toward the end of** the chapter, Barr assesses 'whether skyscrapers are a cause or an effect of high land values'. | 0 |
+| from ...'s point of view | 从...的角度来看; 站在...的立场上 | economic height is the height that is most efficient **from** society's **point of view** | 0 |
+| reversed | 被反转 | He finds that changes in land values predict future building height, but the **reverse** is not true. | 0 |
+| going forward | 今后 | The book ends with an epilogue, in which Barr discusses the impact of climate change on the city and makes policy suggestions for New York **going forward**. | 1 |
+| a small fraction of ... | 一小部分...; 仅占...的极小部分 | as foundation costs were **a small fraction of** the cost of development. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| enable AAA to BBB | 使 AAA 能够 BBB | which **enable** workers **to** dig down for considerable distances | 0 |
+| take AAA through BBB | 带 AAA 逐步了解 BBB | In *Building the Skyline*, Jason Barr **takes the reader through** a detailed history of New York City. | 0 |
+| impact of AAA on BBB | AAA 对 BBB 的影响 | The book ends with an epilogue, in which Barr discusses the **impact of climate change on** the city and makes policy suggestions for New York going forward. | 1 |
+| neither AAA nor BBB | 既不 AAA 也不 BBB | these costs were **neither** prohibitively high **nor** were they large compared to the overall cost of building a skyscraper. | 0 |
+| not only AAA, but also BBB | 不仅 AAA, 而且 BBB | Barr's thorough technological history discusses **not only** how caissons work, **but also** the dangers involved. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -102,53 +149,6 @@ In the final chapter (chapter 10), Barr discusses another of his empirical paper
 | cause                          | /kɔːz/ | n. **原因**, 起因; 理由, 动机, 缘故; (支持或为之奋斗的)事业, 目标, 思想; 诉讼案<br><br>v. 使发生, 造成, 引起, 导致<br><br>conj. 因为 | n. the person or thing that makes something happen<br>a reason for having particular feelings or behaving in a particular way<br>an organization or idea that people support or fight for<br>a case that goes to court<br>v. to make something happen, especially something bad or unpleasant; to make somebody do something<br>conj. because | 引起事情发生的原因 | likely **cause** of the explosion                    | n. source, reason, principle, case, root, origin, beginning(s), starting point<br>v. bring about, give rise to, be the cause of, lead to, result in, create, begin, produce | n. Unemployment is a major cause of poverty.; The report ignores the root cause of the problem.; Smoking is the leading cause of lung cancer.; Drinking and driving is one of the most common causes of traffic accidents.; It was impossible to determine the cause of death.; There was discussion about the fire and its likely cause.; He died of natural causes.; It is not easy to separate cause and effect in this situation.<br>There is no cause for concern.; The food was excellent—I had no cause for complaint.; If your child is absent without good cause (= a good reason), you may receive a warning from the school board.<br>Animal welfare campaigners raised £70 000 for their cause last year.; a good/worthy cause (= an organization that does good work, such as a charity); He dedicated his life to fighting for the Republican cause.; The donation is the biggest private gift to a humanitarian cause.; She has long championed the cause of civil liberties.<br>-<br>v. Do they know what caused the fire?; Are you causing trouble again?; Doctors say her condition is causing some concern.; Recently there have been several deaths caused by dangerous driving.; The drought is causing problems for many farmers.; The earthquake caused widespread damage to property.; The revelations caused some discomfort to the president.; The project is still causing him a lot of problems.; The poor harvest caused prices to rise sharply.; The bad weather is likely to cause people to stay away.<br>conj. - | 0   |
 | estimate                                   | /ˈestɪmeɪt/ /ˈestɪmət/ | v. 估计, 估价, **估算**<br><br>n. (对大小, 数量, 成本等的)估计, 估价; 估计的成本, 估价 | v. to form an idea of the cost, size, value, etc. of something, but without calculating it exactly<br>n. a judgement that you make without having the exact details or figures about the size, amount, cost, etc. of something<br>a statement of how much a piece of work will probably cost | **estim(估计, 价值)**, -ate(做, 使)<br><br>凭经验大致估算 | **estimate** energy consumption                   | v. roughly calculate, consider, approximate, make an estimate of, guess, evaluate, judge, gauge<br>n. rough calculation, approximation, estimation, educated/informed guess, rough guess, impression, approximate price/cost/value, estimated price/cost/value | v. to estimate the cost/value/number of something; The satellite will cost an estimated £400 million.; Police estimate the crowd at 30 000.; All variables can be estimated from the data.; The number of breeding pairs was estimated as the number of pairs building nests.; The deal is estimated to be worth around $1.5 million.; We estimated (that) it would cost about €5 000.; It is estimated (that) the project will last four years.; It is hard to estimate how many children have dyslexia.<br>n. to provide/obtain an estimate; I can give you a rough estimate of the amount of wood you will need.; What is the latest estimate of the number of chimpanzees in the wild?; official government estimates of traffic growth over the next decade; a ballpark estimate (= an approximate estimate); At least 5 000 people were killed, and that's a conservative estimate (= the real figure will be higher).; Using this index would produce a lower estimate for the rate of inflation.; The map is the best estimate from the data available.; Losses totalled $1.87 billion last year, according to estimates.<br>I asked a couple of local builders for estimates.; We got estimates from three firms and accepted the lowest.; Two companies submitted estimates for the work.; We'll send you an estimate for the repairs.; an estimate of £300 | 0   |
 | epilogue              | /ˈepɪlɒɡ/ | n. (剧本, 电影的)收场白, 尾声, **(书籍的)后记**, 跋 | n. a speech, etc. at the end of a play, book, or film that comments on or acts as a conclusion to what has happened | epi-(在…上, 靠近), **logue(说, 言; 学)**<br><br>故事结束后留下的尾声 | ends with an **epilogue**                    | n. afterword, postscript, PS, coda, codicil, appendix, tailpiece, supplement | n. Fortinbras speaks the epilogue in Shakespeare’s ‘Hamlet’. | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| limiting factor | 限制因素 | Later in the book, Barr makes the claim that the depth of bedrock was not a **limiting factor** for developers, as foundation costs were a small fraction of the cost of development. | 0 |
-| supply and demand | 供求关系; 供需 | finds that **supply and demand** factors explain much of the development of the 1920s | 0 |
-| a general audience | 普通大众; 一般读者 | it is probably more technical than would be preferred by **a general audience**. | 0 |
-| return on investment | 投资回报率 | In chapter five, Barr distinguishes between engineering height, economic height, and developer height – where engineering height is the tallest building that can be safely made at a given time, economic height is the height that is most efficient from society's point of view, and developer height is the actual height chosen by the developer, who is attempting to maximize **return on investment**. | 1 |
-| assumption that ... | ... 的设想 | Chapter seven tackles the 'bedrock myth', the **assumption that** the absence of bedrock close to the surface between Downtown and Midtown New York is the reason for skyscrapers not being built between the two urban centers. | 1 |
-| a compilation of ... | ...的汇编; ...的合集 | is **a compilation of** chapters commenting on different aspects of New York's urban development. | 0 |
-| the introduction of ... | ...的引入; ...的采用 | For example, **the introduction of** iron and steel skeletal frames made thick, load-bearing walls unnecessary | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| come through | 流露出来; 显现出来 | His love of the city **comes through** as he describes various fun facts | 0 |
-| serve as ... | 充当...; 起到...的作用 | urban economic theory that may **serve as** a distraction to readers primarily interested in New York. | 0 |
-| expand on ... | 展开详述 ... | The author **expands on** this idea in chapter four. | 1 |
-| distinguish between ... | 区分...; 辨别... | In chapter five, Barr **distinguishes between** engineering height, economic height, and developer height | 0 |
-| move on to ... | 接着转入...; 继而讨论... | He then **moves on to** a subterranean walking tour of the city | 0 |
-| set the stage for ... | 为 ... 做好铺垫 | Both chapters are informative and well researched and **set the stage for** the economic analysis that comes later in the book. | 0 |
-| assess the viability of ... | 评估...的可行性 | He uses data to **assess the viability of** these two explanations | 0 |
-| be located on ... | 位于 ... 之上的 | Most of these enclaves were **located on** the least valuable land, between the industries located on the waterfront and the wealthy neighborhoods bordering Central Park. | 0 |
-| be organized into ... | 被划分为...; 被编排成... | *Building the Skyline* **is organized into** two distinct parts. | 0 |
-| be well-suited for ... | 非常适合...; 很适合... | However, they would **be well-suited for** undergraduates learning about the economics of cities. | 0 |
-| make the claim that ... | 声称...; 提出...的主张 | Barr **makes the claim that** the depth of bedrock was not a limiting factor for developers | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| to the present | 直到现在 | In the final chapter (chapter 10), Barr discusses another of his empirical papers that estimates Manhattan land values from the mid-19th century **to the present** day. | 0 |
-| at first glance | 乍一看 | **At first glance**, it is not obvious why slum clearance would be limiting, while more expensive foundations would not. | 0 |
-| at a given time | 在特定时间; 在某一既定时间 | where engineering height is the tallest building that can be safely made **at a given time** | 0 |
-| in terms of ... | 就...而言; 从...方面来说 | analyzes their locations **in terms of** the amenities available in the area. | 0 |
-| compared to ... | 与...相比 | nor were they large **compared to** the overall cost of building a skyscraper. | 0 |
-| toward the end of ... | 在...接近尾声时; 快到...结束时 | **Toward the end of** the chapter, Barr assesses 'whether skyscrapers are a cause or an effect of high land values'. | 0 |
-| from ...'s point of view | 从...的角度来看; 站在...的立场上 | economic height is the height that is most efficient **from** society's **point of view** | 0 |
-| reversed | 被反转 | He finds that changes in land values predict future building height, but the **reverse** is not true. | 0 |
-| going forward | 今后 | The book ends with an epilogue, in which Barr discusses the impact of climate change on the city and makes policy suggestions for New York **going forward**. | 1 |
-| a small fraction of ... | 一小部分...; 仅占...的极小部分 | as foundation costs were **a small fraction of** the cost of development. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| enable AAA to BBB | 使 AAA 能够 BBB | which **enable** workers **to** dig down for considerable distances | 0 |
-| take AAA through BBB | 带 AAA 逐步了解 BBB | In *Building the Skyline*, Jason Barr **takes the reader through** a detailed history of New York City. | 0 |
-| impact of AAA on BBB | AAA 对 BBB 的影响 | The book ends with an epilogue, in which Barr discusses the **impact of climate change on** the city and makes policy suggestions for New York going forward. | 1 |
-| neither AAA nor BBB | 既不 AAA 也不 BBB | these costs were **neither** prohibitively high **nor** were they large compared to the overall cost of building a skyscraper. | 0 |
-| not only AAA, but also BBB | 不仅 AAA, 而且 BBB | Barr's thorough technological history discusses **not only** how caissons work, **but also** the dangers involved. | 0 |
 
 # 同义改写
 

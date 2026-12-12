@@ -15,6 +15,53 @@ The Banda Islands were ruled by local sultans who <u>insisted on maintaining</u>
 Then, in 1770, a Frenchman named Pierre Poivre successfully ==smuggled== nutmeg plants to safety in ==Mauritius==, an island off the coast of Africa. Some of these were later exported to the Caribbean where they ==thrived==, especially on the island of Grenada. Next, in 1778, a ==volcanic== eruption in the Banda region caused a ==tsunami== that <u>wiped out</u> half the nutmeg ==groves==. Finally, in 1809, the British returned to Indonesia and seized the Banda Islands <u>by force</u>. They returned the islands to the Dutch in 1817, <u>but not before transplanting</u> hundreds of nutmeg ==seedlings== to plantations in several locations across southern Asia. The Dutch nutmeg monopoly was over.
 
 Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New Guinea and Sri Lanka, and world nutmeg production <u>is estimated to</u> average between 10,000 and 12,000 tonnes per year.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| compromise settlement | 妥协性解决方案 | After decades of fighting for control of this tiny island, the Dutch and British arrived at a **compromise settlement**, the Treaty of Breda, in 1667. | 1 |
+| dominance of ... | 对...的支配地位; 对...的主导权 | The Arab-Venetian **dominance of** the trade finally ended in 1512 | 0 |
+| an obstacle to ... | ...的障碍; 阻碍...的因素 | There was only one **obstacle to** Dutch domination. | 0 |
+| a policy towards ... | 对...的政策 | maintaining a neutral trading **policy towards** foreign powers | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
+| split into ... | 分裂成 ... | When the fruit is ripe, this husk **splits into** two halves along a ridge running the length of the fruit. | 0 |
+| wipe out ... | 彻底摧毁...; 消灭... | caused a tsunami that **wiped out** half the nutmeg groves | 0 |
+| gain control of ... | 获得 ... 的控制权 | The Dutch quietly **gained control of** most of the shipping and trading of spices in Northern Europe. | 0 |
+| stop the spread of ... | 阻止 ... 的扩散 | Doctors were desperate for a way to **stop the spread of** this disease, and they decided nutmeg held the cure. | 0 |
+| secure one's hold over ... | 巩固对 ... 的控制 | The king **secured his hold over** the province. | 4 |
+| be ruled by ... | 受 ... 统治 | The Banda Islands were **ruled by** local sultans who insisted on maintaining a neutral trading policy towards foreign powers. | 0 |
+| be estimated to ... | 据估计...; 被估算为... | world nutmeg production **is estimated to** average between 10,000 and 12,000 tonnes | 0 |
+| be desperate for ... | 极度渴望 ... 的 | Doctors were **desperate for** a way to stop the spread of this disease, and they decided nutmeg held the cure. | 0 |
+| be intent on doing ... | 一心要做 ... 的 | She **is intent on** winning the race. | 3 |
+| be under the control of ... | 处于...的控制之下; 受...管辖 | **was under the control of** the British | 0 |
+| insist on doing ... | 坚持做... | who **insisted on maintaining** a neutral trading policy | 0 |
+| spare no expense | 不惜花费 | Everybody wanted nutmeg, and many were willing to **spare no expense** to have it. | 3 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 作为回报; 继而; 反过来 | they would **in turn** give Britain a distant and much less valuable island | 0 |
+| by force | 以武力; 强行 | seized the Banda Islands **by force** | 0 |
+| in danger of ... | 有 ... 危险的 | Always **in danger of** competition from neighbouring Spain, the Portuguese began subcontracting their spice distribution to Dutch traders. | 0 |
+| by the end of ... | 到...末为止 | **by the end of** the 16th century | 0 |
+| in control of ... | 控制着...; 掌管... | Once securely **in control of** the Bandas | 0 |
+| off the coast of ... | 在 ... 近海 | Then, in 1770, a Frenchman named Pierre Poivre successfully smuggled nutmeg plants to safety in Mauritius, an island **off the coast of** Africa. | 0 |
+| based in ... | 总部设在...的; 驻扎在...的 | to merchants **based in** Venice | 0 |
+| surrounded by ... | 被...环绕; 周围是... | **surrounded by** a lacy red or crimson covering | 0 |
+| native to ... | 原产于 ... 的 | The nutmeg tree, Myristica fragrans, is a large evergreen tree **native to** Southeast Asia. | 0 |
+| better known as ... | 更广为人知的是...; 俗称... | a trading corporation **better known as** the Dutch East India Company | 0 |
+| the largest in the world | 全球规模最大 | Profits began to flow into the Netherlands, and the Dutch commercial fleet swiftly grew into one of **the largest in the world**. | 0 |
+| but not before doing ... | 不过在此之前先...; 直到做了...之后才... | **but not before transplanting** hundreds of nutmeg seedlings | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| which is how ... | 这正是...如何发生的; 这就是...的由来 | **which is how** New Amsterdam became New York | 0 |
+| there is no chance ... | 不可能...; 毫无...的可能 | to make sure **there was no chance** a fertile seed which could be grown elsewhere would leave the islands | 0 |
+| concentrate AAA into BBB | 将AAA集中到BBB中 | They **concentrated** all nutmeg production **into** a few easily guarded areas | 0 |
+| the former AAA, the latter BBB | 前者 AAA, 后者 BBB | These are the sources of the two spices nutmeg and mace, **the former** being produced from the dried seed and **the latter** from the aril. | 0 |
+
 # 单词
 
 | 单词           | 音标                              | 释义                                                                                                                                                             | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 记忆                                                                | 语块                                             | 同义词                                                                                                                                                                                                                                                            | 例句 | 评分  |
@@ -87,53 +134,6 @@ Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New G
 | transplant   | /trænsˈplɑːnt/ /ˈtrænsplɑːnt/   | v. 移植(器官, 皮肤等); **移栽**, 移种, 移植(植物); 使迁移, 使移居<br><br>n. (器官等的)移植; 移植器官                                                                                          | v. to take an organ, skin, etc. from one person, animal, part of the body, etc. and put it into or onto another<br>to move a growing plant and plant it somewhere else<br>to move somebody/something to a different place or environment<br>n. a medical operation in which a damaged organ, etc. is replaced with one from another person<br>an organ, etc. that is used in a transplant operation                                                                                                                                                                                                                                                         | trans-(横过, 越过), **plant(种植)**<br><br>把器官移植到另一个人身上                 | **transplanting** nutmeg seedlings             | v. transfer, replant, graft, transport, move, remove, shift, convey                                                                                                                                                                                            | v. Surgeons have successfully transplanted a liver into a four-year-old boy.; Patients often reject transplanted organs.; Organs are transplanted from donors into patients who need them.<br>The Dutch successfully transplanted trees to the East Indies.<br>Japanese production methods have been transplanted into some British factories.<br>n. to have a heart transplant; a transplant operation; a shortage of suitable kidneys for transplant<br>There is always a chance that the body will reject the transplant. | 0   |
 | seedling     | /ˈsiːdlɪŋ/                      | n. 秧苗, 籽苗, **幼苗**                                                                                                                                                  | n. a young plant that has grown from a seed                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | **seed(种子)**, -ling(小, 幼小)<br><br>刚从土里钻出来的小苗                      | nurture young plant **seedlings**              |                                                                                                                                                                                                                                                                | n. tomato seedlings | 4   |
 | estimate     | /ˈestɪmeɪt/ /ˈestɪmət/          | v. **估计**, 估价, 估算<br><br>n. (对大小, 数量, 成本等的)估计, 估价; 估计的成本, 估价                                                                                                   | v. to form an idea of the cost, size, value, etc. of something, but without calculating it exactly<br>n. a judgement that you make without having the exact details or figures about the size, amount, cost, etc. of something<br>a statement of how much a piece of work will probably cost                                                                                                                                                                                                                                                                                                                                                                | **estim(估计, 价值)**, -ate(做, 使)<br><br>凭经验大致估算                      | **estimate** energy consumption                | v. roughly calculate, consider, approximate, make an estimate of, guess, evaluate, judge, gauge<br>n. rough calculation, approximation, estimation, educated/informed guess, rough guess, impression, approximate price/cost/value, estimated price/cost/value | v. to estimate the cost/value/number of something; The satellite will cost an estimated £400 million.; Police estimate the crowd at 30 000.; All variables can be estimated from the data.; The number of breeding pairs was estimated as the number of pairs building nests.; The deal is estimated to be worth around $1.5 million.; We estimated (that) it would cost about €5 000.; It is estimated (that) the project will last four years.; It is hard to estimate how many children have dyslexia.<br>n. to provide/obtain an estimate; I can give you a rough estimate of the amount of wood you will need.; What is the latest estimate of the number of chimpanzees in the wild?; official government estimates of traffic growth over the next decade; a ballpark estimate (= an approximate estimate); At least 5 000 people were killed, and that's a conservative estimate (= the real figure will be higher).; Using this index would produce a lower estimate for the rate of inflation.; The map is the best estimate from the data available.; Losses totalled $1.87 billion last year, according to estimates.<br>I asked a couple of local builders for estimates.; We got estimates from three firms and accepted the lowest.; Two companies submitted estimates for the work.; We'll send you an estimate for the repairs.; an estimate of £300 | 2   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| compromise settlement | 妥协性解决方案 | After decades of fighting for control of this tiny island, the Dutch and British arrived at a **compromise settlement**, the Treaty of Breda, in 1667. | 1 |
-| dominance of ... | 对...的支配地位; 对...的主导权 | The Arab-Venetian **dominance of** the trade finally ended in 1512 | 0 |
-| an obstacle to ... | ...的障碍; 阻碍...的因素 | There was only one **obstacle to** Dutch domination. | 0 |
-| a policy towards ... | 对...的政策 | maintaining a neutral trading **policy towards** foreign powers | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| take over | 接管 | The mines were therefore **taken over** by the government, which guarded and periodically flooded them to prevent theft. | 3 |
-| split into ... | 分裂成 ... | When the fruit is ripe, this husk **splits into** two halves along a ridge running the length of the fruit. | 0 |
-| wipe out ... | 彻底摧毁...; 消灭... | caused a tsunami that **wiped out** half the nutmeg groves | 0 |
-| gain control of ... | 获得 ... 的控制权 | The Dutch quietly **gained control of** most of the shipping and trading of spices in Northern Europe. | 0 |
-| stop the spread of ... | 阻止 ... 的扩散 | Doctors were desperate for a way to **stop the spread of** this disease, and they decided nutmeg held the cure. | 0 |
-| secure one's hold over ... | 巩固对 ... 的控制 | The king **secured his hold over** the province. | 4 |
-| be ruled by ... | 受 ... 统治 | The Banda Islands were **ruled by** local sultans who insisted on maintaining a neutral trading policy towards foreign powers. | 0 |
-| be estimated to ... | 据估计...; 被估算为... | world nutmeg production **is estimated to** average between 10,000 and 12,000 tonnes | 0 |
-| be desperate for ... | 极度渴望 ... 的 | Doctors were **desperate for** a way to stop the spread of this disease, and they decided nutmeg held the cure. | 0 |
-| be intent on doing ... | 一心要做 ... 的 | She **is intent on** winning the race. | 3 |
-| be under the control of ... | 处于...的控制之下; 受...管辖 | **was under the control of** the British | 0 |
-| insist on doing ... | 坚持做... | who **insisted on maintaining** a neutral trading policy | 0 |
-| spare no expense | 不惜花费 | Everybody wanted nutmeg, and many were willing to **spare no expense** to have it. | 3 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in turn | 作为回报; 继而; 反过来 | they would **in turn** give Britain a distant and much less valuable island | 0 |
-| by force | 以武力; 强行 | seized the Banda Islands **by force** | 0 |
-| in danger of ... | 有 ... 危险的 | Always **in danger of** competition from neighbouring Spain, the Portuguese began subcontracting their spice distribution to Dutch traders. | 0 |
-| by the end of ... | 到...末为止 | **by the end of** the 16th century | 0 |
-| in control of ... | 控制着...; 掌管... | Once securely **in control of** the Bandas | 0 |
-| off the coast of ... | 在 ... 近海 | Then, in 1770, a Frenchman named Pierre Poivre successfully smuggled nutmeg plants to safety in Mauritius, an island **off the coast of** Africa. | 0 |
-| based in ... | 总部设在...的; 驻扎在...的 | to merchants **based in** Venice | 0 |
-| surrounded by ... | 被...环绕; 周围是... | **surrounded by** a lacy red or crimson covering | 0 |
-| native to ... | 原产于 ... 的 | The nutmeg tree, Myristica fragrans, is a large evergreen tree **native to** Southeast Asia. | 0 |
-| better known as ... | 更广为人知的是...; 俗称... | a trading corporation **better known as** the Dutch East India Company | 0 |
-| the largest in the world | 全球规模最大 | Profits began to flow into the Netherlands, and the Dutch commercial fleet swiftly grew into one of **the largest in the world**. | 0 |
-| but not before doing ... | 不过在此之前先...; 直到做了...之后才... | **but not before transplanting** hundreds of nutmeg seedlings | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| which is how ... | 这正是...如何发生的; 这就是...的由来 | **which is how** New Amsterdam became New York | 0 |
-| there is no chance ... | 不可能...; 毫无...的可能 | to make sure **there was no chance** a fertile seed which could be grown elsewhere would leave the islands | 0 |
-| concentrate AAA into BBB | 将AAA集中到BBB中 | They **concentrated** all nutmeg production **into** a few easily guarded areas | 0 |
-| the former AAA, the latter BBB | 前者 AAA, 后者 BBB | These are the sources of the two spices nutmeg and mace, **the former** being produced from the dried seed and **the latter** from the aril. | 0 |
 
 # 同义改写
 

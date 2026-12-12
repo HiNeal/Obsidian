@@ -15,6 +15,57 @@ D The ==fusion== of tradition of the European kind with something more specifica
 E So while it may seem narrow for Britain to <u>reduce Australian art to</u> the genre of landscape, <u>there can be little denying that</u> British landscape painting is still relevant to a current generation of Australian ==practitioners==, however indirectly. Visitors to the exhibition ==encounter== Australian ==Aboriginal== art first, the idea being that these works ==warrant== a ==prominent== position because they were 'first'. Over the last couple of decades, London has ==hosted== many successful exhibitions of Aboriginal art in smaller spaces, but for Soriano, Australia <u>represents an opportunity to</u> place such art in a broader context, with new relationships to the art of the ==settlers== and white Australia. 'One of the reasons landscape makes sense as being the right theme was because Aboriginal art started in and on the landscape,' she says. 'The exhibition is a beautiful ==meshing== of the two different kinds of art, that allowed me to bring them together comfortably and honestly within this theme. It was important for me to present ==Indigenous== art to audiences, and I felt it was most ==authentic== that it was seen as part of Australian art history, rather than a separate area with a world of its own.'
 
 F Meanwhile, Australian critic Mendelssohn also points out that London is increasingly less important to today's generation of artists, and this somewhat ==weakens== the ==ceremony== surrounding the exhibition in London. 'China is the most important art market in the world,' she says. 'If you've made it in Shanghai, you've made it. The world has changed. My students in Australia, who come from all over the world, really want to see Venice Biennale and Art Basel, but they're less interested in going to London. When I was growing up, London was the ==destination==, and then when I was at university all the smart young things wanted to go to New York,' she added. 'Now they want to go everywhere. <u>There's no such thing as</u> the centre and the ==periphery== like there used to be. It's much more complicated.'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| the greats | 伟大人物 | Included in the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to **the greats** of the 20th century, culminating with the current generation of Australian artists. | 1 |
+| formative years | 成长期; 形成时期 | during Australian art's **formative years** | 0 |
+| devotion to ... | 对...的热爱; 对...的专注 | reflect Britain's **devotion to** the beloved landscape | 0 |
+| concern over ... | 对...的担忧; 对...的关切 | while Mendelssohn's **concern over** the exhibition's conventional selection is valid | 0 |
+| suggestion that ... | 认为 ... 的看法 | To consider it condescending is perhaps too strong, but for Joanna Mendelssohn, an Australian critic and Associate Professor at the University of NSW's College of Fine Arts (COFA), there is a **suggestion that** British artistic values have directed this exhibition, rather than allowing Australia the freedom to demonstrate its maturity. | 1 |
+| attitude towards ... | 对...的态度 | hints at a telling **attitude towards** Australian art | 0 |
+| acknowledgment of ... | 对...的认可; 对...的致敬 | It is his **acknowledgment of** landscape (or seascape) tradition | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hint at ... | 暗示...; 隐晦指出... | criticism that **hints at** a telling attitude towards Australian art | 0 |
+| embark on ... | 着手 ... | But he didn't want to just **embark on** borrowing imagery from elsewhere. | 1 |
+| insist on ... | 坚持 ... | In reviewing Australia, the British **insisted on** looking at the genre of landscape painting. | 0 |
+| result in ... | 导致...; 结果是... | this **results in** a flexible, wide-ranging notion of landscape. | 0 |
+| agree with ... | 赞同 ... | This exhibition promises to chart the evolution of a nation through its art, but not everyone **agrees with** the reasons behind the choice of artwork. | 0 |
+| make sense as | 作为 ... 是合理的 | Over the last couple of decades, London has hosted many successful exhibitions of Aboriginal art in smaller spaces, but for Soriano, Australia represents an opportunity to place such art in a broader context, with new relationships to the art of the settlers and white Australia. 'One of the reasons landscape **makes sense as** being the right theme was because Aboriginal art started in and on the landscape,' she says. 'The exhibition is a beautiful meshing of the two different kinds of art, that allowed me to bring them together comfortably and honestly within this theme. | 0 |
+| give rise to ... | 引起 ... | B But this landmark exhibition **gives rise to** some questions, and perhaps problems, regarding Britain's relationship with its former colony. | 0 |
+| represent an opportunity to ... | 提供了...的机会; 成为...的契机 | Australia **represents an opportunity to** place such art in a broader context | 0 |
+| place ... in a broader context | 把 ... 置于更广阔的背景中 | Over the last couple of decades, London has hosted many successful exhibitions of Aboriginal art in smaller spaces, but for Soriano, Australia represents an opportunity to **place such art in a broader context**, with new relationships to the art of the settlers and white Australia. 'One of the reasons landscape makes sense as being the right theme was because Aboriginal art started in and on the landscape,' she says. 'The exhibition is a beautiful meshing of the two different kinds of art, that allowed me to bring them together comfortably and honestly within this theme. | 0 |
+| be seen as ... | 被视为...; 被看作... | the Academy could **be seen as** inviting criticism | 0 |
+| be included in ... | 被纳入 ... | **Included in** the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to the greats of the 20th century, culminating with the current generation of Australian artists. | 0 |
+| be evident in ... | 在 ... 中显而易见的 | "Certainly the influence of English, French, or German art is much more **evident in** the early periods, in the early 1800s to mid-1800s," she says. | 0 |
+| be crucial to ... | 对...至关重要 | and often personal, **is crucial to** the exhibition | 0 |
+| be relevant to ... | 与 ... 相关的 | E So while it may seem narrow for Britain to reduce Australian art to the genre of landscape, there can be little denying that British landscape painting is still **relevant to** a current generation of Australian practitioners, however indirectly. | 0 |
+| take shape | 成形; 形成 | before its own character and idiosyncrasies **took shape**. | 0 |
+| warrant a prominent position | 理应占据显著地位 | Visitors to the exhibition encounter Australian Aboriginal art first, the idea being that these works **warrant a prominent position** because they were 'first'. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| by comparison | 相比之下 | By choosing a style of painting at which British artists excel, the Academy could be seen as inviting criticism that hints at a telling attitude towards Australian art **by comparison**. | 0 |
+| within the boundaries of ... | 在...的范围内; 在...的界限内 | albeit **within the boundaries of** landscape. | 0 |
+| colored by ... | 带有...色彩的; 受...影响的 | landscape (or seascape) tradition, **colored by** Gladwell's own individualism. | 0 |
+| dating from ... | 追溯到...; 始于... | **dating from** the earliest days of colonial art | 0 |
+| associated with ... | 与...相关的; 与...相联系的 | develops a real distinctiveness, **associated with** the landscape and the light. | 0 |
+| culminating with ... | 以 ... 告终的 | Included in the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to the greats of the 20th century, **culminating with** the current generation of Australian artists. | 0 |
+| a range of ... | 一系列...; 多种... | Included in the exhibition are **a range of** artists and styles | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| reduce AAA to BBB | 把AAA简化为BBB; 将AAA归结为BBB | for Britain to **reduce** Australian art **to** the genre of landscape | 0 |
+| fusion of AAA with BBB | AAA 与 BBB 的融合 | D The **fusion of tradition of the European kind with** something more specifically Australian, and often personal, is crucial to the exhibition, and extends particularly to some of the more contemporary artists involved. | 1 |
+| it appeared to AAA that BBB | 在 AAA 看来似乎 BBB | Since the landscape is a very strong British artistic theme, **it appeared to her that** when the British looked to the art of a former colony, there was a tendency for them to think that those colonies would continue to be like the British themselves. | 0 |
+| there is no such thing as ... | 不存在所谓的...; 根本没有...这回事 | **There's no such thing as** the centre and the periphery like there used to be. | 0 |
+| it is hardly surprising that ... | ...也就不足为奇了; 难怪... | **It is hardly surprising**, then, **that** this results in a flexible, wide-ranging notion of landscape. | 0 |
+| there is a tendency for AAA to BBB | AAA倾向于BBB; AAA有做BBB的趋势 | **there was a tendency for** them **to** think that those colonies would continue to be like the British themselves. | 0 |
+| there can be little denying that ... | 不可否认...; 毫无疑问... | **there can be little denying that** British landscape painting is still relevant to a current generation of Australian practitioners | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -73,57 +124,6 @@ F Meanwhile, Australian critic Mendelssohn also points out that London is increa
 | ceremony                    | /ˈserəməni/ | n. 典礼, **仪式**; 礼节, 礼仪, 礼貌 | n. a public or religious occasion that includes a series of formal or traditional actions<br>formal behaviour; traditional actions and words used on particular formal occasions | **cere(敬神, 礼仪)**, -mony(状态, 仪式)<br><br>隆重仪式上进行的典礼 | annual commencement **ceremony**               | n. rite, service, pomp, ritual, ceremonial, observance, sacrament, liturgy | n. More than 1 000 people attended the ceremony.; an awards/opening ceremony; a wedding/marriage/graduation ceremony; a religious/civil ceremony; The priest had travelled from Australia to perform the ceremony.; She was last seen in public at the closing ceremony of the Commonwealth Games; Who officiated at the ceremony?; They were married in a simple ceremony.; The villagers held a memorial ceremony for those who lost their lives in the war.; There will be a special ceremony to mark the 60th anniversary of the battle.<br>The royal guests were welcomed with pomp and ceremony. | 0   |
 | destination     | /ˌdestɪˈneɪʃn/ | n. **目的地**, 终点<br><br>adj. 作为目的地的(旅馆, 商店, 饭店等) | n. a place to which somebody/something is going or being sent<br>adj. a hotel, store, etc. that people will make a special trip to visit | de-(一再等加强意义), **stin(站立)**, -ation(行为, 结果)<br><br>旅途要到达的目的地 | reach one's final holiday **destination**    | n. journey's end, end of the line, landing place, point of disembarkation, terminus, station, stop, stopping place | n. popular tourist/holiday destinations like the Bahamas; to arrive at/reach your destination; Our luggage was checked all the way through to our final destination.<br>adj. Sun Valley Lodge was the first destination ski resort in the US. | 3   |
 | periphery          | /pəˈrɪfəri/ | n. **边缘**, 周围, 外围; 次要部分, 次要活动, 边缘 | n. the outer edge of a particular area<br>the less important part of something, for example of a particular activity or of a social or political group | peri-(四周, 近), **pher(带, 携带)**, -y(名词后缀)<br><br>边缘的外围 | the **periphery** of society                    | n. edge, outer edge, margin, fringe, boundary, border, perimeter, circumference | n. industrial development on the periphery of the town; The condition makes it difficult for patients to see objects at the periphery of their vision.; Extensive new planting is taking place around the periphery of the site.<br>minor parties on the periphery of American politics | 2 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| the greats | 伟大人物 | Included in the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to **the greats** of the 20th century, culminating with the current generation of Australian artists. | 1 |
-| formative years | 成长期; 形成时期 | during Australian art's **formative years** | 0 |
-| devotion to ... | 对...的热爱; 对...的专注 | reflect Britain's **devotion to** the beloved landscape | 0 |
-| concern over ... | 对...的担忧; 对...的关切 | while Mendelssohn's **concern over** the exhibition's conventional selection is valid | 0 |
-| suggestion that ... | 认为 ... 的看法 | To consider it condescending is perhaps too strong, but for Joanna Mendelssohn, an Australian critic and Associate Professor at the University of NSW's College of Fine Arts (COFA), there is a **suggestion that** British artistic values have directed this exhibition, rather than allowing Australia the freedom to demonstrate its maturity. | 1 |
-| attitude towards ... | 对...的态度 | hints at a telling **attitude towards** Australian art | 0 |
-| acknowledgment of ... | 对...的认可; 对...的致敬 | It is his **acknowledgment of** landscape (or seascape) tradition | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| hint at ... | 暗示...; 隐晦指出... | criticism that **hints at** a telling attitude towards Australian art | 0 |
-| embark on ... | 着手 ... | But he didn't want to just **embark on** borrowing imagery from elsewhere. | 1 |
-| insist on ... | 坚持 ... | In reviewing Australia, the British **insisted on** looking at the genre of landscape painting. | 0 |
-| result in ... | 导致...; 结果是... | this **results in** a flexible, wide-ranging notion of landscape. | 0 |
-| agree with ... | 赞同 ... | This exhibition promises to chart the evolution of a nation through its art, but not everyone **agrees with** the reasons behind the choice of artwork. | 0 |
-| make sense as | 作为 ... 是合理的 | Over the last couple of decades, London has hosted many successful exhibitions of Aboriginal art in smaller spaces, but for Soriano, Australia represents an opportunity to place such art in a broader context, with new relationships to the art of the settlers and white Australia. 'One of the reasons landscape **makes sense as** being the right theme was because Aboriginal art started in and on the landscape,' she says. 'The exhibition is a beautiful meshing of the two different kinds of art, that allowed me to bring them together comfortably and honestly within this theme. | 0 |
-| give rise to ... | 引起 ... | B But this landmark exhibition **gives rise to** some questions, and perhaps problems, regarding Britain's relationship with its former colony. | 0 |
-| represent an opportunity to ... | 提供了...的机会; 成为...的契机 | Australia **represents an opportunity to** place such art in a broader context | 0 |
-| place ... in a broader context | 把 ... 置于更广阔的背景中 | Over the last couple of decades, London has hosted many successful exhibitions of Aboriginal art in smaller spaces, but for Soriano, Australia represents an opportunity to **place such art in a broader context**, with new relationships to the art of the settlers and white Australia. 'One of the reasons landscape makes sense as being the right theme was because Aboriginal art started in and on the landscape,' she says. 'The exhibition is a beautiful meshing of the two different kinds of art, that allowed me to bring them together comfortably and honestly within this theme. | 0 |
-| be seen as ... | 被视为...; 被看作... | the Academy could **be seen as** inviting criticism | 0 |
-| be included in ... | 被纳入 ... | **Included in** the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to the greats of the 20th century, culminating with the current generation of Australian artists. | 0 |
-| be evident in ... | 在 ... 中显而易见的 | "Certainly the influence of English, French, or German art is much more **evident in** the early periods, in the early 1800s to mid-1800s," she says. | 0 |
-| be crucial to ... | 对...至关重要 | and often personal, **is crucial to** the exhibition | 0 |
-| be relevant to ... | 与 ... 相关的 | E So while it may seem narrow for Britain to reduce Australian art to the genre of landscape, there can be little denying that British landscape painting is still **relevant to** a current generation of Australian practitioners, however indirectly. | 0 |
-| take shape | 成形; 形成 | before its own character and idiosyncrasies **took shape**. | 0 |
-| warrant a prominent position | 理应占据显著地位 | Visitors to the exhibition encounter Australian Aboriginal art first, the idea being that these works **warrant a prominent position** because they were 'first'. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| by comparison | 相比之下 | By choosing a style of painting at which British artists excel, the Academy could be seen as inviting criticism that hints at a telling attitude towards Australian art **by comparison**. | 0 |
-| within the boundaries of ... | 在...的范围内; 在...的界限内 | albeit **within the boundaries of** landscape. | 0 |
-| colored by ... | 带有...色彩的; 受...影响的 | landscape (or seascape) tradition, **colored by** Gladwell's own individualism. | 0 |
-| dating from ... | 追溯到...; 始于... | **dating from** the earliest days of colonial art | 0 |
-| associated with ... | 与...相关的; 与...相联系的 | develops a real distinctiveness, **associated with** the landscape and the light. | 0 |
-| culminating with ... | 以 ... 告终的 | Included in the exhibition are a range of artists and styles, dating from the earliest days of colonial art and progressing through expressionism and modernism to the greats of the 20th century, **culminating with** the current generation of Australian artists. | 0 |
-| a range of ... | 一系列...; 多种... | Included in the exhibition are **a range of** artists and styles | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| reduce AAA to BBB | 把AAA简化为BBB; 将AAA归结为BBB | for Britain to **reduce** Australian art **to** the genre of landscape | 0 |
-| fusion of AAA with BBB | AAA 与 BBB 的融合 | D The **fusion of tradition of the European kind with** something more specifically Australian, and often personal, is crucial to the exhibition, and extends particularly to some of the more contemporary artists involved. | 1 |
-| it appeared to AAA that BBB | 在 AAA 看来似乎 BBB | Since the landscape is a very strong British artistic theme, **it appeared to her that** when the British looked to the art of a former colony, there was a tendency for them to think that those colonies would continue to be like the British themselves. | 0 |
-| there is no such thing as ... | 不存在所谓的...; 根本没有...这回事 | **There's no such thing as** the centre and the periphery like there used to be. | 0 |
-| it is hardly surprising that ... | ...也就不足为奇了; 难怪... | **It is hardly surprising**, then, **that** this results in a flexible, wide-ranging notion of landscape. | 0 |
-| there is a tendency for AAA to BBB | AAA倾向于BBB; AAA有做BBB的趋势 | **there was a tendency for** them **to** think that those colonies would continue to be like the British themselves. | 0 |
-| there can be little denying that ... | 不可否认...; 毫无疑问... | **there can be little denying that** British landscape painting is still relevant to a current generation of Australian practitioners | 0 |
 
 # 同义改写
 

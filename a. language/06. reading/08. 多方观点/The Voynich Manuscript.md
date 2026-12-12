@@ -11,6 +11,46 @@
 (E) Many are convinced that the Voynich manuscript is not a ==hoax==. For how could a medieval hoaxer create so many <u>tell-tale signs of</u> a message from random nonsense? Yet even this has been challenged in new research by Rugg. Using a system first published by the Italian mathematician Girolamo Cardano in 1150, in which a specially constructed ==grille== is used to pick out symbols from a table, Rugg found he could rapidly generate text with many of the basic traits of the Voynich manuscript. Publishing his results in 2004, Rugg stresses that he had not <u>set out to</u> prove the manuscript a hoax. “I simply demonstrated that it is ==feasible== to hoax something this complex in a few months,” he says.
 
 (F) ==Inevitably==, others <u>beg to differ</u>. Some scholars, such as Zandbergen, still suspect the text has <u>genuine meaning</u>, though believe it may never be ==decipherable==. Others, such as Churchill, have suggested that the ==sheer== ==weirdness== of the illustrations and text ==hints== at an author who had <u>lost touch with</u> reality. <u>What is clear is that</u> the book-sized manuscript, kept <u>under lock and key</u> at Yale University, has <u>lost none of</u> its ==fascination==. “Many <u>derive great intellectual pleasure from</u> solving puzzles,” says Rugg. “The Voynich manuscript is as challenging a puzzle <u>as anyone could ask for</u>.”
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| genuine meaning | 真实的含义 | Some scholars, such as Zandbergen, still suspect the text has **genuine meaning** | 0 |
+| wishful thinking | 一厢情愿的想法 | Newbold had fallen victim to **wishful thinking** | 0 |
+| the key to ... | 解开...的钥匙; ...的关键 | claimed to have found **the key to** the cipher system | 0 |
+| a measure of ... | 对...的衡量; 某种程度的... | (**a measure of** the rate of transfer of information) | 0 |
+| tell-tale signs of ... | ...的显而易见迹象; ...的蛛丝马迹 | create so many **tell-tale signs of** a message | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| hint at ... | 暗示; 隐约表明 | the drawings **hint at** esoteric knowledge | 0 |
+| beg to differ | 恕不认同; 不敢苟同 | Inevitably, others **beg to differ**. | 0 |
+| set out to ... | 着手做...; 试图... | he had not **set out to** prove the manuscript a hoax | 0 |
+| lose none of ... | 丝毫不减 ... | the manuscript has **lost none of** its fascination | 0 |
+| make sense of ... | 理解; 弄懂... | devoted to **making sense of** the contents of the manuscript | 0 |
+| fall victim to ... | 成为...的受害者; 陷入... | Newbold had **fallen victim to** wishful thinking | 0 |
+| lose touch with ... | 与...失去联系; 脱离... | an author who had **lost touch with** reality | 0 |
+| defy the efforts of ... | 令...束手无策; 使...徒劳无功 | has continued to **defy the efforts of** world-class experts | 0 |
+| be home to ... | 是...的所在地; 拥有... | The starkly modern Beinecke Library at Yale University **is home to** some of the most valuable books | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| as a whole | 总体上; 作为一个整体 | advance our understanding of the manuscript **as a whole** | 0 |
+| accompanied by ... | 伴随着...; 附有... | human figures, **accompanied by** a script that looks like some form of shorthand | 0 |
+| consistent with ... | 与...一致的; 符合...的 | rather than random nonsense, **consistent with** the existence of some underlying natural language | 0 |
+| a host of ... | 大量的 ... | his “decoding” methods produced **a host of** possible interpretations | 0 |
+| under lock and key | 被锁起来; 严密保管地 | kept **under lock and key** at Yale University | 0 |
+| ...-odd | ... 多 | containing **240-odd** pages of drawings and text of unknown age and authorship | 0 |
+| page after page of ... | 一页又一页的...; 大量的... | **page after page of** drawings of weird plants | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| what ... be about | ... 是关于什么的 | What does it say — and what are the **drawings about**? | 0 |
+| derive AAA from BBB | 从BBB中获得AAA | Many **derive** great intellectual pleasure **from** solving puzzles | 0 |
+| what is clear is that ... | 显而易见的是...; 明确的是... | **What is clear is that** the book-sized manuscript | 0 |
+| were it not for the fact that ... | 要不是因为...; 倘若不是... | would attract little attention **were it not for the fact that** the drawings hint at esoteric knowledge | 0 |
+| as AAA as anyone could ask for | 任谁都求之不得的AAA; 再AAA不过的 | **as** challenging a puzzle **as anyone could ask for** | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -67,46 +107,6 @@
 | weirdness | /ˈwɪədnəs/ | n. **怪诞**, 古怪 | n. the fact of being very strange or unusual and difficult to explain | **weird(怪异的)**, -ness(性质, 情况)<br><br>古怪反常的性质 | sheer **weirdness** of the illustrations | n. strangeness, oddness, eeriness, peculiarity, bizarreness, queerness | n. I was enthralled by the sheer weirdness of the images. | 0 |
 | hint | /hɪnt/ | n. 暗示, 提示, 示意; 征兆, 迹象; 少许, 少量; 秘诀, 窍门<br><br>v. **暗示**, 透露, 示意 | n. something that you say or do in an indirect way in order to show somebody what you are thinking<br>something that suggests what will happen in the future<br>a small amount of something<br>a small piece of practical information or advice<br>v. to suggest something in an indirect way | 暗中点拨的暗示 | **hints** at an author | n. clue, tip, trace, inkling, suggestion, indication, indicator, sign<br>v. imply, allude to, insinuate, intimate, suggest, indicate, signal, whisper | n. He gave a broad hint (= one that was obvious) that he was thinking of retiring.; Should I drop a hint (= give a hint) to Matt?; He resented any hint that he might be to blame.<br>At the first hint of trouble, they left.; The opening scene gives us a hint of things to come.<br>a hint of a smile; There was more than a hint of sadness in his voice.; The walls were painted white with a hint of peach.; Gail searched his face for the slightest hint of regret.<br>handy hints on saving money; The teacher’s book gives useful hints on how to develop reading skills.<br>v. What are you hinting at?; They hinted (that) there might be more job losses.; ‘I might know something about it,’ he hinted. | 0 |
 | fascination | /ˌfæsɪˈneɪʃn/ | n. **魅力**, 极大的吸引力; 入迷, 着迷 | n. a very strong attraction, that makes something very interesting<br>the state of being very attracted to and interested in somebody/something | **fasc(束缚, 魔法)**, in(连接成分), -ation(行为, 结果)<br><br>被深深吸引、挪不开眼 | none of its **fascination** | n. interest, preoccupation, passion, obsession, compulsion, captivation, enchantment, allure | n. London has a fascination all of its own.; The fascination of the game lies in trying to guess what your opponent is thinking.; Water holds a fascination for most children.<br>The girls listened in fascination as the story unfolded.; They stared in horrified fascination as the snake approached.; the public’s enduring fascination with the Royal Family; She shared his fascination for motorbikes. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| genuine meaning | 真实的含义 | Some scholars, such as Zandbergen, still suspect the text has **genuine meaning** | 0 |
-| wishful thinking | 一厢情愿的想法 | Newbold had fallen victim to **wishful thinking** | 0 |
-| the key to ... | 解开...的钥匙; ...的关键 | claimed to have found **the key to** the cipher system | 0 |
-| a measure of ... | 对...的衡量; 某种程度的... | (**a measure of** the rate of transfer of information) | 0 |
-| tell-tale signs of ... | ...的显而易见迹象; ...的蛛丝马迹 | create so many **tell-tale signs of** a message | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| hint at ... | 暗示; 隐约表明 | the drawings **hint at** esoteric knowledge | 0 |
-| beg to differ | 恕不认同; 不敢苟同 | Inevitably, others **beg to differ**. | 0 |
-| set out to ... | 着手做...; 试图... | he had not **set out to** prove the manuscript a hoax | 0 |
-| lose none of ... | 丝毫不减 ... | the manuscript has **lost none of** its fascination | 0 |
-| make sense of ... | 理解; 弄懂... | devoted to **making sense of** the contents of the manuscript | 0 |
-| fall victim to ... | 成为...的受害者; 陷入... | Newbold had **fallen victim to** wishful thinking | 0 |
-| lose touch with ... | 与...失去联系; 脱离... | an author who had **lost touch with** reality | 0 |
-| defy the efforts of ... | 令...束手无策; 使...徒劳无功 | has continued to **defy the efforts of** world-class experts | 0 |
-| be home to ... | 是...的所在地; 拥有... | The starkly modern Beinecke Library at Yale University **is home to** some of the most valuable books | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| as a whole | 总体上; 作为一个整体 | advance our understanding of the manuscript **as a whole** | 0 |
-| accompanied by ... | 伴随着...; 附有... | human figures, **accompanied by** a script that looks like some form of shorthand | 0 |
-| consistent with ... | 与...一致的; 符合...的 | rather than random nonsense, **consistent with** the existence of some underlying natural language | 0 |
-| a host of ... | 大量的 ... | his “decoding” methods produced **a host of** possible interpretations | 0 |
-| under lock and key | 被锁起来; 严密保管地 | kept **under lock and key** at Yale University | 0 |
-| ...-odd | ... 多 | containing **240-odd** pages of drawings and text of unknown age and authorship | 0 |
-| page after page of ... | 一页又一页的...; 大量的... | **page after page of** drawings of weird plants | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| what ... be about | ... 是关于什么的 | What does it say — and what are the **drawings about**? | 0 |
-| derive AAA from BBB | 从BBB中获得AAA | Many **derive** great intellectual pleasure **from** solving puzzles | 0 |
-| what is clear is that ... | 显而易见的是...; 明确的是... | **What is clear is that** the book-sized manuscript | 0 |
-| were it not for the fact that ... | 要不是因为...; 倘若不是... | would attract little attention **were it not for the fact that** the drawings hint at esoteric knowledge | 0 |
-| as AAA as anyone could ask for | 任谁都求之不得的AAA; 再AAA不过的 | **as** challenging a puzzle **as anyone could ask for** | 0 |
 
 # 同义改写
 

@@ -13,6 +13,64 @@ Merchant ships were built to ==transport== lots of ==cargo== <u>over long distan
 The cargo on merchant ships included <u>raw materials</u> (e.g. iron bars, ==copper==, ==marble== and ==granite==), and agricultural products (e.g. ==grain== from Egypt's Nile valley). During the ==Empire==, Rome was a huge city by ancient standards of about one million ==inhabitants==. Goods from all over the world would come to the city through the port of Pozzuoli situated west of the ==bay== of Naples in Italy and through the ==gigantic== port of Ostia situated <u>at the mouth of</u> the Tiber River. Large merchant ships would approach the destination port and, just like today, be intercepted by a number of towboats that would ==drag== them to the ==quay==.
 
 The time of travel along the many sailing routes could <u>vary widely</u>. ==Navigation== in ancient Rome <u>did not rely on</u> sophisticated instruments such as ==compasses== but on experience, local knowledge and ==observation== of <u>natural phenomena</u>. <u>In conditions of</u> good ==visibility==, seamen in the Mediterranean often had the mainland or islands in sight, which <u>greatly facilitated</u> navigation. They sailed by noting their position relative to <u>a succession of</u> recognisable landmarks. When weather conditions were not good or where land was no longer visible, Roman ==mariners== estimated directions from the pole star or, with less accuracy, from the Sun at noon. They also estimated directions relative to the wind and ==swell==. Overall, shipping in ancient Roman times ==resembled== shipping today with large vessels regularly crossing the seas and bringing supplies from their Empire.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| excess load | 额外负载; 超重 | they had no ballast or **excess load** and were built with a long, narrow hull. | 0 |
+| square sails | 方形帆; 横帆 | They had from one to three masts with large **square sails** and a small triangular sail at the bow. | 0 |
+| raw materials | 原材料; 原料 | The cargo on merchant ships included **raw materials** (e.g. iron bars, copper, marble and granite) | 0 |
+| triangular sail | 三角帆 | They had from one to three masts with large square sails and a small **triangular sail** at the bow. | 0 |
+| natural phenomena | 自然现象 | experience, local knowledge and observation of **natural phenomena**. | 0 |
+| popular perception | 大众认知; 普遍看法 | It is worth noting that contrary to **popular perception**, rowers were not slaves | 0 |
+| agricultural products | 农产品 | and **agricultural products** (e.g. grain from Egypt's Nile valley). | 0 |
+| a system of ... | 一套...系统; ...体系 | controlled by a small tiller bar connected to **a system of** cables. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rely on ... | 依赖...; 依靠... | Shipbuilding in ancient Rome, however, was more of an art **relying on** estimation, inherited techniques and personal experience. | 0 |
+| expose to ... | 使暴露于 ... | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
+| keep time with ... | 与 ... 合拍 | In order to assist them, music would be played on an instrument, and oars would then **keep time with** this. | 0 |
+| have control over ... | 控制...; 掌控... | the Romans **had control over** what they therefore called Mare Nostrum meaning 'our sea'. | 0 |
+| have ... in sight | 看得到 ... | In conditions of good visibility, seamen in the Mediterranean often **had the mainland or islands in sight**, which greatly facilitated navigation. | 0 |
+| be superseded by ... | 被...所取代; 被...替代 | The trireme **was superseded by** larger ships with even more rowers. | 0 |
+| be intercepted by ... | 被 ... 拦截 | Large merchant ships would approach the destination port and, just like today, be **intercepted by** a number of towboats that would drag them to the quay. | 1 |
+| be based on ... | 以...为基础; 基于... | Shipbuilding today **is based on** science and ships are built using computers and sophisticated tools. | 0 |
+| be exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
+| be more of ... | 更像是...; 算得上是一种... | Shipbuilding in ancient Rome, however, **was more of** an art relying on estimation, inherited techniques and personal experience. | 0 |
+| be no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| vary widely | 差异很大; 各不相同 | The time of travel along the many sailing routes could **vary widely**. | 0 |
+| greatly facilitate ... | 极大地促进...; 为...提供极大便利 | often had the mainland or islands in sight, which **greatly facilitated** navigation. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in sight | 看得见的 | In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands **in sight**, which greatly facilitated navigation. | 0 |
+| at the bow | 在船头; 位于船艏 | a small triangular sail **at the bow**. | 0 |
+| with less accuracy | 以较低的精度; 不那么准确地 | Roman mariners estimated directions from the pole star or, **with less accuracy**, from the Sun at noon. | 0 |
+| by ancient standards | 按古代的标准衡量 | During the Empire, Rome was a huge city **by ancient standards** of about one million inhabitants. | 0 |
+| at a reasonable cost | 以合理的成本; 价格适中地 | built to transport lots of cargo over long distances and **at a reasonable cost**. | 0 |
+| for added ... | 为了增加...; 以获得额外的... | They had a wider hull, double planking and a solid interior **for added** stability. | 0 |
+| relative to ... | 相对于 ... 的 | They also estimated directions **relative to** the wind and swell. | 1 |
+| contrary to ... | 与...相反; 违背... | It is worth noting that **contrary to** popular perception, rowers were not slaves | 0 |
+| at the mouth of ... | 在...的河口; 在...的入口处 | through the gigantic port of Ostia situated **at the mouth of** the Tiber River. | 0 |
+| in conditions of ... | 在...的条件下; 处于...状况下 | **In conditions of** good visibility, seamen in the Mediterranean often had the mainland or islands in sight | 0 |
+| which is why ... | 这就是为什么...; 因此... | They had to be able to sail near the coast, **which is why** they had no ballast or excess load and were built with a long, narrow hull. | 0 |
+| following ... | 在...之后 | often would lie crippled on the sea's surface **following** naval battles. | 0 |
+| enrolled in ... | 登记加入...的; 入伍...的 | rowers were not slaves but mostly Roman citizens **enrolled in** the military. | 0 |
+| situated at ... | 坐落于...; 位于... | through the gigantic port of Ostia **situated at** the mouth of the Tiber River. | 0 |
+| meaning that ... | 这意味着...; 表明... | their V-shaped hull was deep underwater, **meaning that** they could not sail too close to the coast. | 0 |
+| connected to ... | 与...相连的; 连接到...的 | controlled by a small tiller bar **connected to** a system of cables. | 0 |
+| over long distances | 长距离地; 远途地 | Merchant ships were built to transport lots of cargo **over long distances** and at a reasonable cost. | 0 |
+| a succession of ... | 一连串的...; 一系列的... | They sailed by noting their position relative to **a succession of** recognisable landmarks. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| estimate AAA from BBB | 根据 BBB 估算 AAA; 从 BBB 推算 AAA | Roman mariners **estimated** directions **from** the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| it is worth noting that ... | 值得注意的是... | **It is worth noting that** contrary to popular perception, rowers were not slaves | 0 |
+| what they therefore called ... | 他们因此称之为 ... 的事物; 他们因此称为 ... 的地方 | the Romans had control over **what they therefore called** Mare Nostrum meaning 'our sea'. | 0 |
+| not AAA but BBB | 不是 AAA 而是 BBB | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
+| not rely on AAA but on BBB | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -77,64 +135,6 @@ The time of travel along the many sailing routes could <u>vary widely</u>. ==Nav
 | mariner          | /ˈmærɪnə(r)/ | n. 水手, **海员** | n. a sailor | **mar(海)**, -in(…的), -er(人)<br><br>在海上讨生活的水手 | ancient Roman **mariners**                    | n. sailor, seaman, seafarer, seafaring man | n. - | 1 |
 | swell                       | /swel/ | v. 膨胀, 肿胀; (使)凸出, 鼓出; (使)增加, 增大, 扩大; 变得更响亮, 增强; 充满(激情)<br><br>n. 海浪的涌动, **涌浪**; (尤指身体部位)凸起的形状, 鼓出处, 隆起处; 增加, 增大, 扩大, 增强; 逐渐增强; 重要人士, 时髦人物<br><br>adj. 很棒的, 非常有趣的 | v. to become bigger or rounder<br>to go out or make something go out in a curved shape<br>to increase or make something increase in number or size<br>to become louder<br>to be filled with a strong emotion<br>n. the movement of the sea when it rises and falls without the waves breaking<br>the curved shape of something, especially a part of the body<br>a situation in which something increases in size, number, strength, etc.<br>a slow steady increase in the volume of something<br>an important or fashionable person<br>adj. very good, a lot of fun, etc. | 身体部位肿起来                                                                                                                      | joints **swell** after injury                         | v. expand, grow larger, be filled, make larger, grow loud, bulge, distend, become distended<br>n. increase, billow, rise, growth, expansion, escalation, acceleration, surge<br>adj. excellent, marvellous, wonderful, splendid, magnificent, superb, first-rate | v. Her arm was beginning to swell up where the bee had stung her.; Bacteria can cause gums to swell and bleed.; Cook the lentils for 20 minutes until they swell and soften.<br>The sails swelled (out) in the wind.; His belly swelled out over his belt.; The wind swelled (out) the sails.<br>Last year's profits were swelled by a fall in production costs.; Crowds of commuters were swelled by Christmas shoppers.; We are looking for more volunteers to swell the ranks (= increase the number) of those already helping.; Membership has swelled to over 20 000.<br>The cheering swelled through the hall.<br>to swell with pride; Her heart swelled as she turned to face him.<br>n. The boat was caught in a heavy (= strong) swell.<br>the firm swell of her breasts<br>a growing swell of support; a swell of pride<br>-<br>-<br>adj. We had a swell time. | 3   |
 | resemble                | /rɪˈzembl/ | v. 看起来像, 显得像, **像** | v. to look like or be similar to another person or thing | re-(回, 向后, 再次), **semble(相同, 相似)**<br><br>外形上很像、相似 | closely **resemble** each other                       | v. look like, be similar to, be like, bear a resemblance to, remind one of, put one in mind of, take after, favour | v. She closely resembles her sister.; So many hotels resemble each other.; The plant resembles grass in appearance. | 3   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| excess load | 额外负载; 超重 | they had no ballast or **excess load** and were built with a long, narrow hull. | 0 |
-| square sails | 方形帆; 横帆 | They had from one to three masts with large **square sails** and a small triangular sail at the bow. | 0 |
-| raw materials | 原材料; 原料 | The cargo on merchant ships included **raw materials** (e.g. iron bars, copper, marble and granite) | 0 |
-| triangular sail | 三角帆 | They had from one to three masts with large square sails and a small **triangular sail** at the bow. | 0 |
-| natural phenomena | 自然现象 | experience, local knowledge and observation of **natural phenomena**. | 0 |
-| popular perception | 大众认知; 普遍看法 | It is worth noting that contrary to **popular perception**, rowers were not slaves | 0 |
-| agricultural products | 农产品 | and **agricultural products** (e.g. grain from Egypt's Nile valley). | 0 |
-| a system of ... | 一套...系统; ...体系 | controlled by a small tiller bar connected to **a system of** cables. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| rely on ... | 依赖...; 依靠... | Shipbuilding in ancient Rome, however, was more of an art **relying on** estimation, inherited techniques and personal experience. | 0 |
-| expose to ... | 使暴露于 ... | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
-| keep time with ... | 与 ... 合拍 | In order to assist them, music would be played on an instrument, and oars would then **keep time with** this. | 0 |
-| have control over ... | 控制...; 掌控... | the Romans **had control over** what they therefore called Mare Nostrum meaning 'our sea'. | 0 |
-| have ... in sight | 看得到 ... | In conditions of good visibility, seamen in the Mediterranean often **had the mainland or islands in sight**, which greatly facilitated navigation. | 0 |
-| be superseded by ... | 被...所取代; 被...替代 | The trireme **was superseded by** larger ships with even more rowers. | 0 |
-| be intercepted by ... | 被 ... 拦截 | Large merchant ships would approach the destination port and, just like today, be **intercepted by** a number of towboats that would drag them to the quay. | 1 |
-| be based on ... | 以...为基础; 基于... | Shipbuilding today **is based on** science and ships are built using computers and sophisticated tools. | 0 |
-| be exposed to ... | 暴露于 ... 的 | The rowers at the bottom had the most uncomfortable position as they were under the other rowers and were **exposed to** the water entering through the oar-holes. | 0 |
-| be more of ... | 更像是...; 算得上是一种... | Shipbuilding in ancient Rome, however, **was more of** an art relying on estimation, inherited techniques and personal experience. | 0 |
-| be no longer visible | 不再可见 | When weather conditions were not good or where land was **no longer visible**, Roman mariners estimated directions from the pole star or, with less accuracy, from the Sun at noon. | 0 |
-| vary widely | 差异很大; 各不相同 | The time of travel along the many sailing routes could **vary widely**. | 0 |
-| greatly facilitate ... | 极大地促进...; 为...提供极大便利 | often had the mainland or islands in sight, which **greatly facilitated** navigation. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in sight | 看得见的 | In conditions of good visibility, seamen in the Mediterranean often had the mainland or islands **in sight**, which greatly facilitated navigation. | 0 |
-| at the bow | 在船头; 位于船艏 | a small triangular sail **at the bow**. | 0 |
-| with less accuracy | 以较低的精度; 不那么准确地 | Roman mariners estimated directions from the pole star or, **with less accuracy**, from the Sun at noon. | 0 |
-| by ancient standards | 按古代的标准衡量 | During the Empire, Rome was a huge city **by ancient standards** of about one million inhabitants. | 0 |
-| at a reasonable cost | 以合理的成本; 价格适中地 | built to transport lots of cargo over long distances and **at a reasonable cost**. | 0 |
-| for added ... | 为了增加...; 以获得额外的... | They had a wider hull, double planking and a solid interior **for added** stability. | 0 |
-| relative to ... | 相对于 ... 的 | They also estimated directions **relative to** the wind and swell. | 1 |
-| contrary to ... | 与...相反; 违背... | It is worth noting that **contrary to** popular perception, rowers were not slaves | 0 |
-| at the mouth of ... | 在...的河口; 在...的入口处 | through the gigantic port of Ostia situated **at the mouth of** the Tiber River. | 0 |
-| in conditions of ... | 在...的条件下; 处于...状况下 | **In conditions of** good visibility, seamen in the Mediterranean often had the mainland or islands in sight | 0 |
-| which is why ... | 这就是为什么...; 因此... | They had to be able to sail near the coast, **which is why** they had no ballast or excess load and were built with a long, narrow hull. | 0 |
-| following ... | 在...之后 | often would lie crippled on the sea's surface **following** naval battles. | 0 |
-| enrolled in ... | 登记加入...的; 入伍...的 | rowers were not slaves but mostly Roman citizens **enrolled in** the military. | 0 |
-| situated at ... | 坐落于...; 位于... | through the gigantic port of Ostia **situated at** the mouth of the Tiber River. | 0 |
-| meaning that ... | 这意味着...; 表明... | their V-shaped hull was deep underwater, **meaning that** they could not sail too close to the coast. | 0 |
-| connected to ... | 与...相连的; 连接到...的 | controlled by a small tiller bar **connected to** a system of cables. | 0 |
-| over long distances | 长距离地; 远途地 | Merchant ships were built to transport lots of cargo **over long distances** and at a reasonable cost. | 0 |
-| a succession of ... | 一连串的...; 一系列的... | They sailed by noting their position relative to **a succession of** recognisable landmarks. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| estimate AAA from BBB | 根据 BBB 估算 AAA; 从 BBB 推算 AAA | Roman mariners **estimated** directions **from** the pole star or, with less accuracy, from the Sun at noon. | 0 |
-| it is worth noting that ... | 值得注意的是... | **It is worth noting that** contrary to popular perception, rowers were not slaves | 0 |
-| what they therefore called ... | 他们因此称之为 ... 的事物; 他们因此称为 ... 的地方 | the Romans had control over **what they therefore called** Mare Nostrum meaning 'our sea'. | 0 |
-| not AAA but BBB | 不是 AAA 而是 BBB | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
-| not rely on AAA but on BBB | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
 
 # 同义改写
 

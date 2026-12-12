@@ -19,6 +19,44 @@
 (I) Getting the public to understand <u>the plight of</u> these creatures is essential. Without public support, their chances are ==slim==. Conservation <u>is as much driven by public opinion as</u> it is by political decisions. In New Zealand, the situation is more pressing than just about anywhere else on the planet because many of its native birds and lizards have simply not evolved to <u>defend themselves against</u> species introduced in the last few hundred years. In the once-isolated islands that form New Zealand, ecosystem collapse didn't happen 5000 years ago or even 500 years ago; it's happening now.
 
 (J) Fortunately, DOC no longer faces these problems alone. The challenge has been taken up by a group of conservationists ==representing== business, science and agriculture. Central Otago Ecological Trust (COET) aims to establish a ==refuge== for the ==reintroduction== of native species. It has identified suitable habitat and, with the generous support of a local farmer with ==grazing== land there, has begun the construction of a mammal-proof fence to protect a 24-hectare area. The recovery programme and COET provide hope that skinks might once again ==flourish==.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| habitat loss | 栖息地丧失 | Another potential threat is **habitat loss** | 0 |
+| a last resort | 最后的手段; 不得已的办法 | Captive management, however, is **a last resort** | 0 |
+| an added complication | 一个额外的复杂因素; 雪上加霜的情况 | **An added complication** was that grands and Otagos have subtly different environmental preferences | 0 |
+| room for ... | ...的余地; ...的空间 | Not that there is **room for** complacency concerning these species | 0 |
+| the plight of ... | ...的困境; ...的艰难处境 | understand **the plight of** these creatures | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lie in ... | 在于...; 原因在于... | The explanation likely **lies in** their delayed sexual maturity | 0 |
+| cater for ... | 满足 ... | grands and Otagos have subtly different environmental preferences, both of which need **catering for** | 0 |
+| embark upon ... | 着手进行...; 开始从事... | has recently **embarked upon** an experiment | 0 |
+| do little to ... | 几乎无助于...; 对...作用甚微 | they **do little to** remedy the situation | 0 |
+| give birth to ... | 产下...; 生出... | they **give birth to** tiny baby lizards | 0 |
+| turn things around | 扭转局面; 使情况好转 | in which to **turn things around** | 0 |
+| show no signs of ... | 没有表现出...的迹象 | skinks **showed no signs of** recovery | 0 |
+| be suspected of ... | 被怀疑...; 涉嫌... | Infection with mites **is suspected of** inhibiting reproduction | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| on the rise | 不断增加 | Parasite infections are also thought to be **on the rise** | 0 |
+| in the wild | 在野外; 在自然环境中 | manage and protect skinks **in the wild** | 0 |
+| in captivity | 在圈养条件下; 人工饲养中 | breeding the Otago **in captivity** | 0 |
+| for extended periods | 长期; 持续很长一段时间 | lying dormant **for extended periods** | 0 |
+| owing to ... | 由于...; 因为... | **owing to** their low breeding rate | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| reveal AAA to be BBB | 揭示 AAA 实为 BBB; 发现 AAA 是 BBB | The trapping programme also **revealed** rats and hedgehogs **to be** predators | 0 |
+| be as much AAA as BBB | 与其说是 BBB, 不如说同样是 AAA; 既取决于 AAA, 也同样取决于 BBB | Conservation **is as much** driven by public opinion **as** it is by political decisions | 0 |
+| defend AAA against BBB | 保护 AAA 免受 BBB 的侵害; 抵御 BBB 对 AAA 的威胁 | evolved to **defend** themselves **against** species introduced in the last few hundred years | 0 |
+| there is no point in ... | 做...没有意义; 没有必要... | **there is no point in** them lying dormant for extended periods | 0 |
+| it becomes clear that ... | 很明显...; 事实逐渐表明... | **it becomes clear that** even common species may be facing a doubtful future | 0 |
+| there is little likelihood of ... | ...的可能性微乎其微 | since **there is little likelihood of** surviving that long | 0 |
+
 # 单词
 
 | 单词             | 音标                               | 释义                                                                                                              | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | 记忆                                                                       | 语块                                         | 同义词                                                                                                                                                                                                                                                                                                                                                                                                    | 例句 | 评分  |
@@ -77,44 +115,6 @@
 | reintroduction | /ˌriːɪntrəˈdʌkʃn/                | n. **重新引入**; 放归 | n. the act of bringing something into use or existence again<br>the act of putting a type of animal, bird or plant back into a region where it once lived | re-(再次), intro-(向内), **duct(引, 导)**, -ion(行为, 结果)<br><br>把动物重新放回原来栖息地的过程 | **reintroduction** of native species       |                                                                                                                                                                                                                                                                                                                                                                                                        | n. They have deferred the reintroduction of the ferry service.; the reintroduction of trams in the city<br>the reintroduction of wolves to Scotland; In the case of tigers, plans for reintroduction into Asian countries at some future time may be unrealistic.; Reintroductions began in 2012 with the release of birds bred in captivity. | 2 |
 | grazing        | /ˈɡreɪzɪŋ/                       | n. **牧场**, 草场 | n. land with grass that cows, sheep, etc. can eat | **graz(吃草)**, -ing(行为, 物)<br><br>牛羊啃着草地的放牧场 | farmer with **grazing** land               |                                                                                                                                                                                                                                                                                                                                                                                                        | n. There is poor grazing in the hills. | 5 |
 | flourish       | /ˈflʌrɪʃ/                        | v. 繁荣, 昌盛, 兴旺; **茁壮成长**, 健康幸福; (为引起注意)挥舞<br><br>n. (为引起注意的)夸张动作; 给人深刻印象的行动, 令人难忘的方式; (讲话或文章的)华丽辞藻, 修饰; (尤指手写体的)装饰曲线, 花饰; 花彩号声 | v. to develop quickly and become successful or common<br>to grow well; to be healthy and happy<br>to wave something around in a way that makes people look at it<br>n. an exaggerated movement that you make when you want somebody to notice you<br>an impressive act or way of doing something<br>a detail or decoration that is used in speech or writing<br>a curved line that is used as decoration, especially in writing<br>a loud short piece of music that is usually played to announce an important person or event | **flour(花)**, -ish(做, 使)<br><br>枝繁叶茂、蓬勃发展                                | skinks might once again **flourish**       | v. grow, thrive, progress, brandish, prosper, grow/do well, develop, burgeon                                                                                                                                                                                                                                                                                                                           | v. Few businesses are flourishing in the present economic climate.; The arts began to flourish at that time.; There was a flourishing black market.<br>These plants flourish in a damp climate.; I'm glad to hear you're all flourishing.; I hope the grandchildren are flourishing.<br>He rushed into the room flourishing the newspaper.<br>n. He opened the door for her with a flourish.; With a final flourish she laid down her pen.<br>The season ended with a flourish for Kane, when he scored in the final minute of the match.<br>a speech full of rhetorical flourishes; His writing is plain and direct, with no stylistic flourishes.<br>Her signature was a complicated affair of practised flourishes.<br>a flourish of trumpets | 3 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| habitat loss | 栖息地丧失 | Another potential threat is **habitat loss** | 0 |
-| a last resort | 最后的手段; 不得已的办法 | Captive management, however, is **a last resort** | 0 |
-| an added complication | 一个额外的复杂因素; 雪上加霜的情况 | **An added complication** was that grands and Otagos have subtly different environmental preferences | 0 |
-| room for ... | ...的余地; ...的空间 | Not that there is **room for** complacency concerning these species | 0 |
-| the plight of ... | ...的困境; ...的艰难处境 | understand **the plight of** these creatures | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lie in ... | 在于...; 原因在于... | The explanation likely **lies in** their delayed sexual maturity | 0 |
-| cater for ... | 满足 ... | grands and Otagos have subtly different environmental preferences, both of which need **catering for** | 0 |
-| embark upon ... | 着手进行...; 开始从事... | has recently **embarked upon** an experiment | 0 |
-| do little to ... | 几乎无助于...; 对...作用甚微 | they **do little to** remedy the situation | 0 |
-| give birth to ... | 产下...; 生出... | they **give birth to** tiny baby lizards | 0 |
-| turn things around | 扭转局面; 使情况好转 | in which to **turn things around** | 0 |
-| show no signs of ... | 没有表现出...的迹象 | skinks **showed no signs of** recovery | 0 |
-| be suspected of ... | 被怀疑...; 涉嫌... | Infection with mites **is suspected of** inhibiting reproduction | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| on the rise | 不断增加 | Parasite infections are also thought to be **on the rise** | 0 |
-| in the wild | 在野外; 在自然环境中 | manage and protect skinks **in the wild** | 0 |
-| in captivity | 在圈养条件下; 人工饲养中 | breeding the Otago **in captivity** | 0 |
-| for extended periods | 长期; 持续很长一段时间 | lying dormant **for extended periods** | 0 |
-| owing to ... | 由于...; 因为... | **owing to** their low breeding rate | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| reveal AAA to be BBB | 揭示 AAA 实为 BBB; 发现 AAA 是 BBB | The trapping programme also **revealed** rats and hedgehogs **to be** predators | 0 |
-| be as much AAA as BBB | 与其说是 BBB, 不如说同样是 AAA; 既取决于 AAA, 也同样取决于 BBB | Conservation **is as much** driven by public opinion **as** it is by political decisions | 0 |
-| defend AAA against BBB | 保护 AAA 免受 BBB 的侵害; 抵御 BBB 对 AAA 的威胁 | evolved to **defend** themselves **against** species introduced in the last few hundred years | 0 |
-| there is no point in ... | 做...没有意义; 没有必要... | **there is no point in** them lying dormant for extended periods | 0 |
-| it becomes clear that ... | 很明显...; 事实逐渐表明... | **it becomes clear that** even common species may be facing a doubtful future | 0 |
-| there is little likelihood of ... | ...的可能性微乎其微 | since **there is little likelihood of** surviving that long | 0 |
 
 # 同义改写
 

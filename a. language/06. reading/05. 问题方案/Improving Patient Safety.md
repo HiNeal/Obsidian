@@ -19,6 +19,53 @@ Design principles and guidelines
 Innovation
 
 (F) <u>On a positive note</u>, a recent innovation exhibition revealed several new designs. 'The ==popper==' aims to help ==arthritis== sufferers remove tablets from blister packs , and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) <u>aimed at</u> ==overcoming== the fact that many patients do not carry their ==medication== due to its <u>prohibitive size</u>. <u>The aim of</u> good design is to try to make things more user-friendly as well as safer. The guidelines in Information Design for Patient Safety are not intended to be legally ==binding==. ==Rather==, the book's purpose is to create a basic design standard and to stimulate innovation. <u>The challenge for</u> the pharmaceutical industry is to adopt such a standard.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| private sector | 私营部门 | a designer in the **private sector** | 0 |
+| lengthy debates | 冗长的辩论 | the basis for **lengthy debates** | 0 |
+| prohibitive size | 令人望而却步的尺寸 | due to its **prohibitive size** | 0 |
+| a practical context | 实际应用场景 | the use of packaging in **a practical context** | 0 |
+| regulatory authorities | 监管机构 | many **regulatory authorities** do not have the resources | 0 |
+| the aim of ... | ...的目的; ...的目标 | **The aim of** good design is to try to make things more user-friendly | 0 |
+| the potential for ... | ...的可能性; ...的潜在风险 | Look-alike boxes present **the potential for** errors | 0 |
+| the challenge for ... | 对...的挑战; ...面临的难题 | **The challenge for** the pharmaceutical industry is to adopt such a standard. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| provide the basis for ... | 为...提供基础; 成为...的依据 | Design features can **provide the basis for** lengthy debates. | 0 |
+| have no choice but to ... | 别无选择只能...; 不得不... | people would **have no choice but to** read every box carefully. | 0 |
+| take ... into account | 把...考虑在内; 顾及... | some designers **take** results from such studies **into account** | 0 |
+| be based on ... | 以...为基础; 基于... | Many child-resistant packs **are based on** strength | 0 |
+| be known to ... | 被认为...; 众所周知会... | certain print styles **are known to** be more difficult to read than others | 0 |
+| be designed for ... | 为...而设计; 针对...设计 | packaging should **be designed for** moments such as these | 0 |
+| be commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
+| be sceptical about ... | 对...持怀疑态度 | Van der Waarde **is sceptical about** current legislation | 0 |
+| adequately address ... | 充分解决 ... | cannot **adequately address** the needs of the wide variety of patients | 0 |
+| applying the house design | 套用公司内部的标准设计 | the company's design team **applying the house design** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| on a positive note | 从积极方面来看; 令人欣慰的是 | **On a positive note**, a recent innovation exhibition revealed several new designs. | 0 |
+| at the beginning of ... | 在...的开头; 在...初期 | There can be an awful lot of junk **at the beginning of** PILs. | 0 |
+| aimed at ... | 旨在...的; 以...为目标的 | **aimed at** overcoming the fact that many patients do not carry their medication | 0 |
+| following ... | 在...之后; 继...之后 | Investigations **following** this tragedy attributed some blame to the poor choice of typescript | 0 |
+| admitted to ... | 被送入...的; 收入...的 | 70% of children **admitted to** hospital with suspected poisoning | 0 |
+| a multitude of ... | 大量的...; 众多的... | highlighted **a multitude of** design problems | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| why ... when ... | 为什么 ..., 明明 ... | **why** are company details towards the beginning of a leaflet **when** what might be more vital for the patient is that the medicine should not be taken with alcohol | 0 |
+| it is not known ... | 尚不清楚...; 人们不知道... | **it is not known** how much visually impaired patients will benefit | 0 |
+| what ... is that ... | ... 的关键在于 ... | **what** might be more vital for the patient **is that** the medicine should not be taken with alcohol | 0 |
+| attribute AAA to BBB | 将AAA归因于BBB; 把AAA归咎于BBB | Investigations following this tragedy **attributed** some blame **to** the poor choice of typescript | 0 |
+| there is scope for ... | 存在...的余地; 有改进...的空间 | **There is scope for** improving what is currently available | 0 |
+| the problem is that ... | 问题是...; 问题在于... | **The problem is that** trials of drug packaging are few | 0 |
+
+| 题目表达 | 原文表达 |
+| --- | --- |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -73,53 +120,6 @@ Innovation
 | medication | /ˌmedɪˈkeɪʃn/ | n. **药物**, 药物治疗 | n. a drug or another form of medicine that you take to prevent or to treat an illness; treatment involving drugs | **medic(用药治疗)**, -ation(行为, 情况, 状态)<br><br>吃下去治病的药物 | carry their essential **medication** |  | n. Are you currently taking any medication?; The condition may require prolonged medication.; The doctor prescribed medication for his condition.; She is on medication for depression.; Many flu medications are available without a prescription. | 0 |
 | binding | /ˈbaɪndɪŋ/ | adj. 必须遵守的, **有法律约束力的**<br><br>n. (书的)封皮; 镶边, 绲边; (滑雪板的)滑雪鞋固定装置 | adj. that must be obeyed because it is accepted in law<br>n. the cover that holds the pages of a book together<br>cloth that is fastened to the edge of something to protect or decorate it<br>a device on a ski that holds the heel and toe of your boot in place | **bind(捆绑)**, -ing(…的)<br><br>被约束、必须遵守的 | to be legally **binding** | compulsory, obligatory, mandatory | adj. a binding promise/agreement/contract; The decision is binding on both parties.; The judge said the document was not legally binding.<br>n. rare books in leather bindings<br>-<br>- | 0 |
 | rather | /ˈrɑːðə(r)/ /ˌrɑːˈðɜː(r)/ | adv. (常用于表示失望, 惊讶或轻微的批评)相当, 在某种程度上; (与动词连用以减弱语气)有点儿, 稍微; (纠正所说的话或提供更确切的信息)更确切地讲, 更准确地说; **(提出不同或相反的观点)相反**, 反而, 而是<br><br>int. (表示同意某人的提议) | adv. used to mean ‘fairly’ or ‘to some degree’, often when you are disappointed, surprised or expressing slight criticism<br>used with a verb to make a statement sound less strong<br>used to correct something you have said, or to give more accurate information<br>used to introduce an idea that is different or opposite to the idea that you have stated previously<br>int. used to agree with somebody’s suggestion | 宁愿, 相当于挑更好的那一头 | **Rather**, the book's purpose | adv. by preference, quite, more precisely, more, on the contrary, sooner, preferably, from/by choice | adv. rather odd/strange/unusual; a rather large sum of money; A rather small number of people turned up.; They took a rather different approach.; I thought it was a rather good idea.; The instructions were rather complicated.; She fell and hurt her leg rather badly.; I didn't fail the exam; in fact I did rather well!; It was a rather difficult question.; It was rather a difficult question.; He looks rather like his father.; The patient has responded to the treatment rather better than expected.; He was conscious that he was talking rather too much.<br>I've always rather liked Charlie.; I rather suspect we're making a mistake.; We were rather hoping you'd be able to do it by Friday.<br>She worked as a secretary, or rather, a personal assistant.; In the end he had to walk— or rather run—to the office.<br>The walls were not white, but rather a sort of dirty grey.; The problem is not in the whole system, but rather in one small part.<br>int. ‘How about a trip to the beach?’ ‘Rather!’ | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| private sector | 私营部门 | a designer in the **private sector** | 0 |
-| lengthy debates | 冗长的辩论 | the basis for **lengthy debates** | 0 |
-| prohibitive size | 令人望而却步的尺寸 | due to its **prohibitive size** | 0 |
-| a practical context | 实际应用场景 | the use of packaging in **a practical context** | 0 |
-| regulatory authorities | 监管机构 | many **regulatory authorities** do not have the resources | 0 |
-| the aim of ... | ...的目的; ...的目标 | **The aim of** good design is to try to make things more user-friendly | 0 |
-| the potential for ... | ...的可能性; ...的潜在风险 | Look-alike boxes present **the potential for** errors | 0 |
-| the challenge for ... | 对...的挑战; ...面临的难题 | **The challenge for** the pharmaceutical industry is to adopt such a standard. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| provide the basis for ... | 为...提供基础; 成为...的依据 | Design features can **provide the basis for** lengthy debates. | 0 |
-| have no choice but to ... | 别无选择只能...; 不得不... | people would **have no choice but to** read every box carefully. | 0 |
-| take ... into account | 把...考虑在内; 顾及... | some designers **take** results from such studies **into account** | 0 |
-| be based on ... | 以...为基础; 基于... | Many child-resistant packs **are based on** strength | 0 |
-| be known to ... | 被认为...; 众所周知会... | certain print styles **are known to** be more difficult to read than others | 0 |
-| be designed for ... | 为...而设计; 针对...设计 | packaging should **be designed for** moments such as these | 0 |
-| be commissioned from ... | 由 ... 委托制作 | these are usually **commissioned from** an external design team | 0 |
-| be sceptical about ... | 对...持怀疑态度 | Van der Waarde **is sceptical about** current legislation | 0 |
-| adequately address ... | 充分解决 ... | cannot **adequately address** the needs of the wide variety of patients | 0 |
-| applying the house design | 套用公司内部的标准设计 | the company's design team **applying the house design** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| on a positive note | 从积极方面来看; 令人欣慰的是 | **On a positive note**, a recent innovation exhibition revealed several new designs. | 0 |
-| at the beginning of ... | 在...的开头; 在...初期 | There can be an awful lot of junk **at the beginning of** PILs. | 0 |
-| aimed at ... | 旨在...的; 以...为目标的 | **aimed at** overcoming the fact that many patients do not carry their medication | 0 |
-| following ... | 在...之后; 继...之后 | Investigations **following** this tragedy attributed some blame to the poor choice of typescript | 0 |
-| admitted to ... | 被送入...的; 收入...的 | 70% of children **admitted to** hospital with suspected poisoning | 0 |
-| a multitude of ... | 大量的...; 众多的... | highlighted **a multitude of** design problems | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| why ... when ... | 为什么 ..., 明明 ... | **why** are company details towards the beginning of a leaflet **when** what might be more vital for the patient is that the medicine should not be taken with alcohol | 0 |
-| it is not known ... | 尚不清楚...; 人们不知道... | **it is not known** how much visually impaired patients will benefit | 0 |
-| what ... is that ... | ... 的关键在于 ... | **what** might be more vital for the patient **is that** the medicine should not be taken with alcohol | 0 |
-| attribute AAA to BBB | 将AAA归因于BBB; 把AAA归咎于BBB | Investigations following this tragedy **attributed** some blame **to** the poor choice of typescript | 0 |
-| there is scope for ... | 存在...的余地; 有改进...的空间 | **There is scope for** improving what is currently available | 0 |
-| the problem is that ... | 问题是...; 问题在于... | **The problem is that** trials of drug packaging are few | 0 |
-
-| 题目表达 | 原文表达 |
-| --- | --- |
 
 # 错题记录
 

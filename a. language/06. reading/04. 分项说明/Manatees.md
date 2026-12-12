@@ -21,6 +21,53 @@ The Amazonian manatee is the smallest species, though it is still a big animal. 
 All three manatee species are ==endangered== or <u>at a heightened risk of</u> ==extinction==. The African manatee and Amazonian manatee are both listed as Vulnerable by the International Union for Conservation of Nature (IUCN). <u>It is estimated that</u> 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather. <u>In more recent years</u>, African manatee decline <u>has been tied to</u> ==incidental== capture in fishing nets and hunting. Manatee hunting is now illegal in every country the African species is found in.
 
 The two subspecies of West Indian manatee <u>are listed as</u> Endangered by the IUCN. Both are also expected to undergo a decline of 20% over the next 40 years. <u>A review of</u> almost 1,800 cases of ==entanglement== in fishing nets and of plastic ==consumption== among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees. The ==chief== cause of death in Florida manatees is <u>boat strikes</u>. However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| fresh water | 淡水 | It moves between **fresh water** and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons. | 0 |
+| boat strikes | 船只撞击 | The chief cause of death in Florida manatees is **boat strikes**. | 1 |
+| cause of ... | ... 的原因 | The chief **cause of** death in Florida manatees is boat strikes. | 1 |
+| a review of ... | 对...的审查; 对...的综述 | **A review of** almost 1,800 cases of entanglement | 0 |
+| a leftover from ... | ...的遗留物; ...的残留 | **a leftover from** their evolution | 0 |
+| similarities to ... | 与...的相似之处 | share some visual **similarities to** elephants | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
+| drop below ... | 降至...以下; 跌破... | the ambient water temperature **drops below** 20℃ | 0 |
+| make up | 构成 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
+| fall out | 脱落; 掉落 | these teeth get worn down and they eventually **fall out** | 0 |
+| make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
+| take refuge in ... | 在 ... 避难 | When the ambient water temperature drops below 20℃, it **takes refuge in** naturally and artificially warmed water, such as at the warm-water outfalls from powerplants. | 1 |
+| take advantage of ... | 利用... | **taking advantage of** coastal mangroves and coral reefs | 0 |
+| undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
+| be tied to ... | 与...密切相关; 与...联系在一起 | African manatee decline **has been tied to** incidental capture | 0 |
+| be listed as ... | 被列为... | **are listed as** Endangered by the IUCN | 0 |
+| be expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
+| be restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
+| be similar in ... | 在...方面相似 | they **are similar in** size, colour and shape | 0 |
+| get worn down | 被磨损; 逐渐磨平 | these teeth **get worn down** | 0 |
+| function like ... | 起...的作用; 像...一样运作 | lips which **function like** a pair of hands | 0 |
+| hold one's breath | 屏住呼吸 | they can **hold their breath** for much longer | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| on average | 平均而言 | The West Indian manatee reaches about 3.5 metres long and weighs **on average** around 500 kilogrammes. | 0 |
+| in more recent years | 近年来; 在最近几年里 | **In more recent years**, African manatee decline | 0 |
+| due to ... | 由于...; 因为... | **Due to** manatees' abrasive aquatic plant diet | 0 |
+| instead of ... | 而不是...; 代替... | **Instead of** having incisors to grasp their food | 0 |
+| at a heightened risk of ... | 处于...的更高风险中; 面临更高的...风险 | **at a heightened risk of** extinction | 0 |
+| up to ... | 多达...; 高达... | They eat **up to** 15% of their weight | 0 |
+| also known as ... | 也被称为...; 亦称... | Manatees, **also known as** sea cows | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| allow AAA to BBB | 使 AAA 能够 BBB; 让 AAA 做 BBB | This short neck **allows** a manatee **to** move its head up and down | 0 |
+| tear AAA away from BBB | 把 AAA 从 BBB 上扯下; 使 AAA 脱离 BBB | help **tear** food **away from** the seafloor | 0 |
+| it is thought that ... | 人们认为...; 据认为... | **It's thought that** manatees use their muscular diaphragm and breathing to adjust their buoyancy | 0 |
+| it is estimated that ... | 据估计... | **It is estimated that** 140,000 Amazonian manatees were killed | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -70,53 +117,6 @@ The two subspecies of West Indian manatee <u>are listed as</u> Endangered by the
 | entanglement             | /ɪnˈtæŋɡlmənt/ | n. 瓜葛, 牵连; 纠缠, **缠住**; 铁丝网(用以阻止敌人靠近) | n. a difficult or complicated relationship with another person or country<br>the act of becoming caught or twisted in something; the state of being caught or twisted in something<br>barriers made of barbed wire, used to stop an enemy from getting close | en-(进入, 包围), **tangle(纠缠)**, -ment(状态)<br><br>纠缠在一起的缠绕 | **entanglement** in fishing nets                         | n. involvement, affair, complication, mix-up, adventure, undertaking, relationship, love affair | n. emotional/political entanglements; This affair did not prevent an entanglement with another of his co-stars.<br>Many dolphins die each year from entanglement in fishing nets.; The auditors try to avoid entanglement with arguments over local policy.<br>- | 3   |
 | consumption       | /kənˈsʌmpʃn/ | n. **(能量, 食物或材料的)消耗**, 消耗量; 消费; 肺病, 肺痨, 肺结核 | n. the act of using energy, food or materials; the amount used<br>the act of buying and using products<br>a serious disease of the lungs | con-(与, 共同), **sumpt(总; 拿, 取)**, -ion(行为, 结果)<br><br>把东西吃进去、用掉 | energy **consumption** per capita               | n. eating, using up, tuberculosis, devouring, ingestion, swallowing, gobbling (up), drinking | n. the production of fuel for domestic consumption (= to be used in the country where it is produced); Gas and oil consumption always increases in cold weather.; The meat was declared unfit for human consumption.; He was advised to reduce his alcohol consumption.; Doctors say that children need to increase their consumption of fruit and vegetables.; Her speech to party members was not intended for public consumption (= to be heard by the public).<br>Consumption rather than saving has become the central feature of contemporary societies.; The industry faced a serious challenge in trying to stimulate consumption.<br>- | 0 |
 | chief                     | /tʃiːf/ | adj. 最重要的, **首要的**, 主要的; 最高级别的, 为首的, 首席的; 最高级别的, 为首的<br><br>n. (公司或机构的)首领, 头目, 最高领导人; 首领, 酋长, 族长 | adj. most important<br>highest in rank<br>of the highest rank<br>n. a person with a high rank or the highest rank in a company or an organization<br>a leader of a people or community | 站在队伍最前头的首领 | **chief** executive officer                          | n. leader, chieftain, head, headman, ruler, overlord, master, commander<br>adj. head, main, leading, principal, premier, highest, foremost, supreme | adj. the chief cause/problem/reason; He became the chief architect of the Treaty of Paris.; She cites the economy as her chief concern.; one of the President’s chief rivals; somebody's chief enemy/opponent; Chief among his challenges is the impact that current reforms could have on small businesses.<br>the chief economist at the World Bank; She is Chief Medical Officer for England.; the chief minister/secretary; the chief Washington correspondent for CBS News; the chief negotiator/adviser/strategist/spokesman; He became chief engineer of the Great Western Railway.; Who is the new Chief Education Officer?; Detective Chief Inspector Williams<br>commander-in-chief<br>n. army/police chiefs; She is Washington bureau chief for ‘USA Today’.; industry chiefs; education chiefs at Sheffield Council; He served as chief of police between 2012 and 2019.; our new chief of operations<br>Chief Buthelezi; Chief Crazy Horse | 2 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| fresh water | 淡水 | It moves between **fresh water** and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons. | 0 |
-| boat strikes | 船只撞击 | The chief cause of death in Florida manatees is **boat strikes**. | 1 |
-| cause of ... | ... 的原因 | The chief **cause of** death in Florida manatees is boat strikes. | 1 |
-| a review of ... | 对...的审查; 对...的综述 | **A review of** almost 1,800 cases of entanglement | 0 |
-| a leftover from ... | ...的遗留物; ...的残留 | **a leftover from** their evolution | 0 |
-| similarities to ... | 与...的相似之处 | share some visual **similarities to** elephants | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| belong to ... | 属于 ... | Manatees, also known as sea cows, are aquatic mammals that **belong to** a group of animals called Sirenia. | 0 |
-| drop below ... | 降至...以下; 跌破... | the ambient water temperature **drops below** 20℃ | 0 |
-| make up | 构成 | Seagrasses and other marine plants **make up** most of a manatee's diet. | 1 |
-| fall out | 脱落; 掉落 | these teeth get worn down and they eventually **fall out** | 0 |
-| make use of ... | 利用 ... | The species also **makes use of** rivers, with the mammals seen in landlocked countries such as Mali and Niger. | 0 |
-| take refuge in ... | 在 ... 避难 | When the ambient water temperature drops below 20℃, it **takes refuge in** naturally and artificially warmed water, such as at the warm-water outfalls from powerplants. | 1 |
-| take advantage of ... | 利用... | **taking advantage of** coastal mangroves and coral reefs | 0 |
-| undergo a decline of ... | 经历幅度为 ... 的下降 | Both are also expected to **undergo a decline of** 20% over the next 40 years. | 0 |
-| be tied to ... | 与...密切相关; 与...联系在一起 | African manatee decline **has been tied to** incidental capture | 0 |
-| be listed as ... | 被列为... | **are listed as** Endangered by the IUCN | 0 |
-| be expected to ... | 预计会 ... 的 | Both are also **expected to** undergo a decline of 20% over the next 40 years. | 0 |
-| be restricted to ... | 局限于 ... 的 | In winter, the Florida manatee is typically **restricted to** Florida. | 0 |
-| be similar in ... | 在...方面相似 | they **are similar in** size, colour and shape | 0 |
-| get worn down | 被磨损; 逐渐磨平 | these teeth **get worn down** | 0 |
-| function like ... | 起...的作用; 像...一样运作 | lips which **function like** a pair of hands | 0 |
-| hold one's breath | 屏住呼吸 | they can **hold their breath** for much longer | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| on average | 平均而言 | The West Indian manatee reaches about 3.5 metres long and weighs **on average** around 500 kilogrammes. | 0 |
-| in more recent years | 近年来; 在最近几年里 | **In more recent years**, African manatee decline | 0 |
-| due to ... | 由于...; 因为... | **Due to** manatees' abrasive aquatic plant diet | 0 |
-| instead of ... | 而不是...; 代替... | **Instead of** having incisors to grasp their food | 0 |
-| at a heightened risk of ... | 处于...的更高风险中; 面临更高的...风险 | **at a heightened risk of** extinction | 0 |
-| up to ... | 多达...; 高达... | They eat **up to** 15% of their weight | 0 |
-| also known as ... | 也被称为...; 亦称... | Manatees, **also known as** sea cows | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| allow AAA to BBB | 使 AAA 能够 BBB; 让 AAA 做 BBB | This short neck **allows** a manatee **to** move its head up and down | 0 |
-| tear AAA away from BBB | 把 AAA 从 BBB 上扯下; 使 AAA 脱离 BBB | help **tear** food **away from** the seafloor | 0 |
-| it is thought that ... | 人们认为...; 据认为... | **It's thought that** manatees use their muscular diaphragm and breathing to adjust their buoyancy | 0 |
-| it is estimated that ... | 据估计... | **It is estimated that** 140,000 Amazonian manatees were killed | 0 |
 
 # 同义改写
 

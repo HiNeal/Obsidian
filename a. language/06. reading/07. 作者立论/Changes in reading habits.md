@@ -19,6 +19,55 @@ Ziming Liu from San Jose State University has ==conducted== <u>a series of</u> s
 The possibility that critical analysis, empathy and other deep reading processes could become the ==unintended== '<u>collateral damage</u>' of our digital culture is not a straightforward binary issue about print versus digital reading. It is about how we all have begun to read on various mediums and how that changes <u>not only</u> what we read, but also the purposes for which we read. Nor is it only about the young. The ==subtle== ==atrophy== of critical analysis and empathy ==affects== us all equally. It affects our ability to ==navigate== a constant ==bombardment== of information. It incentivizes a ==retreat== to the most familiar stores of unchecked information, which require and receive no analysis, leaving us <u>susceptible to</u> false information and ==irrational== ideas.
 
 There's an old rule in neuroscience that does not <u>alter with</u> age: use it or lose it. It is a very hopeful principle when applied to critical thought in the reading brain because it ==implies== choice. The story of the changing reading brain is hardly finished. We ==possess== both the science and the technology to ==identify== and ==redress== the changes in how we read before they <u>become entrenched</u>. If we work to understand exactly what we will lose, alongside the extraordinary new capacities that the digital world has brought us, there is <u>as much</u> reason for excitement as caution.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| human beings | 人类 | We know from research that the reading circuit is not given to **human beings** through a genetic blueprint like vision or language; it needs an environment to develop. | 1 |
+| binary issue | 非黑即白的二元问题; 二元对立议题 | This is not a simple, **binary issue** of print versus digital reading | 0 |
+| demanding texts | 要求苛刻的文本 | We should be less concerned with students' 'cognitive impatience', however, than by what may underlie it: the potential inability of large numbers of students to read with a level of critical analysis sufficient to comprehend the complexity of thought and argument found in more **demanding texts**. | 1 |
+| critical analysis | 批判性分析 | read with a level of **critical analysis** sufficient to comprehend | 0 |
+| collateral damage | 附带损害; 连带损失 | could become the unintended '**collateral damage**' of our digital culture | 0 |
+| analogical reasoning | 类比推理 | internalized knowledge, **analogical reasoning**, and inference | 0 |
+| reading comprehension | 阅读理解 | Multiple studies show that digital screen use may be causing a variety of troubling downstream effects on **reading comprehension** in older high school and college students. | 0 |
+| acquisition of literacy | 读写能力的获得 | As work in neuroscience indicates, the **acquisition of literacy** necessitated a new circuit in our species' brain more than 6,000 years ago. | 1 |
+| mechanism for ... | 做 ... 的机制 | That circuit evolved from a very simple **mechanism for** decoding basic information, like the number of goats in one's herd, to the present, highly elaborated reading brain. | 1 |
+| downstream effects on ... | 对...的后续影响; 对...的连锁效应 | causing a variety of troubling **downstream effects on** reading comprehension | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| adapt to ... | 适应... | it will **adapt to** that environment's requirements | 0 |
+| hunch over ... | 弓身伏在...上; 低头俯身于... | older kids don't read at all, but **hunch over** video games. | 0 |
+| alter with ... | 随...而改变 | an old rule in neuroscience that does not **alter with** age | 0 |
+| browse through ... | 浏览 ... | Ziming Liu from San Jose State University has conducted a series of studies which indicate that the 'new norm' in reading is skimming, involving word-spotting and **browsing through** the text. | 0 |
+| have the patience to ... | 有耐心做... | they no longer **have the patience to** read longer, denser, more difficult texts. | 0 |
+| have implications for ... | 对...产生影响; 对...具有重要意义 | this **has implications for** everyone from the pre-reading toddler to the expert adult. | 0 |
+| incentivize a retreat to ... | 促使退回到 ... | It **incentivizes a retreat to** the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas. | 0 |
+| be allocated to ... | 被分配给...; 被投入到...中 | less attention and time will **be allocated to** slower, time-demanding deep reading processes. | 0 |
+| become entrenched | 变得根深蒂固; 固化 | identify and redress the changes in how we read before they **become entrenched**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in this hinge moment | 在这一关键转折时刻 | **In this hinge moment** between print and digital cultures, society needs to confront what is diminishing in the expert reading circuit, what our children and older students are not developing, and what we can do about it. | 1 |
+| in chronological order | 按时间先后顺序 | Results indicated that students who read on print were superior in their comprehension to screen-reading peers, particularly in their ability to sequence detail and reconstruct the plot **in chronological order**. | 0 |
+| in favour of ... | 转而选择...; 偏爱...; 支持... | actively avoid the classic literature of the 19th and 20th centuries **in favour of** something simpler | 0 |
+| applied to ... | 被应用于 ... | It is a very hopeful principle when **applied to** critical thought in the reading brain because it implies choice. | 0 |
+| sufficient to ... | 足以...的 | a level of critical analysis **sufficient to** comprehend the complexity of thought and argument | 0 |
+| susceptible to ... | 易受...影响的; 容易陷入...的 | leaving us **susceptible to** false information and irrational ideas. | 0 |
+| characteristic of ... | 具有 ... 特征的 | Further, it will adapt to that environment's requirements – from different writing systems to the **characteristics of** whatever medium is used. | 0 |
+| under threat | 受到威胁的 | Research surfacing in many parts of the world now cautions that each of these essential 'deep reading' processes may be **under threat** as we move into digital-based modes of reading. | 0 |
+| a series of ... | 一系列的... | has conducted **a series of** studies | 0 |
+| unbeknown to ... | 不为...所知; 在...不知情的情况下 | **Unbeknown to** most of us, an invisible, game-changing transformation links everyone | 0 |
+| multi-task oriented | 以多任务为导向的 | If the dominant medium advantages processes that are fast, **multi-task oriented** and well-suited for large volumes of information, like the current digital medium, so will the reading circuit. | 0 |
+| large volumes of ... | 大量的...; 海量的... | well-suited for **large volumes of** information | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| use it or lose it | 用进废退 | There's an old rule in neuroscience that does not alter with age: **use it or lose it**. | 0 |
+| be superior in AAA to BBB | 在AAA方面优于BBB | students who read on print **were superior in** their comprehension **to** screen-reading peers | 0 |
+| as much AAA as BBB | 既有AAA也有BBB（两者程度相当） | there is **as much** reason for excitement **as** caution. | 0 |
+| not only AAA, but also BBB | 不仅AAA, 而且BBB | changes **not only** what we read, **but also** the purposes for which we read. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -106,55 +155,6 @@ There's an old rule in neuroscience that does not <u>alter with</u> age: use it 
 | identify            | /aɪˈdentɪfaɪ/ | v. 认出, 辨认; 找到, **发现**; 显示, 说明身份 | v. to recognize somebody/something and be able to say who or what they are<br>to find or discover somebody/something<br>to make it possible to recognize who or what somebody/something is | **ident(相同)**, -ify(…化, 做…)<br><br>把对象一一对上号、认出来 | rapidly **identify** key genes                     | v. recognize, determine, associate, empathize, equate with, single out, pick out, spot | v. She was able to identify her attacker.; Passengers were asked to identify their own suitcases before they were put on the plane.; Many of those arrested refused to identify themselves (= would not say who they were).; The bodies were identified as those of two suspected terrorists.; two species of waterbirds that can be identified by their distinctive beaks<br>First of all we must identify the problem areas.; Scientists have identified the gene responsible for the disease.; As yet they have not identified a buyer for the company.; to identify a need/factor/source/cause; They are trying to identify what is wrong with the present system.<br>In many cases, the clothes people wear identify them as belonging to a particular social class.; a serial number that uniquely identifies the disk | 0 |
 | redress    | /rɪˈdres/ | v. **纠正**, 矫正, 改正<br><br>n. 赔款, 损失赔偿 | v. to correct something that is unfair or wrong<br>n. payment, etc. that you should get for something wrong that has happened to you or harm that you have suffered | re-(再次, 重新), **dress(整理)**<br><br>把错误纠正过来、补偿 | **redress** the imbalance | v. rectify, even up, correct, put/set/make right, right, put to rights, compensate for, sort out<br>n. compensation, reparation, restitution, recompense, repayment, damages, indemnity, indemnification | v. to redress an injustice<br>n. to have little prospect of redress; to seek legal redress for unfair dismissal; to provide/obtain redress against something | 1 |
 | entrenched                     | /ɪnˈtrentʃt/ | v. 使处于牢固地位, **牢固确立** | v. to establish something very strongly so that it is very difficult to change | en-(进入, 包围), **trench(战壕)**, -ed(…的)<br><br>根深蒂固、扎下根的 | habits become deeply **entrenched**                      |  | v. Sexism is deeply entrenched in our society.; entrenched attitudes/interests/opposition; This idea had firmly entrenched itself in his consciousness. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| human beings | 人类 | We know from research that the reading circuit is not given to **human beings** through a genetic blueprint like vision or language; it needs an environment to develop. | 1 |
-| binary issue | 非黑即白的二元问题; 二元对立议题 | This is not a simple, **binary issue** of print versus digital reading | 0 |
-| demanding texts | 要求苛刻的文本 | We should be less concerned with students' 'cognitive impatience', however, than by what may underlie it: the potential inability of large numbers of students to read with a level of critical analysis sufficient to comprehend the complexity of thought and argument found in more **demanding texts**. | 1 |
-| critical analysis | 批判性分析 | read with a level of **critical analysis** sufficient to comprehend | 0 |
-| collateral damage | 附带损害; 连带损失 | could become the unintended '**collateral damage**' of our digital culture | 0 |
-| analogical reasoning | 类比推理 | internalized knowledge, **analogical reasoning**, and inference | 0 |
-| reading comprehension | 阅读理解 | Multiple studies show that digital screen use may be causing a variety of troubling downstream effects on **reading comprehension** in older high school and college students. | 0 |
-| acquisition of literacy | 读写能力的获得 | As work in neuroscience indicates, the **acquisition of literacy** necessitated a new circuit in our species' brain more than 6,000 years ago. | 1 |
-| mechanism for ... | 做 ... 的机制 | That circuit evolved from a very simple **mechanism for** decoding basic information, like the number of goats in one's herd, to the present, highly elaborated reading brain. | 1 |
-| downstream effects on ... | 对...的后续影响; 对...的连锁效应 | causing a variety of troubling **downstream effects on** reading comprehension | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| adapt to ... | 适应... | it will **adapt to** that environment's requirements | 0 |
-| hunch over ... | 弓身伏在...上; 低头俯身于... | older kids don't read at all, but **hunch over** video games. | 0 |
-| alter with ... | 随...而改变 | an old rule in neuroscience that does not **alter with** age | 0 |
-| browse through ... | 浏览 ... | Ziming Liu from San Jose State University has conducted a series of studies which indicate that the 'new norm' in reading is skimming, involving word-spotting and **browsing through** the text. | 0 |
-| have the patience to ... | 有耐心做... | they no longer **have the patience to** read longer, denser, more difficult texts. | 0 |
-| have implications for ... | 对...产生影响; 对...具有重要意义 | this **has implications for** everyone from the pre-reading toddler to the expert adult. | 0 |
-| incentivize a retreat to ... | 促使退回到 ... | It **incentivizes a retreat to** the most familiar stores of unchecked information, which require and receive no analysis, leaving us susceptible to false information and irrational ideas. | 0 |
-| be allocated to ... | 被分配给...; 被投入到...中 | less attention and time will **be allocated to** slower, time-demanding deep reading processes. | 0 |
-| become entrenched | 变得根深蒂固; 固化 | identify and redress the changes in how we read before they **become entrenched**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in this hinge moment | 在这一关键转折时刻 | **In this hinge moment** between print and digital cultures, society needs to confront what is diminishing in the expert reading circuit, what our children and older students are not developing, and what we can do about it. | 1 |
-| in chronological order | 按时间先后顺序 | Results indicated that students who read on print were superior in their comprehension to screen-reading peers, particularly in their ability to sequence detail and reconstruct the plot **in chronological order**. | 0 |
-| in favour of ... | 转而选择...; 偏爱...; 支持... | actively avoid the classic literature of the 19th and 20th centuries **in favour of** something simpler | 0 |
-| applied to ... | 被应用于 ... | It is a very hopeful principle when **applied to** critical thought in the reading brain because it implies choice. | 0 |
-| sufficient to ... | 足以...的 | a level of critical analysis **sufficient to** comprehend the complexity of thought and argument | 0 |
-| susceptible to ... | 易受...影响的; 容易陷入...的 | leaving us **susceptible to** false information and irrational ideas. | 0 |
-| characteristic of ... | 具有 ... 特征的 | Further, it will adapt to that environment's requirements – from different writing systems to the **characteristics of** whatever medium is used. | 0 |
-| under threat | 受到威胁的 | Research surfacing in many parts of the world now cautions that each of these essential 'deep reading' processes may be **under threat** as we move into digital-based modes of reading. | 0 |
-| a series of ... | 一系列的... | has conducted **a series of** studies | 0 |
-| unbeknown to ... | 不为...所知; 在...不知情的情况下 | **Unbeknown to** most of us, an invisible, game-changing transformation links everyone | 0 |
-| multi-task oriented | 以多任务为导向的 | If the dominant medium advantages processes that are fast, **multi-task oriented** and well-suited for large volumes of information, like the current digital medium, so will the reading circuit. | 0 |
-| large volumes of ... | 大量的...; 海量的... | well-suited for **large volumes of** information | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| use it or lose it | 用进废退 | There's an old rule in neuroscience that does not alter with age: **use it or lose it**. | 0 |
-| be superior in AAA to BBB | 在AAA方面优于BBB | students who read on print **were superior in** their comprehension **to** screen-reading peers | 0 |
-| as much AAA as BBB | 既有AAA也有BBB（两者程度相当） | there is **as much** reason for excitement **as** caution. | 0 |
-| not only AAA, but also BBB | 不仅AAA, 而且BBB | changes **not only** what we read, **but also** the purposes for which we read. | 0 |
 
 # 同义改写
 

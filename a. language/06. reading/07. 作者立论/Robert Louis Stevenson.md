@@ -9,6 +9,61 @@
 (D) One consequence of this has been that Stevenson’s <u>influence on</u> other writers has too often been ==neglected==. The writer and poet Oscar Wilde was deeply influenced by Stevenson, even though he declared that Stevenson would have produced better work if he had lived in London rather than Samoa. Stevenson tends to <u>stick in the throat</u> even of those writers who would like to <u>spit him out</u>, such as Shaw, who claimed to have learned from him that the romantic hero is always ==mocked== by reality. Likewise, the writer Galsworthy, who began as a <u>determined critic</u>, later changed his mind and said that <u>the superiority of</u> Stevenson over the novelist Hardy was that Stevenson was all life and Hardy all death. The influence on the novelist Chesterton would also ==repay== detailed study, for it was through him that Stevenson has managed to <u>cross the ages</u>, emerging as an influence on the modernist movement and our own contemporary Latin American school of “magical realism”.
 
 (E) When <u>making an assessment of</u> his life and work one question must inevitably be asked: was Robert Louis Stevenson Scotland’s greatest writer of English ==prose==? For most commentators this honour falls to Sir Walter Scott, author of Ivanhoe among many other classic novels, and it is true that <u>in terms of</u> craftsmanship, precision and the ability to ==minutely== regulate language to create the desired effect, Scott takes the prize. However, this is not the same thing at all as <u>inherent talent</u>; by way of ==comparison== one may <u>take the example of</u> the two great Russian composers Shostakovich and Prokofiev, of whom the former had learned more precise skills of execution but the latter’s <u>intrinsic genius</u> was greater, and so it seems to be with Scott and Stevenson. ==Admittedly==, Scott’s detailed style does permit his stories to explore levels of tragedy that are beyond Stevenson’s reach, but <u>in this regard</u> they have the <u>musty smell</u> of the museum, somehow artificial and <u>removed from</u> modern day reality. On the other hand, Stevenson’s skill with ==plotting== and ==narrative== gives his books a <u>timeless quality</u>, so that they still live today, and Stevenson was also the ==shrewder== judge of behaviour and psychology. For example, his ==compelling== descriptions of a man with a <u>split personality</u> in The Strange Case of Dr. Jekyll and Mr. Hyde have proved so accessible and accurate that the expression “Jekyll and Hyde” has entered common English usage. Even if we do not see <u>a revival of</u> <u>critical interest</u> in this great Scottish writer, <u>it is to be hoped that</u> readers go back to Robert Louis Stevenson’s magnificent stories and ==reassess== this neglected genius.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| moral depth | 道德深度 | who lacked **moral depth** | 0 |
+| musty smell | 霉味 | they have the **musty smell** of the museum | 0 |
+| inherent talent | 与生俱来的天赋 | this is not the same thing at all as **inherent talent** | 0 |
+| intrinsic genius | 内在的天才 | the latter’s **intrinsic genius** was greater | 0 |
+| timeless quality | 永恒的特质 | gives his books a **timeless quality** | 0 |
+| radical tradition | 激进的传统 | the strong **radical tradition** in Scotland | 5 |
+| determined critic | 坚决的批评者 | Galsworthy, who began as a **determined critic** | 0 |
+| split personality | 人格分裂 | a man with a **split personality** | 0 |
+| critical interest | 评论界的兴趣 | a revival of **critical interest** in this great Scottish writer | 0 |
+| linguistic fireworks | 语言上的炫目表现 | a mere master of **linguistic fireworks** | 0 |
+| almost religious importance | 近乎宗教般的重要性 | a writer of **almost religious importance** | 0 |
+| influence on ... | 对...的影响 | Stevenson’s **influence on** other writers has too often been neglected | 0 |
+| a revival of ... | ...的复兴; ...的重新兴起 | Even if we do not see **a revival of** critical interest | 0 |
+| preference for ... | 对...的偏爱; 更喜欢... | His many escapist stories and **preference for** living abroad | 0 |
+| the reaction to ... | 对...的反应 | **The reaction to** this nonsense was a number of highly critical assessments | 0 |
+| a prejudice against ... | 对...的偏见 | there has long been **a prejudice against** the adventure story | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| served to ... | 起到 ... 的作用 | and **served to** distract from the inadequacy of his ideas | 4 |
+| act against ... | 不利于...; 阻碍... | that have, until recently, **acted against** a more balanced appraisal | 0 |
+| collides with ... | 与 ... 相冲突 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
+| distract from ... | 转移对...的注意力; 掩盖... | served to **distract from** the inadequacy of his ideas | 0 |
+| swing back | 反弹 | the critical pendulum can be relied on to **swing back** again | 4 |
+| set to work to ... | 着手去...; 开始着手... | his family and friends **set to work to** fashion the legend of Robert Louis Stevenson | 0 |
+| stick in the throat | 令人难以接受 | Stevenson tends to **stick in the throat** even of those writers | 0 |
+| take the example of ... | 以...为例 | one may **take the example of** the two great Russian composers | 0 |
+| make an assessment of ... | 对...作出评估; 评价... | When **making an assessment of** his life and work | 0 |
+| spit ... out | 排斥 ... | those writers who would like to **spit** him **out** | 0 |
+| be overwhelmed by ... | 被...压倒; 被...淹没 | his art might **be overwhelmed by** the drama of life in Samoa | 0 |
+| be relied on to ... | 被指望去 ... | the critical pendulum can **be relied on to** swing back again | 0 |
+| found favour | 受欢迎 | has often not **found favour** in the land of his birth | 4 |
+| cross the ages | 跨越时代 | it was through him that Stevenson has managed to **cross the ages** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in this regard | 在这方面; 就此而言 | but **in this regard** they have the musty smell of the museum | 0 |
+| in terms of ... | 就...而言; 在...方面 | it is true that **in terms of** craftsmanship, precision and the ability | 0 |
+| towards the end of ... | 在...接近尾声时; 在...后期 | what his friends feared would happen **towards the end of** his short life | 0 |
+| in the same company as ... | 与...同列; 与...相提并论 | by placing him **in the same company as** those most revered names in English literature | 0 |
+| removed from ... | 脱离...的; 与...相去甚远的 | somehow artificial and **removed from** modern day reality | 0 |
+| familiar from ... | 因...而为人熟知的 | one of the few writers **familiar from** his initials alone | 0 |
+| one of the few ... | 为数不多的 ... 之一 | **one of the few** writers familiar from his initials alone | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn AAA into BBB | 把 AAA 变成 BBB | Subsequent works of biography then **turned** him **into** a writer | 0 |
+| accuse AAA of BBB | 指责 AAA 为 BBB; 指控 AAA 有 BBB 之举 | Some critics **accused** him **of** being a literary charlatan | 0 |
+| it is to be hoped that ... | 希望...; 人们期望... | **it is to be hoped that** readers go back to Robert Louis Stevenson’s magnificent stories | 0 |
+| the superiority of AAA over BBB | AAA 优于 BBB 之处; AAA 胜过 BBB | **the superiority of** Stevenson **over** the novelist Hardy | 0 |
+
 # 单词
 
 | 单词               | 音标                 | 释义                                                                           | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 记忆                                                                                          | 语块                                    | 同义词                                                                                                                                                                                                                                                                                        | 例句 | 评分  |
@@ -66,61 +121,6 @@
 | compelling       | /kəmˈpelɪŋ/ | adj. **引人入胜的**, 扣人心弦的; 非常强烈的, 不可抗拒的; 令人信服的 | adj. that makes you pay attention to it because it is so interesting and exciting<br>so strong that you cannot resist it<br>that makes you think it is true | com-(与, 共同), **pel(推, 驱逐)**, -ing(…的)<br><br>引人入胜的、令人信服的 | his **compelling** descriptions       | adj. enthralling, convincing, captivating, gripping, engrossing, riveting, spellbinding, entrancing                                                                                                                                                                                        | adj. Her latest book makes compelling reading.; His eyes were strangely compelling.<br>a compelling need/desire; He was a sad man with a compelling need to talk about his unhappiness.<br>There is no compelling reason to believe him.; The new studies provide compelling evidence in support of these concepts. | 0   |
 | revival          | /rɪˈvaɪvl/ | n. (状况或力量的)进步, 振兴, 复苏; **复兴**, 再流行; (戏剧的)重演 | n. an improvement in the condition or strength of something<br>the process of something becoming or being made popular or fashionable again<br>a new production of a play that has not been performed for some time | re-(回, 向后, 再次), **viv(活)**, -al(行为, 过程)<br><br>旧事物重新焕发生机 | a **revival** of critical interest    | n. improvement, rallying, picking up, betterment, amelioration, turn for the better, advance, rally                                                                                                                                                                                        | n. the revival of trade; an economic revival; a revival of property values<br>a religious revival; Jazz is enjoying a revival.; a revival of interest in folk music<br>a revival of Peter Shaffer’s ‘Equus’ | 0   |
 | reassess     | /ˌriːəˈses/ | v. 重新考虑, **再次评价** | v. to think again about something to decide if you need to change your opinion of it | re-(回, 向后, 再次), as-(到, 朝, 向), **sess(坐)**<br><br>再评估一遍 | **reassess** this neglected genius    |                                                                                                                                                                                                                                                                                            | v. After reassessing the situation, she decided to do nothing. | 4   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| moral depth | 道德深度 | who lacked **moral depth** | 0 |
-| musty smell | 霉味 | they have the **musty smell** of the museum | 0 |
-| inherent talent | 与生俱来的天赋 | this is not the same thing at all as **inherent talent** | 0 |
-| intrinsic genius | 内在的天才 | the latter’s **intrinsic genius** was greater | 0 |
-| timeless quality | 永恒的特质 | gives his books a **timeless quality** | 0 |
-| radical tradition | 激进的传统 | the strong **radical tradition** in Scotland | 5 |
-| determined critic | 坚决的批评者 | Galsworthy, who began as a **determined critic** | 0 |
-| split personality | 人格分裂 | a man with a **split personality** | 0 |
-| critical interest | 评论界的兴趣 | a revival of **critical interest** in this great Scottish writer | 0 |
-| linguistic fireworks | 语言上的炫目表现 | a mere master of **linguistic fireworks** | 0 |
-| almost religious importance | 近乎宗教般的重要性 | a writer of **almost religious importance** | 0 |
-| influence on ... | 对...的影响 | Stevenson’s **influence on** other writers has too often been neglected | 0 |
-| a revival of ... | ...的复兴; ...的重新兴起 | Even if we do not see **a revival of** critical interest | 0 |
-| preference for ... | 对...的偏爱; 更喜欢... | His many escapist stories and **preference for** living abroad | 0 |
-| the reaction to ... | 对...的反应 | **The reaction to** this nonsense was a number of highly critical assessments | 0 |
-| a prejudice against ... | 对...的偏见 | there has long been **a prejudice against** the adventure story | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| served to ... | 起到 ... 的作用 | and **served to** distract from the inadequacy of his ideas | 4 |
-| act against ... | 不利于...; 阻碍... | that have, until recently, **acted against** a more balanced appraisal | 0 |
-| collides with ... | 与 ... 相冲突 | his conservatism so often **collides with** the strong radical tradition in Scotland | 3 |
-| distract from ... | 转移对...的注意力; 掩盖... | served to **distract from** the inadequacy of his ideas | 0 |
-| swing back | 反弹 | the critical pendulum can be relied on to **swing back** again | 4 |
-| set to work to ... | 着手去...; 开始着手... | his family and friends **set to work to** fashion the legend of Robert Louis Stevenson | 0 |
-| stick in the throat | 令人难以接受 | Stevenson tends to **stick in the throat** even of those writers | 0 |
-| take the example of ... | 以...为例 | one may **take the example of** the two great Russian composers | 0 |
-| make an assessment of ... | 对...作出评估; 评价... | When **making an assessment of** his life and work | 0 |
-| spit ... out | 排斥 ... | those writers who would like to **spit** him **out** | 0 |
-| be overwhelmed by ... | 被...压倒; 被...淹没 | his art might **be overwhelmed by** the drama of life in Samoa | 0 |
-| be relied on to ... | 被指望去 ... | the critical pendulum can **be relied on to** swing back again | 0 |
-| found favour | 受欢迎 | has often not **found favour** in the land of his birth | 4 |
-| cross the ages | 跨越时代 | it was through him that Stevenson has managed to **cross the ages** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in this regard | 在这方面; 就此而言 | but **in this regard** they have the musty smell of the museum | 0 |
-| in terms of ... | 就...而言; 在...方面 | it is true that **in terms of** craftsmanship, precision and the ability | 0 |
-| towards the end of ... | 在...接近尾声时; 在...后期 | what his friends feared would happen **towards the end of** his short life | 0 |
-| in the same company as ... | 与...同列; 与...相提并论 | by placing him **in the same company as** those most revered names in English literature | 0 |
-| removed from ... | 脱离...的; 与...相去甚远的 | somehow artificial and **removed from** modern day reality | 0 |
-| familiar from ... | 因...而为人熟知的 | one of the few writers **familiar from** his initials alone | 0 |
-| one of the few ... | 为数不多的 ... 之一 | **one of the few** writers familiar from his initials alone | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn AAA into BBB | 把 AAA 变成 BBB | Subsequent works of biography then **turned** him **into** a writer | 0 |
-| accuse AAA of BBB | 指责 AAA 为 BBB; 指控 AAA 有 BBB 之举 | Some critics **accused** him **of** being a literary charlatan | 0 |
-| it is to be hoped that ... | 希望...; 人们期望... | **it is to be hoped that** readers go back to Robert Louis Stevenson’s magnificent stories | 0 |
-| the superiority of AAA over BBB | AAA 优于 BBB 之处; AAA 胜过 BBB | **the superiority of** Stevenson **over** the novelist Hardy | 0 |
 
 # 同义改写
 

@@ -23,6 +23,57 @@ Bellerby's father finally did receive his eightieth birthday present, ==albeit==
 * cartographer: someone involved in the science or practice of drawing maps
 
  plaster of Paris: a quick-setting plaster consisting of a fine white powder that hardens when moistened and allowed to dry
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a kindred spirit | 志同道合的人; 知音 | Bellerby clearly found **a kindred spirit** in Martin Behaim. | 0 |
+| account of ... | ... 的描述 | Bellerby's **account of** the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history in general. | 1 |
+| a matter of ... | ...的问题; 关乎...的事 | not simply **a matter of** a quick online order | 0 |
+| knowledge of ... | ... 的知识 | Even his trips to Morocco and India, where surely the **knowledge of** artisan cartographers* had been preserved, drew a blank. | 0 |
+| a lament for ... | 对...的惋惜; 对...的哀叹 | Bellerby's book is also **a lament for** the fading away of centuries-old traditions. | 0 |
+| celebration of ... | ... 的庆祝 | Although a **celebration of** the revival of an ancient craft, Bellerby's book is also a lament for the fading away of centuries-old traditions. | 0 |
+| admiration for ... | 对 ... 的钦佩 | But it is more than enough to stir up **admiration for** the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
+| a blueprint for ... | ...的蓝图; ...的成功范本 | is hardly **a blueprint for** commercial success. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| opt for ... | 选择 ... | Having decided to compromise and **opt for** two half-spherical pieces that could be fitted together, he was unable to discover anyone capable of casting moulds with sufficient accuracy to ensure that he would not be left with two half-spheres that were not quite the same circumference. | 1 |
+| end with ... | 以 ... 结束 | It **ended with** his establishing the world's only bespoke globemaking company. | 0 |
+| result in ... | 导致...; 造成...结果 | extracting these from the moulds **resulted in** piles of cracked plaster of Paris | 0 |
+| embark on ... | 着手...; 开始... | When he **embarked on** his globemaking odyssey | 0 |
+| come across ... | 偶然发现...; 无意中遇到... | Bellerby **came across** shoddy commercial versions designed for school classrooms | 0 |
+| stumble upon ... | 偶然发现...; 意外碰到... | Christopher Columbus had **stumbled upon** the Americas | 0 |
+| stir up | 激起 | But it is more than enough to **stir up** admiration for the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
+| fade away | 逐渐消失 | Although a celebration of the revival of an ancient craft, Bellerby's book is also a lament for the **fading away** of centuries-old traditions. | 0 |
+| pass away | 去世 | Although he finally located the right craftsmen, some simply dropping in, serendipitously, to his workshop (by now in more suitable premises than his back room), many of these have now retired or **passed away**. | 0 |
+| be reflected in ... | 反映在...中; 体现在...中 | Something of Bellerby's unflinching ambition **is reflected in** the even more heroic efforts | 0 |
+| be interspersed with ... | 夹杂着 ... 的 | Bellerby's account of the technical challenges of globe production is **interspersed with** a series of interludes on great globemakers of the past and cartographic history in general. | 0 |
+| be equivalent to ... | 相当于...; 等同于... | it**'s equivalent to** obliterating the Himalayas | 0 |
+| go on to do ... | 接着做...; 进而做... | Bellerby **went on to** found a company | 0 |
+| draw a blank | 一无所获 | Even his trips to Morocco and India, where surely the knowledge of artisan cartographers had been preserved, **drew a blank**. | 0 |
+| pose a problem | 构成问题; 带来难题 | Even the shape of the Earth **posed a problem** | 0 |
+| bust one's budget | 超出某人的预算 | Bellerby came across shoddy commercial versions designed for school classrooms and genuine antiques in auction houses that would have **bust his budget**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in general | 一般来说 | Bellerby's account of the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history **in general**. | 0 |
+| out of date | 过时的 | He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly **out of date**. | 0 |
+| to start with | 起初 | What seemed simple enough **to start with** triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined. | 0 |
+| contrary to ... | 与...相反; 违背... | **contrary to** stubbornly held popular views | 0 |
+| at the rear of ... | 在...的后部; 在...后面 | the workshop he had set up **at the rear of** his house | 0 |
+| marked by ... | 以...为特征的; 伴随着...的 | decade-long journey, **marked by** a series of obstacles | 0 |
+| designed for ... | 为...设计的; 专用于...的 | shoddy commercial versions **designed for** school classrooms | 0 |
+| only to do ... | 不料却...; 结果反而... | **only to find** that the explorer Christopher Columbus had stumbled upon the Americas | 0 |
+| capable of ... | 有能力做...的; 能够...的 | anyone **capable of** casting moulds with sufficient accuracy | 0 |
+| a series of ... | 一系列... | marked by **a series of** obstacles | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| render AAA BBB | 使AAA变得BBB; 令AAA处于BBB状态 | **rendering** his masterpiece instantly out of date | 0 |
+| liken AAA to BBB | 把AAA比作BBB | Plato in his work Phaedo **likened** it **to** a leather ball | 0 |
+| not one to do ... | 不是会做 ... 的人 | **Not one to** be easily thwarted, Bellerby decided to make his own good-quality globe. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -77,57 +128,6 @@ Bellerby's father finally did receive his eightieth birthday present, ==albeit==
 | albeit         | /ˌɔːlˈbiːɪt/ | conj. 尽管, **虽然** | conj. although | **al(虽然, 全部)**, **be(是)**, **it(它)**<br><br>尽管如此、虽然 | **albeit** only briefly                          |  | conj. He finally agreed, albeit reluctantly, to help us. | 1 |
 | blueprint        | /ˈbluːprɪnt/ | n. (建筑, 机器等的)蓝图; 行动方案, **计划蓝图**; (生物细胞的)模型, 型板 | n. a photographic print of a plan for a building or a machine, with white lines on a blue background<br>a plan which shows what can be achieved and how it can be achieved<br>the pattern in every living cell, which decides how the plant, animal or person will develop and what it will look like | **blue(蓝色)**, **print(印制, 印刷)**<br><br>画在纸上的蓝图规划 | a tactical **blueprint** for operations             | n. plan, model, design, draft, diagram, drawing, scale drawing, outline | n. blueprints of a new aircraft<br>a blueprint for the privatization of healthcare<br>DNA carries the genetic blueprint which tells any organism how to build itself. | 0 |
 | moribund                  | /ˈmɒrɪbʌnd/ | adj. **行将灭亡的**, 即将倒闭的, 濒于崩溃的; 垂死的, 濒临死亡的 | adj. no longer effective and about to come to an end completely<br>in a very bad condition; dying | **mori(死)**, -bund(…的, 倾向于…的)<br><br>垂死的、奄奄一息的                                                                                           | a **moribund** industry                           | adj. dying, declining, expiring, on one's deathbed, near death, near the end, at death's door, breathing one's last | adj. a moribund company/economy<br>a moribund patient/tree | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| a kindred spirit | 志同道合的人; 知音 | Bellerby clearly found **a kindred spirit** in Martin Behaim. | 0 |
-| account of ... | ... 的描述 | Bellerby's **account of** the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history in general. | 1 |
-| a matter of ... | ...的问题; 关乎...的事 | not simply **a matter of** a quick online order | 0 |
-| knowledge of ... | ... 的知识 | Even his trips to Morocco and India, where surely the **knowledge of** artisan cartographers* had been preserved, drew a blank. | 0 |
-| a lament for ... | 对...的惋惜; 对...的哀叹 | Bellerby's book is also **a lament for** the fading away of centuries-old traditions. | 0 |
-| celebration of ... | ... 的庆祝 | Although a **celebration of** the revival of an ancient craft, Bellerby's book is also a lament for the fading away of centuries-old traditions. | 0 |
-| admiration for ... | 对 ... 的钦佩 | But it is more than enough to stir up **admiration for** the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
-| a blueprint for ... | ...的蓝图; ...的成功范本 | is hardly **a blueprint for** commercial success. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| opt for ... | 选择 ... | Having decided to compromise and **opt for** two half-spherical pieces that could be fitted together, he was unable to discover anyone capable of casting moulds with sufficient accuracy to ensure that he would not be left with two half-spheres that were not quite the same circumference. | 1 |
-| end with ... | 以 ... 结束 | It **ended with** his establishing the world's only bespoke globemaking company. | 0 |
-| result in ... | 导致...; 造成...结果 | extracting these from the moulds **resulted in** piles of cracked plaster of Paris | 0 |
-| embark on ... | 着手...; 开始... | When he **embarked on** his globemaking odyssey | 0 |
-| come across ... | 偶然发现...; 无意中遇到... | Bellerby **came across** shoddy commercial versions designed for school classrooms | 0 |
-| stumble upon ... | 偶然发现...; 意外碰到... | Christopher Columbus had **stumbled upon** the Americas | 0 |
-| stir up | 激起 | But it is more than enough to **stir up** admiration for the craftsmanship of the great mapmakers of the past and the obsessive determination of a modern successor who revived their almost moribund art. | 1 |
-| fade away | 逐渐消失 | Although a celebration of the revival of an ancient craft, Bellerby's book is also a lament for the **fading away** of centuries-old traditions. | 0 |
-| pass away | 去世 | Although he finally located the right craftsmen, some simply dropping in, serendipitously, to his workshop (by now in more suitable premises than his back room), many of these have now retired or **passed away**. | 0 |
-| be reflected in ... | 反映在...中; 体现在...中 | Something of Bellerby's unflinching ambition **is reflected in** the even more heroic efforts | 0 |
-| be interspersed with ... | 夹杂着 ... 的 | Bellerby's account of the technical challenges of globe production is **interspersed with** a series of interludes on great globemakers of the past and cartographic history in general. | 0 |
-| be equivalent to ... | 相当于...; 等同于... | it**'s equivalent to** obliterating the Himalayas | 0 |
-| go on to do ... | 接着做...; 进而做... | Bellerby **went on to** found a company | 0 |
-| draw a blank | 一无所获 | Even his trips to Morocco and India, where surely the knowledge of artisan cartographers had been preserved, **drew a blank**. | 0 |
-| pose a problem | 构成问题; 带来难题 | Even the shape of the Earth **posed a problem** | 0 |
-| bust one's budget | 超出某人的预算 | Bellerby came across shoddy commercial versions designed for school classrooms and genuine antiques in auction houses that would have **bust his budget**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in general | 一般来说 | Bellerby's account of the technical challenges of globe production is interspersed with a series of interludes on great globemakers of the past and cartographic history **in general**. | 0 |
-| out of date | 过时的 | He was the Nuremberg entrepreneur who in 1492 created the Erdapfel, the world's oldest surviving globe, beautifully finished by a workshop of painters and other craftsmen, only to find that the explorer Christopher Columbus had stumbled upon the Americas the very same year, rendering his masterpiece instantly **out of date**. | 0 |
-| to start with | 起初 | What seemed simple enough **to start with** triggered an almost obsessive, decade-long journey, marked by a series of obstacles that would have deterred anyone less determined. | 0 |
-| contrary to ... | 与...相反; 违背... | **contrary to** stubbornly held popular views | 0 |
-| at the rear of ... | 在...的后部; 在...后面 | the workshop he had set up **at the rear of** his house | 0 |
-| marked by ... | 以...为特征的; 伴随着...的 | decade-long journey, **marked by** a series of obstacles | 0 |
-| designed for ... | 为...设计的; 专用于...的 | shoddy commercial versions **designed for** school classrooms | 0 |
-| only to do ... | 不料却...; 结果反而... | **only to find** that the explorer Christopher Columbus had stumbled upon the Americas | 0 |
-| capable of ... | 有能力做...的; 能够...的 | anyone **capable of** casting moulds with sufficient accuracy | 0 |
-| a series of ... | 一系列... | marked by **a series of** obstacles | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| render AAA BBB | 使AAA变得BBB; 令AAA处于BBB状态 | **rendering** his masterpiece instantly out of date | 0 |
-| liken AAA to BBB | 把AAA比作BBB | Plato in his work Phaedo **likened** it **to** a leather ball | 0 |
-| not one to do ... | 不是会做 ... 的人 | **Not one to** be easily thwarted, Bellerby decided to make his own good-quality globe. | 0 |
 
 # 同义改写
 

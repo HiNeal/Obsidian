@@ -11,6 +11,40 @@
 (E) Conservation practice has changed dramatically since Crook's findings were published in 1973. ==Eradication== of rats from any given environment was believed to be ==virtually== impossible until about 1980, but since then has become routine. Enormous conservation benefits are ==accruing== as newly rat-free offshore islands are providing ==sanctuaries== for the country's rarest species. In 1995, for example, Nicola Nelson of the Department of Conservation established 68 tuatara on Titi Island. Since then, four more populations of tuatara have been established elsewhere <u>under similar conditions</u>. Today, numbers of tuatara are still <u>a fraction of</u> what they once were, but for the first time in 1,800 years the decline has been ==reversed==.
 
 (F) While <u>the recovery of</u> rare species is itself a good thing, the truly significant outcome of this research is that it ==liberates== the imagination. If we can remove predatory introduced mammals from islands, why not from the mainland too? Perhaps the questions we ask should demonstrate even more ==visionary== ambition. Can non-mammalian pests also be removed from the mainland? Our rivers, for example, are full of ==surrogate== rats, <u>in the form of</u> introduced species of fish called ==trout==. Some day more people will understand that trout have replaced a whole native ==fauna== in our waterways, just as rats replaced tuatara on the mainland. Will such knowledge <u>lead to</u> the creation of mainland 'aquatic islands' where we can once again establish those species of ==indigenous== fish that used to live in our rivers? Similarly, can bellbirds and tuis replace birds like starlings and mynahs? The answers to such questions are uncertain, and <u>opposing sides</u> will doubtless be fiercely debated. But the role of scientific knowledge in ==illuminating== the past will be crucial. Just as we no longer tolerate ==extinction==, in the future we may no longer accept a mainland <u>devoid of</u> the biological wonders of our past such as tuatara. Conservation is ==thus== <u>not primarily about</u> the past but about ==imagining== and then creating the future we wish for our children and ourselves. For 80 million years until humans arrived, tuatara occurred throughout New Zealand—might they do so again?
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| opposing sides | 对立双方 | **opposing sides** will doubtless be fiercely debated | 0 |
+| a fraction of ... | ...的一小部分; 极少量的... | still **a fraction of** what they once were | 0 |
+| an appetite for ... | 对...的胃口; 对...的偏好 | both with **an appetite for** tuatara | 0 |
+| the recovery of ... | ...的恢复; ...的复苏 | While **the recovery of** rare species is itself a good thing | 0 |
+| an affinity with ... | 对...的亲近感; 与...的共鸣 | feel **an affinity with** the tuatara | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| lead to ... | 导致...; 促成... | **lead to** the creation of mainland 'aquatic islands' | 0 |
+| date from ... | 追溯到...; 始于... | which **dates from** the age of dinosaurs | 0 |
+| be thought to ... | 被认为...; 据信... | **is thought to** be no older than 800 years | 0 |
+| be embedded in ... | 深深植根于...; 嵌入...之中 | **is** firmly **embedded in** the national psyche | 0 |
+| fail to ... | 未能...; 没有做到... | **failed to** recognise the distinction | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in progress | 正在进行中 | the small populations represent extinctions **in progress** | 0 |
+| on the back of ... | 在...的背面; 紧随...之后 | commemorated **on the back of** the five-cent coin | 0 |
+| in the form of ... | 以...的形式 | **in the form of** introduced species of fish | 0 |
+| influenced by ... | 受...影响的 | strongly **influenced by** Charles Darwin's theory | 0 |
+| devoid of ... | 缺乏...的; 没有...的 | a mainland **devoid of** the biological wonders of our past | 0 |
+| under similar conditions | 在类似条件下 | have been established elsewhere **under similar conditions** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| only AAA did BBB | 直到AAA才BBB（部分倒装句型） | **Only** several decades later **did** a tuatara specimen reach the British Museum | 0 |
+| what AAA be that BBB | AAA的是BBB（主语从句句型） | **what** he did not realise **was that** New Zealand has two species of rat | 0 |
+| it is striking that ... | 令人惊讶的是...; 引人注目的是... | **it is striking that** Gunther expressed no concern about the probable demise of the tuatara | 0 |
+| not primarily about AAA but about BBB | 主要不是关于AAA, 而是关于BBB | is thus **not primarily about** the past **but about** imagining and then creating the future | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -62,40 +96,6 @@
 | extinction | /ɪkˈstɪŋkʃn/ | n. **(植物, 动物, 生活方式等的)灭绝**, 绝种, 消亡 | n. a situation in which a plant, an animal, a way of life, etc. stops existing | ex-(出, 向外), **tinct(熄灭)**, -ion(行为, 物)<br><br>物种彻底消失的灭绝 | no longer tolerate **extinction** | n. dying out, disappearance, vanishing, death, extermination, destruction, elimination, eradication | n. a tribe threatened with extinction/in danger of extinction; The island's way of life is doomed to extinction.; The mountain gorilla is on the verge of extinction.; We know of several mass extinctions in the earth's history.; a campaign to save wild koalas from extinction; Will technology in music drive creativity to extinction?; The dormouse in Britain may face extinction if ancient woodland continues to disappear.; A comet colliding with the earth may have caused the mass extinction of the dinosaurs. | 0 |
 | devoid | /dɪˈvɔɪd/ | adj. 缺乏, **完全没有** | adj. completely without something | de-(脱离, 取消, 除去), **void(空的)**<br><br>里头被掏空、什么也没有 | **devoid** of the biological wonders | adj. lacking, without, free from, empty of, void of, bare of, barren of | adj. The letter was devoid of warmth and feeling.; The land is almost devoid of vegetation. | 0 |
 | imagine | /ɪˈmædʒɪn/ | v. **想象**, 设想; 误以为, 胡乱猜想, 猜测; 料想, 认为 | v. to form a picture in your mind of what something might be like<br>to believe something that is not true<br>to think that something is probably true | **imag(形象)**, -ine(动词后缀)<br><br>在脑中想象画面 | **imagining** and then creating | v. visualize, assume, envisage, envision, picture, form a picture of, see in the mind's eye, conjure up | v. The house was just as she had imagined it.; Imagine my surprise when I opened the door to find him standing there.; I can't imagine life without the children now.; It's hard to imagine a more cynical political strategy.; Close your eyes and imagine (that) you are in a forest.; Can you imagine what it must be like to lose your job after 20 years?; Imagine earning that much money!; She imagined walking into the office and handing in her resignation.; I can just imagine him saying that!; I had imagined her to be older than that.; He loved to imagine himself as the hero.; I find it difficult to imagine her a grandmother.; I can imagine him really angry.; ‘He was furious.’ ‘ I can imagine.’<br>He’s always imagining (that) we’re talking about him behind his back.; There's nobody there. You're imagining things.<br>‘Can we still buy tickets for the concert?’ ‘I imagine so.’; I don’t imagine (that) they’ll refuse. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| opposing sides | 对立双方 | **opposing sides** will doubtless be fiercely debated | 0 |
-| a fraction of ... | ...的一小部分; 极少量的... | still **a fraction of** what they once were | 0 |
-| an appetite for ... | 对...的胃口; 对...的偏好 | both with **an appetite for** tuatara | 0 |
-| the recovery of ... | ...的恢复; ...的复苏 | While **the recovery of** rare species is itself a good thing | 0 |
-| an affinity with ... | 对...的亲近感; 与...的共鸣 | feel **an affinity with** the tuatara | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| lead to ... | 导致...; 促成... | **lead to** the creation of mainland 'aquatic islands' | 0 |
-| date from ... | 追溯到...; 始于... | which **dates from** the age of dinosaurs | 0 |
-| be thought to ... | 被认为...; 据信... | **is thought to** be no older than 800 years | 0 |
-| be embedded in ... | 深深植根于...; 嵌入...之中 | **is** firmly **embedded in** the national psyche | 0 |
-| fail to ... | 未能...; 没有做到... | **failed to** recognise the distinction | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in progress | 正在进行中 | the small populations represent extinctions **in progress** | 0 |
-| on the back of ... | 在...的背面; 紧随...之后 | commemorated **on the back of** the five-cent coin | 0 |
-| in the form of ... | 以...的形式 | **in the form of** introduced species of fish | 0 |
-| influenced by ... | 受...影响的 | strongly **influenced by** Charles Darwin's theory | 0 |
-| devoid of ... | 缺乏...的; 没有...的 | a mainland **devoid of** the biological wonders of our past | 0 |
-| under similar conditions | 在类似条件下 | have been established elsewhere **under similar conditions** | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| only AAA did BBB | 直到AAA才BBB（部分倒装句型） | **Only** several decades later **did** a tuatara specimen reach the British Museum | 0 |
-| what AAA be that BBB | AAA的是BBB（主语从句句型） | **what** he did not realise **was that** New Zealand has two species of rat | 0 |
-| it is striking that ... | 令人惊讶的是...; 引人注目的是... | **it is striking that** Gunther expressed no concern about the probable demise of the tuatara | 0 |
-| not primarily about AAA but about BBB | 主要不是关于AAA, 而是关于BBB | is thus **not primarily about** the past **but about** imagining and then creating the future | 0 |
 
 # 同义改写
 

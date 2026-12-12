@@ -19,6 +19,49 @@ G It was at Thomas Edison's laboratory in New Jersey that the ingredients were f
 H Dickson also designed an early viewing machine, the Kinetoscope: a tall ==cabinet== in which a loop of film ran continuously past a ==lamp==, watched from above by a single customer. In its earliest form the film <u>was wrapped around</u> a ==cylinder==, and it was on this cylinder version that Dickson shot his first experimental test film, Monkeyshines No. 1 – a few seconds of a laboratory assistant waving his arms about. It is the only film from the cylinder Kinetoscope to have survived, and <u>is generally regarded as</u> the first motion picture ever produced on photographic film in the United States. The Kinetoscope's design, however, meant that only one person could watch at a time.
 
 I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose family ==firm== manufactured photographic ==plates==, were following Edison and Dickson's work with great interest. Rather than copy the Kinetoscope, they created a multi-purpose device which combined a camera, a printer and a projector in one lightweight box that could be carried by hand. They patented it in February 1895 as the Cinématographe. ==Commercially== it <u>proved far more profitable than</u> the Edison model, because a large number of ==spectators== could watch the same film on a big screen at the same time. On 28 December 1895, in the Salon Indien of the Grand Café in Paris, the Lumières presented the first commercial exhibition of a projected motion picture to a paying public. The programme consisted of ten short films, including one of workers leaving the Lumière factory. The word 'cinema' itself comes from the name of their machine, and that December evening is generally regarded as the moment the movies were born.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a fraction of a second | 一瞬间; 极短的一刹那 | the brain holds each image for **a fraction of a second** | 0 |
+| method of ... | ...的方法; ...的方式 | the Kinetograph's film format and its **method of** advancing the film | 0 |
+| version of ... | ... 的版本 | D Meanwhile, in France, Charles Emile Reynaud had been working on an improved **version of** the Zoetrope. | 0 |
+| illusion of ... | ... 的错觉 | Projected in rapid succession, the pictures created a convincing **illusion of** motion. | 1 |
+| an audience of ... | 规模为...的观众; ...名观众 | to show **an audience of** around 1,500 people a series of photographs of dancers. | 0 |
+| the principle behind ... | ...背后的原理 | This effect, later known as 'persistence of vision', was **the principle behind** every device that followed. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| point to ... | 指出...; 指向...; 提及... | Ask most people when the movies began and they will **point to** the 1890s | 0 |
+| blend into ... | 融合成...; 融入... | so that the pictures appear to **blend into** continuous movement. | 0 |
+| consist of ... | 由...组成; 包括... | It **consisted of** a hollow drum, turned by means of a crank. | 0 |
+| engage with ... | 与...啮合; 与...咬合 | the teeth of a rotating wheel **engaged with** holes punched along both edges | 0 |
+| come about | 发生 | True motion pictures, in which real movement is recorded and then replayed, could only **come about** once a camera existed that could take photographs fast enough. | 0 |
+| trace back to ... | 追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
+| set the standard for ... | 为 ... 树立标准 | But although the motor itself did not last, the Kinetograph's film format and its method of advancing the film **set the standard for** the motion picture cameras that would be used for the next century. | 0 |
+| trace ... back to ... | 可追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
+| be regarded as ... | 被视为...; 被看作... | and that December evening **is** generally **regarded as** the moment the movies were born. | 0 |
+| be wrapped around ... | 缠绕在...上; 卷在...周围 | In its earliest form the film **was wrapped around** a cylinder | 0 |
+| appear to ... | 似乎...; 看起来... | the pictures inside **appeared to** move. | 0 |
+| go a step further | 更进一步; 再进一步 | the inventor Henry Renno Heyl **went a step further** and put his pictures on a screen. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at a time | 每次 | The Kinetoscope's design, however, meant that only one person could watch **at a time**. | 1 |
+| in quick succession | 迅速连续地; 接连地 | when a series of still pictures is shown to the eye **in quick succession** | 0 |
+| at regular intervals | 每隔固定时间或距离 | Cut into the wall of the drum, **at regular intervals**, were narrow vertical slits. | 0 |
+| in favour of ... | 支持 ... | The Kinetograph was heavy, fixed in one position and needed a great deal of light, and its bulky electric motor was soon abandoned **in favour of** a lightweight hand-crank mechanism. | 0 |
+| at the centre of ... | 在...的中心 | in their place Reynaud fixed a ring of mirrors **at the centre of** the drum | 0 |
+| known as ... | 被称为...的; 以...著称的 | devised a simple but ingenious motor-powered camera **known as** the Kinetograph. | 0 |
+| coated with ... | 涂有...的; 表面覆有...的 | built and patented a camera that used long rolls of paper **coated with** photographic emulsion | 0 |
+| as many as ... | 多达...; 足有... | until it could record **as many as** thirty images a second. | 0 |
+| a great deal of ... | 大量的...; 许多... | The Kinetograph was heavy, fixed in one position and needed **a great deal of** light | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is AAA that BBB | 正是AAA才...; 正是AAA（强调句） | and **it was** the speed at which they were recorded **that** made them so revolutionary. | 0 |
+| prove far more AAA than BBB | 事实证明比BBB更AAA得多 | Commercially it **proved far more** profitable **than** the Edison model | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -74,49 +117,6 @@ I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose fami
 | firm                       | /fɜːm/ | n. 商行, 商号, **公司**<br><br>adj. 坚固的, 坚硬的, 结实的; 坚定的, 确定的, 坚决的; 牢固的, 稳固的; 强有力的, 坚决的; 牢牢控制的, 严格的, 掌握的<br><br>v. 使强壮, 使坚固, 使坚实; 坚挺, 稳步上涨 | n. a business or company<br>adj. fairly hard; not easy to press into a different shape<br>not likely to change<br>strongly fixed in place<br>strong and steady<br>strong and in control<br>v. to make something become stronger or harder<br>to become steady or rise steadily | 坚硬牢固、不动摇的 | an international accounting **firm**                 | adj. hard, secure, resolute, close, constant, definite, solid, unyielding<br>n. company, business, concern, enterprise, venture, undertaking, house, establishment | n. a law/consulting/research firm; an accounting/investment firm; They hired an engineering firm to produce a model of their device.; a firm of solicitors/accountants/architects; She works for a firm of management consultants based in London.<br>adj. a firm bed/mattress; These peaches are still firm.; It was good to feel the firm ground underfoot after hours of trudging through flooded fields.; Bake the cakes until they are firm to the touch.<br>a firm believer in socialism; a firm agreement/date/decision/offer/promise; firm beliefs/conclusions/convictions/principles; She is a firm favourite with the children.; We have no firm evidence to support the case.; They remained firm friends.<br>Stand the fish tank on a firm base.; No building can stand without firm foundations, and neither can a marriage.<br>‘No,’ she repeated, her voice firmer this time.; With a firm grip on my hand, he pulled me away.; She took a firm hold of my arm.; Her handshake was cool and firm.; Close the hatches with a firm push on the lever.<br>to exercise firm control/discipline/leadership; Parents must be firm with their children.; The company now has a firm footing in the marketplace.; This book will give your students a firm grasp of English grammar.; We need to keep a firm grip on the situation.<br>v. Firm the soil around the plant.; This product claims to firm your body in six weeks.<br>The company's shares firmed 3p to 696p. | 4 |
 | plate                          | /pleɪt/ | n. 盘子, 碟子; 一盘所盛之量, 一盘; 一道主菜; (金属)板条, **板**; (刻有名字等的)金属牌子<br><br>v. 电镀(尤指镀金或镀银); 为…加设护板, (用金属板等)覆盖; 摆盘 | n. a flat, usually round, dish that you put food on<br>the amount of food that you can put on a plate<br>a whole main course of a meal, served on one plate<br>a thin flat piece of metal, used especially to join or make something stronger<br>a flat piece of metal with some information on it, for example somebody’s name<br>v. to cover a metal with a thin layer of another metal, especially gold or silver<br>to cover something with sheets of metal or another hard substance<br>to serve food on a plate | plate(平, 扁平)<br><br>盛放食物的浅盘 | shifting tectonic **plates**                  | n. dish, plateful, panel, plaque, picture, platter, bowl, salver<br>v. cover, coat, overlay, laminate, veneer, electroplate, anodize, galvanize | n. sandwiches on a plate; There was an enormous pile of dirty plates in the kitchen sink.; The set includes four dinner plates, four side plates and four soup bowls.; They filled their plates with spaghetti.<br>a plate of sandwiches; two large plates of pasta; At dinner, Paul ate several plates of stew.<br>Try the seafood plate.<br>The tanks were mainly constructed of steel plates.; She had a metal plate inserted in her arm.<br>A brass plate beside the door said ‘Dr Alan Tate’.<br>v. a silver ring plated with gold; platinum-plated jewellery<br>The walls of the vault were plated with steel.; nickel-plated wire<br>How the food is plated up is of vital importance in high-end restaurants. | 0   |
 | spectator                | /spekˈteɪtə(r)/ | n. (尤指体育比赛的)观看者, **观众** | n. a person who is watching an event, especially a sports event | **spect(看)**, -ator(人)<br><br>站在场边观看的观众 | cheering **spectators** in the stadium                | n. onlooker, watcher, looker-on, fly on the wall, viewer, observer, witness, eyewitness | n. The new football stadium will hold 75 000 spectators.; Thousands of spectators lined the route of the royal procession. | 5 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| a fraction of a second | 一瞬间; 极短的一刹那 | the brain holds each image for **a fraction of a second** | 0 |
-| method of ... | ...的方法; ...的方式 | the Kinetograph's film format and its **method of** advancing the film | 0 |
-| version of ... | ... 的版本 | D Meanwhile, in France, Charles Emile Reynaud had been working on an improved **version of** the Zoetrope. | 0 |
-| illusion of ... | ... 的错觉 | Projected in rapid succession, the pictures created a convincing **illusion of** motion. | 1 |
-| an audience of ... | 规模为...的观众; ...名观众 | to show **an audience of** around 1,500 people a series of photographs of dancers. | 0 |
-| the principle behind ... | ...背后的原理 | This effect, later known as 'persistence of vision', was **the principle behind** every device that followed. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| point to ... | 指出...; 指向...; 提及... | Ask most people when the movies began and they will **point to** the 1890s | 0 |
-| blend into ... | 融合成...; 融入... | so that the pictures appear to **blend into** continuous movement. | 0 |
-| consist of ... | 由...组成; 包括... | It **consisted of** a hollow drum, turned by means of a crank. | 0 |
-| engage with ... | 与...啮合; 与...咬合 | the teeth of a rotating wheel **engaged with** holes punched along both edges | 0 |
-| come about | 发生 | True motion pictures, in which real movement is recorded and then replayed, could only **come about** once a camera existed that could take photographs fast enough. | 0 |
-| trace back to ... | 追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
-| set the standard for ... | 为 ... 树立标准 | But although the motor itself did not last, the Kinetograph's film format and its method of advancing the film **set the standard for** the motion picture cameras that would be used for the next century. | 0 |
-| trace ... back to ... | 可追溯到 ... | A Ask most people when the movies began and they will point to the 1890s, but many historians **trace the story back to** 1824. | 0 |
-| be regarded as ... | 被视为...; 被看作... | and that December evening **is** generally **regarded as** the moment the movies were born. | 0 |
-| be wrapped around ... | 缠绕在...上; 卷在...周围 | In its earliest form the film **was wrapped around** a cylinder | 0 |
-| appear to ... | 似乎...; 看起来... | the pictures inside **appeared to** move. | 0 |
-| go a step further | 更进一步; 再进一步 | the inventor Henry Renno Heyl **went a step further** and put his pictures on a screen. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at a time | 每次 | The Kinetoscope's design, however, meant that only one person could watch **at a time**. | 1 |
-| in quick succession | 迅速连续地; 接连地 | when a series of still pictures is shown to the eye **in quick succession** | 0 |
-| at regular intervals | 每隔固定时间或距离 | Cut into the wall of the drum, **at regular intervals**, were narrow vertical slits. | 0 |
-| in favour of ... | 支持 ... | The Kinetograph was heavy, fixed in one position and needed a great deal of light, and its bulky electric motor was soon abandoned **in favour of** a lightweight hand-crank mechanism. | 0 |
-| at the centre of ... | 在...的中心 | in their place Reynaud fixed a ring of mirrors **at the centre of** the drum | 0 |
-| known as ... | 被称为...的; 以...著称的 | devised a simple but ingenious motor-powered camera **known as** the Kinetograph. | 0 |
-| coated with ... | 涂有...的; 表面覆有...的 | built and patented a camera that used long rolls of paper **coated with** photographic emulsion | 0 |
-| as many as ... | 多达...; 足有... | until it could record **as many as** thirty images a second. | 0 |
-| a great deal of ... | 大量的...; 许多... | The Kinetograph was heavy, fixed in one position and needed **a great deal of** light | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is AAA that BBB | 正是AAA才...; 正是AAA（强调句） | and **it was** the speed at which they were recorded **that** made them so revolutionary. | 0 |
-| prove far more AAA than BBB | 事实证明比BBB更AAA得多 | Commercially it **proved far more** profitable **than** the Edison model | 0 |
 
 # 同义改写
 

@@ -15,6 +15,44 @@
 (G) <u>The prospect of</u> preventing atrophy is also of great interest to NASA, particularly <u>in view of</u> its much talked-about ==mission== to Mars. <u>By the time</u> ==astronauts== reach the Red Planet, they can expect to lose up to 25 per cent of their <u>muscle mass</u> and be <u>too weak to</u> walk, <u>let alone</u> put on a space ==suit== and carry out ==repairs==. That is why Goldberg's work is funded by the National Space Biomedical Research Institute in Houston, Texas, set up by NASA.
 
 (H) While there are ==valid== medical and space applications for anti-wasting drugs, as a safer alternative to ==steroids== they will inevitably be hugely tempting for ==athletes== too, not to mention the lazy as well. Although Goldberg <u>is keen to</u> point out that helping cheats and couch potatoes is not the focus of his work, he admits that it will undoubtedly happen sooner or later.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| muscle mass | 肌肉量 | they can expect to lose up to 25 per cent of their **muscle mass** and be too weak to walk | 3 |
+| a vicious cycle | 恶性循环 | **a vicious cycle** sets in as exercise becomes increasingly difficult | 0 |
+| a lack of ... | 缺乏...; 缺少... | caused by **a lack of** myostatin | 0 |
+| the prospect of ... | ...的前景; ...的可能性 | **The prospect of** preventing atrophy is also of great interest to NASA | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| set in | （不良状态）开始; 到来; 形成 | a vicious cycle **sets in** as exercise becomes increasingly difficult | 0 |
+| break down ... | 分解...; 消除... | the disposal machinery used to **break down** unwanted proteins | 0 |
+| close in on ... | 逼近...; 逐步接近... | As researchers **close in on** this target | 0 |
+| closely related to ... | 与 ... 密切相关的 | The scientists found that this is **closely related to** his mother, who is a professional runner | 3 |
+| be involved in ... | 参与...; 与...有关 | at least 90 genes **are involved in** atrophy | 0 |
+| be keen to ... | 急切想...; 热衷于... | Although Goldberg **is keen to** point out that | 0 |
+| be essential to ... | 对...至关重要; 是...所必需的 | two of them **are essential to** the process | 0 |
+| be of little use to ... | 对...几乎没有用处 | this **is of little use to** the weakest and sickest | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 转而; 反过来 | which **in turn** leads to disuse and further atrophy | 0 |
+| in view of ... | 鉴于 ... | The prospect of preventing atrophy is also of great interest to NASA, particularly **in view of** its much talked-about mission to Mars. | 3 |
+| by the time ... | 到 ... 的时候 | **By the time** astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass | 2 |
+| rather than ... | 而不是... | **rather than** being a passive side effect of disuse or disease | 0 |
+| no matter what ... | 无论什么...; 不管何种... | **no matter what** the trigger—disuse, metabolic disease or fasting | 0 |
+| confined to ... | 被局限于...; 受限于... | For people **confined to** bed for long periods of time | 0 |
+| all but ... | 几乎; 差点就... | and muscle wasting **all but** stops | 0 |
+| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
+| let alone ... | 更不用说... | too weak to walk, **let alone** put on a space suit | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| no longer AAA, but BBB | 不再是AAA, 而是BBB | the question is **no longer** if we can develop anti-wasting treatments, **but** when | 0 |
+| too AAA to BBB | 太AAA而不能BBB | be **too** weak **to** walk | 0 |
+| not only AAA, but BBB | 不仅AAA, 而且BBB | a symptom **not only** of disuse and injury, **but** of many diseases | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -55,44 +93,6 @@
 | repair | /rɪˈpeə(r)/ | v. 修理, 修补, 修缮; 补救, 纠正, 弥补<br><br>n. **修理**, 修补, 修缮 | v. to fix something that is broken, damaged or torn<br>to say or do something in order to improve a bad or unpleasant situation<br>n. an act of repairing something | re-(回, 向后), **pair(准备, 整治)**<br><br>把破损的地方补好 | carry out **repairs** | v. mend, put/set right, rectify, go to, fix (up), put right, set right, restore<br>n. restoration, mend, condition, fixing (up), renovation, rebuilding, reconstruction, mending | v. to repair a car/television; to repair a road/wall/building/bridge; to repair a hole/crack/leak; to repair an injury/a hernia/a tear/a defect; to repair a ligament/tendon/cartilage; He has had surgery to repair the damage.; His surgically repaired knee is bothering him.; It's almost 15 years old. It isn't worth having it repaired.; We need to get the roof repaired.; the budget for maintaining and repairing equipment; The human body has an amazing capacity to repair itself.<br>to repair relations/a relationship; It was too late to repair the damage done to their relationship.; The home team did well to repair a bad start.; They moved quickly to repair relations between themselves and the US.<br>n. They agreed to pay the costs of any repairs.; The building was in need of repair.; I took my bike in for repair.; The car was damaged beyond repair (= it was too badly damaged to be repaired).; The hotel is currently under repair (= being repaired).; The bridge will remain closed until essential repair work has been carried out.; a repair shop; proteins that are involved in DNA repair; They agreed to pay for the repair of any damage done.; Vitamin A is essential for the growth and repair of skin tissue.; The money was to be used for repairs to the school.; He quickly carried out a temporary repair to the window.; The meeting will discuss repairs to the church roof. | 0 |
 | valid | /ˈvælɪd/ | adj. (法律上)有效的, (正式)认可的; 符合逻辑的, **合理的**, 有根据的, 确凿的; 有效的, 系统认可的 | adj. that is legally or officially acceptable<br>based on what is logical or true<br>that is accepted by the system | **val(强)**, -id(…的)<br><br>具有价值、站得住脚的 | **valid** medical and space applications | adj. well founded, correct, sound, well grounded, reasonable, rational, logical, justifiable | adj. Do you have a valid passport?; He bought a bus pass valid for one month.; They have a valid claim to compensation.<br>She had valid reasons for not supporting the proposals.; The point you make is perfectly valid.; That argument is not strictly valid in this case.<br>a valid password | 3 |
 | athlete | /ˈæθliːt/ | n. **运动员**; 田径运动员; 擅长运动的人, 健儿 | n. a person who competes in sports<br>a person who competes in sports such as running, jumping and throwing<br>a person who is good at sports and physical exercise | **athl(竞赛, 比赛)**, -ete(名词后缀)<br><br>在赛场上竞技拼搏的人 | hugely tempting for **athletes** | n. sportswoman, sportsman, sportsperson, runner, racer, player, games player, gymnast | n. Olympic athletes; Depression is thought to be common among elite athletes.; a training facility for amateur and professional athletes; Her company is designing part of the Olympic athletes' village.<br>He played baseball and basketball and excelled as a track athlete.; She was hailed as the greatest female athlete in the world.<br>She is a natural athlete. | 3 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| muscle mass | 肌肉量 | they can expect to lose up to 25 per cent of their **muscle mass** and be too weak to walk | 3 |
-| a vicious cycle | 恶性循环 | **a vicious cycle** sets in as exercise becomes increasingly difficult | 0 |
-| a lack of ... | 缺乏...; 缺少... | caused by **a lack of** myostatin | 0 |
-| the prospect of ... | ...的前景; ...的可能性 | **The prospect of** preventing atrophy is also of great interest to NASA | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| set in | （不良状态）开始; 到来; 形成 | a vicious cycle **sets in** as exercise becomes increasingly difficult | 0 |
-| break down ... | 分解...; 消除... | the disposal machinery used to **break down** unwanted proteins | 0 |
-| close in on ... | 逼近...; 逐步接近... | As researchers **close in on** this target | 0 |
-| closely related to ... | 与 ... 密切相关的 | The scientists found that this is **closely related to** his mother, who is a professional runner | 3 |
-| be involved in ... | 参与...; 与...有关 | at least 90 genes **are involved in** atrophy | 0 |
-| be keen to ... | 急切想...; 热衷于... | Although Goldberg **is keen to** point out that | 0 |
-| be essential to ... | 对...至关重要; 是...所必需的 | two of them **are essential to** the process | 0 |
-| be of little use to ... | 对...几乎没有用处 | this **is of little use to** the weakest and sickest | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in turn | 转而; 反过来 | which **in turn** leads to disuse and further atrophy | 0 |
-| in view of ... | 鉴于 ... | The prospect of preventing atrophy is also of great interest to NASA, particularly **in view of** its much talked-about mission to Mars. | 3 |
-| by the time ... | 到 ... 的时候 | **By the time** astronauts reach the Red Planet, they can expect to lose up to 25 per cent of their muscle mass | 2 |
-| rather than ... | 而不是... | **rather than** being a passive side effect of disuse or disease | 0 |
-| no matter what ... | 无论什么...; 不管何种... | **no matter what** the trigger—disuse, metabolic disease or fasting | 0 |
-| confined to ... | 被局限于...; 受限于... | For people **confined to** bed for long periods of time | 0 |
-| all but ... | 几乎; 差点就... | and muscle wasting **all but** stops | 0 |
-| as much as ... | 多达 ... | by the age of five, he was excellent at weightlifting, lifting **as much as** three kilograms | 3 |
-| let alone ... | 更不用说... | too weak to walk, **let alone** put on a space suit | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| no longer AAA, but BBB | 不再是AAA, 而是BBB | the question is **no longer** if we can develop anti-wasting treatments, **but** when | 0 |
-| too AAA to BBB | 太AAA而不能BBB | be **too** weak **to** walk | 0 |
-| not only AAA, but BBB | 不仅AAA, 而且BBB | a symptom **not only** of disuse and injury, **but** of many diseases | 0 |
 
 # 同义改写
 

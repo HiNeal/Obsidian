@@ -15,6 +15,46 @@
 (F) Between 1915 and 1918, Mansfield moved between England and Bandol, France. She and Murry developed <u>close contact with</u> other well-known writers of the time such as D. H. Lawrence, Bertrand Russell and Aldous Huxley. By October 1918 Mansfield had become seriously ill; she <u>had been diagnosed with</u> ==tuberculosis== and was advised to enter a ==sanatorium==. She could no longer spend winters in London. In the autumn of 1918 she was <u>so ill that</u> she decided to go to Ospedaletti in Italy. It was the publication of Bliss and Other Stories in 1920 that was to ==solidify== Mansfield's reputation as a writer. Mansfield also spent time in Menton, France, as the ==tenant== of her father's cousin at “The Villa Isola Bella”. There she wrote eight stories including Miss Brill and The Daughters of the Late Colonel, <u>the latter of which</u> she pronounced to be “…the only story that satisfies me to any extent”.
 
 (G) Mansfield produced a great deal of work <u>in the final years of</u> her life, and much of her ==prose== and ==poetry== remained unpublished at her death in 1923. After her death, her husband, Murry, <u>took on the task of</u> editing and publishing her works. His efforts <u>resulted in</u> two additional volumes of short stories, The Doves' Nest and Something Childish, published in 1923 and 1924 ==respectively==; the publication of her ==Poems==; as well as a collection of critical writings (Novels and Novelists) and a number of editions of Mansfield's previously unpublished ==letters== and journals.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| approach to ... | 对待...的态度/方式 | her lively and charismatic **approach to** life and work | 0 |
+| the right to ... | ...的权利 | had gained **the right to** vote | 0 |
+| an attempt to ... | ...的尝试; 企图... | Their **attempt to** set up as writers in Paris | 0 |
+| close contact with ... | 与...的密切联系 | developed **close contact with** other well-known writers | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| result in ... | 导致...; 结果产生... | His efforts **resulted in** two additional volumes of short stories | 0 |
+| result from ... | 起因于...; 由...造成 | which **resulted from** the failure of this and other journals | 0 |
+| contribute to ... | 给...撰稿; 为...做贡献 | began **contributing to** the college newspaper | 0 |
+| take up | 开始从事 | Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would **take up** professionally. | 1 |
+| take on the task of ... | 承担起...的任务 | **took on the task of** editing and publishing her works | 0 |
+| go on to ... | 继而...; 接着... | **went on to** become the chairman of the Bank of New Zealand | 0 |
+| have one's mind set on ... | 下定决心要...; 一心想... | she **had her mind set on** becoming a professional writer | 0 |
+| grow discontented with ... | 对...日渐感到不满 | rapidly **grew discontented with** the provincial New Zealand lifestyle | 0 |
+| be cut short by ... | 被...打断; 因...而中断 | **was cut short by** Murry's bankruptcy | 0 |
+| be diagnosed with ... | 被诊断患有... | she **had been diagnosed with** tuberculosis | 0 |
+| develop strong feelings | 产生强烈的感情 | In 1902, she **developed strong feelings** for a musician who played the cello, Arnold Trowell, although her feelings were not, for the most part, returned. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| to some extent | 在某种程度上 | feeling isolated **to some extent** in New Zealand | 0 |
+| in general terms | 概括地说; 总体而言 | and, **in general terms**, of her interest in the Maori people | 0 |
+| for the most part | 大部分 | In 1902, she developed strong feelings for a musician who played the cello, Arnold Trowell, although her feelings were not, **for the most part**, returned. | 0 |
+| along with ... | 连同...一起; 与...一道 | she attended Queen's College, **along with** her two sisters | 0 |
+| in the final years of ... | 在...的最后几年里 | produced a great deal of work **in the final years of** her life | 0 |
+| born into ... | 出生于...（家庭或背景） | and **born into** a middle-class family | 0 |
+| the latter of which | 其中的后者 | **the latter of which** she pronounced to be | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| set AAA in BBB | 把 AAA 设定在 BBB | Their attempt to **set up as writers in** Paris was cut short by Murry's bankruptcy, which resulted from the failure of this and other journals. | 0 |
+| it is AAA that BBB | 正是AAA才BBB | **It was** the publication of Bliss and Other Stories in 1920 **that** was to solidify Mansfield's reputation | 0 |
+| so AAA that BBB | 如此AAA以至于BBB | she was **so** ill **that** she decided to go to Ospedaletti | 0 |
+| both AAA and BBB | 既AAA又BBB; AAA和BBB两者都 | express **both** admiration **and** disdain for New Zealand | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -55,46 +95,6 @@
 | tenant        | /ˈtenənt/ | n. 房客, **租户**, 佃户<br><br>v. (作为租赁者)居住, 工作 | n. a person who pays rent for the use of a room, building, land, etc. to the person who owns it<br>v. to live or work in a place as a tenant | **ten(持, 守)**, -ant(人)<br><br>租住房子的承租人 | the legal rights of **tenants**                 | n. occupant, leaseholder, resident, inhabitant, lessee, renter, holder, addressee | n. They had evicted their tenants for non-payment of rent.; The decorating was done by a previous tenant.; tenant farmers (= ones who do not own their own farms)<br>v. a tenanted farm | 3 |
 | prose       | /prəʊz/ | n. 散文 | n. writing that is not poetry | 不分行的平实文字 | written in readable **prose**                                         |  | n. the author’s clear elegant prose (= style of writing); I plan out an essay in note form before writing it up in continuous prose.; a passage in prose | 1 |
 | respectively | /rɪˈspektɪvli/ | adv. **分别**, 各自, 顺序为, 依次为 | adv. in the same order as the people or things already mentioned | re-(回, 向后), **spect(看)**, -ive(…的), -ly(…地)<br><br>各自、分别 | published in two years **respectively** |  | adv. Julie and Mark, aged 17 and 19 respectively | 3 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| approach to ... | 对待...的态度/方式 | her lively and charismatic **approach to** life and work | 0 |
-| the right to ... | ...的权利 | had gained **the right to** vote | 0 |
-| an attempt to ... | ...的尝试; 企图... | Their **attempt to** set up as writers in Paris | 0 |
-| close contact with ... | 与...的密切联系 | developed **close contact with** other well-known writers | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| result in ... | 导致...; 结果产生... | His efforts **resulted in** two additional volumes of short stories | 0 |
-| result from ... | 起因于...; 由...造成 | which **resulted from** the failure of this and other journals | 0 |
-| contribute to ... | 给...撰稿; 为...做贡献 | began **contributing to** the college newspaper | 0 |
-| take up | 开始从事 | Mansfield recommenced playing the cello, an occupation that she believed, during her time at Queen's, she would **take up** professionally. | 1 |
-| take on the task of ... | 承担起...的任务 | **took on the task of** editing and publishing her works | 0 |
-| go on to ... | 继而...; 接着... | **went on to** become the chairman of the Bank of New Zealand | 0 |
-| have one's mind set on ... | 下定决心要...; 一心想... | she **had her mind set on** becoming a professional writer | 0 |
-| grow discontented with ... | 对...日渐感到不满 | rapidly **grew discontented with** the provincial New Zealand lifestyle | 0 |
-| be cut short by ... | 被...打断; 因...而中断 | **was cut short by** Murry's bankruptcy | 0 |
-| be diagnosed with ... | 被诊断患有... | she **had been diagnosed with** tuberculosis | 0 |
-| develop strong feelings | 产生强烈的感情 | In 1902, she **developed strong feelings** for a musician who played the cello, Arnold Trowell, although her feelings were not, for the most part, returned. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| to some extent | 在某种程度上 | feeling isolated **to some extent** in New Zealand | 0 |
-| in general terms | 概括地说; 总体而言 | and, **in general terms**, of her interest in the Maori people | 0 |
-| for the most part | 大部分 | In 1902, she developed strong feelings for a musician who played the cello, Arnold Trowell, although her feelings were not, **for the most part**, returned. | 0 |
-| along with ... | 连同...一起; 与...一道 | she attended Queen's College, **along with** her two sisters | 0 |
-| in the final years of ... | 在...的最后几年里 | produced a great deal of work **in the final years of** her life | 0 |
-| born into ... | 出生于...（家庭或背景） | and **born into** a middle-class family | 0 |
-| the latter of which | 其中的后者 | **the latter of which** she pronounced to be | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| set AAA in BBB | 把 AAA 设定在 BBB | Their attempt to **set up as writers in** Paris was cut short by Murry's bankruptcy, which resulted from the failure of this and other journals. | 0 |
-| it is AAA that BBB | 正是AAA才BBB | **It was** the publication of Bliss and Other Stories in 1920 **that** was to solidify Mansfield's reputation | 0 |
-| so AAA that BBB | 如此AAA以至于BBB | she was **so** ill **that** she decided to go to Ospedaletti | 0 |
-| both AAA and BBB | 既AAA又BBB; AAA和BBB两者都 | express **both** admiration **and** disdain for New Zealand | 0 |
 
 # 同义改写
 

@@ -13,6 +13,57 @@ E Various evolutionary ==hypotheses== attempt to explain the remarkably powerful
 F The Rutgers psychologists’ findings show that the various <u>physical attributes</u> of flowers combine to directly affect our emotions through ==multi-channel== ==interactions==. We have evolved preferences for the particular colours, textures, ==patterned== ==symmetries== and specific floral ==odours== which influence our moods. Indeed, previous research has established that popular ==perfumes==, which often have a ==floral== ‘==top-note==’, will actually reduce depression. <u>The origins of</u> these ==inclinations== <u>may well be</u> as the evolutionary theories suggest: the patterned symmetries of flowers can be detected easily as a ==recognisable== signal within <u>a wide variety of</u> visual arrays, and a response to certain colour tones is important in finding ==ripe== fruit against a ==leafy== background. But, ==claim== the Rutgers team, these preferences have long <u>been separated from</u> their primary evolutionary use, and become rewarding to us more generally. Thus plants with preferred colours, shapes and ==odours== – despite having no other products – would therefore be protected and ==dispersed==.
 
 G The Rutgers study suggests that flowers may have actually evolved to exploit their ==peculiar== impact on humans. The team’s theory ==proposes== a plant-human co-evolution, or even ==domestication==, <u>based on</u> the intense emotional rewards that flowers provide. The idea that flowering plants, with no known food or other basic survival value to man, have co-evolved with us by exploiting an emotional ==niche== instead, is very much like the ==scenario== presented for the evolution of dogs. Flowers may be the plant <u>equivalent of</u> ‘==companion== animals’. If this is true, then <u>there is a very real sense in which</u>, when you next give flowers, they are using you just <u>as much as</u> you are using them.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| social circle | 社交圈; 交际圈 | more willing to answer questions concerning their **social circle** and intimate conversations | 0 |
+| emotional state | 情绪状态; 心理状态 | their ability to induce profound changes in our **emotional state** | 0 |
+| fertile locations | 土地肥沃的场所 | aesthetic preferences for **fertile locations** and growing things | 0 |
+| emotional response | 情感反应 | We all know intuitively that there is a universal **emotional response**. | 0 |
+| gender differences | 性别差异 | Contrary to predictions regarding **gender differences** | 0 |
+| physical attributes | 物理特征, 外在属性 | the various **physical attributes** of flowers combine to directly affect our emotions | 0 |
+| aesthetic preferences | 审美偏好 | our **aesthetic preferences** for fertile locations | 5 |
+| measures of cognitive function | 认知功能指标 | improvements in other **measures of cognitive function** | 4 |
+| the flaw in ... | ...中的漏洞; ...的缺陷 | Yet **the flaw in** this argument is that the showy flowers | 0 |
+| equivalent of ... | ...的对应物; 相当于...的事物 | Flowers may be the plant **equivalent of** ‘companion animals’. | 0 |
+| the origins of ... | ...的起源; ...的由来 | **The origins of** these inclinations may well be | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| stem from ... | 源于...; 源自... | our aesthetic preferences for fertile locations and growing things **stem from** prehistory | 0 |
+| retreat to ... | 退缩到...; 退回到... | the most typical behaviour in sparsely occupied elevators is for people to **retreat to** opposite corners | 0 |
+| hand out ... | 分发 ... | flowers were also being **handed out** | 3 |
+| become hardwired to ... | 生来就具备 ... 的本能 | **become hardwired to** respond positively to flowers | 5 |
+| respond positively to ... | 对...作出积极反应 | We may have become hardwired to **respond positively to** flowers | 0 |
+| have a strong effect on ... | 对...产生强烈影响 | as well as **having a strong effect on** our immediate emotional expression | 0 |
+| be presented with ... | 被赠予...; 收到... | Each **was presented with** a variety of gifts such as flowers, fruit or sweets. | 0 |
+| be separated from ... | 与...分离; 脱离... | these preferences have long **been separated from** their primary evolutionary use | 0 |
+| be unaware that ... | 没有意识到...; 不知道... | The women **were unaware that** the study was about the effect of the flowers | 0 |
+| rear children | 抚养子女 | possibly a better place to **rear children** | 0 |
+| generally found | 普遍见于 | are **generally found** on those plants | 0 |
+| investigate claims | 调查说法, 核查主张 | Recent studies at the Department of Psychology at Rutgers State University of New Jersey **investigated claims** that flowers are unique | 0 |
+| initiate conversation | 发起交谈; 主动搭话 | more likely to smile, to stand closer and to **initiate conversation** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at the very least | 至少, 最起码 | which suggests that, **at the very least**, they service a compelling human need | 0 |
+| to a considerable extent | 在很大程度上 | closed up that space **to a considerable extent** | 5 |
+| in ... alone | 仅在 ... 就 | **In the US alone**, the flower industry is now worth about $5 billion a year | 0 |
+| contrary to ... | 与...相反; 违背... | **Contrary to** predictions regarding gender differences, both men and women | 0 |
+| in return for ... | 作为对...的回报; 以换取... | they would receive a gift **in return for** taking part | 0 |
+| based on ... | 基于...; 以...为基础 | a plant-human co-evolution, or even domestication, **based on** the intense emotional rewards | 0 |
+| following ... | 在...之后; 紧接着... | **Following** the presentation of the gift, those receiving flowers | 0 |
+| as much as ... | 正如 ... 一样 | they are using you just **as much as** you are using them | 0 |
+| a wide variety of ... | 各种各样的...; 多种多样的... | as a recognisable signal within **a wide variety of** visual arrays | 0 |
+| may well be | 很可能是 | The origins of these inclinations **may well be** as the evolutionary theories suggest | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| there is a sense in which ... | 在某种意义上...; 从某种角度来说... | then **there is a** very real **sense in which**, when you next give flowers, they are using you | 0 |
+| not only AAA, but also BBB | 不仅 AAA, 而且 BBB | found **not only** a profound elevation of mood, **but also** reliable improvements in other measures of cognitive function | 0 |
+| the difference between AAA and BBB | AAA 与 BBB 之间的差别; 决定 AAA 还是 BBB 的关键差异 | could mean **the difference between** starvation **and** survival | 0 |
+
 # 单词
 
 | 单词            | 音标                               | 释义                                                                                                                                            | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | 记忆                                                                      | 语块                                       | 同义词                                                                                                                                                                                                                                                                             | 例句 | 评分  |
@@ -72,57 +123,6 @@ G The Rutgers study suggests that flowers may have actually evolved to exploit t
 | scenario      | /səˈnɑːriəʊ/                     | n. **设想**, 方案, 预测; (电影或戏剧的)剧情梗概                                                                                                               | n. a description of how things might happen in the future<br>a written outline of what happens in a film or play                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | **scen(场景)**, -ario(名词后缀)<br><br>剧本大纲、可能的情形                                 | the evolutionary **scenario** presented  | n. plot, sequence of events, setting, outline, storyline, framework, structure, scheme                                                                                                                                                                                          | n. Let me suggest a possible scenario.; The worst-case scenario (= the worst possible thing that could happen) would be for the factory to be closed down.; a nightmare scenario<br>- | 5   |
 | equivalent | /ɪˈkwɪvələnt/ | n. **相等的东西**, 等量, 对应词<br><br>adj. (价值, 数量, 意义, 重要性等)相等的, 相同的 | n. a thing, amount, word, etc. that is equal in value, meaning or purpose to something else<br>adj. equal in value, amount, meaning, importance, etc. | **equi(相等)**, **val(值, 价值)**, -ent(…的)<br><br>价值相等、相当的 | the plant **equivalent** | adj. equal, identical, similar, parallel, analogous, comparable, corresponding, correspondent<br>n. counterpart, parallel, alternative, match, complement, analogue, double, twin | n. Send €20 or the equivalent in your own currency.; the modern equivalent of the Roman baths; Is there a French word that is the exact equivalent of the English word ‘home’?; The pipeline captures about 15 million metric tons of carbon dioxide annually, which is the equivalent of (= has the same effect as) removing 3.2 million vehicles from the roads.; The German ‘Gymnasium’ is the closest equivalent to the grammar school in England.<br>adj. 250 grams or an equivalent amount in ounces; the price we would pay elsewhere for a broadly equivalent house; Eight kilometres is roughly equivalent to five miles.; The new regulation was seen as equivalent to censorship. | 0 |
 | companion     | /kəmˈpænjən/                     | n. 旅伴, **伴侣**; 同甘共苦的人, 伙伴; 陪护(通常受雇照料老人或病人); 成对的物品之一, 一副物品中的一个; (用于书名)指南, 手册                                                                   | n. a person or an animal that travels with you or spends a lot of time with you<br>a person who shares your experiences, especially when these are particularly pleasant or unpleasant<br>a person, usually a woman, employed to live with and help somebody, especially somebody old or ill<br>one of a pair of things that go together or can be used together<br>used in book titles to describe a book giving useful facts and information on a particular subject                                                                                                                                                                                                                                                                                                                                                                               | com-(与, 共同), **pan(面包)**, -ion(人)<br><br>一同分享面包、陪伴身边的伙伴                 | **companion** animals like dogs          | n. associate, friend, attendant, complement, accompaniment, handbook, partner, escort                                                                                                                                                                                           | n. travelling companions; Geoff was my companion on the journey.; Fear was the hostages' constant companion.<br>She was a charming dinner companion.; His younger brother is not much of a companion for him.; They're drinking companions (= they go out drinking together).; We became companions in misfortune.; He was an entertaining dinner companion.<br>She lived in the house as a companion to our grandmother.<br>A companion volume is soon to be published.<br>A Companion to French Literature | 3   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| social circle | 社交圈; 交际圈 | more willing to answer questions concerning their **social circle** and intimate conversations | 0 |
-| emotional state | 情绪状态; 心理状态 | their ability to induce profound changes in our **emotional state** | 0 |
-| fertile locations | 土地肥沃的场所 | aesthetic preferences for **fertile locations** and growing things | 0 |
-| emotional response | 情感反应 | We all know intuitively that there is a universal **emotional response**. | 0 |
-| gender differences | 性别差异 | Contrary to predictions regarding **gender differences** | 0 |
-| physical attributes | 物理特征, 外在属性 | the various **physical attributes** of flowers combine to directly affect our emotions | 0 |
-| aesthetic preferences | 审美偏好 | our **aesthetic preferences** for fertile locations | 5 |
-| measures of cognitive function | 认知功能指标 | improvements in other **measures of cognitive function** | 4 |
-| the flaw in ... | ...中的漏洞; ...的缺陷 | Yet **the flaw in** this argument is that the showy flowers | 0 |
-| equivalent of ... | ...的对应物; 相当于...的事物 | Flowers may be the plant **equivalent of** ‘companion animals’. | 0 |
-| the origins of ... | ...的起源; ...的由来 | **The origins of** these inclinations may well be | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| stem from ... | 源于...; 源自... | our aesthetic preferences for fertile locations and growing things **stem from** prehistory | 0 |
-| retreat to ... | 退缩到...; 退回到... | the most typical behaviour in sparsely occupied elevators is for people to **retreat to** opposite corners | 0 |
-| hand out ... | 分发 ... | flowers were also being **handed out** | 3 |
-| become hardwired to ... | 生来就具备 ... 的本能 | **become hardwired to** respond positively to flowers | 5 |
-| respond positively to ... | 对...作出积极反应 | We may have become hardwired to **respond positively to** flowers | 0 |
-| have a strong effect on ... | 对...产生强烈影响 | as well as **having a strong effect on** our immediate emotional expression | 0 |
-| be presented with ... | 被赠予...; 收到... | Each **was presented with** a variety of gifts such as flowers, fruit or sweets. | 0 |
-| be separated from ... | 与...分离; 脱离... | these preferences have long **been separated from** their primary evolutionary use | 0 |
-| be unaware that ... | 没有意识到...; 不知道... | The women **were unaware that** the study was about the effect of the flowers | 0 |
-| rear children | 抚养子女 | possibly a better place to **rear children** | 0 |
-| generally found | 普遍见于 | are **generally found** on those plants | 0 |
-| investigate claims | 调查说法, 核查主张 | Recent studies at the Department of Psychology at Rutgers State University of New Jersey **investigated claims** that flowers are unique | 0 |
-| initiate conversation | 发起交谈; 主动搭话 | more likely to smile, to stand closer and to **initiate conversation** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at the very least | 至少, 最起码 | which suggests that, **at the very least**, they service a compelling human need | 0 |
-| to a considerable extent | 在很大程度上 | closed up that space **to a considerable extent** | 5 |
-| in ... alone | 仅在 ... 就 | **In the US alone**, the flower industry is now worth about $5 billion a year | 0 |
-| contrary to ... | 与...相反; 违背... | **Contrary to** predictions regarding gender differences, both men and women | 0 |
-| in return for ... | 作为对...的回报; 以换取... | they would receive a gift **in return for** taking part | 0 |
-| based on ... | 基于...; 以...为基础 | a plant-human co-evolution, or even domestication, **based on** the intense emotional rewards | 0 |
-| following ... | 在...之后; 紧接着... | **Following** the presentation of the gift, those receiving flowers | 0 |
-| as much as ... | 正如 ... 一样 | they are using you just **as much as** you are using them | 0 |
-| a wide variety of ... | 各种各样的...; 多种多样的... | as a recognisable signal within **a wide variety of** visual arrays | 0 |
-| may well be | 很可能是 | The origins of these inclinations **may well be** as the evolutionary theories suggest | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| there is a sense in which ... | 在某种意义上...; 从某种角度来说... | then **there is a** very real **sense in which**, when you next give flowers, they are using you | 0 |
-| not only AAA, but also BBB | 不仅 AAA, 而且 BBB | found **not only** a profound elevation of mood, **but also** reliable improvements in other measures of cognitive function | 0 |
-| the difference between AAA and BBB | AAA 与 BBB 之间的差别; 决定 AAA 还是 BBB 的关键差异 | could mean **the difference between** starvation **and** survival | 0 |
 
 # 同义改写
 

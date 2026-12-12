@@ -25,6 +25,58 @@ In 1944, Harlow, a town near London, offered Moore a ==commission== for a sculpt
 ==Critics== who had begun to think that Moore had become less ==revolutionary== <u>were proven wrong</u> by the appearance, in 1950, of the first of Moore's series of standing figures in bronze, with their ==harsh== and ==angular== ==pierced== forms and ==distinct== impression of ==menace==. Moore also ==varied== his subject matter in the 1950s with <u>such works as</u> *Warrior with Shield* and *Falling Warrior*. These were ==rare== examples of Moore's use of the male figure and ==owe== something to his visit to Greece in 1951, when he <u>had the opportunity to</u> study ancient works of art.
 
 <u>In his final years</u>, Moore created the Henry Moore Foundation to promote art appreciation and to display his work. Moore was the first modern English sculptor to achieve international ==critical== ==acclaim== and he <u>is still regarded as</u> one of the most important sculptors of the 20th century.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| work of art | 艺术品 | These were rare examples of Moore's use of the male figure and owe something to his visit to Greece in 1951, when he had the opportunity to study ancient **works of art**. | 1 |
+| calls for ... | 对 ... 的呼吁 | There were **calls for** his resignation from the Royal College, and the following year, when his contract expired, he left to start a sculpture department at the Chelsea School of Art in London. | 1 |
+| shortage of ... | ... 的短缺 | A **shortage of** materials forced him to focus on drawing. | 0 |
+| the boost to ... | 对...的推动; 对...的提升 | **The boost to** his income enabled him to take on ambitious projects | 0 |
+| the merits of ... | ...的价值; ...的优点 | The aim of the group was to convince the English public of **the merits of** the emerging international movement | 0 |
+| a leading figure in ... | ...中的领军人物 | The British sculptor Henry Moore was **a leading figure in** the 20th-century art world. | 0 |
+| a wide-ranging collection of ... | 种类丰富的...藏品 | particularly the British Museum, which had **a wide-ranging collection of** ancient sculpture. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| take on ... | 承担; 接手... | enabled him to **take on** ambitious projects | 0 |
+| start as ... | 最初是 ... | Moore's exceptional talent soon gained recognition, and in 1926 he **started work as** a sculpture instructor at the Royal College. | 0 |
+| focus on ... | 专注于 ... | A shortage of materials forced him to **focus on** drawing. | 0 |
+| enroll at ... | 注册进入...学习; 就读于... | After the war, Moore **enrolled at** the Leeds School of Art | 0 |
+| comply with ... | 遵守 ... | After leaving school, Moore hoped to become a sculptor, but instead he **complied with** his father's wish that he train as a schoolteacher. | 1 |
+| experiment with ... | 试验 ... | Around this time, Moore moved away from the human figure to **experiment with** abstract shapes. | 0 |
+| draw up | 屈起 | It was a male reclining figure with its knees **drawn up** together, and its head at a right angle to its body. | 1 |
+| turn away | 转身离开 | As he became increasingly interested in these 'primitive' forms of art, he **turned away** from European sculptural traditions. | 0 |
+| turn away from ... | 背离 ... | As he became increasingly interested in these 'primitive' forms of art, he **turned away from** European sculptural traditions. | 0 |
+| become available to ... | 可供...获取; 面向...开放 | In this way, Moore's work **became available to** collectors all over the world. | 0 |
+| become fascinated with ... | 对...着迷 | Moore **became fascinated with** this stone sculpture | 0 |
+| have the opportunity to ... | 有机会做... | when he **had the opportunity to** study ancient works of art. | 0 |
+| be impressed by ... | 对 ... 印象深刻的 | When he visited the Trocadero Museum in Paris, he was **impressed by** a cast of a Mayan sculpture of the rain spirit. | 0 |
+| be awarded ... | 被授予 ... | At the end of that year, he passed the sculpture examination and was **awarded** a scholarship to the Royal College of Art in London. | 1 |
+| be proven wrong | 被证明是错误的 | Critics who had begun to think that Moore had become less revolutionary **were proven wrong** by the appearance | 0 |
+| be regarded as ... | 被视为...; 被认为是... | and he **is** still **regarded as** one of the most important sculptors of the 20th century. | 0 |
+| gain recognition | 获得认可 | Moore's exceptional talent soon **gained recognition** | 0 |
+| signify a dramatic change | 标志着重大变化 | The resulting work **signifies a dramatic change** in Moore's style, away from the experimentation of the 1930s towards a more natural and humanistic subject matter. | 0 |
+| achieve international critical acclaim | 获得国际评论界的高度赞誉 | Moore was the first modern English sculptor to **achieve international critical acclaim** and he is still regarded as one of the most important sculptors of the 20th century. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at times | 有时; 间或 | **At times**, he seemed to abandon the human figure altogether. | 0 |
+| in this way | 用这种方式; 如此 | **In this way**, Moore's work became available to collectors all over the world. | 0 |
+| in a radical way | 以激进的方式; 彻底地 | whose work inspired him to distort the human body **in a radical way**. | 0 |
+| in one's final years | 在某人的晚年 | **In his final years**, Moore created the Henry Moore Foundation to promote art appreciation | 0 |
+| at a right angle to ... | 与 ... 成直角 | It was a male reclining figure with its knees drawn up together, and its head **at a right angle to** its body. | 0 |
+| dozens of ... | 几十个...; 许多... | He did **dozens of** studies in clay for the sculpture | 0 |
+| a series of ... | 一系列的 ... | In 1942, he returned to Castleford to make **a series of** sketches of the miners who worked there. | 0 |
+| a variety of ... | 各种各样的... | He himself started carving **a variety of** subjects in stone | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| owe AAA to BBB | 把 AAA 归功于 BBB | These were rare examples of Moore's use of the male figure and **owe something to** his visit to Greece in 1951, when he had the opportunity to study ancient works of art. | 1 |
+| inspire AAA to do BBB | 启发 AAA 做 BBB; 激励 AAA 做 BBB | whose work **inspired** him **to** distort the human body in a radical way. | 0 |
+| away from AAA towards BBB | 从 AAA 转向 BBB | The resulting work signifies a dramatic change in Moore's style, **away from the experimentation of the 1930s towards** a more natural and humanistic subject matter. | 5 |
+| such AAA as BBB | 诸如 BBB 之类的 AAA | Moore also varied his subject matter in the 1950s with **such** works **as** *Warrior with Shield* and *Falling Warrior*. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -98,58 +150,6 @@ In 1944, Harlow, a town near London, offered Moore a ==commission== for a sculpt
 | owe          | /əʊ/ | v. 欠(债), 欠(账); 欠(情); 归因于, **归功于**, 起源于; (对位高权重者)忠诚, 服从 | v. to have to pay somebody for something that you have already received or return money that you have borrowed<br>to feel that you ought to do something for somebody or give them something, especially because they have done something for you<br>to exist or be successful because of the help or influence of somebody/something<br>to have to obey and support somebody who is in a position of authority or power | 欠别人的人情或钱 | **owe** freedom to fallen veterans                  | v. be in debt (to), be indebted (to), be in arrears (to), be under an obligation (to), be obligated (to), be beholden to, be in debit, be overdrawn (by) | v. She still owes her father £3 000.; I'm still owed three days' leave.; He owes more money than he can afford to pay.; Exactly how much do we owe?; She still owes £3 000 to her father.; The country owes billions of dollars to foreign creditors.; Most hospitals owe money to pharmaceutical companies for medicines and equipment.; How much do I owe you for the groceries?<br>I owe a debt of gratitude to all my family.; You owe it to your staff to be honest with them.; I owe a duty to my family.; You owe me a favour!; Thanks for sticking up for me—I owe you one (= I owe you a favour).; I think you owe us an explanation.; I think we're owed an apology.<br>He owes his success to hard work.; The play owes much to French tragedy.; I owe everything to him.; The town owes its existence to the minerals that lie below the mountains.; I owe him everything.; I knew that I owed the surgeon my life.<br>All serfs owed allegiance to a lord. | 1 |
 | critical                   | /ˈkrɪtɪkl/ | adj. 批评的, 挑剔的; 极重要的, 关键的, 至关紧要的; 安危攸关的, 危急的; 有判断力的, 判断公正(或审慎)的; **根据(艺术, 音乐, 文学等)评论家的** | adj. saying what you think is bad about somebody/something<br>extremely important because a future situation will be affected by it<br>serious, uncertain and possibly dangerous<br>involving making fair, careful judgements about the good and bad qualities of somebody/something<br>according to the judgement of critics of art, music, literature, etc. | **crit(评断, 决定)**, -ical(…的)<br><br>挑出问题、批评性的 | publish insightful **critical** reviews               | adj. censorious, evaluative, grave, crucial, condemnatory, condemning, castigatory, reproving | adj. You should just ignore any critical comments.; The supervisor is always very critical.; Some parents are highly critical of the school.<br>Industry leaders are working together to address this critical issue.; a critical factor in the election campaign; The kidneys play a critical role in overall health.; Reducing levels of carbon dioxide in the atmosphere is of critical importance.; Your decision is critical to our future.; Timing is critical for success.<br>One of the victims of the fire remains in a critical condition.; The first 24 hours after the operation are the most critical.; This is a critical moment in our country's history.; He's at a critical point in his life.; a critical step in the process<br>His latest film attracted enthusiastic critical comment from cinema-goers.; Mike studied the canvas with a critical eye.<br>the film director’s greatest critical success; In her day she never received the critical acclaim (= praise from the critics) she deserved. | 0   |
 | acclaim         | /əˈkleɪm/ | v. 公开称誉某人／某事物(为…), 给予高度评价<br><br>n. **(尤指对艺术成就的)称誉**, 高度评价 | v. to praise or welcome somebody/something publicly<br>n. praise and approval for somebody/something, especially an artistic achievement | ac-(到, 朝, 向), **claim(叫喊)**<br><br>众人朝他高声喝彩 | widespread critical **acclaim**                    | v. praise, proclaim, applaud, cheer, commend, express approval of, approve, express admiration for<br>n. praise, applause, cheers, ovation, tribute, accolade, acclamation, salutes | v. The work was acclaimed as a masterpiece.; This book has been widely acclaimed as a modern classic.; a highly/widely acclaimed performance; Mario Vargas Llosa, the internationally acclaimed novelist<br>n. international/popular/critical acclaim | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| work of art | 艺术品 | These were rare examples of Moore's use of the male figure and owe something to his visit to Greece in 1951, when he had the opportunity to study ancient **works of art**. | 1 |
-| calls for ... | 对 ... 的呼吁 | There were **calls for** his resignation from the Royal College, and the following year, when his contract expired, he left to start a sculpture department at the Chelsea School of Art in London. | 1 |
-| shortage of ... | ... 的短缺 | A **shortage of** materials forced him to focus on drawing. | 0 |
-| the boost to ... | 对...的推动; 对...的提升 | **The boost to** his income enabled him to take on ambitious projects | 0 |
-| the merits of ... | ...的价值; ...的优点 | The aim of the group was to convince the English public of **the merits of** the emerging international movement | 0 |
-| a leading figure in ... | ...中的领军人物 | The British sculptor Henry Moore was **a leading figure in** the 20th-century art world. | 0 |
-| a wide-ranging collection of ... | 种类丰富的...藏品 | particularly the British Museum, which had **a wide-ranging collection of** ancient sculpture. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| take on ... | 承担; 接手... | enabled him to **take on** ambitious projects | 0 |
-| start as ... | 最初是 ... | Moore's exceptional talent soon gained recognition, and in 1926 he **started work as** a sculpture instructor at the Royal College. | 0 |
-| focus on ... | 专注于 ... | A shortage of materials forced him to **focus on** drawing. | 0 |
-| enroll at ... | 注册进入...学习; 就读于... | After the war, Moore **enrolled at** the Leeds School of Art | 0 |
-| comply with ... | 遵守 ... | After leaving school, Moore hoped to become a sculptor, but instead he **complied with** his father's wish that he train as a schoolteacher. | 1 |
-| experiment with ... | 试验 ... | Around this time, Moore moved away from the human figure to **experiment with** abstract shapes. | 0 |
-| draw up | 屈起 | It was a male reclining figure with its knees **drawn up** together, and its head at a right angle to its body. | 1 |
-| turn away | 转身离开 | As he became increasingly interested in these 'primitive' forms of art, he **turned away** from European sculptural traditions. | 0 |
-| turn away from ... | 背离 ... | As he became increasingly interested in these 'primitive' forms of art, he **turned away from** European sculptural traditions. | 0 |
-| become available to ... | 可供...获取; 面向...开放 | In this way, Moore's work **became available to** collectors all over the world. | 0 |
-| become fascinated with ... | 对...着迷 | Moore **became fascinated with** this stone sculpture | 0 |
-| have the opportunity to ... | 有机会做... | when he **had the opportunity to** study ancient works of art. | 0 |
-| be impressed by ... | 对 ... 印象深刻的 | When he visited the Trocadero Museum in Paris, he was **impressed by** a cast of a Mayan sculpture of the rain spirit. | 0 |
-| be awarded ... | 被授予 ... | At the end of that year, he passed the sculpture examination and was **awarded** a scholarship to the Royal College of Art in London. | 1 |
-| be proven wrong | 被证明是错误的 | Critics who had begun to think that Moore had become less revolutionary **were proven wrong** by the appearance | 0 |
-| be regarded as ... | 被视为...; 被认为是... | and he **is** still **regarded as** one of the most important sculptors of the 20th century. | 0 |
-| gain recognition | 获得认可 | Moore's exceptional talent soon **gained recognition** | 0 |
-| signify a dramatic change | 标志着重大变化 | The resulting work **signifies a dramatic change** in Moore's style, away from the experimentation of the 1930s towards a more natural and humanistic subject matter. | 0 |
-| achieve international critical acclaim | 获得国际评论界的高度赞誉 | Moore was the first modern English sculptor to **achieve international critical acclaim** and he is still regarded as one of the most important sculptors of the 20th century. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at times | 有时; 间或 | **At times**, he seemed to abandon the human figure altogether. | 0 |
-| in this way | 用这种方式; 如此 | **In this way**, Moore's work became available to collectors all over the world. | 0 |
-| in a radical way | 以激进的方式; 彻底地 | whose work inspired him to distort the human body **in a radical way**. | 0 |
-| in one's final years | 在某人的晚年 | **In his final years**, Moore created the Henry Moore Foundation to promote art appreciation | 0 |
-| at a right angle to ... | 与 ... 成直角 | It was a male reclining figure with its knees drawn up together, and its head **at a right angle to** its body. | 0 |
-| dozens of ... | 几十个...; 许多... | He did **dozens of** studies in clay for the sculpture | 0 |
-| a series of ... | 一系列的 ... | In 1942, he returned to Castleford to make **a series of** sketches of the miners who worked there. | 0 |
-| a variety of ... | 各种各样的... | He himself started carving **a variety of** subjects in stone | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| owe AAA to BBB | 把 AAA 归功于 BBB | These were rare examples of Moore's use of the male figure and **owe something to** his visit to Greece in 1951, when he had the opportunity to study ancient works of art. | 1 |
-| inspire AAA to do BBB | 启发 AAA 做 BBB; 激励 AAA 做 BBB | whose work **inspired** him **to** distort the human body in a radical way. | 0 |
-| away from AAA towards BBB | 从 AAA 转向 BBB | The resulting work signifies a dramatic change in Moore's style, **away from the experimentation of the 1930s towards** a more natural and humanistic subject matter. | 5 |
-| such AAA as BBB | 诸如 BBB 之类的 AAA | Moore also varied his subject matter in the 1950s with **such** works **as** *Warrior with Shield* and *Falling Warrior*. | 0 |
 
 # 同义改写
 

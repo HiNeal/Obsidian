@@ -13,6 +13,52 @@ E The relationship between the wind and barchan dunes is complex. As a dune grow
 F Douady and his colleagues have also been studying an even ==odder== phenomenon than moving dunes: some barchans actually sing. Local ==legends== <u>attributed the sounds to</u> dangerous ==spirits== which were trying to trap ==unwary== travellers. Douady is more ==pragmatic==. ‘It’s a strong ==booming== noise with a low frequency,’ he explains, making a noise like a ==foghorn== to demonstrate. ‘It can last for a long time – up to several minutes. It’s a very loud sound and you don’t understand where it’s coming from when you first hear it.’ There are about 50 dunes <u>distributed across</u> 35 deserts round the world that are known to sing. Douady says the sound is caused by the way <u>sand avalanches</u> down the faces of particular dunes. <u>Rather than</u> ==tumbling== randomly, the sand grains flow <u>in synchrony</u> and set each other vibrating like the ==membrane== on a ==gigantic== loudspeaker. The ==synchronisation== <u>causes the air to</u> move in and out between the grains, creating a powerful sound wave.
 
 G What really surprised the scientists, however, was that they were able to take samples of the singing sand back to France and ==replicate== the sound at ENS, proving that <u>it’s the sand, not the dune shape, that</u> causes the sound. Their studies show the grains are a uniform shape, well-rounded from years of striking each other, and that the <u>variations in</u> size affect the tone. ==Crucially==, the grains <u>are coated with</u> a special ==veneer==, which Douady calls ‘desert ==glaze==’, made from <u>a precise combination of</u> ==minerals== from surrounding rocks including iron, aluminium, ==manganese==, silicon and calcium. The team found that after a month or so, the ==veneer== <u>wore off</u> and the grains lost their ‘voice’. ‘We managed to ==reproduce== the desert glaze and then the grains started to sing again,’ says Douady. ‘We tried putting the coating onto different grains, but they weren’t round enough and it didn’t work. But some American ==colleagues== made some artificial grains and managed to make them sing, after covering them in desert glaze.’ Douady has now made recordings of dunesong from all over the world which are to be made into a CD.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| land mass | 陆地 | About 47% of the world’s **land mass**, including Antarctica, most of Australia and large areas of Africa, is classified as arid or semi-arid desert. | 0 |
+| linear dunes | 线状沙丘 | Although **linear dunes** are static, sand blowing off them can cause problems for desert villages, burying crops and buildings. | 0 |
+| sand avalanches | 沙崩 | Douady says the sound is caused by the way **sand avalanches** down the faces of particular dunes. | 0 |
+| oil installation | 石油设施 | However, their insidious creep can have serious consequences if there is an **oil installation** or a railway line in their path. | 0 |
+| several quarters | 多个方向; 各个方面 | wind blowing strongly from **several quarters** | 0 |
+| serious consequences | 严重后果 | their insidious creep can have **serious consequences** | 0 |
+| the fact that ... | ...这一事实 | hinges on **the fact that** dunes aren’t solid, but granular | 0 |
+| variations in ... | ...的差异; ...的变化 | the **variations in** size affect the tone | 0 |
+| a precise combination of ... | ...的精确组合 | made from **a precise combination of** minerals from surrounding rocks | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| take on ... | 呈现出...; 具有... | they quickly **take on** their distinctive shapes again | 0 |
+| wear off | 磨损(逐渐消失) | The team found that after a month or so, the veneer **wore off** and the grains lost their ‘voice’. | 0 |
+| make up ... | 构成...; 占... | Moving dunes **make up** just a small percentage of the rest | 0 |
+| figure out ... | 弄清楚...; 想出... | Bagnold **figured out** how barchan dunes are able to move | 0 |
+| are coated with ... | 表面覆有 ... | Crucially, the grains **are coated with** a special veneer, which Douady calls ‘desert glaze’, made from a precise combination of minerals from surrounding rocks including iron, aluminium, manganese, silicon and calcium. | 0 |
+| is classified as ... | 被归类为 ... | About 47% of the world’s land mass, including Antarctica, most of Australia and large areas of Africa, **is classified as** arid or semi-arid desert. | 0 |
+| cause problems for ... | 给...带来麻烦; 对...造成困扰 | sand blowing off them can **cause problems for** desert villages | 0 |
+| be known as ... | 被称为...; 叫作... | They **are known as** ‘barchans’ | 0 |
+| hinge on the fact that ... | 取决于...这一事实; 关键在于... | his answer **hinges on the fact that** dunes aren’t solid, but granular | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 反过来; 转而; 依次 | which **in turn** alters how that dune and its neighbours evolve | 0 |
+| from side to side | 左右来回地; 从一侧到另一侧 | flipping them **from side to side** | 0 |
+| rather than ... | 而不是... | **Rather than** tumbling randomly, the sand grains flow in synchrony | 0 |
+| as a result of ... | 由于; 作为...的结果 | **as a result of** wind blowing strongly from several quarters | 0 |
+| on the edge of ... | 在...的边缘 | **on the edge of** sandy deserts near coastal areas | 0 |
+| in the order of ... | 大约; 在...左右 | weigh something **in the order of** 10,000 tonnes | 0 |
+| in the direction of ... | 朝...的方向 | the whole thing creeps **in the direction of** the prevailing wind | 0 |
+| distributed across ... | 分布在...; 遍布于... | about 50 dunes **distributed across** 35 deserts round the world | 0 |
+| over the course of ... | 在...期间; 在...的过程中 | only travel about 100 metres **over the course of** a year | 0 |
+| armies of ... | 大批的...; 成群的... | **Armies of** giant sand dunes are advancing across the world’s deserts | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| cause AAA to BBB | 导致AAA去做BBB; 使AAA... | The synchronisation **causes** the air **to** move in and out between the grains | 0 |
+| attribute AAA to BBB | 把AAA归因于BBB | Local legends **attributed** the sounds **to** dangerous spirits | 0 |
+| it is AAA, not BBB, that ... | 正是AAA（而非BBB）才... | proving that **it’s** the sand, **not** the dune shape, **that** causes the sound | 0 |
+| not AAA, but BBB | 不是AAA, 而是BBB | dunes **aren’t** solid, **but** granular | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -63,52 +109,6 @@ G What really surprised the scientists, however, was that they were able to take
 | reproduce | /ˌriːprəˈdjuːs/ | v. 复制; **再现**, 重现; 繁殖, 生育 | v. to make a copy of a picture, piece of text, etc.<br>to produce something very similar to something else in a different medium or context; to make something happen again in the same way<br>if people, plants, animals, etc. reproduce or reproduce themselves, they produce young | re-(再次, 重新), pro-(向前, 前进), **duce(引, 导)**<br><br>生命再生出新的个体 | **reproduce** the desert glaze | v. copy, repeat, breed, produce a copy of, make a facsimile of, duplicate, replicate, photocopy | v. It is illegal to reproduce these worksheets without permission from the publisher.; The photocopier reproduces colours very well.; This material can be reproduced without payment.; All illustrations are reproduced by kind permission of the Mercury Gallery.<br>The atmosphere of the novel is successfully reproduced in the movie.; Unfortunately, he was never able to reproduce this level of performance in a competition.; I was able to reproduce the same results with subsequent tests.<br>Most reptiles reproduce by laying eggs on land.; cells reproducing themselves (= making new ones) | 0 |
 | colleague | /ˈkɒliːɡ/ | n. **同事**, 同僚, 同人 | n. a person that you work with, especially in a profession or a business | col-(与, 共同), **leag(选择)**, -ue(名词后缀)<br><br>同在一个单位的同事 | work with experienced **colleagues** | n. fellow worker, workmate, teammate, co-worker, officemate, associate, partner, co-partner | n. work/senior/male colleagues; We were friends and colleagues for more than 20 years.; some of his former colleagues on the council; the Prime Minister and his Cabinet colleagues; Scientists are now working with colleagues in Arizona to develop a working model.; He is described by party colleagues as a workaholic.; Russinova and her colleagues found that 74% of participants had held the same job for 24 months or longer.; I've talked to colleagues at other universities about it.; colleagues in the IT department; a colleague of mine from the office | 0 |
 | glaze | /ɡleɪz/ | v. (眼睛)变呆滞, 发呆; 给…安装玻璃; 给…上釉, 使光滑, 使光亮<br><br>n. **釉**, 釉料; (浇在糕点上增加光泽的)蛋浆, 奶浆, 糖浆 | v. if a person’s eyes glaze or glaze over, the person begins to look bored or tired<br>to fit sheets of glass into something<br>to cover something with a glaze to give it a shiny surface<br>n. a thin clear liquid put on clay objects such as cups and plates before they are finished, to give them a hard shiny surface<br>a thin liquid, made of egg, milk or sugar, for example, that is put on cake, bread, etc. to make it look shiny | 上釉、涂上一层亮光 | covered in desert **glaze** | v. varnish, cover, become glassy, enamel, lacquer, japan, shellac, paint<br>n. varnish, enamel, lacquer, finish, coating, lustre, shine, gloss | v. A lot of people's eyes glaze over if you say you are a feminist.; ‘I'm feeling rather tired,’ he said, his eyes glazing.<br>to glaze a window/house<br>Glaze the pie with beaten egg.<br>n. -<br>Brush the top of the cake with the apricot glaze. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| land mass | 陆地 | About 47% of the world’s **land mass**, including Antarctica, most of Australia and large areas of Africa, is classified as arid or semi-arid desert. | 0 |
-| linear dunes | 线状沙丘 | Although **linear dunes** are static, sand blowing off them can cause problems for desert villages, burying crops and buildings. | 0 |
-| sand avalanches | 沙崩 | Douady says the sound is caused by the way **sand avalanches** down the faces of particular dunes. | 0 |
-| oil installation | 石油设施 | However, their insidious creep can have serious consequences if there is an **oil installation** or a railway line in their path. | 0 |
-| several quarters | 多个方向; 各个方面 | wind blowing strongly from **several quarters** | 0 |
-| serious consequences | 严重后果 | their insidious creep can have **serious consequences** | 0 |
-| the fact that ... | ...这一事实 | hinges on **the fact that** dunes aren’t solid, but granular | 0 |
-| variations in ... | ...的差异; ...的变化 | the **variations in** size affect the tone | 0 |
-| a precise combination of ... | ...的精确组合 | made from **a precise combination of** minerals from surrounding rocks | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| take on ... | 呈现出...; 具有... | they quickly **take on** their distinctive shapes again | 0 |
-| wear off | 磨损(逐渐消失) | The team found that after a month or so, the veneer **wore off** and the grains lost their ‘voice’. | 0 |
-| make up ... | 构成...; 占... | Moving dunes **make up** just a small percentage of the rest | 0 |
-| figure out ... | 弄清楚...; 想出... | Bagnold **figured out** how barchan dunes are able to move | 0 |
-| are coated with ... | 表面覆有 ... | Crucially, the grains **are coated with** a special veneer, which Douady calls ‘desert glaze’, made from a precise combination of minerals from surrounding rocks including iron, aluminium, manganese, silicon and calcium. | 0 |
-| is classified as ... | 被归类为 ... | About 47% of the world’s land mass, including Antarctica, most of Australia and large areas of Africa, **is classified as** arid or semi-arid desert. | 0 |
-| cause problems for ... | 给...带来麻烦; 对...造成困扰 | sand blowing off them can **cause problems for** desert villages | 0 |
-| be known as ... | 被称为...; 叫作... | They **are known as** ‘barchans’ | 0 |
-| hinge on the fact that ... | 取决于...这一事实; 关键在于... | his answer **hinges on the fact that** dunes aren’t solid, but granular | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in turn | 反过来; 转而; 依次 | which **in turn** alters how that dune and its neighbours evolve | 0 |
-| from side to side | 左右来回地; 从一侧到另一侧 | flipping them **from side to side** | 0 |
-| rather than ... | 而不是... | **Rather than** tumbling randomly, the sand grains flow in synchrony | 0 |
-| as a result of ... | 由于; 作为...的结果 | **as a result of** wind blowing strongly from several quarters | 0 |
-| on the edge of ... | 在...的边缘 | **on the edge of** sandy deserts near coastal areas | 0 |
-| in the order of ... | 大约; 在...左右 | weigh something **in the order of** 10,000 tonnes | 0 |
-| in the direction of ... | 朝...的方向 | the whole thing creeps **in the direction of** the prevailing wind | 0 |
-| distributed across ... | 分布在...; 遍布于... | about 50 dunes **distributed across** 35 deserts round the world | 0 |
-| over the course of ... | 在...期间; 在...的过程中 | only travel about 100 metres **over the course of** a year | 0 |
-| armies of ... | 大批的...; 成群的... | **Armies of** giant sand dunes are advancing across the world’s deserts | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| cause AAA to BBB | 导致AAA去做BBB; 使AAA... | The synchronisation **causes** the air **to** move in and out between the grains | 0 |
-| attribute AAA to BBB | 把AAA归因于BBB | Local legends **attributed** the sounds **to** dangerous spirits | 0 |
-| it is AAA, not BBB, that ... | 正是AAA（而非BBB）才... | proving that **it’s** the sand, **not** the dune shape, **that** causes the sound | 0 |
-| not AAA, but BBB | 不是AAA, 而是BBB | dunes **aren’t** solid, **but** granular | 0 |
 
 # 同义改写
 

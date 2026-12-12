@@ -11,6 +11,48 @@
 (D) Author and ==columnist== Stephen Marche wrote that separation from other people is one of the first things ordinary Americans spend their money achieving. It is “<u>a by-product of</u> a ==long-standing== national ==appetite== for ==independence==,” he said. Americans <u>are not alone in</u> their desire for personal independence and privacy. Marche is right; wealth can buy – and modern technology can deliver – personal independence, and it is this that people have always ==sought==. Dr Michael Bull, an expert on personal music devices from the University of Sussex in the UK, has repeatedly made the larger point that personal music devices change how we <u>relate to</u> public spaces. Controlling our public spaces is more important <u>now that</u> more people are moving from the edges of cities to live in urban centres. “With the urban space, the more it's inhabited, the safer you feel,” Bull says. “You feel safe if you can feel people there, but you don't want to interact with them.” Headphones create shields for ==wearers==, <u>separating them from</u> other people and their surroundings. Headphones have their own rules of good ==manners==; they are like wearing a “Do not disturb” sign. We ==assume== that people wearing them are busy and we should respect their privacy, so now people wear them to appear busy. In fact, it is now becoming quite common for people not to listen to anything at all, but just to wear headphones.
 
 (E) However, as pointed out <u>at the beginning of</u> this piece, although scientists have stated that headphones are bad for productivity, people still wear them at work. <u>It is not just that</u> headphones create privacy out of public areas, but also that music causes people to relax and reflect and pause. The outcome of relaxation, reflection and pausing at work won't be captured in minute-to-minute productivity metrics. What must be considered is that in moments of extreme focus, our attention ==radiates== outward, toward the problem, <u>rather than</u> inward, on how to solve the problem. However, with music “When our minds <u>are at ease</u>, we're more likely to ==direct== the ==spotlight== of attention inward,” Jonah Lehrer wrote in his book Imagine: How Creativity Works. “The answers have been there <u>all along</u>. We just weren't listening.” In a crowded world, real ==estate== is the ultimate <u>scarce resource</u>, and a headphone is a small invisible ==fence== around our minds – making space, creating ==separation==, and helping us listen to ourselves.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| service economy | 服务型经济 | One factor to consider is that countries like the USA have moved from a farming and manufacturing economy to a **service economy**, with an emphasis on jobs in offices that require higher levels of concentration, reflection and creativity. | 0 |
+| scarce resource | 稀缺资源 | real estate is the ultimate **scarce resource** | 0 |
+| radio communication | 无线电通信 | This was an opportune invention for the Navy, which asked for a sound test and then enthusiastically adopted the headsets, later called headphones, and used them in World War I for naval **radio communication**. | 0 |
+| outcome of ... | ... 的结果 | The **outcome of** relaxation, reflection and pausing at work won't be captured in minute-to-minute productivity metrics. | 1 |
+| a by-product of ... | ...的副产品; ...的附带结果 | It is “**a by-product of** a long-standing national appetite for independence,” | 0 |
+| a radical departure from ... | 对...的彻底背离; 与...截然不同 | which is **a radical departure from** music's social purpose | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| serve as ... | 充当...; 作为...使用 | co-evolved biologically and culturally to **serve as** a technology of social bonding | 0 |
+| relate to ... | 与...产生关联; 对待... | personal music devices change how we **relate to** public spaces | 0 |
+| interact with ... | 与 ... 互动 | “You feel safe if you can feel people there, but you don't want to **interact with** them.” Headphones create shields for wearers, separating them from other people and their surroundings. | 0 |
+| date back to ... | 追溯到... | evidence of musical notation **dates back to** Sumeria, 3,500 years ago | 0 |
+| lend strength to ... | 为 ... 增添说服力, 加强 ... | **Lending strength to** the argument for headphones at work is evidence that music relaxes our muscles | 0 |
+| be at ease | 处于放松状态; 感到自在 | When our minds **are at ease**, we're more likely to direct | 0 |
+| be not alone in ... | 并非唯一...; 不止...如此 | Americans **are not alone in** their desire for personal independence | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at work | 在工作的 | The outcome of relaxation, reflection and pausing **at work** won't be captured in minute-to-minute productivity metrics. | 0 |
+| with confidence | 自信地; 确信地 | people report **with confidence** that music makes them happier | 0 |
+| rather than ... | 而不是... | our attention radiates outward, toward the problem, **rather than** inward | 0 |
+| together with ... | 连同...一起; 以及... | Music, **together with** dance, co-evolved biologically and culturally | 0 |
+| with an emphasis on ... | 重点在于...; 侧重于... | to a service economy, **with an emphasis on** jobs in offices | 0 |
+| at the beginning of ... | 在...的开头; 在...开始时 | as pointed out **at the beginning of** this piece | 0 |
+| anything but ... | 绝非 ... | In fact, it is now becoming quite common for people not to listen to **anything at all, but** just to wear headphones. | 0 |
+| estimated to be ... | 估计为...; 据估算达... | a bone flute in southern Europe **estimated to be** 44,000 years old | 0 |
+| all along | 一直; 自始至终 | The answers have been there **all along**. | 0 |
+| now that ... | 既然; 由于 | Controlling our public spaces is more important **now that** more people are moving | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| link AAA to BBB | 将 AAA 与 BBB 联系起来 | A Taiwanese study **linked** music that has lyrics **to** lower marks on concentration tests | 0 |
+| separate AAA from BBB | 将 AAA 与 BBB 隔离开来 | **separating** them **from** other people and their surroundings | 0 |
+| it be advisable that ... | ...是明智的; 建议... | **it would** still **be advisable that** people work in silence | 0 |
+| it be not just that AAA, but also that BBB | 不仅因为 AAA, 而且还因为 BBB | **It is not just that** headphones create privacy out of public areas, **but also that** music causes people to relax | 0 |
+| move from AAA to BBB | 从 AAA 转向 BBB; 从 AAA 发展为 BBB | have **moved from** a farming and manufacturing economy **to** a service economy | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -54,48 +96,6 @@
 | scarce                            | /skeəs/ | adj. 缺乏的, 不足的, **稀少的**<br><br>adv. 勉强, 刚, 几乎不, 简直不 | adj. if something is scarce, there is not enough of it and it is only available in small quantities<br>adv. only just; almost not | s-(出, 分离), **carce(采摘, 挑选)**<br><br>缺乏的、稀有的 | compete for **scarce** resources                         | adj. in short supply, rare, short, scant, scanty, meagre, sparse, hard to find | adj. scarce resources; Details of the accident are scarce.; Food was becoming scarce.<br>adv. I can scarce remember him. | 3   |
 | fence               | /fens/ | n. 栅栏, 篱笆, **围栏**; (障碍赛马中的)障碍物; 买卖赃物者, 销赃犯<br><br>v. (用栅栏, 篱笆或围栏)围住, 隔开; 参加击剑运动; 搪塞, 支吾, 回避 | n. a structure made of wood or wire supported with posts that is put between two areas of land as a boundary, or around a garden, field, etc. to keep animals in, or to keep people and animals out<br>a structure that horses must jump over in a race or a competition<br>a criminal who buys and sells stolen goods<br>v. to surround or divide an area with a fence<br>to take part in the sport of fencing<br>to speak to somebody in a clever way in order to gain an advantage in the conversation | 由 defence 截短形成<br><br>围成一圈的栅栏                                                                                                                                   | erect a protective wooden **fence**           | n. barrier, receiver of stolen goods, paling, railing, rail, bar, hurdle, enclosure<br>v. enclose, confine, be evasive, receive stolen goods, surround, circumscribe, encircle, circle | n. The two women chatted over the garden fence.; Security guards with dogs patrolled the perimeter fence.; The footpath was blocked by a barbed wire fence.; The house was surrounded by a white picket fence.<br>-<br>-<br>v. His property is fenced with barbed wire.<br>-<br>- | 3 |
 | separation        | /ˌsepəˈreɪʃn/ | n. **分离**, 分开, 分割, 隔离; 离别; 分居 | n. the act of separating people or things; the state of being separate<br>a period of time that people spend apart from each other<br>a decision that a husband and wife make to live apart while they are still legally married | se-(分开, 分离), **par(准备)**, -ation(行为, 情况, 状态)<br><br>分开、分居 | a clear **separation** of powers                | n. disconnection, break-up, distinction, detachment, severance, uncoupling, dissociation, disassociation | n. the state’s eventual separation from the federation; the need for a clear separation between Church and State<br>They were reunited after a separation of more than 20 years.; Prolonged separations of this kind are damaging to very young children.; She is visiting her family after a long separation.<br>a legal separation; The couple are having a trial separation.; Sixty per cent of all marital separations occur before the tenth year of marriage. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| service economy | 服务型经济 | One factor to consider is that countries like the USA have moved from a farming and manufacturing economy to a **service economy**, with an emphasis on jobs in offices that require higher levels of concentration, reflection and creativity. | 0 |
-| scarce resource | 稀缺资源 | real estate is the ultimate **scarce resource** | 0 |
-| radio communication | 无线电通信 | This was an opportune invention for the Navy, which asked for a sound test and then enthusiastically adopted the headsets, later called headphones, and used them in World War I for naval **radio communication**. | 0 |
-| outcome of ... | ... 的结果 | The **outcome of** relaxation, reflection and pausing at work won't be captured in minute-to-minute productivity metrics. | 1 |
-| a by-product of ... | ...的副产品; ...的附带结果 | It is “**a by-product of** a long-standing national appetite for independence,” | 0 |
-| a radical departure from ... | 对...的彻底背离; 与...截然不同 | which is **a radical departure from** music's social purpose | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| serve as ... | 充当...; 作为...使用 | co-evolved biologically and culturally to **serve as** a technology of social bonding | 0 |
-| relate to ... | 与...产生关联; 对待... | personal music devices change how we **relate to** public spaces | 0 |
-| interact with ... | 与 ... 互动 | “You feel safe if you can feel people there, but you don't want to **interact with** them.” Headphones create shields for wearers, separating them from other people and their surroundings. | 0 |
-| date back to ... | 追溯到... | evidence of musical notation **dates back to** Sumeria, 3,500 years ago | 0 |
-| lend strength to ... | 为 ... 增添说服力, 加强 ... | **Lending strength to** the argument for headphones at work is evidence that music relaxes our muscles | 0 |
-| be at ease | 处于放松状态; 感到自在 | When our minds **are at ease**, we're more likely to direct | 0 |
-| be not alone in ... | 并非唯一...; 不止...如此 | Americans **are not alone in** their desire for personal independence | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at work | 在工作的 | The outcome of relaxation, reflection and pausing **at work** won't be captured in minute-to-minute productivity metrics. | 0 |
-| with confidence | 自信地; 确信地 | people report **with confidence** that music makes them happier | 0 |
-| rather than ... | 而不是... | our attention radiates outward, toward the problem, **rather than** inward | 0 |
-| together with ... | 连同...一起; 以及... | Music, **together with** dance, co-evolved biologically and culturally | 0 |
-| with an emphasis on ... | 重点在于...; 侧重于... | to a service economy, **with an emphasis on** jobs in offices | 0 |
-| at the beginning of ... | 在...的开头; 在...开始时 | as pointed out **at the beginning of** this piece | 0 |
-| anything but ... | 绝非 ... | In fact, it is now becoming quite common for people not to listen to **anything at all, but** just to wear headphones. | 0 |
-| estimated to be ... | 估计为...; 据估算达... | a bone flute in southern Europe **estimated to be** 44,000 years old | 0 |
-| all along | 一直; 自始至终 | The answers have been there **all along**. | 0 |
-| now that ... | 既然; 由于 | Controlling our public spaces is more important **now that** more people are moving | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| link AAA to BBB | 将 AAA 与 BBB 联系起来 | A Taiwanese study **linked** music that has lyrics **to** lower marks on concentration tests | 0 |
-| separate AAA from BBB | 将 AAA 与 BBB 隔离开来 | **separating** them **from** other people and their surroundings | 0 |
-| it be advisable that ... | ...是明智的; 建议... | **it would** still **be advisable that** people work in silence | 0 |
-| it be not just that AAA, but also that BBB | 不仅因为 AAA, 而且还因为 BBB | **It is not just that** headphones create privacy out of public areas, **but also that** music causes people to relax | 0 |
-| move from AAA to BBB | 从 AAA 转向 BBB; 从 AAA 发展为 BBB | have **moved from** a farming and manufacturing economy **to** a service economy | 0 |
 
 # 同义改写
 

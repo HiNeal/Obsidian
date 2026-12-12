@@ -11,6 +11,47 @@ D ==Paradoxically==, much of the urban manure problem <u>was related to</u> the 
 E So, while the trains, cars and trucks of the early 20th century were noisy and polluting <u>by today's standards</u>, they <u>were regarded as</u> a significant <u>improvement on</u> what had gone before. Before they were available, poor soils often ==meant== that a large amount of land was required to sustain a ==household==, and much environmental damage, ==primarily== <u>in the form of</u> soil ==erosion==, was caused by trying to farm these ==soils==. <u>It could be argued that</u> modern transportation allowed the development of remote regions like the Canadian Prairies and allowed more suitable crops to be grown in the poorer soils in Europe before being sold elsewhere.
 
 F Over time, the concentration of food production in the world's best locations allowed some agricultural land to <u>revert to</u> a wild ==state==. For instance, France benefited from an expansion of its forest area by one third between 1830 and 1960. This so-called '<u>forest transition</u>' occurred <u>in the context of</u> a doubling of the French population and a dramatic increase in standards of living. Improvements in ==logistics== also allowed the production and export of food from locations where water was abundant to regions where it was scarce, thus preventing the ==depletion== of water resources there. It also <u>made possible</u> a ==drastic== increase in the size of our cities. <u>Contrary to</u> what most people believe, the growth in cities is a positive development. <u>In the words of</u> economist Ed Glaeser: '==Residing== in a forest might seem to be a good way of showing one's love of nature, but living in a ==concrete== ==jungle== is actually far more ==ecologically== friendly... If you love nature, stay away from it.' It could be argued that modern transportation technologies have been <u>a major contributor to</u> a wealthier, cleaner and more sustainable world.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| forest transition | 森林转型 | This so-called '**forest transition**' occurred in the context of a doubling of the French population and a dramatic increase in standards of living. | 0 |
+| a reminder of ... | ...的提醒; ...的警示 | The story is **a reminder of** how lethal geographical isolation and crop failures could be | 0 |
+| improvement on ... | 对...的改进; 较...的改善 | a significant **improvement on** what had gone before | 0 |
+| breeding grounds for ... | ...的滋生地; ...的温床 | the manure piles were prime **breeding grounds for** house flies | 0 |
+| a major contributor to ... | ... 的重要贡献者 | It could be argued that modern transportation technologies have been **a major contributor to** a wealthier, cleaner and more sustainable world. | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| revert to ... | 恢复到...; 重归于... | allowed some agricultural land to **revert to** a wild state | 0 |
+| benefit from ... | 受益于...; 从...中获益 | from locations that **benefited from** better soil and climate | 0 |
+| specialise in ... | 专攻...; 专门从事... | they could now **specialise in** what they did best | 0 |
+| cut off | 切断<br>隔绝<br>打断 | immobilising the railways and **cutting off** the settlers from the rest of the world | 0 |
+| be related to ... | 与...有关; 与...相联系 | much of the urban manure problem **was related to** the growth of the railways | 0 |
+| be cleared of ... | 被清除掉...; 清空...上的... | additional land had to **be cleared of** its natural animal life and vegetation | 0 |
+| be regarded as ... | 被视为...; 被看作... | they **were regarded as** a significant improvement on what had gone before | 0 |
+| make possible ... | 使...成为可能 | It also **made possible** a drastic increase in the size of our cities | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in the process | 在此过程中; 顺便 | risking their lives **in the process** | 0 |
+| out of business | 倒闭, 停业 | put many farms located near cities **out of business** | 0 |
+| by today's standards | 以今天的标准来看; 按现今的标准 | were noisy and polluting **by today's standards** | 0 |
+| in terms of ... | 就...而言; 在...方面 | their historical significance **in terms of** their beneficial impact on large cities | 0 |
+| contrary to ... | 与...相反 | **Contrary to** what most people believe, the growth in cities is a positive development | 0 |
+| in the form of ... | 以...的形式 | much environmental damage, primarily **in the form of** soil erosion | 0 |
+| in the words of ... | 用...的话来说; 正如...所言 | **In the words of** economist Ed Glaeser | 0 |
+| in the context of ... | 在 ... 的背景下 | This so-called 'forest transition' occurred **in the context of** a doubling of the French population and a dramatic increase in standards of living. | 0 |
+| before the advent of ... | 在...出现之前; 在...来临前 | how lethal geographical isolation and crop failures could be **before the advent of** modern farming and transportation technologies | 0 |
+| located near ... | 位于...附近的; 坐落在...旁的 | put many farms **located near** cities out of business | 0 |
+| unable to ... | 无法...; 不能... | **Unable to** think of any solution, the delegates concluded that urban living was inherently unsustainable | 0 |
+| apart from | 除了 | In cities, **apart from** their overpowering stench, the manure piles were prime breeding grounds for house flies, perhaps three billion of which hatched each day in US cities in the early 20th century. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| rely on AAA for BBB | 依靠 AAA 获取 BBB; 依赖 AAA 解决 BBB | **rely on** other producers **for** their remaining needs | 0 |
+| it could be argued that ... | 可以说...; 有人可能会认为... | **It could be argued that** modern transportation allowed the development of remote regions | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -83,47 +124,6 @@ F Over time, the concentration of food production in the world's best locations 
 | concrete | /ˈkɒŋkriːt/ | adj. **混凝土制的**; 确实的, 具体的(而非想象或猜测的); 有形的, 实在的<br><br>n. 混凝土<br><br>v. 用混凝土覆盖 | adj. made of concrete<br>based on facts, not on ideas or guesses<br>a concrete object is one that you can see and feel<br>n. building material that is made by mixing together cement, sand, small stones and water<br>v. to cover something with concrete | con-(与, 共同), **crete(生长, 增长)**<br><br>摸得着、看得见的具体的 | living in a **concrete** jungle | adj. solid, definite, material, real, physical, tangible, touchable, tactile | adj. a concrete floor<br>concrete evidence/proposals/proof; ‘It's only a suspicion,’ she said, ‘nothing concrete.’; It is easier to think in concrete terms rather than in the abstract.<br>-<br>n. a slab of concrete; The pathway is formed from large pebbles set in concrete.<br>v. The garden had been concreted over. | 0 |
 | jungle | /ˈdʒʌŋɡl/ | n. (热带)丛林, **密林**; 弱肉强食的世界, 危险地带; 鼓与贝斯, 鼓打贝斯(一种电子舞曲, 20 世纪 90 年代初兴起于英国, 以快速的鼓点节拍和强劲缓慢的贝斯节奏为特点) | n. an area of tropical forest where trees and plants grow very thickly<br>a dangerous or unfriendly place or situation, especially one where it is very difficult to be successful or to trust anyone<br>a type of electronic dance music developed in the UK in the early 1990s, which has a fast drum beat and a strong slower bass beat | 枝藤交错、杂乱密布的丛林 | dense tropical **jungle** | n. tropical forest, complexity, labyrinth, (tropical) rainforest, wilderness, wilds, the bush, confusion | n. The area was covered in dense jungle.; the jungles of South-East Asia; jungle warfare; Our garden is a complete jungle.<br>It's a jungle out there—you've got to be strong to succeed.<br>- | 0 |
 | ecologically | /ˌiːkəˈlɒdʒɪkli/ | adv. 从生态学上看地 | adv. in a way that is connected with the relation of plants and living creatures to each other and to their environment | **eco(家, 环境)**, -logical(…学的), -ly(…地)<br><br>从生态与环境相互关系的方面 | far more **ecologically** friendly |  | adv. The system is both practical and ecologically sound. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| forest transition | 森林转型 | This so-called '**forest transition**' occurred in the context of a doubling of the French population and a dramatic increase in standards of living. | 0 |
-| a reminder of ... | ...的提醒; ...的警示 | The story is **a reminder of** how lethal geographical isolation and crop failures could be | 0 |
-| improvement on ... | 对...的改进; 较...的改善 | a significant **improvement on** what had gone before | 0 |
-| breeding grounds for ... | ...的滋生地; ...的温床 | the manure piles were prime **breeding grounds for** house flies | 0 |
-| a major contributor to ... | ... 的重要贡献者 | It could be argued that modern transportation technologies have been **a major contributor to** a wealthier, cleaner and more sustainable world. | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| revert to ... | 恢复到...; 重归于... | allowed some agricultural land to **revert to** a wild state | 0 |
-| benefit from ... | 受益于...; 从...中获益 | from locations that **benefited from** better soil and climate | 0 |
-| specialise in ... | 专攻...; 专门从事... | they could now **specialise in** what they did best | 0 |
-| cut off | 切断<br>隔绝<br>打断 | immobilising the railways and **cutting off** the settlers from the rest of the world | 0 |
-| be related to ... | 与...有关; 与...相联系 | much of the urban manure problem **was related to** the growth of the railways | 0 |
-| be cleared of ... | 被清除掉...; 清空...上的... | additional land had to **be cleared of** its natural animal life and vegetation | 0 |
-| be regarded as ... | 被视为...; 被看作... | they **were regarded as** a significant improvement on what had gone before | 0 |
-| make possible ... | 使...成为可能 | It also **made possible** a drastic increase in the size of our cities | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in the process | 在此过程中; 顺便 | risking their lives **in the process** | 0 |
-| out of business | 倒闭, 停业 | put many farms located near cities **out of business** | 0 |
-| by today's standards | 以今天的标准来看; 按现今的标准 | were noisy and polluting **by today's standards** | 0 |
-| in terms of ... | 就...而言; 在...方面 | their historical significance **in terms of** their beneficial impact on large cities | 0 |
-| contrary to ... | 与...相反 | **Contrary to** what most people believe, the growth in cities is a positive development | 0 |
-| in the form of ... | 以...的形式 | much environmental damage, primarily **in the form of** soil erosion | 0 |
-| in the words of ... | 用...的话来说; 正如...所言 | **In the words of** economist Ed Glaeser | 0 |
-| in the context of ... | 在 ... 的背景下 | This so-called 'forest transition' occurred **in the context of** a doubling of the French population and a dramatic increase in standards of living. | 0 |
-| before the advent of ... | 在...出现之前; 在...来临前 | how lethal geographical isolation and crop failures could be **before the advent of** modern farming and transportation technologies | 0 |
-| located near ... | 位于...附近的; 坐落在...旁的 | put many farms **located near** cities out of business | 0 |
-| unable to ... | 无法...; 不能... | **Unable to** think of any solution, the delegates concluded that urban living was inherently unsustainable | 0 |
-| apart from | 除了 | In cities, **apart from** their overpowering stench, the manure piles were prime breeding grounds for house flies, perhaps three billion of which hatched each day in US cities in the early 20th century. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| rely on AAA for BBB | 依靠 AAA 获取 BBB; 依赖 AAA 解决 BBB | **rely on** other producers **for** their remaining needs | 0 |
-| it could be argued that ... | 可以说...; 有人可能会认为... | **It could be argued that** modern transportation allowed the development of remote regions | 0 |
 
 # 同义改写
 

@@ -19,6 +19,44 @@
 (I) After a short period of time, the Prestige spill moved from the emergency phase—high profile, high pressure—to a long-term ==painstaking== project. Cleaning the beaches, for example, was a huge task. At Carnota, one of the most heavily affected areas of Galicia, dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, <u>scraping up</u> the small lumps of solidified oil. At other beaches nearby, people ==sifted== the sand and combed seaside plants by hand to remove the oil and stop it becoming buried.
 
 (J) Once workers there had done all they could, ==stubborn== ==patches== still remained on rocks and in ==crevices==. A possibility was to move oily rocks down the beach into the surf since this ==accelerates== the natural cleaning process, as can 'flushing'—i.e. pumping seawater over the shore and sifting the oil out of the run-off. But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage. The Galicians were then faced with perhaps their most difficult decision: when to stop. <u>As with</u> most such operations, this decision is usually taken by local ==politicians== rather than by ==environmentalists==.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| human intervention | 人为干预; 人工介入 | without **human intervention** this can take many years | 0 |
+| consensus on ... | 关于...的共识 | a rough **consensus on** how to deal with the issues involved in cleaning up oil spills | 0 |
+| the desire to ... | ...的愿望; 做...的诉求 | **the desire to** safeguard the farm tipped the balance | 0 |
+| the surface of ... | ...的表面 | skim the spilled oil off **the surface of** the water | 0 |
+| understanding of ... | 对...的理解; 对...的认识 | it also improves our **understanding of** how to deal with oil spills | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| deal with ... | 处理...; 应对... | how to **deal with** oil spills | 0 |
+| run up ... | 累积...; 招致（账单、债务等） | without **running up** a huge bill | 0 |
+| scrape up ... | 把 ... 刮起来 | dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, **scraping up** the small lumps of solidified oil | 0 |
+| come into play | 开始起作用; 发挥影响 | Less immediate socio-economic repercussions also **come into play** | 0 |
+| return to normal | 恢复正常 | Even the oiliest shore will **return to normal** | 0 |
+| turn out to be ... | 结果证明是...; 原来是... | These **turned out to be** more toxic than the oil | 0 |
+| take ... into account | 把 ... 考虑在内 | Factors **taken into account** include possible environmental destruction, such as damage to an oiled beach which is home to a breeding colony of seals or seabirds. | 0 |
+| be home to ... | 是...的栖息地; 为...所在地 | an oiled beach which **is home to** a breeding colony of seals or seabirds | 0 |
+| tip the balance | 打破平衡; 使局势倾向一方 | the desire to safeguard the farm **tipped the balance** in favour of building tracks | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in good shape | 状况良好; 处于良好状态 | the oiled marshes that went uncleaned seemed **in good shape** | 0 |
+| as with ... | 正如...一样; 与...的情况相同 | **As with** most such operations, this decision is usually taken by local politicians | 0 |
+| in favour of ... | 有利于 ... | In the end, the desire to safeguard the farm tipped the balance **in favour of** building tracks for bulldozers and earthmovers, which scooped up the oil from the beach. | 0 |
+| in the case of ... | 就...而言; 在...的情况下 | **In the case of** the Prestige | 0 |
+| known as ... | 被称为...; 以...闻名 | an assessment process **known as** 'net environmental benefit analysis' | 0 |
+| involved in ... | 涉及...的; 牵涉其中的 | the issues **involved in** cleaning up oil spills | 0 |
+| a series of ... | 一系列... | **A series of** wooden booms floating on the surface of the water | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is feared that ... | 人们担心...; 恐怕... | **it was feared that** building them would harm the surrounding landscape | 0 |
+| too AAA for BBB | 太 AAA 以至于不适合 BBB | the sea around the Prestige was **too** rough **for** the former | 0 |
+| such AAA that BBB | 如此 AAA 以至于 BBB | Salt-marshes and estuaries are **such** delicate terrain **that** almost any activity does more damage than the oil | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -61,44 +99,6 @@
 | accelerate | /əkˈseləreɪt/ | v. **(使)加速**, 加快; 加速, 加快 | v. to happen faster or earlier; to make something happen faster or earlier<br>to start to go faster | ac-(到, 朝, 向), **celer(快, 速)**, -ate(做, 使)<br><br>加快速度向前冲 | **accelerates** the natural cleaning process | v. speed up, increase, hasten, hurry up, get faster, move faster, go faster, drive faster | v. Inflation continues to accelerate.; Exposure to the sun can accelerate the ageing process.<br>The runners accelerated smoothly around the bend.; The car accelerated to overtake me.; The car purred into life and accelerated away. | 0 |
 | politician | /ˌpɒləˈtɪʃn/ | n. **从政者**, 政治家; 政客, 见风使舵者, 投机钻营者 | n. a person whose job involves politics, especially as an elected member of parliament, etc.<br>a person who is good at using different situations in an organization to try to get power or advantage for himself or herself | **politic(政治)**, -ian(…的, 人, 语言)<br><br>从政、参与政治的政治家 | taken by local **politicians** | n. legislator, Member of Parliament, MP, representative, minister, statesman, stateswoman, political leader | n. democratically elected politicians; prominent/senior/leading politicians; Opposition politicians have called for fresh elections.; a local politician (= one who works in local government); a career politician (= one who has spent most of their life in politics); a journalist who exposed corrupt politicians<br>Marcos was a consummate politician: energetic and ruthless. | 0 |
 | environmentalist | /ɪnˌvaɪrənˈmentəlɪst/ | n. 环境保护论者 | n. a person who is interested in the natural environment and wants to improve and protect it | en-(进入, 包围), **vir(转)**, on(连接成分), -ment(状态), -al(…的), -ist(人)<br><br>守护自然环境的环保人士 | politicians rather than **environmentalists** | n. conservationist, preservationist, ecologist, green, nature-lover, eco-activist | n. - | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| human intervention | 人为干预; 人工介入 | without **human intervention** this can take many years | 0 |
-| consensus on ... | 关于...的共识 | a rough **consensus on** how to deal with the issues involved in cleaning up oil spills | 0 |
-| the desire to ... | ...的愿望; 做...的诉求 | **the desire to** safeguard the farm tipped the balance | 0 |
-| the surface of ... | ...的表面 | skim the spilled oil off **the surface of** the water | 0 |
-| understanding of ... | 对...的理解; 对...的认识 | it also improves our **understanding of** how to deal with oil spills | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| deal with ... | 处理...; 应对... | how to **deal with** oil spills | 0 |
-| run up ... | 累积...; 招致（账单、债务等） | without **running up** a huge bill | 0 |
-| scrape up ... | 把 ... 刮起来 | dozens of volunteers and soldiers worked their way along six kilometres of sand on hands and knees, **scraping up** the small lumps of solidified oil | 0 |
-| come into play | 开始起作用; 发挥影响 | Less immediate socio-economic repercussions also **come into play** | 0 |
-| return to normal | 恢复正常 | Even the oiliest shore will **return to normal** | 0 |
-| turn out to be ... | 结果证明是...; 原来是... | These **turned out to be** more toxic than the oil | 0 |
-| take ... into account | 把 ... 考虑在内 | Factors **taken into account** include possible environmental destruction, such as damage to an oiled beach which is home to a breeding colony of seals or seabirds. | 0 |
-| be home to ... | 是...的栖息地; 为...所在地 | an oiled beach which **is home to** a breeding colony of seals or seabirds | 0 |
-| tip the balance | 打破平衡; 使局势倾向一方 | the desire to safeguard the farm **tipped the balance** in favour of building tracks | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in good shape | 状况良好; 处于良好状态 | the oiled marshes that went uncleaned seemed **in good shape** | 0 |
-| as with ... | 正如...一样; 与...的情况相同 | **As with** most such operations, this decision is usually taken by local politicians | 0 |
-| in favour of ... | 有利于 ... | In the end, the desire to safeguard the farm tipped the balance **in favour of** building tracks for bulldozers and earthmovers, which scooped up the oil from the beach. | 0 |
-| in the case of ... | 就...而言; 在...的情况下 | **In the case of** the Prestige | 0 |
-| known as ... | 被称为...; 以...闻名 | an assessment process **known as** 'net environmental benefit analysis' | 0 |
-| involved in ... | 涉及...的; 牵涉其中的 | the issues **involved in** cleaning up oil spills | 0 |
-| a series of ... | 一系列... | **A series of** wooden booms floating on the surface of the water | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is feared that ... | 人们担心...; 恐怕... | **it was feared that** building them would harm the surrounding landscape | 0 |
-| too AAA for BBB | 太 AAA 以至于不适合 BBB | the sea around the Prestige was **too** rough **for** the former | 0 |
-| such AAA that BBB | 如此 AAA 以至于 BBB | Salt-marshes and estuaries are **such** delicate terrain **that** almost any activity does more damage than the oil | 0 |
 
 # 同义改写
 

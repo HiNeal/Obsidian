@@ -7,6 +7,47 @@ B Crucially, perception of the present depends on rich, though of course not alw
 C The complexity of processes <u>involved in</u> how we see first <u>impressed itself on</u> me 45 years ago. With my colleague Jean Wallace, I studied the rare case of Sydney Bradford, a man who had been born blind but, through a ==corneal== ==graft== at the age of 52, suddenly found himself able to see. Almost immediately after the operation he was able to 'see' but he could only see those things that he already knew about, having experienced them through touch. It was his touch memories that enabled him to perceive them with his eyes. When Bradford was first taken to the zoo, he proved ==utterly== unable to see an elephant as he had no knowledge to <u>make sense of</u> his perceptions. The more recent case in California of Mike May, who was also born blind, is similar. Since his operation, his sight has gradually improved as he learns to see, for example, by understanding how shadows represent depth and tell us about the shape of things. Some of the consequences of May's new-found vision were less happy. He had been a champion ==blind== ==skier==, but ==following== the operation, he would have to shut his eyes while skiing to <u>block out</u> what he now found was a terrifying sight.
 
 D But acceptance of this <u>intimate connection</u> between memory and perception, even though it was first noticed in the 17th century, has been slow in brain science. <u>Despite the fact that</u> ==state-of-the-art== brain imaging shows that perception ==animates== parts of the brain <u>associated with</u> both present information and memory, most research on memory and perception is still undertaken as if these were <u>separate processes</u>. Seeing used to <u>be thought of as</u> taking place only in the eyes, and in quite ==specialised== brain regions; but now it seems that half the brain <u>is occupied with</u> seeing, requiring a lot of energy. Perhaps this is why we shut our eyes for a rest. It is <u>not just</u> extreme cases like Mike May, but also much more common errors of seeing — illusions — that can reveal <u>the crucial role of</u> memory in ==governing== what we (think we) see. Perception depends on specific knowledge and ==probabilities==. Our brains calculate <u>the likelihood of</u> what is out there, and when too ==far-fetched==, perceptions are rejected. A dramatic and discomforting example is looking at the two sides of a face-mask. From the front it is a ==convex== shape with the nose <u>sticking out</u>. Then if the mask is ==rotated==, the back of the mask will be seen as ==convex==, though we know that it must be ==concave==. It is almost, if not quite, impossible to ==sketch== the back of a hollow mask to look as it is — hollow. Science often learns from what does not happen: people not seeing a hollow face as hollow is the most revealing experiment on perception. The ==unsettling== truth from brain science is that even people with no <u>visual impairment</u> see what, <u>at some level</u>, they expect to see, and often miss things as they really are.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| visual impairment | 视觉障碍 | even people with no **visual impairment** see what, at some level, they expect to see | 0 |
+| separate processes | 独立的过程 | most research on memory and perception is still undertaken as if these were **separate processes** | 0 |
+| intimate connection | 密切联系 | acceptance of this **intimate connection** between memory and perception | 0 |
+| the notion of ... | ...的概念; ...的观念 | undermined **the notion of** humans as pre-eminently rational beings | 0 |
+| the likelihood of ... | ...的可能性 | Our brains calculate **the likelihood of** what is out there | 0 |
+| the crucial role of ... | ...的关键作用 | reveal **the crucial role of** memory in governing what we (think we) see | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| sticking out | 突出 | a convex shape with the nose **sticking out** | 0 |
+| block out ... | 挡住 ... | he would have to shut his eyes while skiing to **block out** what he now found was a terrifying sight | 0 |
+| make sense of ... | 理解 ... | he had no knowledge to **make sense of** his perceptions | 0 |
+| impress itself on ... | 给...留下深刻印象; 使...铭记 | first **impressed itself on** me 45 years ago | 0 |
+| be thought of as ... | 被视为...; 被认为是... | Seeing used to **be thought of as** taking place only in the eyes | 0 |
+| be occupied with ... | 忙于...; 被...占据 | half the brain **is occupied with** seeing | 0 |
+| be held responsible for ... | 对...承担责任; 对...负责 | who could **be held responsible for** their actions | 0 |
+| be prone to ... | 易于...; 倾向于发生... | it **was prone to** just such confusions | 0 |
+| raise the question | 引发疑问; 提出问题 | This **raises the question**: if we see the present through memory | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| at some level | 在某种程度上; 在某种层面上 | see what, **at some level**, they expect to see | 0 |
+| against all appearances | 与表面现象相反; 尽管表面看起来并非如此 | **against all appearances** light is not coloured either | 0 |
+| by comparison with ... | 与...相比 | the memory is pale **by comparison with** the perception | 0 |
+| despite the fact that ... | 尽管...; 虽然事实是... | **Despite the fact that** state-of-the-art brain imaging shows that perception animates parts of the brain | 0 |
+| following ... | 在...之后; 继...之后 | **following** the operation, he would have to shut his eyes while skiing | 0 |
+| involved in ... | 涉及...的; 参与...的 | The complexity of processes **involved in** how we see | 0 |
+| associated with ... | 与...相关的; 与...联系在一起的 | parts of the brain **associated with** both present information and memory | 0 |
+| state-of-the-art | 最先进的; 顶尖的 | **state-of-the-art** brain imaging | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is AAA that BBB | 正是 AAA 才/使得 BBB | **It was** his touch memories **that** enabled him to perceive them with his eyes. | 0 |
+| mistake AAA for BBB | 把 AAA 误认为 BBB | **mistaking** seeing his clock **for** remembering it | 0 |
+| confuse AAA with BBB | 把 AAA 与 BBB 混淆 | which may be why he **confused** seeing **with** having seen | 0 |
+| not just AAA, but also BBB | 不仅 AAA, 而且 BBB | It is **not just** extreme cases like Mike May, **but also** much more common errors of seeing | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -49,47 +90,6 @@ D But acceptance of this <u>intimate connection</u> between memory and perceptio
 | concave | /kɒnˈkeɪv/ | adj. **凹的**, 凹面的 | adj. curving in | con-(与, 共同), **cave(洞, 挖空)**<br><br>向里凹陷的 | it must be **concave** | adj. curved inwards, hollow, hollowed out, scooped out, depressed, sunken, indented, recessed | adj. a concave lens/mirror; The upper surface is slightly concave.; The inside of a shiny spoon is a common example of a concave mirror. | 0 |
 | sketch | /sketʃ/ | n. 素描, 速写, 草图; 幽默短剧, 小品; 简报, 速写, 概述<br><br>v. **画素描**, 画速写; 概述, 简述 | n. a simple picture that is drawn quickly and does not have many details<br>a short funny scene on television, in the theatre, etc.<br>a short report or story that gives only basic details about something<br>v. to make a quick drawing of somebody/something<br>to give a general description of something, giving only the basic facts | 随手勾勒的草图 | **sketch** the back | n. drawing, summary, description, skit, preliminary drawing, outline, diagram, representation<br>v. draw, describe, summarize, make a drawing of, draw a picture of, depict, portray, represent | n. The artist is making sketches for his next painting.; She drew a sketch map of the area to show us the way.<br>The drama group did a sketch about a couple buying a new car.<br>a biographical sketch of the prime minister<br>v. He quickly sketched the view from the window.; He enjoyed sketching, writing poetry and playing music.<br>She sketched out her plan for tackling the problem. | 0 |
 | unsettling | /ʌnˈsetlɪŋ/ | adj. 令人不安(或紧张, 担忧)的 | adj. making you feel upset, nervous or worried | un-(反, 相反动作), **set(放)**, -tle(连续动作), -ing(…的)<br><br>让人安定不下来的 | **unsettling** truth from brain science | adj. disturbing, disquieting, upsetting, unnerving, worrying, troubling, alarming | adj. Seeing Nicky again after so long was an unsettling experience.; The country’s economic crisis had an unsettling effect on world markets. | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| visual impairment | 视觉障碍 | even people with no **visual impairment** see what, at some level, they expect to see | 0 |
-| separate processes | 独立的过程 | most research on memory and perception is still undertaken as if these were **separate processes** | 0 |
-| intimate connection | 密切联系 | acceptance of this **intimate connection** between memory and perception | 0 |
-| the notion of ... | ...的概念; ...的观念 | undermined **the notion of** humans as pre-eminently rational beings | 0 |
-| the likelihood of ... | ...的可能性 | Our brains calculate **the likelihood of** what is out there | 0 |
-| the crucial role of ... | ...的关键作用 | reveal **the crucial role of** memory in governing what we (think we) see | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| sticking out | 突出 | a convex shape with the nose **sticking out** | 0 |
-| block out ... | 挡住 ... | he would have to shut his eyes while skiing to **block out** what he now found was a terrifying sight | 0 |
-| make sense of ... | 理解 ... | he had no knowledge to **make sense of** his perceptions | 0 |
-| impress itself on ... | 给...留下深刻印象; 使...铭记 | first **impressed itself on** me 45 years ago | 0 |
-| be thought of as ... | 被视为...; 被认为是... | Seeing used to **be thought of as** taking place only in the eyes | 0 |
-| be occupied with ... | 忙于...; 被...占据 | half the brain **is occupied with** seeing | 0 |
-| be held responsible for ... | 对...承担责任; 对...负责 | who could **be held responsible for** their actions | 0 |
-| be prone to ... | 易于...; 倾向于发生... | it **was prone to** just such confusions | 0 |
-| raise the question | 引发疑问; 提出问题 | This **raises the question**: if we see the present through memory | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| at some level | 在某种程度上; 在某种层面上 | see what, **at some level**, they expect to see | 0 |
-| against all appearances | 与表面现象相反; 尽管表面看起来并非如此 | **against all appearances** light is not coloured either | 0 |
-| by comparison with ... | 与...相比 | the memory is pale **by comparison with** the perception | 0 |
-| despite the fact that ... | 尽管...; 虽然事实是... | **Despite the fact that** state-of-the-art brain imaging shows that perception animates parts of the brain | 0 |
-| following ... | 在...之后; 继...之后 | **following** the operation, he would have to shut his eyes while skiing | 0 |
-| involved in ... | 涉及...的; 参与...的 | The complexity of processes **involved in** how we see | 0 |
-| associated with ... | 与...相关的; 与...联系在一起的 | parts of the brain **associated with** both present information and memory | 0 |
-| state-of-the-art | 最先进的; 顶尖的 | **state-of-the-art** brain imaging | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is AAA that BBB | 正是 AAA 才/使得 BBB | **It was** his touch memories **that** enabled him to perceive them with his eyes. | 0 |
-| mistake AAA for BBB | 把 AAA 误认为 BBB | **mistaking** seeing his clock **for** remembering it | 0 |
-| confuse AAA with BBB | 把 AAA 与 BBB 混淆 | which may be why he **confused** seeing **with** having seen | 0 |
-| not just AAA, but also BBB | 不仅 AAA, 而且 BBB | It is **not just** extreme cases like Mike May, **but also** much more common errors of seeing | 0 |
 
 # 同义改写
 

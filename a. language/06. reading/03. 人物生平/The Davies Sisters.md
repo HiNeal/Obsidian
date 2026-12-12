@@ -23,6 +23,63 @@ It was ==tedious== and ==distressing== work, which would <u>have a permanent eff
 By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when faced with the ==poverty== and <u>social upheaval</u> created by the First World War. Her philanthropic pursuits then became focused almost ==exclusively== on <u>social causes</u> and the development of the sisters’ home at Gregynog Hall into a ==conference== center and ==venue== for the Gregynog Festival of Music and Poetry. Gwendoline made her final art purchase in March 1926. Margaret also stopped collecting around this time, but started again in the 1930s ==acquiring==, on a relatively small ==scale==, work by contemporary British artists.
 
 The sisters collected French Impressionist paintings <u>at a time</u> when such art was ==routinely== ignored by individuals and institutions alike. The Gwendoline and Margaret Davies collection, donated in 1951 and 1963 respectively to the National Museum Wales, contains major examples of work by leading French Impressionists. In collecting paintings that they loved, the sisters created a ==lasting== and meaningful <u>cultural legacy</u> for the people of Wales and beyond.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| safe variety | 稳妥保守的一类 | Instead, their early purchases were of the fashionable, **safe variety**, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot. | 1 |
+| social causes | 社会公益事业 | Her philanthropic pursuits then became focused almost exclusively on **social causes** | 0 |
+| social upheaval | 社会动荡; 社会剧变 | the poverty and **social upheaval** created by the First World War | 0 |
+| cultural legacy | 文化遗产; 文化传承 | created a lasting and meaningful **cultural legacy** for the people of Wales and beyond | 0 |
+| a trusted circle | 值得信赖的小圈子 | Although they relied on **a trusted circle** of advisers, they made frequent trips to London and Paris | 0 |
+| the nature of ... | ...的性质; ...的特点 | largely responsible for **the nature of** the sisters' collection | 0 |
+| a champion of ... | ...的拥护者; ...的倡导者 | as **a champion of** contemporary French art | 0 |
+| preference for ... | 对 ... 的偏好 | The sisters’ journals reveal their **preference for** Old Master paintings. | 0 |
+| a deep sense of ... | 对...的深切意识; 强烈的...感 | gave them **a deep sense of** social responsibility | 0 |
+| initial response to ... | 对...的最初反应; 对...的初步回应 | Their **initial response to** the war effort | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn to ... | 转向...; 求助于... | they **turned to** the work of the French Impressionists | 0 |
+| rely on ... | 依赖...; 依靠... | Although they **relied on** a trusted circle of advisers | 0 |
+| gear towards ... | 针对 ... | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 1 |
+| go on display | 展出 | The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to **go on display** in a public gallery in Britain. | 0 |
+| have a hand in ... | 参与 ... | Several scientists **had a hand in** the discovery. | 0 |
+| play a part in ... | 在 ... 中起作用 | The First World War (1914-1918) **played a part in** the development of the sisters’ collection. | 0 |
+| much is made of ... | 大肆渲染 ... | **Much is made of** their isolation in rural Wales and the fact that they didn’t make friends with artists or gallery owners. | 0 |
+| have a permanent effect on ... | 对...产生永久性影响 | which would **have a permanent effect on** Gwendoline’s health | 0 |
+| be said to ... | 据说...; 被认为... | the sisters **were said to** be the wealthiest unmarried women in Britain | 0 |
+| be obliged to ... | 有义务 ... 的 | Yet they didn’t feel **obliged to** follow fashionable tastes and were free to pursue their own preferences. | 0 |
+| be shipped to ... | 被运送到 ... | The paintings were **shipped directly to** Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain. | 1 |
+| be geared toward ... | 面向 ... 的 | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 0 |
+| be free to ... | 可以自由地...; 不受限制地... | and **were free to** pursue their own preferences | 0 |
+| be responsible for | 作为 ... 的主要成因 | Two main factors, in my opinion, **are responsible for** people's growing willingness... | 0 |
+| be largely responsible for ... | 很大程度上是 ... 的主因 | While it was long assumed that these men **were largely responsible for** the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in relative terms | 相对而言 | While the sisters were wealthy **in relative terms**, their income was nothing compared to the fortunes of American art collectors of this period, such as J. | 0 |
+| for consideration | 供考虑; 以备斟酌 | regularly had paintings sent to their home **for consideration** | 0 |
+| beyond one's means | 超出某人财力的 | Quite simply, high quality Old Master works were, if not **beyond their means**, then beyond what they were willing to pay for them. | 0 |
+| on a relatively small scale | 以相对较小的规模 | Margaret also stopped collecting around this time, but started again in the 1930s acquiring, **on a relatively small scale**, work by contemporary British artists. | 0 |
+| at a time when ... | 在 ... 的时期 | The sisters collected French Impressionist paintings **at a time when** such art was routinely ignored by individuals and institutions alike. | 0 |
+| with the hope of ... | 怀着...的希望; 希望能... | but also **with the hope of** establishing a vibrant artists’ community in the area | 0 |
+| when faced with ... | 当面对 ... 时 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works **when faced with** the poverty and social upheaval created by the First World War. | 0 |
+| purchased | 被购买 | Gwendoline made her final art **purchase** in March 1926. | 0 |
+| faced with ... | 面临 ... 的 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when **faced with** the poverty and social upheaval created by the First World War. | 0 |
+| followed by ... | 紧接着是...; 随后是... | Gwendoline in 1916, **followed by** Margaret in 1917 | 0 |
+| quite simply | 简而言之; 说白了 | **Quite simply**, high quality Old Master works were, if not beyond their means, then beyond what they were willing to pay for them. | 0 |
+| the bulk of ... | ... 的大部分 | Over the next 12 years, the sisters amassed **the bulk of** their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| AAA rather than BBB | 是 AAA 而不是 BBB; 与其说是 BBB, 不如说是 AAA | focused on cultural **rather than** academic study | 0 |
+| if not AAA, then BBB | 即使算不上 AAA, 也是 BBB | Quite simply, high quality Old Master works were, **if not** beyond their means, **then** beyond what they were willing to pay for them. | 0 |
+| it is long assumed that ... | 人们长期以来认为... | While **it was long assumed that** these men were largely responsible for the nature of the sisters' collection | 0 |
+| AAA is nothing compared to BBB | AAA 与 BBB 相比微不足道; AAA 远不及 BBB | their income **was nothing compared to** the fortunes of American art collectors of this period | 0 |
+| it is only a few years before ... | 没过几年就...; 仅仅几年后就... | **it was only a few years before** their collecting took a new direction | 0 |
+| it has recently been accepted that ... | 近来人们逐渐认可...; 目前公认... | **it has recently been accepted that** Gwendoline and Margaret retained a far more active role in the process | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -80,63 +137,6 @@ The sisters collected French Impressionist paintings <u>at a time</u> when such 
 | routinely | /ruːˈtiːnli/ | adv. 例行地, **按常规**, 依照惯例 | adv. as part of the way in which things are regularly done | **rout(路径)**, -ine(…的), -ly(…地)<br><br>例行地、习惯性地 | such art was **routinely** ignored |  | adv. Visitors are routinely checked as they enter the building.; This information is now routinely available to anyone with access to a computer.; The prisoners were routinely (= repeatedly) subjected to torture. | 0 |
 | lasting                       | /ˈlɑːstɪŋ/ | adj. 继续存在的, **持久的**, 耐久的 | adj. continuing to exist or to have an effect for a long time | **last(持续)**, -ing(…的)<br><br>历时长久、保持很久的 | a **lasting** legacy                                     | adj. enduring, long-lasting, long-lived, lifelong, abiding, continuing, remaining, long-term | adj. Her words left a lasting impression on me.; I formed several lasting friendships at college.; The training was of no lasting value. | 0   |
 | legacy                  | /ˈleɡəsi/ | n. 遗产, 遗赠财物; **遗留影响**, 后遗症<br><br>adj. (计算机系统或产品)已停产的, 老化的, 老式的; 具有传承意义的, 影响深远的 | n. money or property that is given to you by somebody when they die<br>a situation that exists now because of events, actions, etc. that took place in the past<br>adj. used to describe a computer system or product that is no longer available to buy but is still used because it would be too difficult or expensive to replace it<br>created to be remembered and to have an effect that continues into the future | **leg(读, 言; 收, 选择)**, -acy(性质, 状态)<br><br>留给后人的遗产 | leave a lasting economic **legacy**                  | n. bequest, consequence, inheritance, heritage, bequeathal, bestowal, benefaction, endowment | n. They each received a legacy of $5 000.<br>Future generations will be left with a legacy of pollution and destruction.; The problems were made worse by the legacy of centuries of neglect.; She was an active anti-bullying campaigner, and after she died her family set up a charity to ensure that her legacy lives on.; In the UK, the Olympic legacy lives on most strongly in East London where the Olympic Park is located.<br>adj. How can we integrate new technology with our legacy systems?; legacy hardware/software; Legacy hardware and software should be able to cope with the website.<br>The new arts centre is a legacy project that will boost tourism and create jobs. | 3 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| safe variety | 稳妥保守的一类 | Instead, their early purchases were of the fashionable, **safe variety**, and included, for example, paintings by the French artist Jean-Baptiste-Camille Corot. | 1 |
-| social causes | 社会公益事业 | Her philanthropic pursuits then became focused almost exclusively on **social causes** | 0 |
-| social upheaval | 社会动荡; 社会剧变 | the poverty and **social upheaval** created by the First World War | 0 |
-| cultural legacy | 文化遗产; 文化传承 | created a lasting and meaningful **cultural legacy** for the people of Wales and beyond | 0 |
-| a trusted circle | 值得信赖的小圈子 | Although they relied on **a trusted circle** of advisers, they made frequent trips to London and Paris | 0 |
-| the nature of ... | ...的性质; ...的特点 | largely responsible for **the nature of** the sisters' collection | 0 |
-| a champion of ... | ...的拥护者; ...的倡导者 | as **a champion of** contemporary French art | 0 |
-| preference for ... | 对 ... 的偏好 | The sisters’ journals reveal their **preference for** Old Master paintings. | 0 |
-| a deep sense of ... | 对...的深切意识; 强烈的...感 | gave them **a deep sense of** social responsibility | 0 |
-| initial response to ... | 对...的最初反应; 对...的初步回应 | Their **initial response to** the war effort | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn to ... | 转向...; 求助于... | they **turned to** the work of the French Impressionists | 0 |
-| rely on ... | 依赖...; 依靠... | Although they **relied on** a trusted circle of advisers | 0 |
-| gear towards ... | 针对 ... | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 1 |
-| go on display | 展出 | The paintings were shipped directly to Bath, England, where they became the first works by Cézanne to **go on display** in a public gallery in Britain. | 0 |
-| have a hand in ... | 参与 ... | Several scientists **had a hand in** the discovery. | 0 |
-| play a part in ... | 在 ... 中起作用 | The First World War (1914-1918) **played a part in** the development of the sisters’ collection. | 0 |
-| much is made of ... | 大肆渲染 ... | **Much is made of** their isolation in rural Wales and the fact that they didn’t make friends with artists or gallery owners. | 0 |
-| have a permanent effect on ... | 对...产生永久性影响 | which would **have a permanent effect on** Gwendoline’s health | 0 |
-| be said to ... | 据说...; 被认为... | the sisters **were said to** be the wealthiest unmarried women in Britain | 0 |
-| be obliged to ... | 有义务 ... 的 | Yet they didn’t feel **obliged to** follow fashionable tastes and were free to pursue their own preferences. | 0 |
-| be shipped to ... | 被运送到 ... | The paintings were **shipped directly to** Bath, England, where they became the first works by Cézanne to go on display in a public gallery in Britain. | 1 |
-| be geared toward ... | 面向 ... 的 | While there was no real family history of art collecting, the sisters’ education was rigorously **geared toward** such pursuits. | 0 |
-| be free to ... | 可以自由地...; 不受限制地... | and **were free to** pursue their own preferences | 0 |
-| be responsible for | 作为 ... 的主要成因 | Two main factors, in my opinion, **are responsible for** people's growing willingness... | 0 |
-| be largely responsible for ... | 很大程度上是 ... 的主因 | While it was long assumed that these men **were largely responsible for** the nature of the sisters' collection, it has recently been accepted that Gwendoline and Margaret retained a far more active role in the process. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in relative terms | 相对而言 | While the sisters were wealthy **in relative terms**, their income was nothing compared to the fortunes of American art collectors of this period, such as J. | 0 |
-| for consideration | 供考虑; 以备斟酌 | regularly had paintings sent to their home **for consideration** | 0 |
-| beyond one's means | 超出某人财力的 | Quite simply, high quality Old Master works were, if not **beyond their means**, then beyond what they were willing to pay for them. | 0 |
-| on a relatively small scale | 以相对较小的规模 | Margaret also stopped collecting around this time, but started again in the 1930s acquiring, **on a relatively small scale**, work by contemporary British artists. | 0 |
-| at a time when ... | 在 ... 的时期 | The sisters collected French Impressionist paintings **at a time when** such art was routinely ignored by individuals and institutions alike. | 0 |
-| with the hope of ... | 怀着...的希望; 希望能... | but also **with the hope of** establishing a vibrant artists’ community in the area | 0 |
-| when faced with ... | 当面对 ... 时 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works **when faced with** the poverty and social upheaval created by the First World War. | 0 |
-| purchased | 被购买 | Gwendoline made her final art **purchase** in March 1926. | 0 |
-| faced with ... | 面临 ... 的 | By the early 1920s, Gwendoline felt increasingly uncomfortable buying art works when **faced with** the poverty and social upheaval created by the First World War. | 0 |
-| followed by ... | 紧接着是...; 随后是... | Gwendoline in 1916, **followed by** Margaret in 1917 | 0 |
-| quite simply | 简而言之; 说白了 | **Quite simply**, high quality Old Master works were, if not beyond their means, then beyond what they were willing to pay for them. | 0 |
-| the bulk of ... | ... 的大部分 | Over the next 12 years, the sisters amassed **the bulk of** their Impressionist collection, including six further works by Monet, two more by Manet, and three by Renoir, including his well-known painting La Parisienne. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| AAA rather than BBB | 是 AAA 而不是 BBB; 与其说是 BBB, 不如说是 AAA | focused on cultural **rather than** academic study | 0 |
-| if not AAA, then BBB | 即使算不上 AAA, 也是 BBB | Quite simply, high quality Old Master works were, **if not** beyond their means, **then** beyond what they were willing to pay for them. | 0 |
-| it is long assumed that ... | 人们长期以来认为... | While **it was long assumed that** these men were largely responsible for the nature of the sisters' collection | 0 |
-| AAA is nothing compared to BBB | AAA 与 BBB 相比微不足道; AAA 远不及 BBB | their income **was nothing compared to** the fortunes of American art collectors of this period | 0 |
-| it is only a few years before ... | 没过几年就...; 仅仅几年后就... | **it was only a few years before** their collecting took a new direction | 0 |
-| it has recently been accepted that ... | 近来人们逐渐认可...; 目前公认... | **it has recently been accepted that** Gwendoline and Margaret retained a far more active role in the process | 0 |
 
 # 同义改写
 

@@ -19,6 +19,57 @@ One way or another, the H. naledi story is going to be an example of letting our
 Perhaps the most dramatic was the ==demolition== of 'Man the Hunter'. This was the idea, promoted for decades, that in most prehistoric societies the men went out to hunt and the women looked after the home. However, a meta-analysis published in June 2023 <u>compiled data on</u> several ==dozen== ==foraging== societies and found women hunted in 80 per cent of them. In line with this, <u>it emerged that</u> an ancient ==spear-throwing== tool called an atlatl <u>enables women to</u> launch ==projectiles== at the same speed as men. We have also seen growing evidence of women occupying <u>positions of authority</u> in ancient societies. The Viking queen Thyra may have helped ==unify== Denmark in the 900s. <u>Going further back</u>, an Iberian leader from around 4000 years ago turned out to be female, not male as many had assumed, when ==proteins== in her teeth were analysed.
 
 It seems that <u>the more</u> we find out about past societies, the more our <u>preconceptions about</u> the ways society 'has to be' turn out to be wrong. ==Inequality==, ==authoritarianism== and ==patriarchy== aren't ==inevitable==. They're choices, and prehistory shows us that we can choose differently.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| positions of authority | 掌权职位; 权威地位 | women occupying **positions of authority** in ancient societies. | 0 |
+| a contemporary of ... | 与...同时代的人（或物种） | making it **a contemporary of** our species. | 0 |
+| preconceptions about ... | 对...的先入之见; 对...的成见 | our **preconceptions about** the ways society 'has to be' | 0 |
+| growing evidence that ... | 越来越多的证据表明... | One is the **growing evidence that** many supposedly 'advanced' behaviours | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| draw out | 引出 | However, I do think it's possible to **draw out** some overall messages from the blizzard of archaeological Finds in recent years. | 0 |
+| turn out | 结果是 | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out** to be wrong. | 0 |
+| stand out | 突出 | Two things **stand out** to me. | 1 |
+| get in the way of ... | 妨碍 ... | letting our preconceptions **get in the way of** the evidence | 0 |
+| turn out to be | 结果是 ... | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out to be** wrong. | 0 |
+| have yet to ... | 尚未...; 还有待... | though these **have yet to** be firmly dated. | 0 |
+| compile data on ... | 汇总关于...的数据; 整理...的资料 | **compiled data on** several dozen foraging societies | 0 |
+| have one's origins in ... | 起源于...; 源自... | so many of these behaviours **had their origins in** older, extinct hominins. | 0 |
+| be heightened by ... | 因 ... 而加剧 | The dispute has only been **heightened by** the way the results were released, in a non-traditional journal that publishes peer reviews publicly alongside the paper. | 1 |
+| be fixated on ... | 执着于 ... 的 | Palaeoanthropologists got **fixated on** brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. | 0 |
+| hit a tipping point | 达到引发重大转变的临界点 | The idea that there was a sudden explosion of intelligence and creativity at some point in our evolution isn't inherently ridiculous: sometimes a system **hits a tipping point** and undergoes runaway change. | 0 |
+| come thick and fast | 接踵而至; 层出不穷 | Discoveries have **come thick and fast** over the last decade or so | 0 |
+| upend the notion ... | 推翻 ... 这一观念 | For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – **upending the old notion** that such environments were only settled by modern humans around 3,600 years ago. | 0 |
+| discern the common threads | 辨认共同线索 | But because there are so many species and eras involved, it's hard to **discern the common threads** linking them. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| by now | 到现在为止 | It is **by now** a truism that the story of human evolution is being rethought. | 0 |
+| in a sense | 从某种意义上说 | **In a sense**, we shouldn't be surprised that so many of these behaviours had their origins in older, extinct hominins. | 0 |
+| at some point | 在某个时候; 在某一阶段 | intelligence and creativity **at some point** in our evolution | 0 |
+| at the same time | 同时 | **At the same time**, I think the species' small brains are a distraction. | 0 |
+| for a long time now | 很长一段时间以来; 长久以来 | We have had evidence **for a long time now** | 0 |
+| by incremental steps | 循序渐进地; 逐步地 | Evolution usually works **by incremental steps** | 0 |
+| by far ... | ... 得多 | **By far** the most contentious claim in this area is that Homo naledi made art. | 0 |
+| in line with ... | 与 ... 一致 | **In line with** this, it emerged that an ancient spear-throwing tool called an atlatl enables women to launch projectiles at the same speed as men. | 0 |
+| as opposed to ... | 与...相反; 而非; 相较于... | about 300,000 years old **as opposed to** 200,000 | 0 |
+| with regard to ... | 关于 ... | I do think more evidence is needed: in particular **with regard to** the dating of the etchings. | 0 |
+| going further back | 再往前追溯; 追溯到更早时期 | **Going further back**, an Iberian leader from around 4000 years ago | 0 |
+| typical of ... | 是 ... 典型特征的 | However, it had quite a small brain, **typical of** older hominins – and was therefore, according to palaeoanthropological dogma, incapable of complex behaviours. | 0 |
+| a blizzard of ... | 大量的...; 铺天盖地的... | from **the blizzard of** archaeological Finds in recent years. | 0 |
+| one way or another | 无论如何 | **One way or another**, the H. naledi story is going to be an example of letting our preconceptions get in the way of the evidence. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| enable AAA to BBB | 使 AAA 能够 BBB | **enables** women **to** launch projectiles at the same speed as men. | 0 |
+| impose AAA onto BBB | 把 AAA 强加于 BBB | **imposing** patriarchal values **onto** cultures | 0 |
+| it emerged that ... | 事实证明...; 研究显示... | **it emerged that** an ancient spear-throwing tool | 0 |
+| the same is true for ... | ...也是如此; 同样适用于... | **The same is true for** our ideas about gender in prehistory. | 0 |
+| the more AAA, the more BBB | 越 AAA, 就越 BBB | **the more** we find out about past societies, **the more** our preconceptions about the ways society 'has to be' turn out to be wrong. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -72,57 +123,6 @@ It seems that <u>the more</u> we find out about past societies, the more our <u>
 | authoritarianism | /ɔːˌθɒrɪˈteəriənɪzəm/ | n. **专制主义**, 独裁主义 | n. the belief that people should obey authority and rules, even when these are unfair or even when this means the loss of personal freedom | **auth(增加, 创造)**, -or(人, 物), -itarian(人, …的), -ism(主义)<br><br>服从权威、不许反对的专制主义 | growing **authoritarianism** worldwide               |  | n. an era of authoritarianism | 1 |
 | patriarchy            | /ˈpeɪtriɑːki/ | n. 男性统治的社会(或制度, 国家), 男权政治, **父权制** | n. a society, system or country that is ruled or controlled by men | **patri(父祖)**, **arch(为首)**, -y(…的, 人, 物)<br><br>家长居于首位、男性统治的家族 | challenge the **patriarchy**                 |  | n. - | 1 |
 | inevitable         | /ɪnˈevɪtəbl/ | adj. **不可避免的**, 不能防止的; 总会发生的, 照例必有的, 惯常的; 必然发生的事, 不可避免的事 | adj. that you cannot avoid or prevent<br>happening so often that you always expect it<br>something that is certain to happen | in-(无, 不, 非), **evit(避免)**, -able(可…的)<br><br>注定会发生、躲不开的 | an **inevitable** natural disaster            | adj. unavoidable, inescapable, bound to happen, sure to happen, inexorable, unpreventable, assured, certain | adj. It was an inevitable consequence of the decision.; It was inevitable that there would be job losses.; A rise in interest rates seems inevitable.<br>the English and their inevitable cups of tea<br>You have to accept the inevitable.; The inevitable happened—I forgot my passport. | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| positions of authority | 掌权职位; 权威地位 | women occupying **positions of authority** in ancient societies. | 0 |
-| a contemporary of ... | 与...同时代的人（或物种） | making it **a contemporary of** our species. | 0 |
-| preconceptions about ... | 对...的先入之见; 对...的成见 | our **preconceptions about** the ways society 'has to be' | 0 |
-| growing evidence that ... | 越来越多的证据表明... | One is the **growing evidence that** many supposedly 'advanced' behaviours | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| draw out | 引出 | However, I do think it's possible to **draw out** some overall messages from the blizzard of archaeological Finds in recent years. | 0 |
-| turn out | 结果是 | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out** to be wrong. | 0 |
-| stand out | 突出 | Two things **stand out** to me. | 1 |
-| get in the way of ... | 妨碍 ... | letting our preconceptions **get in the way of** the evidence | 0 |
-| turn out to be | 结果是 ... | It seems that the more we find out about past societies, the more our preconceptions about the ways society 'has to be' **turn out to be** wrong. | 0 |
-| have yet to ... | 尚未...; 还有待... | though these **have yet to** be firmly dated. | 0 |
-| compile data on ... | 汇总关于...的数据; 整理...的资料 | **compiled data on** several dozen foraging societies | 0 |
-| have one's origins in ... | 起源于...; 源自... | so many of these behaviours **had their origins in** older, extinct hominins. | 0 |
-| be heightened by ... | 因 ... 而加剧 | The dispute has only been **heightened by** the way the results were released, in a non-traditional journal that publishes peer reviews publicly alongside the paper. | 1 |
-| be fixated on ... | 执着于 ... 的 | Palaeoanthropologists got **fixated on** brain size because it was what they could see: if what you have is skeletons, then all you know about brains are their shapes and sizes. | 0 |
-| hit a tipping point | 达到引发重大转变的临界点 | The idea that there was a sudden explosion of intelligence and creativity at some point in our evolution isn't inherently ridiculous: sometimes a system **hits a tipping point** and undergoes runaway change. | 0 |
-| come thick and fast | 接踵而至; 层出不穷 | Discoveries have **come thick and fast** over the last decade or so | 0 |
-| upend the notion ... | 推翻 ... 这一观念 | For instance, we now know that extinct hominins such as the Denisovans lived on the frozen heights of high-altitude regions 200,000 years ago – **upending the old notion** that such environments were only settled by modern humans around 3,600 years ago. | 0 |
-| discern the common threads | 辨认共同线索 | But because there are so many species and eras involved, it's hard to **discern the common threads** linking them. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| by now | 到现在为止 | It is **by now** a truism that the story of human evolution is being rethought. | 0 |
-| in a sense | 从某种意义上说 | **In a sense**, we shouldn't be surprised that so many of these behaviours had their origins in older, extinct hominins. | 0 |
-| at some point | 在某个时候; 在某一阶段 | intelligence and creativity **at some point** in our evolution | 0 |
-| at the same time | 同时 | **At the same time**, I think the species' small brains are a distraction. | 0 |
-| for a long time now | 很长一段时间以来; 长久以来 | We have had evidence **for a long time now** | 0 |
-| by incremental steps | 循序渐进地; 逐步地 | Evolution usually works **by incremental steps** | 0 |
-| by far ... | ... 得多 | **By far** the most contentious claim in this area is that Homo naledi made art. | 0 |
-| in line with ... | 与 ... 一致 | **In line with** this, it emerged that an ancient spear-throwing tool called an atlatl enables women to launch projectiles at the same speed as men. | 0 |
-| as opposed to ... | 与...相反; 而非; 相较于... | about 300,000 years old **as opposed to** 200,000 | 0 |
-| with regard to ... | 关于 ... | I do think more evidence is needed: in particular **with regard to** the dating of the etchings. | 0 |
-| going further back | 再往前追溯; 追溯到更早时期 | **Going further back**, an Iberian leader from around 4000 years ago | 0 |
-| typical of ... | 是 ... 典型特征的 | However, it had quite a small brain, **typical of** older hominins – and was therefore, according to palaeoanthropological dogma, incapable of complex behaviours. | 0 |
-| a blizzard of ... | 大量的...; 铺天盖地的... | from **the blizzard of** archaeological Finds in recent years. | 0 |
-| one way or another | 无论如何 | **One way or another**, the H. naledi story is going to be an example of letting our preconceptions get in the way of the evidence. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| enable AAA to BBB | 使 AAA 能够 BBB | **enables** women **to** launch projectiles at the same speed as men. | 0 |
-| impose AAA onto BBB | 把 AAA 强加于 BBB | **imposing** patriarchal values **onto** cultures | 0 |
-| it emerged that ... | 事实证明...; 研究显示... | **it emerged that** an ancient spear-throwing tool | 0 |
-| the same is true for ... | ...也是如此; 同样适用于... | **The same is true for** our ideas about gender in prehistory. | 0 |
-| the more AAA, the more BBB | 越 AAA, 就越 BBB | **the more** we find out about past societies, **the more** our preconceptions about the ways society 'has to be' turn out to be wrong. | 0 |
 
 # 同义改写
 

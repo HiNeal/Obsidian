@@ -13,6 +13,52 @@ This ==complicated== process and questionable outcome begs the question: what is
 Another popular ==candidate== for this technology is the woolly mammoth. George Church, professor at Harvard Medical School and leader of the Woolly Mammoth Revival Project, has been focusing on cold ==resistance==, the main way in which the extinct woolly mammoth and its nearest living relative, the Asian elephant, ==differ==. By ==pinpointing== which genetic traits <u>made it possible for</u> mammoths to survive the icy climate of the tundra, the project's goal is to return mammoths, or a mammoth-like species, to the area. 'My highest ==priority== would be ==preserving== the ==endangered== Asian elephant,' says Church, 'expanding their range to the huge ecosystem of the tundra. Necessary ==adaptations== would include smaller ears, thicker hair, and extra ==insulating== fat, all <u>for the purpose of</u> reducing heat loss in the tundra, and all traits found in the now extinct woolly mammoth.' This ==repopulation== of the tundra and ==boreal== forests of Eurasia and North America with large mammals could also be a useful factor in reducing ==carbon== ==emissions== — elephants punch holes through snow and knock down trees, which encourages grass growth. This grass growth would reduce temperatures, and ==mitigate== emissions from melting ==permafrost==.
 
 While <u>the prospect of</u> bringing extinct animals back to life might <u>capture imaginations</u>, it is, of course, far easier to try to save an existing species which is ==merely== <u>threatened with</u> extinction. 'Many of the technologies that people have in mind when they think about de-extinction can be used as <u>a form of</u> "genetic ==rescue==",' explains Shapiro. She prefers to focus the debate on how this emerging technology could be used to fully understand why various species went extinct <u>in the first place</u>, and therefore how we could use it to make genetic modifications which could prevent ==mass== extinctions in the future. 'I would also say there's an ==incredible== ==moral== ==hazard== to not do anything at all,' she continues. 'We know that what we are doing today is not enough, and we have to <u>be willing to</u> take some ==calculated== and ==measured== risks.'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| a form of ... | 一种...; ...的一种形式 | can be used as **a form of** "genetic rescue" | 0 |
+| the lack of ... | 缺乏...; ...的缺失 | as **the lack of** disturbance caused by thousands of passenger pigeons | 0 |
+| the prospect of ... | ...的前景; ...的可能性 | While **the prospect of** bringing extinct animals back to life | 0 |
+| the existence of ... | ...的存在; ...的生存 | threatens **the existence of** the Tasmanian devils | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| bring back | 使复活 | In Australia, the thylacine, more commonly known as the Tasmanian tiger, is another extinct creature which genetic scientists are striving to **bring back** to life. 'There is no carnivore now in Tasmania that fills the niche which thylacines once occupied,' explains Michael Archer of the University of New South Wales. | 0 |
+| knock down | 撞倒 | Necessary adaptations would include smaller ears, thicker hair, and extra insulating fat, all for the purpose of reducing heat loss in the tundra, and all traits found in the now extinct woolly mammoth.' This repopulation of the tundra and boreal forests of Eurasia and North America with large mammals could also be a useful factor in reducing carbon emissions — elephants punch holes through snow and **knock down** trees, which encourages grass growth. | 1 |
+| bring ... to life | 使 ... 生动鲜活 | Geneticist Ben Novak is lead researcher on an ambitious project which now aims to **bring the bird back to life** through a process known as 'de-extinction'. | 0 |
+| be subjected to ... | 遭受 ... 的 | The return of thylacines to Tasmania could help to ensure that devils are never again **subjected to** risks of this kind.' | 0 |
+| be threatened with ... | 受到...的威胁; 面临...的危险 | an existing species which **is** merely **threatened with** extinction | 0 |
+| be far from ... | 远非...; 绝不是... | they **are far from** the only ones | 0 |
+| be subject to ... | 受 ... 支配的 | The return of thylacines to Tasmania could help to ensure that devils are never again **subjected to** risks of this kind.' | 0 |
+| be willing to ... | 愿意...; 乐意... | we have to **be willing to** take some calculated and measured risks | 0 |
+| be identical to ... | 与...完全相同 | something that **is** 100 per cent **identical to** a species | 0 |
+| strive to ... | 努力...; 力求... | genetic scientists are **striving to** bring back to life | 0 |
+| come to an end | 结束; 终止 | the passenger pigeon's existence **came to an end** | 0 |
+| point out that ... | 指出... | He **points out that** in the decades since the thylacine went extinct | 0 |
+| go extinct | 灭绝; 绝种 | in the decades since the thylacine **went extinct** | 0 |
+| fill the niche | 占据某个生态位 | In Australia, the thylacine, more commonly known as the Tasmanian tiger, is another extinct creature which genetic scientists are striving to bring back to life. 'There is no carnivore now in Tasmania that **fills the niche** which thylacines once occupied,' explains Michael Archer of the University of New South Wales. | 0 |
+| beg the question | 引出进一步的疑问 | This complicated process and questionable outcome **begs the question**: what is the actual point of this technology? | 0 |
+| capture ...'s imagination | 激发 ... 的想象力 | The novel **captured readers' imagination** from the first page.<br>The film **captured the audience's imagination**. | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in theory | 理论上 | According to Novak, a hybridised band-tailed pigeon, with the added nesting habits of a passenger pigeon, could, **in theory**, re-establish that forest disturbance, thereby creating a habitat necessary for a great many other native species to thrive. | 0 |
+| in existence | 现存的; 存在的 | carried by the nearest relative still **in existence** | 0 |
+| in the first place | 起初; 最初; 首先 | why various species went extinct **in the first place** | 0 |
+| for the purpose of ... | 为了...的目的; 旨在... | all **for the purpose of** reducing heat loss in the tundra | 0 |
+| when it comes to ... | 当谈到...时; 就...而言 | **When it comes to** breeding, band-tailed pigeons scatter | 0 |
+| known as ... | 被称为...; 以...为人所知 | through a process **known as** 'de-extinction' | 0 |
+| based on ... | 以...为基础; 基于... | a hybrid, **based on** the living species | 0 |
+| a great many ... | 许多; 大量的 | creating a habitat necessary for **a great many** other native species to thrive | 0 |
+| significant numbers of ... | 大量的 ... | Thylacines would have prevented this spread because they would have killed **significant numbers of** Tasmanian devils. 'If that contagious cancer had popped up previously, it would have burned out in whatever region it started. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn AAA into BBB | 把AAA变成BBB; 将AAA转化为BBB | using cloning technology to **turn** the DNA of extinct animals **into** a fertilised embryo | 0 |
+| there is no way to ... | 没有办法...; 不可能... | **There is no way to** bring back something that is 100 per cent identical | 0 |
+| make it possible for AAA to BBB | 使AAA能够BBB; 让AAA有可能BBB | which genetic traits **made it possible for** mammoths **to** survive the icy climate | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -89,52 +135,6 @@ While <u>the prospect of</u> bringing extinct animals back to life might <u>capt
 | hazard                | /ˈhæzəd/ | n. 危险, **危害**<br><br>v. 试着提出, 大胆猜测; 冒…的风险, 使处于危险中 | n. something that can be dangerous or cause damage<br>v. to make a suggestion or guess that you know may be wrong<br>to risk something or put it in danger | 随时可能出事的危险                                                           | severe environmental **hazard**              | n. danger, chance, risk, peril, threat, menace, difficulty, problem<br>v. venture, risk, endanger, put forward, proffer, advance, volunteer, conjecture | n. a fire/safety hazard; The island group is particularly vulnerable to natural hazards.; Growing levels of pollution represent a serious health hazard to the local population.; Everybody is aware of the hazards of smoking.<br>v. Would you like to hazard a guess?; ‘Is it Tom you're going with?’ she hazarded.; I would hazard that she is the sole reason we are here.<br>Careless drivers hazard other people's lives as well as their own. | 3   |
 | calculated                | /ˈkælkjuleɪtɪd/ | adj. **精心策划的**, 蓄意的 | adj. carefully planned to get what you want | **calcul(计算)**, -ated(…的)<br><br>深思熟虑的、经过盘算的 | a **calculated** move                             | adj. deliberate, premeditated, planned, pre-planned, preconceived, intentional, intended, done on purpose | adj. He took a calculated risk (= a risk that you decide is worth taking even though you know it might have bad results).; It was either a ridiculous mistake or a calculated insult.; This was clearly a calculated attempt to discredit the company. | 0   |
 | measured        | /ˈmeʒəd/ | adj. 缓慢谨慎的, **慎重的**, 克制的 | adj. slow and careful; showing control | **meas(测量)**, -ure(行为, 结果), -ed(…的)<br><br>经过测量、有准确度量的 | take **measured** risks                            | adj. regular, guarded, steady, even, uniform, rhythmic, rhythmical, unfaltering | adj. She replied in a measured tone to his threat.; He walked down the corridor with measured steps. | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| a form of ... | 一种...; ...的一种形式 | can be used as **a form of** "genetic rescue" | 0 |
-| the lack of ... | 缺乏...; ...的缺失 | as **the lack of** disturbance caused by thousands of passenger pigeons | 0 |
-| the prospect of ... | ...的前景; ...的可能性 | While **the prospect of** bringing extinct animals back to life | 0 |
-| the existence of ... | ...的存在; ...的生存 | threatens **the existence of** the Tasmanian devils | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| bring back | 使复活 | In Australia, the thylacine, more commonly known as the Tasmanian tiger, is another extinct creature which genetic scientists are striving to **bring back** to life. 'There is no carnivore now in Tasmania that fills the niche which thylacines once occupied,' explains Michael Archer of the University of New South Wales. | 0 |
-| knock down | 撞倒 | Necessary adaptations would include smaller ears, thicker hair, and extra insulating fat, all for the purpose of reducing heat loss in the tundra, and all traits found in the now extinct woolly mammoth.' This repopulation of the tundra and boreal forests of Eurasia and North America with large mammals could also be a useful factor in reducing carbon emissions — elephants punch holes through snow and **knock down** trees, which encourages grass growth. | 1 |
-| bring ... to life | 使 ... 生动鲜活 | Geneticist Ben Novak is lead researcher on an ambitious project which now aims to **bring the bird back to life** through a process known as 'de-extinction'. | 0 |
-| be subjected to ... | 遭受 ... 的 | The return of thylacines to Tasmania could help to ensure that devils are never again **subjected to** risks of this kind.' | 0 |
-| be threatened with ... | 受到...的威胁; 面临...的危险 | an existing species which **is** merely **threatened with** extinction | 0 |
-| be far from ... | 远非...; 绝不是... | they **are far from** the only ones | 0 |
-| be subject to ... | 受 ... 支配的 | The return of thylacines to Tasmania could help to ensure that devils are never again **subjected to** risks of this kind.' | 0 |
-| be willing to ... | 愿意...; 乐意... | we have to **be willing to** take some calculated and measured risks | 0 |
-| be identical to ... | 与...完全相同 | something that **is** 100 per cent **identical to** a species | 0 |
-| strive to ... | 努力...; 力求... | genetic scientists are **striving to** bring back to life | 0 |
-| come to an end | 结束; 终止 | the passenger pigeon's existence **came to an end** | 0 |
-| point out that ... | 指出... | He **points out that** in the decades since the thylacine went extinct | 0 |
-| go extinct | 灭绝; 绝种 | in the decades since the thylacine **went extinct** | 0 |
-| fill the niche | 占据某个生态位 | In Australia, the thylacine, more commonly known as the Tasmanian tiger, is another extinct creature which genetic scientists are striving to bring back to life. 'There is no carnivore now in Tasmania that **fills the niche** which thylacines once occupied,' explains Michael Archer of the University of New South Wales. | 0 |
-| beg the question | 引出进一步的疑问 | This complicated process and questionable outcome **begs the question**: what is the actual point of this technology? | 0 |
-| capture ...'s imagination | 激发 ... 的想象力 | The novel **captured readers' imagination** from the first page.<br>The film **captured the audience's imagination**. | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in theory | 理论上 | According to Novak, a hybridised band-tailed pigeon, with the added nesting habits of a passenger pigeon, could, **in theory**, re-establish that forest disturbance, thereby creating a habitat necessary for a great many other native species to thrive. | 0 |
-| in existence | 现存的; 存在的 | carried by the nearest relative still **in existence** | 0 |
-| in the first place | 起初; 最初; 首先 | why various species went extinct **in the first place** | 0 |
-| for the purpose of ... | 为了...的目的; 旨在... | all **for the purpose of** reducing heat loss in the tundra | 0 |
-| when it comes to ... | 当谈到...时; 就...而言 | **When it comes to** breeding, band-tailed pigeons scatter | 0 |
-| known as ... | 被称为...; 以...为人所知 | through a process **known as** 'de-extinction' | 0 |
-| based on ... | 以...为基础; 基于... | a hybrid, **based on** the living species | 0 |
-| a great many ... | 许多; 大量的 | creating a habitat necessary for **a great many** other native species to thrive | 0 |
-| significant numbers of ... | 大量的 ... | Thylacines would have prevented this spread because they would have killed **significant numbers of** Tasmanian devils. 'If that contagious cancer had popped up previously, it would have burned out in whatever region it started. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn AAA into BBB | 把AAA变成BBB; 将AAA转化为BBB | using cloning technology to **turn** the DNA of extinct animals **into** a fertilised embryo | 0 |
-| there is no way to ... | 没有办法...; 不可能... | **There is no way to** bring back something that is 100 per cent identical | 0 |
-| make it possible for AAA to BBB | 使AAA能够BBB; 让AAA有可能BBB | which genetic traits **made it possible for** mammoths **to** survive the icy climate | 0 |
 
 # 同义改写
 

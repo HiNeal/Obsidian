@@ -13,6 +13,46 @@
 (F) In the end, though, he <u>was won over</u> because the series is unusual <u>in several respects</u>. It is the first time, as far as Ekman is aware, that a commercial TV drama has been based on the work of just one scientist. That scientist is also deeply involved in the project, talking through <u>plot ideas</u> and checking five <u>successive drafts</u> of each script to ensure details are correct. He was also impressed with the producer's ==manifestly== serious and ==well-intentioned== reasons for making the programme. Now that the first series has been completed, he believes probably 80–90 per cent of the show <u>is based on</u> fact and that's good enough for what it is. After all, it is a drama, not a ==documentary==.
 
 (G) Ekman, incidentally, professes to have been a terrible liar ever since he was a small boy and observes that the ability to detect a lie and the ability to lie successfully are completely unrelated. He has been asked by people <u>running for</u> high office if he could teach them to become more ==credible== with the public but has always refused to use his skills in that way on <u>ethical grounds</u>. He also insists that there are various kinds of lies. A “true” lie can be identified by having two essential characteristics: there must be <u>a deliberate intent to</u> mislead and there must be no notification that this is what is occurring. This means that an actor or a poker player isn't a true liar. They <u>are supposed to</u> ==deceive== you—it's part of the game—and <u>the same is true of</u> ==flattery==. He prefers to focus on the kinds of lies where the liar would be <u>in grave trouble</u> if they were found out, and where the target would feel properly ==aggrieved== if they knew.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| plot ideas | 情节构思 | talking through **plot ideas** and checking five successive drafts of each script | 0 |
+| law enforcement | 执法部门; 执法 | among countless more **law enforcement** and other agencies | 0 |
+| successive drafts | 连续多版草稿 | talking through plot ideas and checking five **successive drafts** of each script | 0 |
+| the ways in which ... | ...的方式 | that **the ways in which** we express rage | 0 |
+| the effectiveness of ... | ...的有效性; ...的效果 | exaggerate **the effectiveness of** his techniques | 0 |
+| a deliberate intent to ... | 蓄意...的意图; 故意...的企图 | there must be **a deliberate intent to** mislead | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| run for ... | 竞选...; 参与...的角逐 | asked by people **running for** high office | 0 |
+| result in ... | 导致...; 造成... | Ekman's research has **resulted in** a new television series | 0 |
+| get away with ... | 侥幸逃脱...; 做...而不受惩罚 | could no longer hope to **get away with** lying | 0 |
+| be won over | 被说服; 被争取过来 | In the end, though, he **was won over** | 0 |
+| be based on ... | 以...为基础; 基于... | 80–90 per cent of the show **is based on** fact | 0 |
+| be supposed to ... | 理应...; 按理应该... | They **are supposed to** deceive you | 0 |
+| be concerned about ... | 对...感到担忧; 关心... | he **was concerned about** unfair convictions | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in grave trouble | 陷入严重麻烦 | the liar would be **in grave trouble** if they were found out | 0 |
+| on ethical grounds | 基于道德理由 | has always refused to use his skills in that way **on ethical grounds** | 0 |
+| in several respects | 在几个方面 | the series is unusual **in several respects** | 0 |
+| in the worst-case scenario | 在最坏的情况下; 按最坏的设想 | **In the worst-case scenario**, he was concerned | 0 |
+| regardless of ... | 不管...; 不顾... | essentially standard, **regardless of** language and culture | 0 |
+| what is more | 而且; 更重要的是 | **What is more**, expressions of emotion | 0 |
+| given ... | 考虑到...; 倘若给予... | But **given** a little more training | 0 |
+| ever since | 从那以后 | the answer to which has kept him busy **ever since** | 0 |
+| a series of ... | 一系列... | filmed **a series of** 12-minute interviews | 0 |
+| over the course of ... | 在...期间; 在...的过程中 | **Over the course of** the next four decades | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| turn AAA into BBB | 把 AAA 变成 BBB | with the idea of **turning** his life's work **into** a TV series | 0 |
+| not only AAA, but BBB | 不仅 AAA, 而且 BBB | to discover **not only** if you are lying, **but** why you might have been motivated to do so | 0 |
+| the same is true of ... | ...也是如此; 同样的情况也适用于... | and **the same is true of** flattery | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -65,46 +105,6 @@
 | deceive | /dɪˈsiːv/ | v. **欺骗**, 蒙骗; 欺骗(自己); 使人误信, 误导 | v. to make somebody believe something that is not true<br>to refuse to admit to yourself that something unpleasant is true<br>to make somebody have a wrong idea about somebody/something | de-(脱离, 取消, 除去), **ceive(抓夺; 容纳)**<br><br>用假象骗人 | supposed to **deceive** you | v. swindle, be unfaithful to, defraud, cheat, trick, hoodwink, hoax, dupe | v. Her husband had been deceiving her for years.; She deceived him into handing over all his savings.<br>You're deceiving yourself if you think he'll change his mind.<br>Unless my eyes deceive me, that's his wife.; the hallmarks of a detective mystery where appearances deceive | 0 |
 | flattery | /ˈflætəri/ | n. **奉承**, 阿谀, 讨好, 恭维 | n. praise that is not sincere, especially in order to obtain something from somebody | **flat(吹)**, t(双写), -ery(行为, 状态)<br><br>由构词要素自然引申出当前词义 | same is true of **flattery** | n. praise, adulation, compliments, blandishments, admiration, honeyed words, pats on the back, fawning | n. You're too intelligent to fall for his flattery. | 0 |
 | aggrieved | /əˈɡriːvd/ | adj. 愤愤不平的, **感到受委屈的**; 受害的, 受委屈的 | adj. feeling that you have been treated unfairly<br>suffering unfair or illegal treatment and making a complaint | ag-(到, 朝, 向), **griev(重)**, -ed(…的)<br><br>被不公的重负压得愤愤不平 | feel properly **aggrieved** | adj. resentful, wronged, offended, hurt, upset, disgruntled | adj. He had every right to feel aggrieved at the decision.; The villagers felt deeply aggrieved by the closing of the railway station.; ‘What am I supposed to do about it?’ he said in an aggrieved tone.<br>the aggrieved party (= person) in the case | 0 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| plot ideas | 情节构思 | talking through **plot ideas** and checking five successive drafts of each script | 0 |
-| law enforcement | 执法部门; 执法 | among countless more **law enforcement** and other agencies | 0 |
-| successive drafts | 连续多版草稿 | talking through plot ideas and checking five **successive drafts** of each script | 0 |
-| the ways in which ... | ...的方式 | that **the ways in which** we express rage | 0 |
-| the effectiveness of ... | ...的有效性; ...的效果 | exaggerate **the effectiveness of** his techniques | 0 |
-| a deliberate intent to ... | 蓄意...的意图; 故意...的企图 | there must be **a deliberate intent to** mislead | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| run for ... | 竞选...; 参与...的角逐 | asked by people **running for** high office | 0 |
-| result in ... | 导致...; 造成... | Ekman's research has **resulted in** a new television series | 0 |
-| get away with ... | 侥幸逃脱...; 做...而不受惩罚 | could no longer hope to **get away with** lying | 0 |
-| be won over | 被说服; 被争取过来 | In the end, though, he **was won over** | 0 |
-| be based on ... | 以...为基础; 基于... | 80–90 per cent of the show **is based on** fact | 0 |
-| be supposed to ... | 理应...; 按理应该... | They **are supposed to** deceive you | 0 |
-| be concerned about ... | 对...感到担忧; 关心... | he **was concerned about** unfair convictions | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in grave trouble | 陷入严重麻烦 | the liar would be **in grave trouble** if they were found out | 0 |
-| on ethical grounds | 基于道德理由 | has always refused to use his skills in that way **on ethical grounds** | 0 |
-| in several respects | 在几个方面 | the series is unusual **in several respects** | 0 |
-| in the worst-case scenario | 在最坏的情况下; 按最坏的设想 | **In the worst-case scenario**, he was concerned | 0 |
-| regardless of ... | 不管...; 不顾... | essentially standard, **regardless of** language and culture | 0 |
-| what is more | 而且; 更重要的是 | **What is more**, expressions of emotion | 0 |
-| given ... | 考虑到...; 倘若给予... | But **given** a little more training | 0 |
-| ever since | 从那以后 | the answer to which has kept him busy **ever since** | 0 |
-| a series of ... | 一系列... | filmed **a series of** 12-minute interviews | 0 |
-| over the course of ... | 在...期间; 在...的过程中 | **Over the course of** the next four decades | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| turn AAA into BBB | 把 AAA 变成 BBB | with the idea of **turning** his life's work **into** a TV series | 0 |
-| not only AAA, but BBB | 不仅 AAA, 而且 BBB | to discover **not only** if you are lying, **but** why you might have been motivated to do so | 0 |
-| the same is true of ... | ...也是如此; 同样的情况也适用于... | and **the same is true of** flattery | 0 |
 
 # 同义改写
 

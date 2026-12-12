@@ -17,6 +17,54 @@ E  The device is aimed at <u>a wide variety of</u> users - from homeowners in t
 F  Prices will ==vary== according to where it is bought. In the developing world, the price will depend on what deal aid organisations can ==negotiate== . In developed countries, it is likely to <u>come in at</u> $1,000 (£685) a unit , said Janssen. 'We are a ==venture== with a social mission. We <u>are aware that</u> the product we have ==envisioned== is mainly <u>finding application in</u> the developing world and ==humanitarian== sector and that this is the way we will ==proceed== . We do realise, though, that to be a ==viable== company there is a <u>bottom line</u> to keep in mind,' he says. 
 
 G  The company itself <u>is based at</u> Imperial College London, although Janssen, its chief ==executive==, still lives in the UAE. It has raised £340,000 in funding so far. Within two years, he says, the company aims to be selling 1,000 units a month , mainly in the humanitarian field. They are expected to be sold in areas such as Australia, northern Chile, Peru, Texas and California.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| bottom line | 盈亏底线; 底线 | to be a viable company there is a **bottom line** to keep in mind | 0 |
+| niche market | 小众市场; 利基市场 | it is aimed at **niche markets** where tap water is unavailable | 0 |
+| selling point | 卖点 | Its main **selling point** is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. | 0 |
+| water scarcity | 水资源短缺 | lives with severe **water scarcity** for at least a month every year. | 0 |
+| carbon footprint | 碳足迹 | the enormous **carbon footprint** that the Gulf nations have | 0 |
+| a need for ... | 对...的需求 | there was **a need for** a sustainable way to clean water | 0 |
+| constant supply of ... | ... 的持续供应 | E The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a **constant supply of** water to people living off the grid in rural parts of the US. | 1 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
+| depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
+| operate as ... | 作为...运作; 充当... | The Desolenator **operates as** a mobile desalination unit | 0 |
+| live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
+| come in at ... | 价格或数量达到...; 定价在... | it is likely to **come in at** $1,000 (£685) a unit | 0 |
+| hook it up to ... | 把它连接到 ... | They would put the Desolena tor on their roof and **hook it up to** their municipal supply and they would get very reliable drinking water on a daily basis,' Janssen says. | 0 |
+| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
+| find application in ... | 在...中得到应用 | is mainly **finding application in** the developing world and humanitarian sector | 0 |
+| be absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
+| be carried out | 被实施; 被开展 | after field tests **are carried out**. | 0 |
+| be based at ... | 总部设在...; 位于... | The company itself **is based at** Imperial College London | 0 |
+| be expected to ... | 预计将...; 有望... | The first commercial versions of the Desolenator **are expected to** be in operation | 0 |
+| be converted to ... | 被转化为... | where it **is converted to** steam. | 0 |
+| be impressed with ... | 对...印象深刻 | William Janssen **was impressed with** the basic rooftop solar heating systems | 0 |
+| be confronted with ... | 面临...; 面对... | I **was confronted with** the enormous carbon footprint | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in operation | 在运转的 | The first commercial versions of the Desolenator are expected to be **in operation** in India early next year, after field tests are carried out. | 0 |
+| on a daily basis | 每天 | They would put the Desolena tor on their roof and hook it up to their municipal supply and they would get very reliable drinking water **on a daily basis**,' Janssen says. | 0 |
+| for domestic use | 供家庭使用; 供家用 | and then used to heat water **for domestic use**. | 0 |
+| for human consumption | 供人类饮用; 供人类食用 | and purify it **for human consumption**. | 0 |
+| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
+| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
+| when necessary | 在必要时; 需要的时候 | transmitted to the company which provides servicing **when necessary**. | 0 |
+| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
+| a wide variety of ... | 各种各样的...; 多种多样的... | The device is aimed at **a wide variety of** users | 0 |
+| over a certain period of time | 在特定的一段时间内 | where the demand exceeds the supply **over a certain period of time**. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| be aware that AAA and that BBB | 意识到AAA, 并且意识到BBB | We **are aware that** the product we have envisioned is mainly finding application in the developing world and humanitarian sector **and that** this is the way we will proceed | 0 |
+| the demand exceeds the supply | 供不应求; 需求超过供应 | where **the demand exceeds the supply** over a certain period of time. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -75,54 +123,6 @@ G  The company itself <u>is based at</u> Imperial College London, although Jans
 | proceed          | /prəˈsiːd/ | v. **继续做(或从事, 进行)**; 接着做, 继而做; 行进, 前往 | v. to continue doing something that has already been started; to continue being done<br>to do something next, after having done something else first<br>to move or travel in a particular direction | pro-(向前, 前进), **ceed(行走; 退让)**<br><br>接着往下进行 | **proceed** cautiously into hostile territory       | v. begin, take action, go, make one's way, take to court, originate, make a start, get going | v. We're not sure whether we still want to proceed with the sale.; Work is proceeding slowly.; He left detailed instructions about the best way to proceed.<br>He outlined his plans and then proceeded to explain them in more detail.; Having said she wasn't hungry, she then proceeded to order a three-course meal.<br>The marchers proceeded slowly along the street.; Passengers for Rome should proceed to Gate 32 for boarding. | 0 |
 | viable          | /ˈvaɪəbl/ | adj. 可实施的, **切实可行的**; 可生存的, 能独立发展的, 能独立生存的, 可生长发育的 | adj. that can be done; that will be successful<br>capable of developing and surviving independently | **vi(生命)**, -able(可…的)<br><br>能走得通的路、可行的 | a **viable** company                               | adj. workable, feasible, practicable, practical, applicable, usable, manageable, operable | adj. a viable option/proposition; There is no viable alternative.; to be commercially/politically/financially/economically viable; If there was any delay then the rescue plan would cease to be viable.<br>viable organisms | 1 |
 | executive           | /ɪɡˈzekjətɪv/ | n. (公司或机构的)经理, **主管领导**, 管理人员; (统称公司或机构的)行政领导, 领导层; (政府的)行政部门<br><br>adj. 经营管理的, 经理的, 决策的; 有执行权的, 实施的, 行政的; 高级的, 供重要人物使用的 | n. a person who has an important job as a manager of a company or an organization<br>a group of people who run a company or an organization<br>the part of a government responsible for putting laws into effect<br>adj. connected with managing a business or an organization, and with making plans and decisions<br>having or using the power to put important laws and decisions into effect<br>expensive; for the use of somebody who is considered important | ex-(出, 向外), **ecut(跟随, 执行)**, -ive(人, …的)<br><br>负责执行决策的 | a senior corporate **executive**                | adj. administrative, decision-making, directorial, directing, controlling, managerial, law-making, regulating<br>n. chief, administration, head, principal, senior official, senior manager, senior administrator, director | n. company/corporate/business/industry executives; marketing/advertising executives; a senior/top executive in a computer firm; a junior executive at an ad agency<br>The union’s executive has/have yet to reach a decision.<br>Conservatives are by tradition believers in a strong executive.; Parliament's ability to control the executive; The Executive is/are set to meet again on 22 December.<br>adj. She has an executive position in a finance company.; executive duties/jobs; the executive dining room<br>an executive vice-president/chairman/officer; an executive producer/editor; an executive committee/member; Some members of the executive board are thought to be against the merger.; Executive power is held by the president.<br>an executive car/home; an executive suite (= in a hotel); an executive lounge (= at an airport) | 1 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| bottom line | 盈亏底线; 底线 | to be a viable company there is a **bottom line** to keep in mind | 0 |
-| niche market | 小众市场; 利基市场 | it is aimed at **niche markets** where tap water is unavailable | 0 |
-| selling point | 卖点 | Its main **selling point** is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight. | 0 |
-| water scarcity | 水资源短缺 | lives with severe **water scarcity** for at least a month every year. | 0 |
-| carbon footprint | 碳足迹 | the enormous **carbon footprint** that the Gulf nations have | 0 |
-| a need for ... | 对...的需求 | there was **a need for** a sustainable way to clean water | 0 |
-| constant supply of ... | ... 的持续供应 | E The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a **constant supply of** water to people living off the grid in rural parts of the US. | 1 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| aim at ... | 针对 ... | In the developed world, it is **aimed at** niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance. | 0 |
-| depend on ... | 取决于 ... | In the developing world, the price will **depend on** what deal aid organisations can negotiate . | 0 |
-| operate as ... | 作为...运作; 充当... | The Desolenator **operates as** a mobile desalination unit | 0 |
-| live off the grid | 不依赖公共电网生活 | people **living off the grid** in rural parts of the US | 0 |
-| come in at ... | 价格或数量达到...; 定价在... | it is likely to **come in at** $1,000 (£685) a unit | 0 |
-| hook it up to ... | 把它连接到 ... | They would put the Desolena tor on their roof and **hook it up to** their municipal supply and they would get very reliable drinking water on a daily basis,' Janssen says. | 0 |
-| vary according to ... | 随 ... 而变化 | F Prices will **vary according to** where it is bought. | 1 |
-| find application in ... | 在...中得到应用 | is mainly **finding application in** the developing world and humanitarian sector | 0 |
-| be absorbed by ... | 被 ... 吸收 | A Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was **absorbed by** a plate and then used to heat water for domestic use. | 0 |
-| be carried out | 被实施; 被开展 | after field tests **are carried out**. | 0 |
-| be based at ... | 总部设在...; 位于... | The company itself **is based at** Imperial College London | 0 |
-| be expected to ... | 预计将...; 有望... | The first commercial versions of the Desolenator **are expected to** be in operation | 0 |
-| be converted to ... | 被转化为... | where it **is converted to** steam. | 0 |
-| be impressed with ... | 对...印象深刻 | William Janssen **was impressed with** the basic rooftop solar heating systems | 0 |
-| be confronted with ... | 面临...; 面对... | I **was confronted with** the enormous carbon footprint | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in operation | 在运转的 | The first commercial versions of the Desolenator are expected to be **in operation** in India early next year, after field tests are carried out. | 0 |
-| on a daily basis | 每天 | They would put the Desolena tor on their roof and hook it up to their municipal supply and they would get very reliable drinking water **on a daily basis**,' Janssen says. | 0 |
-| for domestic use | 供家庭使用; 供家用 | and then used to heat water **for domestic use**. | 0 |
-| for human consumption | 供人类饮用; 供人类食用 | and purify it **for human consumption**. | 0 |
-| thanks to ... | 多亏 ... | It measures 120 cm by 90 cm, and is easy to transport, **thanks to** its two wheels. | 0 |
-| according to ... | 根据 ... | F Prices will vary **according to** where it is bought. | 0 |
-| when necessary | 在必要时; 需要的时候 | transmitted to the company which provides servicing **when necessary**. | 0 |
-| so far | 到目前为止 | It has raised £340,000 in funding **so far**. | 0 |
-| a wide variety of ... | 各种各样的...; 多种多样的... | The device is aimed at **a wide variety of** users | 0 |
-| over a certain period of time | 在特定的一段时间内 | where the demand exceeds the supply **over a certain period of time**. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| be aware that AAA and that BBB | 意识到AAA, 并且意识到BBB | We **are aware that** the product we have envisioned is mainly finding application in the developing world and humanitarian sector **and that** this is the way we will proceed | 0 |
-| the demand exceeds the supply | 供不应求; 需求超过供应 | where **the demand exceeds the supply** over a certain period of time. | 0 |
 
 # 同义改写
 

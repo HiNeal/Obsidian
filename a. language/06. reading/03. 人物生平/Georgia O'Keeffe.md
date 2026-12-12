@@ -25,6 +25,51 @@ O'Keeffe eventually owned two homes in New Mexico - the first, her summer ==retr
 From the 1950s into the 1970s, O'Keeffe travelled widely, making trips to Asia, the Middle East, and Europe. Flying in ==planes== inspired her last two major series - ==aerial== views of rivers and expansive paintings of the sky viewed from just above clouds. In both series, O'Keeffe increased the size of her ==canvases==, sometimes to ==mural== ==proportions==, reflecting perhaps her newly expanded view of the world. When in 1965 she successfully ==translated== one of her cloud ==motifs== to a monumental ==canvas== measuring 6 metres in length (<u>with the help of</u> assistants), it was an enormous challenge and a special ==feat== for an artist nearing eighty years of age.
 
 The last two decades of the artist's life were ==relatively== ==unproductive== as ill health and ==blindness== ==hindered== her ability to work. O'Keeffe died in 1986 <u>at the age of</u> ninety-eight, but her rich ==legacy== of some 900 paintings has continued to attract <u>subsequent generations of</u> artists and art lovers who ==derive== ==inspiration== from these very American images.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| ups and downs | 起起落落 | These **ups and downs** presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure. | 1 |
+| cattle breeders | 牛的繁育者 | Born in 1887 near Sun Prairie, Wisconsin to **cattle breeders** Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six siblings. | 1 |
+| powers of observation | 观察力 | With exceptionally keen **powers of observation** | 0 |
+| a major figure in ... | ...领域的重要人物 | was **a major figure in** American art | 0 |
+| subtle nuances of ... | ...的细微差别 | she recorded **subtle nuances of** colour, shape, and light | 0 |
+| subsequent generations of ... | 后世的...; 后代的... | has continued to attract **subsequent generations of** artists and art lovers | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| come across ... | 偶然发现...; 偶遇... | the numerous sun-bleached bones she **came across** in the state's rugged terrain | 0 |
+| experiment with ... | 尝试...; 用...做实验 | began to **experiment with** creating abstract compositions | 0 |
+| remain independent from ... | 保持独立于...; 不受...左右 | she **remained independent from** shifting art trends | 0 |
+| have a lasting impact on ... | 对...产生持久影响 | a visit that **had a lasting impact on** her life | 0 |
+| be recognized as ... | 被公认为... | O'Keeffe **was recognized as** one of America's most important and successful artists | 0 |
+| be true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
+| make one's way | 闯出自己的道路 | By the time she graduated from high school in 1905, she had determined to **make her way** as an artist. | 0 |
+| spark one's imagination | 激发某人的想象力 | that **sparked her imagination** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in relative solitude | 在相对独处的状态下; 静心独处地 | painting **in relative solitude** | 0 |
+| by the time ... | 到...的时候 | **By the time** she graduated from high school in 1905 | 0 |
+| at the age of ... | 在...岁时 | O'Keeffe died in 1986 **at the age of** ninety-eight | 0 |
+| with the help of ... | 在...的帮助下 | **with the help of** assistants | 0 |
+| while the second | 而第二个 | O'Keeffe eventually owned two homes in New Mexico - the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, **while the second**, used as her winter residence, was in the small town of Abiquiú. | 0 |
+| used as ... | 用作...; 作为...使用 | **used as** her winter residence | 0 |
+| inspired by ... | 受...启发 | **inspired by** annual trips to the Stieglitz family summer home | 0 |
+| widely known for ... | 因...而广为人知 | **widely known for** the architectural pictures | 0 |
+| a wealth of ... | 丰富的 ... | While both locales provided **a wealth of** imagery for her paintings, one feature of the Abiquiú house - the large walled patio with its black door - was particularly inspirational. | 0 |
+| a series of ... | 一系列的... | produced **a series of** innovative drawings | 0 |
+| over the course of ... | 在 ... 期间 | The ups and downs of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken **over the course of** twenty years (1917-37). | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it be AAA that BBB | 正是AAA...BBB（强调句） | **it was** the numerous sun-bleached bones she came across in the state's rugged terrain **that** sparked her imagination | 0 |
+| derive AAA from BBB | 从 BBB 获得 AAA | O'Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who **derive inspiration from** these very American images. | 0 |
+| translate AAA to BBB | 将AAA转化到BBB; 把AAA呈现在BBB上 | **translated** one of her cloud motifs **to** a monumental canvas | 0 |
+| reinvent AAA into BBB | 将AAA重塑为BBB; 把AAA改造成BBB | she **reinvented** the patio **into** an abstract arrangement of geometric shapes | 0 |
+| hinder AAA's ability to BBB | 阻碍AAA做BBB的能力 | ill health and blindness **hindered** her **ability to** work | 0 |
+| contrast between AAA and BBB | AAA 与 BBB 之间的对比 | Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the **contrasts between convex and** concave surfaces, and solid and open spaces. | 1 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -99,51 +144,6 @@ The last two decades of the artist's life were ==relatively== ==unproductive== a
 | legacy                  | /ˈleɡəsi/ | n. **遗产**, 遗赠财物; 遗留影响, 后遗症<br><br>adj. (计算机系统或产品)已停产的, 老化的, 老式的; 具有传承意义的, 影响深远的 | n. money or property that is given to you by somebody when they die<br>a situation that exists now because of events, actions, etc. that took place in the past<br>adj. used to describe a computer system or product that is no longer available to buy but is still used because it would be too difficult or expensive to replace it<br>created to be remembered and to have an effect that continues into the future | **leg(读, 言; 收, 选择)**, -acy(性质, 状态)<br><br>留给后人的遗产 | leave a lasting economic **legacy**                  | n. bequest, consequence, inheritance, heritage, bequeathal, bestowal, benefaction, endowment | n. They each received a legacy of $5 000.<br>Future generations will be left with a legacy of pollution and destruction.; The problems were made worse by the legacy of centuries of neglect.; She was an active anti-bullying campaigner, and after she died her family set up a charity to ensure that her legacy lives on.; In the UK, the Olympic legacy lives on most strongly in East London where the Olympic Park is located.<br>adj. How can we integrate new technology with our legacy systems?; legacy hardware/software; Legacy hardware and software should be able to cope with the website.<br>The new arts centre is a legacy project that will boost tourism and create jobs. | 3 |
 | subsequent               | /ˈsʌbsɪkwənt/ | adj. 随后的, **后来的**, 之后的, 接后的 | adj. happening or coming after something else | sub-(在下, 向下), **sequ(跟随, 伴随)**, -ent(…的)<br><br>紧随其后的、接着的 | attract **subsequent** generations of artists            | adj. following, ensuing, succeeding, successive, later, future, coming, upcoming | adj. subsequent generations; Subsequent events confirmed our doubts.; Developments on this issue will be dealt with in a subsequent report. | 0   |
 | derive                   | /dɪˈraɪv/ | v. 从…中得到, **从…中获得** | v. to get something from something else<br>v. to get or obtain something | de-(脱离, 取消, 除去), **rive(河流)**<br><br>顺着源头一路引出来 | medicines **derived** from animal venom         | v. obtain, originate in, get, take, gain, acquire, procure, extract | v. The institute derives all its money from foreign investments.<br>v. The institute derives all its money from foreign investments. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| ups and downs | 起起落落 | These **ups and downs** presented the perfect setting for an experiment on how people's ability to use information changes when they feel under pressure. | 1 |
-| cattle breeders | 牛的繁育者 | Born in 1887 near Sun Prairie, Wisconsin to **cattle breeders** Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six siblings. | 1 |
-| powers of observation | 观察力 | With exceptionally keen **powers of observation** | 0 |
-| a major figure in ... | ...领域的重要人物 | was **a major figure in** American art | 0 |
-| subtle nuances of ... | ...的细微差别 | she recorded **subtle nuances of** colour, shape, and light | 0 |
-| subsequent generations of ... | 后世的...; 后代的... | has continued to attract **subsequent generations of** artists and art lovers | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| come across ... | 偶然发现...; 偶遇... | the numerous sun-bleached bones she **came across** in the state's rugged terrain | 0 |
-| experiment with ... | 尝试...; 用...做实验 | began to **experiment with** creating abstract compositions | 0 |
-| remain independent from ... | 保持独立于...; 不受...左右 | she **remained independent from** shifting art trends | 0 |
-| have a lasting impact on ... | 对...产生持久影响 | a visit that **had a lasting impact on** her life | 0 |
-| be recognized as ... | 被公认为... | O'Keeffe **was recognized as** one of America's most important and successful artists | 0 |
-| be true to ... | 忠于 ... 的 | Remarkably, she remained independent from shifting art trends and her work stayed **true to** her own vision, which was based on finding the essential, abstract forms in nature. | 0 |
-| make one's way | 闯出自己的道路 | By the time she graduated from high school in 1905, she had determined to **make her way** as an artist. | 0 |
-| spark one's imagination | 激发某人的想象力 | that **sparked her imagination** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in relative solitude | 在相对独处的状态下; 静心独处地 | painting **in relative solitude** | 0 |
-| by the time ... | 到...的时候 | **By the time** she graduated from high school in 1905 | 0 |
-| at the age of ... | 在...岁时 | O'Keeffe died in 1986 **at the age of** ninety-eight | 0 |
-| with the help of ... | 在...的帮助下 | **with the help of** assistants | 0 |
-| while the second | 而第二个 | O'Keeffe eventually owned two homes in New Mexico - the first, her summer retreat at Ghost Ranch, was nestled beneath 200-metre cliffs, **while the second**, used as her winter residence, was in the small town of Abiquiú. | 0 |
-| used as ... | 用作...; 作为...使用 | **used as** her winter residence | 0 |
-| inspired by ... | 受...启发 | **inspired by** annual trips to the Stieglitz family summer home | 0 |
-| widely known for ... | 因...而广为人知 | **widely known for** the architectural pictures | 0 |
-| a wealth of ... | 丰富的 ... | While both locales provided **a wealth of** imagery for her paintings, one feature of the Abiquiú house - the large walled patio with its black door - was particularly inspirational. | 0 |
-| a series of ... | 一系列的... | produced **a series of** innovative drawings | 0 |
-| over the course of ... | 在 ... 期间 | The ups and downs of their personal and professional relationship were recorded in Stieglitz's celebrated black-and-white portraits of O'Keeffe, taken **over the course of** twenty years (1917-37). | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it be AAA that BBB | 正是AAA...BBB（强调句） | **it was** the numerous sun-bleached bones she came across in the state's rugged terrain **that** sparked her imagination | 0 |
-| derive AAA from BBB | 从 BBB 获得 AAA | O'Keeffe died in 1986 at the age of ninety-eight, but her rich legacy of some 900 paintings has continued to attract subsequent generations of artists and art lovers who **derive inspiration from** these very American images. | 0 |
-| translate AAA to BBB | 将AAA转化到BBB; 把AAA呈现在BBB上 | **translated** one of her cloud motifs **to** a monumental canvas | 0 |
-| reinvent AAA into BBB | 将AAA重塑为BBB; 把AAA改造成BBB | she **reinvented** the patio **into** an abstract arrangement of geometric shapes | 0 |
-| hinder AAA's ability to BBB | 阻碍AAA做BBB的能力 | ill health and blindness **hindered** her **ability to** work | 0 |
-| contrast between AAA and BBB | AAA 与 BBB 之间的对比 | Later, she also explored another variation on this theme in her large series of Pelvis pictures, which focused on the **contrasts between convex and** concave surfaces, and solid and open spaces. | 1 |
 
 # 同义改写
 

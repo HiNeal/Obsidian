@@ -15,6 +15,45 @@
 (G) We now know that elephants can respond to <u>warning calls</u> in the air, but can they detect signals ==transmitted== solely through the ground? To investigate, the research team designed an experiment in 2002 that used electronic devices to send signals through the ground at Mushara. ‘<u>The outcomes of</u> our 2002 study revealed that elephants could indeed sense warning signals through the ground,’ O’ Connell-Rodwell observes.
 
 (H) Last year, an experiment was set up to pursue the problem further. It used three different recordings: the 1994 warning call from Mushara, an anti-predator call recorded by scientist Joyce Poole in Kenya, and a ==made-up== ==warble== tone. ‘The data I’ve observed so far imply that the elephants responded exactly as I expected. However, the fascinating finding is that the ==anti-predator== call from Kenya—<u>unfamiliar to</u> them—<u>caused them to</u> gather, tense up and ==rumble== ==aggressively== as well; but they didn’t always ==flee==. I didn’t expect the results to be that ==clear-cut==.’
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| warning call | 警报叫声 | We now know that elephants can respond to **warning calls** in the air, but can they detect signals transmitted solely through the ground? | 0 |
+| seismic sound | 地震声波 | African elephants’ ability to detect **seismic sound** | 0 |
+| a sign that ... | ...的迹象; 表明...的信号 | it may be **a sign that** elephants can use seismic sounds to communicate | 0 |
+| capacity to ... | 做...的能力 | an elephant’s **capacity to** communicate over long distances | 0 |
+| the outcomes of ... | ...的结果 | **The outcomes of** our 2002 study revealed | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| serve as ... | 充当...; 用作... | **serve as** ideal frames for receiving ground vibrations | 0 |
+| function as ... | 起...作用; 充当... | which might **function as** resonating chambers for ground vibrations | 0 |
+| be riddled with ... | 布满...; 充满... | The front of the skull **is riddled with** sinus cavities | 0 |
+| be essential for ... | 对...至关重要; 是...所必需的 | capacity to communicate over long distances **is essential for** survival | 0 |
+| be susceptible to ... | 易受...影响的; 容易遭受...的 | calves **are** vulnerable and **susceptible to** attacks from lions and hyenas | 0 |
+| have something to do with ... | 与...有关 | African elephants’ ability to detect seismic sound may **have something to do with** their ears | 0 |
+| complicate matters | 使情况复杂化; 使问题更棘手 | elephant reproductive biology only **complicates matters** | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| along with ... | 与...一起; 连同... | She, **along with** her colleagues, is part of a scientific revolution | 0 |
+| other than ... | 除...之外 | adult elephants have no enemies **other than** human beings | 0 |
+| by means of ... | 通过 ... 的方式 | communicating over long distances **by means of** low-frequency sounds | 0 |
+| in line with ... | 与 ... 成一直线 | sits behind the eyes **in line with** the auditory canal | 0 |
+| at the sight of ... | 一看到 ... | **At the sight of** a predator, older herd members clump together | 0 |
+| at the interface of ... | 在...的交汇处; 处于...的交叉领域 | Our work is really **at the interface of** geophysics, neurophysiology and ecology | 0 |
+| known as ... | 被称为...; 称作... | low-frequency sounds, also **known as** infrasound | 0 |
+| unfamiliar to ... | 对...来说陌生的; ...不熟悉的 | the anti-predator call from Kenya—**unfamiliar to** them—caused them to gather | 0 |
+| over long distances | 远距离地; 跨越长距离 | communicating with one another **over long distances** | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| cause AAA to BBB | 导致AAA做BBB; 促使AAA做BBB | **caused** them **to** gather, tense up and rumble aggressively | 0 |
+| enable AAA to BBB | 使AAA能够BBB | their massive bodies, which **enable** them **to** give out low-frequency sounds | 0 |
+| transmit AAA to BBB | 将AAA传递到BBB; 把AAA传送给BBB | receiving ground vibrations and **transmitting** them **to** the inner ear | 0 |
+| it remains unclear how ... | 尚不清楚如何...; ...仍不明确 | **It remains unclear** how elephants detect such vibrations | 0 |
+
 # 单词
 
 | 单词              | 音标                    | 释义                                                                                                                                                                                    | 英意                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | 记忆                                                                               | 语块                                         | 同义词                                                                                                                                                                                                                                                                                                                                                                               | 例句 | 评分  |
@@ -73,45 +112,6 @@
 | aggressively    | /əˈɡresɪvli/          | adv. 好斗地, **富于攻击性地**, 挑衅地; 强劲地, 积极进取地                                                                                                                                                 | adv. in a way that is angry and threatening<br>in a way that shows force and that is determined to succeed                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | ag-(到, 朝, 向), **gress(行走)**, -ive(…的), -ly(…地)<br><br>气势汹汹、主动出击地                 | tense up and rumble **aggressively**       | adv. fiercely, hostilely, forcefully, assertively, belligerently, combatively, confrontationally, vehemently                                                                                                                                                                                                                                                                      | adv. ‘What do you want?’ he demanded aggressively.<br>aggressively marketed products | 0   |
 | flee            | /fliː/                | v. 迅速离开, (尤指害怕有危险而)逃避, **逃跑**                                                                                                                                                             | v. to leave a person or place very quickly, especially because you are afraid of possible danger                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | 逃离危险的地方                                                                          | **flee** from dangerous predators          | v. run, run away from, run away, run off, make a run for it, run for it, take flight, be gone                                                                                                                                                                                                                                                                                     | v. She burst into tears and fled.; a camp for refugees fleeing from the war; He fled to London after an argument with his family.; He was caught trying to flee the country.; The driver had already fled the scene of the accident. | 4   |
 | clear-cut       | /ˌklɪə ˈkʌt/          | adj. **明确的**, 明显的, 易辨认的                                                                                                                                                                   | adj. definite and easy to see or identify                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | **clear(清楚的)**, **cut(切割)**<br><br>像一刀切开般界限分明、毫不含糊的                              | a **clear-cut** distinction                | adj. definite, distinct, clear, well defined, sharply defined, precise, specific, explicit                                                                                                                                                                                                                                                                                        | adj. There is no clear-cut answer to this question.; a clear-cut distinction | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| warning call | 警报叫声 | We now know that elephants can respond to **warning calls** in the air, but can they detect signals transmitted solely through the ground? | 0 |
-| seismic sound | 地震声波 | African elephants’ ability to detect **seismic sound** | 0 |
-| a sign that ... | ...的迹象; 表明...的信号 | it may be **a sign that** elephants can use seismic sounds to communicate | 0 |
-| capacity to ... | 做...的能力 | an elephant’s **capacity to** communicate over long distances | 0 |
-| the outcomes of ... | ...的结果 | **The outcomes of** our 2002 study revealed | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| serve as ... | 充当...; 用作... | **serve as** ideal frames for receiving ground vibrations | 0 |
-| function as ... | 起...作用; 充当... | which might **function as** resonating chambers for ground vibrations | 0 |
-| be riddled with ... | 布满...; 充满... | The front of the skull **is riddled with** sinus cavities | 0 |
-| be essential for ... | 对...至关重要; 是...所必需的 | capacity to communicate over long distances **is essential for** survival | 0 |
-| be susceptible to ... | 易受...影响的; 容易遭受...的 | calves **are** vulnerable and **susceptible to** attacks from lions and hyenas | 0 |
-| have something to do with ... | 与...有关 | African elephants’ ability to detect seismic sound may **have something to do with** their ears | 0 |
-| complicate matters | 使情况复杂化; 使问题更棘手 | elephant reproductive biology only **complicates matters** | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| along with ... | 与...一起; 连同... | She, **along with** her colleagues, is part of a scientific revolution | 0 |
-| other than ... | 除...之外 | adult elephants have no enemies **other than** human beings | 0 |
-| by means of ... | 通过 ... 的方式 | communicating over long distances **by means of** low-frequency sounds | 0 |
-| in line with ... | 与 ... 成一直线 | sits behind the eyes **in line with** the auditory canal | 0 |
-| at the sight of ... | 一看到 ... | **At the sight of** a predator, older herd members clump together | 0 |
-| at the interface of ... | 在...的交汇处; 处于...的交叉领域 | Our work is really **at the interface of** geophysics, neurophysiology and ecology | 0 |
-| known as ... | 被称为...; 称作... | low-frequency sounds, also **known as** infrasound | 0 |
-| unfamiliar to ... | 对...来说陌生的; ...不熟悉的 | the anti-predator call from Kenya—**unfamiliar to** them—caused them to gather | 0 |
-| over long distances | 远距离地; 跨越长距离 | communicating with one another **over long distances** | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| cause AAA to BBB | 导致AAA做BBB; 促使AAA做BBB | **caused** them **to** gather, tense up and rumble aggressively | 0 |
-| enable AAA to BBB | 使AAA能够BBB | their massive bodies, which **enable** them **to** give out low-frequency sounds | 0 |
-| transmit AAA to BBB | 将AAA传递到BBB; 把AAA传送给BBB | receiving ground vibrations and **transmitting** them **to** the inner ear | 0 |
-| it remains unclear how ... | 尚不清楚如何...; ...仍不明确 | **It remains unclear** how elephants detect such vibrations | 0 |
 
 # 同义改写
 

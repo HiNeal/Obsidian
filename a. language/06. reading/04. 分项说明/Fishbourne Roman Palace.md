@@ -11,6 +11,49 @@
 (E) Additional theories suggest that either Verica, a British king of the Roman Empire in the years ==preceding== the Claudian ==invasion==, was the owner of the palace, or Tiberius Claudius Catuarus, following the recent discovery of a gold ring belonging to him. The palace ==outlasted== the original owner, whoever he was, and was ==extensively== re-planned early in the 2nd century AD and <u>subdivided into</u> a series of smaller apartments. Further redevelopment was begun in the late 3rd century AD, but these alterations were incomplete when the north wing was destroyed in a fire in around 270 AD. The damage was too great to repair, and the palace was abandoned and later ==dismantled==.
 
 (F) A modern museum has been built by the Sussex Archaeological Society, ==incorporating== most of the visible remains, including one wing of the palace. The gardens have been ==replanted== using ==authentic== plants from the Roman period.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| water main | 总水管 | while they were laying a **water main** | 2 |
+| ground plan | 平面图 | re-interpreted the **ground plan** and the collection of objects found | 4 |
+| assembly hall | 礼堂 | In the north-east corner there was an **assembly hall**. | 4 |
+| a reference to ... | 对 ... 的提及 | Cogidubnus is known from **a reference to** his loyalty in Agricola. | 0 |
+| the early part of ... | ... 的早期 | The first buildings to be erected on the site were constructed in **the early part of** the conquest in 43 AD. | 0 |
+| close parallels with ... | 与 ... 的高度相似之处 | given the extremely **close parallels with** the imperial palace of Domitian in Rome | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| date to ... | 追溯到 ... 时期 | its construction may more plausibly **date to** after 92 AD | 0 |
+| consist of ... | 由 ... 组成 | The north and east wings **consisted of** suites of private rooms built around courtyards. | 0 |
+| burn down | 烧毁 | when the palace **burnt down** in around 270 AD | 0 |
+| be involved in ... | 参与 ... | A team of volunteers and professional archaeologists **is involved in** an ongoing archaeological excavation. | 0 |
+| be installed as ... | 被立为 ...; 被任命为 ... | who may have been **installed as** king of a number of territories | 0 |
+| be subdivided into ... | 被细分为 ... | was extensively re-planned early in the 2nd century AD and **subdivided into** a series of smaller apartments | 0 |
+| be equivalent to ... | 与 ... 相当 | Fishbourne Palace would have been approximately **equivalent to** some of the great Roman palaces of Italy | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| by far | 迄今为止; 明显地 | was **by far** the largest known Roman residence north of the European Alps | 0 |
+| in use | 在使用中 | it may have been **in use** for only a few years | 0 |
+| in size | 在规模上 | **In size**, Fishbourne Palace would have been approximately equivalent to some of the great Roman palaces of Italy. | 0 |
+| in its day | 在当年; 在鼎盛时期 | **In its day**, the completed palace would have comprised four large wings with colonnaded fronts. | 0 |
+| in progress | 在进行中 | More alterations were **in progress** when the palace burnt down in around 270 AD. | 0 |
+| after which ... | 在那之后 ... | when the palace burnt down in around 270 AD, **after which** it was abandoned | 0 |
+| on the site of ... | 在 ... 的原址上 | This large palace was built **on the site of** Roman army grain stores. | 0 |
+| with regard to ... | 关于 ... | **With regard to** who lived in Fishbourne Palace, there are a number of theories. | 3 |
+| during the reign of ... | 在 ... 统治期间 | established after the invasion **during the reign of** the Roman Emperor Claudius in 43 AD | 0 |
+| given ... | 考虑到 ...; 鉴于 ... | **given** the extremely close parallels with the imperial palace of Domitian in Rome | 0 |
+| following ... | 在 ... 之后 | **following** the recent discovery of a gold ring belonging to him | 0 |
+| dedicated to ... | 供奉给 ...; 献给 ... | commemorating a temple **dedicated to** the gods Neptune and Minerva | 0 |
+| being overlaid with ... | 覆盖着 ...; 铺上 ... | with many of the original black-and-white mosaic floors **being overlaid with** more sophisticated coloured ones | 0 |
+| as many as ... | 多达 ... | The palace included **as many as** fifty mosaic floors. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| it is not until AAA that BBB | 直到 AAA 才 BBB | However, **it was not until** 1960 **that** the archaeologist Barry Cunliffe of Oxford University first systematically excavated the site. | 0 |
+| it has been suggested that ... | 有人认为 ...; 人们推测 ... | **It has been suggested that** the palace itself, incorporating the previous house in its south-east corner, was constructed around 73–75 AD. | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -64,49 +107,6 @@
 | dismantle | /dɪsˈmæntl/ | v. 拆开, **拆卸(机器或结构)**; (逐渐)废除, 取消 | v. to take apart a machine or structure so that it is in separate pieces<br>to end an organization or a system gradually in an organized way | dis-(分开, 分离), **mantle(覆盖物)**<br><br>拆解掉零件、一件件卸下 | **dismantle** obsolete equipment | v. take apart, take to pieces, take to bits, pull apart, pull to pieces, deconstruct, disassemble, break up | v. I had to dismantle the engine in order to repair it.; The steel mill was dismantled piece by piece.<br>The government was in the process of dismantling the state-owned industries. | 4 |
 | replant | /ˌriːˈplɑːnt/ | n. 植物; 机器, 设备; 工厂; (用于修路等的重型)设备, 装置, 机械; 栽赃物品<br><br>v. 种植, 栽种; **在…处种上植物**; 放置, 安放; 注入, 灌输; 藏匿, 栽赃 | n. a living thing that grows in earth, in water, or on other plants, usually has a stem, leaves, roots, and flowers, and produces seeds<br>machines used in industry<br>a factory in which a particular product is made or power is produced<br>a large, heavy machine or vehicle used in industry, for building roads, etc.<br>something illegal or stolen that has been put secretly in a person's clothing or among the things that belong to them to make them seem guilty of a crime<br>v. to put a plant into the ground or into a container of soil so that it will grow<br>If you plant a particular area, you put plants into the ground there<br>to put something firmly and strongly in a particular place<br>to cause an idea or story to exist<br>to put something or someone in a position secretly, especially in order to deceive someone<br>n. a living thing that usually produces seeds and typically has a stem, leaves, roots, and sometimes flowers<br>one of five kingdoms (= groups) into which living things are divided, the members of which have many cells, are unable to control their own movement, and get their energy from the light of the sun<br>a factory and the machinery in it used to produce or process something<br>v. to put something firmly in a particular place<br>To plant an idea or story is to cause it to exist<br>to put something or someone in a position secretly, esp. in order to deceive<br>to put a seed or plant into the ground or into a container of earth so that it will grow<br>n. a factory or other place where goods are manufactured or resources such as energy are produced<br>large pieces of equipment and machinery that are used in manufacturing processes | re-(再, 重新), **plant(种植)**<br><br>在原址重新种上新的花木 | gardens have been **replanted** | v. transplant, repot, reset, reseed, reforest | n. native plants and animals; garden/greenhouse/indoor plants; a tomato plant<br>The industry was accused of having invested little in workers, plant, or infrastructure.<br>Two more car-assembly plants were closed by the strike.<br>The sign by the roadworks said "Slow - heavy plant crossing".; The firm's main business was plant hire.<br>He insisted the money was a plant.<br>v. We planted trees and bushes in our new garden.; Hyacinth bulbs planted in pots now will flower early in the spring.<br>The plot was surrounded by a stone wall and planted with flowering trees.; a densely planted garden (= one in which the plants are close together)<br>My brother planted him self on the sofa in front of the television.; He planted a kiss on her forehead/a blow on his opponent's jaw.<br>That incident planted doubts about him in my mind.; Who planted these rumours?<br>She insisted that the drugs had been planted on her without her knowledge.<br>n. We brought a house plant as a gift when we spent the weekend with our friend Sylvia.<br>-<br>a manufacturing plant<br>v. He planted a kiss on her forehead.<br>Defense lawyers try to plant doubts in the minds of the jurors about what actually happened.<br>She insisted that the real thief had planted the evidence in her car.<br>We’ve planted some trees along the back of our property.<br>n. The city is considering shutting down a major power plant for environmental reasons.; A series of recent plant closures has left hundreds of people out of work.; industrial/manufacturing/processing plant; assembly/chemical/bottling plant<br>Improved market conditions worldwide are driving investments in new plant and equipment. | 4 |
 | authentic | /ɔːˈθentɪk/ | adj. **真正的**, 真品的, 真迹的; 真实的, 真正的; 逼真的 | adj. known to be real and what somebody claims it is and not a copy<br>true and accurate<br>made to be exactly the same as the original | **aut(自己)**, **hent(做)**, -ic(…的)<br><br>真品的、可靠的 | the most **authentic** version | adj. genuine, reliable, original, real, actual, bona fide, true, veritable | adj. I don't know if the painting is authentic.<br>an authentic account of life in the desert; the authentic voice of young black Americans<br>an authentic model of the ancient town; Take a trip on an authentic Spanish galleon to the famous Papagayo beach. | 5 |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| water main | 总水管 | while they were laying a **water main** | 2 |
-| ground plan | 平面图 | re-interpreted the **ground plan** and the collection of objects found | 4 |
-| assembly hall | 礼堂 | In the north-east corner there was an **assembly hall**. | 4 |
-| a reference to ... | 对 ... 的提及 | Cogidubnus is known from **a reference to** his loyalty in Agricola. | 0 |
-| the early part of ... | ... 的早期 | The first buildings to be erected on the site were constructed in **the early part of** the conquest in 43 AD. | 0 |
-| close parallels with ... | 与 ... 的高度相似之处 | given the extremely **close parallels with** the imperial palace of Domitian in Rome | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| date to ... | 追溯到 ... 时期 | its construction may more plausibly **date to** after 92 AD | 0 |
-| consist of ... | 由 ... 组成 | The north and east wings **consisted of** suites of private rooms built around courtyards. | 0 |
-| burn down | 烧毁 | when the palace **burnt down** in around 270 AD | 0 |
-| be involved in ... | 参与 ... | A team of volunteers and professional archaeologists **is involved in** an ongoing archaeological excavation. | 0 |
-| be installed as ... | 被立为 ...; 被任命为 ... | who may have been **installed as** king of a number of territories | 0 |
-| be subdivided into ... | 被细分为 ... | was extensively re-planned early in the 2nd century AD and **subdivided into** a series of smaller apartments | 0 |
-| be equivalent to ... | 与 ... 相当 | Fishbourne Palace would have been approximately **equivalent to** some of the great Roman palaces of Italy | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| by far | 迄今为止; 明显地 | was **by far** the largest known Roman residence north of the European Alps | 0 |
-| in use | 在使用中 | it may have been **in use** for only a few years | 0 |
-| in size | 在规模上 | **In size**, Fishbourne Palace would have been approximately equivalent to some of the great Roman palaces of Italy. | 0 |
-| in its day | 在当年; 在鼎盛时期 | **In its day**, the completed palace would have comprised four large wings with colonnaded fronts. | 0 |
-| in progress | 在进行中 | More alterations were **in progress** when the palace burnt down in around 270 AD. | 0 |
-| after which ... | 在那之后 ... | when the palace burnt down in around 270 AD, **after which** it was abandoned | 0 |
-| on the site of ... | 在 ... 的原址上 | This large palace was built **on the site of** Roman army grain stores. | 0 |
-| with regard to ... | 关于 ... | **With regard to** who lived in Fishbourne Palace, there are a number of theories. | 3 |
-| during the reign of ... | 在 ... 统治期间 | established after the invasion **during the reign of** the Roman Emperor Claudius in 43 AD | 0 |
-| given ... | 考虑到 ...; 鉴于 ... | **given** the extremely close parallels with the imperial palace of Domitian in Rome | 0 |
-| following ... | 在 ... 之后 | **following** the recent discovery of a gold ring belonging to him | 0 |
-| dedicated to ... | 供奉给 ...; 献给 ... | commemorating a temple **dedicated to** the gods Neptune and Minerva | 0 |
-| being overlaid with ... | 覆盖着 ...; 铺上 ... | with many of the original black-and-white mosaic floors **being overlaid with** more sophisticated coloured ones | 0 |
-| as many as ... | 多达 ... | The palace included **as many as** fifty mosaic floors. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| it is not until AAA that BBB | 直到 AAA 才 BBB | However, **it was not until** 1960 **that** the archaeologist Barry Cunliffe of Oxford University first systematically excavated the site. | 0 |
-| it has been suggested that ... | 有人认为 ...; 人们推测 ... | **It has been suggested that** the palace itself, incorporating the previous house in its south-east corner, was constructed around 73–75 AD. | 0 |
 
 # 同义改写
 

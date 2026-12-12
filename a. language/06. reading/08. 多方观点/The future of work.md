@@ -29,6 +29,55 @@ His recently published research answers <u>the question of whether</u> automatio
 He adds: 'If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments <u>seizing the opportunity to</u> improve policy to ==enforce== good <u>job security</u>. We can "reprogramme" the law to prepare for a fairer future of work and ==leisure==.' McGaughey's findings are a call to ==arms== to leaders of organisations, governments and banks to ==pre-empt== the coming changes with bold new policies that guarantee full employment, fair incomes and a ==thriving== economic ==democracy==.
 
 'The ==promises== of these new technologies are ==astounding==. They ==deliver== humankind <u>the capacity to</u> live in a way that nobody could have once imagined,' he adds. '<u>Just as</u> the industrial revolution brought people past ==subsistence== agriculture, and the corporate revolution enabled mass production, a third revolution has been ==pronounced==. But it will not only be one of technology. The next revolution will be social.'
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| job security | 工作保障; 就业稳定性 | to enforce good **job security** | 0 |
+| disruptive effect | 冲击性影响 | Automation – or 'embodied artificial intelligence' (AI) – is one aspect of the **disruptive effects** of technology on the labour market. 'Disembodied AI', like the algorithms running in our smartphones, is another. | 1 |
+| major transitions | 重大转变 | Economist Professor Hamish Low believes that the future of work will involve **major transitions** across the whole life course for everyone: 'The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. | 0 |
+| short-sighted view | 短视的看法 | In cases like this, Pachidi believes, a **short-sighted view** begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| the benefit of experience | 经验的优势; 经验之益 | using **the benefit of experience** to assess a situation | 0 |
+| call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
+| subject of ... | ... 的对象 | On the **subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 1 |
+| the advent of ... | ...的出现; ...的到来 | not **the advent of** new technologies | 0 |
+| the capacity to ... | 做...的能力 | deliver humankind **the capacity to** live in a way | 0 |
+| the extent to which ... | ... 的程度 | Another issue is **the extent to which** the technology influences or even controls the workforce. | 0 |
+| the question of whether ... | 关于是否...的问题 | answers **the question of whether** automation, AI and robotics will mean a 'jobless future' | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| switch to ... | 转向...; 切换到... | will need to **switch to** a different occupation | 0 |
+| creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| seize the opportunity to ... | 抓住机会做... | governments **seizing the opportunity to** improve policy | 0 |
+| be taken over by ... | 被...接管; 被...取代 | If routine cognitive tasks **are taken over by** AI | 0 |
+| be carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
+| be left with ... | 只剩下...; 留有... | we **are left with** just 50 jobs for humans | 0 |
+| be founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
+| be attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
+| be dependent on ... | 依赖于...; 取决于... | jobs that **are dependent on** data rather than on production | 0 |
+| be a thing of the past | 成为过去; 已成历史 | a pensioned retirement **is a thing of the past** | 0 |
+| undertake tasks | 承担任务 | Algorithms are capable of learning from data to **undertake tasks** that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence. | 0 |
+| reach a decision | 作出决定 | For over two years, Pachidi monitored a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and **reach a decision**. | 0 |
+| assess a situation | 评估局势; 判断情况 | to **assess a situation** and reach a decision | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| by choice | 出于自愿; 自主选择地 | multiple jobs and no job happen **by choice** at different stages | 0 |
+| in the meantime | 在此期间; 与此同时 | **In the meantime**, says Pachidi | 0 |
+| in case ... | 以防 ... | **In cases** like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
+| as a result of ... | 由于...; 作为...的结果 | happening **as a result of** the 'algorithmication' of jobs | 0 |
+| on the subject of ... | 关于 ... | **On the subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
+| based on ... | 基于...; 以...为依据 | make choices **based on** what they consider is "perfect information" | 0 |
+| followed by ... | 紧接着是...; 随后是... | full-time education **followed by** full-time work | 0 |
+| one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| just as AAA, BBB | 正如AAA一样, BBB | **Just as** the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced. | 0 |
+| it is AAA that BBB | 正是AAA才BBB（强调句） | **It's** scenarios like these **that** many researchers are working to avoid. | 0 |
+| AAA rather than BBB | 是AAA而不是BBB; 与其BBB不如AAA | dependent on data **rather than** on production | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -89,55 +138,6 @@ He adds: 'If there is going to be change to jobs as a result of AI and robotics 
 | deliver              | /dɪˈlɪvə(r)/ | v. 传送, **交付**, 运送, 投递; 传送, 传递; 发表, 表演, 宣布; 履行诺言, 不负所望, 兑现; 送某人去某地, 移交, 托付 | v. to take goods, letters, etc. to the person or people they have been sent to<br>to give or send information or ideas to somebody<br>to give a speech, talk, performance, etc. or to make an official statement<br>to do what you promised to do or what you are expected to do; to produce or provide what people expect you to<br>to take somebody somewhere; to give somebody into somebody else's care or control | de-(脱离, 取消, 除去), **liver(自由)**<br><br>把东西送到人手里 | **deliver** packages directly to residents   | v. bring, hand over, save, utter, pronounce, administer, bowl, provide | v. I get my food delivered from the supermarket to save time.; Leaflets have been delivered to every household.; We promise to deliver within 48 hours.; We deliver to our stores seven days a week.<br>Let me deliver the good news first.; The video delivers a clear message about road safety.; Essentially, Web designers must deliver content simply and effectively.; Online training sessions are delivered directly to your desktop.; Our courses are delivered via the internet.<br>She will deliver a major speech on foreign policy tomorrow.; to deliver an address/a lecture/a sermon; The cast delivered the performances of a lifetime.; The jury finally delivered its verdict.<br>He has promised to finish the job by June and I am sure he will deliver.; She always delivers on her promises.; If you can't deliver improved sales figures, you're fired.; The team delivered a stunning victory last night.; Successive administrations have failed to deliver adequate funding for education.; the failure of successive governments to deliver economic growth; There have been major breakdowns in delivering services to elderly residents.<br>She delivered the kids on time at their father's house.; The taxi delivered us to our hotel.; They delivered their prisoner over to the invading army. | 3   |
 | subsistence | /səbˈsɪstəns/ | n. 勉强维持生活 | n. the state of having just enough money or food to stay alive | sub-(在下, 向下), **sist(立)**, -ence(性质, 状态)<br><br>只够勉强维持生存 | traditional **subsistence** hunting practices   | n. survival, maintenance, existence, living, life, sustenance, nourishment, diet | n. Many families are living below the level of subsistence.; to live below (the) subsistence level; They had no visible means of subsistence.; subsistence agriculture/farming (= growing enough only to live on, not to sell); subsistence crops; Our ancestors lived in basic subsistence economies where cash never changed hands.; He worked a 16-hour day for a subsistence wage (= enough money to buy only basic items). | 1   |
 | pronounced          | /prəˈnaʊnst/ | adj. 显著的, 显而易见的, **表达明确的** | adj. very obvious, easy to notice or strongly expressed | pro-(向前, 前进), **nounc(说)**, -ed(…的)<br><br>发音清楚、明显的 | show a **pronounced** regional accent                 | adj. noticeable, marked, strong, conspicuous, striking, distinct, decided, definite | adj. He walked with a pronounced limp.; She has very pronounced views on art. | 0   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| job security | 工作保障; 就业稳定性 | to enforce good **job security** | 0 |
-| disruptive effect | 冲击性影响 | Automation – or 'embodied artificial intelligence' (AI) – is one aspect of the **disruptive effects** of technology on the labour market. 'Disembodied AI', like the algorithms running in our smartphones, is another. | 1 |
-| major transitions | 重大转变 | Economist Professor Hamish Low believes that the future of work will involve **major transitions** across the whole life course for everyone: 'The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,' says Low. | 0 |
-| short-sighted view | 短视的看法 | In cases like this, Pachidi believes, a **short-sighted view** begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
-| the benefit of experience | 经验的优势; 经验之益 | using **the benefit of experience** to assess a situation | 0 |
-| call to ... | 对 ... 的号召 | We can "reprogramme" the law to prepare for a fairer future of work and leisure.' McGaughey's findings are a **call to** arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy. | 1 |
-| subject of ... | ... 的对象 | On the **subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 1 |
-| the advent of ... | ...的出现; ...的到来 | not **the advent of** new technologies | 0 |
-| the capacity to ... | 做...的能力 | deliver humankind **the capacity to** live in a way | 0 |
-| the extent to which ... | ... 的程度 | Another issue is **the extent to which** the technology influences or even controls the workforce. | 0 |
-| the question of whether ... | 关于是否...的问题 | answers **the question of whether** automation, AI and robotics will mean a 'jobless future' | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| switch to ... | 转向...; 切换到... | will need to **switch to** a different occupation | 0 |
-| creep into ... | 逐渐渗入 ... | In cases like this, Pachidi believes, a short-sighted view begins to **creep into** working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
-| seize the opportunity to ... | 抓住机会做... | governments **seizing the opportunity to** improve policy | 0 |
-| be taken over by ... | 被...接管; 被...取代 | If routine cognitive tasks **are taken over by** AI | 0 |
-| be carried out by ... | 由 ... 执行 | If in 30 years, half of 100 jobs are being **carried out by** robots, that doesn't mean we are left with just 50 jobs for humans. | 0 |
-| be left with ... | 只剩下...; 留有... | we **are left with** just 50 jobs for humans | 0 |
-| be founded on ... | 建立在 ... 之上的 | On the subject of job losses, Low believes the predictions are **founded on** a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
-| be attracted to ... | 被 ... 所吸引的 | 'In many cases, they can outperform humans,' says Pachidi, 'Organisations are **attracted to** using algorithms because they want to make choices based on what they consider is "perfect information", as well as to reduce costs and enhance productivity.' | 0 |
-| be dependent on ... | 依赖于...; 取决于... | jobs that **are dependent on** data rather than on production | 0 |
-| be a thing of the past | 成为过去; 已成历史 | a pensioned retirement **is a thing of the past** | 0 |
-| undertake tasks | 承担任务 | Algorithms are capable of learning from data to **undertake tasks** that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence. | 0 |
-| reach a decision | 作出决定 | For over two years, Pachidi monitored a telecommunications company. 'The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and **reach a decision**. | 0 |
-| assess a situation | 评估局势; 判断情况 | to **assess a situation** and reach a decision | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| by choice | 出于自愿; 自主选择地 | multiple jobs and no job happen **by choice** at different stages | 0 |
-| in the meantime | 在此期间; 与此同时 | **In the meantime**, says Pachidi | 0 |
-| in case ... | 以防 ... | **In cases** like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the 'algorithm's eyes' and become dependent on its instructions. | 0 |
-| as a result of ... | 由于...; 作为...的结果 | happening **as a result of** the 'algorithmication' of jobs | 0 |
-| on the subject of ... | 关于 ... | **On the subject of** job losses, Low believes the predictions are founded on a fallacy: 'It assumes that the number of jobs is fixed. | 0 |
-| based on ... | 基于...; 以...为依据 | make choices **based on** what they consider is "perfect information" | 0 |
-| followed by ... | 紧接着是...; 随后是... | full-time education **followed by** full-time work | 0 |
-| one of ... | ... 中的一个 | But it will not only be **one of** technology. | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| just as AAA, BBB | 正如AAA一样, BBB | **Just as** the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced. | 0 |
-| it is AAA that BBB | 正是AAA才BBB（强调句） | **It's** scenarios like these **that** many researchers are working to avoid. | 0 |
-| AAA rather than BBB | 是AAA而不是BBB; 与其BBB不如AAA | dependent on data **rather than** on production | 0 |
 
 # 同义改写
 

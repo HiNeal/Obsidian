@@ -15,6 +15,49 @@ The public can do that by suing businesses for harming them, as happened after t
 Some readers may be disappointed or ==outraged== that I <u>place the ultimate responsibility</u> for business practices harming the public on the public itself. I also believe that the public must accept <u>the necessity for</u> higher prices for products to cover the added costs, <u>if any</u>, of sound environmental practices. My views may seem to ignore the belief that businesses should act <u>in accordance with</u> moral principles even if this leads to a reduction in their profits. But I think we have to recognize that, throughout human history, in all politically complex human societies, government regulation has arisen precisely because it was found that <u>not only did moral principles</u> need to be made ==explicit==, they also needed to be enforced.
 
 To me, the conclusion that the public has the ultimate responsibility for the behavior of even the biggest businesses is ==empowering== and hopeful, rather than disappointing. My conclusion is not a ==moralistic== one about who is right or wrong, admirable or selfish, a good guy or a bad guy. In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to make things difficult for businesses practicing behaviors that the public didn't want. I predict that in the future, just as in the past, changes in public attitudes will <u>be essential for</u> changes in businesses' environmental practices.
+# 短语
+
+| 对象 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| legal means | 合法手段 | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, provided that they do so by **legal means**. | 1 |
+| track record | 过往表现; 履历; 业绩记录 | companies with poor **track records** | 0 |
+| supply chain | 供应链 | which links in the **supply chain** are sensitive to public pressure | 0 |
+| sense of justice | 正义感 | The environmental practices of big businesses are shaped by a fundamental fact that for many of us offends our **sense of justice**. | 1 |
+| reduction in ... | ... 的减少 | My views may seem to ignore the belief that businesses should act in accordance with moral principles even if this leads to a **reduction in** their profits. | 1 |
+| the spread of ... | ...的蔓延; ...的传播 | became concerned about **the spread of** a disease | 0 |
+| the necessity for ... | ...的必要性; 对...的需要 | accept **the necessity for** higher prices for products | 0 |
+
+| 动作 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| exert pressure on ... | 对 ... 施压 | In turn, big businesses can **exert powerful pressure on** any suppliers that might ignore public or government pressure. | 0 |
+| have the power to ... | 有权力...; 有能力... | **has the power to** make such destructive policies unprofitable | 0 |
+| make ... public | 公开 ... | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
+| blame ... for ... | 对 ... 负有责任的 | It is easy for the rest of us **to blame a business for** helping itself by hurting other people. | 1 |
+| be shaped by ... | 受...塑造; 由...决定 | The environmental practices of big businesses **are shaped by** a fundamental fact | 0 |
+| be sensitive to ... | 对...敏感; 易受...影响 | which links in the supply chain **are sensitive to** public pressure | 0 |
+| be essential for ... | 对...至关重要; 是...所必需的 | changes in public attitudes will **be essential for** changes in businesses' environmental practices | 0 |
+| be under obligation to ... | 对...负有义务; 有义务向... | publicly owned companies with shareholders **are under obligation to** those shareholders | 0 |
+| cover the added costs | 支付额外费用 | I also believe that the public must accept the necessity for higher prices for products to **cover the added costs**, if any, of sound environmental practices. | 0 |
+| become concerned about ... | 开始担心...; 对...感到忧虑 | after the US public **became concerned about** the spread of a disease | 0 |
+
+| 修饰 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| in turn | 反过来; 继而 | **In turn**, big businesses can exert powerful pressure | 0 |
+| in the long run | 从长远来看; 长期而言 | **In the long run**, it is the public | 0 |
+| in the short term | 在短期内; 短期来看 | at least **in the short term** | 0 |
+| in accordance with ... | 依照...; 按照... | businesses should act **in accordance with** moral principles | 0 |
+| if any | 如果有的话; 即便有 | the added costs, **if any**, of sound environmental practices | 0 |
+| provided that ... | 只要 ... | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, **provided that** they do so by legal means. | 0 |
+| depending on ... | 取决于...; 根据... | **Depending on** the circumstances, a business may maximize the amount of money it makes | 0 |
+| associated with ... | 与...相关的; 与...有联系的 | abandon practices **associated with** the risk of the disease spreading | 0 |
+
+| 句型 | 释义 | 语块 | 评分 |
+| --- | --- | --- | --- |
+| place AAA on BBB | 把 AAA 归于 BBB; 把 AAA 放在 BBB 身上 | **place** the ultimate responsibility for business practices harming the public **on** the public itself | 0 |
+| it is AAA that BBB | 正是 AAA 才 BBB（强调句型） | **it is** the public, either directly or through its politicians, **that** has the power to make such destructive policies unprofitable | 0 |
+| make AAA liable for BBB | 使 AAA 对 BBB 负有法律责任; 使 AAA 承担 BBB 的责任 | US laws **make** a company's directors legally **liable for** something termed 'breach of fiduciary responsibility' | 0 |
+| not only AAA, BBB also ... | 不仅 AAA, 而且 BBB 也... | **not only** did moral principles need to be made explicit, **they also** needed to be enforced | 0 |
+
 # 单词
 
 | 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 同义词 | 例句 | 评分 |
@@ -63,49 +106,6 @@ To me, the conclusion that the public has the ultimate responsibility for the be
 | explicit              | /ɪkˈsplɪsɪt/ | adj. **清楚明白的**, 毫不含糊的; (说话)清晰的, 明确的, 直言的, 坦率的; (尤指色情描写或画面)赤裸裸的, 露骨的 | adj. clear and easy to understand, so that you have no doubt what is meant<br>saying something clearly, exactly and openly<br>describing or showing something, especially sexual activity, with a lot of detail | ex-(出, 向外), **plic(折, 折叠)**, -it(具有…性质或状态的)<br><br>清清楚楚、明明白白的 | give clear **explicit** instructions                  | adj. clear, precise, uncensored, direct, plain, obvious, straightforward, clear-cut | adj. He gave me very explicit directions on how to get there.; The reasons for the decision should be made explicit.; She made some very explicit references to my personal life.<br>She was quite explicit about why she had left.<br>a sexually explicit film; a highly explicit description of torture | 3   |
 | empowering                   | /ɪmˈpaʊərɪŋ/ | v. 授权, 给(某人)…的权力; **增加(某人)自主权**, 使控制局势 | v. to give somebody the power or authority to do something<br>to give somebody more control over their own life or the situation they are in | em-(使成为), **power(力量)**, -ing(…的)<br><br>给予自主权、赋予力量 | **empowering** women and girls                    |  | v. The courts were empowered to impose the death sentence for certain crimes.<br>The movement actively empowered women and gave them confidence in themselves. | 0   |
 | moralistic             | /ˌmɒrəˈlɪstɪk/ | adj. 是非观念坚定的, 道学的, **说教的** | adj. having or showing very fixed ideas about what is right and wrong, especially when this causes you to judge other people’s behaviour | **mor(习俗, 道德)**, -al(…的), -istic(…的)<br><br>说教的、爱说教的 | a **moralistic** tone                             |  | adj. - | 1   |
-
-# 短语
-
-| 对象 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| legal means | 合法手段 | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, provided that they do so by **legal means**. | 1 |
-| track record | 过往表现; 履历; 业绩记录 | companies with poor **track records** | 0 |
-| supply chain | 供应链 | which links in the **supply chain** are sensitive to public pressure | 0 |
-| sense of justice | 正义感 | The environmental practices of big businesses are shaped by a fundamental fact that for many of us offends our **sense of justice**. | 1 |
-| reduction in ... | ... 的减少 | My views may seem to ignore the belief that businesses should act in accordance with moral principles even if this leads to a **reduction in** their profits. | 1 |
-| the spread of ... | ...的蔓延; ...的传播 | became concerned about **the spread of** a disease | 0 |
-| the necessity for ... | ...的必要性; 对...的需要 | accept **the necessity for** higher prices for products | 0 |
-
-| 动作 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| exert pressure on ... | 对 ... 施压 | In turn, big businesses can **exert powerful pressure on** any suppliers that might ignore public or government pressure. | 0 |
-| have the power to ... | 有权力...; 有能力... | **has the power to** make such destructive policies unprofitable | 0 |
-| make ... public | 公开 ... | In the past, businesses have changed when the public came to expect and require different behavior, to reward businesses for behavior that the public wanted, and to **make things difficult for businesses practicing behaviors that the public** didn't want. | 0 |
-| blame ... for ... | 对 ... 负有责任的 | It is easy for the rest of us **to blame a business for** helping itself by hurting other people. | 1 |
-| be shaped by ... | 受...塑造; 由...决定 | The environmental practices of big businesses **are shaped by** a fundamental fact | 0 |
-| be sensitive to ... | 对...敏感; 易受...影响 | which links in the supply chain **are sensitive to** public pressure | 0 |
-| be essential for ... | 对...至关重要; 是...所必需的 | changes in public attitudes will **be essential for** changes in businesses' environmental practices | 0 |
-| be under obligation to ... | 对...负有义务; 有义务向... | publicly owned companies with shareholders **are under obligation to** those shareholders | 0 |
-| cover the added costs | 支付额外费用 | I also believe that the public must accept the necessity for higher prices for products to **cover the added costs**, if any, of sound environmental practices. | 0 |
-| become concerned about ... | 开始担心...; 对...感到忧虑 | after the US public **became concerned about** the spread of a disease | 0 |
-
-| 修饰 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| in turn | 反过来; 继而 | **In turn**, big businesses can exert powerful pressure | 0 |
-| in the long run | 从长远来看; 长期而言 | **In the long run**, it is the public | 0 |
-| in the short term | 在短期内; 短期来看 | at least **in the short term** | 0 |
-| in accordance with ... | 依照...; 按照... | businesses should act **in accordance with** moral principles | 0 |
-| if any | 如果有的话; 即便有 | the added costs, **if any**, of sound environmental practices | 0 |
-| provided that ... | 只要 ... | It ignores the fact that businesses are not charities but profit-making companies, and that publicly owned companies with shareholders are under obligation to those shareholders to maximize profits, **provided that** they do so by legal means. | 0 |
-| depending on ... | 取决于...; 根据... | **Depending on** the circumstances, a business may maximize the amount of money it makes | 0 |
-| associated with ... | 与...相关的; 与...有联系的 | abandon practices **associated with** the risk of the disease spreading | 0 |
-
-| 句型 | 释义 | 语块 | 评分 |
-| --- | --- | --- | --- |
-| place AAA on BBB | 把 AAA 归于 BBB; 把 AAA 放在 BBB 身上 | **place** the ultimate responsibility for business practices harming the public **on** the public itself | 0 |
-| it is AAA that BBB | 正是 AAA 才 BBB（强调句型） | **it is** the public, either directly or through its politicians, **that** has the power to make such destructive policies unprofitable | 0 |
-| make AAA liable for BBB | 使 AAA 对 BBB 负有法律责任; 使 AAA 承担 BBB 的责任 | US laws **make** a company's directors legally **liable for** something termed 'breach of fiduciary responsibility' | 0 |
-| not only AAA, BBB also ... | 不仅 AAA, 而且 BBB 也... | **not only** did moral principles need to be made explicit, **they also** needed to be enforced | 0 |
 
 # 同义改写
 
