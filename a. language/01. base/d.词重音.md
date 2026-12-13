@@ -69,3 +69,74 @@
 | Chi**nese**<br><br>单独出现            | **Chi**nese **tea**<br><br>重音前移, 与 tea 错开        |
 | after**noon**<br><br>单独出现          | **af**ternoon **tea**<br><br>重音前移, 与 tea 错开      |
 | well-**known**<br><br>复合形容词作主语补语   | **well**-known **au**thor<br><br>作定语时重音前移        |
+
+# 单词弱读
+
+- **适用**：词尾 -er/-or 等带 r 拼写（英音不卷舌读 /ə/）; 非重读音节; 任意元音字母 a/e/i/o/u/y 均可能弱化为 /ə/
+- **要点**：重读音节高、长、用力; 弱读音节快而轻带过（如 about 力气在 bout）
+
+| 单词内弱读 | 解释 |
+| :--- | :--- |
+| away | /əˈweɪ/ |
+| sofa | /ˈsəʊfə/ |
+| about | /əˈbaʊt/ |
+| again | /əˈɡen/ |
+| album | /ˈælbəm/ |
+| alone | /əˈləʊn/ |
+| never | /ˈnevə/ |
+| occur | /əˈkɜː/ |
+| better | /ˈbetə/ |
+| bottom | /ˈbɒtəm/ |
+| cousin | /ˈkʌz(ə)n/ |
+| dinner | /ˈdɪnə/ |
+| doctor | /ˈdɒktə/ |
+| Easter | /ˈiːstə/ |
+| master | /ˈmɑːstə/ |
+| mister | /ˈmɪstə/ |
+| person | /ˈpɜːsən/ |
+| police | /pəˈliːs/ |
+| potato | /pəˈteɪtəʊ/ |
+| runner | /ˈrʌnə/ |
+| address | /əˈdres/ |
+| amazing | /əˈmeɪzɪŋ/ |
+| monster | /ˈmɒnstə/ |
+| perhaps | /pəˈhæps/ |
+| present | /ˈprez(ə)nt/ |
+| problem | /ˈprɒbləm/ |
+| support | /səˈpɔːt/ |
+| syringe | /səˈrɪndʒ/ |
+| teacher | /ˈtiːtʃə/ |
+| vitamin | /ˈvɪtəmɪn/ |
+| weather | /ˈweðə/ |
+| computer | /kəmˈpjuːtə/ |
+| continue | /kənˈtɪnjuː/ |
+| underdog | /ˈʌndədɒɡ/ |
+| adventure | /ədˈventʃə/ |
+| apologise | /əˈpɒlədʒaɪz/ |
+| celebrate | /ˈseləbreɪt/ |
+| Christmas | /ˈkrɪsməs/ |
+| confident | /ˈkɒnfɪd(ə)nt/ |
+| president | /ˈprezɪdənt/ |
+| accountant | /əˈkaʊntənt/ |
+| definitely | /ˈdefɪnətli/ |
+| experiment | /ɪkˈsperɪmənt/ |
+| translator | /trænzˈleɪtə/ |
+| understand | /ˌʌndəˈstænd/ |
+| collaborate | /kəˈlæbəreɪt/ |
+| can't complain | /kɑːnt kəmˈpleɪn/ |
+| understandably | /ˌʌndəˈstændəbli/ |
+| congratulations | /kənˌɡrætʃəˈleɪʃənz/ |
+| jacket, bucket, rocket | /ˈdʒækɪt/、/ˈbʌkɪt/、/ˈrɒkɪt/ |
+| Let's catch up tomorrow | /təˈmɒrəʊ/ |
+| Thanks for the information | /ˌɪnfəˈmeɪʃən/ |
+| I heard about that years ago | /əˈbaʊt/、/əˈɡəʊ/ |
+| It's a national holiday here | /ˈnæʃənəl/ |
+| He took a photograph of the sunset | /ˈfəʊtəɡrɑːf/ |
+| She walked around the corner slowly | /əˈraʊnd/、/ˈkɔːnə/ |
+| Can I get some extra cheese, please? | /ˈekstrə/ |
+| He works as a photographer in London | /fəˈtɒɡrəfə/ |
+| This cafe has been really popular this year | /ˈpɒpjələ/ |
+| complain, continue, combine, combust, condition | /kəmˈpleɪn/、/kənˈtɪnjuː/ |
+| England, Scotland, Ireland, Iceland, Switzerland | /ˈɪŋɡlənd/、/ˈskɒtlənd/ |
+| The temperature has been really high this summer | /ˈtemprətʃə/ |
+| My favourite meals of the day are breakfast and dinner | /ˈbrekfəst/、/ˈdɪnə/ |

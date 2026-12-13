@@ -1,43 +1,206 @@
-# 句子重音
+# 实词与功能词
 
-在一句话中, 并非每个词都平摊相同的发音力道。句子重音由**实词与虚词的分工**确立基础骨架, 并通过**信息焦点**进行灵活调整。
+句重音与功能词弱式是掌握英语韵律的关键; 掌握了弱式, 英语节奏便掌握了一大半。
 
-重读主要靠在重读音节上把音调稍微抬高, 而不是读得更响、更用力或拖长; 虚词读得又轻又快, 才能尽快到达下一个重读词。
+- **英汉句法差异**：英语注重严谨句法, 功能词是纯语法载体、属于共享信息、语义含量低;
+- **实词**：名词、实义动词、形容词、副词、数词、疑问词、感叹词——承载核心语义, 语流中**重读**（音高挑起、时长拉长、元音饱满）;
+- **功能词（虚词）**：冠词、助动词/情态动词、连词、介词、代词——充当句法连接, 语流中**弱读**（元音弱化为 `/ə/` 或 `/ɪ/`, 极速压缩）。
 
-## 实词与虚词
+## 弱读与节奏
 
-| 词类属性                    | 包含成分                                                                                     | 语流表现                                          |
-| :---------------------- | :--------------------------------------------------------------------------------------- | :-------------------------------------------- |
-| **实词（Content Words）**   | 名词<br>实义动词<br>形容词<br>副词<br>数词<br>疑问词（wh-）<br>感叹词 | **重读**：承载核心语义信息, 音高挑起、时长拉长、元音饱满                |
-| **虚词（Structure Words）** | 冠词（a, the）<br>介词（to, for）<br>连词（and, but）<br>人称代词（he, them）<br>助动词与系动词（is, have, do）<br>情态动词（can, must） | **弱读**：充当句法连接, 元音弱化为 /ə/、/ɪ/, 被极速压缩挤压入重音节拍间 |
+- **本质**：弱读不是偷懒, 而是为维持**重音计时**节奏的系统性压缩; 若虚词不弱读, 重读拍点过多, 节奏立刻崩溃;
+- **因果链**：重音计时（根本动因）➔ 虚词弱读 ➔ 连读、省音、缩读（压缩副产物）;
+- **提速诀窍**：说快不是整句加速, 而是把不重要的虚词（`to`、`for`、`the`、`can`、`was`）压短放松, 重读词留足拍点。
 
-## 信息焦点
+| 句子 | 解释 |
+| :--- | :--- |
+| *I'm* **go**ing *to* **Lon**don *to*==**mor**==row`↘`. | 重读 `going`、`London`、`tomorrow`; *to* 弱读 `/tə/` |
+| **What** *do you* **want** *to* **do** ==**la**==ter`↘`? | 重读 `what`、`want`、`do`、`later`; *do you* `/də jə/`, *to* `/tə/` |
+| *I* *can* **see** *you*. | *can* 弱读 `/kən/`; 重读 `see` |
+| *She was* **look**ing‿*at* *me* *for* **five** **mi**nutes ==**straight**==`↘`. | *was* `/wəz/`, *for* `/fə/`, `looking‿at‿me` 连读 |
+| **need** *to* **hear** | 重读 `need`、`hear`; *to* 弱读 `/tə/` |
 
-句子默认将最后一个实词作为中性重读焦点（Tonic Stress）。但当说话者要传达**特指、对比、纠错或强调**时, 重音可以落在句子中的任何一个词（包括虚词）上, 瞬间颠覆整句话的语义重心：
+# 重读实词
 
-用来夸张或强调的程度副词(literally、completely、constantly、basically、awfully)要重读：更用力、拖长、音调抬高, 句尾再降下来。
+一般情况下重读实词——准确说是重读**实词的重读音节**, 这一原则在传递新信息时最为典型。
 
-| 句子                                      | 解释                                                      |
-| :-------------------------------------- | :------------------------------------------------------ |
-| It's a **lovely** day today.            | **情绪焦点**：表达感受的形容词要重读并抬高音调, 否则听起来像机器人或很无聊                |
-| I'm **awfully** sorry.                  | **程度焦点**：重读程度副词 awfully 表示诚意, 句尾降调表示说完; sorry 读英式圆唇 /ɒ/ |
-| It's **quite** an inconvenience.        | **程度焦点**：正式场合表达不满, 重读 quite                             |
-| I **literally** just got home.          | **夸张焦点**：literally 用来夸张(其实已经到家半小时), 重读并抬高音调, 句尾降调       |
-| You've got it **completely** wrong.     | **夸张焦点**：重读 completely 强调对方完全错了, 句尾降调                   |
-| I'm **constantly** working.             | **夸张焦点**：重读 constantly 表示觉得自己一直在工作                      |
-| I'm **basically** a robot.              | **夸张焦点**：重读 basically, 把自己夸张地说成机器人                      |
-| **Thanks** for all your **help**.       | **情绪焦点**：道谢时 thanks 和 help 要重读, 中间的 for all your 轻读带过   |
-| Not **bad**, thanks.                    | **信息焦点**：回答 how are you, 重读最重要的 bad, 让对方听清              |
-| Where **were** you?                     | **情绪焦点**：重读 were 并读强式 /wɜː/, 听起来很严肃, 像生气地追问对方去哪了        |
-| What do **you** want to do later? / YOU | **对象焦点**：不弱读 you, 重读成 /juː/, 把问题更用力地抛给对方(你想做什么, 而不是我)   |
+## 特点
 
-# 短语弱读
+- 听觉特征：**长、响、重、高**（重读主要靠抬高音调而非死命喊响）;
+- 层级区分：**第一句重音即调核**（全群最凸显）, 其余句重音的细微强弱差可不深究。
 
-非重读音节或虚词将饱满元音弱化为 /ə/（少数为 /ɪ/）, 维持重音等时节奏。
+| 句子 | 拍点说明 |
+| :--- | :--- |
+| **Jung** *was a* **man** *of* ==**pa**==radox`↘`. | 3 个实词定拍, 虚词 *was a*、*of* 压缩 |
+| *The* **first** im**pres**sion *of the* **ear**ly **se**venth **cen**tury *is that it was* di**vi**ded **in**to **large** ==**king**==doms`↘`. | 仅重读实词的主重音节, 虚词串整体轻快带过 |
+| *It is* **some**times **said** *that there are* **more** un**read** **co**pies *of The* **Bi**ble *than* **a**ny **o**ther **book** *in the* ==**world**==`↘`. | 靠实词重音串起长句骨架 |
 
-- **适用**：非重读单音节虚词（介词、冠词、连词、代词、助动词、情态动词）弱化为 /ə/
-- **the 的读法**：辅音前 /ðə/, 元音前 /ðiː/ 并连读
-- **必须强读（3 种例外）**：句末（Yes, I want to.、Where are you from?）; 强调/纠正（I said I *can* do it）; to 接元音读 /tuː/ 并滑出 /w/（to add）
+## 不重读情况
+
+实词是否重读取决于**语义要求**与**节奏要求**, 并非逢实词必重。
+
+### 旧信息与调尾
+
+- **旧信息**：实词在近处上下文中已出现、不含新信息时不再重读;
+- **调核之后**：短小句中名词信息量大、调核落名词时, 其后的实义动词作调尾不重读。
+
+| 情形 | 句子 | 说明 |
+| :--- | :--- | :--- |
+| **旧信息** | **Pla**to's name is ==**pro**==bably *Plato*`↘`. | 句末 *Plato* 重复, 不重读 |
+| **旧信息** | When did you ==**hear**== *this*`↘`? | *this* 指代旧信息, 不重读 |
+| **旧信息** | — How many times have you seen the movie?<br>— At least ==**three**== *times*`↘`. | *times* 重复, 不重读 |
+| **旧信息** | — I'd like some flowers.<br>— What ==**kind**== *of flowers*`↘`? | *flowers* 重复, 不重读 |
+| **调核之后** | Mother often told me stories about where the ==**sun**== *comes out*`↘`. | 调核落 `sun`, 其后 *comes out* 无句重音 |
+
+### 避免三连重
+
+英语倾向轻重交替, **三个或以上重读音节相邻**时, 中间实词常失去重音以保持节奏顺畅。
+
+| 句子 | 说明 |
+| :--- | :--- |
+| He arrived *this* ==**mor**==ning`↘`. | *this* 夹在重音间失重 |
+| My neighbour, Mr. Brown, has **three** *black* ==**cats**==`↘`. | *black* 夹在 `three` 与 `cats` 间失重 |
+| The **grey**-*haired* **wo**man is Prof. ==**Wil**==liams`↘`. | *-haired* 夹在 `grey` 与 `woman` 间失重 |
+
+### 特例
+
+- **`street`**：作地名专有名词一部分时不重读（而 `avenue`、`road` 需重读）;
+- **`so`**：代替前文信息置于动词（`believe`、`hope`、`suppose`、`say`、`do`）后或与 `if` 连用时不重读; 但位于调群首位代指前文、或作程度副词/连词/话语标记时**需重读**;
+- **感叹句 `What` / `How`**：重点在后接形容词或名词时可不重读;
+- **`enough`**：前接形容词/副词信息量更大时不重读; 强调 `enough` 或位于名词前时**需重读**。
+
+| 特例 | 不重读 | 需重读（对比） |
+| :--- | :--- | :--- |
+| **street** | **Wall** *Street*、**Down**ing *Street*、**Har**ley *Street* | **Fifth** **A**venue、**Ox**ford **Road** |
+| **so** | I be**lieve** *so*. / I **cer**tainly **hope** *so*. / If *so*... | **So** I was. / ...and **so** am I. / It was **so** kind of you! |
+| **What / How** | *How* **kind** of you! / *What* a **love**ly view! | — |
+| **enough** | not **good** *enough* / **plea**sant *enough* | Have we got **e**nough copies? / Oh, not fast **e**nough. |
+
+# 弱化功能词
+
+英语约 40 余个高频功能词在常规语流中以**弱式**出现（区别于词典首注的**强式**）。
+
+## 特点与途径
+
+- **听觉特点**：不重读、不饱满、不拖音、不响亮、不清晰;
+- **三条弱化途径**：
+  - **长音变短**：`he`、`she`、`be`、`been`;
+  - **省略**：`he`、`her`、`have`、`has`、`would`、`could`、`had`（常脱落 `/h/` 等）;
+  - **元音弱化为 `/ə/`**：`a`、`an`、`the`、`am`、`are`、`can`、`does`、`must`、`was`、`and`、`as`、`but`、`that`、`at`、`for`、`from`、`of`、`them`、`us`、`some`;
+- **两条注意**：
+  - 弱化程度随正式度与语速动态变化——越正式、越慢则弱化越小, 日常快读则弱化越深;
+  - 从饱和元音滑向 `/ə/` 没有固定刻度, 刻意字正腔圆反而背离弱式。
+
+## 强弱式对照
+
+### 冠词
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| a | `/eɪ/` | `/ə/` |
+| an | `/æn/` | `/ən, n/` |
+| the | `/ðiː/` | `/ðə/`（辅音前）; `/ði/`（元音前） |
+
+### 助动词与情态动词
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| am | `/æm/` | `/m, əm/` |
+| are | `/ɑː/` | `/ə/` |
+| be | `/biː/` | `/bi, bɪ/` |
+| been | `/biːn/` | `/bɪn, bin/` |
+| can | `/kæn/` | `/kən, kn/` |
+| could | `/kʊd/` | `/kəd, d/` |
+| do | `/duː/` | `/du, dʊ, də, d/` |
+| does | `/dʌz/` | `/dəz/` |
+| had | `/hæd/` | `/d, əd, həd/` |
+| has | `/hæz/` | `/z, əz, həz/` |
+| have | `/hæv/` | `/v, əv, həv/` |
+| is | `/ɪz/` | `/s, z, əz/` |
+| must | `/mʌst/` | `/məst, məs/` |
+| shall | `/ʃæl/` | `/ʃəl, ʃl, l/` |
+| should | `/ʃʊd/` | `/ʃəd, ʃd, d/` |
+| was | `/wɒz/` | `/wəz/` |
+| were | `/wɜː/` | `/wə/` |
+| would | `/wʊd/` | `/wəd, d/` |
+
+### 连词
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| and | `/ænd/` | `/ənd, ən, n/` |
+| as | `/æz/` | `/əz/` |
+| but | `/bʌt/` | `/bət/` |
+| than | `/ðæn/` | `/ðən/` |
+| that | `/ðæt/` | `/ðət/` |
+
+### 介词
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| at | `/æt/` | `/ət/` |
+| for | `/fɔː/` | `/fə/` |
+| from | `/frɒm/` | `/frəm, frm/` |
+| of | `/ɒv/` | `/əv, v/` |
+| to | `/tuː/` | `/tə/`（辅音前）; `/tu/`（元音前并滑出 `‿ʷ`） |
+
+### 代词
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| he | `/hiː/` | `/i, hi/` |
+| her | `/hɜː/` | `/ə, hə/` |
+| him | `/hɪm/` | `/ɪm/` |
+| me | `/miː/` | `/mi/` |
+| she | `/ʃiː/` | `/ʃi/` |
+| them | `/ðem/` | `/ðəm/` |
+| us | `/ʌs/` | `/əs, s/` |
+| we | `/wiː/` | `/wi/` |
+| you | `/juː/` | `/jə, ju/` |
+| your | `/jɔː/` | `/jə/` |
+
+### 其他
+
+| 单词 | 强式 | 弱式 |
+| :--- | :--- | :--- |
+| there | `/ðeə/` | `/ðə/` |
+| our | `/aʊə/` | `/ɑː, ə/` |
+| some | `/sʌm/` | `/səm, sm/` |
+| just | `/dʒʌst/` | `/dʒəst, dʒəs/` |
+| who | `/huː/` | `/hu, u/` |
+
+## 语义对比
+
+同一功能词常规用弱式, 改用“强式 + 重读”可直接改变语义或态度：
+
+| 单词 | 常规弱式 | 强式强调 |
+| :--- | :--- | :--- |
+| **and** | I can speak **Eng**lish *and* **French**.（会说两种语言） | I can speak **Eng**lish ==**and**== **French**.（不仅会英语, 还会法语） |
+| **some** | I have *some* **mo**ney.（有些钱, 表不确定） | I have ==**some**== **mo**ney`↘↗`.（只有一点儿钱, 暗含为难） |
+| **just** | I'll *just* **call** him.（= only / simply） | I arrived ==**just**== in **time**.（= precisely / exactly） |
+
+## 必须读强式
+
+除以下 8 类情况外, 上述功能词通常读弱式：
+
+- **介词或 `to` 位于句末**：不重读, 但必须读强式;
+- **意义对比**：重读并读强式;
+- **语义强调或纠正**：重读并读强式;
+- **元语言引用（作名词谈论该词本身）**：重读并读强式;
+- **助动词否定缩写**：从不弱读（`aren't`、`doesn't`、`can't`）;
+- **名词性物主代词**：从不弱读（`yours`、`his`、`hers`、`ours`）;
+- **部分含短元音的单音节功能词**：从不弱读（`on`、`off`、`up`）;
+- **含双元音的单音节功能词**：从不弱读（`out`、`round`、`while`）。
+
+| 情形 | 句子 | 说明 |
+| :--- | :--- | :--- |
+| **句末介词 / to** | Music is what I'm **fond** of. / What are you **look**ing at? / Yes, I **want** to. | 句末 `of`、`at`、`to` 不重读但读强式 |
+| **意义对比** | I have a letter ==**for**== him, &#124; not ==**from**== him`↘`. | 对比双方 `for` / `from` 重读强式 |
+| **语义强调** | I think maybe ==**you**== know it. / I ==**am**== listening to him. / I said I ==**can**== do it. | 强调或纠正时读强式 |
+| **元语言引用** | Did you say "==**be**=="? / "**A**", "**an**" and "**the**" are articles. | 把功能词当词本身谈论时读强式 |
+| **名词性物主代词** | That hat is ==**his**==`↘`. | `his`、`hers`、`yours`、`ours` 从不弱读 |
+
+# 弱读清单
 
 | 单音节虚词弱读清单 | 解释 |
 | :--- | :--- |
@@ -109,73 +272,9 @@
 | I had no idea that **loneliness has been** increasing steadily for the last 20 years. | /ˈləʊnlinəs hæz biːn/ → [ˈləʊnlinəs-əz bɪn] |
 | The shape of an artefact **may have been** lost but archaeologists can tell whether the pots were for, say, storage or cooking... | /meɪ hæv biːn/ → [meɪ əv bɪn] |
 
-# 单词弱读
+# 练习要点
 
-- **适用**：词尾 -er/-or 等带 r 拼写（英音不卷舌读 /ə/）; 非重读音节; 任意元音字母 a/e/i/o/u/y 均可能弱化为 /ə/
-- **要点**：重读音节高、长、用力; 弱读音节快而轻带过（如 about 力气在 bout）
-
-| 单词内弱读 | 解释 |
-| :--- | :--- |
-| away | /əˈweɪ/ |
-| sofa | /ˈsəʊfə/ |
-| about | /əˈbaʊt/ |
-| again | /əˈɡen/ |
-| album | /ˈælbəm/ |
-| alone | /əˈləʊn/ |
-| never | /ˈnevə/ |
-| occur | /əˈkɜː/ |
-| better | /ˈbetə/ |
-| bottom | /ˈbɒtəm/ |
-| cousin | /ˈkʌz(ə)n/ |
-| dinner | /ˈdɪnə/ |
-| doctor | /ˈdɒktə/ |
-| Easter | /ˈiːstə/ |
-| master | /ˈmɑːstə/ |
-| mister | /ˈmɪstə/ |
-| person | /ˈpɜːsən/ |
-| police | /pəˈliːs/ |
-| potato | /pəˈteɪtəʊ/ |
-| runner | /ˈrʌnə/ |
-| address | /əˈdres/ |
-| amazing | /əˈmeɪzɪŋ/ |
-| monster | /ˈmɒnstə/ |
-| perhaps | /pəˈhæps/ |
-| present | /ˈprez(ə)nt/ |
-| problem | /ˈprɒbləm/ |
-| support | /səˈpɔːt/ |
-| syringe | /səˈrɪndʒ/ |
-| teacher | /ˈtiːtʃə/ |
-| vitamin | /ˈvɪtəmɪn/ |
-| weather | /ˈweðə/ |
-| computer | /kəmˈpjuːtə/ |
-| continue | /kənˈtɪnjuː/ |
-| underdog | /ˈʌndədɒɡ/ |
-| adventure | /ədˈventʃə/ |
-| apologise | /əˈpɒlədʒaɪz/ |
-| celebrate | /ˈseləbreɪt/ |
-| Christmas | /ˈkrɪsməs/ |
-| confident | /ˈkɒnfɪd(ə)nt/ |
-| president | /ˈprezɪdənt/ |
-| accountant | /əˈkaʊntənt/ |
-| definitely | /ˈdefɪnətli/ |
-| experiment | /ɪkˈsperɪmənt/ |
-| translator | /trænzˈleɪtə/ |
-| understand | /ˌʌndəˈstænd/ |
-| collaborate | /kəˈlæbəreɪt/ |
-| can't complain | /kɑːnt kəmˈpleɪn/ |
-| understandably | /ˌʌndəˈstændəbli/ |
-| congratulations | /kənˌɡrætʃəˈleɪʃənz/ |
-| jacket, bucket, rocket | /ˈdʒækɪt/、/ˈbʌkɪt/、/ˈrɒkɪt/ |
-| Let's catch up tomorrow | /təˈmɒrəʊ/ |
-| Thanks for the information | /ˌɪnfəˈmeɪʃən/ |
-| I heard about that years ago | /əˈbaʊt/、/əˈɡəʊ/ |
-| It's a national holiday here | /ˈnæʃənəl/ |
-| He took a photograph of the sunset | /ˈfəʊtəɡrɑːf/ |
-| She walked around the corner slowly | /əˈraʊnd/、/ˈkɔːnə/ |
-| Can I get some extra cheese, please? | /ˈekstrə/ |
-| He works as a photographer in London | /fəˈtɒɡrəfə/ |
-| This cafe has been really popular this year | /ˈpɒpjələ/ |
-| complain, continue, combine, combust, condition | /kəmˈpleɪn/、/kənˈtɪnjuː/ |
-| England, Scotland, Ireland, Iceland, Switzerland | /ˈɪŋɡlənd/、/ˈskɒtlənd/ |
-| The temperature has been really high this summer | /ˈtemprətʃə/ |
-| My favourite meals of the day are breakfast and dinner | /ˈbrekfəst/、/ˈdɪnə/ |
+- 两大原则合二为一：**句重音始终指向新信息**;
+- 三实词单音节相邻时, 中间词失重以服从节奏;
+- 强化“重读实词 vs. 弱化功能词”对比, 初期可先刻意夸张再回归自然;
+- 先听音建立感知, 再通过大量模仿内化。

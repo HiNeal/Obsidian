@@ -67,3 +67,14 @@
 | I want to wear a purple shirt on Thursday | /weə ə ˈpɜːpl/ → [weər ə ˈpɜːpl] |
 | He's been sucking up to the manager all week | /ˈmænɪdʒə ɔːl/ → [ˈmænɪdʒər ɔːl] |
 | The one claiming they **were expanding** their habitat throughout the Mediterranean Sea. | /wɜː ɪkˈspændɪŋ/ → [wə-rɪkˈspændɪŋ] |
+
+# 辅音延长
+
+- **规则**：相邻相同辅音合并只发一次, 时长略延长
+
+| 前后相邻相同辅音 → 辅音延长(同音合并) | 解释 |
+| :--- | :--- |
+| take care | /teɪk keə/ → [teɪ keə] |
+| I was with that guy | /wɪð ðæt/ → [wɪ ðæt] |
+| I want to go to town with you for a coffee tonight | /wɒnt tuː/ → [wɒn tə] |
+| For example while a mixture of natural rubber and synthetic rubber works well in car tyres only natural rubber can stand up to the extreme speeds of **aircraft tyres** during takeoff and landing. | /ˈeəkrɑːft ˈtaɪəz/ → [ˈeəkrɑːf-taɪəz] |
