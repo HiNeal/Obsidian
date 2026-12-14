@@ -173,12 +173,14 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   }
 
   // 自然拼读只使用本篇已同步的录音，缺失时不跨文章借用。
-  if (articleAudioDirs.some((dir) => /\/01\. base\/[de]\.phonics\/audio$/i.test(`/${dir}`))) return null;
+  if (articleAudioDirs.some((dir) => /\/01\. base\/[deno]\.phonics[^/]*\/audio$/i.test(`/${dir}`))) return null;
 
   // 2. 音标为全库公共基础音库：在当前文章未找到时，回退到全局音标目录
   if (adapter) {
     try {
       const globalPhonemeDirs = [
+        `${VAULT_PREFIX}${AUDIO_ROOT}/01. base/k.元音与辅音/${AUDIO_SUBDIR}`,
+        `${AUDIO_ROOT}/01. base/k.元音与辅音/${AUDIO_SUBDIR}`,
         `${VAULT_PREFIX}${AUDIO_ROOT}/01. base/a.phonemes/${AUDIO_SUBDIR}`,
         `${AUDIO_ROOT}/01. base/a.phonemes/${AUDIO_SUBDIR}`,
         "00. base/音标/01. 元音",
@@ -207,7 +209,7 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   if (files && files.length) {
     for (let i = 0; i < files.length; i++) {
       const f = files[i];
-      if (f.extension === "mp3" && (f.path.includes("/01. base/a.phonemes/") || f.path.includes("/音标/"))) {
+      if (f.extension === "mp3" && (f.path.includes("/01. base/k.元音与辅音/") || f.path.includes("/01. base/a.phonemes/") || f.path.includes("/音标/"))) {
         const b = f.basename;
         const bPure = b.replace(/^\d+[\.\-\_\s]+/, "").trim();
         if (bPure === pClean || aliases.includes(b) || aliases.includes(bPure) || aliases.includes(bPure.toLowerCase())) {

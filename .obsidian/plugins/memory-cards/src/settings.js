@@ -19,6 +19,15 @@ class MemoryCardsSettingTab extends PluginSettingTab {
           await this.plugin.store.flush();
         }));
     new Setting(this.containerEl)
+      .setName("显示音标")
+      .setDesc("在单词卡片分隔线处显示音标")
+      .addToggle(toggle => toggle
+        .setValue(this.plugin.store.showPhonetic)
+        .onChange(async value => {
+          this.plugin.setShowPhonetic(value);
+          await this.plugin.store.flush();
+        }));
+    new Setting(this.containerEl)
       .setName("第一行显示")
       .setDesc("卡片第一行显示单词或语块 (语块即意群)")
       .addDropdown(dropdown => dropdown

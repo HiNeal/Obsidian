@@ -54,9 +54,13 @@ class AudioLibrary {
       if (!files.size) continue;
       if (raw) {
         // 先试原样文件名 (如音标 iː.mp3 / eɪ.mp3 / tʃ.mp3), 避免 toSlug 丢失 IPA 字符后误命中 e.mp3 / t.mp3
-        for (const ext of AUDIO_EXTENSIONS) {
-          const hit = files.get(key(raw + ext));
-          if (hit) return hit;
+        const rawNorm = raw.replace(/ɡ/g, "g").replace(/:/g, "ː");
+        const rawCandidates = rawNorm === raw ? [raw] : [raw, rawNorm];
+        for (const cand of rawCandidates) {
+          for (const ext of AUDIO_EXTENSIONS) {
+            const hit = files.get(key(cand + ext));
+            if (hit) return hit;
+          }
         }
       }
       for (const slug of slugs) {
@@ -73,9 +77,57 @@ class AudioLibrary {
     return null;
   }
 
-  /** 只播单词本身的录音 (中英反面卡播英文格)。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
+  /** 把复合音标 (如 eɪk / kw / bl) 贪心拆成目录中已有的单音标录音序列。 */
+  splitPhonemes(raw, files) {
+    const clean = (raw || "").replace(/[ˈˌ()\s]/g, "").replace(/ɡ/g, "g").replace(/:/g, "ː");
+    if (!clean) return [];
+    const hits = [];
+    let pos = 0;
+    while (pos < clean.length) {
+      let matched = null;
+      let step = 0;
+      for (const len of [2, 1]) {
+        if (pos + len > clean.length) continue;
+        const part = clean.slice(pos, pos + len);
+        for (const ext of AUDIO_EXTENSIONS) {
+          const hit = files.get(key(part + ext));
+          if (hit) { matched = hit; step = len; break; }
+        }
+        if (matched) break;
+      }
+      if (!matched) return [];
+      hits.push(matched);
+      pos += step;
+    }
+    return hits;
+  }
+
+  async findMany(dirs, text) {
+    const exact = await this.find(dirs, text);
+    if (exact) return [exact];
+    const raw = (text || "").trim().replace(/^\/+|\/+$/g, "").trim();
+    if (!raw) return [];
+    for (const dir of dirs) {
+      const files = await this.list(dir);
+      if (!files.size) continue;
+      const parts = this.splitPhonemes(raw, files);
+      if (parts.length) return parts;
+    }
+    return [];
+  }
+
+  /** 只播单词本身的录音 (中英反面卡播英文格; 多音标卡依次播放全部音标)。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
   async urlsFor(deckPath, card) {
-    const path = await this.find(this.directoriesFor(deckPath, card), card.audioText || card.word);
+    const dirs = this.directoriesFor(deckPath, card);
+    if (Array.isArray(card.audioItems) && card.audioItems.length) {
+      const paths = [];
+      for (const item of card.audioItems) {
+        const found = await this.findMany(dirs, item);
+        for (const p of found) paths.push(p);
+      }
+      return paths.map((p) => this.app.vault.adapter.getResourcePath(p));
+    }
+    const path = await this.find(dirs, card.audioText || card.word);
     return path ? [this.app.vault.adapter.getResourcePath(path)] : [];
   }
 }

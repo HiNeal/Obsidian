@@ -1275,4 +1275,108 @@ test("写作卡槽表与重复子标题: 同名二级标题按一级标题消歧
   }
 });
 
+test("主卡音标: 单词卡展示音标, 无音标/对仗卡/语块模式隐藏, 悬停命中区包含音标", () => {
+  const { CardFace } = require("./src/view/cardFace");
+  const makeEl = () => {
+    const classes = new Set();
+    const el = {
+      classes,
+      children: [],
+      text: "",
+      innerHTML: "",
+      style: {},
+      scrollTop: 0,
+      parentElement: { scrollTop: 0 },
+      toggleClass(cls, on) { if (on) classes.add(cls); else classes.delete(cls); },
+      addClass(cls) { classes.add(cls); },
+      removeClass(...list) { for (const c of list) classes.delete(c); },
+      hasClass(cls) { return classes.has(cls); },
+      setText(t) { this.text = t; },
+      empty() { this.text = ""; this.innerHTML = ""; this.children = []; },
+      createSpan(opts) {
+        const child = makeEl();
+        if (typeof opts === "string") child.addClass(opts);
+        else if (opts) {
+          if (opts.cls) child.addClass(opts.cls);
+          if (opts.text) child.setText(opts.text);
+        }
+        this.children.push(child);
+        return child;
+      },
+      appendText(t) { this.text += t; },
+      contains() { return false; },
+    };
+    return el;
+  };
+  const face = {
+    el: makeEl(),
+    scoreEl: makeEl(),
+    wordEl: makeEl(),
+    dividerEl: makeEl(),
+    phoneticEl: makeEl(),
+    annotationEl: makeEl(),
+    meaningEl: makeEl(),
+    examplesEl: makeEl(),
+    exampleWordsEl: makeEl(),
+    hintEl: makeEl(),
+    topLine: "word",
+    dismissPeek() {},
+    schedulePeek() {},
+  };
+
+  CardFace.prototype.render.call(face, {
+    word: "atmosphere",
+    phonetic: "/ˈætməsfɪə(r)/ /ˈætməsfɪr/",
+    meaning: "n. 大气层",
+    paired: false,
+    rootRanges: [],
+  }, { dictation: false, review: false });
+  assert.deepStrictEqual(face.phoneticEl.children.map((c) => c.text), ["/ˈætməsfɪə(r)/", "/ˈætməsfɪr/"]);
+  assert.strictEqual(face.phoneticEl.hasClass("is-hidden"), false);
+  assert.strictEqual(face.dividerEl.hasClass("has-phonetic"), true);
+
+  // 无音标时隐藏并退回普通分隔线
+  CardFace.prototype.render.call(face, {
+    word: "take off",
+    phonetic: "",
+    meaning: "起飞",
+    paired: false,
+    rootRanges: [],
+  }, { dictation: false, review: false });
+  assert.deepStrictEqual(face.phoneticEl.children, []);
+  assert.strictEqual(face.phoneticEl.hasClass("is-hidden"), true);
+  assert.strictEqual(face.dividerEl.hasClass("has-phonetic"), false);
+
+  // 第一行切到语块模式且有语块时隐藏音标
+  face.topLine = "phrase";
+  CardFace.prototype.render.call(face, {
+    word: "jeopardise",
+    phonetic: "/ˈdʒepədaɪz/",
+    phrase: "seriously **jeopardise** the future",
+    meaning: "v. 危及",
+    paired: false,
+    rootRanges: [],
+  }, { dictation: false, review: false });
+  assert.deepStrictEqual(face.phoneticEl.children, []);
+  assert.strictEqual(face.phoneticEl.hasClass("is-hidden"), true);
+  assert.strictEqual(face.dividerEl.hasClass("has-phonetic"), false);
+
+  // 关闭「显示音标」开关时隐藏并退回普通分隔线
+  face.topLine = "word";
+  CardFace.prototype.setShowPhonetic.call(face, false);
+  CardFace.prototype.render.call(face, {
+    word: "atmosphere",
+    phonetic: "/ˈætməsfɪə(r)/",
+    meaning: "n. 大气层",
+    paired: false,
+    rootRanges: [],
+  }, { dictation: false, review: false });
+  assert.deepStrictEqual(face.phoneticEl.children, []);
+  assert.strictEqual(face.phoneticEl.hasClass("is-hidden"), true);
+  assert.strictEqual(face.dividerEl.hasClass("has-phonetic"), false);
+
+  // 悬停触发区包含 .mc-phonetic
+  assert.strictEqual(CardFace.prototype.inTrigger.call(face, { closest: (sel) => sel === ".mc-phonetic" }), true);
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

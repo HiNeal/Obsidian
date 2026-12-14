@@ -33,7 +33,7 @@ class RuleMethods {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = typeof file === "string" ? file : (file.path || "");
-    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path)) return false;
+    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*|[a-jlm]\.[^/]*)\.md$/i.test(path)) return false;
     return /(^|\/)01\. base\//.test(path);
   }
 
@@ -44,14 +44,14 @@ class RuleMethods {
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
     // 只认文件名主干，不认字母序号：笔记改过序号（a./b./c.）后仍能识别。
-    return path.endsWith("phonemes.md") || path.endsWith("pronunciation.md");
+    return path.endsWith("phonemes.md") || path.endsWith("pronunciation.md") || /(?:^|\/)01\. base\/k\.元音与辅音\.md$/i.test(path);
   }
 
   isPhonemesFile(contextFile) {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
-    return path.endsWith("a.phonemes.md");
+    return path.endsWith("a.phonemes.md") || /(?:^|\/)01\. base\/k\.元音与辅音\.md$/i.test(path);
   }
 
   // 表头黑名单（“同义改写”、“改写机制”等纯文本分析表）：整表不挂耳机。

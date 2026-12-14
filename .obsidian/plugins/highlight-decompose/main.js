@@ -4182,12 +4182,14 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   }
 
   // 自然拼读只使用本篇已同步的录音，缺失时不跨文章借用。
-  if (articleAudioDirs.some((dir) => /\/01\. base\/[de]\.phonics\/audio$/i.test(`/${dir}`))) return null;
+  if (articleAudioDirs.some((dir) => /\/01\. base\/[deno]\.phonics[^/]*\/audio$/i.test(`/${dir}`))) return null;
 
   // 2. 音标为全库公共基础音库：在当前文章未找到时，回退到全局音标目录
   if (adapter) {
     try {
       const globalPhonemeDirs = [
+        `${VAULT_PREFIX}${AUDIO_ROOT}/01. base/k.元音与辅音/${AUDIO_SUBDIR}`,
+        `${AUDIO_ROOT}/01. base/k.元音与辅音/${AUDIO_SUBDIR}`,
         `${VAULT_PREFIX}${AUDIO_ROOT}/01. base/a.phonemes/${AUDIO_SUBDIR}`,
         `${AUDIO_ROOT}/01. base/a.phonemes/${AUDIO_SUBDIR}`,
         "00. base/音标/01. 元音",
@@ -4216,7 +4218,7 @@ function findPhonemeAudioPath(app, phoneme, contextFile = null) {
   if (files && files.length) {
     for (let i = 0; i < files.length; i++) {
       const f = files[i];
-      if (f.extension === "mp3" && (f.path.includes("/01. base/a.phonemes/") || f.path.includes("/音标/"))) {
+      if (f.extension === "mp3" && (f.path.includes("/01. base/k.元音与辅音/") || f.path.includes("/01. base/a.phonemes/") || f.path.includes("/音标/"))) {
         const b = f.basename;
         const bPure = b.replace(/^\d+[\.\-\_\s]+/, "").trim();
         if (bPure === pClean || aliases.includes(b) || aliases.includes(bPure) || aliases.includes(bPure.toLowerCase())) {
@@ -4484,7 +4486,7 @@ const PHONEME_ALIASES = new Map([
   ["iə", ["ɪə", "iə", "ia", "ear"]],
   // 辅音
   ["p", ["p"]], ["b", ["b"]], ["t", ["t"]], ["d", ["d"]],
-  ["k", ["k"]], ["g", ["g"]], ["f", ["f"]], ["v", ["v"]],
+  ["k", ["k"]], ["g", ["g", "ɡ"]], ["ɡ", ["g", "ɡ"]], ["f", ["f"]], ["v", ["v"]],
   ["s", ["s"]], ["z", ["z"]], ["m", ["m"]], ["n", ["n"]],
   ["ŋ", ["ŋ", "eng", "ng"]],
   ["h", ["h"]], ["l", ["l"]], ["ɫ", ["ɫ", "dark_l"]], ["r", ["r"]], ["w", ["w"]], ["j", ["j"]],
@@ -6991,7 +6993,7 @@ class RuleMethods {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = typeof file === "string" ? file : (file.path || "");
-    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path)) return false;
+    if (/(^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*|[a-jlm]\.[^/]*)\.md$/i.test(path)) return false;
     return /(^|\/)01\. base\//.test(path);
   }
 
@@ -7002,14 +7004,14 @@ class RuleMethods {
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
     // 只认文件名主干，不认字母序号：笔记改过序号（a./b./c.）后仍能识别。
-    return path.endsWith("phonemes.md") || path.endsWith("pronunciation.md");
+    return path.endsWith("phonemes.md") || path.endsWith("pronunciation.md") || /(?:^|\/)01\. base\/k\.元音与辅音\.md$/i.test(path);
   }
 
   isPhonemesFile(contextFile) {
     const file = contextFile || this.app.workspace.getActiveFile();
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
-    return path.endsWith("a.phonemes.md");
+    return path.endsWith("a.phonemes.md") || /(?:^|\/)01\. base\/k\.元音与辅音\.md$/i.test(path);
   }
 
   // 表头黑名单（“同义改写”、“改写机制”等纯文本分析表）：整表不挂耳机。

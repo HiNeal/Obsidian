@@ -3,9 +3,9 @@ const { splitRow, isSeparator, isTableLine, plain, multiline, splitMemory, split
 
 const { SCOPE_PREFIX } = require("./constants");
 
-const ROOT_BASE_PATH = `${SCOPE_PREFIX}01. base/y.word-root.md`;
-const PREFIX_BASE_PATH = `${SCOPE_PREFIX}01. base/x.word-prefix.md`;
-const SUFFIX_BASE_PATH = `${SCOPE_PREFIX}01. base/z.word-suffix.md`;
+const ROOT_BASE_PATH = `${SCOPE_PREFIX}02. word/y.word-root.md`;
+const PREFIX_BASE_PATH = `${SCOPE_PREFIX}02. word/x.word-prefix.md`;
+const SUFFIX_BASE_PATH = `${SCOPE_PREFIX}02. word/z.word-suffix.md`;
 const BASE_SOURCES = [
   { path: ROOT_BASE_PATH, kind: "root" },
   { path: PREFIX_BASE_PATH, kind: "prefix" },

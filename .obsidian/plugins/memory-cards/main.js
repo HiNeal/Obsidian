@@ -218,6 +218,16 @@ class MemoryCardsPlugin extends Plugin {
     }
   }
 
+  /** 音标显示开关变化: 已打开的卡片页立即重绘当前卡 (保留当前词与揭晓状态)。 */
+  setShowPhonetic(value) {
+    this.store.showPhonetic = value;
+    for (const leaf of this.app.workspace.getLeavesOfType(VIEW_TYPE)) {
+      const view = leaf.view;
+      if (!view.face || !view.session) continue;
+      view.render({ keepReveal: true, deferLayout: false, save: false });
+    }
+  }
+
   markCardLeaf(leaf) {
     if (leaf) this.wasCardLeaf.set(leaf, Date.now());
   }
@@ -370,10 +380,19 @@ const { SCORE_HEADER, clampScore, isPhraseLibrary } = require("./score");
 const { resolveRootHints } = require("./roots");
 
 const headerName = (h) => plain(h).replace(/\*/g, "").trim();
-const isPhonemeGrid = (heading, header) => heading === "音标表" && header.length >= 2 && header.every((h) => !h);
-const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*)\.md$/i.test(path);
+const isPhonemeGrid = (heading, header) => /(?:^|·\s*)音标总?表$/.test(heading) && header.length >= 2 && header.every((h) => !h);
+const isExplainDeck = (path = "") => /(?:^|\/)01\. base\/(?:[bc]\d*\.connected[^/]*|[bd]\.prosody[^/]*|[a-jlm]\.[^/]*)\.md$/i.test(path);
+const isPhonicsDeck = (path = "") => /(?:^|\/)01\. base\/[a-z]\.phonics[^/]*\.md$/i.test(path);
 const isWritingDeck = (path = "") => (path || "").replace(/^a\. language\//, "").startsWith("07. writing/");
 const normPhoneme = (raw) => plain(raw).replace(/^\/+|\/+$/g, "").trim();
+const allPhonemes = (raw) => {
+  const out = [];
+  for (const m of String(raw || "").matchAll(/\/([^/]+)\//g)) {
+    const p = m[1].trim().replace(/:/g, "ː").replace(/ɡ/g, "g");
+    if (p) out.push(p);
+  }
+  return out;
+};
 
 // 同一个子标题 (如 ## Introduction) 在多个一级标题下重复出现时,
 // 补全为「一级标题 · 子标题」, 避免按标题分组与单表标签串台; 唯一子标题保持原样, 兼容旧进度。
@@ -459,8 +478,36 @@ function parsePhonemeDetails(lines) {
   return details;
 }
 
-function tableColumns(header, { allowExplain = false, isPhrase = false, isWriting = false } = {}) {
+function tableColumns(header, { allowExplain = false, isPhrase = false, isWriting = false, isPhonics = false } = {}) {
   const names = header.map(headerName);
+  const score = names.indexOf(SCORE_HEADER);
+  if (isPhonics) {
+    if (names[0] === "字母" && names.length >= 2 && /^一声/.test(names[1] || "")) {
+      return { word: 0, score, paired: false, plainMeaning: true, phonics: "letter", toneHeaders: names };
+    }
+    if (names[0] === "组合音" && names.includes("例子")) {
+      return {
+        word: 0,
+        meaning: names.indexOf("例子"),
+        note: names.indexOf("备注"),
+        score,
+        paired: false,
+        plainMeaning: true,
+        phonics: "combo",
+      };
+    }
+    if (names[0] === "音标" && names.includes("字母或组合") && names.includes("例子")) {
+      return {
+        word: 0,
+        letters: names.indexOf("字母或组合"),
+        examples: names.indexOf("例子"),
+        score,
+        paired: false,
+        plainMeaning: true,
+        phonics: "phoneme",
+      };
+    }
+  }
   let meaning = names.indexOf("释义");
   const isExplain = meaning < 0 && allowExplain;
   if (isExplain) meaning = names.indexOf("解释");
@@ -469,13 +516,11 @@ function tableColumns(header, { allowExplain = false, isPhrase = false, isWritin
     const zh = names.indexOf("中文");
     const en = names.indexOf("英文");
     if (zh < 0 || en < 0) return null;
-    const score = names.indexOf(SCORE_HEADER);
     const sentences = names.indexOf("例句");
     const note = names.indexOf("补充说明");
     return { word: zh, meaning: en, score, paired: true, zhEn: true, plainMeaning: false, sentences, note };
   }
   const word = (names[0] === "意群" || names[0] === "语块") && names.length > 1 ? 1 : 0;
-  const score = names.indexOf(SCORE_HEADER);
   // 悬浮卡片用: 英意 (旧表头「拆解」) 与意群; 意群就是词头列时不重复展示
   const english = names.findIndex((n) => n === "英意" || n === "拆解");
   const phraseCol = names.findIndex((n) => n === "意群" || n === "语块");
@@ -506,13 +551,60 @@ function parseHeadCell(raw) {
   };
 }
 
-function parseMeaning(raw, { keepBold = false } = {}) {
+function parseMeaning(raw, { keepBold = false, keepPhonetic = false } = {}) {
   const text = multiline(raw)
     .split("\n").map((l) => l.trim())
-    .filter((l) => !isPhonetic(l)) // 听力集中表把音标写在释义末尾, 卡面不显示音标
+    .filter((l) => keepPhonetic || !isPhonetic(l)) // 听力集中表把音标写在释义末尾, 卡面不显示音标
     .join("\n")
     .replace(/\n{3,}/g, "\n\n");
   return (keepBold ? text : text.replace(/\*\*/g, "")).trim();
+}
+
+function buildPhonicsCard(row, cols, head) {
+  if (cols.phonics === "letter") {
+    const items = [];
+    for (let c = 1; c < cols.toneHeaders.length; c++) {
+      if (c === cols.score) continue;
+      items.push(...allPhonemes(row[c]));
+    }
+    return {
+      meaning: items.map((p) => `/${p}/`).join("\n"),
+      phonetic: "",
+      audioText: items[0] || "",
+      audioItems: items,
+      note: "",
+    };
+  }
+  if (cols.phonics === "combo") {
+    const items = allPhonemes(row[cols.meaning]);
+    return {
+      meaning: items.map((p) => `/${p}/`).join("\n"),
+      phonetic: "",
+      audioText: items[0] || "",
+      audioItems: items,
+      note: "",
+    };
+  }
+  // n.phonics.md: | 音标 | 字母或组合 | 例子 |
+  const splitBr = (cell) => (cell || "").split(/<br\s*\/?>\s*<br\s*\/?>/i);
+  const letters = splitBr(row[cols.letters]).map((s) => parseMeaning(s, { keepBold: true, keepPhonetic: true }));
+  const examples = splitBr(row[cols.examples]).map((s) => parseMeaning(s, { keepBold: true, keepPhonetic: true }));
+  const pairs = [];
+  const count = Math.max(letters.length, examples.length);
+  for (let k = 0; k < count; k++) {
+    const l = letters[k] || "";
+    const ex = examples[k] || "";
+    if (l && ex) pairs.push(`${l}  ${ex}`);
+    else if (l || ex) pairs.push(l || ex);
+  }
+  const sym = normPhoneme(head.word);
+  return {
+    meaning: pairs.join("\n"),
+    phonetic: "",
+    audioText: sym,
+    audioItems: sym ? [sym] : [],
+    note: "",
+  };
 }
 
 /**
@@ -525,6 +617,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const cards = [];
   const allowExplain = isExplainDeck(path);
+  const isPhonics = isPhonicsDeck(path);
   const isPhrase = isPhraseLibrary(path);
   const isWriting = isWritingDeck(path);
   const dupSub = duplicateSubHeadings(lines);
@@ -553,7 +646,7 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting, isPhonics });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -617,9 +710,46 @@ function parseDeck(markdown, { rootIndex = null, path = "" } = {}) {
         ? { word: heading, focus: 0, phonetic: "", source: "" }
         : parseHeadCell(row[cols.word] || "");
       if (!head.word) continue;
-      const meaningCell = row[cols.meaning] || "";
       const rawScore = cols.score >= 0 ? plain(row[cols.score] || "") : "";
       const score = /^\d+$/.test(rawScore) ? clampScore(rawScore) : head.focus;
+      if (cols.phonics) {
+        const ph = buildPhonicsCard(row, cols, head);
+        if (!ph.meaning) continue;
+        cards.push({
+          id: cards.length,
+          word: head.word,
+          score,
+          focus: score >= 1 ? 1 : 0,
+          phonetic: head.phonetic || ph.phonetic,
+          meaning: ph.meaning,
+          paired: false,
+          zhEn: false,
+          audioText: ph.audioText,
+          audioItems: ph.audioItems,
+          plainMeaning: true,
+          table,
+          tableKey,
+          tableStart,
+          tableHeading: heading,
+          tableHeader,
+          roots: [],
+          rootRanges: [],
+          memory: "",
+          english: "",
+          synonyms: "",
+          phrase: "",
+          examples: "",
+          sentences: "",
+          note: ph.note,
+          h1,
+          source: head.source,
+          line: i,
+          wordCol: cols.word,
+          scoreCol: cols.score,
+        });
+        continue;
+      }
+      const meaningCell = row[cols.meaning] || "";
       const memory = cols.memory >= 0 ? parseMeaning(row[cols.memory] || "") : "";
       cards.push({
         id: cards.length,
@@ -681,6 +811,7 @@ function scanTables(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const rows = [];
   const allowExplain = isExplainDeck(path);
+  const isPhonics = isPhonicsDeck(path);
   const isPhrase = isPhraseLibrary(path);
   const isWriting = isWritingDeck(path);
   const dupSub = duplicateSubHeadings(lines);
@@ -707,7 +838,7 @@ function scanTables(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isWriting, isPhonics });
     const tableStart = i;
     const tableHeader = grid ? gridLabel(lines, tableStart, ++gridCount) : header[0];
     const identity = JSON.stringify([heading, tableHeader]);
@@ -749,6 +880,7 @@ function scanTables(markdown, { path = "" } = {}) {
 function hasDeckCards(markdown, { path = "" } = {}) {
   const lines = markdown.split(/\r?\n/);
   const allowExplain = isExplainDeck(path);
+  const isPhonics = isPhonicsDeck(path);
   const isPhrase = isPhraseLibrary(path);
   let heading = "";
   let inCode = false;
@@ -761,7 +893,7 @@ function hasDeckCards(markdown, { path = "" } = {}) {
     if (!isTableLine(line) || !isSeparator(lines[i + 1])) continue;
     const header = splitRow(line).map(headerName);
     const grid = isPhonemeGrid(heading, header);
-    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase });
+    const cols = grid ? null : tableColumns(header, { allowExplain, isPhrase, isPhonics });
     i += 1;
     while (isTableLine(lines[i + 1])) {
       i++;
@@ -1272,9 +1404,9 @@ const { splitRow, isSeparator, isTableLine, plain, multiline, splitMemory, split
 
 const { SCOPE_PREFIX } = require("./constants");
 
-const ROOT_BASE_PATH = `${SCOPE_PREFIX}01. base/y.word-root.md`;
-const PREFIX_BASE_PATH = `${SCOPE_PREFIX}01. base/x.word-prefix.md`;
-const SUFFIX_BASE_PATH = `${SCOPE_PREFIX}01. base/z.word-suffix.md`;
+const ROOT_BASE_PATH = `${SCOPE_PREFIX}02. word/y.word-root.md`;
+const PREFIX_BASE_PATH = `${SCOPE_PREFIX}02. word/x.word-prefix.md`;
+const SUFFIX_BASE_PATH = `${SCOPE_PREFIX}02. word/z.word-suffix.md`;
 const BASE_SOURCES = [
   { path: ROOT_BASE_PATH, kind: "root" },
   { path: PREFIX_BASE_PATH, kind: "prefix" },
@@ -1480,6 +1612,9 @@ class PrefsStore {
   get memoryHints() { return this.data.memoryHints !== false; }
   set memoryHints(value) { this.data.memoryHints = Boolean(value); this.save(); }
 
+  get showPhonetic() { return this.data.showPhonetic !== false; }
+  set showPhonetic(value) { this.data.showPhonetic = Boolean(value); this.save(); }
+
   get topLine() { return TOP_LINE_MODES[this.data.topLine] ? this.data.topLine : DEFAULT_TOP_LINE; }
   set topLine(value) {
     if (!TOP_LINE_MODES[value]) return;
@@ -1561,6 +1696,15 @@ class MemoryCardsSettingTab extends PluginSettingTab {
         .setValue(this.plugin.store.memoryHints)
         .onChange(async value => {
           this.plugin.setMemoryHints(value);
+          await this.plugin.store.flush();
+        }));
+    new Setting(this.containerEl)
+      .setName("显示音标")
+      .setDesc("在单词卡片分隔线处显示音标")
+      .addToggle(toggle => toggle
+        .setValue(this.plugin.store.showPhonetic)
+        .onChange(async value => {
+          this.plugin.setShowPhonetic(value);
           await this.plugin.store.flush();
         }));
     new Setting(this.containerEl)
@@ -1647,9 +1791,13 @@ class AudioLibrary {
       if (!files.size) continue;
       if (raw) {
         // 先试原样文件名 (如音标 iː.mp3 / eɪ.mp3 / tʃ.mp3), 避免 toSlug 丢失 IPA 字符后误命中 e.mp3 / t.mp3
-        for (const ext of AUDIO_EXTENSIONS) {
-          const hit = files.get(key(raw + ext));
-          if (hit) return hit;
+        const rawNorm = raw.replace(/ɡ/g, "g").replace(/:/g, "ː");
+        const rawCandidates = rawNorm === raw ? [raw] : [raw, rawNorm];
+        for (const cand of rawCandidates) {
+          for (const ext of AUDIO_EXTENSIONS) {
+            const hit = files.get(key(cand + ext));
+            if (hit) return hit;
+          }
         }
       }
       for (const slug of slugs) {
@@ -1666,9 +1814,57 @@ class AudioLibrary {
     return null;
   }
 
-  /** 只播单词本身的录音 (中英反面卡播英文格)。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
+  /** 把复合音标 (如 eɪk / kw / bl) 贪心拆成目录中已有的单音标录音序列。 */
+  splitPhonemes(raw, files) {
+    const clean = (raw || "").replace(/[ˈˌ()\s]/g, "").replace(/ɡ/g, "g").replace(/:/g, "ː");
+    if (!clean) return [];
+    const hits = [];
+    let pos = 0;
+    while (pos < clean.length) {
+      let matched = null;
+      let step = 0;
+      for (const len of [2, 1]) {
+        if (pos + len > clean.length) continue;
+        const part = clean.slice(pos, pos + len);
+        for (const ext of AUDIO_EXTENSIONS) {
+          const hit = files.get(key(part + ext));
+          if (hit) { matched = hit; step = len; break; }
+        }
+        if (matched) break;
+      }
+      if (!matched) return [];
+      hits.push(matched);
+      pos += step;
+    }
+    return hits;
+  }
+
+  async findMany(dirs, text) {
+    const exact = await this.find(dirs, text);
+    if (exact) return [exact];
+    const raw = (text || "").trim().replace(/^\/+|\/+$/g, "").trim();
+    if (!raw) return [];
+    for (const dir of dirs) {
+      const files = await this.list(dir);
+      if (!files.size) continue;
+      const parts = this.splitPhonemes(raw, files);
+      if (parts.length) return parts;
+    }
+    return [];
+  }
+
+  /** 只播单词本身的录音 (中英反面卡播英文格; 多音标卡依次播放全部音标)。返回可直接给 <audio> 的资源地址, 没有录音时为空数组。 */
   async urlsFor(deckPath, card) {
-    const path = await this.find(this.directoriesFor(deckPath, card), card.audioText || card.word);
+    const dirs = this.directoriesFor(deckPath, card);
+    if (Array.isArray(card.audioItems) && card.audioItems.length) {
+      const paths = [];
+      for (const item of card.audioItems) {
+        const found = await this.findMany(dirs, item);
+        for (const p of found) paths.push(p);
+      }
+      return paths.map((p) => this.app.vault.adapter.getResourcePath(p));
+    }
+    const path = await this.find(dirs, card.audioText || card.word);
     return path ? [this.app.vault.adapter.getResourcePath(path)] : [];
   }
 }
@@ -1905,6 +2101,11 @@ class SettingsSheet extends Sheet {
       title: "词根提示",
       desc: "显示单词中的词根标记线及旁边的词根释义; 词根、前缀和后缀卡片的对应单词始终显示",
       trailing: toggle({ value: view.store.memoryHints, onChange: (v) => view.plugin.setMemoryHints(v) }).el,
+    });
+    this.row(display, {
+      title: "显示音标",
+      desc: "在单词卡片分隔线处显示音标 (听写揭晓前隐藏)",
+      trailing: toggle({ value: view.store.showPhonetic, onChange: (v) => view.plugin.setShowPhonetic(v) }).el,
     });
 
     const play = this.group(body, { label: "播放", footnote: "发音只读单词本身, 没有录音就跳过。" });
@@ -2866,6 +3067,7 @@ class CardView extends ItemView {
     if (!card) this.renderEmpty();
     else {
       this.face.setMemoryHints(this.store.memoryHints);
+      this.face.setShowPhonetic(this.store.showPhonetic);
       this.face.setTopLine(this.store.topLine);
       this.face.render(card, { dictation: prefs.dictation, review: prefs.review && !prefs.dictation });
       if (keepReveal && wasRevealed) this.face.reveal();
@@ -3696,6 +3898,9 @@ class CardFace {
     this.annotationEl = upper.createDiv("mc-root-annotations");
     this.rootAnnotations = [];
     this.dividerEl = this.el.createDiv("mc-divider");
+    this.dividerEl.createSpan("mc-divider-line");
+    this.phoneticEl = this.dividerEl.createSpan("mc-phonetic is-hidden");
+    this.dividerEl.createSpan("mc-divider-line");
     const lower = this.el.createDiv("mc-lower");
     this.meaningEl = lower.createDiv("mc-meaning");
     this.examplesEl = this.el.createDiv("mc-examples is-hidden");
@@ -3791,7 +3996,7 @@ class CardFace {
   inTrigger(t) {
     return Boolean(
       t && (
-        (t.closest && (t.closest(".mc-word-text") || t.closest(".mc-divider"))) ||
+        (t.closest && (t.closest(".mc-word-text") || t.closest(".mc-phonetic") || t.closest(".mc-divider"))) ||
         (this.meaningEl && this.meaningEl.contains(t))
       )
     );
@@ -3806,6 +4011,11 @@ class CardFace {
 
   /** 第一行显示语块时, 意群已在第一行, 悬浮卡不再重复显示。 */
   get showPhrasePeek() { return this.topLine !== "phrase"; }
+
+  /** 开关控制主卡分隔线处是否展示音标 (不影响悬浮卡)。 */
+  setShowPhonetic(enabled) {
+    this.showPhonetic = enabled !== false;
+  }
 
   /** 第一行显示内容变化: 收起悬浮卡, 下一次渲染按新设置生成。 */
   setTopLine(mode) {
@@ -3979,6 +4189,15 @@ class CardFace {
     }
     if (dictation) word.addClass("mc-mask");
     this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word) || zhFirst);
+    const showPhonetic = this.showPhonetic !== false && Boolean(card.phonetic) && !card.paired && !showPhrase;
+    this.phoneticEl.empty();
+    if (showPhonetic) {
+      for (const token of card.phonetic.trim().split(/\s+/)) {
+        this.phoneticEl.createSpan({ cls: "mc-phonetic-item", text: token });
+      }
+    }
+    this.phoneticEl.toggleClass("is-hidden", !showPhonetic);
+    this.dividerEl.toggleClass("has-phonetic", showPhonetic);
 
     // 英英对仗卡 / 中英口语卡的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);

@@ -31,6 +31,9 @@ class CardFace {
     this.annotationEl = upper.createDiv("mc-root-annotations");
     this.rootAnnotations = [];
     this.dividerEl = this.el.createDiv("mc-divider");
+    this.dividerEl.createSpan("mc-divider-line");
+    this.phoneticEl = this.dividerEl.createSpan("mc-phonetic is-hidden");
+    this.dividerEl.createSpan("mc-divider-line");
     const lower = this.el.createDiv("mc-lower");
     this.meaningEl = lower.createDiv("mc-meaning");
     this.examplesEl = this.el.createDiv("mc-examples is-hidden");
@@ -126,7 +129,7 @@ class CardFace {
   inTrigger(t) {
     return Boolean(
       t && (
-        (t.closest && (t.closest(".mc-word-text") || t.closest(".mc-divider"))) ||
+        (t.closest && (t.closest(".mc-word-text") || t.closest(".mc-phonetic") || t.closest(".mc-divider"))) ||
         (this.meaningEl && this.meaningEl.contains(t))
       )
     );
@@ -141,6 +144,11 @@ class CardFace {
 
   /** 第一行显示语块时, 意群已在第一行, 悬浮卡不再重复显示。 */
   get showPhrasePeek() { return this.topLine !== "phrase"; }
+
+  /** 开关控制主卡分隔线处是否展示音标 (不影响悬浮卡)。 */
+  setShowPhonetic(enabled) {
+    this.showPhonetic = enabled !== false;
+  }
 
   /** 第一行显示内容变化: 收起悬浮卡, 下一次渲染按新设置生成。 */
   setTopLine(mode) {
@@ -314,6 +322,15 @@ class CardFace {
     }
     if (dictation) word.addClass("mc-mask");
     this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word) || zhFirst);
+    const showPhonetic = this.showPhonetic !== false && Boolean(card.phonetic) && !card.paired && !showPhrase;
+    this.phoneticEl.empty();
+    if (showPhonetic) {
+      for (const token of card.phonetic.trim().split(/\s+/)) {
+        this.phoneticEl.createSpan({ cls: "mc-phonetic-item", text: token });
+      }
+    }
+    this.phoneticEl.toggleClass("is-hidden", !showPhonetic);
+    this.dividerEl.toggleClass("has-phonetic", showPhonetic);
 
     // 英英对仗卡 / 中英口语卡的下半区是英文原文, 换用英文排版
     if (card.paired) this.meaningEl.setText(card.meaning);

@@ -1,79 +1,119 @@
-# 重音
+# 基础知识
 
-重音（Stress）是指在语流中让某些音节或单词在听觉上比周围成分更加**突出（Prominence）**。英语重音靠的不是“大声喊”（响度反而是最次要的线索）, 主要依赖三大核心特征：
+## 重音特征
 
-1. **音高突出（Pitch Change）**：重读音节通常音高更高, 或在语调转折处与前后形成明显音高落差;
-2. **时长更长（Longer Duration）**：发音过程相对舒展, 停留时间比非重读音节更长;
-3. **元音饱满（Full Vowel Quality）**：口腔开合与舌位完整到位, 而非重读音节则主要弱化为 /ə/ 或 /ɪ/。
+重音不是“大声喊”（响度最次要）, 主要靠三大特征在听觉上凸显：
 
-# 单词重音
+- **音高突出**：音高更高, 或与前后形成明显落差;
+- **时长更长**：发音舒展, 停留时间更长;
+- **元音饱满**：口型舌位完整到位, 非重读音节则弱化为 `/ə/` 或 `/ɪ/`;
+- **词典标记**：上撇 `ˈ` 后为**主重音**, 下撇 `ˌ` 后为**次重音**（元音不弱化）。
 
-英语单词在孤立发音时通常有固定的重音位置, 不能随意挪动; 重音不仅决定读音, 有时还能直接改变词性与语义。
+| 单词 | 说明 |
+| :--- | :--- |
+| ba**na**na | `/bəˈnɑːnə/`：重音在 `na`, 前后两个 `a` 均弱化为 `/ə/` |
 
-单词重音没有绝对规则, 只有常见倾向; 遇到新词直接查词典：音标里上撇 ˈ 后的音节是**主重音**（音高突出、时长更长、元音饱满）, 下撇 ˌ 后的音节是**次重音**（突出度弱于主重音, 但元音不弱化）。
+## 感知错位
 
-| 单词     | 解释                                           |
-| :----- | :------------------------------------------- |
-| banana | /bəˈnɑːnə/：重音在中间的 na, 用力、拉长; 前后两个 a 都弱读成 /ə/ |
+许多学习者对重音缺乏感性辨别力, 读错后甚至经人指出也听不出差异：
+
+| 单词 | 正确 | 常见错读 |
+| :--- | :--- | :--- |
+| communicative | com**mu**nicative | `*communi**ca**tive` |
+| interesting | **in**teresting | `*in**te**resting` |
+
+## 词形变化与元音转换
+
+- **铁律**：弱元音 `/ə/` **从不出现在重读音节中**;
+- 词形变化导致原非重读音节获得重音（含次重音）时, 原 `/ə/` 必变为**饱满强元音**; 反之失重后弱化为 `/ə/` 或 `/ɪ/`。
+
+| 原词 | 词形变化后 | 变化要点 |
+| :--- | :--- | :--- |
+| ad**mire** | ˌadmi**ra**tion | 重音移至 `-ra-`, 元音强弱随之翻转 |
+| ex**pect** | ˌexpec**ta**tion | 重音移至 `-ta-` |
+| **per**son | perˌsonifi**ca**tion | `-so-` 得次重音变强, `-ca-` 为主重音 |
+| **a**nalyze | a**na**lysis | 首音节失重弱化为 `/ə/`, `-na-` 变强 |
+| pro**duce**（v.） | **pro**duce（n.） | 词性改变引发重音前移与元音变饱满 |
+
+# 多音节词规律
 
 ## 名前动后
 
-英语中存在大量同形同源的双音节词：**作名词/形容词时重音在前, 作动词时重音在后**（名重前, 动重后）; 重音后移时, 前面失去重音的音节往往随之弱化为 /ə/ 或 /ɪ/：
+同形同源双音节词：**作名词/形容词重音在前, 作动词重音在后**; 重音后移时首音节常弱化为 `/ə/` 或 `/ɪ/`。中国学生常只记一种读音（如名词 `record`、`research` 错读率极高）。
 
-| 词形           | 名词 / 形容词（前重）              | 动词（后重）                    |
-| :----------- | :------------------------ | :------------------------ |
-| **record**   | /ˈrekɔːd/<br><br>记录, 唱片   | /rɪˈkɔːd/<br><br>录制, 记载   |
-| **present**  | /ˈpreznt/<br><br>礼物; 现在的  | /prɪˈzent/<br><br>呈现, 提出  |
-| **object**   | /ˈɒbdʒɪkt/<br><br>物体, 宾语  | /əbˈdʒekt/<br><br>反对      |
-| **contract** | /ˈkɒntrækt/<br><br>合同, 契约 | /kənˈtrækt/<br><br>收缩; 感染 |
-| **import**   | /ˈɪmpɔːt/<br><br>进口产品     | /ɪmˈpɔːt/<br><br>进口, 引进   |
-| **export**   | /ˈekspɔːt/<br><br>出口商品    | /ɪkˈspɔːt/<br><br>出口, 输出  |
-| **increase** | /ˈɪŋkriːs/<br><br>增长, 增加  | /ɪnˈkriːs/<br><br>增加, 扩大  |
-| **decrease** | /ˈdiːkriːs/<br><br>减少量    | /dɪˈkriːs/<br><br>减少, 缩减  |
-| **suspect**  | /ˈsʌspekt/<br><br>嫌疑人     | /səˈspekt/<br><br>怀疑      |
-| **rebel**    | /ˈrebəl/<br><br>叛逆者       | /rɪˈbel/<br><br>反抗, 反叛    |
-| **conduct**  | /ˈkɒndʌkt/<br><br>行为, 品行  | /kənˈdʌkt/<br><br>组织, 引导  |
-| **produce**  | /ˈprɒdjuːs/<br><br>农产品    | /prəˈdjuːs/<br><br>生产, 制作 |
+| 词形 | 名词 / 形容词（前重） | 动词（后重） |
+| :--- | :--- | :--- |
+| **record** | `/ˈrekɔːd/` 记录, 唱片 | `/rɪˈkɔːd/` 录制, 记载 |
+| **research** | `/ˈriːsɜːtʃ/` 研究 | `/rɪˈsɜːtʃ/` 调查, 研究 |
+| **present** | `/ˈpreznt/` 礼物; 现在的 | `/prɪˈzent/` 呈现, 提出 |
+| **object** | `/ˈɒbdʒɪkt/` 物体, 宾语 | `/əbˈdʒekt/` 反对 |
+| **contract** | `/ˈkɒntrækt/` 合同, 契约 | `/kənˈtrækt/` 收缩; 感染 |
+| **contest** | `/ˈkɒntest/` 比赛 | `/kənˈtest/` 争夺, 质疑 |
+| **defect** | `/ˈdiːfekt/` 缺陷 | `/dɪˈfekt/` 背叛, 叛逃 |
+| **import** | `/ˈɪmpɔːt/` 进口产品 | `/ɪmˈpɔːt/` 进口, 引进 |
+| **export** | `/ˈekspɔːt/` 出口商品 | `/ɪkˈspɔːt/` 出口, 输出 |
+| **increase** | `/ˈɪŋkriːs/` 增长, 增加 | `/ɪnˈkriːs/` 增加, 扩大 |
+| **decrease** | `/ˈdiːkriːs/` 减少量 | `/dɪˈkriːs/` 减少, 缩减 |
+| **suspect** | `/ˈsʌspekt/` 嫌疑人 | `/səˈspekt/` 怀疑 |
+| **rebel** | `/ˈrebəl/` 叛逆者 | `/rɪˈbel/` 反抗, 反叛 |
+| **conduct** | `/ˈkɒndʌkt/` 行为, 品行 | `/kənˈdʌkt/` 组织, 引导 |
+| **produce** | `/ˈprɒdjuːs/` 农产品 | `/prəˈdjuːs/` 生产, 制作 |
 
-## 复合词
+## 后缀规律
 
-复合词（Compound Words）的重音位置取决于词类结构：
+后缀决定重音位置, 分为四大阵营：
 
-| 复合词类型                        | 重音规则                               | 典型例词                                                                                                                                                                                                   |
-| :--------------------------- | :--------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **复合名词** | **重音在前（第一部分）** | **black**bird（乌鸫） 区别于 black **bird**（黑色的鸟）<br><br>**cre**dit card（信用卡）<br><br>**tooth**paste（牙膏）<br><br>**air**port（机场）<br><br>**green**house（温室） 区别于 green **house**（绿色的房子）<br><br>**bus** stop（公交车站） |
-| **复合形容词**    | **重音在后（第二部分）**     | bad-**tem**pered（脾气暴躁的）<br><br>well-**known**（著名的）<br><br>second-**hand**（二手的）<br><br>old-**fa**shioned（过时的）<br><br>hard-**work**ing（勤奋的）                                                              |
-| **复合动词**         | **重音在后（第二部分）**         | under**stand**（理解）<br><br>over**flow**（溢出）<br><br>out**run**（超过）<br><br>over**look**（忽视）                                                                                                               |
+- **中性后缀（不改变原重音）**：`-able`, `-age`, `-al`, `-er`, `-ful`, `-fy`, `-hood`, `-ism`, `-less`, `-let`, `-ly`, `-ment`, `-ness`, `-ous`, `-ward`, `-y`;
+- **自吸重音（重音落后缀本身）**：`-ade`, `-ee`, `-eer`, `-ese`, `-esque`, `-ette`, `-ever`, `-ique`, `-oon`, `-self`;
+- **后缀前一音节重读**：`-tion`, `-sion`, `-ic`, `-ical`, `-ically`, `-tial`, `-atory`, `-ity`;
+- **倒数第三音节重读**：`-eous`, `-ial`, `-iate`, `-iety`, `-ify`, `-ious`, `-itude`, `-tive`, `-graphy`, `-logy`, `-ual`, `-ular`, `-uous`（注：三元音如 `/aɪə/` 算两个音节）。
 
-## 后缀
+| 阵营 | 示例 |
+| :--- | :--- |
+| **中性后缀** | **won**der ➔ **won**derful; **care** ➔ **care**less; **hap**py ➔ **hap**piness; de**ve**lop ➔ de**ve**lopment; re**ly** ➔ re**li**able; **test**able; **wreck**age; **child**hood |
+| **自吸重音** | trai**nee**; ˌengi**neer**; ˌJapa**nese**; tech**nique**; ciga**rette**; ar**cade**; ˌrefu**gee**; sa**loon**; when**ever**; him**self**; ˌpictu**resque** |
+| **后缀前一音节** | edu**ca**tion; de**ci**sion; a**to**mic; eˌlec**tro**nic; eˌlec**tri**city; po**ten**tial; po**li**tical; ˌuni**ver**sity; la**bo**ratory; ˌabo**li**tion |
+| **倒数第三音节** | pho**to**graphy; ge**o**graphy; a**na**logy; ˌcuri**o**sity; ˌadvan**ta**geous; as**so**ciate; im**me**diate; **mo**dify; **at**titude; an**xi**ety; **po**pular; **an**nual |
 
-词缀添加会系统性地改变或锁定单词的重音位置, 主要分为三大阵营：
+# 复合词
 
-| 后缀行为                                         | 典型后缀                                                                     | 示例演变                                                                                                                                                                                                       |
-| :------------------------------------------- | :----------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **中性后缀（不改变重音）**              | -ful<br>-less<br>-ly<br>-ness<br>-ment<br>-able<br>-er | **won**der ➔ **won**derful<br><br>**care** ➔ **care**less<br><br>**hap**py ➔ **hap**piness<br><br>de**ve**lop ➔ de**ve**lopment<br><br>re**ly** ➔ re**li**able                                             |
-| **自吸重音（重音落在后缀本身）**           | -ee<br>-eer<br>-ese<br>-ique<br>-ette                  | train ➔ trai**nee**（受训者）<br><br>**en**gine ➔ engi**neer**（工程师）<br><br>**Chi**na ➔ Chi**nese**（中文/中国人）<br><br>tech**nique**（技巧）<br><br>ciga**rette**（香烟）                                                    |
-| **倒数移位（重音落在后缀紧邻的前一个音节）** | -tion<br>-sion<br>-ic<br>-ity<br>-graphy<br>-logy | **e**ducate ➔ edu**ca**tion<br><br>de**cide** ➔ de**ci**sion<br><br>**a**tom ➔ a**to**mic<br><br>**pho**tograph ➔ pho**to**graphy<br><br>**cur**ious ➔ curi**os**ity<br><br>e**lec**tric ➔ elec**tri**city |
+复合词由两个独立词组成新义（可连写、分开或连字符连接）, 绝大多数遵循**前重原则**：
 
-# 重音移位
+- **复合名词**：绝大多数**重音在前**（第一部分）; 使用频率越高、越固化, 越倾向于前重;
+- **复合形容词 / 复合动词**：通常**重音在后**（第二部分）;
+- **少数后重例外**：部分餐饮/地名类复合词重音在后（`cherry **pie**`、`pork **chop**`、`rice **pud**ding`、`London Uni**ver**sity`、`Oxford **Cir**cus`、`city **cen**tre`）。
 
-英语倾向于**强弱交替**, 回避两个重音紧挨着相撞。当一个重音在后的词（常见为 -teen 数词、-ese 国籍词、复合形容词）紧接着一个重读名词时, 前一个词的重音会**向前挪到它自己的次重音位置**, 让出拍点, 保持 DA da DA 的交替。
+## 复合词重音与语义对比
 
-注意辨音：thirteen 与 thirty 单独出现时靠重音区分（thir**teen** vs **thir**ty）, 但在名词前 thirteen 也会变成前重, 此时需靠词尾辨别——-teen 是饱满的长元音 /iːn/, -ty 是短促的 /ti/：
+| 类型 / 词组 | 正确重音 | 对比 / 错读后果 |
+| :--- | :--- | :--- |
+| **复合名词（前重）** | **black**bird（乌鸫）; **green**house（温室）; **dark**room（暗室）; the **White** House（白宫） | black **bird**（黑鸟）; green **house**（绿房子）; dark **room**（黑屋子）; white **house**（白房子） |
+| **高频复合名词** | **cre**dit card; **tooth**paste; **air**port; **bus** stop; **fire**work; **run**ning shoes; **talk** show; **shop** assistant | 两词均重读会造成听者理解延时（区分偏正短语 `a **new** as**sis**tant`） |
+| **复合形容词（后重）** | bad-**tem**pered; well-**known**; second-**hand**; old-**fa**shioned; hard-**work**ing | 作定语修饰名词时常发生重音前移 |
+| **复合动词（后重）** | under**stand**; over**flow**; out**run**; over**look** | 重音落在核心动词部分 |
 
-| 单独出现（重音在后）                         | 名词前（重音前移）                                        |
-| :--------------------------------- | :----------------------------------------------- |
-| thir**teen**<br><br>数到尾时重音落在 -teen | **thir**teen **peo**ple<br><br>重音前移, 与 people 错开 |
-| fif**teen**<br><br>单独报数            | **fif**teen **pounds**<br><br>重音前移, 与 pounds 错开  |
-| Japa**nese**<br><br>单独出现           | **Jap**anese **food**<br><br>重音前移, 与 food 错开     |
-| Chi**nese**<br><br>单独出现            | **Chi**nese **tea**<br><br>重音前移, 与 tea 错开        |
-| after**noon**<br><br>单独出现          | **af**ternoon **tea**<br><br>重音前移, 与 tea 错开      |
-| well-**known**<br><br>复合形容词作主语补语   | **well**-known **au**thor<br><br>作定语时重音前移        |
+# 重音位移
 
-# 单词弱读
+在具体语境中, 单词重音偏离常规位置, 主要由**两大原因**驱动：
 
-- **适用**：词尾 -er/-or 等带 r 拼写（英音不卷舌读 /ə/）; 非重读音节; 任意元音字母 a/e/i/o/u/y 均可能弱化为 /ə/
-- **要点**：重读音节高、长、用力; 弱读音节快而轻带过（如 about 力气在 bout）
+- **节奏要求**：英语回避两重音紧邻相撞; 末重词（`-teen` 数词、`-ese` 国籍词、复合形容词等）修饰重读名词时, 重音**前移至次重音位置**, 保持强弱交替;
+  - 辨音提醒：`thirteen` 与 `thirty` 在名词前均变为前重, 此时靠词尾区分：`-teen` 为饱满长元音 `/iːn/`, `-ty` 为短促 `/ti/`;
+- **对比或强调语义**：为突出对比部分, 刻意把重音移至通常不重读的前缀或词根。
+
+| 动因 | 单独 / 常规 | 语境位移后 |
+| :--- | :--- | :--- |
+| **节奏前移** | thir**teen** / four**teen** / fif**teen** | **thir**teen **peo**ple / **four**teen **men** / **fif**teen **pounds** |
+| **节奏前移** | Japa**nese** / Chi**nese** | **Jap**anese **food** / **Chi**nese **tea** |
+| **节奏前移** | after**noon** / Heath**row** / in**side** | **af**ternoon **tea** / **Heath**row **Air**port / an **in**side **seat** |
+| **节奏前移** | well-**known** / quick-**tem**pered | **well**-known **au**thor / a **quick**-tempered **per**son |
+| **对比强调** | police**man** / dis**ho**nest | Not a police**MAN**, a police**WOMAN**. / No, I said he's **dis**honest. |
+
+# 单词节奏与弱读
+
+中国学生读多音节词常犯**音节计时**毛病（每个音节等长等重）; 克服方法是**打拍子落重音**, 刻意拉开强弱对比：
+
+- **适用**：词尾 `-er`/`-or`（英音不卷舌读 `/ə/`）; 任意元音字母 `a/e/i/o/u/y` 在非重读音节均可能弱化为 `/ə/`;
+- **要点**：重读音节高、长、用力; 弱读音节快而轻带过（如 `about` 力气全在 `bout`）。
 
 | 单词内弱读 | 解释 |
 | :--- | :--- |

@@ -41,6 +41,9 @@ class PrefsStore {
   get memoryHints() { return this.data.memoryHints !== false; }
   set memoryHints(value) { this.data.memoryHints = Boolean(value); this.save(); }
 
+  get showPhonetic() { return this.data.showPhonetic !== false; }
+  set showPhonetic(value) { this.data.showPhonetic = Boolean(value); this.save(); }
+
   get topLine() { return TOP_LINE_MODES[this.data.topLine] ? this.data.topLine : DEFAULT_TOP_LINE; }
   set topLine(value) {
     if (!TOP_LINE_MODES[value]) return;

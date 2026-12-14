@@ -114,6 +114,11 @@ class SettingsSheet extends Sheet {
       desc: "显示单词中的词根标记线及旁边的词根释义; 词根、前缀和后缀卡片的对应单词始终显示",
       trailing: toggle({ value: view.store.memoryHints, onChange: (v) => view.plugin.setMemoryHints(v) }).el,
     });
+    this.row(display, {
+      title: "显示音标",
+      desc: "在单词卡片分隔线处显示音标 (听写揭晓前隐藏)",
+      trailing: toggle({ value: view.store.showPhonetic, onChange: (v) => view.plugin.setShowPhonetic(v) }).el,
+    });
 
     const play = this.group(body, { label: "播放", footnote: "发音只读单词本身, 没有录音就跳过。" });
     this.block(play, rangeField({
