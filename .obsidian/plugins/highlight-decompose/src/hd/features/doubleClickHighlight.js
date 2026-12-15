@@ -1,4 +1,5 @@
 const { Platform } = require("obsidian");
+const { isScoreMeaningCell } = require("../../shared/headers");
 const { isInScope } = require("../../shared/notes");
 
 const MOBILE_GUARD_SKIP_SELECTOR = [
@@ -339,9 +340,13 @@ class DoubleClickHighlightMethods {
       if (!el) return null;
       const previewEl = el.closest?.('.markdown-preview-view');
       if (!previewEl || el.closest(MOBILE_GUARD_SKIP_SELECTOR)) return null;
-      // 表格点读行已由 audio/plugin.js 完整接管并防弹键盘, 不影响快速连点重播音频。
+      // 表格点读行与释义评分格已由 audio/plugin.js 与 tableScoreEdit.js 完整接管并防弹键盘, 不影响快速连点重播或连点评分。
       const td = el.closest?.('td');
-      if (td && (td.hasAttribute('data-audio-bound') || td.closest('tr')?.querySelector('td[data-audio-bound]'))) return null;
+      if (td && (
+        td.hasAttribute('data-audio-bound')
+        || td.closest('tr')?.querySelector('td[data-audio-bound]')
+        || isScoreMeaningCell(td.closest('table'), td)
+      )) return null;
       const leaf = this.app.workspace.getLeavesOfType('markdown').find(l => l.view.containerEl.contains(previewEl));
       if (!leaf || leaf.view.getMode?.() !== 'preview') return null;
       return { previewEl, view: leaf.view };

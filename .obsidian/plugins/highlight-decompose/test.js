@@ -28,7 +28,7 @@ const {
   readingNotePath, senseContext, chunkMatchesContext, parseTables, parseSlotTables,
   readingSenseMatches, bindReadingSenses, sourceHighlights, appendMeaningInline,
   libraryKind,
-  definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, mutationHasExternalDomChange, vocabPlan, markTable,
+  definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, isScoreMeaningCell, scoreDeltaForPoint, TableScoreEditMethods, mutationHasExternalDomChange, vocabPlan, markTable,
 } = require("./main.js").__test__;
 const { nearestSense, parseSenseId, parseEnglishSenseId, englishSenseTarget } = require("./main.js").__test__;
 
@@ -1839,7 +1839,279 @@ async function checkWritingSlotHover() {
   }
 }
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(() => {
+async function checkMeaningClickAndMobileScore() {
+  const mkClassList = () => {
+    const set = new Set();
+    return {
+      add: (...cs) => cs.forEach((c) => set.add(c)),
+      remove: (...cs) => cs.forEach((c) => set.delete(c)),
+      contains: (c) => set.has(c),
+      toggle: (c, force) => (force === undefined ? (set.has(c) ? (set.delete(c), false) : (set.add(c), true)) : (force ? (set.add(c), true) : (set.delete(c), false))),
+    };
+  };
+  const mkEl = (tag, text = "", { rect = { left: 100, right: 300, width: 200, top: 40, bottom: 80, height: 40 }, attrs = {} } = {}) => {
+    const el = {
+      nodeType: 1,
+      tagName: tag.toUpperCase(),
+      textContent: text,
+      style: {},
+      dataset: {},
+      classList: mkClassList(),
+      children: [],
+      childNodes: [],
+      parentElement: null,
+      isConnected: true,
+      attributes: { ...attrs },
+      getBoundingClientRect: () => rect,
+      hasAttribute: (k) => k in el.attributes,
+      getAttribute: (k) => el.attributes[k] ?? null,
+      appendChild: (c) => { c.parentElement = el; el.children.push(c); el.childNodes.push(c); return c; },
+      createDiv: ({ cls = "" } = {}) => {
+        const d = mkEl("div", "");
+        for (const c of cls.split(/\s+/).filter(Boolean)) d.classList.add(c);
+        el.appendChild(d);
+        return d;
+      },
+      remove: () => { el.isConnected = false; },
+      contains: (other) => {
+        for (let cur = other; cur; cur = cur.parentElement) if (cur === el) return true;
+        return false;
+      },
+      matches: (sel) => sel.split(",").map((s) => s.trim()).some((part) => {
+        if (part.startsWith(".")) return el.classList.contains(part.slice(1));
+        if (part.includes("[")) {
+          const [t, rest] = part.split("[");
+          const attr = rest.replace("]", "");
+          return (!t || el.tagName === t.toUpperCase()) && el.hasAttribute(attr);
+        }
+        return el.tagName === part.toUpperCase();
+      }),
+      closest: (sel) => {
+        for (let cur = el; cur; cur = cur.parentElement) {
+          if (cur.matches && cur.matches(sel)) return cur;
+        }
+        return null;
+      },
+      querySelector: (sel) => el.querySelectorAll(sel)[0] || null,
+      querySelectorAll: (sel) => {
+        const out = [];
+        const walk = (n) => {
+          for (const c of n.children || []) {
+            if (c.matches && c.matches(sel)) out.push(c);
+            walk(c);
+          }
+        };
+        walk(el);
+        return out;
+      },
+    };
+    return el;
+  };
+
+  const buildTable = (headers, values, { withAudio = false, livePreview = false } = {}) => {
+    const viewRoot = mkEl("div");
+    viewRoot.classList.add(livePreview ? "markdown-source-view" : "markdown-preview-view");
+    const table = mkEl("table");
+    const thead = mkEl("thead");
+    const headRow = mkEl("tr");
+    const ths = headers.map((h, i) => {
+      const th = mkEl("th", h);
+      th.cellIndex = i;
+      headRow.appendChild(th);
+      return th;
+    });
+    headRow.cells = ths;
+    thead.appendChild(headRow);
+    table.appendChild(thead);
+    const tbody = mkEl("tbody");
+    const row = mkEl("tr");
+    const tds = values.map((v, i) => {
+      const td = mkEl("td", v, { rect: { left: 100 + i * 200, right: 300 + i * 200, width: 200, top: 40, bottom: 80, height: 40 } });
+      td.cellIndex = i;
+      row.appendChild(td);
+      return td;
+    });
+    if (withAudio) {
+      tds[0].attributes["data-audio-bound"] = "1";
+    }
+    row.cells = tds;
+    tbody.appendChild(row);
+    table.appendChild(tbody);
+    table.tBodies = [tbody];
+    viewRoot.appendChild(table);
+    return { viewRoot, table, thead, tbody, headRow, row, tds, ths };
+  };
+
+  // 1. isScoreMeaningCell & scoreDeltaForPoint
+  {
+    const tScore = buildTable(["单词", "释义", "拆解", "评分"], ["apple", "n. 苹果", "a fruit", "2"]);
+    tScore.tds[1].classList.add("hd-meaning-cell");
+    check("含评分表的释义格识别成功", isScoreMeaningCell(tScore.table, tScore.tds[1]), true);
+    check("含评分表的词头格不识别为释义评分格", isScoreMeaningCell(tScore.table, tScore.tds[0]), false);
+    check("表头格不识别为释义评分格", isScoreMeaningCell(tScore.table, tScore.ths[1]), false);
+
+    // 切换第二列为英意（无 hd-meaning-cell），表头仍为释义 -> 依然识别
+    tScore.tds[1].classList.remove("hd-meaning-cell");
+    check("第二列切为英意时仍按释义列识别", isScoreMeaningCell(tScore.table, tScore.tds[1]), true);
+
+    // 第三列挂 hd-meaning-cell 时也能识别
+    tScore.tds[2].classList.add("hd-meaning-cell");
+    check("第三列显示释义时也能识别", isScoreMeaningCell(tScore.table, tScore.tds[2]), true);
+
+    const tNoScore = buildTable(["单词", "释义", "拆解"], ["apple", "n. 苹果", "a fruit"]);
+    tNoScore.tds[1].classList.add("hd-meaning-cell");
+    check("无评分列时不识别为释义评分格", isScoreMeaningCell(tNoScore.table, tNoScore.tds[1]), false);
+
+    check("点击左半区为 -1", scoreDeltaForPoint(tScore.tds[1], 350), -1);
+    check("点击右半区为 +1", scoreDeltaForPoint(tScore.tds[1], 450), 1);
+    check("点击正中线为 +1", scoreDeltaForPoint(tScore.tds[1], 400), 1);
+  }
+
+  // 2. 桌面端点击释义列左右加减分 + 实时预览拦截 + Alt+Click 放行 + 移动端轻点评分与发音分离
+  const origDoc = global.document;
+  const origWin = global.window;
+  const origEl = global.Element;
+  try {
+    const docListeners = new Map();
+    const winListeners = new Map();
+    const addListener = (map, type, fn) => {
+      if (!map.has(type)) map.set(type, []);
+      map.get(type).push(fn);
+    };
+    const dispatch = (map, type, evt) => {
+      for (const fn of (map.get(type) || [])) {
+        fn(evt);
+        if (evt._stopImmediate) break;
+      }
+    };
+    const mkEvt = (extra = {}) => ({
+      button: 0,
+      ctrlKey: false,
+      metaKey: false,
+      altKey: false,
+      shiftKey: false,
+      _defaultPrevented: false,
+      _stopped: false,
+      _stopImmediate: false,
+      preventDefault() { this._defaultPrevented = true; },
+      stopPropagation() { this._stopped = true; },
+      stopImmediatePropagation() { this._stopImmediate = true; },
+      ...extra,
+    });
+
+    const body = mkEl("body");
+    global.Element = Object;
+    global.window = {
+      innerWidth: 1000,
+      innerHeight: 800,
+      getSelection: () => ({ toString: () => "" }),
+    };
+    global.document = {
+      body,
+      activeElement: null,
+      querySelector: () => null,
+    };
+
+    const { viewRoot, table, row, tds } = buildTable(["单词", "释义", "拆解", "评分"], ["apple", "n. 苹果", "a fruit", "2"], { withAudio: true, livePreview: true });
+    tds[1].classList.add("hd-meaning-cell");
+    body.appendChild(viewRoot);
+
+    const view = { file: { path: "a. language/20. resource/02. word/test.md" }, containerEl: viewRoot };
+    const host = Object.assign(Object.create(TableScoreEditMethods.prototype), {
+      app: {
+        workspace: {
+          getLeavesOfType: () => [{ view }],
+          getActiveViewOfType: () => view,
+          on: () => ({}),
+        },
+        vault: { getAbstractFileByPath: () => null, on: () => ({}) },
+      },
+      registerDomEvent: (target, type, fn) => addListener(target === global.window ? winListeners : docListeners, type, fn),
+      registerEvent: () => {},
+    });
+    host.setupTableScoreEdit();
+
+    // 桌面端 Live Preview：第一次右半区点击只显示当前分 (2)，并阻止 mousedown 进入编辑
+    const md1 = mkEvt({ target: tds[1], clientX: 460, clientY: 60 });
+    dispatch(docListeners, "mousedown", md1);
+    check("实时预览普通点击释义格阻止 mousedown 进编辑", md1._defaultPrevented && md1._stopped, true);
+    dispatch(docListeners, "click", mkEvt({ target: tds[1], clientX: 460, clientY: 60 }));
+    check("首次点击释义格仅显示当前分数不改分", [host.scoreBadgeEl.classList.contains("is-visible"), host.scoreBadgeNumEl.textContent, tds[3].textContent], [true, "2", "2"]);
+
+    // 第二次右半区点击 -> +1 (3)
+    dispatch(docListeners, "mousedown", mkEvt({ target: tds[1], clientX: 460, clientY: 60 }));
+    dispatch(docListeners, "click", mkEvt({ target: tds[1], clientX: 460, clientY: 60 }));
+    check("二次点击释义格右半区加分", [host.scoreBadgeNumEl.textContent, tds[3].textContent], ["3", "3"]);
+
+    // 第三次左半区点击 -> -1 (2)
+    dispatch(docListeners, "mousedown", mkEvt({ target: tds[1], clientX: 340, clientY: 60 }));
+    dispatch(docListeners, "click", mkEvt({ target: tds[1], clientX: 340, clientY: 60 }));
+    check("再次点击释义格左半区减分", [host.scoreBadgeNumEl.textContent, tds[3].textContent], ["2", "2"]);
+
+    // Alt+Click 放行以便在实时预览进入编辑
+    const mdAlt = mkEvt({ target: tds[1], clientX: 460, clientY: 60, altKey: true });
+    dispatch(docListeners, "mousedown", mdAlt);
+    check("Alt+Click 放行实时预览编辑", mdAlt._defaultPrevented, false);
+
+    // 拖拽超过 6px 不触发评分
+    dispatch(docListeners, "mousedown", mkEvt({ target: tds[1], clientX: 460, clientY: 60 }));
+    dispatch(docListeners, "click", mkEvt({ target: tds[1], clientX: 480, clientY: 60 }));
+    check("拖拽选字不改分", tds[3].textContent, "2");
+
+    // 移动端：同时挂载 TableSoundPlugin，验证轻点释义格只评分不发音、轻点词头格只发音不评分
+    body.classList.add("is-mobile");
+    host.hideTableScoreBadge();
+    let audioPlayCount = 0;
+    tds[0].__tableSoundPlayFn = () => { audioPlayCount++; };
+
+    const TableSound = require("./main.js").TableSound;
+    const ts = new TableSound();
+    ts.app = host.app;
+    ts.manifest = {};
+    ts.loadSettings = async () => {};
+    ts.addSettingTab = () => {};
+    ts.addCommand = () => {};
+    ts.register = () => {};
+    ts.registerEvent = () => {};
+    ts.registerDomEvent = (target, type, fn) => addListener(target === global.window ? winListeners : docListeners, type, fn);
+    ts.getManagedContexts = () => [];
+    ts.syncViewObservers = () => {};
+    ts.requestUpdate = () => {};
+    await ts.onload();
+
+    // 移动端轻点释义格右半区：先显分，再点加分，期间不发音
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[1], touches: [{ clientX: 460, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 460, clientY: 60 }] }));
+    check("移动端首次轻点释义格显分且不发音", [host.scoreBadgeNumEl.textContent, tds[3].textContent, audioPlayCount], ["2", "2", 0]);
+
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[1], touches: [{ clientX: 460, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 460, clientY: 60 }] }));
+    check("移动端二次轻点释义格右半区加分且不发音", [host.scoreBadgeNumEl.textContent, tds[3].textContent, audioPlayCount], ["3", "3", 0]);
+
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[1], touches: [{ clientX: 340, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 340, clientY: 60 }] }));
+    check("移动端轻点释义格左半区减分且不发音", [host.scoreBadgeNumEl.textContent, tds[3].textContent, audioPlayCount], ["2", "2", 0]);
+
+    // 移动端滑动释义格不触发评分
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[1], touches: [{ clientX: 460, clientY: 60 }] }));
+    dispatch(docListeners, "touchmove", mkEvt({ target: tds[1], touches: [{ clientX: 460, clientY: 85 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 460, clientY: 85 }] }));
+    check("移动端滑动释义格不改分", tds[3].textContent, "2");
+
+    // 移动端轻点词头格依然发音、不改分
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[0], touches: [{ clientX: 150, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[0], changedTouches: [{ clientX: 150, clientY: 60 }] }));
+    check("移动端轻点词头格仍触发发音且不改分", [audioPlayCount, tds[3].textContent], [1, "2"]);
+
+    host.cleanupTableScoreEdit();
+  } finally {
+    global.document = origDoc;
+    global.window = origWin;
+    global.Element = origEl;
+  }
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(checkMeaningClickAndMobileScore).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));

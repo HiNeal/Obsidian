@@ -1,6 +1,6 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Adapting to the effects of climate change/audio/Adapting to the effects of climate change.mp3]]
+![[20. resource/06. reading/04. 分项说明/Adapting to the effects of climate change/audio/Adapting to the effects of climate change.mp3]]
 
 A    All around the world, nations are already preparing for, and adapting to, climate change and its impacts. <u>Even if</u> we stopped all CO2 emissions tomorrow, we would continue to see the impact of the CO2 already released since industrial times, with scientists ==forecasting== that global warming would continue for around 40 years. <u>In the meantime</u>, ice ==caps== would continue to melt and sea levels rise. Some countries and regions will suffer more extreme impacts from these changes than others. <u>It's</u> in these places <u>that</u> innovation is thriving.
 

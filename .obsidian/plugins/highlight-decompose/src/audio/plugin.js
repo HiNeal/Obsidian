@@ -10,6 +10,7 @@ const { PlaybackMethods } = require("./features/playback");
 const { ResolveMethods } = require("./features/resolve");
 const { TableMethods } = require("./features/tables");
 const { SettingsStoreMethods } = require("./features/settingsStore");
+const { isScoreMeaningCell } = require("../shared/headers");
 
 class TableSoundPlugin extends Plugin {
   async onload() {
@@ -125,7 +126,8 @@ class TableSoundPlugin extends Plugin {
       this.registerDomEvent(window, "blur", () => this.clearHoverTableAudio());
     }
 
-    // 移动端表格模式：轻点有发音行的任意一列单元格都直接播放本行读音，不唤起软键盘（滑动滚动照常放行）
+    // 移动端表格模式：轻点有发音行的词头列等非评分解释单元格直接播放本行读音，不唤起软键盘（滑动滚动照常放行）；
+    // 含「评分」列的释义格交给 tableScoreEdit 做左右轻点加减分。
     if (typeof document !== "undefined") {
       let mobileTap = null;
       let lastHandledTap = { td: null, time: 0 };
@@ -137,6 +139,8 @@ class TableSoundPlugin extends Plugin {
         if (el.closest(".audio-playback-btn, a, button, input, textarea")) return null;
         const td = el.closest("td");
         if (!td) return null;
+        const table = td.closest("table");
+        if (table && isScoreMeaningCell(table, td)) return null;
         if (td.hasAttribute("data-audio-bound") && typeof td.__tableSoundPlayFn === "function") {
           return { td, audioCell: td };
         }

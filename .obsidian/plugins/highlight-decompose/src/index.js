@@ -13,6 +13,8 @@ const tables = require("./hd/tables");
 const dom = require("./hd/dom");
 const marks = require("./hd/marks");
 const scoreWrite = require("./hd/scoreWrite");
+const sharedHeaders = require("./shared/headers");
+const tableScoreEdit = require("./hd/features/tableScoreEdit");
 
 module.exports = HighlightDecomposePlugin;
 module.exports.TableSound = TableSoundPlugin;
@@ -53,6 +55,9 @@ module.exports.__test__ = {
   sortTableByScore: columns.sortTableByScore,
   locateScoreRow: scoreWrite.locateScoreRow,
   rewriteScoreLine: scoreWrite.rewriteScoreLine,
+  isScoreMeaningCell: sharedHeaders.isScoreMeaningCell,
+  scoreDeltaForPoint: tableScoreEdit.scoreDeltaForPoint,
+  TableScoreEditMethods: tableScoreEdit.TableScoreEditMethods,
   mutationHasExternalDomChange: audioDom.mutationHasExternalDomChange,
   markTable: tables.markTable,
   contextCardColumn: tables.contextCardColumn,
