@@ -2,7 +2,7 @@
 
 ![[20. resource/06. reading/04. 分项说明/Driverless cars/audio/Driverless cars.mp3]]
 
-The automotive ==sector== <u>is</u> well <u>used to</u> <u>adapting to</u> ==automation== in ==manufacturing==. The ==implementation== of ==robotic== car manufacture <u>from</u> the 1970s <u>onwards</u> <u>led to</u> significant <u>cost savings</u> and improvements in the reliability and ==flexibility== of ==vehicle== <u>mass production</u>. A new challenge to vehicle production is now <u>on the horizon</u> and, again, it comes from automation. However, this time <u>it is not to do with</u> the manufacturing process, <u>but with</u> the vehicles themselves.
+The automotive ==sector== <u>is well used to</u> <u>adapting to</u> ==automation== in ==manufacturing==. The ==implementation== of ==robotic== car manufacture <u>from</u> the 1970s <u>onwards</u> <u>led to</u> significant <u>cost savings</u> and improvements in the reliability and ==flexibility== of ==vehicle== <u>mass production</u>. A new challenge to vehicle production is now <u>on the horizon</u> and, again, it comes from automation. However, this time <u>it is not to do with</u> the manufacturing process, <u>but with</u> the vehicles themselves.
 
 Research projects on vehicle automation are not new. Vehicles with limited self-driving capabilities have <u>been around</u> for <u>more than</u> 50 years, <u>resulting in</u> significant <u>contributions towards</u> driver assistance systems. But since Google announced in 2010 that it had been ==trialling== self-driving cars on the streets of California, progress in this field has quickly <u>gathered pace</u>.
 
@@ -24,7 +24,7 @@ Since, <u>for most of the time</u>, most of the seats in most cars are ==unoccup
 
 There are <u>a number of</u> <u>==hurdles== to ==overcome==</u> in delivering automated vehicles to our roads. These include the technical difficulties in ==ensuring== that the vehicle works reliably in the ==infinite== range of traffic, weather and road situations it might ==encounter==; the <u>==regulatory== challenges</u> in understanding how ==liability== and ==enforcement== might change when drivers <u>are</u> <u>no longer</u> <u>==essential== for</u> vehicle operation; and the <u>societal changes</u> that may be required for ==communities== to trust and accept automated vehicles as being a valuable part of the mobility landscape.
 
-<u>It's clear that</u> there are many challenges that need to be addressed but, through ==robust== and targeted research, these can most probably be conquered within the next 10 years. Mobility will change in such potentially significant ways and <u>in association with</u> so many other technological developments, such as ==telepresence== and virtual reality, that <u>it is hard to</u> <u>make</u> concrete <u>predictions about</u> the future. However, <u>one thing is certain</u>: change is coming, and the need to be flexible <u>in response to</u> this will <u>be vital for</u> those <u>involved in</u> manufacturing the vehicles that will ==deliver== future mobility.
+<u>It's clear that</u> there are many challenges that need to be addressed but, through ==robust== and targeted research, these can most probably be conquered within the next 10 years. Mobility will change in such potentially significant ways and <u>in association with</u> so many other technological developments, such as ==telepresence== and virtual reality, that <u>it is hard to</u> <u>make concrete predictions about</u> the future. However, <u>one thing is certain</u>: change is coming, and the need to be flexible <u>in response to</u> this will <u>be vital for</u> those <u>involved in</u> manufacturing the vehicles that will ==deliver== future mobility.
 # 语块
 
 | 对象 | 释义 | 语块 | 评分 |
@@ -51,11 +51,11 @@ There are <u>a number of</u> <u>==hurdles== to ==overcome==</u> in delivering au
 | suit the needs of ... | 满足 ... 的需求; 适合 ... 的需要 | a smaller, more efficient range of vehicles that **suit the needs of** individuals | 0 |
 | purchase access to ... | 购买 ... 的使用权 | to **purchase access to** a range of vehicles through a mobility provider | 0 |
 | have the freedom to ... | 有自由去 ...; 可以自由 ... | drivers will **have the freedom to** select one | 0 |
-| make predictions about ... | 对 ... 做出预测 | it is hard to **make** concrete **predictions about** the future | 0 |
+| make predictions about ... | 对 ... 做出预测 | it is hard to **make concrete predictions about** the future | 0 |
 | have responsibility for ... | 对 ... 负有责任; 负责 ... | automation systems **have responsibility for** safe control of the vehicle | 0 |
 | be met by ... | 被 ... 满足 | mobility demand can **be met by** far fewer vehicles | 0 |
 | be challenged by ... | 受困于 ...; 在 ... 方面面临困难 | those who **are challenged by** existing mobility models | 0 |
-| be used to doing | 习惯于做 ... | The automotive sector **is** well **used to** adapting to automation | 0 |
+| be used to doing | 习惯于做 ... | The automotive sector **is well used to** adapting to automation | 0 |
 | be around | 存在; 出现; 问世 | self-driving capabilities have **been around** for more than 50 years | 0 |
 | be vital for ... | 对 ... 至关重要 | the need to be flexible in response to this will **be vital for** those involved | 0 |
 | be available for ... | 可用于 ...; 适合用于 ... | Specialised vehicles may then **be available for** exceptional journeys | 0 |

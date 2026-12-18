@@ -371,6 +371,7 @@
 
 - **标注原则**：
   - 用户手动标注原文：单词用高亮 `==词形==`（双击/拖选单词），短语用下划线 `<u>短语</u>`（拖选多词），允许正交嵌套（如 `<u>closely ==guarded==</u>`、`<u>==primitive== materials</u>`），AI 录入时严格按 `==...==` 进 `# 单词`、`<u>...</u>` 进 `# 语块` 区分；AI 绝不主动批量添加原文标注。
+  - **短语内插修饰语连贯高亮**：当单一短语中间插入副词、形容词或限定修饰语（如 `is largely confined to`、`was almost driven to extinction`、`poses a further threat`、`are usually commissioned from`）时，原文下划线与 `# 语块` 表格加粗均须连同中间修饰语整段连续包裹（如 `<u>is largely ==confined== to</u>`、`**is largely confined to**`），不再拆成两段；仅含独立宾语/对象槽位的双槽句型（如 `<u>enables</u> the animal <u>to</u>`、`<u>recognised</u> the initiative <u>as</u>`）保持分段标注。
   - 原文高亮的颜色交给 Obsidian 原生样式; 插件设置里阅读、听力各有一个「隐藏原文高亮」开关, 开启后只把本篇词表已收录词/短语的高亮底色与下划线设为透明（文字与标记不变, 悬停卡片与朗读照常）, 未收录的标注保持显示, 表格内高亮不受影响。
 - **悬浮卡片机制**：
   - 阅读原文不写 `search` 注释; 插件按高亮原文写法在本篇 `# 语块` / `# 单词` 表中匹配词条（自动还原词形, 匹配不到时按意群原句与词根兜底）。

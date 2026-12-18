@@ -1,5 +1,6 @@
 const { isChunkHeader, isPhraseCategoryHeader } = require("../shared/headers");
 const { LEADING_BREAKS, cleanText, firstLine, normalize, splitCells } = require("./dom");
+const { SCORE_HEADER, clampScore, cleanHeadword } = require("./scoreWrite");
 const { articleNotePath, isPluginExcludedNote, listeningNotePath } = require("../shared/notes");
 
 const CENTRAL_WORD_ROOT = "02. word/b. 剑雅阅读真题/";
@@ -69,16 +70,26 @@ function parseTables(content, path) {
   const lines = content.split("\n");
   const listeningLibrary = (path || "").replace(/^a\. language\//, "").startsWith(LISTENING_WORD_ROOT);
   let sectionSource = "";
+  let inCode = false;
+  let tableIndex = -1;
   for (let i = 0; i + 1 < lines.length; i++) {
+    if (/^\s*```/.test(lines[i])) { inCode = !inCode; continue; }
+    if (inCode) continue;
     // 听力集中表按文章分节: `# 02. 咨询办理/Accommodation Options` 即来源 05. listening/….md
     const heading = listeningLibrary && lines[i].match(/^#\s+(.+?)\s*$/);
     if (heading) sectionSource = listeningSectionSource(heading[1]);
     if (!lines[i].trim().startsWith("|") || !/^\s*\|\s*:?-{3,}/.test(lines[i + 1])) continue;
+    tableIndex++;
     const header = splitCells(lines[i]).map((h) => h.replace(/[\*=_`]/g, "").trim());
     const wordIdx = isChunkHeader(header[0]) ? 1 : 0; // 意群列在首列时词在第 2 列
     const decompCol = detailColumn(header) >= 0 ? detailColumn(header)
       : (libraryKind(path) || articleNotePath(path)) && (/单词|答案词|短语|词块|考点词|^表达$/.test(header[wordIdx]) || isPhraseCategoryHeader(header[wordIdx])) ? header.indexOf("释义") : -1;
-    if (decompCol < 0) continue;
+    if (decompCol < 0) {
+      let end = i + 1;
+      while (end + 1 < lines.length && lines[end + 1].trim().startsWith("|")) end++;
+      i = end;
+      continue;
+    }
     const isMeaning = header[decompCol] === "释义";
     const isPhrase = /短语|词块|^表达$/.test(header[wordIdx] || "") || isPhraseCategoryHeader(header[wordIdx] || "") || ["phrase", "context"].includes(libraryKind(path));
     const meaningCol = !isMeaning && header.some((h) => /拆解|英意/.test(h)) ? header.indexOf("释义") : -1;
@@ -87,6 +98,7 @@ function parseTables(content, path) {
     const phCol = isMeaning ? -1 : header.indexOf("音标");
     const synCol = header.indexOf("同义词");
     const exCol = header.indexOf("例句");
+    const scoreCol = header.indexOf(SCORE_HEADER);
     let j = i + 2;
     for (; j < lines.length && lines[j].trim().startsWith("|"); j++) {
       const cells = splitCells(lines[j]);
@@ -128,6 +140,16 @@ function parseTables(content, path) {
       const syn = synCol >= 0 ? (cells[synCol] || "").trim() : "";
       const examples = exCol >= 0 ? (cells[exCol] || "").trim() : "";
       entries.push({ word, ...(displayWord && displayWord !== word ? { displayWord } : {}), chunk: normalize(chunk), decomp, keys, path, isMeaning, isPhrase, ph, ...(syn ? { syn } : {}), ...(examples ? { examples } : {}),
+        ...(scoreCol >= 0 ? {
+          score: clampScore(cells[scoreCol]),
+          scoreMeta: {
+            headerLine: i,
+            tableIndex,
+            origIdx: j - (i + 2),
+            scoreCol,
+            headword: cleanHeadword(cells[wordIdx] || ""),
+          },
+        } : {}),
         ...(listening.sourcePath ? { sourcePath: listening.sourcePath,
           chunkText: chunk.replace(/\*\*|==/g, "").replace(/<br\s*\/?>/gi, " ").trim() } : {}) });
     }

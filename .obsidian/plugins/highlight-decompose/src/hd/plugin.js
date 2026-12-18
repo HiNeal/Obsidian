@@ -50,6 +50,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.unloading = false;
     // 耳机点读先于本插件的表格处理加载，与合并前的插件加载顺序一致。
     this.tableSound = new TableSoundPlugin(this.app, this.manifest);
+    this.tableSound.onMobileTableTap = (td) => this.handleMobileWordTap(td);
     this.addChild(this.tableSound);
     // 它启动时只处理「有变化的表格」，首次完整扫描靠之后的布局事件；插件热重载时
     // 没有那次事件，耳机会缺。界面就绪后（它的异步 onload 也已跑完）主动扫一次。
@@ -332,6 +333,10 @@ class HighlightDecomposePlugin extends Plugin {
         if (el && isOverActualContent(e, el, cell) && (el !== this.activeEl || cell !== this.activeCell)) this.show(el, cell);
         else if (!(e.target instanceof Element && e.target.closest(".hd-tooltip"))) this.hide();
       });
+      this.registerDomEvent(document, "scroll", (e) => {
+        if (e.target instanceof Element && e.target.closest(".hd-tooltip")) return;
+        if (this.activeEl) this.hide();
+      }, true);
       return;
     }
 
@@ -374,8 +379,21 @@ class HighlightDecomposePlugin extends Plugin {
       this.refreshPromoteSoon();
     }, true);
   }
+  handleMobileWordTap(td) {
+    const row = td && typeof td.closest === "function" ? td.closest("tr.hd-row") : null;
+    if (!row || td !== wordCellOf(row)) {
+      this.hide();
+      return;
+    }
+    if (row === this.activeEl && td === this.activeCell) {
+      this.hide();
+      return;
+    }
+    void this.show(row, td);
+  }
   onunload() {
     this.unloading = true;
+    if (this.tableSound) this.tableSound.onMobileTableTap = null;
     this.stopListeningHover();
     this.clearReadingHighlight();
     document.querySelectorAll("[data-hd-passage]").forEach(el => el.removeAttribute("data-hd-passage"));

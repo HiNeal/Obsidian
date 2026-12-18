@@ -175,6 +175,9 @@ class TableSoundPlugin extends Plugin {
           document.activeElement.blur();
         }
         tap.audioCell.__tableSoundPlayFn();
+        if (typeof this.onMobileTableTap === "function") {
+          this.onMobileTableTap(tap.td, e);
+        }
       }, { capture: true, passive: false });
       this.registerDomEvent(document, "touchcancel", () => { mobileTap = null; }, { capture: true, passive: true });
       const swallowAfterTap = (e) => {

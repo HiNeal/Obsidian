@@ -14,7 +14,7 @@ B  <u>Take the case of</u> Watson for Oncology, one of technology ==giant== IBM
 
 C  This is just one example of people's <u>lack of</u> confidence in AI and their ==reluctance== to accept what AI <u>has to offer</u>. Trust in other people <u>is often based on</u> our understanding of how others think and <u>having experience of</u> their reliability. This helps create a psychological feeling of safety. AI, <u>on the other hand</u>, <u>is</u> still fairly new and <u>unfamiliar to</u> most people. Even if it can be technically explained (and <u>that's not always the case</u>), AI's <u>decision-making process</u> is usually too difficult for most people to ==comprehend==. And interacting with something we don't understand can cause ==anxiety== and give us <u>a sense that</u> we' re <u>losing control</u>.
 
-Many people <u>are</u> also simply not <u>familiar with</u> many <u>instances of</u> AI actually working, because it often happens <u>in the background</u>. Instead, they <u>are acutely aware of</u> instances where AI <u>goes wrong</u>. Embarrassing AI failures receive <u>a ==disproportionate== amount of</u> media attention, emphasising the message that we cannot <u>rely on</u> technology. <u>Machine learning</u> is not ==foolproof==, <u>in part because</u> the humans who design it aren't.
+Many people <u>are also simply not familiar with</u> many <u>instances of</u> AI actually working, because it often happens <u>in the background</u>. Instead, they <u>are acutely aware of</u> instances where AI <u>goes wrong</u>. Embarrassing AI failures receive <u>a ==disproportionate== amount of</u> media attention, emphasising the message that we cannot <u>rely on</u> technology. <u>Machine learning</u> is not ==foolproof==, <u>in part because</u> the humans who design it aren't.
 
 D  Feelings about AI <u>run deep</u>. In a recent experiment, people from <u>a range of</u> backgrounds were given various sci-fi films about AI to watch and then asked questions about ==automation== <u>in everyday life</u>. <u>It was found that</u>, <u>regardless of</u> whether the film they watched depicted AI <u>in a positive or negative light</u>, simply watching a cinematic vision of our technological future ==polarised== the ==participants==' attitudes. ==Optimists== became more extreme in their <u>enthusiasm for</u> AI and ==sceptics== became even more ==guarded==.
 
@@ -70,7 +70,7 @@ We don't need to understand the ==intricate== <u>inner workings of</u> AI system
 | be likely to do ... | 很可能做 ... | Police forces are using it to map when and where crime **is likely to** occur. | 0 |
 | be willing to do ... | 愿意做 ... | they will **be** more **willing to** accept AI into their lives. | 0 |
 | be reluctant to do ... | 不情愿做 ...; 勉强做 ... | we need to understand why people **are** so **reluctant to** trust AI in the first place. | 0 |
-| be familiar with ... | 熟悉 ... | Many people **are** also simply not **familiar with** many instances of AI actually working | 0 |
+| be familiar with ... | 熟悉 ... | Many people **are also simply not familiar with** many instances of AI actually working | 0 |
 | be unfamiliar to ... | 对 ... 来说不熟悉 | AI, on the other hand, **is** still fairly new and **unfamiliar to** most people. | 0 |
 | be satisfied with ... | 对 ... 感到满意 | they **felt** more **satisfied with** its decisions | 0 |
 | be not always the case | 情况并不总是如此 | Even if it can be technically explained (and **that's not always the case**) | 0 |

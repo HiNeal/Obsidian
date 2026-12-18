@@ -1879,6 +1879,10 @@ async function checkMeaningClickAndMobileScore() {
       },
       matches: (sel) => sel.split(",").map((s) => s.trim()).some((part) => {
         if (part.startsWith(".")) return el.classList.contains(part.slice(1));
+        if (part.includes(".")) {
+          const [t, ...cls] = part.split(".");
+          return (!t || el.tagName === t.toUpperCase()) && cls.every((c) => el.classList.contains(c));
+        }
         if (part.includes("[")) {
           const [t, rest] = part.split("[");
           const attr = rest.replace("]", "");
@@ -2098,10 +2102,47 @@ async function checkMeaningClickAndMobileScore() {
     dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 460, clientY: 85 }] }));
     check("移动端滑动释义格不改分", tds[3].textContent, "2");
 
-    // 移动端轻点词头格依然发音、不改分
+    // 移动端轻点词头格依然发音、不改分，同时展示/切换/收起悬浮卡片
+    const HighlightDecompose = require("./main.js");
+    row.classList.add("hd-row");
+    const cardEvents = [];
+    host.activeEl = null;
+    host.activeCell = null;
+    host.show = (el, cell) => {
+      host.activeEl = el;
+      host.activeCell = cell;
+      cardEvents.push(["show", el === row, cell === tds[0]]);
+    };
+    host.hide = () => {
+      host.activeEl = null;
+      host.activeCell = null;
+      cardEvents.push(["hide"]);
+    };
+    host.handleMobileWordTap = HighlightDecompose.prototype.handleMobileWordTap;
+    ts.onMobileTableTap = (td) => host.handleMobileWordTap(td);
+
     dispatch(docListeners, "touchstart", mkEvt({ target: tds[0], touches: [{ clientX: 150, clientY: 60 }] }));
     dispatch(docListeners, "touchend", mkEvt({ target: tds[0], changedTouches: [{ clientX: 150, clientY: 60 }] }));
     check("移动端轻点词头格仍触发发音且不改分", [audioPlayCount, tds[3].textContent], [1, "2"]);
+    check("移动端轻点词头格发音同时展示悬浮卡片", cardEvents, [["show", true, true]]);
+
+    // 再次轻点同一词头格：继续发音，并收起当前悬浮卡片
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[0], touches: [{ clientX: 150, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[0], changedTouches: [{ clientX: 150, clientY: 60 }] }));
+    check("移动端再次轻点同一词头格继续发音并收起卡片", [audioPlayCount, cardEvents[cardEvents.length - 1]], [2, ["hide"]]);
+
+    // 轻点词头格打开卡片后，轻点释义格调分会自动收起卡片
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[0], touches: [{ clientX: 150, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[0], changedTouches: [{ clientX: 150, clientY: 60 }] }));
+    dispatch(docListeners, "touchstart", mkEvt({ target: tds[1], touches: [{ clientX: 460, clientY: 60 }] }));
+    dispatch(docListeners, "touchend", mkEvt({ target: tds[1], changedTouches: [{ clientX: 460, clientY: 60 }] }));
+    check("移动端打开卡片后轻点释义格收起卡片", [host.activeEl, cardEvents[cardEvents.length - 1]], [null, ["hide"]]);
+
+    // 轻点非词头格（如无评分表里的释义格）不展示卡片且收起已有卡片
+    host.activeEl = row;
+    host.activeCell = tds[0];
+    host.handleMobileWordTap(tds[1]);
+    check("移动端轻点非词头格不展示卡片", [host.activeEl, cardEvents[cardEvents.length - 1]], [null, ["hide"]]);
 
     host.cleanupTableScoreEdit();
   } finally {
@@ -2111,7 +2152,201 @@ async function checkMeaningClickAndMobileScore() {
   }
 }
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(checkMeaningClickAndMobileScore).then(() => {
+async function checkArticleCardArrowScore() {
+  const { TableScoreEditMethods } = require("./src/hd/features/tableScoreEdit");
+  const { parseTables } = require("./src/hd/library");
+  const { TFile } = require("obsidian");
+  const origDoc = global.document;
+  const origWin = global.window;
+  const origEl = global.Element;
+  try {
+    const winListeners = new Map();
+    const docListeners = new Map();
+    const addListener = (map, type, fn) => {
+      if (!map.has(type)) map.set(type, []);
+      map.get(type).push(fn);
+    };
+    const dispatch = (map, type, evt) => {
+      for (const fn of map.get(type) || []) fn(evt);
+    };
+    const mkClassList = () => {
+      const set = new Set();
+      return {
+        add(...cs) { cs.forEach((c) => set.add(c)); },
+        remove(...cs) { cs.forEach((c) => set.delete(c)); },
+        toggle(c, force) {
+          if (force === undefined) { if (set.has(c)) { set.delete(c); return false; } set.add(c); return true; }
+          if (force) set.add(c); else set.delete(c);
+          return !!force;
+        },
+        contains(c) { return set.has(c); },
+      };
+    };
+    const mkEl = (tag, { cls = "", rect = null } = {}) => {
+      const el = {
+        nodeType: 1,
+        tagName: tag.toUpperCase(),
+        parentElement: null,
+        children: [],
+        style: { display: "" },
+        classList: mkClassList(),
+        textContent: "",
+        isConnected: true,
+        _rect: rect || { left: 100, right: 200, top: 80, bottom: 100, width: 100, height: 20 },
+        getBoundingClientRect() { return this._rect; },
+        appendChild(child) { child.parentElement = this; this.children.push(child); return child; },
+        createDiv(opts = {}) {
+          const d = mkEl("div", { cls: opts.cls || "" });
+          if (opts.text) d.textContent = opts.text;
+          return this.appendChild(d);
+        },
+        closest() { return null; },
+        querySelector() { return null; },
+        querySelectorAll() { return []; },
+        remove() { this.isConnected = false; },
+      };
+      if (cls) cls.split(/\s+/).filter(Boolean).forEach((c) => el.classList.add(c));
+      return el;
+    };
+    const mkEvt = (extra = {}) => ({
+      key: "",
+      ctrlKey: false,
+      metaKey: false,
+      altKey: false,
+      shiftKey: false,
+      _defaultPrevented: false,
+      _stopped: false,
+      preventDefault() { this._defaultPrevented = true; },
+      stopPropagation() { this._stopped = true; },
+      ...extra,
+    });
+
+    const articlePath = "a. language/06. reading/04. 分项说明/Manatees.md";
+    let fileContent = [
+      "# 原文",
+      "",
+      "Manatees, <u>also known as</u> sea cows, are ==aquatic== mammals.",
+      "",
+      "# 语块",
+      "",
+      "| 修饰 | 释义 | 语块 | 评分 |",
+      "| --- | --- | --- | --- |",
+      "| also known as ... | 也被称为... | Manatees, **also known as** sea cows | 0 |",
+      "",
+      "# 单词",
+      "",
+      "| 单词 | 音标 | 释义 | 英意 | 记忆 | 语块 | 评分 |",
+      "| --- | --- | --- | --- | --- | --- | --- |",
+      "| aquatic | /əˈkwætɪk/ | adj. **水生的** | adj. living in water | aqua(水) | **aquatic** mammals | 1 |",
+      "| flipper | /ˈflɪpə(r)/ | n. 鳍肢 | n. a flat body part | flipp | flexible **flippers** | 5 |",
+    ].join("\n");
+
+    const parsed = parseTables(fileContent, articlePath);
+    const phraseEntry = parsed.find((e) => e.word === "also known as ...");
+    const wordEntry = parsed.find((e) => e.word === "aquatic");
+    const maxEntry = parsed.find((e) => e.word === "flipper");
+
+    check("parseTables 提取短语表评分与定位元数据", [phraseEntry?.score, phraseEntry?.scoreMeta?.tableIndex, phraseEntry?.scoreMeta?.origIdx, phraseEntry?.scoreMeta?.scoreCol], [0, 0, 0, 3]);
+    check("parseTables 提取单词表评分与定位元数据", [wordEntry?.score, wordEntry?.scoreMeta?.tableIndex, wordEntry?.scoreMeta?.origIdx, wordEntry?.scoreMeta?.scoreCol], [1, 1, 0, 6]);
+
+    const body = mkEl("body");
+    global.Element = Object;
+    global.window = { innerWidth: 1000, innerHeight: 800 };
+    global.document = {
+      body,
+      activeElement: null,
+      querySelector: () => null,
+      elementFromPoint: () => null,
+    };
+
+    const mockFile = Object.assign(Object.create(TFile.prototype), { path: articlePath });
+    const view = { file: mockFile, containerEl: mkEl("div") };
+    const tip = mkEl("div", { cls: "hd-tooltip", rect: { left: 100, right: 700, top: 120, bottom: 260, width: 600, height: 140 } });
+    const markEl = mkEl("mark", { rect: { left: 260, right: 320, top: 96, bottom: 118, width: 60, height: 22 } });
+    const phraseEl = mkEl("u", { rect: { left: 160, right: 240, top: 96, bottom: 118, width: 80, height: 22 } });
+
+    const host = Object.assign(Object.create(TableScoreEditMethods.prototype), {
+      tip,
+      activeEl: markEl,
+      activeCell: markEl,
+      activeEntry: wordEntry,
+      fileEntries: new Map([[articlePath, parsed]]),
+      lastMouse: { x: 280, y: 105 },
+      app: {
+        workspace: {
+          getLeavesOfType: () => [{ view }],
+          getActiveViewOfType: () => view,
+          on: () => ({}),
+        },
+        vault: {
+          getAbstractFileByPath: (p) => (p === articlePath ? mockFile : null),
+          process: async (file, fn) => {
+            if (file === mockFile) fileContent = fn(fileContent);
+          },
+        },
+      },
+      registerDomEvent: (target, type, fn) => addListener(target === global.window ? winListeners : docListeners, type, fn),
+      registerEvent: () => {},
+    });
+    host.setupTableScoreEdit();
+
+    // 1. 悬浮单词显示卡片，首次按 ↑ 只显分 (1) 不改分，且阻止默认滚动
+    const up1 = mkEvt({ key: "ArrowUp" });
+    dispatch(winListeners, "keydown", up1);
+    check("文章悬浮单词卡片首次按上键显分并拦截事件", [up1._defaultPrevented, up1._stopped, host.scoreBadgeEl.classList.contains("is-visible"), host.scoreBadgeNumEl.textContent, wordEntry.score], [true, true, true, "1", 1]);
+
+    // 2. 弹窗可见期间再按 ↑ -> 加分到 2，并写回 Markdown 源码
+    const up2 = mkEvt({ key: "ArrowUp" });
+    dispatch(winListeners, "keydown", up2);
+    check("文章悬浮单词卡片再次按上键加分", [up2._defaultPrevented, host.scoreBadgeNumEl.textContent, wordEntry.score], [true, "2", 2]);
+    await host.flushTableScores(articlePath);
+    check("文章悬浮单词加分准确写回单词表评分列", fileContent.includes("| aquatic | /əˈkwætɪk/ | adj. **水生的** | adj. living in water | aqua(水) | **aquatic** mammals | 2 |"), true);
+
+    // 3. 按 ↓ -> 减分回到 1
+    const dn1 = mkEvt({ key: "ArrowDown" });
+    dispatch(winListeners, "keydown", dn1);
+    check("文章悬浮单词卡片按下键减分", [host.scoreBadgeNumEl.textContent, wordEntry.score], ["1", 1]);
+
+    // 4. 切换到短语卡片：虽然徽章仍可见，但切换目标后第一下只显分 (0) 不改分
+    host.activeEl = phraseEl;
+    host.activeCell = phraseEl;
+    host.activeEntry = phraseEntry;
+    dispatch(winListeners, "keydown", mkEvt({ key: "ArrowUp" }));
+    check("切换悬浮短语后首次按上键只显分不改分", [host.scoreBadgeNumEl.textContent, phraseEntry.score], ["0", 0]);
+    dispatch(winListeners, "keydown", mkEvt({ key: "ArrowUp" }));
+    check("悬浮短语再次按上键加分到 1", [host.scoreBadgeNumEl.textContent, phraseEntry.score], ["1", 1]);
+    await host.flushTableScores(articlePath);
+    check("文章悬浮短语加分准确写回短语表评分列", fileContent.includes("| also known as ... | 也被称为... | Manatees, **also known as** sea cows | 1 |"), true);
+
+    // 5. 最高分上限提示
+    host.activeEl = markEl;
+    host.activeCell = markEl;
+    host.activeEntry = maxEntry;
+    dispatch(winListeners, "keydown", mkEvt({ key: "ArrowUp" }));
+    dispatch(winListeners, "keydown", mkEvt({ key: "ArrowUp" }));
+    check("文章悬浮卡片达最高分时拦截并提示已是最高分", [host.scoreBadgeNumEl.textContent, host.scoreBadgeHintEl.textContent, maxEntry.score], ["5", "已是最高分", 5]);
+
+    // 6. 词典回退卡片（无 scoreMeta）或卡片隐藏时不拦截上下键
+    host.activeEntry = { word: "unknown", decomp: "n. 未知", fromDictionary: "牛津高阶" };
+    const dictKey = mkEvt({ key: "ArrowUp" });
+    dispatch(winListeners, "keydown", dictKey);
+    check("词典回退卡片不拦截上下键", dictKey._defaultPrevented, false);
+
+    host.activeEntry = wordEntry;
+    tip.style.display = "none";
+    const hiddenKey = mkEvt({ key: "ArrowDown" });
+    dispatch(winListeners, "keydown", hiddenKey);
+    check("卡片隐藏时不拦截上下键", hiddenKey._defaultPrevented, false);
+
+    host.cleanupTableScoreEdit();
+  } finally {
+    global.document = origDoc;
+    global.window = origWin;
+    global.Element = origEl;
+  }
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(checkMeaningClickAndMobileScore).then(checkArticleCardArrowScore).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));

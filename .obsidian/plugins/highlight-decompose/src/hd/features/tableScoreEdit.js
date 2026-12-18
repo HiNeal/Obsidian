@@ -82,12 +82,26 @@ function updateDomScoreCell(table, row, scoreCol, score) {
   }
 }
 
+function metaMatches(a, b) {
+  if (!a || !b) return false;
+  if (a.origIdx >= 0 && b.origIdx >= 0 && a.origIdx !== b.origIdx) return false;
+  if (a.headword && b.headword && a.headword !== b.headword) return false;
+  if (a.headerLine >= 0 && b.headerLine >= 0) return a.headerLine === b.headerLine;
+  if (a.tableIndex >= 0 && b.tableIndex >= 0) return a.tableIndex === b.tableIndex;
+  return Boolean(a.headword && a.headword === b.headword);
+}
+
+function cardScoreKey(path, meta) {
+  return `${path}\0${meta.headerLine}:${meta.tableIndex}:${meta.origIdx}:${meta.headword}`;
+}
+
 class TableScoreEditMethods {
   setupTableScoreEdit() {
-    this.pendingTableScores = new Map(); // path -> Map<row, { meta, score, table }>
+    this.pendingTableScores = new Map(); // path -> Map<row|key, { meta, score, table }>
     this.scoreSaveTimers = new Map();    // path -> timeoutId
     this.scoreBadgeTimer = null;
     this.scoreBadgeRow = null;
+    this.scoreBadgeKey = null;
     this.scoreBadgeTable = null;
     this.scoreBadgeDirty = false;
     this.scoreMouseDown = null;
@@ -157,10 +171,10 @@ class TableScoreEditMethods {
 
     this.registerDomEvent(document, "scroll", (e) => {
       if (e.target instanceof Element && e.target.closest(".hd-tooltip")) return;
-      if (this.scoreBadgeRow) this.hideTableScoreBadge();
+      if (this.scoreBadgeRow || this.scoreBadgeKey) this.hideTableScoreBadge();
     }, true);
     this.registerEvent(this.app.workspace.on("active-leaf-change", () => {
-      if (this.scoreBadgeRow) this.hideTableScoreBadge();
+      if (this.scoreBadgeRow || this.scoreBadgeKey) this.hideTableScoreBadge();
       this.flushAllTableScores();
     }));
   }
@@ -235,21 +249,148 @@ class TableScoreEditMethods {
     this.adjustRowScore(hit.view, hit.table, hit.row, hit.scoreCol, scoreDeltaForPoint(hit.cell, e.clientX));
   }
 
+  hoveredCardScoreTarget() {
+    const el = this.activeEl;
+    const entry = this.activeEntry;
+    if (!el || !entry || !entry.path || !entry.scoreMeta) return null;
+    if (el.isConnected === false) return null;
+    if (this.tip && this.tip.style && this.tip.style.display === "none") return null;
+    if (!isInScope(entry.path)) return null;
+    const meta = entry.scoreMeta;
+    if (!(meta.scoreCol >= 0)) return null;
+    return { el, anchor: this.activeCell || el, entry, path: entry.path, meta };
+  }
+
   onTableScoreKey(e) {
     if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
     if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
     if (document.querySelector(SCORE_OVERLAY_SELECTOR)) return;
     const ae = document.activeElement;
     if (ae && (/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName) || ae.closest?.(".inline-title"))) return;
+    const delta = e.key === "ArrowUp" ? 1 : -1;
     const view = this.app.workspace.getActiveViewOfType(MarkdownView);
-    if (!view?.file || !isInScope(view.file.path)) return;
-    // 只要鼠标停在含「评分」列的表格行内即响应 ↑ / ↓ (兼容阅读模式与实时预览); 鼠标移出表格即恢复默认方向键。
-    const hit = this.hoveredScoreRow(view);
-    if (!hit) return;
+    if (view?.file && isInScope(view.file.path)) {
+      // 只要鼠标停在含「评分」列的表格行内即响应 ↑ / ↓ (兼容阅读模式与实时预览); 鼠标移出表格即恢复默认方向键。
+      const hit = this.hoveredScoreRow(view);
+      if (hit) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.adjustRowScore(view, hit.table, hit.row, hit.scoreCol, delta);
+        return;
+      }
+    }
+
+    // 阅读文章时鼠标悬浮在单词/短语上显示了卡片，且该词条来自含「评分」列的词表: ↑ / ↓ 直接对其评分。
+    const cardTarget = this.hoveredCardScoreTarget();
+    if (!cardTarget) return;
 
     e.preventDefault();
     e.stopPropagation();
-    this.adjustRowScore(view, hit.table, hit.row, hit.scoreCol, e.key === "ArrowUp" ? 1 : -1);
+    this.adjustCardEntryScore(cardTarget, delta);
+  }
+
+  findPendingScore(path, meta) {
+    const map = this.pendingTableScores?.get(path);
+    if (!map || !meta) return null;
+    for (const item of map.values()) {
+      if (metaMatches(item.meta, meta)) return item;
+    }
+    return null;
+  }
+
+  syncEntryScore(path, meta, score) {
+    const entries = this.fileEntries?.get(path);
+    if (!entries || !meta) return;
+    for (const entry of entries) {
+      if (entry.scoreMeta && metaMatches(entry.scoreMeta, meta)) {
+        entry.score = score;
+      }
+    }
+  }
+
+  syncDomScoreForMeta(path, meta, score) {
+    if (!meta || !this.app?.workspace?.getLeavesOfType) return;
+    for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+      const view = leaf.view;
+      if (view?.file?.path !== path || !view.containerEl) continue;
+      const scopeRoot = view.containerEl.querySelector?.(".markdown-preview-view, .markdown-source-view") || view.containerEl;
+      const allTables = Array.from(scopeRoot.querySelectorAll?.("table") || []);
+      for (let tIdx = 0; tIdx < allTables.length; tIdx++) {
+        const table = allTables[tIdx];
+        const scoreCol = findScoreColumn(table);
+        if (scoreCol < 0) continue;
+        let headerLine = -1;
+        const widget = findTableWidget(table);
+        if (widget) {
+          const cm = view?.editor?.cm;
+          if (cm && typeof widget.start === "number") {
+            try { headerLine = cm.state.doc.lineAt(widget.start).number - 1; } catch {}
+          }
+        }
+        const tableMatch = (headerLine >= 0 && meta.headerLine >= 0)
+          ? headerLine === meta.headerLine
+          : (meta.tableIndex >= 0 && tIdx === meta.tableIndex);
+        if (!tableMatch) continue;
+        const wordCol = wordColumnIndex(table);
+        const tbody = (table.tBodies && table.tBodies[0]) || table.querySelector?.("tbody");
+        const headerRow = table.querySelector?.("thead tr, tr");
+        const rows = tbody ? Array.from(tbody.children || []).filter((el) => el.tagName === "TR" && el !== headerRow) : [];
+        let matchedRow = null;
+        for (let rIdx = 0; rIdx < rows.length; rIdx++) {
+          const row = rows[rIdx];
+          const origIdx = typeof row._hdOrigIdx === "number" ? row._hdOrigIdx : rIdx;
+          const headword = cleanHeadword(cellMarkdown(row.cells?.[wordCol]));
+          if (origIdx === meta.origIdx && (!meta.headword || headword === meta.headword)) {
+            matchedRow = row;
+            break;
+          }
+        }
+        if (!matchedRow && meta.headword) {
+          matchedRow = rows.find((row) => cleanHeadword(cellMarkdown(row.cells?.[wordCol])) === meta.headword) || null;
+        }
+        if (!matchedRow) continue;
+        updateDomScoreCell(table, matchedRow, scoreCol, score);
+        if (this.tableSound?.settings?.sortTablesByScore && table.isConnected) {
+          sortTableByScore(table, true);
+        }
+      }
+    }
+  }
+
+  adjustCardEntryScore({ anchor, entry, path, meta }, delta) {
+    const pending = this.findPendingScore(path, meta);
+    const current = pending ? pending.score : clampScore(entry.score);
+    const key = cardScoreKey(path, meta);
+    const sameShown = this.scoreBadgeKey === key && this.scoreBadgeEl.classList.contains("is-visible");
+
+    if (this.scoreBadgeTable) {
+      this.releaseScoreAdjustLock(this.scoreBadgeTable, this.scoreBadgeDirty);
+      this.scoreBadgeTable = null;
+      this.scoreBadgeDirty = false;
+    }
+
+    // 与表格评分 / Memory Cards 一致: 第一下只展示当前分数, 弹窗显示期间再按才 ±1 分 (0–5)。
+    if (!sameShown) {
+      this.scoreBadgeRow = null;
+      this.scoreBadgeKey = key;
+      this.showCardScoreBadge(anchor, current, {});
+      return;
+    }
+
+    const next = clampScore(current + delta);
+    if (next === current) {
+      this.showCardScoreBadge(anchor, current, {
+        blocked: true,
+        hint: next === SCORE_MAX ? "已是最高分" : "已是最低分",
+      });
+      return;
+    }
+
+    entry.score = next;
+    this.syncEntryScore(path, meta, next);
+    this.syncDomScoreForMeta(path, meta, next);
+    this.queueTableScoreWrite(path, key, meta, next, null);
+    this.showCardScoreBadge(anchor, next, { changed: true, down: delta < 0 });
   }
 
   adjustRowScore(view, table, row, scoreCol, delta) {
@@ -269,6 +410,7 @@ class TableScoreEditMethods {
     // 与 Memory Cards 一致: 第一下只展示当前分数, 弹窗显示期间再按/再点才 ±1 分 (0–5)。
     if (!sameRowShown) {
       this.scoreBadgeRow = row;
+      this.scoreBadgeKey = null;
       this.scoreBadgeTable = table;
       this.showTableScoreBadge(row, current, {});
       return;
@@ -288,19 +430,18 @@ class TableScoreEditMethods {
     table._hdScoreAdjusting = true;
     this.scoreBadgeDirty = true;
     updateDomScoreCell(table, row, scoreCol, next);
+    this.syncEntryScore(path, meta, next);
     this.queueTableScoreWrite(path, row, meta, next, table);
     this.showTableScoreBadge(row, next, { changed: true, down: delta < 0 });
   }
 
-  showTableScoreBadge(row, score, { changed = false, down = false, blocked = false, hint = "" } = {}) {
+  renderScoreBadge(x, y, score, { changed = false, down = false, blocked = false, hint = "" } = {}) {
     const el = this.scoreBadgeEl;
     if (!el) return;
-    const wordCell = row.cells?.[wordColumnIndex(row.closest("table"))] || row.cells?.[0];
-    const rect = (wordCell || row).getBoundingClientRect();
-    const x = Math.min(window.innerWidth - 16, Math.max(56, rect.right - 8));
-    const y = Math.min(window.innerHeight - 36, Math.max(36, rect.top + rect.height / 2));
-    el.style.left = `${x}px`;
-    el.style.top = `${y}px`;
+    const clampedX = Math.min(window.innerWidth - 16, Math.max(56, x));
+    const clampedY = Math.min(window.innerHeight - 36, Math.max(36, y));
+    el.style.left = `${clampedX}px`;
+    el.style.top = `${clampedY}px`;
     this.scoreBadgeNumEl.textContent = String(score);
     this.scoreBadgeHintEl.textContent = hint;
     this.scoreBadgeHintEl.classList.toggle("is-hidden", !hint);
@@ -314,6 +455,22 @@ class TableScoreEditMethods {
 
     clearTimeout(this.scoreBadgeTimer);
     this.scoreBadgeTimer = setTimeout(() => this.hideTableScoreBadge(), SCORE_BADGE_HIDE_MS);
+  }
+
+  showCardScoreBadge(anchor, score, opts = {}) {
+    const tipRect = this.tip?.getBoundingClientRect ? this.tip.getBoundingClientRect() : null;
+    if (tipRect && tipRect.width > 0 && tipRect.height > 0) {
+      this.renderScoreBadge(tipRect.right - 12, tipRect.top + 24, score, opts);
+      return;
+    }
+    const rect = anchor?.getBoundingClientRect ? anchor.getBoundingClientRect() : { right: 120, top: 80, height: 24 };
+    this.renderScoreBadge(rect.right - 8, rect.top + rect.height / 2, score, opts);
+  }
+
+  showTableScoreBadge(row, score, opts = {}) {
+    const wordCell = row.cells?.[wordColumnIndex(row.closest("table"))] || row.cells?.[0];
+    const rect = (wordCell || row).getBoundingClientRect();
+    this.renderScoreBadge(rect.right - 8, rect.top + rect.height / 2, score, opts);
   }
 
   releaseScoreAdjustLock(table, dirty) {
@@ -333,15 +490,19 @@ class TableScoreEditMethods {
     const table = this.scoreBadgeTable;
     const dirty = this.scoreBadgeDirty;
     this.scoreBadgeRow = null;
+    this.scoreBadgeKey = null;
     this.scoreBadgeTable = null;
     this.scoreBadgeDirty = false;
     this.releaseScoreAdjustLock(table, dirty);
   }
 
-  queueTableScoreWrite(path, row, meta, score, table) {
+  queueTableScoreWrite(path, key, meta, score, table) {
     let map = this.pendingTableScores.get(path);
     if (!map) { map = new Map(); this.pendingTableScores.set(path, map); }
-    map.set(row, { meta, score, table });
+    for (const [existingKey, item] of map.entries()) {
+      if (existingKey !== key && metaMatches(item.meta, meta)) map.delete(existingKey);
+    }
+    map.set(key, { meta, score, table });
     clearTimeout(this.scoreSaveTimers.get(path));
     this.scoreSaveTimers.set(path, setTimeout(() => this.flushTableScores(path), SCORE_WRITE_DELAY_MS));
   }
@@ -397,6 +558,7 @@ class TableScoreEditMethods {
     this.flushAllTableScores();
     if (this.scoreBadgeTable) this.scoreBadgeTable._hdScoreAdjusting = false;
     this.scoreBadgeRow = null;
+    this.scoreBadgeKey = null;
     this.scoreBadgeTable = null;
     this.scoreBadgeDirty = false;
     this.scoreMouseDown = null;

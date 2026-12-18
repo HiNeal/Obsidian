@@ -539,6 +539,7 @@ class TooltipMethods {
     this.cancelHide();
     // Clear the previous card before any asynchronous lookup for the new content.
     this.stopListeningHover();
+    this.activeEntry = null;
     this.tip.hide();
     this.clearReadingHighlight();
     const scopeFile = this.fileFor(el);
@@ -612,6 +613,7 @@ class TooltipMethods {
       // 听力原文卡片: 词条来自本篇词表, 释义里的 **...** 是本篇最佳释义, 排到最前并加粗。
       this.renderMeaning(frontContextSense(definitionOnly(entry.decomp)), null, false, !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
+      this.activeEntry = entry;
       this.tip.show();
       this.position(el, anchor);
       if (resolved?.paths.length && this.tableSound?.settings?.listeningHoverAudio) {
@@ -684,6 +686,7 @@ class TooltipMethods {
     if (el.matches("tr.hd-row")) this.appendQuestionTypes(el);
     if (!this.tip.textContent.trim()) return this.hide();
     if (!isRow) {
+      this.activeEntry = entry;
       this.appendEntrySources(entry, path);
       this.highlightReadingOccurrence(el, path, occurrence);
     }
@@ -735,8 +738,13 @@ class TooltipMethods {
       const r1 = cell1.getBoundingClientRect();
       const r2 = cell2.getBoundingClientRect();
       const tableRect = row.closest(".hd-decomp-table, .hd-context-card, .hd-writing-example-table")?.getBoundingClientRect();
-      const left = tableRect ? tableRect.left : r1.left;
-      const width = tableRect ? tableRect.width : r2.right - r1.left;
+      const rawLeft = tableRect ? tableRect.left : r1.left;
+      const rawWidth = tableRect ? tableRect.width : r2.right - r1.left;
+      const maxWidth = window.innerWidth ? Math.max(0, window.innerWidth - pad * 2) : rawWidth;
+      const width = maxWidth > 0 ? Math.min(rawWidth, maxWidth) : rawWidth;
+      const left = window.innerWidth
+        ? Math.max(pad, Math.min(rawLeft, Math.max(pad, window.innerWidth - width - pad)))
+        : rawLeft;
 
       this.tip.style.width = `${width}px`;
       this.tip.style.maxWidth = `${width}px`;
@@ -872,6 +880,7 @@ class TooltipMethods {
     this.clearReadingHighlight();
     this.activeEl = null;
     this.activeCell = null;
+    this.activeEntry = null;
     this.tip.hide();
   }
 

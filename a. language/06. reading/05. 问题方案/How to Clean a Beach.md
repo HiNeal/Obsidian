@@ -18,7 +18,7 @@
 
 (I) After a short period of time, the Prestige spill <u>moved from</u> the emergency phase—<u>high profile</u>, high pressure—<u>to</u> a long-term ==painstaking== project. Cleaning the beaches, for example, was a huge task. At Carnota, one of the most heavily affected areas of Galicia, <u>dozens of</u> volunteers and soldiers <u>worked their way</u> along six kilometres of sand <u>on hands and knees</u>, <u>scraping up</u> <u>the small lumps of</u> solidified oil. At other beaches nearby, people ==sifted== the sand and combed seaside plants <u>by hand</u> to remove the oil and stop it becoming buried.
 
-(J) Once workers there had <u>done all they could</u>, ==stubborn== ==patches== still remained on rocks and in ==crevices==. A possibility was to move oily rocks down the beach into the ==surf== since this ==accelerates== the natural cleaning process, as can 'flushing'—i.e. pumping seawater over the shore and <u>sifting</u> the oil <u>out of</u> the run-off. But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage. The Galicians <u>were</u> then <u>faced with</u> perhaps their most difficult decision: when to stop. <u>As with</u> most such operations, this decision is usually taken by local ==politicians== <u>rather than</u> by ==environmentalists==.
+(J) Once workers there had <u>done all they could</u>, ==stubborn== ==patches== still remained on rocks and in ==crevices==. A possibility was to move oily rocks down the beach into the ==surf== since this ==accelerates== the natural cleaning process, as can 'flushing'—i.e. pumping seawater over the shore and <u>sifting</u> the oil <u>out of</u> the run-off. But as the coastline became cleaner, the clean-up started to cost more for progressively less reward and more environmental damage. The Galicians <u>were then faced with</u> perhaps their most difficult decision: when to stop. <u>As with</u> most such operations, this decision is usually taken by local ==politicians== <u>rather than</u> by ==environmentalists==.
 # 语块
 
 | 对象 | 释义 | 语块 | 评分 |
@@ -57,7 +57,7 @@
 | tip the balance in favour of ... | 使天平倾向于 ...; 使局势倒向 ... | the desire to safeguard the farm **tipped the balance in favour of** building tracks | 0 |
 | take ... into account | 把 ... 考虑在内 | Factors **taken into account** include possible environmental destruction | 0 |
 | be sent in | 被派往; 被调入 | heavy equipment **was sent in** to some polluted salt-marshes | 0 |
-| be faced with ... | 面临 ...; 面对 ... | The Galicians **were** then **faced with** perhaps their most difficult decision | 0 |
+| be faced with ... | 面临 ...; 面对 ... | The Galicians **were then faced with** perhaps their most difficult decision | 0 |
 | be treated with ... | 用 ... 处理 | oiled beaches **were treated with** 10,000 tonnes of chemical sprays | 0 |
 | be home to ... | 是 ... 的栖息地; 为 ... 所在地 | an oiled beach which **is home to** a breeding colony of seals or seabirds | 0 |
 | be likely to ... | 很可能 ...; 有可能 ... | oil on the surface of the beaches **was likely to** be washed into the pipe | 0 |

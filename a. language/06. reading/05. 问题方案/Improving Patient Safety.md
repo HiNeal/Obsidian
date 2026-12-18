@@ -2,7 +2,7 @@
 
 (A) One of the most ==prominent== <u>design issues</u> in ==pharmacy== is that of drug packages and the patient information ==leaflets== (PILs) included in them. Many ==pharmacists== <u>are concerned that</u> current designs are '<u>accidents waiting to happen</u>'. The UK government shares this concern and, in 2003, the National Patient Safety Agency created a new ==role==, <u>==appointing==</u> Colum Lowe, who has 14 years' experience ==as== a designer in the <u>private sector</u>, <u>as</u> head of design and <u>human factors</u>.
 
-(B) Packaging design in the ==pharmaceutical== industry is handled by either ==in-house== teams or external design agencies. For packaging design of <u>==over-the-counter== medicines</u>, which do not have to be ==dispensed== by a pharmacist but can be bought directly from a sales assistant, ==characteristics== such as ==attractiveness== and ==distinguishability== are important and so these <u>are</u> usually <u>==commissioned== from</u> an external design team. The marketing team prepares the <u>initial brief</u> and the designers <u>come up with</u> six or seven designs. Two or three of these <u>are</u> then <u>tested on</u> a consumer group. <u>In contrast</u>, most designs for <u>prescription-only products</u> are created in-house. <u>In some cases</u>, this may simply ==involve== the company's design team <u>applying the house design</u> and then <u>handing</u> it <u>over to</u> design engineers <u>rather than</u> testing the design on a consumer group. Clearly this process cannot <u>adequately address</u> the needs of <u>the wide variety of</u> patients using medication.
+(B) Packaging design in the ==pharmaceutical== industry is handled by either ==in-house== teams or external design agencies. For packaging design of <u>==over-the-counter== medicines</u>, which do not have to be ==dispensed== by a pharmacist but can be bought directly from a sales assistant, ==characteristics== such as ==attractiveness== and ==distinguishability== are important and so these <u>are usually ==commissioned== from</u> an external design team. The marketing team prepares the <u>initial brief</u> and the designers <u>come up with</u> six or seven designs. Two or three of these <u>are then tested on</u> a consumer group. <u>In contrast</u>, most designs for <u>prescription-only products</u> are created in-house. <u>In some cases</u>, this may simply ==involve== the company's design team <u>applying the house design</u> and then <u>handing</u> it <u>over to</u> design engineers <u>rather than</u> testing the design on a consumer group. Clearly this process cannot <u>adequately address</u> the needs of <u>the wide variety of</u> patients using medication.
 
 Design considerations
 
@@ -18,7 +18,7 @@ Design principles and guidelines
 
 Innovation
 
-(F) <u>On a positive note</u>, a recent innovation exhibition revealed several new designs. 'The ==popper==' <u>aims to</u> help ==arthritis== sufferers remove tablets from <u>blister packs</u>, and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) <u>aimed at</u> ==overcoming== the fact that many patients do not carry their ==medication== <u>due to</u> its <u>==prohibitive== size</u>. <u>The aim of</u> good design is to try to make things more user-friendly <u>as well as</u> safer. The guidelines in Information Design for Patient Safety <u>are</u> not <u>intended to</u> be <u>legally ==binding==</u>. ==Rather==, the book's purpose is to create a basic design standard and to <u>stimulate innovation</u>. <u>The challenge for</u> the pharmaceutical industry is to adopt such a standard.
+(F) <u>On a positive note</u>, a recent innovation exhibition revealed several new designs. 'The ==popper==' <u>aims to</u> help ==arthritis== sufferers remove tablets from <u>blister packs</u>, and 'Pluspoint' is an ==adrenaline== auto-injector (a device that allows ==diabetics== to inject themselves) <u>aimed at</u> ==overcoming== the fact that many patients do not carry their ==medication== <u>due to</u> its <u>==prohibitive== size</u>. <u>The aim of</u> good design is to try to make things more user-friendly <u>as well as</u> safer. The guidelines in Information Design for Patient Safety <u>are not intended to</u> be <u>legally ==binding==</u>. ==Rather==, the book's purpose is to create a basic design standard and to <u>stimulate innovation</u>. <u>The challenge for</u> the pharmaceutical industry is to adopt such a standard.
 # 语块
 
 | 对象 | 释义 | 语块 | 评分 |
@@ -52,10 +52,10 @@ Innovation
 | take ... into account | 把 ... 考虑在内; 顾及 ... | some designers **take** results from such studies **into account** | 0 |
 | be based on ... | 以 ... 为基础; 基于 ... | Many child-resistant packs **are based on** strength | 0 |
 | be known to ... | 被认为 ...; 众所周知会 ... | certain print styles **are known to** be more difficult to read than others | 0 |
-| be tested on ... | 在 ... 上进行测试 | Two or three of these **are** then **tested on** a consumer group | 0 |
-| be intended to ... | 旨在 ...; 本意是 ... | The guidelines in Information Design for Patient Safety **are** not **intended to** be legally binding | 0 |
+| be tested on ... | 在 ... 上进行测试 | Two or three of these **are then tested on** a consumer group | 0 |
+| be intended to ... | 旨在 ...; 本意是 ... | The guidelines in Information Design for Patient Safety **are not intended to** be legally binding | 0 |
 | be designed for ... | 为 ... 而设计; 针对 ... 设计 | packaging should **be designed for** moments such as these | 0 |
-| be commissioned from ... | 委托 ... 制作; 向 ... 定制 | these **are** usually **commissioned from** an external design team | 0 |
+| be commissioned from ... | 委托 ... 制作; 向 ... 定制 | these **are usually commissioned from** an external design team | 0 |
 | be concerned that ... | 担心 ...; 担忧 ... | Many pharmacists **are concerned that** current designs are 'accidents waiting to happen' | 0 |
 | be sceptical about ... | 对 ... 持怀疑态度 | Van der Waarde **is sceptical about** current legislation | 0 |
 | aim to ... | 旨在 ...; 力求 ... | 'The popper' **aims to** help arthritis sufferers remove tablets from blister packs | 0 |
