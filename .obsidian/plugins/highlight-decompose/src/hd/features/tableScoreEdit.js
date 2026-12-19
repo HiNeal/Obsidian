@@ -62,10 +62,12 @@ function resolveRowMeta(table, row, view) {
       origIdx = dataRows.indexOf(row);
     }
   }
+  const headerRow = table.querySelector("thead tr, tr");
+  const firstHeader = (headerRow?.cells?.[0]?.textContent || "").trim();
   const scopeRoot = table.closest(".markdown-preview-view, .markdown-source-view") || view?.containerEl;
   const allTables = scopeRoot ? Array.from(scopeRoot.querySelectorAll("table")) : [];
   const tableIndex = allTables.indexOf(table);
-  return { scoreCol, wordCol, headword, headerLine, tableIndex, origIdx };
+  return { scoreCol, wordCol, headword, headerLine, tableIndex, origIdx, firstHeader };
 }
 
 function updateDomScoreCell(table, row, scoreCol, score) {

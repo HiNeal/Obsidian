@@ -948,7 +948,7 @@ const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|=
 const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s)))).replace(/\\_/g, "_");
 
 // 释义行开头的词性标签, 单独成列显示
-const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
+const POS_RE = /^((?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
@@ -1103,11 +1103,11 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
  * 这样同一词性下的多条主义项文字起点对齐; 「•」子义项在右栏缩进一档。输入是 parseMeaning() 之后的文本。
  * 若提供例句 (按行与英意一一对应), 每条义项正下方紧跟对应例句。
  */
-const EN_POS = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
+const EN_POS = /^((?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
 
 function normPosTag(pos) {
   const p = (pos || "").toLowerCase().trim();
-  return p === "vt." || p === "vi." ? "v." : p;
+  return p === "vt." || p === "vi." || p === "vit." ? "v." : p;
 }
 
 /**
@@ -1213,7 +1213,7 @@ function phraseHtml(text) {
 /** Base「例子」列只取词头, 保留词形与顺序, 词性及后面的释义留在原文中。 */
 function exampleWords(text = "") {
   const words = [], seen = new Set();
-  const pos = /\s+(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
+  const pos = /\s+(?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
   for (const raw of multiline(text).split("\n")) {
     const line = plain(raw);
     if (!line) continue;

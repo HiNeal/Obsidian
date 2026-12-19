@@ -77,7 +77,7 @@
   "vocabColumn1": "word",
   "vocabColumn2": "zh",
   "vocabColumn3": "memory",
-  "sortTablesByScore": false,
+  "sortTablesByScore": true,
   "showListeningHighlights": false,
   "showReadingHighlights": false,
   "showListeningQuestionHighlights": false,

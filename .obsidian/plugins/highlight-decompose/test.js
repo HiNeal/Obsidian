@@ -1374,6 +1374,19 @@ function checkScoreSort() {
   check("按表头行号与 origIdx 精确定位行", locateScoreRow(mdLines, { headerLine: 1, origIdx: 1, headword: "deed" }), 4);
   check("按表序号定位第二张表", locateScoreRow(mdLines, { tableIndex: 1, origIdx: 0, headword: "act on" }), 8);
   check("外部插行偏移后按词头在同表就近兜底定位", locateScoreRow(mdLines, { headerLine: 1, origIdx: 0, headword: "deed" }), 4);
+  check("虚拟滚动导致 tableIndex 错位时跨表按词头兜底定位", locateScoreRow(mdLines, { tableIndex: 0, origIdx: 0, headword: "act on" }), 8);
+  check("外部编辑导致 headerLine 与 tableIndex 同时失效时跨表兜底定位", locateScoreRow(mdLines, { headerLine: 3, tableIndex: 0, origIdx: 0, headword: "act on" }), 8);
+  const dupLines = [
+    "| 对象 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| act | 行动 | an **act** | 0 |",
+    "",
+    "| 单词 | 音标 | 释义 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| act | /ækt/ | v. 行动 | 1 |",
+  ];
+  check("多表存在同名词头时按首列表头消歧定位", locateScoreRow(dupLines, { tableIndex: 9, origIdx: 0, headword: "act", firstHeader: "单词" }), 6);
+  check("多表存在同名词头且无法消歧时拒绝误改返回 -1", locateScoreRow(dupLines, { tableIndex: 9, origIdx: 0, headword: "act" }), -1);
   check("词头不存在时拒绝误改返回 -1", locateScoreRow(mdLines, { headerLine: 1, origIdx: 99, headword: "missing" }), -1);
   check("改写评分格保留转义竖线与其余列", rewriteScoreLine(mdLines[3], 2, 4), "| act | v. 做事 \\| 行动 | 4 |");
   check("评分值自动夹紧在 0–5", [rewriteScoreLine(mdLines[4], 2, 9), rewriteScoreLine(mdLines[4], 2, -2)], ["| deed | n. 行为 | 5 |", "| deed | n. 行为 | 0 |"]);

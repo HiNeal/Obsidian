@@ -4,9 +4,9 @@
 
 A     It took at least 3,000 years for humans to learn how to ==domesticate== the wild tomato and ==cultivate== it for food. Now two separate teams in Brazil and China have done it <u>all over again</u> in less than three years. And they have done it better <u>in some ways</u>, as the re-domesticated tomatoes are more ==nutritious== than the ones we eat <u>at present</u>.
 
-This ==approach== <u>relies on</u> the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, <u>allowing</u> genetic material <u>to</u> be added, ==removed== or ==altered==. The technique could <u>not only</u> improve existing crops, <u>but</u> could <u>also</u> be used to <u>turn</u> thousands of wild plants <u>into</u> useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with <u>a relative of</u> the tomato called the groundcherry.
+This ==approach== <u>relies on</u> the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, <u>allowing</u> genetic material <u>to</u> be added, ==removed== or ==altered==. The technique could <u>not only</u> improve existing crops, <u>but could also</u> be used to <u>turn</u> thousands of wild plants <u>into</u> useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with <u>a relative of</u> the tomato called the groundcherry.
 
-This ==fast-track== domestication could help make the world's food ==supply== healthier and far more <u>resistant to</u> diseases, such as the rust fungus ==devastating== wheat crops.
+This ==fast-track== domestication could help make the world's food ==supply== healthier and far more <u>resistant to</u> diseases, such as the <u>rust fungus</u> ==devastating== wheat crops.
 
 ‘This could ==transform== what we eat,' says Jorg Kudla at the University of Munster in Germany, a member of the Brazilian team. 'There are 50,000 ==edible== plants in the world, but 90 percent of our energy comes from just 15 crops.'
 
@@ -16,11 +16,11 @@ B     Wild tomatoes, which <u>are native to</u> the Andes region in South Ame
 
 But every time a single plant with a mutation is taken from a larger population for breeding, much <u>genetic diversity</u> is lost. And sometimes the desirable mutations <u>come with</u> less desirable traits. For instance, the tomato ==strains== grown for supermarkets have lost much of their ==flavour==.
 
-By <u>comparing</u> the genomes of modern plants <u>to</u> those of their wild relatives, biologists have been <u>working out</u> what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes <u>from scratch</u> while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
+By <u>comparing</u> the ==genomes== of modern plants <u>to</u> those of their wild relatives, biologists have been <u>working out</u> what genetic changes occurred as plants were domesticated. The teams in Brazil and China have now used this knowledge to ==reintroduce== these changes <u>from scratch</u> while ==maintaining== or even ==enhancing== the desirable traits of wild strains.
 
 C     Kudla's team made six changes altogether. For instance, they <u>tripled the size</u> of fruit by editing a gene called FRUIT WEIGHT, and increased the number of tomatoes per ==truss== by editing another called MULTIFLORA.
 
-While the historical domestication of tomatoes ==reduced== <u>levels of</u> the red ==pigment== lycopene - <u>thought to</u> have potential <u>health benefits</u> - the team in Brazil <u>managed to</u> ==boost== it instead. The wild tomato has <u>twice as much</u> lycopene <u>as</u> cultivated ones; the newly domesticated one has five times as much.
+==While== the historical domestication of tomatoes ==reduced== <u>levels of</u> the <u>red pigment</u> lycopene - <u>thought to</u> have potential <u>health benefits</u> - the team in Brazil <u>managed to</u> ==boost== it instead. The wild tomato has <u>twice as much</u> lycopene <u>as</u> cultivated ones; the newly domesticated one has five times as much.
 
 ‘They are quite tasty,' says Kudla. 'A little bit ==strong==. And very ==aromatic==.'
 
