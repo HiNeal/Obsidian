@@ -30,13 +30,13 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| transport | v. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(运输, 运输舰); 强烈情感 | Make sure your **transport** costs | 0 |
+| transport | vt. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(运输, 运输舰); 强烈情感 | Make sure your **transport** costs | 0 |
 | ethnicities                                            | n. 种族(族群) | people of diverse cultural **ethnicities** | 1 |
 | impatient                                              | adj. 不耐烦的(急切的) | directors who become very **impatient** | 1 |
 | overwhelming                                           | adj. 压倒性的(强烈的) | found the pressure totally **overwhelming** | 1 |
 | essentials                                             | n. 必需品(要点) | Just the **essentials** will do                                                                       | 1 |
 | approval                                               | n. 批准(赞成) | obtain formal written **approval** | 1 |
-| wasting | v. 浪费(白费在, 未充分利用, 处理掉); 消瘦; 毁坏; 流逝<br><br>adj. 废弃的; 荒芜的<br><br>n. 浪费; 废物; 荒地 | this done without **wasting** any time | 0 |
+| wasting | vt. 浪费(白费在, 未充分利用, 处理掉); 消瘦; 毁坏; 流逝<br><br>adj. 废弃的; 荒芜的<br><br>n. 浪费; 废物; 荒地 | this done without **wasting** any time | 0 |
 | willing | adj. 愿意的(心甘情愿的) | attitude and being **willing** to do | 0 |
 | swift                                                  | adj. 迅速发生的(移动迅捷的)<br><br>adv. 迅速地<br><br>n. 雨燕 | maintain a **swift** working pace | 1 |
 
@@ -45,13 +45,13 @@
 | trainee                                                | n. 受训者 | working as a makeup **trainee**                                                                       | 1 |
 | catering                                               | n. 餐饮服务 | hot food and **catering** services | 1 |
 | portfolio                                              | n. 文件夹(作品集, 模特照片集); 投资组合(产品组合); 兼职组合式的; 部长职务 | important to build your **portfolio** | 1 |
-| prep                                                   | n. 准备工作(预习)<br><br>v. 准备 | help **prep** actors for stage | 1 |
+| prep                                                   | n. 准备工作(预习)<br><br>vb. 准备 | help **prep** actors for stage | 1 |
 | cleansed                                               | adj. 清洁过的(净化过的) | **cleansed** and moisturized their skin | 1 |
 | moisturized                                            | adj. 保湿的(滋润的) | cleansed and **moisturized** their skin | 1 |
 | continuity                                             | n. 连续性(稳定性, 连贯性); 场景连贯(串场解说) | ensure scene and prop **continuity** | 1 |
-| log                                                    | n. 原木; 航海日志(日志)<br><br>v. 记入日志(航行, 记录); 伐木 | take photos, **log** them digitally                                                                   | 1 |
-| reshoot                                                | v. 重拍<br><br>n. 重拍 | require an expensive film **reshoot** | 1 |
-| replicating                                            | v. 复制(重现) | mean **replicating** makeup months later                                                              | 1 |
+| log                                                    | n. 原木; 航海日志(日志)<br><br>vt. 记入日志(航行, 记录); 伐木 | take photos, **log** them digitally                                                                   | 1 |
+| reshoot                                                | vt. 重拍<br><br>n. 重拍 | require an expensive film **reshoot** | 1 |
+| replicating                                            | vb. 复制(重现) | mean **replicating** makeup months later                                                              | 1 |
 | extras                                                 | n. 额外费用(临时演员) | apply makeup to background **extras** | 1 |
 | flexible                                               | adj. 柔韧的(灵活的, 能变通的) | maintain a **flexible** working attitude | 1 |
 | expenses (travel expenses)                             | n. 费用(差旅费) | reimburse daily travel **expenses** incurred | 1 |

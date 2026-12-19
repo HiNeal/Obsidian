@@ -75,18 +75,18 @@
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | shared     | adj. 分摊的(共用的, 共有的, 被分享的)                                                                                                                        | garden that is **shared** by all  | 0   |
-| corner     | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>v. 使走投无路(缠住交谈); 垄断; 转弯                                                                              | wait on the street **corner**     | 0   |
-| garage | n. 车库(加油站)<br><br>v. 停入车库 | **garages** the corner from house | 0 |
+| corner     | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>vb. 使走投无路(缠住交谈); 垄断; 转弯                                                                              | wait on the street **corner**     | 0   |
+| garage | n. 车库(加油站)<br><br>vt. 停入车库 | **garages** the corner from house | 0 |
 | alarmed    | adj. 惊恐的                                                                                                                                        | the house is **alarmed**          | 0   |
 | intercom | n. 对讲机 | an **intercom** for visitors | 0 |
-| replaced   | v. 代替(更换旧物, 用替代者接替); 放回                                                                                                                         | have just been **replaced** after | 0   |
+| replaced   | vt. 代替(更换旧物, 用替代者接替); 放回                                                                                                                         | have just been **replaced** after | 0   |
 | opposite   | adj. 对面的; 相反的(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏                                                                      | **opposite** us is the bank       | 0   |
 | roundabout | n. 环岛; 旋转平台(旋转木马)<br><br>adj. 迂回的(拐弯抹角的)                                                                                                        | near the **roundabout**           | 0   |
 | turning    | n. 岔道; 车削(车屑)                                                                                                                                   | before the first **turning**      | 0   |
 | facilities | n. 设施 | the **facilities** aren't bad | 0 |
-| cross      | n. 十字形(叉号, 十字勋章); 十字架(基督十字架, 十字标志, 苦难); 杂种(混合体); 传中(交叉拳)<br><br>v. 穿过(越过, 跨界吸引); 交叉(使交叉, 信件错过); 画线(划线支票, 划掉, 删去); 画十字; 杂交(异花授粉)<br><br>adj. 生气的 | don't need to **cross** road      | 0   |
-| allot      | v. 分配                                                                                                                                           | is **allotted** a garage          | 0   |
-| tenant | n. 租户(不动产占有人)<br><br>v. 租住 | shared by all the **tenants** | 0 |
+| cross      | n. 十字形(叉号, 十字勋章); 十字架(基督十字架, 十字标志, 苦难); 杂种(混合体); 传中(交叉拳)<br><br>vb. 穿过(越过, 跨界吸引); 交叉(使交叉, 信件错过); 画线(划线支票, 划掉, 删去); 画十字; 杂交(异花授粉)<br><br>adj. 生气的 | don't need to **cross** road      | 0   |
+| allot      | vt. 分配                                                                                                                                           | is **allotted** a garage          | 0   |
+| tenant | n. 租户(不动产占有人)<br><br>vt. 租住 | shared by all the **tenants** | 0 |
 
 # 短语
 

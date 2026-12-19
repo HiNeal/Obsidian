@@ -57,31 +57,31 @@
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | pizza | n. 披萨 | how to make **pizza** | 0 |
-| mirror | n. 镜子(写照); 镜像站点<br><br>v. 映照; 反映; 投屏; 镜像备份(磁盘镜像) | to take a **mirror** | 0 |
+| mirror | n. 镜子(写照); 镜像站点<br><br>vt. 映照; 反映; 投屏; 镜像备份(磁盘镜像) | to take a **mirror** | 0 |
 | natural | adj. 自然的(天然的, 本白色的); 合乎情理的(天生有才的, 天生的, 自然不做作的); 亲生的; 本位音的; 尘世的<br><br>n. 天才(天生合适之物); 还原号(本位音, 白键); 本白色; 天然鱼饵<br><br>adv. 自然地 | made out of **natural** products | 0 |
 | shirt | n. 衬衫(运动衫, 队员身份) | or a **shirt** | 0 |
-| hammer | n. 锤子(锻锤机, 拍卖槌, 撞击部件); 链球(链球运动)<br><br>v. 锤击(猛敲, 猛击球); 猛烈抨击(彻底击败); 打压股价 | to use a **hammer** because | 0 |
+| hammer | n. 锤子(锻锤机, 拍卖槌, 撞击部件); 链球(链球运动)<br><br>vb. 锤击(猛敲, 猛击球); 猛烈抨击(彻底击败); 打压股价 | to use a **hammer** because | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | external                                          | adj. 外部的(外用的); 外来的(对外的, 校外的, 外接的)<br><br>n. 外观(表面特征) | Steynford College **external** course registration                                                    | 0 |
 | ringing                                           | adj. 声音响亮的(声明坚定明确的)<br><br>n. 鸣响 | **ringing** to inquire about classes | 0 |
-| leaflet                                           | n. 传单; 小叶(嫩叶)<br><br>v. 散发传单 | got a **leaflet** about them | 0 |
-| register                                          | n. 登记簿(花名册); 音域; 语域; 寄存器<br><br>v. 登记(注册, 入住登记, 寄挂号); 显示(记录到); 表露(流露, 察觉, 留下印象); 取得; 对准 | would like to **register** | 0 |
+| leaflet                                           | n. 传单; 小叶(嫩叶)<br><br>vb. 散发传单 | got a **leaflet** about them | 0 |
+| register                                          | n. 登记簿(花名册); 音域; 语域; 寄存器<br><br>vb. 登记(注册, 入住登记, 寄挂号); 显示(记录到); 表露(流露, 察觉, 留下印象); 取得; 对准 | would like to **register** | 0 |
 | extra                                             | adj. 额外的; 过分的<br><br>adv. 特别; 另外<br><br>n. 额外的东西(另收费项目, 临时演员) | an **extra** charge for ingredients | 0 |
-| charge                                            | v. 收费(记账); 指控(声称); 委托; 充电(蓄电, 装满, 充满); 冲锋(猛冲, 疾行)<br><br>n. 费用(债务); 指控; 负责(受照管者, 指示); 电荷(电量, 电能); 冲锋 | an extra **charge** for ingredients | 0 |
+| charge                                            | vb. 收费(记账); 指控(声称); 委托; 充电(蓄电, 装满, 充满); 冲锋(猛冲, 疾行)<br><br>n. 费用(债务); 指控; 负责(受照管者, 指示); 电荷(电量, 电能); 冲锋 | an extra **charge** for ingredients | 0 |
 | ingredients                                       | n. 原料; 成分 | pay for fresh **ingredients** | 0 |
 | fashionable                                       | adj. 时尚的(赶时髦的, 时尚人士常去的) | very **fashionable** at present | 0 |
-| massage                                           | n. 按摩<br><br>v. 按摩 | one on face **massage**                                                                               | 0 |
+| massage                                           | n. 按摩<br><br>vt. 按摩 | one on face **massage**                                                                               | 0 |
 | February                                          | n. 二月 | held on twenty-fourth of **February** | 0 |
 | wrinkles                                          | n. 皱纹 | rid of lines and **wrinkles** | 0 |
 | fabric                                            | n. 织物; 建筑结构(车身, 基本结构) | designs on silk **fabric** | 0 |
 | apron                                             | n. 围裙; 停机坪 | an **apron** if got one | 0 |
-| dye                                               | n. 染料<br><br>v. 染色(着色) | **dye** can stain your clothes | 0 |
-| stain                                             | v. 弄脏(易沾污, 玷污); 染色<br><br>n. 污渍(污点); 着色剂(染色剂) | dye can really **stain** clothes | 0 |
-| drill                                             | n. 钻头(牙钻); 操练(反复练习, 演习, 正确做法)<br><br>v. 钻孔(钻透, 钻井); 训练(操练, 反复教) | use an electric **drill** | 0 |
+| dye                                               | n. 染料<br><br>vt. 染色(着色) | **dye** can stain your clothes | 0 |
+| stain                                             | vb. 弄脏(易沾污, 玷污); 染色<br><br>n. 污渍(污点); 着色剂(染色剂) | dye can really **stain** clothes | 0 |
+| drill                                             | n. 钻头(牙钻); 操练(反复练习, 演习, 正确做法)<br><br>vb. 钻孔(钻透, 钻井); 训练(操练, 反复教) | use an electric **drill** | 0 |
 | shelf                                             | n. 架子; 岩架(大陆架) | a **shelf** to a wall | 0 |
-| enrol                                             | v. 注册(招募, 登记选民) | would like to **enrol** | 0 |
+| enrol                                             | vb. 注册(招募, 登记选民) | would like to **enrol** | 0 |
 
 # 短语
 

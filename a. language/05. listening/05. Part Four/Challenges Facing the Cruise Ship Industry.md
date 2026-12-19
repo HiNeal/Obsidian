@@ -29,11 +29,11 @@
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | pollution | n. 污染 | **Pollution**, for example | 0 |
-| tax | n. 税; 重负<br><br>v. 征税(缴税); 使负担沉重; 指责过错 | by imposing a **tax** which all | 0 |
+| tax | n. 税; 重负<br><br>vt. 征税(缴税); 使负担沉重; 指责过错 | by imposing a **tax** which all | 0 |
 | chocolate | n. 巧克力(巧克力糖, 热巧克力, 深棕色) | tourists, selling **chocolate**, which Belgium | 0 |
 | timing | n. 时机选择(时间点, 正时) | is control the **timing** of all | 0 |
-| cost | v. 价格为(使付出代价, 使花费很多); 估算费用<br><br>n. 费用(代价, 诉讼费) | survey showed that **cost** is also | 0 |
-| rules | n. 规则(原理); 统治; 常态; 尺子(细印刷线)<br><br>v. 统治(支配情感, 占主导地位, 最棒); 裁定; 在纸上画平行线; 行情处于某水平 | have lots of **rules** about what | 0 |
+| cost | vt. 价格为(使付出代价, 使花费很多); 估算费用<br><br>n. 费用(代价, 诉讼费) | survey showed that **cost** is also | 0 |
+| rules | n. 规则(原理); 统治; 常态; 尺子(细印刷线)<br><br>vb. 统治(支配情感, 占主导地位, 最棒); 裁定; 在纸上画平行线; 行情处于某水平 | have lots of **rules** about what | 0 |
 | diving       | n. 潜水; 跳水<br><br>adj. 俯冲的                                                                     | offer **diving** expeditions                   | 0   |
 | vegan | n. 纯素食者<br><br>adj. 纯素的 | **Vegan** dishes are standard | 0 |
 | wifi | n. 无线网络 | have to guarantee **wifi** | 0 |
@@ -41,7 +41,7 @@
 
 | 单词           | 释义                                                                                            | 语块                                             | 评分  |
 | :----------- | :-------------------------------------------------------------------------------------------- | :--------------------------------------------- | --- |
-| cruise       | v. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. **乘船游览**                                      | the **cruise** ship industry                   | 0   |
+| cruise       | vb. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. **乘船游览**                                      | the **cruise** ship industry                   | 0   |
 | overtourism  | n. 过度旅游                                                                                       | the effects of **overtourism**                 | 0   |
 | excessive    | adj. 过度的                                                                                      | **excessive** numbers of tourists              | 0   |
 | significant  | adj. 重要的; 有所表明的(意味深长的); 统计显著的                                                                 | cause **significant** problems                 | 0   |
@@ -51,11 +51,11 @@
 | spots        | n. 斑点(地点, 粉刺)                                                                                 | destroying the beauty **spots**                | 0   |
 | euros        | n. 欧元                                                                                         | only a couple of **euros**                     | 0   |
 | campaigners  | n. 活动家                                                                                        | many green **campaigners** think               | 0   |
-| deter        | v. 威慑阻止(防止)                                                                                   | it won't **deter** enough people               | 0   |
+| deter        | vb. 威慑阻止(防止)                                                                                   | it won't **deter** enough people               | 0   |
 | souvenirs    | n. 纪念品                                                                                        | and other **souvenirs**                        | 0   |
 | manageable   | adj. 易管理的                                                                                     | a more **manageable** level                    | 0   |
 | entries      | n. 参赛作品(条目, 进入)                                                                               | all cruise ship **entries** to the city's port | 0   |
-| measure      | v. 测量(尺寸为, 量尺寸, 量取); 评估(以…衡量, 达标, 打量)<br><br>n. 措施(议案); 计量单位(度量制, 定量, 量器); 程度(标志); 韵律(音步, 小节) | this **measure** does not go far enough        | 0   |
+| measure      | vt. 测量(尺寸为, 量尺寸, 量取); 评估(以…衡量, 达标, 打量)<br><br>n. 措施(议案); 计量单位(度量制, 定量, 量器); 程度(标志); 韵律(音步, 小节) | this **measure** does not go far enough        | 0   |
 | customers    | n. **顾客**; 某种类型的人                                                                             | appeal to younger **customers**                | 0   |
 | docked       | adj. 停靠的(靠港的)                                                                                 | keep their engines running while **docked**    | 0   |
 | décor        | n. 装饰(布置)                                                                                     | **décor** in these feels contemporary          | 0   |

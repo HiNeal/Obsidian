@@ -104,13 +104,13 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| specify | v. 明确指定(明确说明, 写入规格书) | I'd **specify** where | 0 |
+| specify | vt. 明确指定(明确说明, 写入规格书) | I'd **specify** where | 0 |
 | freely | adv. 自由地(不受限制地, 坦率地, 自愿地); 大量地 | likely to talk **freely** | 0 |
 | open questions | n. 开放式问题 | one or two **open questions** might give | 0 |
-| apply | v. 申请(求职); 适用(应用); 涂抹(运用); 致力 | it doesn't actually **apply** to them | 0 |
-| busy | adj. 忙碌的(专心的, 繁忙的, 占线的); 过于繁杂的<br><br>v. 忙于<br><br>n. 警察 | actually just too **busy** to work | 0 |
+| apply | vb. 申请(求职); 适用(应用); 涂抹(运用); 致力 | it doesn't actually **apply** to them | 0 |
+| busy | adj. 忙碌的(专心的, 繁忙的, 占线的); 过于繁杂的<br><br>vt. 忙于<br><br>n. 警察 | actually just too **busy** to work | 0 |
 | few | det. 少数的; 很少的<br><br>pron. 少数; 很少<br><br>n. 少数人(不列颠战役飞行员) | of just a **few** pieces | 0 |
-| dull | adj. 枯燥的; 暗淡的(阴沉的, 沉闷的, 隐隐的); 迟钝的<br><br>v. 使变钝 | It's so **dull** | 0 |
+| dull | adj. 枯燥的; 暗淡的(阴沉的, 沉闷的, 隐隐的); 迟钝的<br><br>vb. 使变钝 | It's so **dull** | 0 |
 | misleading | adj. 误导的 | information is either **misleading** or simply | 0 |
 | required | adj. 必需的(所需要的) | why it's a **required** textbook | 0 |
 | edition | n. 版本(版, 翻版); 发行量; 一期节目 | of a new **edition** | 0 |

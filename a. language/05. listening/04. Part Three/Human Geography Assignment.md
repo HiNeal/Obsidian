@@ -85,10 +85,10 @@ Right. So it looks as …
 | straightforward | adj. 简单的(坦率的) | quite **straightforward** to find | 0 |
 | fascinating | adj. 迷人的 | Yes, **fascinating**, wasn’t | 0 |
 | general | adj. 普遍的(综合性的, 通常适用的, 常规的); 概括的; 首席的<br><br>n. 将军(陆军或空军上将, 修会总会长) | was far too **general** and there | 0 |
-| manipulated | v. 熟练操作(编辑数据, 推拿检查); 操纵(篡改数据) | They’re sometimes deliberately **manipulated** for political | 0 |
+| manipulated | vt. 熟练操作(编辑数据, 推拿检查); 操纵(篡改数据) | They’re sometimes deliberately **manipulated** for political | 0 |
 | unemployment | n. 失业(失业人数或比例) | real issue is **unemployment** | 0 |
 | conference                                                | n. 专题大会(正式会议, 电话或视频会议); 行业联合会(体育联盟, 教会管理机构)<br><br>v. 参加会议 | like for **conferences**                                                                              | 0 |
-| budget                                                    | n. 预算(财政预算, 经费)<br><br>v. 编入预算(拨出)<br><br>adj. 廉价的 | costs that developers hadn’t **budgeted** | 0 |
+| budget                                                    | n. 预算(财政预算, 经费)<br><br>vb. 编入预算(拨出)<br><br>adj. 廉价的 | costs that developers hadn’t **budgeted** | 0 |
 | renewable | adj. 可续期的; 可再生的<br><br>n. 可再生能源 | depend entirely on **renewable** energy | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |

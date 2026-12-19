@@ -30,15 +30,15 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| cave | n. 洞穴<br><br>v. 探洞; 屈服 | such as a **cave** | 0 |
+| cave | n. 洞穴<br><br>vi. 探洞; 屈服 | such as a **cave** | 0 |
 | temple | n. 庙宇(耶路撒冷圣殿, 圣地); 太阳穴 | including a **temple** | 0 |
 | wood | n. 木材(木桶, 木杆, 木杆击球); 树林 | Objects crafted from **wood** were frequently | 0 |
 | medicine | n. 医学; 药物 | natural form of **medicine** and held | 0 |
-| weather | n. 天气(恶劣天气, 迎风的)<br><br>v. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | indicators of changing **weather** patterns | 0 |
+| weather | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | indicators of changing **weather** patterns | 0 |
 | mud | n. 泥; 诽谤 | such as **mud** | 0 |
 | legs | n. 腿(腿肉, 裤腿, 球的冲劲); 桌腿; 一段路程(一程航行, 一回合, 一棒); 分叉; 外野半场<br><br>v. 步行(逃跑) | referred to as **legs** | 0 |
 | vegetables | n. 蔬菜; 庸碌之人(植物人)<br><br>adj. 植物的 | greens and other **vegetables** | 0 |
-| skin | n. 皮肤(兽皮, 皮囊); 果皮(肠衣, 奶皮, 外壳); 皮肤主题<br><br>v. 剥皮(擦破); 诈骗; 长新皮 | issues affecting human **skin** | 0 |
+| skin | n. 皮肤(兽皮, 皮囊); 果皮(肠衣, 奶皮, 外壳); 皮肤主题<br><br>vt. 剥皮(擦破); 诈骗; 长新皮 | issues affecting human **skin** | 0 |
 | cooking | n. 烹饪(饭菜, 烹饪用的) | especially in **cooking** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
@@ -46,7 +46,7 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 | crucial | adj. 至关重要的, 关键性的 | at the **crucial** role | 0 |
 | aspect | n. **方面**, 层面; 样子, 外观, 外表; 朝向, 方位; (动词的)体(如表示动作等发生一次或多次, 已完成或正在进行) | mark on various **aspects** of human culture | 0 |
 | durability | n. 耐穿性, 耐用性 | to enhance their **durability** | 0 |
-| shift | n. 班, 轮班, 轮班工作时间; 轮班职工; **改变**, 转移, 转换, 变换; (计算机键盘或打字机上的)转换(键), 换挡(键); 直筒连衣裙<br><br>v. 转移, 挪动; 赶快, 快速移动; 改变, 转向; 改变观点(或态度, 做事方式等); 推卸, 转嫁(责任) | linked to **shifts** in atmospheric conditions | 0 |
+| shift | n. 班, 轮班, 轮班工作时间; 轮班职工; **改变**, 转移, 转换, 变换; (计算机键盘或打字机上的)转换(键), 换挡(键); 直筒连衣裙<br><br>vb. 转移, 挪动; 赶快, 快速移动; 改变, 转向; 改变观点(或态度, 做事方式等); 推卸, 转嫁(责任) | linked to **shifts** in atmospheric conditions | 0 |
 | indicator | n. **指示信号, 标志, 迹象**; 指示器, 指针; 转向灯, 方向灯 | making them reliable **indicators** | 0 |
 | insulation | n. 隔热, 隔音, 绝缘, 隔热(或隔音, 绝缘)材料 | to provide extra **insulation** and protection | 0 |
 | resilience | n. **快速恢复的能力, 适应能力**; 还原能力, 弹力 | testament to their **resilience** | 0 |

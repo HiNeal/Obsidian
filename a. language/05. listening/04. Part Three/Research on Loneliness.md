@@ -82,7 +82,7 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| designed | n. 设计图(设计, 构造); 图案; 意图<br><br>v. 设计(有意安排) | way cities are **designed** | 0 |
+| designed | n. 设计图(设计, 构造); 图案; 意图<br><br>vb. 设计(有意安排) | way cities are **designed** | 0 |
 | cancer                                                        | n. 癌症(恶性肿瘤); 毒瘤 | increase the risk of **cancer** | 0 |
 | conclusively                                                  | adv. 确凿地(决定性地) | support the hypothesis not **conclusively** | 0 |
 | useful | adj. 有用的(能干的) | theory’s not really **useful** when | 0 |
@@ -99,18 +99,18 @@
 | lifespans                                                     | n. 寿命 | due to longer average **lifespans** | 0 |
 | isolated                                                      | adj. 偏远的(孤立的, 个别的) | stop feeling so completely **isolated** | 0 |
 | opposite                                                      | adj. 对面的; 相反的(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏 | actually does the **opposite**                                                                        | 0 |
-| harm                                                          | n. 伤害(损坏, 危害)<br><br>v. 伤害(损坏, 对…不利) | does more good than **harm**                                                                          | 0 |
+| harm                                                          | n. 伤害(损坏, 危害)<br><br>vt. 伤害(损坏, 对…不利) | does more good than **harm**                                                                          | 0 |
 | flats                                                         | n. 公寓(平地, 平底鞋) | People living in **high flats**                                                                       | 0 |
 | plausible                                                     | adj. 貌似合理的(花言巧语的) | A more **plausible** explanation                                                                      | 0 |
 | cigarettes                                                    | n. 香烟 | harmful as smoking 15 **cigarettes** | 0 |
 | obesity                                                       | n. 肥胖 | health risks caused by **obesity** | 0 |
-| evidence                                                      | n. 证据(法律证据, 迹象)<br><br>v. 证明 | not sure there’s **enough evidence**                                                                  | 0 |
+| evidence                                                      | n. 证据(法律证据, 迹象)<br><br>vt. 证明 | not sure there’s **enough evidence**                                                                  | 0 |
 | dementia                                                      | n. 痴呆 | clinical research into severe **dementia** | 0 |
 | association                                                   | n. 协会; 联系(附属成员资格); 联想(联想活动, 共现) | no clear **association** between factors | 0 |
 | participant                                                   | n. 参与者 | feedback from study **participants** | 0 |
 | subjective                                                    | adj. 主观的(依赖意识存在的); 主格的<br><br>n. 主格 | participant feedback was too **subjective** | 0 |
-| sound                                                         | n. 声音(声响, 听觉范围); 配音(无线电广播, 音乐风格, 流行音乐); 印象; 探针; 海峡<br><br>v. 发声(鸣响示意, 发出警告, 发音); 听起来(给人某种印象); 测水深(测船舱积水深度); 试探询问(探询意见)<br><br>adj. 完好的(财务稳健的, 极好的); 合理的(可靠称职的); 睡眠酣畅的(睡得沉的); 严厉的<br><br>adv. 酣畅地 | data and methodology are **sound** | 0 |
-| evolve                                                        | v. 逐渐发展(进化); 释放 | idea that loneliness **evolved**                                                                      | 0 |
+| sound                                                         | n. 声音(声响, 听觉范围); 配音(无线电广播, 音乐风格, 流行音乐); 印象; 探针; 海峡<br><br>vb. 发声(鸣响示意, 发出警告, 发音); 听起来(给人某种印象); 测水深(测船舱积水深度); 试探询问(探询意见)<br><br>adj. 完好的(财务稳健的, 极好的); 合理的(可靠称职的); 睡眠酣畅的(睡得沉的); 严厉的<br><br>adv. 酣畅地 | data and methodology are **sound** | 0 |
+| evolve                                                        | vb. 逐渐发展(进化); 释放 | idea that loneliness **evolved**                                                                      | 0 |
 | motivated                                                     | adj. 积极的(有动机的) | highly **motivated** people cooperate well | 0 |
 | cooperation                                                   | n. 合作(配合, 合作社的组建与经营) | often depended on **group cooperation** | 0 |
 | neurons                                                       | n. 神经元 | a network of active **neurons** | 0 |

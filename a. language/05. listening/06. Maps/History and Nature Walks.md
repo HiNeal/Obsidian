@@ -28,18 +28,18 @@
 | :--- | :--- | :--- | --- |
 | signposts | n. 路标(指引)<br><br>v. 设路标(用路标指示) | there are clear **signposts** all along | 0 |
 | stones | n. 石头(铁石般, 石子, 石陨石); 石碑(宝石, 棋子, 排版台); 果核; 英石; 石灰色<br><br>v. 向…扔石头; 去核; 用石铺砌 | a pile of **stones** but it's | 0 |
-| lodge                                                         | n. 门房(狩猎小屋, 旅馆, 门卫室); 分会<br><br>v. 提出(寄存); 卡住; 寄宿(供人住宿); 吹倒 | a seventeenth century hunting **lodge**                                                               | 0 |
+| lodge                                                         | n. 门房(狩猎小屋, 旅馆, 门卫室); 分会<br><br>vb. 提出(寄存); 卡住; 寄宿(供人住宿); 吹倒 | a seventeenth century hunting **lodge**                                                               | 0 |
 | starting point | n. 起点(出发点) | down to the **starting point** | 0 |
 | north | n. 北方(北向, 天北极方向); 北部(英格兰北部, 美国北方, 发达国家); 北家<br><br>adj. 北边的(北风的); 北部的<br><br>adv. 向北; 高于 | directly to the **north** | 0 |
 | boundary | n. 边界(范围界限) | of the northern **boundary** | 0 |
-| corner | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>v. 使走投无路(缠住交谈); 垄断; 转弯 | in the southwest **corner** | 0 |
+| corner | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>vb. 使走投无路(缠住交谈); 垄断; 转弯 | in the southwest **corner** | 0 |
 | pony                                                          | n. 小马 | a field with **ponies**                                                                               | 0 |
 | via                                                           | prep. 经由(通过, 凭借) | reach the entrance **via** walkways | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | strenuous                                                     | adj. 费力的 | there are no **strenuous** climbs                                                                     | 0 |
-| trail                                                         | n. 踪迹(追踪线索); 拖垂部分; 乡间小路(专用路线, 滑雪道); 预告片<br><br>v. 拖在后面(蔓生垂挂); 疲惫缓行(声音渐弱); 追踪; 落后; 预先宣传 | hike along the coastal **trail** | 0 |
+| trail                                                         | n. 踪迹(追踪线索); 拖垂部分; 乡间小路(专用路线, 滑雪道); 预告片<br><br>vb. 拖在后面(蔓生垂挂); 疲惫缓行(声音渐弱); 追踪; 落后; 预先宣传 | hike along the coastal **trail** | 0 |
 | valley                                                        | n. 山谷; 屋面斜沟 | climb to top of **valley** | 0 |
 | engine                                                        | n. 发动机(动力); 火车头(消防车) | north of the **engine** house                                                                         | 0 |
 | mechanisation                                                 | n. 机械化 | the days before **mechanisation**                                                                     | 0 |

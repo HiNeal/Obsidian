@@ -15,14 +15,14 @@
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | methodology | n. 方法论 | focus on the **methodology** used | 0 |
-| joke | n. 笑话(恶作剧, 荒唐可笑的人或事)<br><br>v. 开玩笑 | precede laughter than a **joke** is | 0 |
+| joke | n. 笑话(恶作剧, 荒唐可笑的人或事)<br><br>vb. 开玩笑 | precede laughter than a **joke** is | 0 |
 | females | adj. 雌性的(女性的, 雌花的, 阴接头的)<br><br>n. 雌性动植物(女性) | **females** laugh one hundred | 0 |
 | diary | n. 日记(日程簿, 专栏) | note down in a **diary** instances | 0 |
-| signal | n. 信号(迹象, 导火索); 电信号; 信号机<br><br>v. 发信号(示意, 打转向灯, 预示)<br><br>adj. 显著的 | laughter is a **signal** we send | 0 |
-| end | n. 结尾(终止, 到此为止, 死亡); 末端(残余, 方面, 极端); 目的<br><br>v. 结束(止于, 以…告终, 最终落得) | occurs at the **end** of sentences | 0 |
+| signal | n. 信号(迹象, 导火索); 电信号; 信号机<br><br>vb. 发信号(示意, 打转向灯, 预示)<br><br>adj. 显著的 | laughter is a **signal** we send | 0 |
+| end | n. 结尾(终止, 到此为止, 死亡); 末端(残余, 方面, 极端); 目的<br><br>vb. 结束(止于, 以…告终, 最终落得) | occurs at the **end** of sentences | 0 |
 | emotion | n. 情感(感性) | which is based on **emotion** | 0 |
-| stress | n. 应力(应力值); 压力(压力源, 胁迫); 重视(重音)<br><br>v. 强调(重读); 施加压力; 使紧张(焦虑) | be associated with **stress** | 0 |
-| pain | n. 疼痛(精神痛苦, 讨厌的人或事); 苦心<br><br>v. 使痛苦(感到疼痛) | extent to which we feel **pain** | 0 |
+| stress | n. 应力(应力值); 压力(压力源, 胁迫); 重视(重音)<br><br>vb. 强调(重读); 施加压力; 使紧张(焦虑) | be associated with **stress** | 0 |
+| pain | n. 疼痛(精神痛苦, 讨厌的人或事); 苦心<br><br>vt. 使痛苦(感到疼痛) | extent to which we feel **pain** | 0 |
 | hormone | n. 激素(合成激素, 影响情绪的性激素) | release a certain **hormone** which makes | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |

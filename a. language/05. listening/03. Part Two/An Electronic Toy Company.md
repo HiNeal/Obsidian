@@ -31,7 +31,7 @@ Okay, now that's all I want to share with you today. Are there any questions?
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | period | n. 一段时间(时代, 地质纪, 课时); 周期(自转或公转周期, 函数周期); 月经; 句号(说完了); 元素周期<br><br>adj. 古时风格的 | in a short **period** | 0 |
-| introduce | v. 引进(引入物种, 介绍话题, 提出议案); 介绍认识; 插入; 作为开头(主持开场) | we've decided to **introduce** new electronic | 0 |
+| introduce | vt. 引进(引入物种, 介绍话题, 提出议案); 介绍认识; 插入; 作为开头(主持开场) | we've decided to **introduce** new electronic | 0 |
 | months | n. 月(一个月的时间, 四周) | here for six **months** | 0 |
 | goods | n. 商品或财物(货物, 真货) | for sending out **goods** | 0 |
 | paid | v. 向…付款(支付款项, 偿付债务或工资, 有利可图); 付出代价(给予应得之物); 给予关注或敬意(拜访)<br><br>n. 工资 | you won't get **paid** on time | 0 |

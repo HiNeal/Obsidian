@@ -46,8 +46,8 @@
 | :--- | :--- | :--- | --- |
 | denim | n. 牛仔布(牛仔服装) | fabric, the **denim**, was first made | 0 |
 | rivets | n. 铆钉(铆扣)<br><br>v. 铆接; 使固定(吸引住, 凝视) | manufacturer used copper **rivets** | 0 |
-| pair | n. 一对(一对人, 配偶, 并驾双马); 一副; 互惠缺席议员<br><br>v. 配对(交配); 安排互惠缺席; 蓝牙配对 | they had a **pair** | 0 |
-| style | n. 方式(风格, 文体, 作风); 外观(款式, 发型); 时髦(风度); 花柱<br><br>v. 设计(做发型); 称呼 | been out of **style** | 0 |
+| pair | n. 一对(一对人, 配偶, 并驾双马); 一副; 互惠缺席议员<br><br>vb. 配对(交配); 安排互惠缺席; 蓝牙配对 | they had a **pair** | 0 |
+| style | n. 方式(风格, 文体, 作风); 外观(款式, 发型); 时髦(风度); 花柱<br><br>vt. 设计(做发型); 称呼 | been out of **style** | 0 |
 | ads | n. 广告; 占先 | considered cutting out **ads** for designer | 0 |
 | tough | adj. 坚韧的(食物嚼不动的); 吃苦耐劳的(坚强的, 艰难的, 真不容易); 强硬的(活该的); 凶悍的(治安恶劣的)<br><br>n. 暴徒<br><br>v. 熬过难关 | comfortable and **tough** | 0 |
 | drawings | n. 素描(绘画); 抽奖 | had some step-by-step **drawings** to go | 0 |

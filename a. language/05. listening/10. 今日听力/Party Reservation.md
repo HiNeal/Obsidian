@@ -114,7 +114,7 @@
 | disco | n. 迪斯科舞厅(迪斯科音乐) | a **disco** would be best | 0 |
 | flowers | n. 花(花枝, 花期); 精华<br><br>v. 开花(催花); 繁荣 | prefer **flowers** to balloons | 0 |
 | congratulations | n. 祝贺; 庆贺 | **congratulations**, and then her name | 0 |
-| taxi | n. 出租车(水上出租, 小巴)<br><br>v. 滑行(使滑行); 乘出租车 | they'll need a **taxi** | 0 |
+| taxi | n. 出租车(水上出租, 小巴)<br><br>vi. 滑行(使滑行); 乘出租车 | they'll need a **taxi** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |

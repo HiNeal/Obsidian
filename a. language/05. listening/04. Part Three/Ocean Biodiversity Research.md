@@ -82,7 +82,7 @@
 | :--- | :--- | :--- | --- |
 | biodiversity                                         | n. 生物多样性 | learn about rich ocean **biodiversity** | 1 |
 | remotely                                             | adv. 远程地(远距离地); 丝毫 | everyone can work **remotely**                                                                        | 1 |
-| bombard                                              | v. 轰炸(连珠炮式质问, 用高速粒子轰击) | didn't **bombard** us with figures                                                                    | 1 |
+| bombard                                              | vt. 轰炸(连珠炮式质问, 用高速粒子轰击) | didn't **bombard** us with figures                                                                    | 1 |
 | invasive                                             | adj. 侵入性扩散的(侵犯隐私的, 医疗侵入性的) | article on **Invasive** Lionfish                                                                      | 1 |
 | microplastics                                        | n. 微塑料 | documentary on **microplastics**                                                                      | 1 |
 | pesticides                                           | n. 杀虫剂(农药) | It mentioned **pesticides** and plastic                                                               | 1 |

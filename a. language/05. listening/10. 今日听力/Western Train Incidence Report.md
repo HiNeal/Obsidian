@@ -90,7 +90,7 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| rack | n. 架子(效果器机架, 草料架); 齿条; 三角框; 鹿角; 肋排<br><br>v. 折磨; 放在架上; 齿条移动 | soft one on the **rack** | 0 |
+| rack | n. 架子(效果器机架, 草料架); 齿条; 三角框; 鹿角; 肋排<br><br>vt. 折磨; 放在架上; 齿条移动 | soft one on the **rack** | 0 |
 | 2 pockets | n. 两个口袋 | there are **two pockets** at the front | 0 |
 | leather | n. 皮革(皮衣); 擦光皮<br><br>v. 痛打(猛踢) | made up of **leather** | 0 |
 | notebook | n. 笔记本(笔记本电脑) | and my **notebook** were in it | 0 |
@@ -98,7 +98,7 @@
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | passenger | n. **乘客**, 旅客; 白吃饭的人, 闲散人员 | coach A is for smoking **passengers** | 0 |
-| buffet | n. 自助餐; (火车)饮食柜台, (车站)快餐部; **(火车)餐车**; 餐具柜<br><br>v. 打来打去, 推来搡去 | must be the **buffet** car | 0 |
+| buffet | n. 自助餐; (火车)饮食柜台, (车站)快餐部; **(火车)餐车**; 餐具柜<br><br>vt. 打来打去, 推来搡去 | must be the **buffet** car | 0 |
 
 # 短语
 

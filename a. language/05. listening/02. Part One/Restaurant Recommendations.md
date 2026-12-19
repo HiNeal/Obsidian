@@ -82,27 +82,27 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| fish                                                        | n. 鱼(鱼肉, 双鱼座); 怪人<br><br>v. 钓鱼(在…捕鱼); 摸索(套话, 捞出) | you really like **fish** dishes | 0 |
-| roof                                                        | n. 屋顶(顶部, 栖身之所); 最高限度<br><br>v. 给…盖屋顶(充当…的顶) | up on the **roof** terrace | 0 |
+| fish                                                        | n. 鱼(鱼肉, 双鱼座); 怪人<br><br>vb. 钓鱼(在…捕鱼); 摸索(套话, 捞出) | you really like **fish** dishes | 0 |
+| roof                                                        | n. 屋顶(顶部, 栖身之所); 最高限度<br><br>vt. 给…盖屋顶(充当…的顶) | up on the **roof** terrace | 0 |
 | Spanish                                                     | adj. 西班牙的或西班牙语的<br><br>n. 西班牙人; 西班牙语 | the food served is **Spanish** | 0 |
 | vegetarian                                                  | n. 素食者<br><br>adj. 素食的 | good choice of **vegetarian** dishes | 0 |
 | hotel                                                       | n. 旅馆(酒馆, 餐馆) | stay at that grand **hotel** | 0 |
 | reviews                                                     | n. 评论(评价, 复审) | had excellent **reviews** from newspapers | 0 |
 | local | adj. 本地的(市内电话的, 站站停的); 局部的(局部变量的, 本机的)<br><br>n. 当地人(附近的酒吧, 慢车, 工会分会) | likes cooking with **local** products | 0 |
-| average                                                     | n. 平均数(一般水平)<br><br>adj. 平均的(普通的, 典型的, 平庸的)<br><br>v. 平均为(求平均数, 平均分配, 平均得出) | I imagine they’d be **average**                                                                       | 0 |
+| average                                                     | n. 平均数(一般水平)<br><br>adj. 平均的(普通的, 典型的, 平庸的)<br><br>vt. 平均为(求平均数, 平均分配, 平均得出) | I imagine they’d be **average**                                                                       | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | birthday                                                    | n. 生日(出生之日, 诞辰纪念日) | celebrate my sister’s 30th **birthday**                                                               | 0 |
-| station                                                     | n. 车站(汽车站); 站所(军事基地, 邮政支局, 大牧场); 电台; 岗位<br><br>v. 驻扎 | short walk from the **station** | 0 |
-| drive                                                       | v. 驾驶(驱动, 驱使); 推动<br><br>n. 驾车出行; 动力 | prefer not to **drive** anywhere | 0 |
+| station                                                     | n. 车站(汽车站); 站所(军事基地, 邮政支局, 大牧场); 电台; 岗位<br><br>vt. 驻扎 | short walk from the **station** | 0 |
+| drive                                                       | vb. 驾驶(驱动, 驱使); 推动<br><br>n. 驾车出行; 动力 | prefer not to **drive** anywhere | 0 |
 | spectacular                                                 | adj. 壮观的(惊人的)<br><br>n. 盛大演出 | enjoy truly **spectacular** views | 0 |
 | formal                                                      | adj. 正式的(拘谨的, 书面的); 官方的(形式规范的); 形式上的(徒有形式的)<br><br>n. 晚礼服(正式舞会) | somewhere a bit less **formal**                                                                       | 0 |
 | reputation                                                  | n. 名声(名气) | got a great **reputation** already | 0 |
 | cinema                                                      | n. 电影院(电影业) | Right beside the **cinema**                                                                           | 0 |
-| share                                                       | n. 份额(共有产权份额, 应得或应承担份额, 贡献); 股份; 社交媒体分享<br><br>v. 分享(共用, 共有看法或特质, 向…倾诉) | order small dishes to **share** | 0 |
-| deposit                                                     | n. 银行存款; 定金(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>v. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | a **deposit** to book tables | 0 |
-| press                                                       | v. 按压(按, 捏, 挤); 熨平(压花, 榨取, 榨汁); 力陈(催促, 硬塞, 紧迫); 推举; 临时征用<br><br>n. 压力机(冲床); 印刷机(出版社); 新闻界(报道); 按压(人群, 紧逼防守); 推举 | receive extensive coverage in **press** | 0 |
+| share                                                       | n. 份额(共有产权份额, 应得或应承担份额, 贡献); 股份; 社交媒体分享<br><br>vb. 分享(共用, 共有看法或特质, 向…倾诉) | order small dishes to **share** | 0 |
+| deposit                                                     | n. 银行存款; 定金(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>vt. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | a **deposit** to book tables | 0 |
+| press                                                       | vb. 按压(按, 捏, 挤); 熨平(压花, 榨取, 榨汁); 力陈(催促, 硬塞, 紧迫); 推举; 临时征用<br><br>n. 压力机(冲床); 印刷机(出版社); 新闻界(报道); 按压(人群, 紧逼防守); 推举 | receive extensive coverage in **press** | 0 |
 | memorable                                                   | adj. 难忘的 | a **memorable** place for celebrations | 0 |
 | sourced                                                     | adj. 来源于…的(采购的) | **sourced within a short distance** | 0 |
 | portions                                                    | n. 份(部分) | serve dishes with **tiny portions** | 0 |

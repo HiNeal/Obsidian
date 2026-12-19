@@ -92,12 +92,12 @@
 
 | 答案词             | 释义                                                                       | 语块                                              | 评分  |
 | :-------------- | :----------------------------------------------------------------------- | :---------------------------------------------- | --- |
-| weather     | n. 天气(恶劣天气, 迎风的)<br><br>v. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | talk about the local **weather**                | 1   |
+| weather     | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | talk about the local **weather**                | 1   |
 | safety      | n. 安全(防护用的)                                                              | know everything about **safety**                | 1   |
-| discount    | n. 折扣(贴现率)<br><br>v. 打折(降价出售, 贴现); 不予考虑                                  | There's a **discount** for members              | 1   |
+| discount    | n. 折扣(贴现率)<br><br>vt. 打折(降价出售, 贴现); 不予考虑                                  | There's a **discount** for members              | 1   |
 | dictionary  | n. 词典(专科辞典, 词库)                                                          | a **dictionary** explaining sailing terminology | 1   |
-| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>v. 发证书                                 | course completion earns a **certificate**       | 1   |
-| towel       | n. 毛巾; 卫生巾<br><br>v. 用毛巾擦                                                | bring a clean dry **towel**                     | 1   |
+| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>vt. 发证书                                 | course completion earns a **certificate**       | 1   |
+| towel       | n. 毛巾; 卫生巾<br><br>vt. 用毛巾擦                                                | bring a clean dry **towel**                     | 1   |
 | café / cafe | n. 咖啡馆                                                                   | there a **café** on site                        | 1   |
 | videos      | n. 视频; 录像                                                                | watch training **videos**                       | 1   |
 | lockers     | n. 储物柜                                                                   | wondering if there are **lockers**              | 1   |

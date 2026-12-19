@@ -88,8 +88,8 @@
 | nineteen | num. 十九 | I'll be **nineteen** by then | 0 |
 | 985 | num. 九百八十五 | total of **nine hundred and eighty-five** | 0 |
 | insurance | n. 保险(保险业, 保险费, 保险赔款); 防范措施 | pay for your own **insurance** | 0 |
-| police | n. 警察机关(警察, 执法机构)<br><br>v. 维持治安(监督规章或协议实施, 执行法律或条约) | checked by the **police** | 0 |
-| discount | n. 折扣(贴现率)<br><br>v. 打折(降价出售, 贴现); 不予考虑 | offer you a **discount** | 0 |
+| police | n. 警察机关(警察, 执法机构)<br><br>vt. 维持治安(监督规章或协议实施, 执行法律或条约) | checked by the **police** | 0 |
+| discount | n. 折扣(贴现率)<br><br>vt. 打折(降价出售, 贴现); 不予考虑 | offer you a **discount** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |

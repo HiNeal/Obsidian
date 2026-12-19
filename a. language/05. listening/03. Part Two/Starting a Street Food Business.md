@@ -31,17 +31,17 @@
 | ranges                                                 | n. 范围(炉灶, 山脉) | diverse menu **ranges** widely | 0 |
 | prepared | adj. 准备好的(预先制定的); 愿意的 | like seeing food **prepared** in front | 0 |
 | markets | n. 集市(市场); 市场(需求, 行情, 股市)<br><br>v. 推销(出售, 购物) | Food **markets**, on the other | 0 |
-| spot                                                   | n. 斑点(污点, 粉刺, 污名); 地点(特点, 名次, 节目时段); 少量; 现货<br><br>v. 发现(发掘, 观察记录, 保护); 使有斑点(薄薄覆盖); 下小雨; 借给(让) | secure a popular picnic **spot** | 0 |
+| spot                                                   | n. 斑点(污点, 粉刺, 污名); 地点(特点, 名次, 节目时段); 少量; 现货<br><br>vt. 发现(发掘, 观察记录, 保护); 使有斑点(薄薄覆盖); 下小雨; 借给(让) | secure a popular picnic **spot** | 0 |
 | hobs                                                   | n. 炉盘(灶台) | things like **hobs** and fridges                                                                      | 0 |
 | fridges                                                | n. 冰箱 | hobs and **fridges** second hand                                                                      | 0 |
 | second hand | adj. 二手的(卖二手货的); 间接的<br><br>adv. 以二手方式; 间接地 | hobs and fridges **second hand** | 0 |
 | reusable                                               | adj. 可重复使用的 | easily recyclable or **reusable**                                                                     | 0 |
 | attractive | adj. 有吸引力的(迷人的, 引人兴趣的, 引力的) | eat and look **attractive** or customers | 0 |
 | businesses                                             | n. 企业(商业) | support local commercial retail **businesses** | 0 |
-| balance | n. 平衡; 均衡(镇定, 音量平衡, 协调); 天平(天秤座); 优势; 余额(差额, 剩余)<br><br>v. 使平衡(保持平衡); 权衡(抵消, 使均衡); 结算(收支平衡) | Their work-life **balance** was non-existent | 0 |
-| profit | n. 利润; 益处<br><br>v. 获利(得益, 有益于) | to make a **profit** because | 0 |
+| balance | n. 平衡; 均衡(镇定, 音量平衡, 协调); 天平(天秤座); 优势; 余额(差额, 剩余)<br><br>vb. 使平衡(保持平衡); 权衡(抵消, 使均衡); 结算(收支平衡) | Their work-life **balance** was non-existent | 0 |
+| profit | n. 利润; 益处<br><br>vb. 获利(得益, 有益于) | to make a **profit** because | 0 |
 | vegetarian                                             | n. 素食者<br><br>adj. 素食的 | include more **vegetarian** food                                                                      | 0 |
-| queue                                                  | n. 队列; 队列数据<br><br>v. 排队(渴望); 排列 | standing in a long **queue**                                                                          | 0 |
+| queue                                                  | n. 队列; 队列数据<br><br>vb. 排队(渴望); 排列 | standing in a long **queue**                                                                          | 0 |
 | venue                                                  | n. 场所(审判地) | the ideal seaside event **venue** | 0 |
 | licence | n. 许可证(许可); 放纵(破格, 放荡, 借口) | need a special **licence** | 0 |
 

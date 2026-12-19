@@ -66,14 +66,14 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>v. 发证书 | participant with a **certificate** | 0 |
+| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>vt. 发证书 | participant with a **certificate** | 0 |
 | online | adj. 在线的(联网的)<br><br>adv. 通过网络(联机, 实时处理); 投入运行 | you must book **online** | 0 |
 | night | n. 夜晚(夜间间隔, 夜色, 夜幕降临); 晚间(特定活动之夜)<br><br>adv. 在夜间 | **Night** flights are avoided | 0 |
 | autumn | n. 秋天 | **Autumn** is the best | 0 |
 | thunderstorm | n. 雷暴 | conditions like a **thunderstorm** | 0 |
 | helmet | n. 头盔 | Wearing a **helmet** for safety | 0 |
-| age | n. 年龄(阶段, 老年); 时代(期, 很长时间)<br><br>v. 变老(显老, 陈化); 测定年代 | above the minimum **age** of nine | 0 |
-| stand | v. 站立(起立, 直立移动, 竖放); 位于(屹立不倒, 仍然有效, 停驻); 处于某状态(持某立场, 身高为, 有可能做); 经受(容忍); 参选<br><br>n. 立场(坚决抗争, 坚守); 支架(摊位, 展台, 演出台); 站立位置(出租车候客站, 证人席); 看台; 停止(巡演停演点) | They must also **stand** unassisted | 0 |
+| age | n. 年龄(阶段, 老年); 时代(期, 很长时间)<br><br>vb. 变老(显老, 陈化); 测定年代 | above the minimum **age** of nine | 0 |
+| stand | vb. 站立(起立, 直立移动, 竖放); 位于(屹立不倒, 仍然有效, 停驻); 处于某状态(持某立场, 身高为, 有可能做); 经受(容忍); 参选<br><br>n. 立场(坚决抗争, 坚守); 支架(摊位, 展台, 演出台); 站立位置(出租车候客站, 证人席); 看台; 停止(巡演停演点) | They must also **stand** unassisted | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

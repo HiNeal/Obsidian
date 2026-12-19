@@ -72,15 +72,15 @@
 | voucher                                                      | n. 代金券或优惠券(收据) | refunds – just a **voucher** | 0 |
 | window | n. 窗户(窗玻璃, 窗口, 橱窗); 信封透明窗; 视窗; 时机(发射窗口); 透射窗 | cabin with a **window** | 0 |
 | books | n. 书(著作, 卷, 剧本); 本子(账簿, 赌注登记簿); 一册<br><br>v. 预订(为…预订, 登记入住, 聘请); 记录违规者(给…出示黄牌); 突然离开(匆忙赶路) | to bring some **books** for them | 0 |
-| blanket                                                      | n. 毯子(厚层)<br><br>adj. 全面的<br><br>v. 覆盖(压低声音) | need to provide a **blanket** | 0 |
+| blanket                                                      | n. 毯子(厚层)<br><br>adj. 全面的<br><br>vt. 覆盖(压低声音) | need to provide a **blanket** | 0 |
 | dolphins | n. 海豚 | a lookout for **dolphins** | 0 |
 | Italian | adj. 意大利的或意大利语的<br><br>n. 意大利人; 意大利语 | found an **Italian** one | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| ferry                                                        | n. 渡船(定期运输服务)<br><br>v. 摆渡(短程或定期运送) | We went by **ferry**                                                                                  | 0 |
-| journey                                                      | n. 旅程(历程)<br><br>v. 旅行 | the **journey** feels like holiday | 0 |
-| refund | n. **退款**, 返还款, 偿还金额<br><br>v. 退还, 退(款), 偿付 | their policy to give **refunds** | 0 |
+| ferry                                                        | n. 渡船(定期运输服务)<br><br>vt. 摆渡(短程或定期运送) | We went by **ferry**                                                                                  | 0 |
+| journey                                                      | n. 旅程(历程)<br><br>vi. 旅行 | the **journey** feels like holiday | 0 |
+| refund | n. **退款**, 返还款, 偿还金额<br><br>vt. 退还, 退(款), 偿付 | their policy to give **refunds** | 0 |
 | kennels                                                      | n. 狗舍; 犬只寄养所 | **kennels** on board are OK | 0 |
 | woodland                                                     | n. 林地 | beautiful gardens and ancient **woodland**                                                            | 0 |
 

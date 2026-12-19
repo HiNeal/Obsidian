@@ -29,15 +29,15 @@ Another possibility is a desert shrub grown in Mexico and Texas …
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | metal / metals                                                      | n. 金属 | One of these is **metal**                                                                             | 0 |
-| slow                                                                | adj. 慢的(动作迟缓的, 耗时长的, 不宜快行的); 走得慢的; 迟钝的; 冷清的(生意清淡的); 慢工的(静观式的)<br><br>adv. 缓慢地<br><br>v. 减速(放慢节奏) | commercial crop cultivation is **slow** | 0 |
-| demand                                                              | n. 强烈要求(迫切需求, 市场需求)<br><br>v. 强求(坚持要, 需要) | consumer **demand** for crops rises | 0 |
+| slow                                                                | adj. 慢的(动作迟缓的, 耗时长的, 不宜快行的); 走得慢的; 迟钝的; 冷清的(生意清淡的); 慢工的(静观式的)<br><br>adv. 缓慢地<br><br>vb. 减速(放慢节奏) | commercial crop cultivation is **slow** | 0 |
+| demand                                                              | n. 强烈要求(迫切需求, 市场需求)<br><br>vt. 强求(坚持要, 需要) | consumer **demand** for crops rises | 0 |
 | equator                                                             | n. 赤道(天体赤道) | regions located around the **equator** | 0 |
-| recycle                                                             | v. 回收利用(回流, 再用) | **recycle** discarded household materials properly | 0 |
+| recycle                                                             | vt. 回收利用(回流, 再用) | **recycle** discarded household materials properly | 0 |
 | fungus                                                              | n. 真菌(真菌感染) | a destructive plant parasitic **fungus** | 0 |
-| weather                                                             | n. 天气(恶劣天气, 迎风的)<br><br>v. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | vulnerable to extreme severe **weather** | 0 |
+| weather                                                             | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | vulnerable to extreme severe **weather** | 0 |
 | strong | adj. 强壮的(擅长的, 强有力的, 强大的); 坚固的(健壮的, 坚强的, 牢固的); 强烈的(鲜明的, 浓烈的, 浓的); 共计…人的; 强变化的 | anything like as **strong** | 0 |
 | roots                                                               | n. 根(根源, 根基) | extract compounds from plant **roots** | 0 |
-| soil                                                                | n. 土壤(国土); 粪便<br><br>v. 弄脏(排泄污染, 玷污) | they don't need rich **soil**                                                                         | 0 |
+| soil                                                                | n. 土壤(国土); 粪便<br><br>vt. 弄脏(排泄污染, 玷污) | they don't need rich **soil**                                                                         | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |

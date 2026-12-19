@@ -948,7 +948,7 @@ const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|=
 const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s)))).replace(/\\_/g, "_");
 
 // 释义行开头的词性标签, 单独成列显示
-const POS_RE = /^((?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
+const POS_RE = /^((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
@@ -1103,16 +1103,27 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
  * 这样同一词性下的多条主义项文字起点对齐; 「•」子义项在右栏缩进一档。输入是 parseMeaning() 之后的文本。
  * 若提供例句 (按行与英意一一对应), 每条义项正下方紧跟对应例句。
  */
-const EN_POS = /^((?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
+const EN_POS = /^((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
 
 function normPosTag(pos) {
   const p = (pos || "").toLowerCase().trim();
-  return p === "vt." || p === "vi." || p === "vit." ? "v." : p;
+  return p === "vt." || p === "vi." || p === "vb." ? "v." : p;
+}
+
+function enItemVerbPos(enBody) {
+  const m = (enBody || "").match(/^\[(I,\s*T|T,\s*I|T\s*\+\s*two objects|I|T|L)\]/i);
+  if (!m) return "v.";
+  const t = m[1].replace(/\s+/g, "").toUpperCase();
+  if (t === "I,T" || t === "T,I") return "vb.";
+  if (t === "I") return "vi.";
+  if (t === "T" || t.startsWith("T+")) return "vt.";
+  return "v.";
 }
 
 /**
  * 与 frontBestSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
  * 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+ * 支持中文将动词拆分为 vi./vt./vb. 多组而英意保持原词典单 v. 组顺序时的按标签精准对齐。
  */
 function frontBestEnglish(meaning, english, sentences = "") {
   if (!meaning || !english || !SENSE_MARK.test(meaning)) return { english, sentences };
@@ -1120,7 +1131,7 @@ function frontBestEnglish(meaning, english, sentences = "") {
     const pos = line.match(POS_RE)?.[1] ?? "";
     const body = pos ? line.slice(pos.length).trim() : line;
     const flags = splitSenses(body).map((s) => SENSE_MARK.test(s));
-    return { pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
+    return { rawPos: pos.toLowerCase(), pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
   });
   const hitZh = zhGroups.findIndex((g) => g.hasMark);
   if (hitZh < 0) return { english, sentences };
@@ -1153,7 +1164,36 @@ function frontBestEnglish(meaning, english, sentences = "") {
     return [...marked, ...rest];
   };
 
+  const reorderVerbByTags = (group) => {
+    const verbZgs = zhGroups.filter((z) => z.pos === "v." && z.hasMark);
+    if (!verbZgs.length) return group.items;
+    const markedIdx = new Set();
+    const hitPosSet = new Set();
+    for (const zg of verbZgs) {
+      hitPosSet.add(zg.rawPos);
+      const bucket = [];
+      group.items.forEach((it, k) => {
+        if (enItemVerbPos(it.enBody) === zg.rawPos) bucket.push(k);
+      });
+      zg.flags.forEach((f, k) => {
+        if (f && k < bucket.length) markedIdx.add(bucket[k]);
+      });
+    }
+    if (!markedIdx.size) return reorderItems(group, zhGroups[hitZh]?.flags);
+    const marked = group.items.filter((_, k) => markedIdx.has(k));
+    const samePosRest = group.items.filter((it, k) => !markedIdx.has(k) && hitPosSet.has(enItemVerbPos(it.enBody)));
+    const otherPosRest = group.items.filter((it, k) => !markedIdx.has(k) && !hitPosSet.has(enItemVerbPos(it.enBody)));
+    return [...marked, ...samePosRest, ...otherPosRest];
+  };
+
+  const zhVerbCount = zhGroups.filter((z) => z.pos === "v.").length;
+  const enVerbCount = enGroups.filter((g) => g.normPos === "v.").length;
+  const splitVerbMode = zhVerbCount > 1 && enVerbCount === 1;
+
   const reorderedGroups = enGroups.map((g, idx) => {
+    if (splitVerbMode && g.normPos === "v.") {
+      return { ...g, items: reorderVerbByTags(g) };
+    }
     const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find((z) => z.pos && z.pos === g.normPos));
     return { ...g, items: reorderItems(g, zg?.flags) };
   });
@@ -1213,7 +1253,7 @@ function phraseHtml(text) {
 /** Base「例子」列只取词头, 保留词形与顺序, 词性及后面的释义留在原文中。 */
 function exampleWords(text = "") {
   const words = [], seen = new Set();
-  const pos = /\s+(?:n|v|vit|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
+  const pos = /\s+(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
   for (const raw of multiline(text).split("\n")) {
     const line = plain(raw);
     if (!line) continue;
