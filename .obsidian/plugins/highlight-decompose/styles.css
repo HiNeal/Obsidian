@@ -83,6 +83,14 @@ body :is(.markdown-rendered, .cm-s-obsidian) u:not(table *, .cm-table-widget *, 
   font-weight: var(--font-medium);
 }
 
+/* 实时预览里 <u> 内嵌套 ==word== 转成的 <mark>, 保持与阅读视图一致的叠加高亮样式, 避免浏览器默认黄色 mark 底色。 */
+body .cm-s-obsidian u mark.hd-nested-highlight {
+  background-color: var(--text-highlight-bg);
+  color: var(--text-highlight, var(--text-normal));
+  border-radius: var(--radius-s);
+  padding: 1px 3px;
+}
+
 /* 「隐藏原文高亮底色」开关: 只把本篇表格已收录词的正文高亮底色设为透明, 不隐藏 ==;
    未收录的纯高亮(hd-plain-highlight)保持底色, 表格内高亮不受影响。 */
 body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-plain-highlight, .hd-plain-highlight *, :has(.hd-plain-highlight)) {
@@ -863,6 +871,7 @@ body .hd-tooltip.hd-tooltip :is(strong, b) { font-weight: 800; }
 body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) { font-weight: 800; color: var(--hd-peek-ink); }
 body .hd-tooltip.hd-tooltip .hd-meaning :is(strong, b) .hd-sense-lead { color: var(--hd-sense-lead); font-weight: 800; }
 body .hd-tooltip.hd-tooltip .hd-anchor :is(strong, b) { color: var(--hd-peek-ink); font-weight: 800; }
+body .hd-tooltip.hd-tooltip .hd-en-block :is(strong, b) { color: var(--hd-peek-ink); font-weight: 800; }
 body .hd-tooltip.hd-tooltip .hd-syn-pos { color: var(--hd-peek-ink-3); }
 body .hd-tooltip.hd-tooltip :is(.hd-anchor, .hd-synonyms, .hd-en-block)::before {
   display: block;

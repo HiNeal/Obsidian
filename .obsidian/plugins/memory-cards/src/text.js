@@ -193,23 +193,33 @@ const EN_POS = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|pr
 
 function normPosTag(pos) {
   const p = (pos || "").toLowerCase().trim();
-  return p === "vt." || p === "vi." ? "v." : p;
+  return p === "vt." || p === "vi." || p === "vb." ? "v." : p;
+}
+
+function verbTagToZhPos(enBody) {
+  const m = (enBody || "").match(/^\[([^\]]+)\]/);
+  if (!m) return "v.";
+  const t = m[1].replace(/\s+/g, "");
+  if (t === "I,T" || t === "T,I") return "vb.";
+  if (t === "I") return "vi.";
+  if (t === "T" || t.startsWith("T+")) return "vt.";
+  return "v.";
 }
 
 /**
  * 与 frontBestSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
- * 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+ * 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位, 同时返回每行是否命中(用于加粗)。
  */
 function frontBestEnglish(meaning, english, sentences = "") {
-  if (!meaning || !english || !SENSE_MARK.test(meaning)) return { english, sentences };
+  if (!meaning || !english || !SENSE_MARK.test(meaning)) return { english, sentences, marked: [] };
   const zhGroups = meaning.split("\n").map((l) => l.trim()).filter(Boolean).map((line) => {
     const pos = line.match(POS_RE)?.[1] ?? "";
     const body = pos ? line.slice(pos.length).trim() : line;
     const flags = splitSenses(body).map((s) => SENSE_MARK.test(s));
-    return { pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
+    return { rawPos: pos.toLowerCase().trim(), pos: normPosTag(pos), flags, hasMark: flags.some(Boolean) };
   });
   const hitZh = zhGroups.findIndex((g) => g.hasMark);
-  if (hitZh < 0) return { english, sentences };
+  if (hitZh < 0) return { english, sentences, marked: [] };
 
   const enLines = english.split("\n").map((l) => l.trim()).filter(Boolean);
   const hasEx = Boolean(sentences && sentences.trim());
@@ -218,30 +228,52 @@ function frontBestEnglish(meaning, english, sentences = "") {
   enLines.forEach((line, idx) => {
     const m = line.match(EN_POS);
     const exRaw = hasEx ? (exLines[idx] || "").replace(EN_POS, "").trim() : "";
-    const item = { enBody: m ? line.slice(m[0].length) : line, exBody: exRaw };
+    const item = { enBody: m ? line.slice(m[0].length) : line, exBody: exRaw, marked: false };
     if (m || !enGroups.length) {
       enGroups.push({ pos: m ? m[1] : "", normPos: normPosTag(m ? m[1] : ""), items: [item] });
     } else {
       enGroups[enGroups.length - 1].items.push(item);
     }
   });
-  if (!enGroups.length) return { english, sentences };
+  if (!enGroups.length) return { english, sentences, marked: [] };
 
   const pairPosMatch = zhGroups.length === enGroups.length
     && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
   let hitEn = pairPosMatch ? hitZh : enGroups.findIndex((g) => g.normPos && g.normPos === zhGroups[hitZh].pos);
   if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
 
-  const reorderItems = (group, flags) => {
-    if (!flags || !flags.some(Boolean)) return group.items;
-    const marked = group.items.filter((_, k) => Boolean(flags[k]));
-    const rest = group.items.filter((_, k) => !flags[k]);
-    return [...marked, ...rest];
+  const markGroupItems = (group, idx) => {
+    if (group.normPos === "v.") {
+      const zhVerbGroups = zhGroups.filter((z) => z.pos === "v.");
+      const hasVerbTags = group.items.some((it) => /^\[(?:I|T|L)\b/.test(it.enBody));
+      if (hasVerbTags && zhVerbGroups.length && zhVerbGroups.some((z) => z.rawPos !== "v.")) {
+        const subMap = {};
+        for (const zg of zhVerbGroups) {
+          const key = zg.rawPos || "v.";
+          subMap[key] = (subMap[key] || []).concat(zg.flags);
+        }
+        const subIdx = {};
+        return group.items.map((it) => {
+          const subPos = verbTagToZhPos(it.enBody);
+          const k = subIdx[subPos] || 0;
+          subIdx[subPos] = k + 1;
+          return { ...it, marked: Boolean(subMap[subPos]?.[k]) };
+        });
+      }
+      if (zhVerbGroups.length) {
+        const merged = zhVerbGroups.flatMap((z) => z.flags);
+        return group.items.map((it, k) => ({ ...it, marked: Boolean(merged[k]) }));
+      }
+    }
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find((z) => z.pos && z.pos === group.normPos));
+    return group.items.map((it, k) => ({ ...it, marked: Boolean(zg?.flags?.[k]) }));
   };
 
   const reorderedGroups = enGroups.map((g, idx) => {
-    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find((z) => z.pos && z.pos === g.normPos));
-    return { ...g, items: reorderItems(g, zg?.flags) };
+    const tagged = markGroupItems(g, idx);
+    const markedItems = tagged.filter((it) => it.marked);
+    const restItems = tagged.filter((it) => !it.marked);
+    return { ...g, items: markedItems.length ? [...markedItems, ...restItems] : tagged };
   });
   const ordered = hitEn >= 0
     ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
@@ -249,33 +281,41 @@ function frontBestEnglish(meaning, english, sentences = "") {
 
   const outEn = [];
   const outEx = [];
+  const outMarked = [];
   for (const g of ordered) {
     g.items.forEach((item, idx) => {
       const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
       outEn.push(prefix + item.enBody);
       if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+      outMarked.push(Boolean(item.marked));
     });
   }
-  return { english: outEn.join("\n"), sentences: hasEx ? outEx.join("\n") : "" };
+  return { english: outEn.join("\n"), sentences: hasEx ? outEx.join("\n") : "", marked: outMarked };
 }
 
 function englishHtml(text, sentences = "", meaning = "") {
+  let marked = [];
   if (meaning) {
     const ordered = frontBestEnglish(meaning, text, sentences);
     text = ordered.english;
     sentences = ordered.sentences;
+    marked = ordered.marked || [];
   }
   const exLines = sentences ? sentences.split("\n").map((l) => l.trim()) : [];
   const rows = [];
   const enLines = text.split("\n").map((l) => l.trim()).filter(Boolean);
   enLines.forEach((line, idx) => {
+    const isMarked = Boolean(marked[idx]);
     if (/^•/.test(line)) {
-      rows.push(`<span class="mc-en-pos"></span><div class="mc-en is-sub">${escapeHtml(line.replace(/^•\s*/, ""))}</div>`);
+      const inner = escapeHtml(line.replace(/^•\s*/, ""));
+      const content = isMarked ? `<strong class="mc-best">${inner}</strong>` : inner;
+      rows.push(`<span class="mc-en-pos"></span><div class="mc-en is-sub">${content}</div>`);
     } else {
       const m = line.match(EN_POS);
       const pos = m ? escapeHtml(m[1]) : "";
       const body = escapeHtml(m ? line.slice(m[0].length) : line);
-      rows.push(`<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${body}</div>`);
+      const content = isMarked ? `<strong class="mc-best">${body}</strong>` : body;
+      rows.push(`<span class="mc-en-pos is-main">${pos}</span><div class="mc-en is-main">${content}</div>`);
     }
     const rawEx = (exLines[idx] || "").replace(EN_POS, "").trim();
     if (rawEx && rawEx !== "-" && rawEx !== "—") {

@@ -859,6 +859,27 @@ function checkExampleColumn() {
   );
   check("多词性加粗义项重排英意并重挂词性前缀", multiRes.en, "n. a legal document<br>an act<br>v. transfer property");
   check("多词性加粗义项重排例句并重挂词性前缀", multiRes.examples, "n. The deeds are missing.<br>do a good deed<br>v. He deeded the house.");
+  check("多词性加粗义项返回对应英文命中标记", multiRes.marked, [true, false, false]);
+
+  const splitVerbRes = frontContextEnglish(
+    "n. 压力; 品系<br><br>vt. 损伤; **过度使用**; 过滤<br><br>vb. 尽力<br><br>vi. 用力推",
+    "n. pressure<br>type<br>v. [T] injure<br>[I, T] make an effort<br>[T] try to make something do more<br>[I] push hard<br>[T] pour food"
+  );
+  check("vt/vb/vi 分块动词按及物标签对齐并置顶", splitVerbRes.en.split("<br>")[0], "v. [T] try to make something do more");
+  check("vt/vb/vi 分块动词返回对应英文命中标记", splitVerbRes.marked, [true, false, false, false, false, false, false]);
+
+  const boldContainer = node();
+  TooltipMethods.prototype.renderEnglishBlock.call(
+    { highlightEnglishSense() {} },
+    multiRes.en,
+    boldContainer,
+    null,
+    multiRes.examples,
+    multiRes.marked
+  );
+  const boldBody = boldContainer.children[0].children[1];
+  check("命中英文义项在悬浮卡片中加粗渲染", boldBody.children[0].children[0].textContent, "a legal document");
+  check("未命中英文义项保持普通文本", typeof boldBody.children[2].children[0], "string");
 }
 checkExampleColumn();
 

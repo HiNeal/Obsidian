@@ -163,21 +163,31 @@ function frontContextSense(meaning) {
 
 function normContextPos(pos) {
   const p = (pos || "").toLowerCase().trim();
-  return p === "vt." || p === "vi." ? "v." : p;
+  return p === "vt." || p === "vi." || p === "vb." ? "v." : p;
+}
+
+function verbTagToZhPos(enBody) {
+  const m = (enBody || "").match(/^\[([^\]]+)\]/);
+  if (!m) return "v.";
+  const t = m[1].replace(/\s+/g, "");
+  if (t === "I,T" || t === "T,I") return "vb.";
+  if (t === "I") return "vi.";
+  if (t === "T" || t.startsWith("T+")) return "vt.";
+  return "v.";
 }
 
 // 与 frontContextSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
-// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
+// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位, 同时返回每行是否命中(用于加粗)。
 function frontContextEnglish(meaning, enText, examplesText = "") {
-  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText };
+  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText, marked: [] };
   const zhGroups = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean).map(line => {
     const pos = line.match(/^([a-z]+\.)\s+/i)?.[1] ?? "";
     const body = pos ? line.slice(pos.length).trim() : line;
     const flags = splitSenses(body).map(s => SENSE_MARK.test(s));
-    return { pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
+    return { rawPos: pos.toLowerCase().trim(), pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
   });
   const hitZh = zhGroups.findIndex(g => g.hasMark);
-  if (hitZh < 0) return { en: enText, examples: examplesText };
+  if (hitZh < 0) return { en: enText, examples: examplesText, marked: [] };
 
   const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
   const hasEx = Boolean(examplesText && examplesText.trim());
@@ -187,30 +197,52 @@ function frontContextEnglish(meaning, enText, examplesText = "") {
   enLines.forEach((line, idx) => {
     const pm = line.match(EN_POS);
     const exRaw = hasEx ? (exLines[idx] || "").replace(exPosLead, "").trim() : "";
-    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw };
+    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw, marked: false };
     if (pm || !enGroups.length) {
       enGroups.push({ pos: pm ? pm[1] : "", normPos: normContextPos(pm ? pm[1] : ""), items: [item] });
     } else {
       enGroups[enGroups.length - 1].items.push(item);
     }
   });
-  if (!enGroups.length) return { en: enText, examples: examplesText };
+  if (!enGroups.length) return { en: enText, examples: examplesText, marked: [] };
 
   const pairPosMatch = zhGroups.length === enGroups.length
     && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
   let hitEn = pairPosMatch ? hitZh : enGroups.findIndex(g => g.normPos && g.normPos === zhGroups[hitZh].pos);
   if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
 
-  const reorderItems = (group, flags) => {
-    if (!flags || !flags.some(Boolean)) return group.items;
-    const marked = group.items.filter((_, k) => Boolean(flags[k]));
-    const rest = group.items.filter((_, k) => !flags[k]);
-    return [...marked, ...rest];
+  const markGroupItems = (group, idx) => {
+    if (group.normPos === "v.") {
+      const zhVerbGroups = zhGroups.filter(z => z.pos === "v.");
+      const hasVerbTags = group.items.some(it => /^\[(?:I|T|L)\b/.test(it.enBody));
+      if (hasVerbTags && zhVerbGroups.length && zhVerbGroups.some(z => z.rawPos !== "v.")) {
+        const subMap = {};
+        for (const zg of zhVerbGroups) {
+          const key = zg.rawPos || "v.";
+          subMap[key] = (subMap[key] || []).concat(zg.flags);
+        }
+        const subIdx = {};
+        return group.items.map(it => {
+          const subPos = verbTagToZhPos(it.enBody);
+          const k = subIdx[subPos] || 0;
+          subIdx[subPos] = k + 1;
+          return { ...it, marked: Boolean(subMap[subPos]?.[k]) };
+        });
+      }
+      if (zhVerbGroups.length) {
+        const merged = zhVerbGroups.flatMap(z => z.flags);
+        return group.items.map((it, k) => ({ ...it, marked: Boolean(merged[k]) }));
+      }
+    }
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === group.normPos));
+    return group.items.map((it, k) => ({ ...it, marked: Boolean(zg?.flags?.[k]) }));
   };
 
   const reorderedGroups = enGroups.map((g, idx) => {
-    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === g.normPos));
-    return { ...g, items: reorderItems(g, zg?.flags) };
+    const tagged = markGroupItems(g, idx);
+    const markedItems = tagged.filter(it => it.marked);
+    const restItems = tagged.filter(it => !it.marked);
+    return { ...g, items: markedItems.length ? [...markedItems, ...restItems] : tagged };
   });
   const ordered = hitEn >= 0
     ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
@@ -218,14 +250,16 @@ function frontContextEnglish(meaning, enText, examplesText = "") {
 
   const outEn = [];
   const outEx = [];
+  const outMarked = [];
   for (const g of ordered) {
     g.items.forEach((item, idx) => {
       const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
       outEn.push(prefix + item.enBody);
       if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+      outMarked.push(Boolean(item.marked));
     });
   }
-  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "" };
+  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "", marked: outMarked };
 }
 
 function surfaceForm(text) {

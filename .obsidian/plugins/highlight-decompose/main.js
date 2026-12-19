@@ -1209,7 +1209,7 @@ function appendInline(parent, text) {
 }
 
 // 牛津英文释义块的词性行：`v. 主项`（词性与第一个主项同行）。
-const EN_POS = /^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abbr\.|comb\.|contr\.|inf\.|symbol\.)(?:\s+(.*))?$/;
+const EN_POS = /^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abbr\.|comb\.|contr\.|inf\.|symbol\.)(?:\s+(.*))?$/;
 
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
@@ -1231,7 +1231,7 @@ function chunkMatchesContext(entry, context) {
 // Article cards read the entry from the article's own table, where ==...== marks
 // this article's context sense: preserveHighlights === "context" keeps them as such.
 // false drops the marks (old annotation-driven cards pick their own sense).
-const MEANING_POS_RE = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
+const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
 
 // 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
 // 单义项行同样高亮其第一个释义; 跳过行首词性标签。
@@ -1363,10 +1363,10 @@ function normContextPos(pos) {
   return p === "vt." || p === "vi." || p === "vb." ? "v." : p;
 }
 
-function enItemVerbPos(enBody) {
-  const m = (enBody || "").match(/^\[(I,\s*T|T,\s*I|T\s*\+\s*two objects|I|T|L)\]/i);
+function verbTagToZhPos(enBody) {
+  const m = (enBody || "").match(/^\[([^\]]+)\]/);
   if (!m) return "v.";
-  const t = m[1].replace(/\s+/g, "").toUpperCase();
+  const t = m[1].replace(/\s+/g, "");
   if (t === "I,T" || t === "T,I") return "vb.";
   if (t === "I") return "vi.";
   if (t === "T" || t.startsWith("T+")) return "vt.";
@@ -1374,80 +1374,72 @@ function enItemVerbPos(enBody) {
 }
 
 // 与 frontContextSense 同步重排「英意」与「例句」: 按中文释义里的 **...** / ==...== 位置,
-// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位。
-// 支持中文将动词拆分为 vi./vt./vb. 多组而英意保持原词典单 v. 组顺序时的按标签精准对齐。
+// 将命中的词性组提到最前, 并将组内命中的义项及其对应例句排到该词性第一位, 同时返回每行是否命中(用于加粗)。
 function frontContextEnglish(meaning, enText, examplesText = "") {
-  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText };
+  if (!meaning || !enText || !SENSE_MARK.test(meaning)) return { en: enText, examples: examplesText, marked: [] };
   const zhGroups = meaning.split(/<br\s*\/?>/i).map(l => l.trim()).filter(Boolean).map(line => {
     const pos = line.match(/^([a-z]+\.)\s+/i)?.[1] ?? "";
     const body = pos ? line.slice(pos.length).trim() : line;
     const flags = splitSenses(body).map(s => SENSE_MARK.test(s));
-    return { rawPos: pos.toLowerCase(), pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
+    return { rawPos: pos.toLowerCase().trim(), pos: normContextPos(pos), flags, hasMark: flags.some(Boolean) };
   });
   const hitZh = zhGroups.findIndex(g => g.hasMark);
-  if (hitZh < 0) return { en: enText, examples: examplesText };
+  if (hitZh < 0) return { en: enText, examples: examplesText, marked: [] };
 
   const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
   const hasEx = Boolean(examplesText && examplesText.trim());
   const exLines = hasEx ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
-  const exPosLead = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
+  const exPosLead = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
   const enGroups = [];
   enLines.forEach((line, idx) => {
     const pm = line.match(EN_POS);
     const exRaw = hasEx ? (exLines[idx] || "").replace(exPosLead, "").trim() : "";
-    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw };
+    const item = { enBody: pm ? (pm[2] || "").trim() : line, exBody: exRaw, marked: false };
     if (pm || !enGroups.length) {
       enGroups.push({ pos: pm ? pm[1] : "", normPos: normContextPos(pm ? pm[1] : ""), items: [item] });
     } else {
       enGroups[enGroups.length - 1].items.push(item);
     }
   });
-  if (!enGroups.length) return { en: enText, examples: examplesText };
+  if (!enGroups.length) return { en: enText, examples: examplesText, marked: [] };
 
   const pairPosMatch = zhGroups.length === enGroups.length
     && zhGroups.every((zg, i) => !zg.pos || !enGroups[i].normPos || zg.pos === enGroups[i].normPos);
   let hitEn = pairPosMatch ? hitZh : enGroups.findIndex(g => g.normPos && g.normPos === zhGroups[hitZh].pos);
   if (hitEn < 0 && hitZh < enGroups.length) hitEn = hitZh;
 
-  const reorderItems = (group, flags) => {
-    if (!flags || !flags.some(Boolean)) return group.items;
-    const marked = group.items.filter((_, k) => Boolean(flags[k]));
-    const rest = group.items.filter((_, k) => !flags[k]);
-    return [...marked, ...rest];
-  };
-
-  const reorderVerbByTags = (group) => {
-    const verbZgs = zhGroups.filter(z => z.pos === "v." && z.hasMark);
-    if (!verbZgs.length) return group.items;
-    const markedIdx = new Set();
-    const hitPosSet = new Set();
-    for (const zg of verbZgs) {
-      hitPosSet.add(zg.rawPos);
-      const bucket = [];
-      group.items.forEach((it, k) => {
-        if (enItemVerbPos(it.enBody) === zg.rawPos) bucket.push(k);
-      });
-      zg.flags.forEach((f, k) => {
-        if (f && k < bucket.length) markedIdx.add(bucket[k]);
-      });
+  const markGroupItems = (group, idx) => {
+    if (group.normPos === "v.") {
+      const zhVerbGroups = zhGroups.filter(z => z.pos === "v.");
+      const hasVerbTags = group.items.some(it => /^\[(?:I|T|L)\b/.test(it.enBody));
+      if (hasVerbTags && zhVerbGroups.length && zhVerbGroups.some(z => z.rawPos !== "v.")) {
+        const subMap = {};
+        for (const zg of zhVerbGroups) {
+          const key = zg.rawPos || "v.";
+          subMap[key] = (subMap[key] || []).concat(zg.flags);
+        }
+        const subIdx = {};
+        return group.items.map(it => {
+          const subPos = verbTagToZhPos(it.enBody);
+          const k = subIdx[subPos] || 0;
+          subIdx[subPos] = k + 1;
+          return { ...it, marked: Boolean(subMap[subPos]?.[k]) };
+        });
+      }
+      if (zhVerbGroups.length) {
+        const merged = zhVerbGroups.flatMap(z => z.flags);
+        return group.items.map((it, k) => ({ ...it, marked: Boolean(merged[k]) }));
+      }
     }
-    if (!markedIdx.size) return reorderItems(group, zhGroups[hitZh]?.flags);
-    const marked = group.items.filter((_, k) => markedIdx.has(k));
-    const samePosRest = group.items.filter((it, k) => !markedIdx.has(k) && hitPosSet.has(enItemVerbPos(it.enBody)));
-    const otherPosRest = group.items.filter((it, k) => !markedIdx.has(k) && !hitPosSet.has(enItemVerbPos(it.enBody)));
-    return [...marked, ...samePosRest, ...otherPosRest];
+    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === group.normPos));
+    return group.items.map((it, k) => ({ ...it, marked: Boolean(zg?.flags?.[k]) }));
   };
-
-  const zhVerbCount = zhGroups.filter(z => z.pos === "v.").length;
-  const enVerbCount = enGroups.filter(g => g.normPos === "v.").length;
-  const splitVerbMode = zhVerbCount > 1 && enVerbCount === 1;
 
   const reorderedGroups = enGroups.map((g, idx) => {
-    if (splitVerbMode && g.normPos === "v.") {
-      return { ...g, items: reorderVerbByTags(g) };
-    }
-    const zg = pairPosMatch ? zhGroups[idx] : (idx === hitEn ? zhGroups[hitZh] : zhGroups.find(z => z.pos && z.pos === g.normPos));
-    return { ...g, items: reorderItems(g, zg?.flags) };
+    const tagged = markGroupItems(g, idx);
+    const markedItems = tagged.filter(it => it.marked);
+    const restItems = tagged.filter(it => !it.marked);
+    return { ...g, items: markedItems.length ? [...markedItems, ...restItems] : tagged };
   });
   const ordered = hitEn >= 0
     ? [reorderedGroups[hitEn], ...reorderedGroups.filter((_, idx) => idx !== hitEn)]
@@ -1455,14 +1447,16 @@ function frontContextEnglish(meaning, enText, examplesText = "") {
 
   const outEn = [];
   const outEx = [];
+  const outMarked = [];
   for (const g of ordered) {
     g.items.forEach((item, idx) => {
       const prefix = idx === 0 && g.pos ? `${g.pos} ` : "";
       outEn.push(prefix + item.enBody);
       if (hasEx) outEx.push(prefix + (item.exBody || "-"));
+      outMarked.push(Boolean(item.marked));
     });
   }
-  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "" };
+  return { en: outEn.join("<br>"), examples: hasEx ? outEx.join("<br>") : "", marked: outMarked };
 }
 
 function surfaceForm(text) {
@@ -1654,7 +1648,7 @@ function highlightsForDoc(doc) {
 // `#adj1` selects one main sense; `#n2.3` selects its third Chinese gloss.
 // `#1` counts main senses across POS-less lines.
 // It indexes the card's own Chinese block, so rewording a sense never breaks it.
-const POS_RE = "n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num";
+const POS_RE = "n|v|adj|adv|prep|conj|pron|int|det|num";
 function parseSenseId(value) {
   const m = String(value || "").trim().match(new RegExp(`^(?:zh)?#(${POS_RE})?(\\d+)(?:\\.(\\d+))?$`));
   return m ? { pos: m[1] || "", main: +m[2], sub: m[3] ? +m[3] : 0 } : null;
@@ -1718,7 +1712,7 @@ function readingSenseMatches(lines, gloss) {
   const id = parseSenseId(gloss);
   if (id) return senseIdMatches(lines, id);
   // Optional POS disambiguates repeated definitions: "v. 发布".
-  const tagged = gloss.match(/^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+(.+)$/);
+  const tagged = gloss.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+(.+)$/);
   const target = tagged ? tagged[2] : gloss;
   if (!target) return [];
   const hits = [], loose = [];
@@ -1751,11 +1745,11 @@ function readingSenseMatches(lines, gloss) {
 // characters with it (Dice score over character sets); the first one wins ties.
 function nearestSense(lines, gloss) {
   if (parseSenseId(gloss)) return null;
-  const target = new Set(String(gloss || "").replace(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num)\.\s*/, "").replace(/[的地]/g, ""));
+  const target = new Set(String(gloss || "").replace(/^(?:n|v|adj|adv|prep|conj|pron|int|det|num)\.\s*/, "").replace(/[的地]/g, ""));
   if (!target.size) return null;
   let best = null, bestScore = 0;
   for (const [lineIndex, text] of lines.entries()) {
-    const start = text.match(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num)\.\s*/)?.[0].length || 0;
+    const start = text.match(/^(?:n|v|adj|adv|prep|conj|pron|int|det|num)\.\s*/)?.[0].length || 0;
     for (const m of text.slice(start).matchAll(/[^;；,，()（）\s]+/g)) {
       const chars = new Set(m[0].replace(/[的地]/g, ""));
       const shared = [...chars].filter(c => target.has(c)).length;
@@ -1835,9 +1829,9 @@ module.exports = { questionBlanks, bindParaphrase, parseSenseId, parseEnglishSen
 const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
 const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines, sortTableByScore } = require("./columns");
-const { headerText, wordColumnIndex } = require("./dom");
+const { cellMarkdown, headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
-const { senseLeadRanges } = require("./reading");
+const { EN_POS, frontContextEnglish, senseLeadRanges } = require("./reading");
 const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 
 // 阅读、听力文章里的 `# 单词` / `# 短语` 表按 02. word / 03. phrase 的词表规则显示; 源码不变。
@@ -2018,6 +2012,19 @@ function vocabPlan(names, wordCol, settings) {
   };
 }
 
+function englishSlotLines(enCell, zhCell) {
+  const enMd = cellMarkdown(enCell);
+  const zhMd = zhCell ? cellMarkdown(zhCell) : "";
+  const ordered = zhMd ? frontContextEnglish(zhMd, enMd) : { en: enMd, marked: [] };
+  return ordered.en.split(/<br\s*\/?>/i).map((raw, i) => {
+    const line = raw.trim();
+    if (!ordered.marked?.[i] || !line) return inlineSegments(line);
+    const pm = line.match(EN_POS);
+    if (pm) return [{ text: `${pm[1]} `, bold: false, mark: false }, { text: pm[2] || "", bold: true, mark: false }];
+    return [{ text: line, bold: true, mark: false }];
+  });
+}
+
 function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
   const plan = vocabPlan(names, wordCol, settings);
   const visible = [wordCol, plan.zh, plan.third].filter((i) => i >= 0);
@@ -2042,7 +2049,10 @@ function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
     if (!cells[0] || cells[0].tagName !== "TD") continue;
     slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true, "chunk");
     if (cells[plan.zh]) cells[plan.zh].classList.toggle("hd-meaning-cell", plan.col2Source < 0);
-    slot(cells[plan.zh], plan.col2Source >= 0 ? slotLines(cells[plan.col2Source], plan.col2Kind) : null, false, plan.col2Kind || "");
+    const col2Lines = plan.col2Source >= 0
+      ? (plan.col2Kind === "en" ? englishSlotLines(cells[plan.col2Source], cells[plan.zh]) : slotLines(cells[plan.col2Source], plan.col2Kind))
+      : null;
+    slot(cells[plan.zh], col2Lines, false, plan.col2Kind || "");
     if (plan.third >= 0 && cells[plan.third]) {
       cells[plan.third].classList.toggle("hd-meaning-cell", plan.thirdKind === "zh");
       const display = slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], plan.thirdKind) : null, false, plan.thirdKind || "");
@@ -2178,7 +2188,7 @@ function frontMarkedSense(lines) {
 }
 
 // 词性前缀 (v. / n. / adj. 等) 套 .hd-meaning-pos, 颜色与卡片 .mc-pos (--mc-ink-3) 一致。
-const MEANING_POS_LEAD = /^(\s*)((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
+const MEANING_POS_LEAD = /^(\s*)((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
 function wrapLinePos(lineNodes) {
   const first = lineNodes[0];
   if (!first || first.nodeType !== 3) return;
@@ -2613,7 +2623,7 @@ function detailBlocks(text) {
 }
 
 // 释义列的不同词性之间空一行(`n. …<br><br>v. …`): 首个非音标块后面紧跟的词性块都属于释义。
-const POS_BLOCK = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.\s*/;
+const POS_BLOCK = /^(?:n|v|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.\s*/;
 function definitionOnly(text) {
   const blocks = detailBlocks(text);
   const start = blocks.findIndex(part => !/^\/[^/]+\/$/.test(part));
@@ -3155,6 +3165,80 @@ const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
 
+const NESTED_HIGHLIGHT_RE = /==([^=\n]+)==/g;
+
+// Obsidian 实时预览会把行内 HTML <u>...</u> 当作整体 widget 渲染, 内部嵌套的 ==word== 不会被二次解析。
+// 这里在 DOM 层把 <u> 内残留的 ==word== 转成 <mark>, 不改动笔记源码, 保留「单词 == / 短语 <u>」规范。
+function hydrateNestedHighlightsInUnderlines(root, { docText = "", ranges = [], getPos = null, decorateRange = null } = {}) {
+  if (!root || typeof root.querySelectorAll !== "function") return 0;
+  let count = 0;
+  for (const u of root.querySelectorAll("u")) {
+    if (u.closest?.("table, .cm-table-widget, pre, code, .internal-embed")) continue;
+    if (!u.textContent || !u.textContent.includes("==")) continue;
+    let uFrom = -1;
+    let uTo = -1;
+    if (typeof getPos === "function") {
+      try {
+        const pos = getPos(u);
+        if (typeof pos === "number" && pos >= 0) {
+          uFrom = pos;
+          const endIdx = docText ? docText.indexOf("</u>", pos) : -1;
+          uTo = endIdx >= 0 ? endIdx : pos + u.textContent.length + 16;
+        }
+      } catch (_) {}
+    }
+    const localRanges = uFrom >= 0 && ranges.length
+      ? ranges.filter(r => r.from >= uFrom && r.to <= uTo)
+      : [];
+    let rangeCursor = 0;
+    const textNodes = [];
+    const doc = u.ownerDocument || document;
+    const walker = doc.createTreeWalker(u, 4);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.nodeValue && n.nodeValue.includes("==")) textNodes.push(n);
+    }
+    for (const node of textNodes) {
+      const value = node.nodeValue || "";
+      NESTED_HIGHLIGHT_RE.lastIndex = 0;
+      let last = 0;
+      let m;
+      let frag = null;
+      while ((m = NESTED_HIGHLIGHT_RE.exec(value)) !== null) {
+        if (!frag) frag = doc.createDocumentFragment();
+        if (m.index > last) frag.appendChild(doc.createTextNode(value.slice(last, m.index)));
+        const inner = m[1];
+        const mark = doc.createElement("mark");
+        let matched = null;
+        for (let i = rangeCursor; i < localRanges.length; i++) {
+          if (localRanges[i].text === inner) {
+            matched = localRanges[i];
+            rangeCursor = i + 1;
+            break;
+          }
+        }
+        const meta = typeof decorateRange === "function" ? decorateRange(matched, inner) : null;
+        mark.className = meta?.className || "cm-highlight hd-passage-highlight hd-nested-highlight";
+        if (meta?.attributes) {
+          for (const [k, v] of Object.entries(meta.attributes)) {
+            if (v !== undefined && v !== null && v !== "") mark.setAttribute(k, String(v));
+          }
+        } else if (matched) {
+          mark.setAttribute("data-hd-highlight", String(matched.from));
+        }
+        mark.textContent = inner;
+        frag.appendChild(mark);
+        last = m.index + m[0].length;
+        count++;
+      }
+      if (frag) {
+        if (last < value.length) frag.appendChild(doc.createTextNode(value.slice(last)));
+        node.parentNode?.replaceChild(frag, node);
+      }
+    }
+  }
+  return count;
+}
+
 class ReadingWordMethods {
   setupReadingWords() {
     const { Decoration, ViewPlugin, EditorView, WidgetType } = require("@codemirror/view");
@@ -3186,18 +3270,80 @@ class ReadingWordMethods {
         this.libraryRevision = -1;
         this.highlightRanges = [];
         this.activeKey = "";
+        this.hydrateFrame = null;
+        this.slotMap = null;
         this.rebuild(view);
+        this.scheduleHydrate(view);
+      }
+      destroy() {
+        if (this.hydrateFrame !== null && typeof cancelAnimationFrame === "function") {
+          cancelAnimationFrame(this.hydrateFrame);
+          this.hydrateFrame = null;
+        }
+      }
+      scheduleHydrate(view) {
+        if (!this.live || !isInScope(this.path) || !view?.contentDOM) return;
+        if (this.hydrateFrame !== null) return;
+        const run = () => {
+          this.hydrateFrame = null;
+          if (!this.live || !isInScope(this.path) || !view?.contentDOM) return;
+          this.hydrateUnderlines(view);
+        };
+        if (typeof requestAnimationFrame === "function") {
+          this.hydrateFrame = requestAnimationFrame(run);
+        } else {
+          run();
+        }
+      }
+      hydrateUnderlines(view) {
+        const docText = view.state.doc.toString();
+        const ranges = this.highlightRanges.length ? this.highlightRanges : highlightsForDoc(view.state.doc);
+        const isReading = Boolean(readingNotePath(this.path));
+        hydrateNestedHighlightsInUnderlines(view.contentDOM, {
+          docText,
+          ranges,
+          getPos: node => view.posAtDOM(node),
+          decorateRange: (r) => {
+            if (!r) return null;
+            const isPlain = !r.para && !r.slot && (articleNotePath(this.path)
+              ? !plugin.hasReadingEntry(r.text, r.annotation, this.path) && !plugin.lookup(r.text, this.path, "", true)
+              : !r.annotation);
+            const classes = ["cm-highlight", "hd-passage-highlight", "hd-nested-highlight"];
+            if (r.question) classes.push("hd-question-highlight");
+            if (isPlain) classes.push("hd-plain-highlight");
+            const attributes = { "data-hd-highlight": String(r.from) };
+            if (r.para) {
+              classes.push("hd-para-word");
+              attributes["data-hd-para"] = r.para;
+            }
+            if (isReading && r.slot) {
+              const hasTable = Boolean(this.slotMap?.get(r.slot.name)?.length);
+              classes.push("hd-slot-word", hasTable ? "hd-slot-has-table" : "hd-slot-no-table");
+              attributes["data-hd-slot-name"] = r.slot.name;
+              if (r.slot.role) attributes["data-hd-slot-role"] = r.slot.role;
+            }
+            if (isReading && !r.para && !r.slot && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text)
+              && plugin.hasReadingEntry(r.text, r.annotation, this.path)) {
+              classes.push("hd-reading-word");
+            }
+            return { className: classes.join(" "), attributes };
+          },
+        });
       }
       update(update) {
         const path = update.state.field(editorInfoField, false)?.file?.path || "";
         const live = update.state.field(editorLivePreviewField, false);
         const revision = plugin.libraryRevision;
         const highlightRevision = plugin.highlightRevision || 0;
+        const metaChanged = path !== this.path || live !== this.live || revision !== this.libraryRevision
+          || highlightRevision !== this.highlightRevision;
         const selChanged = update.selectionSet && live && this.highlightRanges.length > 0
           && activeHighlightKey(this.highlightRanges, update.state.selection) !== this.activeKey;
-        if (update.docChanged || path !== this.path || live !== this.live || revision !== this.libraryRevision
-          || highlightRevision !== this.highlightRevision || selChanged) {
+        if (update.docChanged || metaChanged || selChanged) {
           this.rebuild(update.view);
+        }
+        if (live && isInScope(path) && (update.docChanged || update.viewportChanged || update.selectionSet || metaChanged)) {
+          this.scheduleHydrate(update.view);
         }
       }
       rebuild(view) {
@@ -3253,6 +3399,7 @@ class ReadingWordMethods {
           Decoration.mark({ class: "hd-para-word", attributes: { "data-hd-para": r.para } }).range(r.from + 2, r.to - 2));
         const slotRanges = ranges.filter(r => r.slot);
         const slotMap = slotRanges.length ? parseSlotTables(view.state.doc.toString()) : null;
+        this.slotMap = slotMap;
         const slots = slotRanges.map(r => {
           const hasTable = Boolean(slotMap?.get(r.slot.name)?.length);
           return Decoration.mark({
@@ -3299,8 +3446,14 @@ class ReadingWordMethods {
         const { editorInfoField } = require("obsidian");
         const editorPath = cm.state.field?.(editorInfoField, false)?.file?.path;
         if (editorPath && editorPath !== path) return null;
+        const all = highlightsForDoc(cm.state.doc);
+        const target = el.closest?.("[data-hd-highlight]") || el;
+        if (target?.dataset?.hdHighlight) {
+          const hit = all.find(r => String(r.from) === target.dataset.hdHighlight);
+          if (hit) return hit;
+        }
         const at = cm.posAtDOM(el);
-        return highlightsForDoc(cm.state.doc).find(r => r.from <= at && at < r.to) || null;
+        return all.find(r => r.from <= at && at < r.to) || null;
       } catch (_) { return null; }
     }
     const mark = el.closest("mark");
@@ -3338,6 +3491,10 @@ class ReadingWordMethods {
       // token boundaries). Highlight only spans inside that exact occurrence.
       for (const node of el.closest(".cm-editor").querySelectorAll(".hd-reading-word")) {
         try {
+          if (node.dataset.hdHighlight && String(occurrence.from) === node.dataset.hdHighlight) {
+            nodes.push(node);
+            continue;
+          }
           const at = cm.posAtDOM(node);
           if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
         } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
@@ -3356,7 +3513,7 @@ class ReadingWordMethods {
   }
 }
 
-module.exports = { ReadingWordMethods };
+module.exports = { ReadingWordMethods, hydrateNestedHighlightsInUnderlines };
 
 },
 "hd/features/tooltip": function (module, exports, require) {
@@ -3618,7 +3775,7 @@ class TooltipMethods {
   // 牛津英文释义：`v. 主项<br>&emsp;• 子项<br>主项<br>n. 主项`，不编号。
   // 整块是两列网格：左列词性，右列释义；所有词性的主项共用右列左对齐，子项圆点再缩进一级。
   // 若有「例句」列（与英意按 <br> 逐行一一对应），每条义项正下方紧跟对应例句。
-  renderEnglishBlock(enText, container, gloss = null, examplesText = "") {
+  renderEnglishBlock(enText, container, gloss = null, examplesText = "", markedLines = null) {
     const box = container.createDiv({ cls: "hd-en-block" });
     let body = null;
     const group = (pos) => {
@@ -3628,7 +3785,7 @@ class TooltipMethods {
     const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
     const exLines = examplesText ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
     const appendExamples = (idx) => {
-      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
+      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
       if (!rawEx || rawEx === "-" || rawEx === "—") return;
       const items = rawEx.split(/;\s+/).map(s => s.trim()).filter(Boolean);
       if (!items.length) return;
@@ -3636,12 +3793,14 @@ class TooltipMethods {
       for (const item of items) exBox.createDiv({ cls: "hd-en-example", text: item });
     };
     enLines.forEach((line, idx) => {
+      const isMarked = Boolean(markedLines && markedLines[idx]);
       const sub = line.match(/^•\s*(.+)$/);
       if (sub) {
         if (!body) group("");
         const item = body.createDiv({ cls: "hd-en-sub" });
         item.createSpan({ cls: "hd-en-bullet", text: "•" });
-        item.createSpan({ text: sub[1] });
+        if (isMarked) item.createEl("strong", { text: sub[1] });
+        else item.createSpan({ text: sub[1] });
         appendExamples(idx);
         return;
       }
@@ -3649,7 +3808,12 @@ class TooltipMethods {
       if (pos || !body) group(pos ? pos[1] : "");
       const text = pos ? pos[2] || "" : line;
       if (text) {
-        body.createDiv({ cls: "hd-en-main", text });
+        if (isMarked) {
+          const div = body.createDiv({ cls: "hd-en-main" });
+          div.createEl("strong", { text });
+        } else {
+          body.createDiv({ cls: "hd-en-main", text });
+        }
         appendExamples(idx);
       }
     });
@@ -4042,8 +4206,8 @@ class TooltipMethods {
     }
     this.appendSynonyms(entry.syn);
     if (enBlock) {
-      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "" };
-      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples);
+      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "", marked: [] };
+      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples, ordered.marked);
     }
     if (el.matches("tr.hd-row")) this.appendQuestionTypes(el);
     if (!this.tip.textContent.trim()) return this.hide();
@@ -4719,7 +4883,7 @@ function extractTargetWord(cell) {
   // 文件名，导致这类词条的音频永远查不到。整段丢弃。
   text = text.replace(/\([^)]*\)/g, " ");
   text = text.split(/[\u4e00-\u9fa5]/)[0];
-  text = text.split(/\b(n|v|adj|adv|prep|conj|pron|art|num|int|vb|vi|vt)\.\s*/i)[0];
+  text = text.split(/\b(n|v|adj|adv|prep|conj|pron|art|num|int|vi|vt)\.\s*/i)[0];
   text = text.replace(/[\*=_~`#]/g, "").trim();
   return text;
 }

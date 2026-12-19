@@ -3,6 +3,80 @@ const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
 
+const NESTED_HIGHLIGHT_RE = /==([^=\n]+)==/g;
+
+// Obsidian 实时预览会把行内 HTML <u>...</u> 当作整体 widget 渲染, 内部嵌套的 ==word== 不会被二次解析。
+// 这里在 DOM 层把 <u> 内残留的 ==word== 转成 <mark>, 不改动笔记源码, 保留「单词 == / 短语 <u>」规范。
+function hydrateNestedHighlightsInUnderlines(root, { docText = "", ranges = [], getPos = null, decorateRange = null } = {}) {
+  if (!root || typeof root.querySelectorAll !== "function") return 0;
+  let count = 0;
+  for (const u of root.querySelectorAll("u")) {
+    if (u.closest?.("table, .cm-table-widget, pre, code, .internal-embed")) continue;
+    if (!u.textContent || !u.textContent.includes("==")) continue;
+    let uFrom = -1;
+    let uTo = -1;
+    if (typeof getPos === "function") {
+      try {
+        const pos = getPos(u);
+        if (typeof pos === "number" && pos >= 0) {
+          uFrom = pos;
+          const endIdx = docText ? docText.indexOf("</u>", pos) : -1;
+          uTo = endIdx >= 0 ? endIdx : pos + u.textContent.length + 16;
+        }
+      } catch (_) {}
+    }
+    const localRanges = uFrom >= 0 && ranges.length
+      ? ranges.filter(r => r.from >= uFrom && r.to <= uTo)
+      : [];
+    let rangeCursor = 0;
+    const textNodes = [];
+    const doc = u.ownerDocument || document;
+    const walker = doc.createTreeWalker(u, 4);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.nodeValue && n.nodeValue.includes("==")) textNodes.push(n);
+    }
+    for (const node of textNodes) {
+      const value = node.nodeValue || "";
+      NESTED_HIGHLIGHT_RE.lastIndex = 0;
+      let last = 0;
+      let m;
+      let frag = null;
+      while ((m = NESTED_HIGHLIGHT_RE.exec(value)) !== null) {
+        if (!frag) frag = doc.createDocumentFragment();
+        if (m.index > last) frag.appendChild(doc.createTextNode(value.slice(last, m.index)));
+        const inner = m[1];
+        const mark = doc.createElement("mark");
+        let matched = null;
+        for (let i = rangeCursor; i < localRanges.length; i++) {
+          if (localRanges[i].text === inner) {
+            matched = localRanges[i];
+            rangeCursor = i + 1;
+            break;
+          }
+        }
+        const meta = typeof decorateRange === "function" ? decorateRange(matched, inner) : null;
+        mark.className = meta?.className || "cm-highlight hd-passage-highlight hd-nested-highlight";
+        if (meta?.attributes) {
+          for (const [k, v] of Object.entries(meta.attributes)) {
+            if (v !== undefined && v !== null && v !== "") mark.setAttribute(k, String(v));
+          }
+        } else if (matched) {
+          mark.setAttribute("data-hd-highlight", String(matched.from));
+        }
+        mark.textContent = inner;
+        frag.appendChild(mark);
+        last = m.index + m[0].length;
+        count++;
+      }
+      if (frag) {
+        if (last < value.length) frag.appendChild(doc.createTextNode(value.slice(last)));
+        node.parentNode?.replaceChild(frag, node);
+      }
+    }
+  }
+  return count;
+}
+
 class ReadingWordMethods {
   setupReadingWords() {
     const { Decoration, ViewPlugin, EditorView, WidgetType } = require("@codemirror/view");
@@ -34,18 +108,80 @@ class ReadingWordMethods {
         this.libraryRevision = -1;
         this.highlightRanges = [];
         this.activeKey = "";
+        this.hydrateFrame = null;
+        this.slotMap = null;
         this.rebuild(view);
+        this.scheduleHydrate(view);
+      }
+      destroy() {
+        if (this.hydrateFrame !== null && typeof cancelAnimationFrame === "function") {
+          cancelAnimationFrame(this.hydrateFrame);
+          this.hydrateFrame = null;
+        }
+      }
+      scheduleHydrate(view) {
+        if (!this.live || !isInScope(this.path) || !view?.contentDOM) return;
+        if (this.hydrateFrame !== null) return;
+        const run = () => {
+          this.hydrateFrame = null;
+          if (!this.live || !isInScope(this.path) || !view?.contentDOM) return;
+          this.hydrateUnderlines(view);
+        };
+        if (typeof requestAnimationFrame === "function") {
+          this.hydrateFrame = requestAnimationFrame(run);
+        } else {
+          run();
+        }
+      }
+      hydrateUnderlines(view) {
+        const docText = view.state.doc.toString();
+        const ranges = this.highlightRanges.length ? this.highlightRanges : highlightsForDoc(view.state.doc);
+        const isReading = Boolean(readingNotePath(this.path));
+        hydrateNestedHighlightsInUnderlines(view.contentDOM, {
+          docText,
+          ranges,
+          getPos: node => view.posAtDOM(node),
+          decorateRange: (r) => {
+            if (!r) return null;
+            const isPlain = !r.para && !r.slot && (articleNotePath(this.path)
+              ? !plugin.hasReadingEntry(r.text, r.annotation, this.path) && !plugin.lookup(r.text, this.path, "", true)
+              : !r.annotation);
+            const classes = ["cm-highlight", "hd-passage-highlight", "hd-nested-highlight"];
+            if (r.question) classes.push("hd-question-highlight");
+            if (isPlain) classes.push("hd-plain-highlight");
+            const attributes = { "data-hd-highlight": String(r.from) };
+            if (r.para) {
+              classes.push("hd-para-word");
+              attributes["data-hd-para"] = r.para;
+            }
+            if (isReading && r.slot) {
+              const hasTable = Boolean(this.slotMap?.get(r.slot.name)?.length);
+              classes.push("hd-slot-word", hasTable ? "hd-slot-has-table" : "hd-slot-no-table");
+              attributes["data-hd-slot-name"] = r.slot.name;
+              if (r.slot.role) attributes["data-hd-slot-role"] = r.slot.role;
+            }
+            if (isReading && !r.para && !r.slot && /[a-z]/i.test(r.text) && !/[\u3400-\u9fff]/.test(r.text)
+              && plugin.hasReadingEntry(r.text, r.annotation, this.path)) {
+              classes.push("hd-reading-word");
+            }
+            return { className: classes.join(" "), attributes };
+          },
+        });
       }
       update(update) {
         const path = update.state.field(editorInfoField, false)?.file?.path || "";
         const live = update.state.field(editorLivePreviewField, false);
         const revision = plugin.libraryRevision;
         const highlightRevision = plugin.highlightRevision || 0;
+        const metaChanged = path !== this.path || live !== this.live || revision !== this.libraryRevision
+          || highlightRevision !== this.highlightRevision;
         const selChanged = update.selectionSet && live && this.highlightRanges.length > 0
           && activeHighlightKey(this.highlightRanges, update.state.selection) !== this.activeKey;
-        if (update.docChanged || path !== this.path || live !== this.live || revision !== this.libraryRevision
-          || highlightRevision !== this.highlightRevision || selChanged) {
+        if (update.docChanged || metaChanged || selChanged) {
           this.rebuild(update.view);
+        }
+        if (live && isInScope(path) && (update.docChanged || update.viewportChanged || update.selectionSet || metaChanged)) {
+          this.scheduleHydrate(update.view);
         }
       }
       rebuild(view) {
@@ -101,6 +237,7 @@ class ReadingWordMethods {
           Decoration.mark({ class: "hd-para-word", attributes: { "data-hd-para": r.para } }).range(r.from + 2, r.to - 2));
         const slotRanges = ranges.filter(r => r.slot);
         const slotMap = slotRanges.length ? parseSlotTables(view.state.doc.toString()) : null;
+        this.slotMap = slotMap;
         const slots = slotRanges.map(r => {
           const hasTable = Boolean(slotMap?.get(r.slot.name)?.length);
           return Decoration.mark({
@@ -147,8 +284,14 @@ class ReadingWordMethods {
         const { editorInfoField } = require("obsidian");
         const editorPath = cm.state.field?.(editorInfoField, false)?.file?.path;
         if (editorPath && editorPath !== path) return null;
+        const all = highlightsForDoc(cm.state.doc);
+        const target = el.closest?.("[data-hd-highlight]") || el;
+        if (target?.dataset?.hdHighlight) {
+          const hit = all.find(r => String(r.from) === target.dataset.hdHighlight);
+          if (hit) return hit;
+        }
         const at = cm.posAtDOM(el);
-        return highlightsForDoc(cm.state.doc).find(r => r.from <= at && at < r.to) || null;
+        return all.find(r => r.from <= at && at < r.to) || null;
       } catch (_) { return null; }
     }
     const mark = el.closest("mark");
@@ -186,6 +329,10 @@ class ReadingWordMethods {
       // token boundaries). Highlight only spans inside that exact occurrence.
       for (const node of el.closest(".cm-editor").querySelectorAll(".hd-reading-word")) {
         try {
+          if (node.dataset.hdHighlight && String(occurrence.from) === node.dataset.hdHighlight) {
+            nodes.push(node);
+            continue;
+          }
           const at = cm.posAtDOM(node);
           if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
         } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
@@ -204,4 +351,4 @@ class ReadingWordMethods {
   }
 }
 
-module.exports = { ReadingWordMethods };
+module.exports = { ReadingWordMethods, hydrateNestedHighlightsInUnderlines };

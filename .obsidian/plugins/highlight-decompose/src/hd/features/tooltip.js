@@ -256,7 +256,7 @@ class TooltipMethods {
   // 牛津英文释义：`v. 主项<br>&emsp;• 子项<br>主项<br>n. 主项`，不编号。
   // 整块是两列网格：左列词性，右列释义；所有词性的主项共用右列左对齐，子项圆点再缩进一级。
   // 若有「例句」列（与英意按 <br> 逐行一一对应），每条义项正下方紧跟对应例句。
-  renderEnglishBlock(enText, container, gloss = null, examplesText = "") {
+  renderEnglishBlock(enText, container, gloss = null, examplesText = "", markedLines = null) {
     const box = container.createDiv({ cls: "hd-en-block" });
     let body = null;
     const group = (pos) => {
@@ -274,12 +274,14 @@ class TooltipMethods {
       for (const item of items) exBox.createDiv({ cls: "hd-en-example", text: item });
     };
     enLines.forEach((line, idx) => {
+      const isMarked = Boolean(markedLines && markedLines[idx]);
       const sub = line.match(/^•\s*(.+)$/);
       if (sub) {
         if (!body) group("");
         const item = body.createDiv({ cls: "hd-en-sub" });
         item.createSpan({ cls: "hd-en-bullet", text: "•" });
-        item.createSpan({ text: sub[1] });
+        if (isMarked) item.createEl("strong", { text: sub[1] });
+        else item.createSpan({ text: sub[1] });
         appendExamples(idx);
         return;
       }
@@ -287,7 +289,12 @@ class TooltipMethods {
       if (pos || !body) group(pos ? pos[1] : "");
       const text = pos ? pos[2] || "" : line;
       if (text) {
-        body.createDiv({ cls: "hd-en-main", text });
+        if (isMarked) {
+          const div = body.createDiv({ cls: "hd-en-main" });
+          div.createEl("strong", { text });
+        } else {
+          body.createDiv({ cls: "hd-en-main", text });
+        }
         appendExamples(idx);
       }
     });
@@ -680,8 +687,8 @@ class TooltipMethods {
     }
     this.appendSynonyms(entry.syn);
     if (enBlock) {
-      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "" };
-      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples);
+      const ordered = !annotation && meaning ? frontContextEnglish(meaning, enBlock, entry.examples || "") : { en: enBlock, examples: entry.examples || "", marked: [] };
+      this.renderEnglishBlock(ordered.en, this.tip, annotation?.reference ? null : annotation?.gloss, ordered.examples, ordered.marked);
     }
     if (el.matches("tr.hd-row")) this.appendQuestionTypes(el);
     if (!this.tip.textContent.trim()) return this.hide();

@@ -814,6 +814,15 @@ test("单词表: 解析例句列并在英意网格交错展示", () => {
   const posD = reorderedHtml.indexOf("do a good deed");
   const posE = reorderedHtml.indexOf("He deeded the house.");
   assert.ok(posA > 0 && posB > posA && posC > posB && posD > posC && posE > posD, "加粗义项与对应例句应排在英意首位");
+  assert.ok(reorderedHtml.includes('<div class="mc-en is-main"><strong class="mc-best">a legal document</strong></div>'), "命中的英文义项应加粗");
+  assert.ok(reorderedHtml.includes('<div class="mc-en is-main">an act</div>'), "未命中的英文义项不加粗");
+
+  const splitVerbHtml = englishHtml(
+    "n. pressure\ntype\nv. [T] injure\n[I, T] make an effort\n[T] try to make something do more\n[I] push hard\n[T] pour food",
+    "",
+    "n. 压力; 品系\n\nvt. 损伤; **过度使用**; 过滤\n\nvb. 尽力\n\nvi. 用力推"
+  );
+  assert.ok(splitVerbHtml.includes('<div class="mc-en is-main"><strong class="mc-best">[T] try to make something do more</strong></div>'), "vt/vb/vi 分块动词对应的英文义项应置顶并加粗");
 });
 
 test("评分模式: 五分/四分/三分/二分/一分按对应阈值筛选并按表隔离排序", () => {

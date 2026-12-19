@@ -1,9 +1,9 @@
 const { isChunkHeader, isPhraseHeadHeader } = require("../shared/headers");
 const { Platform } = require("obsidian");
 const { BASE_FILE, applyHeaderSlot, applySlot, flattenChunk, hiddenColumnsFor, hidePhraseMeaning, hideWordCellPhonetic, inlineSegments, markBaseTable, markChunkMeaning, markColumnTable, markHiddenColumns, slotLines, sortTableByScore } = require("./columns");
-const { headerText, wordColumnIndex } = require("./dom");
+const { cellMarkdown, headerText, wordColumnIndex } = require("./dom");
 const { detailColumn, libraryKind } = require("./library");
-const { senseLeadRanges } = require("./reading");
+const { EN_POS, frontContextEnglish, senseLeadRanges } = require("./reading");
 const { articleNotePath, isPluginExcludedNote } = require("../shared/notes");
 
 // 阅读、听力文章里的 `# 单词` / `# 短语` 表按 02. word / 03. phrase 的词表规则显示; 源码不变。
@@ -184,6 +184,19 @@ function vocabPlan(names, wordCol, settings) {
   };
 }
 
+function englishSlotLines(enCell, zhCell) {
+  const enMd = cellMarkdown(enCell);
+  const zhMd = zhCell ? cellMarkdown(zhCell) : "";
+  const ordered = zhMd ? frontContextEnglish(zhMd, enMd) : { en: enMd, marked: [] };
+  return ordered.en.split(/<br\s*\/?>/i).map((raw, i) => {
+    const line = raw.trim();
+    if (!ordered.marked?.[i] || !line) return inlineSegments(line);
+    const pm = line.match(EN_POS);
+    if (pm) return [{ text: `${pm[1]} `, bold: false, mark: false }, { text: pm[2] || "", bold: true, mark: false }];
+    return [{ text: line, bold: true, mark: false }];
+  });
+}
+
 function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
   const plan = vocabPlan(names, wordCol, settings);
   const visible = [wordCol, plan.zh, plan.third].filter((i) => i >= 0);
@@ -208,7 +221,10 @@ function markVocabSlots(table, headerRow, names, path, settings, wordCol) {
     if (!cells[0] || cells[0].tagName !== "TD") continue;
     slot(cells[wordCol], plan.chunk >= 0 ? slotLines(cells[plan.chunk], "chunk") : null, true, "chunk");
     if (cells[plan.zh]) cells[plan.zh].classList.toggle("hd-meaning-cell", plan.col2Source < 0);
-    slot(cells[plan.zh], plan.col2Source >= 0 ? slotLines(cells[plan.col2Source], plan.col2Kind) : null, false, plan.col2Kind || "");
+    const col2Lines = plan.col2Source >= 0
+      ? (plan.col2Kind === "en" ? englishSlotLines(cells[plan.col2Source], cells[plan.zh]) : slotLines(cells[plan.col2Source], plan.col2Kind))
+      : null;
+    slot(cells[plan.zh], col2Lines, false, plan.col2Kind || "");
     if (plan.third >= 0 && cells[plan.third]) {
       cells[plan.third].classList.toggle("hd-meaning-cell", plan.thirdKind === "zh");
       const display = slot(cells[plan.third], plan.thirdSource >= 0 ? slotLines(cells[plan.thirdSource], plan.thirdKind) : null, false, plan.thirdKind || "");
