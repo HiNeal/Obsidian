@@ -71,12 +71,12 @@ Observing the choreographer Wayne McGregor, cognitive scientist David Kirsh desc
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | put AAA off BBB | 使 AAA 对 BBB 望而却步; 打消 AAA 做 BBB 的念头 | it would **put** people **off** getting out of their cars | 0 |
-| make it AAA to BBB | 使做 BBB 变得 AAA | to **make it** healthier, more enjoyable, and less environmentally damaging **to** travel around cities | 0 |
+| make it adj. to ... | 使做 ... 变得 adj. | to **make it** healthier, more enjoyable, and less environmentally damaging **to** travel around cities | 0 |
 | divide AAA into BBB | 把 AAA 分成 BBB | to **divide** the crossing **into** two | 0 |
 | detach AAA from BBB | 使 AAA 脱离 BBB | media technologies that **detach** the designer **from** the physical and social realities | 0 |
 | provide AAA with BBB | 为 AAA 提供 BBB | could **provide** engineers **with** tools | 0 |
 | separation between AAA and BBB | AAA 与 BBB 之间的分离; 割裂 | suffered from a **separation between** mind **and** body | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | would feel **so** unwelcoming **that** it would put people off | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | would feel **so** unwelcoming **that** it would put people off | 0 |
 | not AAA, but rather BBB | 不是 AAA, 而是 BBB | That is **not** to suggest everyone should dance their way to work, ..., **but rather** that the techniques ... | 0 |
 
 # 单词

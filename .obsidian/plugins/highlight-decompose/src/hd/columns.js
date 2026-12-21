@@ -343,7 +343,7 @@ function detailBlocks(text) {
 }
 
 // 释义列的不同词性之间空一行(`n. …<br><br>v. …`): 首个非音标块后面紧跟的词性块都属于释义。
-const POS_BLOCK = /^(?:n|v|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.\s*/;
+const POS_BLOCK = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.\s*/;
 function definitionOnly(text) {
   const blocks = detailBlocks(text);
   const start = blocks.findIndex(part => !/^\/[^/]+\/$/.test(part));

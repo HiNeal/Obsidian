@@ -75,8 +75,8 @@ Egyptologist Miroslav Verner writes, 'Few monuments <u>hold a place in</u> human
 | it is now known that ... | 现在人们已经知道...; 现已得知... | **it is now known that** the building process went through many different stages | 0 |
 | there is no agreement on ... | 在...上没有共识; 存在分歧 | **There is no agreement** among scholars and archaeologists **on** why the vessels were placed | 0 |
 | there is no question that ... | 毫无疑问...; 毋庸置疑... | **there is no question that**, as far as Egypt is concerned, it began with one monument | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | Djoser was **so** proud of his accomplishment **that** he broke the tradition | 0 |
-| as AAA as that of BBB | 和 BBB 的一样 AAA | Few monuments hold a place in human history **as** significant **as that of** the Step Pyramid | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | Djoser was **so** proud of his accomplishment **that** he broke the tradition | 0 |
+| as adj. as that of ... | 和 ... 的一样 adj. | Few monuments hold a place in human history **as** significant **as that of** the Step Pyramid | 0 |
 
 # 单词
 

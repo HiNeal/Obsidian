@@ -25,7 +25,7 @@ function extractTargetWord(cell) {
   // 文件名，导致这类词条的音频永远查不到。整段丢弃。
   text = text.replace(/\([^)]*\)/g, " ");
   text = text.split(/[\u4e00-\u9fa5]/)[0];
-  text = text.split(/\b(n|v|adj|adv|prep|conj|pron|art|num|int|vi|vt)\.\s*/i)[0];
+  text = text.split(/\b(n|v|vb|adj|adv|prep|conj|pron|art|num|int|vi|vt)\.\s*/i)[0];
   text = text.replace(/[\*=_~`#]/g, "").trim();
   return text;
 }

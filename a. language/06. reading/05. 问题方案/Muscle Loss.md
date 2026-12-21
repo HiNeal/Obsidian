@@ -94,7 +94,7 @@
 | wean AAA off BBB | 使 AAA 逐步脱离 BBB; 使 AAA 戒掉 BBB | **Weaning** patients **off** respirators would become easier | 0 |
 | attach AAA to BBB | 将 AAA 附着在 BBB 上; 给 BBB 贴上 AAA | the enzymes that **attach** the "destroy me" labels **to** proteins | 0 |
 | no longer AAA, but BBB | 不再是 AAA, 而是 BBB | the question is **no longer** if we can develop anti-wasting treatments, **but** when | 0 |
-| too AAA to BBB | 太 AAA 而不能 BBB | be **too** weak **to** walk | 0 |
+| too adj. to ... | 太 adj. 而不能 ... | be **too** weak **to** walk | 0 |
 | not only AAA, but BBB | 不仅 AAA, 而且 BBB | a symptom **not only** of disuse and injury, **but** of many diseases | 0 |
 
 # 单词

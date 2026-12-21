@@ -69,7 +69,7 @@ Roman tunnel projects were carefully planned and <u>carried out</u>. <u>The leng
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | it is not uncommon for AAA to do BBB | AAA 做 BBB 并不少见 | and **it was not uncommon for** tunnels **to** take years, if not decades, to be built. | 0 |
-| too AAA for BBB to do | 太AAA以至于BBB无法做某事 | hills or mountains that were **too** high **for** roads **to** pass over. | 0 |
+| too adj. for ... to do | 太 adj. 以至于 ... 无法做某事 | hills or mountains that were **too** high **for** roads **to** pass over. | 0 |
 | not only AAA, but also BBB | 不仅 AAA 而且 BBB | This was because the mountain could be excavated **not only** from the tunnel mouths **but also** from shafts. | 0 |
 
 # 单词

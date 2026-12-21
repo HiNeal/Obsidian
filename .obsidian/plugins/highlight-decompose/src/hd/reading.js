@@ -12,7 +12,7 @@ function appendInline(parent, text) {
 }
 
 // 牛津英文释义块的词性行：`v. 主项`（词性与第一个主项同行）。
-const EN_POS = /^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abbr\.|comb\.|contr\.|inf\.|symbol\.)(?:\s+(.*))?$/;
+const EN_POS = /^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.|abbr\.|comb\.|contr\.|inf\.|symbol\.)(?:\s+(.*))?$/;
 
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
@@ -34,7 +34,7 @@ function chunkMatchesContext(entry, context) {
 // Article cards read the entry from the article's own table, where ==...== marks
 // this article's context sense: preserveHighlights === "context" keeps them as such.
 // false drops the marks (old annotation-driven cards pick their own sense).
-const MEANING_POS_RE = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
+const MEANING_POS_RE = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.\s*/;
 
 // 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
 // 单义项行同样高亮其第一个释义; 跳过行首词性标签。
@@ -192,7 +192,7 @@ function frontContextEnglish(meaning, enText, examplesText = "") {
   const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
   const hasEx = Boolean(examplesText && examplesText.trim());
   const exLines = hasEx ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
-  const exPosLead = /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
+  const exPosLead = /^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i;
   const enGroups = [];
   enLines.forEach((line, idx) => {
     const pm = line.match(EN_POS);
@@ -451,7 +451,7 @@ function highlightsForDoc(doc) {
 // `#adj1` selects one main sense; `#n2.3` selects its third Chinese gloss.
 // `#1` counts main senses across POS-less lines.
 // It indexes the card's own Chinese block, so rewording a sense never breaks it.
-const POS_RE = "n|v|adj|adv|prep|conj|pron|int|det|num";
+const POS_RE = "n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num";
 function parseSenseId(value) {
   const m = String(value || "").trim().match(new RegExp(`^(?:zh)?#(${POS_RE})?(\\d+)(?:\\.(\\d+))?$`));
   return m ? { pos: m[1] || "", main: +m[2], sub: m[3] ? +m[3] : 0 } : null;
@@ -496,7 +496,8 @@ function senseIdMatches(lines, id) {
   let count = 0;
   for (const [lineIndex, text] of lines.entries()) {
     const pos = text.match(new RegExp(`^(${POS_RE})\\.`))?.[1] || "";
-    if (id.pos && pos !== id.pos) continue;
+    const posMatch = !id.pos || pos === id.pos || (id.pos === "v" && (pos === "vi" || pos === "vt" || pos === "vb"));
+    if (!posMatch) continue;
     const items = senseItems(text);
     const item = items[id.main - 1 - (id.pos ? 0 : count)];
     if (item) {
@@ -515,15 +516,15 @@ function readingSenseMatches(lines, gloss) {
   const id = parseSenseId(gloss);
   if (id) return senseIdMatches(lines, id);
   // Optional POS disambiguates repeated definitions: "v. 发布".
-  const tagged = gloss.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+(.+)$/);
+  const tagged = gloss.match(/^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+(.+)$/);
   const target = tagged ? tagged[2] : gloss;
   if (!target) return [];
   const hits = [], loose = [];
   let pos = "";
   for (const [lineIndex, text] of lines.entries()) {
-    const prefix = text.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/);
+    const prefix = text.match(/^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/);
     if (prefix) pos = prefix[1];
-    if (tagged && tagged[1] !== pos) continue;
+    if (tagged && tagged[1] !== pos && !(tagged[1] === "v." && normContextPos(pos) === "v.")) continue;
     let at = 0;
     while ((at = text.indexOf(target, at)) >= 0) {
       const start = prefix ? prefix[0].length : 0, end = at + target.length;
@@ -548,11 +549,11 @@ function readingSenseMatches(lines, gloss) {
 // characters with it (Dice score over character sets); the first one wins ties.
 function nearestSense(lines, gloss) {
   if (parseSenseId(gloss)) return null;
-  const target = new Set(String(gloss || "").replace(/^(?:n|v|adj|adv|prep|conj|pron|int|det|num)\.\s*/, "").replace(/[的地]/g, ""));
+  const target = new Set(String(gloss || "").replace(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num)\.\s*/, "").replace(/[的地]/g, ""));
   if (!target.size) return null;
   let best = null, bestScore = 0;
   for (const [lineIndex, text] of lines.entries()) {
-    const start = text.match(/^(?:n|v|adj|adv|prep|conj|pron|int|det|num)\.\s*/)?.[0].length || 0;
+    const start = text.match(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num)\.\s*/)?.[0].length || 0;
     for (const m of text.slice(start).matchAll(/[^;；,，()（）\s]+/g)) {
       const chars = new Set(m[0].replace(/[的地]/g, ""));
       const shared = [...chars].filter(c => target.has(c)).length;

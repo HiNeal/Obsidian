@@ -66,7 +66,7 @@ Like this. Only they are bigger. And there are lots of trees.
 | --- | --- | --- | --- |
 | keep AAA from BBB | 阻止 AAA 做 BBB | each time that we try to teach them something too quickly, we **keep** them **from** inventing it themselves | 0 |
 | regard AAA as BBB | 把 AAA 视为 BBB; 认为 AAA 是 BBB | because schools of education **regard** it **as** ‘too deep’ for teachers | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | the difference between what the baby brings and what the adult has is **so** immense **that** the new discoveries do not significantly reduce the gap | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | the difference between what the baby brings and what the adult has is **so** immense **that** the new discoveries do not significantly reduce the gap | 0 |
 
 # 单词
 

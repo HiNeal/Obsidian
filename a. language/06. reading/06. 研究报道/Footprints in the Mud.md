@@ -74,7 +74,7 @@ The dinosaurs may have <u>risen to power</u> in <u>as little as</u> 10,000 years
 | --- | --- | --- | --- |
 | scour AAA of BBB | 清除 AAA 上的 BBB; 将 AAA 上的 BBB 冲刷殆尽 | An asteroid strike would have **scoured** much of the Earth **of** its vegetable cover | 0 |
 | share AAA with BBB | 与 BBB 共享 AAA; 与 BBB 共同拥有 AAA | they **shared** the Earth **with** lots of other sorts of reptile | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | where local lizards have grown **so** large **that** they are often referred to as dragons | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | where local lizards have grown **so** large **that** they are often referred to as dragons | 0 |
 
 # 单词
 

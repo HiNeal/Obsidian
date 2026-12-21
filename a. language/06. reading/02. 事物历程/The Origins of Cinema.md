@@ -61,7 +61,7 @@ I Meanwhile in Lyon, France, the brothers Louis and Auguste Lumière, whose fami
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | it is AAA that BBB | 正是AAA才...; 正是AAA（强调句） | and **it was** the speed at which they were recorded **that** made them so revolutionary. | 0 |
-| prove far more AAA than BBB | 事实证明比BBB更AAA得多 | Commercially it **proved far more** profitable **than** the Edison model | 0 |
+| prove far more adj. than ... | 事实证明比 ... 更 adj. 得多 | Commercially it **proved far more** profitable **than** the Edison model | 0 |
 
 # 单词
 

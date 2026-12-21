@@ -47,7 +47,7 @@
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | range from AAA to BBB | 范围从AAA到BBB; 涵盖AAA和BBB | many physical forms **ranging from** large purpose-built buildings **to** rooms in parent institutions | 0 |
-| as AAA as BBB | 像BBB一样AAA; 与BBB同样AAA | remains **as** relevant today **as** it was in ancient Alexandria | 0 |
+| as adj. as ... | 像 ... 一样 adj.; 与 ... 同样 adj. | remains **as** relevant today **as** it was in ancient Alexandria | 0 |
 
 # 单词
 

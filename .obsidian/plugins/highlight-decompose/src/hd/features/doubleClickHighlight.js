@@ -687,8 +687,10 @@ class DoubleClickHighlightMethods {
     const doc = el.ownerDocument;
     const specs = [];
     if (selected) {
-      for (const block of el.querySelectorAll('p, h1, h2, h3, h4, h5, h6')) {
+      for (const block of el.querySelectorAll('p, li, h1, h2, h3, h4, h5, h6')) {
         if (block.closest('table, pre, code, .internal-embed') || !selected.intersectsNode(block)) continue;
+        // 松散列表 <li><p>...</p></li> 已由内部 <p> 匹配, 避免父子重复写入。
+        if (block.tagName === 'LI' && block.querySelector('p')) continue;
         const full = doc.createRange();
         full.selectNodeContents(block);
         const part = full.cloneRange();
@@ -705,7 +707,7 @@ class DoubleClickHighlightMethods {
       const node = caret.startContainer;
       const range = wordRange(node.nodeValue, caret.startOffset)
         || (caret.startOffset > 0 && caret.startOffset === node.nodeValue.length ? wordRange(node.nodeValue, caret.startOffset - 1) : null);
-      const block = node.parentElement.closest('p, h1, h2, h3, h4, h5, h6');
+      const block = node.parentElement.closest('p, li, h1, h2, h3, h4, h5, h6');
       if (!range || !block || !el.contains(block)) return;
       const prefix = doc.createRange();
       prefix.selectNodeContents(block);

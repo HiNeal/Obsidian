@@ -67,9 +67,9 @@ Mathias Clasen at Aarhus University in Denmark isn't surprised by Tehrani's find
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | compare AAA to BBB | 把 AAA 比作 BBB | Tehrani has used the same approach to **compare related versions of fairy tales to** discover how they have evolved and which elements have survived longest. | 0 |
-| just as AAA as BBB | 像 BBB 一样 AAA | such elements were **just as** flexible **as** seemingly trivial details | 0 |
+| just as adj. as ... | 像 ... 一样 adj. | such elements were **just as** flexible **as** seemingly trivial details | 0 |
 | borrow AAA from BBB | 从 BBB 借鉴 AAA; 向 BBB 借用 AAA | **borrowing** a technique **from** evolutionary biologists | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | is **so** gripping **that** it helps the story remain popular | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | is **so** gripping **that** it helps the story remain popular | 0 |
 
 # 单词
 

@@ -57,7 +57,7 @@
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | just as AAA, BBB | 正如 AAA 一样, BBB 也... | **Just as** there is no one else like Knox in New Zealand writing, Mahy, too, has ventured into imaginative territory | 0 |
-| leave AAA feeling BBB | 使 AAA 感到 BBB | they **leave** the reader **feeling** absolutely complete | 0 |
+| leave ... feeling adj. | 使 ... 感到 adj. | they **leave** the reader **feeling** absolutely complete | 0 |
 
 # 单词
 

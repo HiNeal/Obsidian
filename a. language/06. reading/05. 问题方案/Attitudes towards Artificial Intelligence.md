@@ -105,7 +105,7 @@ We don't need to understand the ==intricate== <u>inner workings of</u> AI system
 | get AAA to do BBB | 让 AAA 做 BBB; 促使 AAA 做 BBB | we need to find a way to **get** people **to** trust it. | 0 |
 | lead AAA to do BBB | 促使 AAA 做 BBB; 导致 AAA 做 BBB | **leading** many doctors **to** ignore the seemingly outlandish AI recommendations | 0 |
 | enable AAA to do BBB | 使 AAA 能够做 BBB | could also improve trust and **enable** AI **to** learn from human experience. | 0 |
-| too AAA to do BBB | 太 AAA 以至于不能做 BBB | its machine-learning algorithms were simply **too** complex **to** be fully understood by humans. | 0 |
+| too adj. to do ... | 太 adj. 以至于不能做 ... | its machine-learning algorithms were simply **too** complex **to** be fully understood by humans. | 0 |
 | it is found that ... | 人们发现 ...; 研究发现 ... | **It was found that**, regardless of whether the film they watched depicted AI in a positive or negative light | 0 |
 | split between AAA and BBB | 在 AAA 和 BBB 之间分裂 / 分化 | a society **split between** those who benefit from AI **and** those who reject it. | 0 |
 | the more AAA, the more BBB | 越 AAA, 就越 BBB | Evidence also suggests **the more** you use other technologies such as the internet, **the more** you trust them. | 0 |

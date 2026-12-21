@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/05. 问题方案/Saving the Saiga.md",
+  "lastDeck": "a. language/02. word/a. 雅思词汇真经/15-国家政府.md",
   "recent": [
+    "a. language/02. word/a. 雅思词汇真经/15-国家政府.md",
+    "a. language/06. reading/06. 研究报道/Ahead of its time.md",
     "a. language/06. reading/05. 问题方案/Saving the Saiga.md",
     "a. language/02. word/a. 雅思词汇真经/02-植物研究.md",
     "a. language/01. base/o.phonics字母版.md",
-    "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md",
-    "a. language/06. reading/04. 分项说明/Roman shipbuilding and navigation.md",
-    "a. language/06. reading/04. 分项说明/Mapungubwe.md"
+    "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -209,10 +209,10 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/15-国家政府.md": {
-      "progress": 0,
+      "progress": 113,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "regime",
+        "word": "policy",
         "occurrence": 0
       }
     },
@@ -939,6 +939,15 @@
           "word": "bizarre",
           "occurrence": 0
         }
+      },
+      "order": "loop"
+    },
+    "a. language/06. reading/06. 研究报道/Ahead of its time.md": {
+      "progress": 2,
+      "bookmark": {
+        "tableKey": "[\"语块\",\"对象\",1]",
+        "word": "a chance discovery",
+        "occurrence": 0
       },
       "order": "loop"
     }

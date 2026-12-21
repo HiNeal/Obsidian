@@ -266,7 +266,7 @@ class TooltipMethods {
     const enLines = enText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()).filter(Boolean);
     const exLines = examplesText ? examplesText.split(/<br\s*\/?>/i).map(r => r.replace(/&emsp;|&nbsp;/g, " ").trim()) : [];
     const appendExamples = (idx) => {
-      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
+      const rawEx = (exLines[idx] || "").replace(/^(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|comb|contr|inf|symbol|exclam|prefix|suffix|phr)\.\s+/i, "").trim();
       if (!rawEx || rawEx === "-" || rawEx === "—") return;
       const items = rawEx.split(/;\s+/).map(s => s.trim()).filter(Boolean);
       if (!items.length) return;
@@ -389,13 +389,14 @@ class TooltipMethods {
   // Prefer a definition containing the selected sense across duplicate wordbooks.
   lookupAnnotation(annotation, path) {
     const id = parseSenseId(annotation.gloss);
-    const tagged = !annotation.reference && (id?.pos ? [null, id.pos + "."] : annotation.gloss.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+/));
+    const tagged = !annotation.reference && (id?.pos ? [null, id.pos + "."] : annotation.gloss.match(/^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s+/));
     const bucket = this.lookupIndexFor(path).byWord.get(normalize(annotation.word)) || [];
     const matches = bucket.map(entry => {
       const meaning = entry.decomp.split(/<br\s*\/?>\s*<br\s*\/?>/i).map(s => s.trim()).find(s => s && !/^\/[^/]+\/$/.test(s)) || "";
       const lines = meaning.split(/<br\s*\/?>/i).map(s => s.replace(/<[^>]*>|\*\*|==/g, "").trim()).filter(Boolean);
-      const positions = lines.map(s => s.match(/^(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/)?.[1]).filter(Boolean);
-      return { entry, lines, compatible: !tagged || !positions.length || positions.includes(tagged[1]) };
+      const positions = lines.map(s => s.match(/^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|det\.|num\.)\s*/)?.[1]).filter(Boolean);
+      const verbTag = tagged?.[1] === "v." && positions.some(p => p === "vi." || p === "vt." || p === "vb.");
+      return { entry, lines, compatible: !tagged || !positions.length || positions.includes(tagged[1]) || verbTag };
     }).filter(hit => hit.compatible);
     return (matches.find(hit => readingSenseMatches(hit.lines, annotation.gloss).length === 1) || matches[0])?.entry || null;
   }

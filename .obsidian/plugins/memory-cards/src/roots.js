@@ -50,6 +50,7 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
+const LINK_ONLY_RE = /连接(?:元音|字母|成分)|双写/;
 const LINK_MEANING_RE = /连接(?:元音|字母|成分)|双写|所有格|复数/;
 const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
@@ -155,7 +156,11 @@ function resolveRootHints(memory, word, index) {
         }
         const rootIndex = root ? roots.findIndex(entry => entry.word === root.word && entry.meaning === root.meaning) : -1;
         const part = parts[i];
-        const kind = LINK_MEANING_RE.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
+        const kind = LINK_ONLY_RE.test(part.meaning || "") ? "link"
+          : part.word.startsWith("-") ? "suffix"
+          : part.word.endsWith("-") ? "prefix"
+          : LINK_MEANING_RE.test(part.meaning || "") ? "link"
+          : "root";
         rootRanges.push({ start: span.start, end, rootIndex, kind });
         i = next - 1;
       }

@@ -89,7 +89,7 @@ But Kudla didn't want to ==reveal== which species were <u>in his team's sights</
 | allow AAA to do BBB | 使 AAA 能够做 BBB | **allowing** genetic material **to** be added, removed or altered | 0 |
 | catapult AAA into BBB | 使 AAA 迅速进入 BBB | other plants that could be '**catapulted into** the mainstream' | 1 |
 | twice as much AAA as BBB | 有两倍于 BBB 的 AAA | has **twice as much** lycopene **as** cultivated ones | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | grow **so** popular with farmers and consumers **that** they become new staple crops | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | grow **so** popular with farmers and consumers **that** they become new staple crops | 0 |
 | not only AAA, but also BBB | 不仅 AAA, 而且 BBB | could **not only** improve existing crops, **but** could **also** be used to | 0 |
 
 # 单词

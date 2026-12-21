@@ -100,7 +100,7 @@
 | it is feared that ... | 人们担心 ...; 恐怕 ... | **it was feared that** building them would harm the surrounding landscape | 0 |
 | there be no tracks to ... | 没有通往 ... 的道路; 没有去往 ... 的小路 | **There were no tracks to** the worst-affected beaches | 0 |
 | such AAA as BBB | 诸如 BBB 之类的 AAA | **such** practical realities **as** the cost incurred | 0 |
-| too AAA for BBB | 太 AAA 以至于不适合 BBB | the sea around the Prestige was **too** rough **for** the former | 0 |
+| too adj. for ... | 太 adj. 以至于不适合 ... | the sea around the Prestige was **too** rough **for** the former | 0 |
 | such AAA that BBB | 如此 AAA 以至于 BBB | Salt-marshes and estuaries are **such** delicate terrain **that** almost any activity does more damage than the oil | 0 |
 
 # 单词

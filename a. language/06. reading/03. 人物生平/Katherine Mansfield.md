@@ -52,7 +52,7 @@
 | --- | --- | --- | --- |
 | set AAA in BBB | 把 AAA 设定在 BBB | Their attempt to **set up as writers in** Paris was cut short by Murry's bankruptcy, which resulted from the failure of this and other journals. | 0 |
 | it is AAA that BBB | 正是AAA才BBB | **It was** the publication of Bliss and Other Stories in 1920 **that** was to solidify Mansfield's reputation | 0 |
-| so AAA that BBB | 如此AAA以至于BBB | she was **so** ill **that** she decided to go to Ospedaletti | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | she was **so** ill **that** she decided to go to Ospedaletti | 0 |
 | both AAA and BBB | 既AAA又BBB; AAA和BBB两者都 | express **both** admiration **and** disdain for New Zealand | 0 |
 
 # 单词

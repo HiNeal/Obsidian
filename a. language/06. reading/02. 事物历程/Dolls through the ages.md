@@ -64,9 +64,9 @@
 | cover AAA with BBB | 用 BBB 覆盖 AAA | and then **cover** it **with** plaster to create a mould. | 0 |
 | allow AAA to do BBB | 使 AAA 能够做 BBB | **allowing** dollmakers **to** root hair into the head | 0 |
 | lead AAA to believe that BBB | 使 AAA 相信 BBB | Dolls being placed in these graves **leads** some **to believe that** they were cherished possessions. | 0 |
-| not as AAA as BBB | 不像 BBB 那样 AAA | Although **not as** sophisticated **as** dolls made from other materials | 0 |
+| not as adj. as ... | 不像 ... 那样 adj. | Although **not as** sophisticated **as** dolls made from other materials | 0 |
 | not AAA until BBB | 直到 BBB 才 AAA | Dollmaking did **not** become an industry in the United States **until** after the Civil War in the 1860s. | 0 |
-| as AAA as possible | 尽可能 AAA | The main goal was to make the doll **as** lifelike **as possible**. | 0 |
+| as adj. as possible | 尽可能 adj. | The main goal was to make the doll **as** lifelike **as possible**. | 0 |
 
 # 单词
 

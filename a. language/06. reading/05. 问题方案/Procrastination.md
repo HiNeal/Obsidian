@@ -91,7 +91,7 @@ F     Finding better ways of managing our emotions is one <u>route out of</u>
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| make it AAA to BBB | 使 BBB 变得 AAA | This can all **make it** easier **to** get back on track | 0 |
+| make it adj. to ... | 使 ... 变得 adj. | This can all **make it** easier **to** get back on track | 0 |
 | remind AAA about BBB | 提醒 AAA 注意 BBB; 让 AAA 想起 BBB | **reminding** ourselves **about** why the task is important and valuable | 0 |
 | condition AAA to do BBB | 使 AAA 习惯于做 BBB; 促使 AAA 做 BBB | it **conditions** us **to** use procrastination to repair our mood | 0 |
 | not only AAA, but also BBB | 不仅 AAA, 而且 BBB | that **not only** increases their negative mood, **but also** reinforces their tendency to procrastinate | 0 |

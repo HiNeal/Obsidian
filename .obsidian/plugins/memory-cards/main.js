@@ -948,7 +948,7 @@ const plain = (s) => decodeEntities(stripTags(stripComments(s))).replace(/\*\*|=
 const multiline = (s) => decodeEntities(stripTags(brToNewline(stripComments(s)))).replace(/\\_/g, "_");
 
 // 释义行开头的词性标签, 单独成列显示
-const POS_RE = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
+const POS_RE = /^((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)\s*/;
 
 /**
  * 找出单行释义中每个语义方向(括号外 `;` 分隔)的第一个释义(括号外 `,` 之前)的起止区间。
@@ -1103,7 +1103,7 @@ function meaningHtml(text, { highlightLeads = true } = {}) {
  * 这样同一词性下的多条主义项文字起点对齐; 「•」子义项在右栏缩进一档。输入是 parseMeaning() 之后的文本。
  * 若提供例句 (按行与英意一一对应), 每条义项正下方紧跟对应例句。
  */
-const EN_POS = /^((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
+const EN_POS = /^((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|prefix|suffix|phr)\.)\s+/;
 
 function normPosTag(pos) {
   const p = (pos || "").toLowerCase().trim();
@@ -1253,7 +1253,7 @@ function phraseHtml(text) {
 /** Base「例子」列只取词头, 保留词形与顺序, 词性及后面的释义留在原文中。 */
 function exampleWords(text = "") {
   const words = [], seen = new Set();
-  const pos = /\s+(?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
+  const pos = /\s+(?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr)\.\s*/;
   for (const raw of multiline(text).split("\n")) {
     const line = plain(raw);
     if (!line) continue;
@@ -1491,6 +1491,7 @@ function createRootIndex(markdown, kind = "root", index = new Map()) {
   return index;
 }
 
+const LINK_ONLY_RE = /连接(?:元音|字母|成分)|双写/;
 const LINK_MEANING_RE = /连接(?:元音|字母|成分)|双写|所有格|复数/;
 const isConnector = ({ word, meaning }) => !word || /词:/.test(meaning || "") || LINK_MEANING_RE.test(meaning || "") || /→/.test(word);
 const isDashed = ({ word }) => word.startsWith("-") || word.endsWith("-");
@@ -1596,7 +1597,11 @@ function resolveRootHints(memory, word, index) {
         }
         const rootIndex = root ? roots.findIndex(entry => entry.word === root.word && entry.meaning === root.meaning) : -1;
         const part = parts[i];
-        const kind = LINK_MEANING_RE.test(part.meaning || "") ? "link" : part.word.startsWith("-") ? "suffix" : part.word.endsWith("-") ? "prefix" : "root";
+        const kind = LINK_ONLY_RE.test(part.meaning || "") ? "link"
+          : part.word.startsWith("-") ? "suffix"
+          : part.word.endsWith("-") ? "prefix"
+          : LINK_MEANING_RE.test(part.meaning || "") ? "link"
+          : "root";
         rootRanges.push({ start: span.start, end, rootIndex, kind });
         i = next - 1;
       }
@@ -4065,7 +4070,7 @@ class CardFace {
     this.hidePeek();
   }
 
-  /** 开关只控制词根标记线与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
+  /** 开关只控制构词交替深浅提示与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
   setMemoryHints(enabled) {
     if (this.memoryHints === enabled) return;
     this.memoryHints = enabled;
@@ -4218,12 +4223,24 @@ class CardFace {
     if (showPhrase) {
       word.innerHTML = phraseHtml(card.phrase);
     } else {
-      let offset = 0;
       const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
-      for (const [index, range] of ranges.entries()) {
-        word.appendText(card.word.slice(offset, range.start));
-        word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
-        offset = range.end;
+      let offset = 0;
+      for (let i = 0; i < ranges.length; ) {
+        const gap = card.word.slice(offset, ranges[i].start);
+        if (gap) word.appendText(gap);
+        // 连续紧邻的成分归为一组: 以第一个词根为深色基准向左右交替 (无词根时以首段为基准)
+        let j = i + 1;
+        while (j < ranges.length && ranges[j].start === ranges[j - 1].end) j++;
+        let anchor = i;
+        for (let k = i; k < j; k++) {
+          if (ranges[k].kind === "root") { anchor = k; break; }
+        }
+        for (let k = i; k < j; k++) {
+          const isAlt = Math.abs(k - anchor) % 2 === 1;
+          word.createSpan({ cls: isAlt ? "mc-word-part is-alt" : "mc-word-part", text: card.word.slice(ranges[k].start, ranges[k].end) });
+        }
+        offset = ranges[j - 1].end;
+        i = j;
       }
       word.appendText(card.word.slice(offset));
     }
@@ -4331,7 +4348,7 @@ class CardFace {
     this.placeRootMeanings();
   }
 
-  /** 线只盖住词根字母的可见墨迹: 按首字母左侧、末字母右侧的实际侧边距收线, 不含字距与字形留白。 */
+  /** 线只盖住成分字母的可见墨迹: 按首字母左侧、末字母右侧的实际侧边距收线, 不含字距与字形留白。 */
   fitRootLines() {
     const marks = this.wordEl.querySelectorAll(".mc-word-root");
     if (!marks.length) return;
@@ -4342,16 +4359,24 @@ class CardFace {
     ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
     if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
     const trim = 3; // 再向内收 3px, 让线比字母略短一点点, 两端不顶到字形边缘。
+    const minLine = 5; // 至少留出一个点 (与 CSS background-size: 5px 一致), 避免单字母或窄字形收没了。
     const insets = [];
     for (const mark of marks) {
       const text = mark.textContent;
       if (!text) { insets.push([0, 0]); continue; }
+      const full = ctx.measureText(text).width;
       const first = ctx.measureText(text[0]);
       const last = ctx.measureText(text[text.length - 1]);
-      insets.push([
-        Math.max(0, -first.actualBoundingBoxLeft) + trim,
-        Math.max(0, last.width - last.actualBoundingBoxRight) + trim,
-      ]);
+      const lsb = Math.max(0, -first.actualBoundingBoxLeft);
+      const rsb = Math.max(0, last.width - last.actualBoundingBoxRight);
+      const ink = full - lsb - rsb;
+      if (ink >= minLine) {
+        const pad = Math.min(trim, (ink - minLine) / 2);
+        insets.push([lsb + pad, rsb + pad]);
+      } else {
+        const side = Math.max(0, (full - minLine) / 2);
+        insets.push([side, side]);
+      }
     }
     for (let i = 0; i < marks.length; i++) {
       marks[i].style.setProperty("--mc-root-inset-l", `${insets[i][0].toFixed(2)}px`);
@@ -4492,14 +4517,11 @@ class CardFace {
   }
 }
 
-/** 选出需要画线的范围：优先只画词根；若没有词根（如只有前缀和后缀），则给前缀画线。 */
+/** 选出需要切分的构词范围：按顺序保留所有构词成分（前缀、词根、后缀、连接成分）。 */
 function selectUnderlineRanges(rootRanges, wordLength) {
-  const all = rootRanges || [];
-  const hasRoot = all.some(range => !["prefix", "suffix", "link"].includes(range.kind));
   let end = 0;
-  return all.filter(range => {
-    if (hasRoot ? ["prefix", "suffix", "link"].includes(range.kind) : range.kind !== "prefix") return false;
-    const ok = range.start >= end && range.end <= wordLength && range.end - range.start > 1;
+  return (rootRanges || []).filter(range => {
+    const ok = range.start >= end && range.end <= wordLength && range.end > range.start;
     if (ok) end = range.end;
     return ok;
   });

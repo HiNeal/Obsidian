@@ -63,7 +63,7 @@
 | spend AAA doing BBB | 花 AAA 做 BBB | **spend** my time **scrutinizing** the world around me | 0 |
 | it is hoped that ... | 人们希望 ...; 有望 ... | **It is hoped that** if online shoppers can view items | 0 |
 | incorporate AAA into BBB | 将 AAA 纳入 BBB 中; 把 AAA 融入 BBB | had **incorporated** it **into** their digital rendering systems | 0 |
-| so AAA that BBB | 如此 AAA 以至于 BBB | was **so** important ... **that**, within two years ... all the major special-effects studios had incorporated it | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | was **so** important ... **that**, within two years ... all the major special-effects studios had incorporated it | 0 |
 
 # 单词
 

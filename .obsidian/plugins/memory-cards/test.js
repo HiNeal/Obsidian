@@ -137,16 +137,44 @@ test("悬浮: 记忆列与构词切分", () => {
   assert.ok(memoryHtml("以某一点为中心(比喻)").includes("mc-mem-line"), "中文开头的行不当构词");
 });
 
-test("画线范围: 有词根只画词根, 无词根仅有前后缀时画前缀", () => {
+test("构词分段: 以首个词根为深色基准向左右交替, 无词根时首段深色", () => {
   const { selectUnderlineRanges } = require("./src/view/cardFace");
-  const pick = (memory, word) => selectUnderlineRanges(resolveRootHints(memory, word).rootRanges, word.length)
-    .map(r => word.slice(r.start, r.end));
-  assert.deepStrictEqual(pick("quadru-(四), -ple(…倍的)", "quadruple"), ["quadru"]);
-  assert.deepStrictEqual(pick("tri-(三, 三次), -ple(…倍的)", "triple"), ["tri"]);
-  assert.deepStrictEqual(pick("dis-(分开), **spers(散)**, -ant(物)", "dispersant"), ["spers"]);
-  assert.deepStrictEqual(pick("**cyber(网络)**, **café(咖啡馆)**", "cybercafé"), ["cyber", "café"]);
-  assert.deepStrictEqual(pick("pro-(向前), **gram(写)**, m(双写字母), -er(人)", "programmer"), ["gram"]);
-  assert.deepStrictEqual(pick("ab-(脱离), **s(存在)**, -ence(性质, 状态)", "absence"), []);
+  const format = (memory, word) => {
+    const ranges = selectUnderlineRanges(resolveRootHints(memory, word).rootRanges, word.length);
+    const out = [];
+    let offset = 0;
+    for (let i = 0; i < ranges.length; ) {
+      const gap = word.slice(offset, ranges[i].start);
+      if (gap) out.push(gap);
+      let j = i + 1;
+      while (j < ranges.length && ranges[j].start === ranges[j - 1].end) j++;
+      let anchor = i;
+      for (let k = i; k < j; k++) {
+        if (ranges[k].kind === "root") { anchor = k; break; }
+      }
+      for (let k = i; k < j; k++) {
+        out.push(`${word.slice(ranges[k].start, ranges[k].end)}:${Math.abs(k - anchor) % 2 === 1 ? "浅" : "深"}`);
+      }
+      offset = ranges[j - 1].end;
+      i = j;
+    }
+    if (offset < word.length) out.push(word.slice(offset));
+    return out.join("|");
+  };
+  assert.strictEqual(format("quadru-(四), -ple(…倍的)", "quadruple"), "quadru:深|ple:浅");
+  assert.strictEqual(format("tri-(三, 三次), -ple(…倍的)", "triple"), "tri:深|ple:浅");
+  assert.strictEqual(format("ex-(出, 向外), **tens(伸)**, -ible(可…的)", "extensible"), "ex:浅|tens:深|ible:浅");
+  assert.strictEqual(format("dis-(分开), **spers(散)**, -ant(物)", "dispersant"), "di:浅|spers:深|ant:浅");
+  assert.strictEqual(format("com-(共同), pro-(向前), **mis(投放, 发送)**, -ed(…的)", "compromised"), "com:深|pro:浅|mis:深|ed:浅");
+  assert.strictEqual(format("**cyber(网络)**, **café(咖啡馆)**", "cybercafé"), "cyber:深|café:浅");
+  assert.strictEqual(format("pro-(向前), **gram(写)**, m(双写字母), -er(人)", "programmer"), "pro:浅|gram:深|m:浅|er:深");
+  assert.strictEqual(format("vent(风), -il(连接成分), -at(做, 使), -ion(行为, 结果)", "ventilation"), "vent:深|il:浅|at:深|ion:浅");
+  assert.strictEqual(format("**meteor(气象)**, o(连接元音), -logy(学科)", "meteorology"), "meteor:深|o:浅|logy:深");
+  assert.strictEqual(format("ab-(脱离), **s(存在)**, -ence(性质, 状态)", "absence"), "ab:浅|s:深|ence:浅");
+  assert.strictEqual(format("e-(出), **rupt(破)**", "erupt"), "e:浅|rupt:深");
+  assert.strictEqual(format("**trop(转)**, -ics(复数名词)", "tropics"), "trop:深|ics:浅");
+  assert.strictEqual(format("ab-(脱离), **sent(存在)**, **mind(心思)**, -ed(…的)", "absent-minded"), "ab:浅|sent:深|-|mind:深|ed:浅");
+  assert.strictEqual(format("**air(空气)**, **condition(状态)**, -ing(名词后缀)", "air conditioning"), "air:深| |condition:深|ing:浅");
 });
 
 test("词根释义定位不读取翻页变换后的屏幕坐标", () => {

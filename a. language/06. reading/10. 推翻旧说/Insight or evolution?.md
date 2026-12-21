@@ -83,7 +83,7 @@ Of course, the origin of human innovation demands much further study. In particu
 | AAA rather than BBB | 是AAA而不是BBB | These notions merely label **rather than** explain the evolution of human innovations | 0 |
 | leave AAA unable to BBB | 使AAA无法BBB | which **left** him **unable to** fully bend his left knee | 0 |
 | such AAA as BBB | 诸如BBB之类的AAA | **such** greats **as** Darwin and Einstein | 0 |
-| not as AAA as BBB | 不像BBB那样AAA | is **not as** clearly known **as** that of the genetic mutations | 0 |
+| not as adj. as ... | 不像 ... 那样 adj. | is **not as** clearly known **as** that of the genetic mutations | 0 |
 | the time seems right for ... | 做...的时机似乎已经成熟 | **The time seems right for** abandoning the naive notions of intelligent design and genius | 0 |
 
 # 单词

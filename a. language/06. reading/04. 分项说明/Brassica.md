@@ -54,7 +54,7 @@
 | --- | --- | --- | --- |
 | contribute AAA to BBB | 为BBB提供/贡献AAA | have all **contributed** data **to** the search for the origins of Brassicas | 0 |
 | be distinguished from AAA by BBB | 凭借BBB与AAA区分开来; 因BBB而有别于AAA | Kohlrabi, which **is distinguished from** other forms of Brassica **by** the greater width of its stem | 0 |
-| so AAA that BBB | 如此AAA以至于BBB | Some are **so** familiar **that** they have come to be seen as rather boring vegetables | 0 |
+| so adj. that ... | 如此 adj. 以至于 ... | Some are **so** familiar **that** they have come to be seen as rather boring vegetables | 0 |
 | the fact that AAA means that BBB | AAA这一事实意味着BBB | **The fact that** cabbage can be developed in this way **means that** it is likely to remain an important food source | 0 |
 
 # 单词

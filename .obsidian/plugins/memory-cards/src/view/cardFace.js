@@ -158,7 +158,7 @@ class CardFace {
     this.hidePeek();
   }
 
-  /** 开关只控制词根标记线与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
+  /** 开关只控制构词交替深浅提示与旁边的词根释义, 悬浮卡片的记忆段始终显示; 保留当前词、揭晓状态与播放进度。 */
   setMemoryHints(enabled) {
     if (this.memoryHints === enabled) return;
     this.memoryHints = enabled;
@@ -311,12 +311,24 @@ class CardFace {
     if (showPhrase) {
       word.innerHTML = phraseHtml(card.phrase);
     } else {
-      let offset = 0;
       const ranges = selectUnderlineRanges(card.rootRanges, card.word.length);
-      for (const [index, range] of ranges.entries()) {
-        word.appendText(card.word.slice(offset, range.start));
-        word.createSpan({ cls: (index % 2 ? "mc-word-root is-overline" : "mc-word-root"), text: card.word.slice(range.start, range.end) });
-        offset = range.end;
+      let offset = 0;
+      for (let i = 0; i < ranges.length; ) {
+        const gap = card.word.slice(offset, ranges[i].start);
+        if (gap) word.appendText(gap);
+        // 连续紧邻的成分归为一组: 以第一个词根为深色基准向左右交替 (无词根时以首段为基准)
+        let j = i + 1;
+        while (j < ranges.length && ranges[j].start === ranges[j - 1].end) j++;
+        let anchor = i;
+        for (let k = i; k < j; k++) {
+          if (ranges[k].kind === "root") { anchor = k; break; }
+        }
+        for (let k = i; k < j; k++) {
+          const isAlt = Math.abs(k - anchor) % 2 === 1;
+          word.createSpan({ cls: isAlt ? "mc-word-part is-alt" : "mc-word-part", text: card.word.slice(ranges[k].start, ranges[k].end) });
+        }
+        offset = ranges[j - 1].end;
+        i = j;
       }
       word.appendText(card.word.slice(offset));
     }
@@ -424,7 +436,7 @@ class CardFace {
     this.placeRootMeanings();
   }
 
-  /** 线只盖住词根字母的可见墨迹: 按首字母左侧、末字母右侧的实际侧边距收线, 不含字距与字形留白。 */
+  /** 线只盖住成分字母的可见墨迹: 按首字母左侧、末字母右侧的实际侧边距收线, 不含字距与字形留白。 */
   fitRootLines() {
     const marks = this.wordEl.querySelectorAll(".mc-word-root");
     if (!marks.length) return;
@@ -435,16 +447,24 @@ class CardFace {
     ctx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
     if ("letterSpacing" in ctx) ctx.letterSpacing = style.letterSpacing === "normal" ? "0px" : style.letterSpacing;
     const trim = 3; // 再向内收 3px, 让线比字母略短一点点, 两端不顶到字形边缘。
+    const minLine = 5; // 至少留出一个点 (与 CSS background-size: 5px 一致), 避免单字母或窄字形收没了。
     const insets = [];
     for (const mark of marks) {
       const text = mark.textContent;
       if (!text) { insets.push([0, 0]); continue; }
+      const full = ctx.measureText(text).width;
       const first = ctx.measureText(text[0]);
       const last = ctx.measureText(text[text.length - 1]);
-      insets.push([
-        Math.max(0, -first.actualBoundingBoxLeft) + trim,
-        Math.max(0, last.width - last.actualBoundingBoxRight) + trim,
-      ]);
+      const lsb = Math.max(0, -first.actualBoundingBoxLeft);
+      const rsb = Math.max(0, last.width - last.actualBoundingBoxRight);
+      const ink = full - lsb - rsb;
+      if (ink >= minLine) {
+        const pad = Math.min(trim, (ink - minLine) / 2);
+        insets.push([lsb + pad, rsb + pad]);
+      } else {
+        const side = Math.max(0, (full - minLine) / 2);
+        insets.push([side, side]);
+      }
     }
     for (let i = 0; i < marks.length; i++) {
       marks[i].style.setProperty("--mc-root-inset-l", `${insets[i][0].toFixed(2)}px`);
@@ -585,14 +605,11 @@ class CardFace {
   }
 }
 
-/** 选出需要画线的范围：优先只画词根；若没有词根（如只有前缀和后缀），则给前缀画线。 */
+/** 选出需要切分的构词范围：按顺序保留所有构词成分（前缀、词根、后缀、连接成分）。 */
 function selectUnderlineRanges(rootRanges, wordLength) {
-  const all = rootRanges || [];
-  const hasRoot = all.some(range => !["prefix", "suffix", "link"].includes(range.kind));
   let end = 0;
-  return all.filter(range => {
-    if (hasRoot ? ["prefix", "suffix", "link"].includes(range.kind) : range.kind !== "prefix") return false;
-    const ok = range.start >= end && range.end <= wordLength && range.end - range.start > 1;
+  return (rootRanges || []).filter(range => {
+    const ok = range.start >= end && range.end <= wordLength && range.end > range.start;
     if (ok) end = range.end;
     return ok;
   });

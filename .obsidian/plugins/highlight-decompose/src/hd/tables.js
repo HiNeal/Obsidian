@@ -360,7 +360,7 @@ function frontMarkedSense(lines) {
 }
 
 // 词性前缀 (v. / n. / adj. 等) 套 .hd-meaning-pos, 颜色与卡片 .mc-pos (--mc-ink-3) 一致。
-const MEANING_POS_LEAD = /^(\s*)((?:n|v|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
+const MEANING_POS_LEAD = /^(\s*)((?:n|v|vb|vt|vi|adj|adv|prep|conj|pron|int|det|num|abbr|exclam|art|aux|modal|phr|prefix|suffix|comb)\.)(\s+[\s\S]*)$/;
 function wrapLinePos(lineNodes) {
   const first = lineNodes[0];
   if (!first || first.nodeType !== 3) return;
