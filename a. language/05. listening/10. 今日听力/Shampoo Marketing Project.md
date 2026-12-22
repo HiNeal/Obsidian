@@ -102,17 +102,17 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| silent | adj. 无声的(**沉默的**, 未说出口的, 字母不发音的) | strangely **silent** about it | 0 |
-| flagged | vb. 标记以便处理(**提请注意**); 举旗示意犯规(掷旗判罚); 饰以旗帜; 衰弱 | something's **flagged** as being half price | 0 |
-| brands | n. **品牌**(商标, 品牌形象, 类型); 烙印(污名); 燃烧的木头<br><br>v. 打烙印(铭刻, 给…加上污名); 为…取品牌名(塑造品牌) | one or two favorite **brands** | 0 |
-| psychological | adj. **心理的**(心理学的, 心理性的) | what sort of **psychological** response | 0 |
-| commercial | adj. 商业的; 营利的(以利润为首要目标的); 广告资助的<br><br>n. **电视或广播广告** | The **commercial** about the couple | 0 |
-| characters | n. 品格(特性, 个性特色, 性格力量); **人物角色**(演员角色, 某类人, 怪人); 字符(字母或数字符号); 性状<br><br>v. 书写(描述) | want to be the **characters** in the commercial | 0 |
-| thin | adj. 薄的(轻薄的, 磨薄的, 细笔画的); 瘦的; 稀疏的(稀薄的); 稀的; **薄弱的**(尖细的, 勉强的)<br><br>adv. 薄薄地<br><br>vb. 变稀疏(间苗, 稀释); 变薄 | in the story was a bit **thin** | 0 |
-| commentary | n. 评论(**实况解说**, 注释) | no **commentary**, just images | 0 |
-| calming | adj. 使人平静的 | is very **calming** with soft music | 0 |
-| essentially | adv. 本质上(基本上) | what are **essentially** very similar products | 0 |
-| vary | vb. **不同**(变化, 改变) | similar products **vary** so much | 0 |
+| silent | adj. 无声的, 安静的, 不喧闹的; **不说话的, 沉默的**; 不用言语表达的, 无声的; 不发音的; 无声的, 无声电影的 | strangely **silent** about it | 0 |
+| flagged | adj. 铺石板的 | something's **flagged** as being half price | 0 |
+| brands | n. **品牌**; 类型; 烙印(尤指农场牲畜身上表示所属的印记)<br><br>vt. 加商标(或形象, 身份等)于; (尤指不公正地)丑化(某人), 败坏(某人)名声; 给(牲畜)打烙印 | one or two favorite **brands** | 0 |
+| psychological | adj. **心灵的, 心理的, 精神上的**; 心理学的, 关于心理学的 | what sort of **psychological** response | 0 |
+| commercial | adj. 贸易的, 商业的; 赢利的, 以获利为目的的; 商业化的, 热衷于名利的; 由广告收入支付的, 商业性的<br><br>n. **(电视, 电台或网站上播放的)广告** | The **commercial** about the couple | 0 |
+| characters | n. **(书, 戏剧或电影中的)人物, 角色**; (戏剧, 电影或电视节目中形象鲜明的)性格演员, 个性角色; (人的)品质, 性格; 勇气, 毅力; (事物, 事件或地方的)特点, 特征, 特色 | want to be the **characters** in the commercial | 0 |
+| thin | adj. 薄的, 细的; 瘦的; 稀少的, 稀疏的; 稀薄的, 淡的; 能见度较高的, 稀薄的<br><br>adv. 薄薄地<br><br>vt. (掺水等)使稀薄, 使变淡<br><br>vi. 变稀疏, 变稀少<br><br>vb. (使)变稀薄, 变稀疏, 变少 | in the story was a bit **thin** | 0 |
+| commentary | n. **(尤指电台或电视台所作的)实况报道, 现场解说**; 注释, 解释, 评注, 评论; 批评, 议论 | no **commentary**, just images | 0 |
+| calming | vt. 使平静, 使安静, 使镇静; 平息…的恐惧 | is very **calming** with soft music | 0 |
+| essentially | adv. 本质上, 根本上, 基本上 | what are **essentially** very similar products | 0 |
+| vary | vi. **(大小, 形状等)相异, 不同, 有别**; (根据情况)变化, 变更, 改变<br><br>vt. (略为)变更, 改变 | similar products **vary** so much | 0 |
 
 # 短语
 

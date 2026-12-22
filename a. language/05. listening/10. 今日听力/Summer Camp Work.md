@@ -80,24 +80,24 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| leader | n. 领导者(议会领袖, 领先者, 领军企业); 首席乐手(首席小提琴手, 指挥); 社论; 引带(前导线); 顶枝 | be as a **leader** | 0 |
+| leader | n. 领导者, 领袖, 首领; 最佳的人(或物), (在赛跑, 商业等活动中)处于领先地位的人(或物); (管弦乐队的)首席小提琴手; (报章的)社论, (美国电台或电视台的)评论 | be as a **leader** | 0 |
 | tennis | n. 网球 | Would **tennis** be okay | 0 |
-| eight | num. 八(八人一组, 八岁, 八点) | **Eight**, actually, but most people | 0 |
-| June | n. 六月 | **June**. Then you carry on | 0 |
-| training | n. 训练(锻炼) | time's spent on **training** | 0 |
+| eight | num. 八; 八人赛艇队, 八人赛艇 | **Eight**, actually, but most people | 0 |
+| June | n. 六月; 朱妮(女子名) | **June**. Then you carry on | 0 |
+| training | n. 训练, 培训; (为参加体育比赛而进行的)训练, 锻炼 | time's spent on **training** | 0 |
 | nineteen | num. 十九 | I'll be **nineteen** by then | 0 |
-| 985 | num. 九百八十五 | total of **nine hundred and eighty-five** | 0 |
-| insurance | n. 保险(保险业, 保险费, 保险赔款); 防范措施 | pay for your own **insurance** | 0 |
-| police | n. 警察机关(警察, 执法机构)<br><br>vt. 维持治安(监督规章或协议实施, 执行法律或条约) | checked by the **police** | 0 |
-| discount | n. 折扣(贴现率)<br><br>vt. 打折(降价出售, 贴现); 不予考虑 | offer you a **discount** | 0 |
+| 985 | num. 九百八十五(AI补充) | total of **nine hundred and eighty-five** | 0 |
+| insurance | n. 保险; 保险业; 保险费, 保费; (防备不测的)保障措施, 安全保证 | pay for your own **insurance** | 0 |
+| police | n. 警察部门, 警方<br><br>vt. 巡查, 维护治安; 监督, 监管 | checked by the **police** | 0 |
+| discount | n. 折扣<br><br>vt. 打折扣, 打折出售; 认为…不重要, 对…不全信, 低估 | offer you a **discount** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| advertising | n. 广告业(广告总称) | jobs we're **advertising** | 0 |
-| counselors | n. 顾问(专项顾问); 参赞; 出庭律师; 营地辅导员 | are called **counselors** | 0 |
-| enthusiastic | adj. 热情的 | Anything you're **enthusiastic** about | 0 |
-| occasionally | adv. 偶尔 | they do **occasionally** accept people | 0 |
-| luggage | n. 行李(包袱) | lose your **luggage** | 0 |
+| advertising | n. 广告活动, 广告业, 做广告 | jobs we're **advertising** | 0 |
+| counselors | n. 夏令营负责人 | are called **counselors** | 0 |
+| enthusiastic | adj. 热情的, 热心的, 热烈的, 满腔热忱的 | Anything you're **enthusiastic** about | 0 |
+| occasionally | adv. 偶尔, 偶然, 有时 | they do **occasionally** accept people | 0 |
+| luggage | n. 行李; 旅行箱, 行李箱 | lose your **luggage** | 0 |
 
 # 短语
 

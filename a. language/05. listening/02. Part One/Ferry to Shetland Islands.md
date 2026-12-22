@@ -68,21 +68,21 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| week | n. 一周(周日至周六, 工作日, 每周工时) | seven days a **week** | 0 |
-| voucher                                                      | n. 代金券或优惠券(收据) | refunds – just a **voucher** | 0 |
-| window | n. 窗户(窗玻璃, 窗口, 橱窗); 信封透明窗; 视窗; 时机(发射窗口); 透射窗 | cabin with a **window** | 0 |
-| books | n. 书(著作, 卷, 剧本); 本子(账簿, 赌注登记簿); 一册<br><br>v. 预订(为…预订, 登记入住, 聘请); 记录违规者(给…出示黄牌); 突然离开(匆忙赶路) | to bring some **books** for them | 0 |
-| blanket                                                      | n. 毯子(厚层)<br><br>adj. 全面的<br><br>vt. 覆盖(压低声音) | need to provide a **blanket** | 0 |
+| week | n. 周, 星期, 礼拜; 一周, 七天的时间; (除星期六和星期日以外的)五天; 工作周(一个星期中的工作时间) | seven days a **week** | 0 |
+| voucher                                                      | n. 代金券, 票券 | refunds – just a **voucher** | 0 |
+| window | n. 窗, 窗户, 窗口, 窗玻璃; 商店橱窗; 墙上(或信封等上)开的窗形的口, 透明窗口; (计算机屏幕的)窗口, 视窗; 了解信息的渠道, 窗口 | cabin with a **window** | 0 |
+| books | n. 书, 书籍; 印刷(或电子)出版物, 著作; 本子, 簿子; 装订成册的一套东西; (企业的)账簿<br><br>vb. 预约, 预订<br><br>vt. 给(某人)预订飞机等座位; 和(歌手等)预约演出日期; 立案(控告某人); 记名警告(犯规运动员) | to bring some **books** for them | 0 |
+| blanket                                                      | n. 毯子, 毛毯; 厚层, 厚的覆盖层<br><br>adj. 包括所有情形(或人员)的, 总括的, 综合的<br><br>vt. 以厚层覆盖 | need to provide a **blanket** | 0 |
 | dolphins | n. 海豚 | a lookout for **dolphins** | 0 |
-| Italian | adj. 意大利的或意大利语的<br><br>n. 意大利人; 意大利语 | found an **Italian** one | 0 |
+| Italian | adj. 意大利的, 意大利人的<br><br>n. 意大利人; 意大利语 | found an **Italian** one | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| ferry                                                        | n. 渡船(定期运输服务)<br><br>vt. 摆渡(短程或定期运送) | We went by **ferry**                                                                                  | 0 |
-| journey                                                      | n. 旅程(历程)<br><br>vi. 旅行 | the **journey** feels like holiday | 0 |
+| ferry                                                        | n. 渡船, 摆渡, 轮渡<br><br>vt. 渡运, 摆渡; (用车辆)短程运送 | We went by **ferry**                                                                                  | 0 |
+| journey                                                      | n. (尤指长途)旅行, 行程; 心路历程, 人生转变<br><br>vi. (尤指长途)旅行 | the **journey** feels like holiday | 0 |
 | refund | n. **退款**, 返还款, 偿还金额<br><br>vt. 退还, 退(款), 偿付 | their policy to give **refunds** | 0 |
-| kennels                                                      | n. 狗舍; 犬只寄养所 | **kennels** on board are OK | 0 |
-| woodland                                                     | n. 林地 | beautiful gardens and ancient **woodland**                                                            | 0 |
+| kennels                                                      | n. 狗窝, 犬舍; 狗寄养所, 狗繁殖场 | **kennels** on board are OK | 0 |
+| woodland                                                     | n. 树林, 林地, 林区 | beautiful gardens and ancient **woodland**                                                            | 0 |
 
 # 短语
 

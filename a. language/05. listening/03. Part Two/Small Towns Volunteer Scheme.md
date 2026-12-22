@@ -28,14 +28,14 @@ As a thank you to the volunteers, we arrange an annual event. In recent years we
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| cooperation | n. 合作(配合, 合作社的组建与经营) | — encouraging **cooperation** | 0 |
-| feedback | n. 反馈意见; 啸叫; 反馈调节 | to collect **feedback** they’ve attended | 0 |
-| entertainment | n. 娱乐(娱乐节目, 款待) | some volunteers provide **entertainment** | 0 |
-| essential | adj. 必不可少的(本质的, 必需的); 特发性的<br><br>n. 必需品(要素) | What’s **essential**, though, is being | 0 |
+| cooperation | n. 合作, 协作; 协助, 配合 | — encouraging **cooperation** | 0 |
+| feedback | n. 反馈的意见(或信息); (电器的)反馈噪音 | to collect **feedback** they’ve attended | 0 |
+| entertainment | n. 娱乐片, 文娱节目, 表演会, 娱乐活动; 娱乐; 招待, 款待 | some volunteers provide **entertainment** | 0 |
+| essential | adj. 完全必要的, 必不可少的, 极其重要的; 本质的, 基本的, 根本的<br><br>n. 必不可少的东西, 必需品; 要点, 要素, 实质 | What’s **essential**, though, is being | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| tourist                                                   | n. 游客; 巡回赛队员<br><br>v. 观光 | **tourists** ask for local directions | 0 |
+| tourist                                                   | n. 旅游者, 观光者, 游客; (在国外参加)巡回比赛的运动队队员 | **tourists** ask for local directions | 0 |
 
 # 短语
 

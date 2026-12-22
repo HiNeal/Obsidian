@@ -32,34 +32,34 @@ And in future, the final stage could even be carried out by ==drone==, although 
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| factories                                                     | n. 工厂 | industrial **factories** along the river | 0 |
-| dead                                                          | adj. 死的(麻木的, 冷漠的, 毫无生机的); 死气沉沉的; 失灵的(不通电的, 失效的, 熄灭的); 过时的(闲置的); 沉闷的(无弹性的, 暗淡的)<br><br>adv. 完全(正好, 径直, 非常) | declared the polluted river **dead** | 0 |
+| factories                                                     | n. 工厂, 制造厂; 批量生产者 | industrial **factories** along the river | 0 |
+| dead                                                          | adj. 死的, 失去生命的, 枯萎的; (因为缺电)不运行的, 不转动的; 不再有人相信(或争取); 过时的, 已废弃的, 不流行的; 用完了的, 不能再用的<br><br>n. 死人, 死者; 死<br><br>adv. 完全地, 全然地, 确实地; 非常, 极其 | declared the polluted river **dead** | 0 |
 | whale                                                         | n. 鲸 | try to rescue a **whale** | 0 |
-| apartments                                                    | n. 公寓 | convert into **modern river apartments** | 0 |
-| park                                                          | n. 公园(庄园, 野生动物园, 儿童乐园); 专用区(停车场); 驻车挡<br><br>vb. 停车; 搁置(坐下); 暂缓考虑 | create a public urban **park** | 0 |
-| art                                                           | n. 艺术(艺术作品, 美术创作); 艺术门类; 文科; 技艺 | exhibitions of contemporary visual **art** | 0 |
-| beaches                                                       | n. 海滩 | banks are transformed into **beaches**                                                                | 0 |
-| ferry                                                         | n. 渡船(定期运输服务)<br><br>vt. 摆渡(短程或定期运送) | commute across by passenger **ferry** | 0 |
-| bikes | n. 自行车<br><br>v. 骑车(派人骑车递送) | destination on cargo **bikes** | 0 |
-| drone                                                         | vi. 发出嗡嗡声(单调地说, 嗡嗡地移动)<br><br>n. 嗡嗡声(单调的讲话); 持续低音(持续低音管); 雄蜂(寄生虫); 无人机(无人潜航器) | carried out **by drone**                                                                              | 0 |
+| apartments                                                    | n. (通常指在同一楼层的)公寓套房; (度假用的)公寓套房; (尤指巨屋, 名宅的)房间 | convert into **modern river apartments** | 0 |
+| park                                                          | n. 公园; 专用区, 园区; (英国)庄园, 庭院; 运动场, (尤指)棒球场; 足球场, 橄榄球场<br><br>vb. 停(车), 泊(车)<br><br>vt. 暂时放置, 存放; (在某处)坐下(或站着); 把…搁置, 推迟(在以后的会议上讨论或处理) | create a public urban **park** | 0 |
+| art                                                           | n. 艺术, 美术(特指绘画, 雕刻, 雕塑); 艺术作品, 美术作品; 艺术技巧; (统称)艺术; 表演艺术<br><br>v. (即 you are, 对一人讲话时用) | exhibitions of contemporary visual **art** | 0 |
+| beaches                                                       | n. 海滩, 沙滩, 海滨, 湖滨<br><br>vt. 把船拖上岸<br><br>vb. (在海滩上)搁浅 | banks are transformed into **beaches**                                                                | 0 |
+| ferry                                                         | n. 渡船, 摆渡, 轮渡<br><br>vt. 渡运, 摆渡; (用车辆)短程运送 | commute across by passenger **ferry** | 0 |
+| bikes | n. 自行车, 脚踏车; 摩托车<br><br>vi. 骑自行车(或摩托车), 骑车<br><br>vt. 骑摩托车递送 | destination on cargo **bikes** | 0 |
+| drone                                                         | n. 无人机; 嗡嗡声; 持续低音(如风笛等发出的持续音), 持续音音管(或弦等); 雄蜂; (不劳动, 依赖他人为生的)寄生虫<br><br>vi. 嗡嗡叫, 嗡嗡响 | carried out **by drone**                                                                              | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| industries                                                    | n. 工业(行业) | **industries developed** and populations increased | 0 |
-| mean                                                          | vt. 意思是(含义为, 当真, 对…重要); 打算(应该, 注定, 用意); 意味着(必然包含)<br><br>adj. 吝啬的; 刻薄的(凶狠的); 简陋的(低劣的); 高超的; 平均的<br><br>n. 平均值; 中庸 | increased population **meant** greater demand | 0 |
-| sewage                                                        | n. 污水 | discharge untreated municipal raw **sewage** | 0 |
-| discharged                                                    | adj. 排放的(出院的, 被解雇的) | toxic waste **discharged** into waterways | 0 |
-| inhabitants                                                   | n. 居民 | a small community of **inhabitants** | 0 |
-| filthy                                                        | adj. 肮脏的(下流的) | polluted river water is **filthy** | 0 |
-| seals                                                         | n. 海豹(印章, 密封) | wild **seals** swimming in water | 0 |
-| disorientation                                                | n. 迷失方向(迷惘) | cause severe spatial **disorientation** | 0 |
-| warehouses                                                    | n. 仓库 | convert abandoned riverside industrial **warehouses** | 0 |
-| revitalise / revitalize                                       | v. 使复兴(使恢复活力) | ambitious plans to **revitalise** waterfronts | 0 |
-| reclaiming                                                    | vt. 开垦(收回, 回收利用) | **reclaiming** urban streets from cars | 0 |
-| decrease                                                      | vb. 减少<br><br>n. 减少 | traffic on roads might **decrease** | 0 |
-| double-park                                                   | vb. 并排停车 | delivery vans that **double-park** often | 0 |
-| parcels                                                       | n. 包裹 | dropping off **parcels**                                                                              | 0 |
-| unblock                                                       | vt. 疏通(解除封锁) | **unblock** congested city centres effectively | 0 |
+| industries                                                    | n. 工业, 生产制造; 行业; 勤奋, 勤劳 | **industries developed** and populations increased | 0 |
+| mean                                                          | vt. 表示…的意思, 有…含义; 意思是, 表示; (某人说某话)意思是, 本意是; 打算, 意欲, 有…的目的; 产生…结果, 意味着<br><br>adj. 吝啬的, 小气的; 不善良, 刻薄; 要发怒的, 要发狂的; 熟练的, 出色的; 平均的, 介于中间的<br><br>n. 中间, 中庸, 折中; 平均数, 平均值, 算术平均数 | increased population **meant** greater demand | 0 |
+| sewage                                                        | n. (下水道的)污水, 污物 | discharge untreated municipal raw **sewage** | 0 |
+| discharged                                                    | vt. 允许…离开, (尤指)允许…出院, (根据法庭决议)释放; 履行(职责, 义务); 清偿债务; 开(枪), 射出(子弹)<br><br>vb. 排放, 排出(尤指废液或废气) | toxic waste **discharged** into waterways | 0 |
+| inhabitants                                                   | n. (某地的)居民, 栖息动物 | a small community of **inhabitants** | 0 |
+| filthy                                                        | adj. 肮脏的, 污秽的; 下流的, 淫秽的, 猥亵的; 气愤的; 寒冷潮湿的, 恶劣的, 糟糕的<br><br>adv. 极其肮脏的; 富得流油的 | polluted river water is **filthy** | 0 |
+| seals                                                         | v. 封上(信封); 确定, 明确定下来, 使成定局; 关闭, 封闭, 封锁<br><br>vt. 密封(容器); 封盖…的表面<br><br>n. 印章, 图章, 玺, 印记; 表示确认的事物, 保证, 信物; 密封垫(或带等); 封蜡, 封铅, 封条, 火漆; 封蜡模(印), 封铅模(印) | wild **seals** swimming in water | 0 |
+| disorientation                                                | n. 迷失方向; 迷惑, 茫然 | cause severe spatial **disorientation** | 0 |
+| warehouses                                                    | n. 仓库, 货栈, 货仓 | convert abandoned riverside industrial **warehouses** | 0 |
+| revitalise / revitalize                                       | v. 使更强壮, 使恢复生机(或健康) | ambitious plans to **revitalise** waterfronts | 0 |
+| reclaiming                                                    | vt. 取回, 拿回, 收回; (对土地等)开垦, 开拓, 改造; (从废品中)回收(有用的东西) | **reclaiming** urban streets from cars | 0 |
+| decrease                                                      | vb. (使大小, 数量等)减少, 减小, 降低<br><br>n. 减少, 降低, 减少量 | traffic on roads might **decrease** | 0 |
+| double-park                                                   | vb. 并排停放(将车停在已停放于路边的车辆旁) | delivery vans that **double-park** often | 0 |
+| parcels                                                       | n. 包裹, 小包; 一块地, 一片地; 油酥包(通常以油酥皮包裹少许食物烹制)<br><br>v. 包, 裹好, 打包 | dropping off **parcels**                                                                              | 0 |
+| unblock                                                       | vt. 疏通(管道等), 清除…障碍; 给(手机)解锁 | **unblock** congested city centres effectively | 0 |
 
 # 短语
 

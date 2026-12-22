@@ -14,16 +14,16 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| methodology | n. 方法论 | focus on the **methodology** used | 0 |
-| joke | n. 笑话(恶作剧, 荒唐可笑的人或事)<br><br>vb. 开玩笑 | precede laughter than a **joke** is | 0 |
-| females | adj. 雌性的(女性的, 雌花的, 阴接头的)<br><br>n. 雌性动植物(女性) | **females** laugh one hundred | 0 |
-| diary | n. 日记(日程簿, 专栏) | note down in a **diary** instances | 0 |
-| signal | n. 信号(迹象, 导火索); 电信号; 信号机<br><br>vb. 发信号(示意, 打转向灯, 预示)<br><br>adj. 显著的 | laughter is a **signal** we send | 0 |
-| end | n. 结尾(终止, 到此为止, 死亡); 末端(残余, 方面, 极端); 目的<br><br>vb. 结束(止于, 以…告终, 最终落得) | occurs at the **end** of sentences | 0 |
-| emotion | n. 情感(感性) | which is based on **emotion** | 0 |
-| stress | n. 应力(应力值); 压力(压力源, 胁迫); 重视(重音)<br><br>vb. 强调(重读); 施加压力; 使紧张(焦虑) | be associated with **stress** | 0 |
-| pain | n. 疼痛(精神痛苦, 讨厌的人或事); 苦心<br><br>vt. 使痛苦(感到疼痛) | extent to which we feel **pain** | 0 |
-| hormone | n. 激素(合成激素, 影响情绪的性激素) | release a certain **hormone** which makes | 0 |
+| methodology | n. (从事某一活动的)方法, 原则 | focus on the **methodology** used | 0 |
+| joke | n. 笑话, 玩笑; 荒唐可笑的人(或事物, 局面), 笑料, 笑柄<br><br>vb. 说笑话, 开玩笑; 闹着玩, 说着玩 | precede laughter than a **joke** is | 0 |
+| females | adj. 女的, 女性的; 雌的, 母的; 女性的, 妇女的, 女性特有的; 能结果实的, 雌性的, 有雌蕊的; 阴的, 内孔的, 凹的<br><br>n. 雌性动物, 雌性植物, 雌株; 女子 | **females** laugh one hundred | 0 |
+| diary | n. 日记, 日记簿; 日程本, 记事簿 | note down in a **diary** instances | 0 |
+| signal | n. 信号, 暗号; (尤指铁路和公路上的)指示灯, 信号灯, 红绿灯; (传输声音, 图像或其他信息的电波)信号; 标志, 预示, 信号<br><br>vb. 发信号, 发暗号, 示意; (用灯光或手臂)打行车转向信号<br><br>vt. 标志, 表明, 预示; 表达, 表示, 显示<br><br>adj. 重大的, 显要的 | laughter is a **signal** we send | 0 |
+| end | n. (时间, 事件, 活动或故事的)终止, 终结, 结局, 结尾; 结束, 破灭; 末端, 尽头, 末梢; 目的, 目标; (尤指经营活动的)部分, 方面<br><br>vb. 结束, 终止 | occurs at the **end** of sentences | 0 |
+| emotion | n. 强烈的感情, 激情, 情感, 情绪 | which is based on **emotion** | 0 |
+| stress | n. 精神压力, 心理负担, 紧张; 压力, 应力; 重音, 重读; 强调, 重要性; 加强(音)<br><br>vt. 重读, 用重音读; 强调, 着重<br><br>vb. (使)焦虑不安, 疲惫不堪 | be associated with **stress** | 0 |
+| pain | n. (身体上的)疼痛; 痛苦, 苦恼, 烦恼; 极讨厌的人(或事物)<br><br>vt. 使痛苦, 使苦恼 | extent to which we feel **pain** | 0 |
+| hormone | n. 激素, 荷尔蒙 | release a certain **hormone** which makes | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

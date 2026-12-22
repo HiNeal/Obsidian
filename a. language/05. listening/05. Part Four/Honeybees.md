@@ -30,16 +30,16 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| cave | n. 洞穴<br><br>vi. 探洞; 屈服 | such as a **cave** | 0 |
-| temple | n. 庙宇(耶路撒冷圣殿, 圣地); 太阳穴 | including a **temple** | 0 |
-| wood | n. 木材(木桶, 木杆, 木杆击球); 树林 | Objects crafted from **wood** were frequently | 0 |
-| medicine | n. 医学; 药物 | natural form of **medicine** and held | 0 |
-| weather | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | indicators of changing **weather** patterns | 0 |
-| mud | n. 泥; 诽谤 | such as **mud** | 0 |
-| legs | n. 腿(腿肉, 裤腿, 球的冲劲); 桌腿; 一段路程(一程航行, 一回合, 一棒); 分叉; 外野半场<br><br>v. 步行(逃跑) | referred to as **legs** | 0 |
-| vegetables | n. 蔬菜; 庸碌之人(植物人)<br><br>adj. 植物的 | greens and other **vegetables** | 0 |
-| skin | n. 皮肤(兽皮, 皮囊); 果皮(肠衣, 奶皮, 外壳); 皮肤主题<br><br>vt. 剥皮(擦破); 诈骗; 长新皮 | issues affecting human **skin** | 0 |
-| cooking | n. 烹饪(饭菜, 烹饪用的) | especially in **cooking** | 0 |
+| cave | n. 山洞, 洞穴<br><br>vi. 让步, 屈服, 屈从 | such as a **cave** | 0 |
+| temple | n. (非基督教的)庙宇, 寺院, 神殿, 圣堂; 太阳穴, 鬓角, 颞颥, 颞部 | including a **temple** | 0 |
+| wood | n. 木, 木头, 木料, 木柴; 树林, 林地; (草地滚球运动的)木瓶; 木头球杆(旧时通常有木制顶部的高尔夫球棒) | Objects crafted from **wood** were frequently | 0 |
+| medicine | n. 医学, 医疗; 药, 药物, (尤指)药水 | natural form of **medicine** and held | 0 |
+| weather | n. 天气, 气象; 天气预报<br><br>vb. (因受日晒, 雨淋或风吹使)褪色, 变色, 变形<br><br>vt. 经受住, 平安地度过(困难时期) | indicators of changing **weather** patterns | 0 |
+| mud | n. 泥, 淤泥, 泥浆 | such as **mud** | 0 |
+| legs | n. 腿; (尤指供食用的)动物的腿, 腿肉; 裤腿; (桌椅等的)腿; 有…腿的 | referred to as **legs** | 0 |
+| vegetables | n. 蔬菜; 植物人; 生活单调乏味的人 | greens and other **vegetables** | 0 |
+| skin | n. 皮, 皮肤; …皮肤的; (兽)皮, 毛皮, 皮张; (某些水果和蔬菜的)皮, 壳; 外皮, 肠衣<br><br>vt. 剥皮, 扒皮, 削皮; 擦破(身体某部位的)皮肤; 换皮肤(指更改用户界面) | issues affecting human **skin** | 0 |
+| cooking | n. 烹饪, 烹调; (用某种方法烹制的)食物, 饭菜<br><br>adj. 适于烹饪的 | especially in **cooking** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Additionally, byproducts like ==propolis==, a ==resinous== material produced by 
 | indicator | n. **指示信号, 标志, 迹象**; 指示器, 指针; 转向灯, 方向灯 | making them reliable **indicators** | 0 |
 | insulation | n. 隔热, 隔音, 绝缘, 隔热(或隔音, 绝缘)材料 | to provide extra **insulation** and protection | 0 |
 | resilience | n. **快速恢复的能力, 适应能力**; 还原能力, 弹力 | testament to their **resilience** | 0 |
-| propolis | n. 蜂胶 | byproducts like **propolis** | 0 |
+| propolis | n. [蜂] 蜂胶 | byproducts like **propolis** | 0 |
 | resinous | adj. 树脂的, 含树脂的 | a **resinous** material produced by bees | 0 |
 | culinary | adj. 烹饪的, 食物的 | popularity in the **culinary** world | 0 |
 

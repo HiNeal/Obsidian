@@ -24,31 +24,31 @@ But <u>ethical concerns</u> have been raised about the effects a ==surge== in de
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| photos | n. **照片**(终点摄影判定)<br><br>v. 拍照 | first began taking **photos** of their food | 0 |
-| vegan | n. 纯素食者<br><br>adj. **纯素的** | Companies which sell **vegan** produce | 0 |
-| chefs | n. **厨师**<br><br>v. 当厨师 | what well-known **chefs** are putting on their menus | 0 |
-| journalists | n. **记者** | a group of **journalists** to travel out to South Africa | 0 |
-| health | n. **健康**(健康状况, 干杯) | therefore beneficial for **health** | 0 |
-| environment | n. 环境(背景, 运行环境); **自然环境** | less of an impact on the **environment** | 0 |
-| price | n. **价格**(赔率); 代价<br><br>vb. 定价(标价); 询价 | the **price** soared | 0 |
-| soil | n. **土壤**(国土); 粪便<br><br>vt. 弄脏(排泄污染, 玷污) | the fertility of the **soil** decreased dramatically | 0 |
+| photos | n. **照片, 相片**<br><br>comb. 光的, 关于光的; 摄影的, 照相的 | first began taking **photos** of their food | 0 |
+| vegan | n. 严格素食主义者(不吃肉, 奶, 蛋等, 或不用皮, 毛等动物产品)<br><br>adj. **严格素食的, 不含动物产品的** | Companies which sell **vegan** produce | 0 |
+| chefs | n. 厨师, 大厨, (尤指餐馆, 酒店等的)主厨, 厨师长 | what well-known **chefs** are putting on their menus | 0 |
+| journalists | n. 新闻记者, 新闻工作者 | a group of **journalists** to travel out to South Africa | 0 |
+| health | n. **人的身体(或精神)状况, 健康**; **健康**; 医疗, 保健, 卫生; 状况, 牢靠性 | therefore beneficial for **health** | 0 |
+| environment | n. **自然环境, 生态环境**; (人或动植物的)生活环境, (开展活动的)环境; (运行)环境 | less of an impact on the **environment** | 0 |
+| price | n. **价格, 价钱, 物价**; 代价; 投注赔率<br><br>vb. 给…定价, 为…作价<br><br>vt. **(在商品上)标价, 贴价格标签**; **比较…的价格** | the **price** soared | 0 |
+| soil | n. **土壤**; 国土, 领土, 土地<br><br>vt. 弄脏, 玷污 | the fertility of the **soil** decreased dramatically | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| marketeer | n. **营销人员** | **Marketeers** aim to create a huge demand | 0 |
-| promote | vt. 促进(**宣传促销**); 提拔(使球队升级); 增强催化作用 | ways of **promoting** a new food product | 0 |
-| pioneer | n. 拓荒者(少先队员); **先驱**<br><br>vt. 开创; 开辟道路 | were **pioneers** in being able to increase sales | 0 |
-| well-known | adj. **众所周知的** | what **well-known** chefs are putting on their menus | 0 |
-| launch | vb. 使船下水(新船正式下水, 发射, 猛掷); **发起**(推出新产品)<br><br>n. 发射或启动(新品发布); 大型汽艇 | successful in **launching** a new fashion trend | 0 |
-| nutrient | n. **营养物** | rich in **nutrients** | 0 |
-| provocation | n. **挑衅**(激怒) | used **provocation** as a way of getting their message across effectively | 0 |
-| consumer | n. **消费者**; 消耗者; 消费者生物 | Many **consumers** prefer it | 0 |
-| footprint | n. 脚印(**生态足迹**, 内存占用); 覆盖区域(信号覆盖区, 占用面积) | a relatively low carbon **footprint** | 0 |
-| delicacy | n. **佳肴**(精致, 微妙) | a rarely available seasonal fish **delicacy** | 0 |
-| enormously | adv. **极其** | benefit farmers and food producers **enormously** | 0 |
-| surge | n. 涌动; **激增**(浪涌); 一阵情绪; 增兵<br><br>vi. 涌动(电压骤增); 激增; 涌上心头 | a **surge** in demand | 0 |
-| soar | vi. 高飞(翱翔, **猛增**) | the price **soared** | 0 |
-| fertility | n. **肥沃**(生育能力) | the **fertility** of the soil decreased dramatically | 0 |
+| marketeer | n. 喜欢某种贸易体制的人 | **Marketeers** aim to create a huge demand | 0 |
+| promote | vt. **促销, 推销**; 促进, 推动; 提升, 晋升; 将(体育运动队)晋级 | ways of **promoting** a new food product | 0 |
+| pioneer | n. **先锋, 先驱, 带头人**; 开发者, 拓荒者<br><br>vt. 当开拓者, 做先锋, 倡导 | were **pioneers** in being able to increase sales | 0 |
+| well-known | adj. **众所周知的, 著名的, 出名的**; 为人所熟知的(或熟悉的, 认可的) | what **well-known** chefs are putting on their menus | 0 |
+| launch | vt. **开始从事, 发起, 发动(尤指有组织的活动)**; 使(船, 尤指新船)下水; 发射, 把(航天器, 武器等)发射升空, 水中发射; 严厉批评, 严重抗议<br><br>vb. (首次)上市, 发行, 推出<br><br>n. **发起, 发动, 发射**; 首次上市, 发行, 推出; 大型汽艇, 机动大舢板, 交通艇 | successful in **launching** a new fashion trend | 0 |
+| nutrient | n. 营养素, 营养物 | rich in **nutrients** | 0 |
+| provocation | n. 挑衅, 刺激, 激怒 | used **provocation** as a way of getting their message across effectively | 0 |
+| consumer | n. 消费者, 顾客, 用户 | Many **consumers** prefer it | 0 |
+| footprint | n. 脚印, 足迹; **生态足迹(测定个人或群体生活所消耗地球资源的指标)**; (某物所占的)空间, 面积; (通信卫星)覆盖区 | a relatively low carbon **footprint** | 0 |
+| delicacy | n. 脆弱, 娇嫩; 仔细, 温柔; 周到, 体贴; 棘手, 微妙; **精美的食物, 佳肴** | a rarely available seasonal fish **delicacy** | 0 |
+| enormously | adv. 很, 极其, 非常 | benefit farmers and food producers **enormously** | 0 |
+| surge | n. (强烈感情的)突发; **(数量的)急剧上升, 激增**; 奔涌向前, 突然的向上运动; (电流)浪涌<br><br>vi. 涌, 汹涌, 涌动; 使强烈地感到; **急剧上升, 飞涨, 激增**; 浪涌 | a **surge** in demand | 0 |
+| soar | vi. **急升, 猛增**; 升空, 升腾; 高飞, 翱翔; 高耸, 耸立; (音乐)升高, 增强 | the price **soared** | 0 |
+| fertility | n. **肥沃, 丰饶**; 生育能力, 繁殖能力 | the **fertility** of the soil decreased dramatically | 0 |
 | desertification | n. **沙漠化** | lead to **desertification** in some areas | 0 |
 
 # 短语

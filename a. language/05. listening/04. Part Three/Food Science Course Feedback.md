@@ -86,31 +86,31 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| diseases | n. 疾病(弊病) | than 200 different **diseases** | 0 |
-| antibiotics | n. 抗生素<br><br>adj. 抗生素的 | knew resistance to **antibiotics** | 0 |
-| allergies                                               | n. 过敏症 | help patients with severe **allergies** | 0 |
-| stages                                                  | n. 舞台(阶段) | different **stages** in food production | 0 |
-| overexploited                                           | adj. 过度开发的 | resources risk being heavily **overexploited** | 0 |
-| variety                                                 | n. 多样性(种种, 种类, 综艺节目); 变种(栽培品种, 变异体) | a wide **variety** of foods | 0 |
-| quickly | adv. 快速地(迅速地) | about that pretty **quickly** | 0 |
-| handout | n. 救济品; 讲义 | before so the **handout** with advice | 0 |
-| tasted | n. 味道(味觉, 品尝样品, 初次体验); 口味(爱好); 品味(得体)<br><br>vt. 尝出(有…味道, 品尝, 吃一点); 体验 | us had ever **tasted** before | 0 |
-| fun | n. 乐趣(有趣的事物, 嬉闹, 玩笑)<br><br>adj. 有趣的<br><br>vi. 开玩笑 | a lot of **fun** | 0 |
+| diseases | n. 病, 疾病; 弊端, 恶疾, 痼疾 | than 200 different **diseases** | 0 |
+| antibiotics | n. 抗生素, 抗菌素(如青霉素)<br><br>adj. 抗生的, 抗菌的 | knew resistance to **antibiotics** | 0 |
+| allergies                                               | n. 变态反应, 过敏反应 | help patients with severe **allergies** | 0 |
+| stages                                                  | n. (发展或进展的)时期, 阶段, 状态; 段, 步, 步骤; (多指剧场中的)舞台; 戏剧, 戏剧表演, 戏剧界; (政治等活动的)领域, (政治)舞台<br><br>v. 上演, 举办, 举行; 组织, 筹划; 使发生, 使出现 | different **stages** in food production | 0 |
+| overexploited                                           | 过度捕捞; 为资源过度开发; 过度开发的狀态 | resources risk being heavily **overexploited** | 0 |
+| variety                                                 | n. (同一事物的)不同种类, 多种式样; 变化, 多样化, 多变性; (植物, 语言等的)变种, 变体, 异体, 品种; 综艺节目 | a wide **variety** of foods | 0 |
+| quickly | adv. 迅速地, 很快地; 不久, 立即 | about that pretty **quickly** | 0 |
+| handout | n. 捐赠品, 救济品; 政府拨款(为促进商业活动); 传单; (发给学生或参与讨论者等的)讲义, 文字材料 | before so the **handout** with advice | 0 |
+| tasted | vt. 尝…的味道; 吃起来好吃／难吃／甜(等等); (短暂)体验, 经历, 领略 | us had ever **tasted** before | 0 |
+| fun | n. 开心, 乐趣, 好玩的事; 嬉戏, 逗乐, 玩笑<br><br>adj. 逗乐的, 有趣的, 使人快乐的; 娱乐的, 休闲的 | a lot of **fun** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| course                                                  | n. 路线(进程, 方针); 课程(疗程); 一道菜; 场地; 砌层<br><br>vi. 流动 | complete your academic degree **course** | 0 |
-| resistance                                              | n. 抵制(武装抵抗, 秘密抵抗组织); 抵抗力(抗药性); 阻力; 电阻(电阻器) | antibiotic **resistance** is increasing rapidly | 0 |
-| consumed                                                | adj. 被消耗的; 全神贯注的 | treated meat **consumed** by humans | 0 |
-| consumers                                               | n. 消费者 | information to **consumers** about food | 0 |
-| ensure                                                  | vt. 确保(保证获得, 防止) | **ensure** are carried out properly | 0 |
-| relevant                                                | adj. 相关的(切合时宜的) | That's very **relevant** nowadays                                                                     | 0 |
-| specialist                                              | n. 专家(专科医生)<br><br>adj. 专业的(专门经营的) | maybe too **specialist**                                                                              | 0 |
-| literature                                              | n. 文学(文献, 宣传品) | conduct a systematic **literature** review | 0 |
-| present                                                 | adj. 在场的(存在的, 专注当下的); 现在的(当前讨论的, 现在时的)<br><br>n. 现在; 现在时; 礼物<br><br>vt. 颁发(向…赠送, 提交审阅, 提示票据付款); 正式介绍(正式出场, 机会出现); 主持节目(公开演出或展出); 显示(造成问题, 描述呈现, 呈现性别外貌); 就诊(病症显现) | learn how to **present** findings | 0 |
-| savoury                                                 | adj. 咸味的(可口的)<br><br>n. 咸味小吃 | really good in **savoury** dishes                                                                     | 0 |
-| trial                                                   | n. 审判; 试验(选拔赛, 摩托车障碍赛, 动物竞技赛); 磨炼<br><br>vb. 试用评估; 参加动物竞技赛 | mostly **trial** and error                                                                            | 0 |
-| recipe                                                  | n. 食谱(诀窍, 配方) | the basic **recipe**                                                                                  | 0 |
+| course                                                  | n. (有关某学科的系列)课程, 讲座; (大学中要进行考试或取得资格的)课程; 高尔夫球场; 比赛场地, 跑道, 赛船水道, 泳道; 一道菜<br><br>vi. 快速地流动, 奔流 | complete your academic degree **course** | 0 |
+| resistance                                              | n. 反对, 抵制, 抗拒; 抵抗, 反抗; 抗力, 抵抗力; 阻力; 电阻 | antibiotic **resistance** is increasing rapidly | 0 |
+| consumed                                                | vt. (尤指大量地)消耗, 消费, 花费; 摄取, 咽下(食物); (火)吞噬, 烧毁, 毁灭; 充满(某种强烈的感情) | treated meat **consumed** by humans | 0 |
+| consumers                                               | n. 消费者, 顾客, 用户 | information to **consumers** about food | 0 |
+| ensure                                                  | vt. 保证, 担保, 确保 | **ensure** are carried out properly | 0 |
+| relevant                                                | adj. 紧密相关的, 切题的; 有价值的, 有意义的 | That's very **relevant** nowadays                                                                     | 0 |
+| specialist                                              | n. 专家; 专科医生<br><br>adj. 专家的, 专业人员的 | maybe too **specialist**                                                                              | 0 |
+| literature                                              | n. 文学, 文学作品; (某学科的)文献, 著作, 资料 | conduct a systematic **literature** review | 0 |
+| present                                                 | adj. 现存的, 当前的; 在场, 出席; 存在<br><br>n. 礼物, 礼品; 目前, 现在; 现在时, 现在式<br><br>vt. 提出, 提交; 把…交给, 颁发, 授予; (以某种方式)展现, 显示, 表现; 使发生, 使经历; 突然出现, 显露, 产生 | learn how to **present** findings | 0 |
+| savoury                                                 | adj. 咸味的, 咸口的; 好吃的, 好闻的, 香的, 美味的<br><br>n. (在聚会等活动中常吃的)咸味小吃 | really good in **savoury** dishes                                                                     | 0 |
+| trial                                                   | n. (法院的)审讯, 审理, 审判; (对能力, 质量, 性能等的)试验, 试用; 预赛, 选拔赛; 比赛, 表演; 令人伤脑筋的事, 惹麻烦的人, 考验<br><br>vb. 测试(能力, 质量, 性能等), 试验, 试用 | mostly **trial** and error                                                                            | 0 |
+| recipe                                                  | n. 烹饪法, 食谱; 方法, 秘诀, 诀窍 | the basic **recipe**                                                                                  | 0 |
 
 # 短语
 

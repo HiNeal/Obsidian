@@ -354,12 +354,20 @@ const MOTION = Object.freeze({
   swipeVelocity: 0.5,   // px/ms
 });
 
+// 构词深浅分层淡入动画时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+const WORD_HINT_MOTION = Object.freeze({
+  delay: 600,
+  duration: 450,
+  stagger: 60,
+  immediateStagger: 50,
+});
+
 // 单条录音的安全超时, 防止某条坏音频把自动播放卡死
 const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
+  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, WORD_HINT_MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };
 
 },
@@ -2828,8 +2836,14 @@ class CardView extends ItemView {
       stopSpeech: () => { this.speakToken++; this.player.stop(); },
       delayAfter: (elapsed) => {
         const p = this.prefs;
-        const reveal = p.review && !p.dictation ? Math.max(0, p.revealDelay - elapsed) : 0;
-        return p.interval + reveal;
+        if (p.review && !p.dictation) {
+          if (this.face && !this.face.revealed) {
+            const reveal = Math.max(0, p.revealDelay - elapsed);
+            return p.interval + reveal + this.face.hintImmediateDurationSec();
+          }
+          return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+        }
+        return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
       },
       advance: () => this.move(1),
       onState: (on) => {
@@ -3913,6 +3927,7 @@ module.exports = { DetailSheet };
 // 卡面: 上半区单词, 细分隔, 下半区释义。负责渲染、单词自适应字号、揭晓与分数徽章。
 
 const { meaningHtml, englishHtml, phraseHtml, exampleWords, memoryHtml } = require("../text");
+const { WORD_HINT_MOTION } = require("../constants");
 
 const SCORE_LINGER = 900; // 最后一次操作后停留多久再收起 (毫秒)
 const LEAVE_GRACE = 500; // 离开触发区后留多久再收起, 够鼠标移到悬浮卡上 (毫秒)
@@ -3971,6 +3986,8 @@ class CardFace {
     this.peekExtra = section("例句", "mc-peek-phrase");
     this.peekArrow = this.peekEl.createDiv("mc-peek-arrow");
     this.revealed = true;
+    this.hintAltCount = 0;
+    this.hintReadyAt = 0;
     this.scoreTimer = null;
     this.peekTimer = null;
     this.hovering = false;
@@ -4075,8 +4092,28 @@ class CardFace {
     if (this.memoryHints === enabled) return;
     this.memoryHints = enabled;
     this.el.toggleClass("hide-memory-hints", !enabled);
+    if (!enabled || !this.hintAltCount) {
+      this.hintReadyAt = 0;
+    } else if (this.revealed) {
+      const immediate = this.el.hasClass("is-hint-immediate");
+      const delay = immediate ? 0 : WORD_HINT_MOTION.delay;
+      const stagger = immediate ? WORD_HINT_MOTION.immediateStagger : WORD_HINT_MOTION.stagger;
+      this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * stagger + WORD_HINT_MOTION.duration;
+    }
     this.peekCard = null;
     this.hidePeek();
+  }
+
+  /** 当前卡构词分层动画还剩多少秒结束 (无动画或已结束返回 0)。 */
+  hintRemainingSec(now = performance.now()) {
+    if (this.memoryHints === false || !this.hintAltCount || !this.hintReadyAt) return 0;
+    return Math.max(0, (this.hintReadyAt - now) / 1000);
+  }
+
+  /** 复习模式揭晓后即时淡入构词分层所需的总时长 (秒)。 */
+  hintImmediateDurationSec() {
+    if (this.memoryHints === false || !this.hintAltCount) return 0;
+    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration) / 1000;
   }
 
   schedulePeek(delay = PEEK_DELAY) {
@@ -4210,6 +4247,7 @@ class CardFace {
     this.el.toggleClass("is-dictation", dictation);
     this.el.toggleClass("is-concealed", !this.revealed);
     this.el.removeClass("is-hinted");
+    this.el.removeClass("is-hint-immediate");
     this.scoreEl.removeClass("is-visible");
     this.meaningEl.style.fontSize = "";
 
@@ -4220,6 +4258,7 @@ class CardFace {
     const word = this.wordEl.createSpan("mc-word-text");
     // 第一行可选显示语块 (意群): 有语块时整行换成语块, 不画词根线; 没有语块的卡仍显示单词
     const showPhrase = this.topLine === "phrase" && !card.paired && Boolean(card.phrase);
+    let altOrder = 0;
     if (showPhrase) {
       word.innerHTML = phraseHtml(card.phrase);
     } else {
@@ -4237,13 +4276,18 @@ class CardFace {
         }
         for (let k = i; k < j; k++) {
           const isAlt = Math.abs(k - anchor) % 2 === 1;
-          word.createSpan({ cls: isAlt ? "mc-word-part is-alt" : "mc-word-part", text: card.word.slice(ranges[k].start, ranges[k].end) });
+          const span = word.createSpan({ cls: isAlt ? "mc-word-part is-alt" : "mc-word-part", text: card.word.slice(ranges[k].start, ranges[k].end) });
+          if (isAlt) span.style.setProperty("--mc-part-i", String(altOrder++));
         }
         offset = ranges[j - 1].end;
         i = j;
       }
       word.appendText(card.word.slice(offset));
     }
+    this.hintAltCount = altOrder;
+    this.hintReadyAt = altOrder > 0 && this.revealed && this.memoryHints !== false
+      ? performance.now() + WORD_HINT_MOTION.delay + (altOrder - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      : 0;
     if (dictation) word.addClass("mc-mask");
     this.wordEl.toggleClass("is-multi", showPhrase || /\s/.test(card.word) || zhFirst);
     const showPhonetic = this.showPhonetic !== false && Boolean(card.phonetic) && !card.paired && !showPhrase;
@@ -4461,7 +4505,11 @@ class CardFace {
   reveal() {
     if (this.revealed) return false;
     this.revealed = true;
+    this.el.addClass("is-hint-immediate");
     this.el.removeClass("is-concealed");
+    this.hintReadyAt = this.hintAltCount > 0 && this.memoryHints !== false
+      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration
+      : 0;
     this.el.querySelectorAll(".mc-mask").forEach((m) => m.addClass("is-revealed"));
     this.schedulePeek();
     return true;

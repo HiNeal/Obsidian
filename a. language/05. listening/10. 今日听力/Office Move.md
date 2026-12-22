@@ -44,17 +44,17 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| graphic | adj. 绘画的(图像的); 生动的; 图表的<br><br>n. 图形 | our **graphic** design company | 0 |
-| rent | n. 租金(租赁费); 裂缝<br><br>vb. 租用(出租, 以…租价出租) | the **rent** is very reasonable | 0 |
-| outgrown | v. 长得超出(发展得过大而不再适合) | we've just **outgrown** the space | 0 |
-| space | n. 空地(空旷地, 营业场所, 空格); 空间(太空, 星际空间, 数学空间); 一段时间; 篇幅(广告版面, 存储空间); 自由空间<br><br>vt. 间隔排列(加空格) | just outgrown the **space** | 0 |
-| lease | n. 租约<br><br>vt. 出租(租用) | cut short our **lease** | 0 |
-| drawn | v. **画**(画出, 画线); 拖(拉动, 缓缓移动, 拉窗帘); 拔出; 汲取(提款, 吸气); 引起(吸引, 得出, 作出比较)<br><br>n. 抽签; 平局; 有吸引力的人或物; 拔枪; 吸一口烟 | desks there **drawn** on the plan | 0 |
-| partition | n. 分开; 划分; 分隔; 隔开部分 | put in a **partition** | 0 |
-| opposite | adj. 对面的; 相反的(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. **在…对面**; 与…演对手戏 | **opposite** the doorway | 0 |
-| entrance | n. **入口**; 进入(上场, 入学资格)<br><br>vt. 使着迷(使入迷) | too close to the **entrance** | 0 |
-| reassure | vt. 使安心 | want to **reassure** you | 0 |
-| allowances | n. 限额(免税额); 津贴(零花钱)<br><br>v. 给…津贴 | made **allowances** for that | 0 |
+| graphic | adj. 绘画的, 书画的, 图样的, 图案的; (尤指令人不快的事物)形象的, 生动的, 逼真的<br><br>n. (尤指电脑屏幕, 报纸或书上的)图表, 图形, 图画 | our **graphic** design company | 0 |
+| rent | n. 租金; 租金; 破裂处, 裂口, 撕裂<br><br>vb. 租用, 租借(房屋, 土地等)<br><br>vt. 出租, 将…租给; (短期)租用, 租借<br><br>vi. 以…出租, 租金为 | the **rent** is very reasonable | 0 |
+| outgrown | v. 长得穿不下(衣服), 增长得容不进(某地); 比…长得高(或大, 快); 因长大而放弃, 年增志移 | we've just **outgrown** the space | 0 |
+| space | n. 外层空间, 太空; 空, 空隙, 空子, 空当; (可利用的)空地, 空间; (某用途的)场所, 场地; 宽敞, 空旷, 开阔<br><br>vt. 以一定间隔排列 | just outgrown the **space** | 0 |
+| lease | n. (房屋, 设备或土地的)租约, 租契<br><br>vt. 租用, 租借, 出租(尤指房地产或设备) | cut short our **lease** | 0 |
+| drawn | adj. (因身体不适, 疲倦或忧虑)憔悴的, 苍白的 | desks there **drawn** on the plan | 0 |
+| partition | n. 隔断, 隔扇, 隔板墙; 分割, 分治, 瓜分<br><br>vt. 分割, 使分裂 | put in a **partition** | 0 |
+| opposite | adj. 对面的, 另一边的; 对面的; 相反的, 迥然不同的<br><br>n. 对立的人(或物), 对立面, 反面<br><br>prep. **与…相对, 在…对面**; 与…合演, 与…联袂演出<br><br>adv. 对面地, 另一边地 | **opposite** the doorway | 0 |
+| entrance | n. **大门(口), 入口(处), 入口通道**; 进入, 出场, 登场; 进入权, 进入机会; 卷入, 参与; (俱乐部, 社团, 大学等的)准许加入, 进入许可<br><br>vt. 使入迷, 使全神贯注 | too close to the **entrance** | 0 |
+| reassure | vt. 使…安心, 打消…的疑虑 | want to **reassure** you | 0 |
+| allowances | n. 津贴, 补贴, 补助; 限额, 定量; (父母给孩子的)零花钱; 免税额 | made **allowances** for that | 0 |
 
 # 短语
 

@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/a. 雅思词汇真经/15-国家政府.md",
+  "lastDeck": "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
   "recent": [
+    "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
+    "a. language/02. word/a. 雅思词汇真经/17-法律法规.md",
+    "a. language/02. word/a. 雅思词汇真经/16-社会经济.md",
     "a. language/02. word/a. 雅思词汇真经/15-国家政府.md",
     "a. language/06. reading/06. 研究报道/Ahead of its time.md",
-    "a. language/06. reading/05. 问题方案/Saving the Saiga.md",
-    "a. language/02. word/a. 雅思词汇真经/02-植物研究.md",
-    "a. language/01. base/o.phonics字母版.md",
-    "a. language/06. reading/02. 事物历程/A Brief History of Humans and Food.md"
+    "a. language/06. reading/05. 问题方案/Saving the Saiga.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -209,26 +209,27 @@
       }
     },
     "a. language/02. word/a. 雅思词汇真经/15-国家政府.md": {
-      "progress": 113,
+      "progress": 13,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "policy",
+        "word": "wreath",
         "occurrence": 0
       }
     },
     "a. language/02. word/a. 雅思词汇真经/16-社会经济.md": {
-      "progress": 0,
+      "progress": 4,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "levy",
+        "word": "market",
         "occurrence": 0
-      }
+      },
+      "order": "loop"
     },
     "a. language/02. word/a. 雅思词汇真经/17-法律法规.md": {
-      "progress": 1,
+      "progress": 76,
       "bookmark": {
         "tableKey": "[\"\",\"单词\",1]",
-        "word": "mandatory",
+        "word": "whisper",
         "occurrence": 0
       }
     },
@@ -950,6 +951,14 @@
         "occurrence": 0
       },
       "order": "loop"
+    },
+    "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md": {
+      "progress": 124,
+      "bookmark": {
+        "tableKey": "[\"同义改写\",\"题目表达\",1]",
+        "word": "individuals",
+        "occurrence": 0
+      }
     }
   },
   "prefsVersion": 2,

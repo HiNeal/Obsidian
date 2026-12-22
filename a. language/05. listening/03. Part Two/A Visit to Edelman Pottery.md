@@ -30,38 +30,38 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| survive                                                     | vb. 幸存(从…中幸存, 比…活得久, 艰难维持) | don't **survive in the earth** | 0 |
-| impression                                                  | n. 印象(影响, 作用); 模仿(画像); 印记(牙模); 印数(版次, 版画); 广告展示 | the **impressions on the clay** | 0 |
-| scratch                                                     | vb. 刮擦(划伤, 搔痒, 刻划); 划掉(使退出比赛, 退出比赛, 取消计划); 搓碟<br><br>n. 划痕(轻伤, 搔痒, 刮擦声); 搓碟技巧<br><br>adj. 临时拼凑的 | the **scratches** from tools                                                                          | 0 |
-| last                                                        | adj. 最后的(最后遇到的, 最低的, 最不可能的); 最近的(上一个); 仅剩的<br><br>adv. 上一次; 最后; 最后一点<br><br>n. 最后一个(剩余部分, 最后一名, 临终); 鞋楦<br><br>vb. 持续; 耐用(坚持, 够用) | products that **last longer** | 0 |
-| concentration                                               | n. 专注(专心致力); 集中(聚集); 浓度(浓缩) | deep mental **concentration** is required | 0 |
-| remove | vt. 移开(脱下); 废除(免职); 远离(迥异)<br><br>n. 距离 | please **remove** any watches | 0 |
-| basic | adj. 基本的(最简单的, 人人必需的); 碱性的<br><br>n. 基础知识(基本必需品) | there are some **basic** tools | 0 |
-| provide | vt. 提供(向…供应, 产生有用之物); 为…作准备(供养, 法律准许); 作出法律规定 | We can **provide** these | 0 |
+| survive                                                     | vi. 生存, 存活, 继续存在<br><br>vt. 幸存, 幸免于难, 艰难度过; 比…活(或存在)的时间长 | don't **survive in the earth** | 0 |
+| impression                                                  | n. 印象, 感想; 影响, 效果; 印象画; (对某人举止言谈的)滑稽模仿; (虚假的)外观, 假象 | the **impressions on the clay** | 0 |
+| scratch                                                     | vb. 挠, 搔(痒处); 划破, 抓破, 划伤, 抓伤(皮肤)<br><br>vt. (尤指意外地)擦破, 划损, 刮坏; 刮出(或刮去)痕迹, 划下(或擦去)痕迹<br><br>vi. 刮(或擦, 抓)出刺耳声<br><br>n. (皮肤或物体表面上的)划痕, 划伤; 刮(或擦, 抓)的刺耳声; 挠痒, 搔痒<br><br>adj. 仓促拼凑的; 无让杆的, 无差点的 | the **scratches** from tools                                                                          | 0 |
+| last                                                        | det. 最后的, 最末的, 末尾的; 最近的, 上一个的; 仅剩的, 最后的; (强调)最不可能的, 最不适当的<br><br>adv. 最后, 最终, 终结; 最新, 最近, 上一次<br><br>n. 最后来的人(或发生的事); 仅剩下的部分(或几个); 最新事物, 最新消息; 最不可能的<br><br>vi. 持续, 继续, 延续<br><br>vb. 继续存在, 持续起作用, 持久; (在困境等中)坚持下去, 熬过(困境等); 够用, 足够维持(尤指某段时间)<br><br>n. 鞋楦 | products that **last longer** | 0 |
+| concentration                                               | n. 专心, 专注; 关注, 重视; 集中, 聚集; 浓度, 含量 | deep mental **concentration** is required | 0 |
+| remove | vt. 移开, 拿开, 去掉, 从…机构开除; 脱去(衣服等), 摘下; 去除, 排除(污渍, 不愉快的事物等), 使消失; 免除, 解除(职务等)<br><br>n. 距离, 差距, 间距 | please **remove** any watches | 0 |
+| basic | adj. 基本的, 基础的; 最简单的, 初级的, 初步的; 必需的, 基本需要的; 基本的, 没有附加成分的 | there are some **basic** tools | 0 |
+| provide | vt. 提供, 供应, 给予<br><br>vi. 规定 | We can **provide** these | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| pottery                                                     | n. 陶器(制陶业); 陶器厂 | work here at **Edelman Pottery**                                                                      | 0 |
-| craft                                                       | n. 手艺(手工艺品, 技艺, 精酿的); 诡计; 船(飞行器)<br><br>vt. 精心制作 | the ancient **craft of pottery** | 0 |
-| baskets                                                     | n. 篮子 | things like **baskets** and pictures                                                                  | 0 |
-| archaeologists                                              | n. 考古学家 | gave **archaeologists** a fascinating insight                                                         | 0 |
-| insight                                                     | n. 洞察力(深刻见解, 自知力) | a **fascinating insight** into history | 0 |
-| artefact / artifact                                         | n. 人工制品(手工艺品) | shape of an **artefact** lost | 0 |
-| storage                                                     | n. 储存(存储, 储存空间, 仓储费) | vessels for **storage or cooking** | 0 |
-| reveal                                                      | vt. 透露(展现, 启示)<br><br>n. 揭晓 | can **reveal** where pots came | 0 |
-| ancestors                                                   | n. 祖先 | Like our **ancestors**                                                                                | 0 |
-| humanity                                                    | n. 人类(人性); 仁慈; 人文学科 | say something meaningful about **humanity** | 0 |
-| focus                                                       | n. 焦点(聚焦, 震源, 病灶); 清晰度(焦点距离, 调焦装置)<br><br>vb. 对焦(聚焦双眼, 调焦, 汇聚); 关注(集中精力) | mental **focus** reduces daily stresses | 0 |
+| pottery                                                     | n. 陶器(尤指手工制的); 陶土; 制陶手艺, 制陶技艺; 制陶作坊, 陶窑, 陶器工厂 | work here at **Edelman Pottery**                                                                      | 0 |
+| craft                                                       | n. 手艺, 工艺; 技巧, 技能, 技艺; 诡计, 手腕, 骗术; 小船, 船; 飞行器, 飞机, 航天器, 宇宙飞船, 航天飞机<br><br>vt. (尤指用手工)精心制作 | the ancient **craft of pottery** | 0 |
+| baskets                                                     | n. 篮, 篓, 筐; 一篮, 一筐, 一篓(的量); (网站上的)购物车, 购物篮; (篮球运动的)篮, 投篮得分; 一组(不同的物品或货币) | things like **baskets** and pictures                                                                  | 0 |
+| archaeologists                                              | n. 考古学 | gave **archaeologists** a fascinating insight                                                         | 0 |
+| insight                                                     | n. 洞悉, 了解; 洞察力, 领悟 | a **fascinating insight** into history | 0 |
+| artefact / artifact                                         | n. 人工制品, 手工艺品(尤指有历史或文化价值的) | shape of an **artefact** lost | 0 |
+| storage                                                     | n. 贮存, 贮藏(空间); 存储(方式); 付费托管 | vessels for **storage or cooking** | 0 |
+| reveal                                                      | vt. 揭示, 显示, 透露; 显出, 露出, 展示<br><br>n. 谜底揭晓的时刻, 真相大白的时候 | can **reveal** where pots came | 0 |
+| ancestors                                                   | n. 祖先, 祖宗; (动物的)原始种型; (机器的)原型 | Like our **ancestors**                                                                                | 0 |
+| humanity                                                    | n. (统称)人, 人类; 人性; 人道, 仁慈; 人文学科 | say something meaningful about **humanity** | 0 |
+| focus                                                       | vb. 集中(注意力, 精力等于); (使)调节焦距<br><br>vt. 集中(光束于), 聚焦(于)<br><br>vi. 照射<br><br>n. 中心点(指人或事物), 关注, 引起关注; (眼睛或镜头的)焦点, 焦距; (光, 声等的)焦点, 中心点, 源; (地震的)震源 | mental **focus** reduces daily stresses | 0 |
 | arthritis                                                   | n. 关节炎 | exercise hands to relieve **arthritis** | 0 |
-| messy                                                       | adj. 脏乱的(容易弄脏的); 棘手混乱的 | clay work is so **messy** | 0 |
-| aprons                                                      | n. 围裙 | We provide **aprons** later                                                                           | 0 |
+| messy                                                       | adj. 肮脏的, 凌乱的, 不整洁的; 使脏乱的, 使不整洁的; 混乱的, 难以处理的, 令人厌烦的 | clay work is so **messy** | 0 |
+| aprons                                                      | n. 围裙; (机场的)停机坪; 台唇(舞台幕前的部分) | We provide **aprons** later                                                                           | 0 |
 | kiln                                                        | n. 窑 | pottery inside a hot **kiln** | 0 |
-| fire                                                        | n. 燃烧(火灾, 炉火, 取暖器); 灼烧感(热情, 光彩); 射击(猛烈批评)<br><br>vb. 发射(开枪, 神经放电或肌细胞收缩, 连珠炮似地发问); 解雇; 给炉或发动机加燃料(发动机点火, 启动); 激发想象或感情(使充满热情); 烧制 | safely **fire** the clay pottery | 0 |
-| Celsius                                                     | adj. 摄氏的<br><br>n. 摄氏温标 | reach a thousand degrees **Celsius** | 0 |
-| crack                                                       | n. 裂缝(缝隙, 弱点, 股沟); 爆裂声(猛击声, 嗓音变调); 挖苦话; 欢乐(闲聊); 尝试(机会)<br><br>vb. 破裂(打开, 碾碎, 崩溃); 发出爆裂声(猛撞, 猛击, 嗓音变哑); 破解(撬开); 讲笑话; 裂化<br><br>adj. 一流的 | will **crack and fall apart** | 0 |
-| circular                                                    | adj. 圆形的(环形的); 循环论证的; 传阅的<br><br>n. 传单 | vessels with smooth **circular walls** | 0 |
-| revolutionised / revolutionized                             | v. 彻底变革 | invention **revolutionised** the pottery industry | 0 |
-| tool                                                        | n. 工具(辅助物, 爪牙, 软件工具)<br><br>vi. 压印图案; 装备机床(持械); 闲逛驾车; 凿琢 | a **few tools** during pottery | 0 |
+| fire                                                        | n. 火; 失火, 火灾; 炉火, 灶火; 取暖器, 暖气装置; 射击, 火力<br><br>vb. 射击, 开火; 射出(子弹)<br><br>vt. 解雇, 开除; 激励, 激起热情, 使充满热情<br><br>vi. 点火, 发动 | safely **fire** the clay pottery | 0 |
+| Celsius                                                     | adj. 摄氏的<br><br>n. 摄氏温度 | reach a thousand degrees **Celsius** | 0 |
+| crack                                                       | vb. 破裂, 裂开, 断裂; 砸开, 破开, 砸碎, 打碎; (使)发出爆裂声, 噼啪作响<br><br>vt. 重击, 猛击<br><br>vi. (突然)变嘶哑, 变沙哑<br><br>n. 裂纹, 裂缝; 缝隙, 狭缝, 窄缝; (突然的)爆裂声, 噼啪声; (可听到响声的)重击, 猛击; 尝试, 试做<br><br>adj. 训练有素的, 技艺高超的, 优秀的, 一流的 | will **crack and fall apart** | 0 |
+| circular                                                    | adj. 圆形的, 环形的, 圆的; 环行的, 绕圈的; 循环论证的(以一种观点证明另一观点, 接着再用后一种观点反过来去证明前一观点); 大量送发的, 传阅的<br><br>n. (同时送达很多人的)信函(或通知, 广告) | vessels with smooth **circular walls** | 0 |
+| revolutionised / revolutionized                             | v. 彻底改变, 完全变革 | invention **revolutionised** the pottery industry | 0 |
+| tool                                                        | n. 工具; (有助于做工或完成某事的)用具, 器具, 手段, 方法; 受人利用的人, 工具; 鸡巴, 屌<br><br>vi. 驱车兜风, 驾车到处跑 | a **few tools** during pottery | 0 |
 | jewellery / jewelry                                         | n. 珠宝首饰 | please remove any **watches necklaces** | 0 |
 
 # 短语

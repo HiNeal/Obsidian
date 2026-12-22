@@ -92,26 +92,26 @@
 
 | 答案词             | 释义                                                                       | 语块                                              | 评分  |
 | :-------------- | :----------------------------------------------------------------------- | :---------------------------------------------- | --- |
-| weather     | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | talk about the local **weather**                | 1   |
-| safety      | n. 安全(防护用的)                                                              | know everything about **safety**                | 1   |
-| discount    | n. 折扣(贴现率)<br><br>vt. 打折(降价出售, 贴现); 不予考虑                                  | There's a **discount** for members              | 1   |
-| dictionary  | n. 词典(专科辞典, 词库)                                                          | a **dictionary** explaining sailing terminology | 1   |
-| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>vt. 发证书                                 | course completion earns a **certificate**       | 1   |
-| towel       | n. 毛巾; 卫生巾<br><br>vt. 用毛巾擦                                                | bring a clean dry **towel**                     | 1   |
-| café / cafe | n. 咖啡馆                                                                   | there a **café** on site                        | 1   |
-| videos      | n. 视频; 录像                                                                | watch training **videos**                       | 1   |
-| lockers     | n. 储物柜                                                                   | wondering if there are **lockers**              | 1   |
+| weather     | n. 天气, 气象; 天气预报<br><br>vb. (因受日晒, 雨淋或风吹使)褪色, 变色, 变形<br><br>vt. 经受住, 平安地度过(困难时期) | talk about the local **weather**                | 1   |
+| safety      | n. 安全, 平安; 安全性, 无危险; 安全处所; (枪, 炮等的)保险机, 保险栓, (机器设备的)安全掣子; (美式足球)安全卫, 中卫                                                              | know everything about **safety**                | 1   |
+| discount    | n. 折扣<br><br>vt. 打折扣, 打折出售; 认为…不重要, 对…不全信, 低估                                  | There's a **discount** for members              | 1   |
+| dictionary  | n. 词典, 字典, 辞书; 专业术语大全, 专业词典; 电子词典                                                          | a **dictionary** explaining sailing terminology | 1   |
+| certificate | n. 证明, 证明书; 文凭, 结业证书, 合格证书<br><br>vt. 发给结业证书, (尤指)发给职业培训证书                                 | course completion earns a **certificate**       | 1   |
+| towel       | n. 毛巾, 手巾, 抹布, 纸巾<br><br>vt. 用毛巾擦干                                                | bring a clean dry **towel**                     | 1   |
+| café / cafe | n. (供应便餐和饮料的)小餐馆, 饮食店                                                                   | there a **café** on site                        | 1   |
+| videos      | n. 录像系统; 视频, 视频剪辑; 音乐短片; 录像带, 盒式录像带; (指制品)录像, 录影<br><br>v. 录视频, 给…录像; 录电视节目, 给…录像                                                                | watch training **videos**                       | 1   |
+| lockers     | n. (体育馆等的)有锁存物柜, 寄存柜                                                                   | wondering if there are **lockers**              | 1   |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| harbour / harbor                                   | n. 港口; 避风港<br><br>v. 心怀; 窝藏 | go out into the **harbour**                                                                           | 1 |
-| dinghies                                           | n. 小艇 | special training **dinghies** for beginners                                                           | 1 |
-| instructor                                         | n. 教练(讲师) | dinghy with an expert **instructor** | 1 |
-| wetsuit                                            | n. 潜水服 | provide **wetsuits** and life jackets | 1 |
-| trainers                                           | n. 运动鞋; 教练 | wear some old running **trainers** | 1 |
-| toiletries                                         | n. 洗漱用品 | bring your own **toiletries**                                                                         | 1 |
-| cycling                                            | n. 骑自行车运动 | be **cycling** to the club | 1 |
-| valuables                                          | n. 贵重物品 | somewhere to put **valuables**                                                                        | 1 |
+| harbour / harbor                                   | n. (海)港, 港口, 港湾<br><br>vt. 窝藏, 庇护(罪犯等); 怀有, 心怀(尤指负面感情或想法); 包含, 藏有 | go out into the **harbour**                                                                           | 1 |
+| dinghies                                           | n. 小艇, 敞篷小船, 舢板; 橡皮艇, 橡皮筏 | special training **dinghies** for beginners                                                           | 1 |
+| instructor                                         | n. 教练, 导师; (大学)讲师 | dinghy with an expert **instructor** | 1 |
+| wetsuit                                            | n. 潜水衣 | provide **wetsuits** and life jackets | 1 |
+| trainers                                           | n. 运动鞋, 便鞋; 教员, 驯兽师, 教练员 | wear some old running **trainers** | 1 |
+| toiletries                                         | n. (香皂, 牙膏等)洗漱用品 | bring your own **toiletries**                                                                         | 1 |
+| cycling                                            | n. 骑自行车运动(或活动) | be **cycling** to the club | 1 |
+| valuables                                          | n. (尤指私人的)贵重物品 | somewhere to put **valuables**                                                                        | 1 |
 
 # 短语
 

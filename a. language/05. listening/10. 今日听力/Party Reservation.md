@@ -106,19 +106,19 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| 7:45 | n. 七点四十五分 | Uh, **seven forty-five** | 0 |
-| celebration | n. 庆祝(庆祝活动) | the **celebration** menu | 0 |
-| vegetarian | n. 素食者<br><br>adj. 素食的 | a **vegetarian** option | 0 |
-| strawberries | n. 草莓; 草莓植株; 草莓红 | allergic to **strawberries** | 0 |
-| cheese | n. 奶酪(整块奶酪, 果酱冻); 矫情<br><br>v. 惹恼 | have **cheese** as well | 0 |
-| disco | n. 迪斯科舞厅(迪斯科音乐) | a **disco** would be best | 0 |
-| flowers | n. 花(花枝, 花期); 精华<br><br>v. 开花(催花); 繁荣 | prefer **flowers** to balloons | 0 |
-| congratulations | n. 祝贺; 庆贺 | **congratulations**, and then her name | 0 |
-| taxi | n. 出租车(水上出租, 小巴)<br><br>vi. 滑行(使滑行); 乘出租车 | they'll need a **taxi** | 0 |
+| 7:45 | n. 七点四十五分(AI补充) | Uh, **seven forty-five** | 0 |
+| celebration | n. 庆典, 庆祝活动; 庆祝, 颂扬 | the **celebration** menu | 0 |
+| vegetarian | n. 素食者, 吃素的人<br><br>adj. 素食的, 吃素的; 素食的 | a **vegetarian** option | 0 |
+| strawberries | n. 草莓 | allergic to **strawberries** | 0 |
+| cheese | n. 干酪, 奶酪; “茄子”(要求照相的人说的口形词) | have **cheese** as well | 0 |
+| disco | n. 迪斯科舞厅(或舞会); 迪斯科舞曲, 迪斯科音乐; 迪斯科舞厅的灯光及音响设备 | a **disco** would be best | 0 |
+| flowers | n. 花, 花朵; 开花植物, 花卉; (已摘)带梗的花<br><br>vi. 开花; 成熟, 繁荣, 兴旺 | prefer **flowers** to balloons | 0 |
+| congratulations | n. 祝贺, 恭贺, 贺辞; (用以向人祝贺)祝贺, 恭喜; 祝贺 | **congratulations**, and then her name | 0 |
+| taxi | n. 出租汽车, 计程车, 的士; (走固定路线, 乘客可随时上下的)小公共汽车, 小巴士<br><br>vi. (起飞前或降落后在地面上)滑行 | they'll need a **taxi** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| dessert | n. 甜点 | other requests for **desserts** | 0 |
+| dessert | n. (饭后)甜点, 甜食 | other requests for **desserts** | 0 |
 
 # 短语
 

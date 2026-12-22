@@ -70,16 +70,16 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| retail | n. **零售**<br><br>adv. 以零售方式或价格<br><br>vb. 零售(以某零售价出售); 详细转述 | many **retail** outlets | 0 |
-| outlets | n. 出口(河口, 插座); **销售点**(市场, 工厂直销店, 媒体); 发泄途径 | retail **outlets** across the country | 0 |
-| recession | n. **经济衰退**; 退行 | since the **recession** | 0 |
-| specialize | vi. 专攻(专门从事) | now **specialize** in this one product | 0 |
-| drawings | n. 素描(**绘画**); 抽奖 | technical **drawings** of the furniture | 0 |
-| significantly | adv. **显著地**; 意味深长地(暗示地) | soon improve **significantly** | 0 |
-| interactive | adj. 相互作用的; **交互式的** | very **interactive** and allows clients | 0 |
-| browse | vb. **随意浏览**(浏览文本或网站数据); 啃食嫩叶<br><br>n. 随便看看(供随意翻阅的书刊网站); 嫩枝叶 | easily **browse** the furniture catalog | 0 |
-| catalog | n. **目录**<br><br>vt. 编目 | browse the furniture **catalog** | 0 |
-| concludes | v. **结束**(缔结); 断定(总结说) | That **concludes** our session for today | 0 |
+| retail | n. **零售**<br><br>adv. **以零买方式, 以零售方式**<br><br>vt. **零售**<br><br>vi. 以…价格销售 | many **retail** outlets | 0 |
+| outlets | n. **专营店, 经销店**; (某品牌的)折扣店; (感情, 思想, 精力发泄的)出路, 表现机会; 出口, 排放管; (电源)插座 | retail **outlets** across the country | 0 |
+| recession | n. **经济衰退, 经济萎缩**; 退后, 撤回 | since the **recession** | 0 |
+| specialize | vi. 专门研究(或从事), 专攻 | now **specialize** in this one product | 0 |
+| drawings | n. **图画, 素描画**; 绘画, 制图 | technical **drawings** of the furniture | 0 |
+| significantly | adv. **有重大意义地, 显著地, 明显地**; 有某种意义; 别有含义地, 意味深长地 | soon improve **significantly** | 0 |
+| interactive | adj. **交互式的, 人机对话的, 互动的**; 合作的, 相互影响的, 互相配合的 | very **interactive** and allows clients | 0 |
+| browse | n. (在商店里)随便看看; 浏览, 翻阅<br><br>vb. **(在商店里)随便看看**; 浏览, 翻阅<br><br>vi. 吃(绿叶等高处的植物) | easily **browse** the furniture catalog | 0 |
+| catalog | n. **产品目录**; 一系列事物, 一连串事物<br><br>vt. **把…编入目录, 列举** | browse the furniture **catalog** | 0 |
+| concludes | vt. 断定, 推断出, 得出结论; 达成, 订立, 缔结(协定)<br><br>vb. **(使)结束, 终止** | That **concludes** our session for today | 0 |
 
 # 短语
 

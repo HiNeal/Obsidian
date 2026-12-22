@@ -82,18 +82,18 @@ Right. So it looks as …
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| straightforward | adj. 简单的(坦率的) | quite **straightforward** to find | 0 |
-| fascinating | adj. 迷人的 | Yes, **fascinating**, wasn’t | 0 |
-| general | adj. 普遍的(综合性的, 通常适用的, 常规的); 概括的; 首席的<br><br>n. 将军(陆军或空军上将, 修会总会长) | was far too **general** and there | 0 |
-| manipulated | vt. 熟练操作(编辑数据, 推拿检查); 操纵(篡改数据) | They’re sometimes deliberately **manipulated** for political | 0 |
-| unemployment | n. 失业(失业人数或比例) | real issue is **unemployment** | 0 |
-| conference                                                | n. 专题大会(正式会议, 电话或视频会议); 行业联合会(体育联盟, 教会管理机构)<br><br>v. 参加会议 | like for **conferences**                                                                              | 0 |
-| budget                                                    | n. 预算(财政预算, 经费)<br><br>vb. 编入预算(拨出)<br><br>adj. 廉价的 | costs that developers hadn’t **budgeted** | 0 |
-| renewable | adj. 可续期的; 可再生的<br><br>n. 可再生能源 | depend entirely on **renewable** energy | 0 |
+| straightforward | adj. 简单的, 易懂的, 不复杂的; 坦诚的, 坦率的, 率直的 | quite **straightforward** to find | 0 |
+| fascinating | adj. 极有吸引力的, 迷人的 | Yes, **fascinating**, wasn’t | 0 |
+| general | adj. 全体的, 普遍的, 总的; 正常的, 一般的, 常规的; 概括性的, 大体的, 笼统的; 大致的, 大概的(方向或地区); 非专门的, 一般性的, 普通的<br><br>n. 将军, (陆军, 海军陆战队或美国空军)上将 | was far too **general** and there | 0 |
+| manipulated | vt. (常指以不正当手段)操纵, 控制; (用手)操纵, 控制; 用推拿治疗, 推拿正骨 | They’re sometimes deliberately **manipulated** for political | 0 |
+| unemployment | n. 失业, 失业人数; 无业, 没有工作; 失业补贴(或津贴), 失业救济金 | real issue is **unemployment** | 0 |
+| conference                                                | n. (通常持续几天的大型正式)会议, 研讨会; (正式)讨论会, 商讨会; 体育协会(或联合会) | like for **conferences**                                                                              | 0 |
+| budget                                                    | n. 预算; 政府的年度预算<br><br>vb. 谨慎花钱, 把…编入预算<br><br>adj. 价格低廉的, 花钱少的 | costs that developers hadn’t **budgeted** | 0 |
+| renewable | adj. 可更新的, 可再生的, 可恢复的; 可续期的, 可展期的, 可续订的 | depend entirely on **renewable** energy | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| sustainability                                            | n. 可持续性(生态可持续性) | environmental principles like **sustainability** | 0 |
+| sustainability                                            | n. 可持续性; 持续性 | environmental principles like **sustainability** | 0 |
 
 # 短语
 

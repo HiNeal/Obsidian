@@ -82,42 +82,42 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| designed | n. 设计图(设计, 构造); 图案; 意图<br><br>vb. 设计(有意安排) | way cities are **designed** | 0 |
-| cancer                                                        | n. 癌症(恶性肿瘤); 毒瘤 | increase the risk of **cancer** | 0 |
-| conclusively                                                  | adv. 确凿地(决定性地) | support the hypothesis not **conclusively** | 0 |
-| useful | adj. 有用的(能干的) | theory’s not really **useful** when | 0 |
-| diagnosis                                                     | n. 诊断 | available **diagnosis** or effective treatment | 0 |
-| connected | adj. 连接的; 相关的 | people feel more **connected** with their | 0 |
+| designed | vb. 设计, 制(图)<br><br>vt. 意图, 打算 | way cities are **designed** | 0 |
+| cancer                                                        | n. 癌, 癌症; (迅速蔓延的)邪恶, (社会)毒瘤<br><br>n. 黄道第四宫, 巨蟹宫, 巨蟹(星)座; 巨蟹座的人(约出生于 6 月 22 日至 7 月 22 日) | increase the risk of **cancer** | 0 |
+| conclusively                                                  | adv. 不容置疑地, 决定性地, 最后地 | support the hypothesis not **conclusively** | 0 |
+| useful | adj. 有用的, 有益的, 实用的, 有帮助的; 好的, 合格的 | theory’s not really **useful** when | 0 |
+| diagnosis                                                     | n. 诊断, (问题原因的)判断 | available **diagnosis** or effective treatment | 0 |
+| connected | adj. (两个或以上的事物或人)有联系的, 相关的 | people feel more **connected** with their | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| loneliness                                                    | n. 孤独(无伴); 偏僻 | research into **loneliness** now                                                                      | 0 |
-| eye-opener                                                    | n. 令人大开眼界的事 | It’s been a real **eye-opener**                                                                       | 0 |
-| steadily                                                      | adv. 均匀地(持续不变地); 稳健地 | increasing **steadily** over recent decades | 0 |
+| loneliness                                                    | n. 孤独, 寂寞; 孤寂(独自度过的悲伤时期); 荒凉, 偏僻, 人迹罕至 | research into **loneliness** now                                                                      | 0 |
+| eye-opener                                                    | n. 使人大开眼界的事情(或经历等) | It’s been a real **eye-opener**                                                                       | 0 |
+| steadily                                                      | adv. 稳步地, 持续地, 匀速地; 稳定地, 恒定地 | increasing **steadily** over recent decades | 0 |
 | downside                                                      | n. 缺点(不利方面) | **downside** of a modern lifestyle | 0 |
-| elderly                                                       | adj. 年老的(老旧的) | an issue for the **elderly** | 0 |
-| lifespans                                                     | n. 寿命 | due to longer average **lifespans** | 0 |
-| isolated                                                      | adj. 偏远的(孤立的, 个别的) | stop feeling so completely **isolated** | 0 |
-| opposite                                                      | adj. 对面的; 相反的(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏 | actually does the **opposite**                                                                        | 0 |
-| harm                                                          | n. 伤害(损坏, 危害)<br><br>vt. 伤害(损坏, 对…不利) | does more good than **harm**                                                                          | 0 |
-| flats                                                         | n. 公寓(平地, 平底鞋) | People living in **high flats**                                                                       | 0 |
-| plausible                                                     | adj. 貌似合理的(花言巧语的) | A more **plausible** explanation                                                                      | 0 |
-| cigarettes                                                    | n. 香烟 | harmful as smoking 15 **cigarettes** | 0 |
+| elderly                                                       | adj. 年纪较大的, 上了年纪的(婉辞, 与 old 同义); 老人, 上了年纪的人 | an issue for the **elderly** | 0 |
+| lifespans                                                     | n. 寿命, 可持续年限, 有效期 | due to longer average **lifespans** | 0 |
+| isolated                                                      | adj. 偏远的, 孤零零的; 孤独的, 孤立的; 单独的, 只出现一次的 | stop feeling so completely **isolated** | 0 |
+| opposite                                                      | adj. 对面的, 另一边的; 对面的; 相反的, 迥然不同的<br><br>n. 对立的人(或物), 对立面, 反面<br><br>prep. 与…相对, 在…对面; 与…合演, 与…联袂演出<br><br>adv. 对面地, 另一边地 | actually does the **opposite**                                                                        | 0 |
+| harm                                                          | n. 伤害, 损害<br><br>vt. 伤害, 损害 | does more good than **harm**                                                                          | 0 |
+| flats                                                         | n. 平跟鞋, 平底鞋 | People living in **high flats**                                                                       | 0 |
+| plausible                                                     | adj. 有道理的, 可信的; 巧言令色的, 花言巧语的 | A more **plausible** explanation                                                                      | 0 |
+| cigarettes                                                    | n. 香烟, 纸烟, 卷烟 | harmful as smoking 15 **cigarettes** | 0 |
 | obesity                                                       | n. 肥胖 | health risks caused by **obesity** | 0 |
-| evidence                                                      | n. 证据(法律证据, 迹象)<br><br>vt. 证明 | not sure there’s **enough evidence**                                                                  | 0 |
-| dementia                                                      | n. 痴呆 | clinical research into severe **dementia** | 0 |
-| association                                                   | n. 协会; 联系(附属成员资格); 联想(联想活动, 共现) | no clear **association** between factors | 0 |
-| participant                                                   | n. 参与者 | feedback from study **participants** | 0 |
-| subjective                                                    | adj. 主观的(依赖意识存在的); 主格的<br><br>n. 主格 | participant feedback was too **subjective** | 0 |
-| sound                                                         | n. 声音(声响, 听觉范围); 配音(无线电广播, 音乐风格, 流行音乐); 印象; 探针; 海峡<br><br>vb. 发声(鸣响示意, 发出警告, 发音); 听起来(给人某种印象); 测水深(测船舱积水深度); 试探询问(探询意见)<br><br>adj. 完好的(财务稳健的, 极好的); 合理的(可靠称职的); 睡眠酣畅的(睡得沉的); 严厉的<br><br>adv. 酣畅地 | data and methodology are **sound** | 0 |
-| evolve                                                        | vb. 逐渐发展(进化); 释放 | idea that loneliness **evolved**                                                                      | 0 |
-| motivated                                                     | adj. 积极的(有动机的) | highly **motivated** people cooperate well | 0 |
-| cooperation                                                   | n. 合作(配合, 合作社的组建与经营) | often depended on **group cooperation** | 0 |
+| evidence                                                      | n. 根据, 证明, 证据; (法庭上的)证据, 证词, 人证, 物证<br><br>vt. 证明, 表明, 作为…的证据 | not sure there’s **enough evidence**                                                                  | 0 |
+| dementia                                                      | n. 痴呆, 失智(症), 认知障碍症 | clinical research into severe **dementia** | 0 |
+| association                                                   | n. 协会, 社团, 联盟; 联合, 合伙, 关联, 交往; 联想, 联系; 因果关系 | no clear **association** between factors | 0 |
+| participant                                                   | n. 参与者, 参加者 | feedback from study **participants** | 0 |
+| subjective                                                    | adj. 主观的(非客观的); 主观的(非现实世界的); 主语的, 主格的 | participant feedback was too **subjective** | 0 |
+| sound                                                         | n. 声音, 响声; 声, 声响; 声音, 音响; 嗓音, 音乐风格; 印象, 感觉<br><br>vt. 听起来好像, 让人听着好像; 鸣警报, 拉响警报, 发出警报; 发(音)<br><br>vb. 听起来…的; (使)发出声音, 响<br><br>adj. 明智的, 合理的, 正确的, 可靠的; 透彻的, 完备的, 全面的; 完好的, 健康的, 无损伤的, 未受伤的; 酣畅的, 香甜的; 不错的, 实实在在的<br><br>adv. 酣(睡), (睡得)沉 | data and methodology are **sound** | 0 |
+| evolve                                                        | vb. (使)逐渐形成, 逐步发展, 逐渐演变; 进化, 演化 | idea that loneliness **evolved**                                                                      | 0 |
+| motivated                                                     | adj. 有动机的; 积极的, 主动的 | highly **motivated** people cooperate well | 0 |
+| cooperation                                                   | n. 合作, 协作; 协助, 配合 | often depended on **group cooperation** | 0 |
 | neurons                                                       | n. 神经元 | a network of active **neurons** | 0 |
-| embarrassed                                                   | adj. 尴尬的; 拮据的 | **embarrassed** to admit to it | 0 |
-| community                                                     | n. 社群(公社, 社区, 国家共同体); 共同性(相似或相同, 共有或共同责任); 生物群落 | more connected with their **community** | 0 |
-| solitude                                                      | n. 独处; 僻静之处 | say something about **solitude**                                                                      | 0 |
-| wellbeing                                                     | n. 幸福(健康) | essential for general mental **wellbeing** | 0 |
+| embarrassed                                                   | adj. (尤指在社交场合)窘迫的, 尴尬的, 害羞的; 拮据的, 经济困难的 | **embarrassed** to admit to it | 0 |
+| community                                                     | n. 社区, 社会; 团体, 社团, 界; 共享, 共有; 公社; (动植物的)群落 | more connected with their **community** | 0 |
+| solitude                                                      | n. 独处, 独居 | say something about **solitude**                                                                      | 0 |
+| wellbeing                                                     | n. 健康, 安乐, 康乐 | essential for general mental **wellbeing** | 0 |
 
 # 短语
 

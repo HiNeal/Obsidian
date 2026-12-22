@@ -26,24 +26,24 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| signposts | n. 路标(指引)<br><br>v. 设路标(用路标指示) | there are clear **signposts** all along | 0 |
-| stones | n. 石头(铁石般, 石子, 石陨石); 石碑(宝石, 棋子, 排版台); 果核; 英石; 石灰色<br><br>v. 向…扔石头; 去核; 用石铺砌 | a pile of **stones** but it's | 0 |
-| lodge                                                         | n. 门房(狩猎小屋, 旅馆, 门卫室); 分会<br><br>vb. 提出(寄存); 卡住; 寄宿(供人住宿); 吹倒 | a seventeenth century hunting **lodge**                                                               | 0 |
-| starting point | n. 起点(出发点) | down to the **starting point** | 0 |
-| north | n. 北方(北向, 天北极方向); 北部(英格兰北部, 美国北方, 发达国家); 北家<br><br>adj. 北边的(北风的); 北部的<br><br>adv. 向北; 高于 | directly to the **north** | 0 |
-| boundary | n. 边界(范围界限) | of the northern **boundary** | 0 |
-| corner | n. 角(角落, 街角, 急转弯); 偏僻处; 垄断地位; 困境; 角球<br><br>vb. 使走投无路(缠住交谈); 垄断; 转弯 | in the southwest **corner** | 0 |
-| pony                                                          | n. 小马 | a field with **ponies**                                                                               | 0 |
-| via                                                           | prep. 经由(通过, 凭借) | reach the entrance **via** walkways | 0 |
+| signposts | n. 路标<br><br>vt. 设置路标<br><br>v. 介绍(论证, 讲话等的)要点 | there are clear **signposts** all along | 0 |
+| stones | n. 石头, 石料, 岩石; 石块, 石子; (加工成某形状为某用途的)石块; 宝石; 果核<br><br>vt. 向…扔石块, 用石头砸; 去掉…的果核 | a pile of **stones** but it's | 0 |
+| lodge                                                         | n. (供参加户外运动者暂住的)乡间小屋, 小舍; (公园或宅第的)门口小屋, 门房; 管理员室, 传达室; (共济会等会社的)地方分会, 集会处; (河狸或水獭的)穴, 窝<br><br>vt. (向公共机构或当局)正式提出(声明等); 为(某人)提供住宿; 存放, 寄存(钱或贵重物品)<br><br>vi. (付款)寄住, 借宿, 租住<br><br>vb. (被)固定, 卡住 | a seventeenth century hunting **lodge**                                                               | 0 |
+| starting point | n. (旅程的)起始点 | down to the **starting point** | 0 |
+| north | n. 北, 北方; 北部, 北部地区; (美国南北战争时与南方作战的)北部各州, 北方; 北方发达国家(尤指欧洲和北美各国)<br><br>adj. 北方的, 向北的, 北部的; 北风的, 北方吹来的<br><br>adv. 向北, 朝北; 某物以北; 超过 | directly to the **north** | 0 |
+| boundary | n. 边界, 界限, 分界线; 使球越过边界线的击球(得加分) | of the northern **boundary** | 0 |
+| corner | n. 角; 有…角的, 涉及…群体的; 角, 墙角, 壁角; 街角, 拐角; (道路的)急转弯<br><br>vt. 使(人或动物)走投无路, 逼…入绝境; 硬要走近想与(某人)说话; 垄断(某种货品的交易)<br><br>vi. 转弯, 拐弯 | in the southwest **corner** | 0 |
+| pony                                                          | n. 小型马, 矮马; 25 英镑 | a field with **ponies**                                                                               | 0 |
+| via                                                           | prep. 经由, 经过(某一地方); 通过, 凭借(某人, 系统等) | reach the entrance **via** walkways | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| strenuous                                                     | adj. 费力的 | there are no **strenuous** climbs                                                                     | 0 |
-| trail                                                         | n. 踪迹(追踪线索); 拖垂部分; 乡间小路(专用路线, 滑雪道); 预告片<br><br>vb. 拖在后面(蔓生垂挂); 疲惫缓行(声音渐弱); 追踪; 落后; 预先宣传 | hike along the coastal **trail** | 0 |
-| valley                                                        | n. 山谷; 屋面斜沟 | climb to top of **valley** | 0 |
-| engine                                                        | n. 发动机(动力); 火车头(消防车) | north of the **engine** house                                                                         | 0 |
+| strenuous                                                     | adj. 费力的, 繁重的, 艰苦的; 劲头十足的, 奋力的, 顽强的 | there are no **strenuous** climbs                                                                     | 0 |
+| trail                                                         | n. (长串的)痕迹, 踪迹, 足迹; (尤指打猎时跟踪的)踪迹, 足迹, 臭迹; (乡间的)小路, 小径; (特定)路线, 路径<br><br>vb. (被)拖, 拉; (在比赛或其他竞赛中)落后, 暂落下风<br><br>vi. (尤指跟在他人后面)疲惫地走, 没精打采地慢走, 磨蹭, 拖着步子(去某处); 蔓生, 蔓延, 向下移动<br><br>vt. 跟踪, 追踪 | hike along the coastal **trail** | 0 |
+| valley                                                        | n. 谷, 山谷, 溪谷, 流域 | climb to top of **valley** | 0 |
+| engine                                                        | n. 发动机, 引擎; 推动力量, 引擎; 火车头, 机车; 有…型发动机的, 有…个引擎的 | north of the **engine** house                                                                         | 0 |
 | mechanisation                                                 | n. 机械化 | the days before **mechanisation**                                                                     | 0 |
-| wagons                                                        | n. 四轮马车(货车) | find **wagons** of different sizes                                                                    | 0 |
+| wagons                                                        | n. (铁路)货车车厢, 车皮; 四轮载重马车(或牛车); (运或送食品, 饮料的)小推车, 台车 | find **wagons** of different sizes                                                                    | 0 |
 
 # 短语
 

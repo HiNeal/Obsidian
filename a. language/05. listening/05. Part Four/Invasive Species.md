@@ -24,31 +24,31 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| disease | n. 疾病(弊病) | may bring a **disease** with them | 0 |
-| ecosystem | n. 生态系统(复杂系统) | damage in an **ecosystem** | 0 |
-| holiday | n. 假期; 节日(节日般的); 暂停期<br><br>vi. 度假 | who've been on **holiday** in another | 0 |
-| pets | n. 宠物(宠儿); 亲爱的; 生闷气<br><br>adj. 宠养的(受宠的); 特别喜爱的<br><br>v. 抚摸(宠爱); 爱抚亲热 | to be **pets** | 0 |
-| sugar | n. 糖(一块糖); 糖类; 亲爱的; 该死<br><br>vt. 加糖; 使易于接受 | destroying crops of **sugar** on many | 0 |
-| light | n. 光(灯, 彩灯, 红绿灯); 神采(见识); 领悟(神启); 亮部; 点火器<br><br>vb. 照亮(开灯, 为…照路); 点燃(燃起); 偶然发现<br><br>adj. 明亮的; 浅色的; 轻的(分量不足的, 轻型的, 轻载的); 少量的(浅睡的, 轻松的); 清淡的(低脂的, 低度的, 松软的) | out so much **light** that native | 0 |
-| virus | n. 病毒(病毒性疾病, 有害影响); 计算机病毒 | a type of **virus** | 0 |
-| behaviour | n. 行为(反应, 运行方式) | learning about the **behaviour** of new | 0 |
-| database | n. 数据库 | to create a **database** | 0 |
-| photograph | n. 照片<br><br>vb. 拍照(上相) | be encouraged to **photograph** harmful species | 0 |
+| disease | n. 病, 疾病; 弊端, 恶疾, 痼疾 | may bring a **disease** with them | 0 |
+| ecosystem | n. 生态系统 | damage in an **ecosystem** | 0 |
+| holiday | n. 假期; 度假; 假日, 节日(尤指宗教节日或国家庆典日); 节日假期(从十一月底到一月上旬, 期间有感恩节, 圣诞节, 修殿节和新年)<br><br>vi. 度假, 休假 | who've been on **holiday** in another | 0 |
+| pets | n. 宠物; 宠儿, 宝贝, 红人; (昵称)宝贝儿, 乖乖<br><br>vt. 抚摸, (爱抚地)摩挲<br><br>vi. 亲吻爱抚<br><br>adj. 很喜欢的, 钟爱的, 很感兴趣的 | to be **pets** | 0 |
+| sugar | n. 食糖; 一匙糖, 一块方糖; (植物, 水果等所含的)糖; (爱称)亲爱的, 宝贝儿<br><br>vt. 在…中加糖, 在…上撒糖, 给…裹上糖衣<br><br>int. (做了蠢事或出现差错时表示懊恼, 用作 shit 的委婉语)哎呀, 真是的 | destroying crops of **sugar** on many | 0 |
+| light | n. 光, 光线, 光亮; (具有某种颜色或特性的)光; 发光体, 光源, (尤指)电灯; 眼神; (图画中和暗色对比的)亮色, 浅色<br><br>adj. 浅色的, 淡色的; 充满亮光的, 明亮的, 有自然光的; 轻的, 轻便的, 不太重的; (比平均或平常重量)轻的; (与重量单位连用)分量不足的<br><br>vt. 点燃, 点火; 照亮, 使明亮; 用光指引<br><br>vi. 开始燃烧, 燃起来 | out so much **light** that native | 0 |
+| virus | n. 病毒, 滤过性病毒; 病毒性疾病, 病毒病; (计算机程序中的)病毒 | a type of **virus** | 0 |
+| behaviour | n. 行为, 举止, 态度; (人, 动植物, 化学品等的)表现方式, 活动方式 | learning about the **behaviour** of new | 0 |
+| database | n. (存储在计算机中的)数据库 | to create a **database** | 0 |
+| photograph | n. 照片, 相片<br><br>vt. 拍照, 照相<br><br>vi. (很, 不等)上相, 上镜 | be encouraged to **photograph** harmful species | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| invasive                                                             | adj. 侵入性扩散的(侵犯隐私的, 医疗侵入性的) | talk about **invasive** species                                                                       | 0 |
-| thrive                                                               | vi. 茁壮成长(兴旺) | species **thrive** in new areas                                                                       | 0 |
-| breed                                                                | vb. 繁殖(配种, 培育, 培养)<br><br>n. 品种(类型) | invasive species **breed** very quickly | 0 |
+| invasive                                                             | adj. 侵入的, 侵袭的; 有创的, 切入的, 开刀的; 入侵的(指危害本地生态的外来物种); 侵犯隐私的 | talk about **invasive** species                                                                       | 0 |
+| thrive                                                               | vi. 兴旺发达, 繁荣, 蓬勃发展, 旺盛, 茁壮成长 | species **thrive** in new areas                                                                       | 0 |
+| breed                                                                | vi. 交配繁殖<br><br>vb. 饲养, 培育(动植物)<br><br>vt. 孕育, 导致; 以…方式教育, 使养成<br><br>n. 品种(尤指人工培育的狗, 猫或牲畜); (人的)类型, 种类 | invasive species **breed** very quickly | 0 |
 | insects                                                              | n. 昆虫 | Plants and animals, especially **insects**                                                            | 0 |
-| reproduce                                                            | vb. 复制(复制效果, 再现); 繁殖 | they did **reproduce** rapidly                                                                        | 0 |
-| devastating                                                          | adj. 毁灭性的(令人震惊的, 极出色的) | have had a **devastating** impact                                                                     | 0 |
-| ornamental                                                           | adj. 装饰性的<br><br>n. 观赏植物 | a beautiful **ornamental** plant                                                                      | 0 |
-| eradicate                                                            | vt. 根除 | it's so hard to **eradicate**                                                                         | 0 |
-| squirrel                                                             | n. 松鼠(松鼠科动物, 松鼠皮)<br><br>vb. 窜来窜去 | then there are grey **squirrels** | 0 |
-| collapsed                                                            | adj. 倒塌的(崩溃的) | Red squirrel populations have **collapsed**                                                           | 0 |
-| authorities                                                          | n. 当局(权威人士) | all relevant **authorities** and agencies                                                             | 0 |
-| vital                                                                | adj. 必不可少的(维持生命的); 充满活力的<br><br>n. 要害器官 | a **vital** role to play | 0 |
+| reproduce                                                            | vt. 复制; 再现, 重现<br><br>vb. 繁殖, 生育 | they did **reproduce** rapidly                                                                        | 0 |
+| devastating                                                          | adj. 破坏性极大的, 毁灭性的; 令人震惊的, 骇人的, 令人悲痛的; 给人印象深刻的, 令人钦佩的, 强有力的 | have had a **devastating** impact                                                                     | 0 |
+| ornamental                                                           | adj. 装饰性的, 点缀的 | a beautiful **ornamental** plant                                                                      | 0 |
+| eradicate                                                            | vt. 根除, 消灭, 杜绝 | it's so hard to **eradicate**                                                                         | 0 |
+| squirrel                                                             | n. 松鼠 | then there are grey **squirrels** | 0 |
+| collapsed                                                            | adj. 倒塌的, 坍塌的; 崩溃的, 垮台的; 暴跌的; 萎陷的 | Red squirrel populations have **collapsed**                                                           | 0 |
+| authorities                                                          | n. 权力, 威权, 当权(地位); 权, 职权; 批准, 授权; 当局, 官方, 当权者; 权威, 威信, 影响力 | all relevant **authorities** and agencies                                                             | 0 |
+| vital                                                                | adj. 必不可少的, 对…极重要的; 生命的, 维持生命所必需的; 生气勃勃的, 充满生机的, 热情洋溢的 | a **vital** role to play | 0 |
 
 # 短语
 

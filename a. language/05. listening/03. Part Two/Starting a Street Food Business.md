@@ -26,24 +26,24 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| vegan                                                  | n. 纯素食者<br><br>adj. 纯素的 | popular stall serving **vegan** food | 0 |
-| converted                                              | adj. 改建的 | operate inside a **converted** van | 0 |
-| ranges                                                 | n. 范围(炉灶, 山脉) | diverse menu **ranges** widely | 0 |
-| prepared | adj. 准备好的(预先制定的); 愿意的 | like seeing food **prepared** in front | 0 |
-| markets | n. 集市(市场); 市场(需求, 行情, 股市)<br><br>v. 推销(出售, 购物) | Food **markets**, on the other | 0 |
-| spot                                                   | n. 斑点(污点, 粉刺, 污名); 地点(特点, 名次, 节目时段); 少量; 现货<br><br>vt. 发现(发掘, 观察记录, 保护); 使有斑点(薄薄覆盖); 下小雨; 借给(让) | secure a popular picnic **spot** | 0 |
-| hobs                                                   | n. 炉盘(灶台) | things like **hobs** and fridges                                                                      | 0 |
+| vegan                                                  | n. 严格素食主义者(不吃肉, 奶, 蛋等, 或不用皮, 毛等动物产品)<br><br>adj. 严格素食的, 不含动物产品的 | popular stall serving **vegan** food | 0 |
+| converted                                              | adj. 经改造的, 已转换的; 改信(某宗教)的, (信仰, 观点等)改变的; 改信(某宗教)的人, (信仰, 观点等)已改变的人; (某些体育项目中)附加得分的 | operate inside a **converted** van | 0 |
+| ranges                                                 | n. 一系列; 类, 种; (变动或浮动的)范围, 界限, 区间; (知识或能力的)范围; (涵盖的)范围, 方面<br><br>vi. (在一定的范围内)变化, 变动; 包括(从…到…)之间的各类事物<br><br>vt. (按一定位置或顺序)排列, 排序<br><br>vb. 徘徊, 漫步, 四处移动 | diverse menu **ranges** widely | 0 |
+| prepared | adj. 准备好, 有所准备; 愿意; 事先做好(或写好等)的 | like seeing food **prepared** in front | 0 |
+| markets | n. 集市, 市场, 商场; 交易, 买卖, 交易量; 商品的销售地, 行销地区, 消费群体; (顾客对货物或服务的)需求; (处于竞争中的)市场经营者, 市场<br><br>v. 推销, 营销; 推出, 上市销售 | Food **markets**, on the other | 0 |
+| spot                                                   | n. 斑点; (皮肤上的)丘疹, 疱疹, 粉刺, 脓疱; 污迹, 污渍, 脏点; 地点, 场所, 处所; (人或事物的)特别之处, 特点<br><br>vt. 看见, 看出, 注意到, 发现; (对比赛对手)让分, 让子, 让步<br><br>adj. 现货交易的, 立即支付的 | secure a popular picnic **spot** | 0 |
+| hobs                                                   | n. 炉盘, 炉头; (旧时放在炉侧用于加热锅等的)火炉搁架, 壁炉搁架 | things like **hobs** and fridges                                                                      | 0 |
 | fridges                                                | n. 冰箱 | hobs and **fridges** second hand                                                                      | 0 |
-| second hand | adj. 二手的(卖二手货的); 间接的<br><br>adv. 以二手方式; 间接地 | hobs and fridges **second hand** | 0 |
-| reusable                                               | adj. 可重复使用的 | easily recyclable or **reusable**                                                                     | 0 |
-| attractive | adj. 有吸引力的(迷人的, 引人兴趣的, 引力的) | eat and look **attractive** or customers | 0 |
-| businesses                                             | n. 企业(商业) | support local commercial retail **businesses** | 0 |
-| balance | n. 平衡; 均衡(镇定, 音量平衡, 协调); 天平(天秤座); 优势; 余额(差额, 剩余)<br><br>vb. 使平衡(保持平衡); 权衡(抵消, 使均衡); 结算(收支平衡) | Their work-life **balance** was non-existent | 0 |
-| profit | n. 利润; 益处<br><br>vb. 获利(得益, 有益于) | to make a **profit** because | 0 |
-| vegetarian                                             | n. 素食者<br><br>adj. 素食的 | include more **vegetarian** food                                                                      | 0 |
-| queue                                                  | n. 队列; 队列数据<br><br>vb. 排队(渴望); 排列 | standing in a long **queue**                                                                          | 0 |
-| venue                                                  | n. 场所(审判地) | the ideal seaside event **venue** | 0 |
-| licence | n. 许可证(许可); 放纵(破格, 放荡, 借口) | need a special **licence** | 0 |
+| second hand | n. (钟表的)秒针 | hobs and fridges **second hand** | 0 |
+| reusable                                               | adj. 可重复使用的, 可再次使用的 | easily recyclable or **reusable**                                                                     | 0 |
+| attractive | adj. 性感的, 妩媚的, 英俊的, 诱人的; 吸引人的, 令人愉快的; (事物)有吸引力的, 诱人的 | eat and look **attractive** or customers | 0 |
+| businesses                                             | n. 商业, 买卖, 生意; 商务, 公事; 营业额, 贸易额; 商业机构, 企业, 公司, 商店, 工厂; 归(某人或某机构)管的事, 职责 | support local commercial retail **businesses** | 0 |
+| balance | n. 均衡, 平衡, 均势; 平衡能力; 余额; 结欠; 大多数, 优势地位<br><br>vb. 使(在某物上)保持平衡, 立稳; 相抵, 抵消<br><br>vt. 同等重视(相对的两个事物或方面); 比较(两个不同的事物), 权衡重要性; 使收支平衡, 结平(账目) | Their work-life **balance** was non-existent | 0 |
+| profit | n. 利润, 收益, 赢利; 好处, 利益, 裨益<br><br>vb. 获益, 得到好处, 对…有用(或有益) | to make a **profit** because | 0 |
+| vegetarian                                             | n. 素食者, 吃素的人<br><br>adj. 素食的, 吃素的; 素食的 | include more **vegetarian** food                                                                      | 0 |
+| queue                                                  | n. (人, 汽车等的)队, 行列; (存储的数据)队列<br><br>vi. (人, 车等)排队等候<br><br>vb. (使)排队, 列队等待 | standing in a long **queue**                                                                          | 0 |
+| venue                                                  | n. 活动场地(如音乐厅, 体育比赛场馆, 会场) | the ideal seaside event **venue** | 0 |
+| licence | n. 许可证, 执照; 放肆, 放纵; 放荡, 纵欲, 淫乱 | need a special **licence** | 0 |
 
 # 短语
 

@@ -104,16 +104,16 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| specify | vt. 明确指定(明确说明, 写入规格书) | I'd **specify** where | 0 |
-| freely | adv. 自由地(不受限制地, 坦率地, 自愿地); 大量地 | likely to talk **freely** | 0 |
-| open questions | n. 开放式问题 | one or two **open questions** might give | 0 |
-| apply | vb. 申请(求职); 适用(应用); 涂抹(运用); 致力 | it doesn't actually **apply** to them | 0 |
-| busy | adj. 忙碌的(专心的, 繁忙的, 占线的); 过于繁杂的<br><br>vt. 忙于<br><br>n. 警察 | actually just too **busy** to work | 0 |
-| few | det. 少数的; 很少的<br><br>pron. 少数; 很少<br><br>n. 少数人(不列颠战役飞行员) | of just a **few** pieces | 0 |
-| dull | adj. 枯燥的; 暗淡的(阴沉的, 沉闷的, 隐隐的); 迟钝的<br><br>vb. 使变钝 | It's so **dull** | 0 |
-| misleading | adj. 误导的 | information is either **misleading** or simply | 0 |
-| required | adj. 必需的(所需要的) | why it's a **required** textbook | 0 |
-| edition | n. 版本(版, 翻版); 发行量; 一期节目 | of a new **edition** | 0 |
+| specify | vt. 具体说明, 明确规定, 详述, 详列 | I'd **specify** where | 0 |
+| freely | adv. 不受限制地, 无拘无束地, 自由地; 无阻碍地, 畅通地; 直率地, 坦率地; 自愿地, 心甘情愿地; 慷慨地, 大方地 | likely to talk **freely** | 0 |
+| open questions | n. 开放式问题(AI补充) | one or two **open questions** might give | 0 |
+| apply | vb. (通常以书面形式)申请, 请求; 有关, 涉及<br><br>vt. 使用, 应用; 涂, 敷, 施; 勤奋工作, 努力学习 | it doesn't actually **apply** to them | 0 |
+| busy | adj. 忙碌的, 无暇的; 全身心忙于某事; 工作忙的, 充满活动的; 人来车往的, 熙熙攘攘的; 正被占用的, 占线的<br><br>vt. 忙着做某事 | actually just too **busy** to work | 0 |
+| few | det. (与复数名词和复数动词连用)有些, 几个; (与复数名词和复数动词连用)不多, 很少<br><br>pron. 有些(人, 事物, 地方), 一些; 很少人(或事物, 地方); 不和…一般多, 少于; (与复数动词连用)少数人 | of just a **few** pieces | 0 |
+| dull | adj. 平淡无奇的, 枯燥乏味的; 不明亮的, 不鲜明的, 无光泽的; 阴沉的, 昏暗的; 不清晰的, 隐约的, 低沉的; 隐隐约约的<br><br>vb. 缓解(痛苦), 减弱(情感); (使)变得无光泽, 变模糊, 变低沉<br><br>vt. 使迟钝, 使不活泼 | It's so **dull** | 0 |
+| misleading | adj. 误导的, 引入歧途的 | information is either **misleading** or simply | 0 |
+| required | v. 需要, 依靠, 依赖<br><br>vt. 使做(某事), 使拥有(某物), (尤指根据法规)规定 | why it's a **required** textbook | 0 |
+| edition | n. 版, 版本(出版形式); (书, 文本等的)版本; (报纸, 杂志的)一份, (广播, 电视节目的)一期, 一辑; (书, 报纸, 杂志等的)一版印刷总数, 版次 | of a new **edition** | 0 |
 
 # 短语
 

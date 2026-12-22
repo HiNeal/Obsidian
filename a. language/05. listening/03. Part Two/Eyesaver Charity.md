@@ -42,26 +42,26 @@ And we have a similar friendship with a group called Youth Health. Our connectio
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| attend | vb. **出席**(定期去); 处理(照料, 注意); 侍从; 伴随发生 | Thanks for **attending** tonight's event | 0 |
-| event | n. 事件(**公共活动**, 比赛项目) | attending tonight's **event** | 0 |
-| charity | n. **慈善机构**(慈善事业); 施舍(救济物); 宽容 | the early history of our **charity** | 0 |
-| various | det. 若干<br><br>adj. **各种各样的**; 多变的<br><br>pron. 若干 | doing **various** other things | 0 |
-| operational | adj. 运作中的(与组织日常运作有关的, 与军事警务或应急行动有关的); 操作主义的 | **operational** help to those in the public | 0 |
-| occasional | adj. **偶尔的**(备用的, 应景的) | We receive **occasional** donations | 0 |
-| volunteer | n. **志愿者**(志愿兵, 自生植物); 义工(受赠人)<br><br>vb. 自愿(主动提供, 主动说出, 擅自替…报名); 做义工 | five hundred **volunteers** who work on the streets | 0 |
-| secure | adj. 牢固的(戒备森严的); 安全的(稳妥的); 安心的<br><br>vt. 固定(关紧); **获得**(为…提供担保); 保护 | to **secure** donations from wealthy benefactors | 0 |
-| benefactor | n. 捐助者 | donations from wealthy **benefactors** | 0 |
-| patient | adj. 有耐心的<br><br>n. **病人**; 受事 | collect glasses for our **patients** | 0 |
-| possession | n. **拥有**(实际占有, 持有违禁毒品, 控球); 财物(属地); 鬼魂附身(思想或情感支配) | old glasses in your **possession** | 0 |
-| critical | adj. 批评的; 评论的(考订的, 批判性的); 危急的(病危的, **关键的**); 临界的 | so **critical** to our mission | 0 |
-| publicize | vt. 使广为人知(**宣传**) | to **publicize** our charity program | 0 |
-| cost-efficient | adj. 成本效益高的 | We have found it **cost-efficient** and effective | 0 |
-| colleague | n. 同事 | to their friends and **colleagues** | 0 |
-| affiliation | n. 关联或隶属关系及其形成过程 | Our **affiliation** with the National Vision Funding Group | 0 |
-| fame | n. 名声 | allowed us to gain **fame** | 0 |
-| cooperative | adj. **合作的**(乐于助人的, 合作社的)<br><br>n. 合作社 | run **cooperative** ads | 0 |
-| reputation | n. **名声**(名气) | universities with good **reputation** | 0 |
-| bright | adj. 明亮的(光亮的, 晴朗的, 鲜艳的); 聪明的; 欢快的(**光明的**); 清亮的<br><br>adv. 明亮地 | a **brighter** and more beautiful | 0 |
+| attend | vb. **出席, 参加**; 经常去, 定期去(某处)<br><br>vi. 注意, 专心<br><br>vt. 伴随发生; 随同, 陪同 | Thanks for **attending** tonight's event | 0 |
+| event | n. 发生的事情, (尤指)重要事情, 大事; **公开活动, 社交场合**; (体育运动的)比赛项目 | attending tonight's **event** | 0 |
+| charity | n. **慈善机构(或组织)**; 慈善事业, 慈善捐赠; 仁爱, 宽容, 宽厚 | the early history of our **charity** | 0 |
+| various | adj. **各种不同的, 各种各样的**; 具有多种特征的, 多姿多彩的 | doing **various** other things | 0 |
+| operational | adj. 操作的, 运转的, 运营的, 业务的; 可使用; 军事行动的 | **operational** help to those in the public | 0 |
+| occasional | adj. 偶尔的, 偶然的, 临时的 | We receive **occasional** donations | 0 |
+| volunteer | n. **义务工作者, 志愿者**; 自告奋勇者, 主动做某事的人; 志愿兵, 义勇兵<br><br>vb. 自愿做, 义务做, 无偿做<br><br>vt. 主动建议(或告诉); (未经当事人同意)举荐<br><br>vi. 自愿参军, 当志愿兵 | five hundred **volunteers** who work on the streets | 0 |
+| secure | vt. **(尤指经过努力)获得, 取得, 实现**; 拴牢, 扣紧, 系牢; 保护, 保卫, 使安全; 抵押<br><br>adj. 可靠的, 牢靠的, 稳固的; 安全的, 稳妥的; 安心的, 有把握的; 严密把守的, 牢固的, 坚固的; 牢固的, 稳固的, 坚固的 | to **secure** donations from wealthy benefactors | 0 |
+| benefactor | n. 施主, 捐款人, 赞助人 | donations from wealthy **benefactors** | 0 |
+| patient | n. **接受治疗者, 病人(尤指医院里的)**; **(某个医生或牙医等的)病人**; 受动者<br><br>adj. 有耐心的, 能忍耐的 | collect glasses for our **patients** | 0 |
+| possession | n. 个人财产, 私人物品; **具有, 拥有**; 控球状态; 持有违禁物, 私藏毒品(或武器); 殖民地, 托管地, 属地 | old glasses in your **possession** | 0 |
+| critical | adj. 批评的, 挑剔的; **极重要的, 关键的, 至关紧要的**; 安危攸关的, 危急的; 有判断力的, 判断公正(或审慎)的; 根据(艺术, 音乐, 文学等)评论家的 | so **critical** to our mission | 0 |
+| publicize | vt. 宣传, 推广, 宣扬, 传播 | to **publicize** our charity program | 0 |
+| cost-efficient | adj. 有成本效益的, 成本效益好的, 划算的 | We have found it **cost-efficient** and effective | 0 |
+| colleague | n. 同事, 同僚, 同人 | to their friends and **colleagues** | 0 |
+| affiliation | n. (与政党, 宗教等的)隶属关系; 隶属, 从属 | Our **affiliation** with the National Vision Funding Group | 0 |
+| fame | n. 名声, 声誉, 名气 | allowed us to gain **fame** | 0 |
+| cooperative | adj. **合作的, 协作的, 同心协力的**; 协助的, 配合的; **共同拥有共同经营利益共享的, 合作的**<br><br>n. 合作企业, 合作社组织 | run **cooperative** ads | 0 |
+| reputation | n. 名誉, 名声 | universities with good **reputation** | 0 |
+| bright | adj. 光线充足的, 明亮的; 鲜艳夺目的; **有希望的, 大有可能成功的**; 聪明的, 悟性强的; 快活而生气勃勃的<br><br>adv. 光亮地, 明亮地<br><br>n. (车辆的)前大灯, 头灯 | a **brighter** and more beautiful | 0 |
 
 # 短语
 

@@ -177,6 +177,17 @@ test("构词分段: 以首个词根为深色基准向左右交替, 无词根时�
   assert.strictEqual(format("**air(空气)**, **condition(状态)**, -ing(名词后缀)", "air conditioning"), "air:深| |condition:深|ing:浅");
 });
 
+test("自动播放停顿在构词渐变动画播放完后才开始计算", () => {
+  const { CardFace } = require("./src/view/cardFace");
+  const { WORD_HINT_MOTION } = require("./src/constants");
+  const face = { memoryHints: true, hintAltCount: 2, hintReadyAt: 1000 + WORD_HINT_MOTION.delay + WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration };
+  assert.strictEqual(CardFace.prototype.hintRemainingSec.call(face, 1600), (1000 + 600 + 60 + 450 - 1600) / 1000);
+  assert.strictEqual(CardFace.prototype.hintRemainingSec.call(face, 3000), 0);
+  assert.strictEqual(CardFace.prototype.hintImmediateDurationSec.call(face), (50 + 450) / 1000);
+  assert.strictEqual(CardFace.prototype.hintRemainingSec.call({ ...face, memoryHints: false }, 1600), 0);
+  assert.strictEqual(CardFace.prototype.hintRemainingSec.call({ ...face, hintAltCount: 0 }, 1600), 0);
+});
+
 test("词根释义定位不读取翻页变换后的屏幕坐标", () => {
   const { CardFace } = require("./src/view/cardFace");
   const parent = {};

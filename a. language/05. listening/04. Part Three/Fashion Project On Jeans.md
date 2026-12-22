@@ -44,13 +44,13 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| denim | n. 牛仔布(牛仔服装) | fabric, the **denim**, was first made | 0 |
-| rivets | n. 铆钉(铆扣)<br><br>v. 铆接; 使固定(吸引住, 凝视) | manufacturer used copper **rivets** | 0 |
-| pair | n. 一对(一对人, 配偶, 并驾双马); 一副; 互惠缺席议员<br><br>vb. 配对(交配); 安排互惠缺席; 蓝牙配对 | they had a **pair** | 0 |
-| style | n. 方式(风格, 文体, 作风); 外观(款式, 发型); 时髦(风度); 花柱<br><br>vt. 设计(做发型); 称呼 | been out of **style** | 0 |
-| ads | n. 广告; 占先 | considered cutting out **ads** for designer | 0 |
-| tough | adj. 坚韧的(食物嚼不动的); 吃苦耐劳的(坚强的, 艰难的, 真不容易); 强硬的(活该的); 凶悍的(治安恶劣的)<br><br>n. 暴徒<br><br>v. 熬过难关 | comfortable and **tough** | 0 |
-| drawings | n. 素描(绘画); 抽奖 | had some step-by-step **drawings** to go | 0 |
+| denim | n. 蓝粗棉布, 劳动布, 牛仔布; 牛仔裤, 牛仔服 | fabric, the **denim**, was first made | 0 |
+| rivets | n. 铆钉<br><br>vt. 吸引住; 铆接, (用铆钉)固定 | manufacturer used copper **rivets** | 0 |
+| pair | n. 一双, 一对; 由两个相连接部分组成的物体; 两个共事(或有特殊关系)的人, 俩, 对; 一对鸟(或兽); 一起拉车的两匹马<br><br>vt. 使成对, 配对<br><br>vi. 配对(以繁殖), 交配 | they had a **pair** | 0 |
+| style | n. 方式, 作风; (尤指服装的)样式, 款式; (指服装)时新, 时髦, 流行式样; 品位, 风度, 气派; 风格, 体<br><br>vt. 把…设计(或缝制, 做)成某种式样; 称呼, 命名, 称 | been out of **style** | 0 |
+| ads | n. 广告, 启事 | considered cutting out **ads** for designer | 0 |
+| tough | adj. 艰苦的, 艰难的, 棘手的; 严厉的, 强硬的, 无情的; 坚强的, 健壮的, 能吃苦耐劳的, 坚韧不拔的; 彪悍的, 粗暴的, 粗野的; 治安很差的, 充满犯罪(或暴力)的<br><br>n. 粗暴的人, 暴徒, 恶棍 | comfortable and **tough** | 0 |
+| drawings | vb. (用铅笔, 钢笔或粉笔)画, 描绘, 描画<br><br>vt. (用语言)描绘, 描述; 获取, 得出, 推断出; 作(比较或对比), 界定(范围); 产生, 引起, 激起(反应或回应)<br><br>n. 抽彩, 抽奖, 抽签; 抽奖; 平局, 和局, 不分胜负; 由抽签决定对手的比赛; 由抽签决定对手的系列比赛 | had some step-by-step **drawings** to go | 0 |
 
 # 短语
 

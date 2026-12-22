@@ -70,26 +70,26 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| long-term | adj. 长期的 | focused on more **long-term** issues | 0 |
-| wide-ranging                                         | adj. 广泛的 | **wide-ranging** threats to marine ecosystems | 1 |
-| experts | n. 专家<br><br>adj. 专业的 | have so many **experts** working together | 0 |
-| tracking | n. 小路(跑道, 径赛); 踪迹(路线, 思路); 轨道(滑轨); 曲目(音轨, 配乐); 履带(印刷线路)<br><br>v. 跟踪(追踪记录, 沿…行进); 吻合 | systems used for **tracking** marine animals | 0 |
+| long-term | adj. 长期的, 长远的, 长期有效的<br><br>adv. 长时间, 长久 | focused on more **long-term** issues | 0 |
+| wide-ranging                                         | adj. 覆盖面广的, 内容广泛的 | **wide-ranging** threats to marine ecosystems | 1 |
+| experts | n. 专家, 行家, 能手<br><br>adj. 熟练的, 内行的, 专家的, 经验(或知识)丰富的 | have so many **experts** working together | 0 |
+| tracking | n. (学生依能力编排的)班, 组 | systems used for **tracking** marine animals | 0 |
 | robotics                                             | n. 机器人学 | use modern **robotics** in exploration | 1 |
-| summary | n. 总结<br><br>adj. 简要的; 即决的(简易判决的) | was a well-written **summary** of those | 0 |
-| one-sided                                            | adj. 片面的(一边倒的) | presented a rather **one-sided** picture                                                              | 1 |
+| summary | n. 总结, 概括, 概要<br><br>adj. 总结性的, 概括的, 概要的; 从速从简的, 即决的, 草草的 | was a well-written **summary** of those | 0 |
+| one-sided                                            | adj. 片面的, 偏颇的; 实力悬殊的, 一边倒的 | presented a rather **one-sided** picture                                                              | 1 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| biodiversity                                         | n. 生物多样性 | learn about rich ocean **biodiversity** | 1 |
-| remotely                                             | adv. 远程地(远距离地); 丝毫 | everyone can work **remotely**                                                                        | 1 |
-| bombard                                              | vt. 轰炸(连珠炮式质问, 用高速粒子轰击) | didn't **bombard** us with figures                                                                    | 1 |
-| invasive                                             | adj. 侵入性扩散的(侵犯隐私的, 医疗侵入性的) | article on **Invasive** Lionfish                                                                      | 1 |
-| microplastics                                        | n. 微塑料 | documentary on **microplastics**                                                                      | 1 |
-| pesticides                                           | n. 杀虫剂(农药) | It mentioned **pesticides** and plastic                                                               | 1 |
+| biodiversity                                         | n. 生物多样性(大量各种生物的共存以维持生态环境平衡) | learn about rich ocean **biodiversity** | 1 |
+| remotely                                             | adv. 微弱地, 细微地, 程度很低地; (工作)远程地; 远程地; 在偏僻地方 | everyone can work **remotely**                                                                        | 1 |
+| bombard                                              | vt. 轰炸, 轰击; 大量提问, 大肆抨击, 提供过多信息 | didn't **bombard** us with figures                                                                    | 1 |
+| invasive                                             | adj. 侵入的, 侵袭的; 有创的, 切入的, 开刀的; 入侵的(指危害本地生态的外来物种); 侵犯隐私的 | article on **Invasive** Lionfish                                                                      | 1 |
+| microplastics                                        | n. 微塑料, 塑料微粒 | documentary on **microplastics**                                                                      | 1 |
+| pesticides                                           | n. 杀虫剂, 除害药物 | It mentioned **pesticides** and plastic                                                               | 1 |
 | ecosystems                                           | n. 生态系统 | book on coastal **ecosystems**                                                                        | 1 |
-| toxicity                                             | n. 毒性 | read reports on metal **toxicity** | 1 |
-| specialists                                          | n. 专家 | unusual for **specialists** to collaborate | 1 |
-| implications                                         | n. 影响(含意, 牵连) | policy **implications** for marine conservation | 1 |
+| toxicity                                             | n. 毒性, 毒力; 毒性作用, 毒性反应; (尤指工作环境)有毒 | read reports on metal **toxicity** | 1 |
+| specialists                                          | n. 专家; 专科医生<br><br>adj. 专家的, 专业人员的 | unusual for **specialists** to collaborate | 1 |
+| implications                                         | n. 可能的影响(或作用, 结果); 含意, 暗指; (被)牵连, 牵涉 | policy **implications** for marine conservation | 1 |
 
 # 短语
 

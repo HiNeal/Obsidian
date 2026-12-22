@@ -70,31 +70,31 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| interchangeably                                          | adv. 可互换地 | people use these terms **interchangeably** | 0 |
-| vague | adj. 模糊的(思路不清的) | They're often deliberately **vague** | 0 |
-| fungicides                                               | n. 杀菌剂 | all the **fungicides** and insecticides                                                               | 0 |
-| cattle                                                   | n. 牛; 牛类 | environmental impacts of **cattle** farming | 0 |
-| favourably | adv. 赞许地; 有利地 | It doesn't compare **favourably** with all | 0 |
-| organic | adj. 生物体的(有机化合物的); 有机种植的; 器官的(器质性的); 有机协调的(自然发展的)<br><br>n. 有机食品; 有机化合物 | it was only **organic** bamboo that's | 0 |
-| energy | n. 精力(活力); 能源; 能量(能级) | half as much **energy** as conventional | 0 |
-| renewable | adj. 可续期的; 可再生的<br><br>n. 可再生能源 | comes from are **renewable** | 0 |
-| antibacterial                                            | adj. 抗菌的 | it's also **antibacterial**                                                                           | 0 |
+| interchangeably                                          | adv. 可交换地 | people use these terms **interchangeably** | 0 |
+| vague | adj. (思想上)不清楚的, 含糊的, 不明确的, 模糊的; 不具体的, 不详细的, 粗略的; 茫然的, 糊涂的, 心不在焉的; 不清楚的, 模糊的, 朦胧的 | They're often deliberately **vague** | 0 |
+| fungicides                                               | n. 杀真菌剂 | all the **fungicides** and insecticides                                                               | 0 |
+| cattle                                                   | n. (饲养的)牛 | environmental impacts of **cattle** farming | 0 |
+| favourably | adv. 赞成地, 赞许地; 有利地 | It doesn't compare **favourably** with all | 0 |
+| organic | adj. 有机的, 不使用化肥的, 绿色的; 有机物的, 生物的; (化合物)有机的, 含碳的; 器官的, 器质性的, 官能的; 有机的, 统一的, 关联的 | it was only **organic** bamboo that's | 0 |
+| energy | n. 精力, 活力, 干劲; 精力, 力量; 能源; 能, 能量 | half as much **energy** as conventional | 0 |
+| renewable | adj. 可更新的, 可再生的, 可恢复的; 可续期的, 可展期的, 可续订的 | comes from are **renewable** | 0 |
+| antibacterial                                            | adj. 抗菌的, 灭菌的 | it's also **antibacterial**                                                                           | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| sustainable                                              | adj. 可持续的(保持生态平衡的); 站得住脚的 | our **sustainable** fashion project                                                                   | 0 |
-| ethical                                                  | adj. 伦理的(道德的, 有社会责任感的); 处方药的 | promote sustainable and **ethical** fashion | 0 |
-| terms                                                    | n. 条款(术语, 关系) | way companies use these **terms** | 0 |
-| distinct                                                 | adj. 截然不同的(分开的); 清楚的(明确的) | the difference is quite **distinct**                                                                  | 0 |
-| deliberately                                             | adv. 故意地; 从容地 | They're often **deliberately** vague                                                                  | 0 |
-| debates                                                  | n. 辩论(争论) | the **debates** surrounding wool production                                                           | 0 |
-| wool                                                     | n. 羊毛(毛线, 绒毛, 矿棉) | **wool** production is sustainable                                                                    | 0 |
-| insecticides                                             | n. 杀虫剂 | apply chemical **insecticides** to crops | 0 |
-| sheep                                                    | n. 羊(野羊); 盲从者; 信徒(教区会众) | used in **sheep** farming                                                                             | 0 |
-| semi-synthetic                                           | adj. 半合成的 | invent modern **semi-synthetic** fabrics | 0 |
-| fabrics                                                  | n. 织物(布料) | manufacture eco-friendly sustainable **fabrics** | 0 |
-| emissions                                                | n. 排放物(排放) | 50 percent fewer **emissions**                                                                        | 0 |
-| conventional                                             | adj. 常规的(循规蹈矩的, 传统形式的, 非核的) | less energy than **conventional** fabrics | 0 |
+| sustainable                                              | adj. (对自然资源和能源的利用)不破坏生态平衡的, 合理利用的; 可持续的 | our **sustainable** fashion project                                                                   | 0 |
+| ethical                                                  | adj. (有关)道德的, 伦理的; 合乎道德的 | promote sustainable and **ethical** fashion | 0 |
+| terms                                                    | n. (协议, 合同等的)条件, 条款; (交易的)条件, 价钱, 费用; 表达方式, 措辞, 说法 | way companies use these **terms** | 0 |
+| distinct                                                 | adj. 清晰的, 清楚的, 明白的, 明显的; 截然不同的, 有区别的, 不同种类的; 确定无疑的, 确实的, 确切的 | the difference is quite **distinct**                                                                  | 0 |
+| deliberately                                             | adv. 故意, 蓄意, 存心; 不慌不忙地, 小心翼翼地, 从容不迫地 | They're often **deliberately** vague                                                                  | 0 |
+| debates                                                  | n. (在公共集会上或议会里就某问题进行的, 常以表决结束的)辩论; (各自发表不同意见的)争论, 辩论, 讨论<br><br>vb. (尤指正式)讨论, 辩论; 仔细考虑, 思考, 盘算 | the **debates** surrounding wool production                                                           | 0 |
+| wool                                                     | n. (羊等的)绒, 毛; 毛线, 绒线; 毛料, 毛织物 | **wool** production is sustainable                                                                    | 0 |
+| insecticides                                             | n. 杀虫剂, 杀虫药 | apply chemical **insecticides** to crops | 0 |
+| sheep                                                    | n. 羊, 绵羊 | used in **sheep** farming                                                                             | 0 |
+| semi-synthetic                                           | 半合成品 | invent modern **semi-synthetic** fabrics | 0 |
+| fabrics                                                  | n. 织物, 布料; (社会, 机构等的)结构; (建筑物的)结构(如墙, 地面, 屋顶) | manufacture eco-friendly sustainable **fabrics** | 0 |
+| emissions                                                | n. (光, 热, 气等的)发出, 射出, 排放; 排放物, 散发物 | 50 percent fewer **emissions**                                                                        | 0 |
+| conventional                                             | adj. 依照惯例的, 遵循习俗的, 墨守成规的, 普通平凡的; 传统的, 习惯的; 传统西医的, 常规的; 非核的, 常规的 | less energy than **conventional** fabrics | 0 |
 | biodegradable                                            | adj. 可生物降解的 | both recyclable and **biodegradable**                                                                 | 0 |
 | downsides                                                | n. 缺点(不利方面) | weigh all the potential **downsides** | 0 |
 

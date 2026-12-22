@@ -27,7 +27,7 @@ const {
   VAULT_PREFIX, AUDIO_ROOT,
   readingNotePath, senseContext, chunkMatchesContext, parseTables, parseSlotTables,
   readingSenseMatches, bindReadingSenses, sourceHighlights, appendMeaningInline,
-  libraryKind,
+  libraryKind, morphemeSegments,
   definitionOnly, hoverElement, contextCardColumn, sortTableByScore, locateScoreRow, rewriteScoreLine, isScoreMeaningCell, scoreDeltaForPoint, TableScoreEditMethods, mutationHasExternalDomChange, vocabPlan, markTable,
 } = require("./main.js").__test__;
 const { nearestSense, parseSenseId, parseEnglishSenseId, englishSenseTarget } = require("./main.js").__test__;
@@ -2380,7 +2380,24 @@ async function checkArticleCardArrowScore() {
   }
 }
 
-checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(checkMeaningClickAndMobileScore).then(checkArticleCardArrowScore).then(() => {
+function checkMorphemeHeadword() {
+  const segs = morphemeSegments("conundrum", "**con(共同缠绕)**, **undr(≈ wonder 迷惑)**, -um(名词后缀)<br>难解的谜语、棘手难题");
+  check("conundrum 按词根锚点深浅交替", segs.map(s => [s.text, s.isAlt]), [["con", false], ["undr", true], ["um", false]]);
+
+  const dilemma = morphemeSegments("dilemma", "di-(两, 双), **lemma(命题)**<br>进退两难的窘境");
+  check("dilemma 前缀为浅词根为深", dilemma.map(s => [s.text, s.isAlt]), [["di", true], ["lemma", false]]);
+
+  const mystery = morphemeSegments("mystery", "**myst(神秘; 关闭)**, -ery(场所, 行为, 行业)<br>神秘莫测的谜团");
+  check("mystery 词根为深后缀为浅", mystery.map(s => [s.text, s.isAlt]), [["myst", false], ["ery", true]]);
+
+  const fallback = morphemeSegments("conundrums", "**con(共同缠绕)**, **undr(≈ wonder 迷惑)**, -um(名词后缀)");
+  check("屈折变化无法完整拼回时保持纯文本", fallback, [{ text: "conundrums", isPart: false, isAlt: false }]);
+
+  const empty = morphemeSegments("simple", "");
+  check("无记忆拆解时保持纯文本", empty, [{ text: "simple", isPart: false, isAlt: false }]);
+}
+
+checkArticleRefresh().then(checkCentralLibraries).then(checkCardSources).then(checkListeningCards).then(checkInitialHighlightSettings).then(checkAdverbLookup).then(checkVocabColumn2Memory).then(checkWritingSlotHover).then(checkMeaningClickAndMobileScore).then(checkArticleCardArrowScore).then(checkMorphemeHeadword).then(() => {
 if (failures.length) {
   console.error(`\n✗ ${failures.length} 个用例失败（共 ${passed + failures.length} 个）：\n`);
   console.error(failures.join("\n"));

@@ -28,45 +28,45 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| pollution | n. 污染 | **Pollution**, for example | 0 |
-| tax | n. 税; 重负<br><br>vt. 征税(缴税); 使负担沉重; 指责过错 | by imposing a **tax** which all | 0 |
-| chocolate | n. 巧克力(巧克力糖, 热巧克力, 深棕色) | tourists, selling **chocolate**, which Belgium | 0 |
-| timing | n. 时机选择(时间点, 正时) | is control the **timing** of all | 0 |
-| cost | vt. 价格为(使付出代价, 使花费很多); 估算费用<br><br>n. 费用(代价, 诉讼费) | survey showed that **cost** is also | 0 |
-| rules | n. 规则(原理); 统治; 常态; 尺子(细印刷线)<br><br>vb. 统治(支配情感, 占主导地位, 最棒); 裁定; 在纸上画平行线; 行情处于某水平 | have lots of **rules** about what | 0 |
-| diving       | n. 潜水; 跳水<br><br>adj. 俯冲的                                                                     | offer **diving** expeditions                   | 0   |
-| vegan | n. 纯素食者<br><br>adj. 纯素的 | **Vegan** dishes are standard | 0 |
-| wifi | n. 无线网络 | have to guarantee **wifi** | 0 |
-| videos | n. 视频; 录像 | produce first rate **videos** for social | 0 |
+| pollution | n. 污染, 玷污, 弄脏; 污染物, 秽物, 垃圾; 噪声污染, (夜间扰人的)强烈灯光 | **Pollution**, for example | 0 |
+| tax | n. 税, 税款<br><br>vt. 对…征税, 课税, 使纳税; 缴纳车辆牌照税; 使负重担, 使受压力, 使大伤脑筋 | by imposing a **tax** which all | 0 |
+| chocolate | n. 巧克力, 朱古力; 巧克力糖, 夹心巧克力糖; 巧克力热饮, 一杯巧克力热饮; 深褐色, 巧克力色 | tourists, selling **chocolate**, which Belgium | 0 |
+| timing | n. 定时, 时间的选择, (事情发生或计划安排的)特定时间; 时机的掌握, 火候的把握; 节奏, 掌握节奏的技巧; (汽车发动机的)点火时间控制 | is control the **timing** of all | 0 |
+| cost | n. 费用, 花费, 价钱; 成本; (为做某事涉及的)努力, 代价, 损失; 诉讼费用<br><br>vt. 需付费, 价钱为; 使丧失, 使损失; 使付出努力, 使做不愉快的事; 估算成本, 估价 | survey showed that **cost** is also | 0 |
+| rules | n. 规则, 规章, 条例; 定律, 规则; 建议, 应做之事; 习惯, 常规, 惯常的做法; 统治, 管理, 支配, 控制<br><br>vb. 控制, 统治, 支配; 决定, 裁定, 判决<br><br>vt. 支配, 控制, 操纵; 用直尺等画(线), 画(直线) | have lots of **rules** about what | 0 |
+| diving       | n. 跳水, 跳水运动; (戴呼吸装备的)潜水                                                                     | offer **diving** expeditions                   | 0   |
+| vegan | n. 严格素食主义者(不吃肉, 奶, 蛋等, 或不用皮, 毛等动物产品)<br><br>adj. 严格素食的, 不含动物产品的 | **Vegan** dishes are standard | 0 |
+| wifi | n. Wi-Fi, 无线保真(利用无线电波而非网线连接互联网或在计算机网络传输数据的系统) | have to guarantee **wifi** | 0 |
+| videos | n. 录像系统; 视频, 视频剪辑; 音乐短片; 录像带, 盒式录像带; (指制品)录像, 录影<br><br>v. 录视频, 给…录像; 录电视节目, 给…录像 | produce first rate **videos** for social | 0 |
 
 | 单词           | 释义                                                                                            | 语块                                             | 评分  |
 | :----------- | :-------------------------------------------------------------------------------------------- | :--------------------------------------------- | --- |
-| cruise       | vb. 巡游(乘船游览, 缓行搜寻, 猎艳); 巡航(轻松取胜); 扶物学步<br><br>n. **乘船游览**                                      | the **cruise** ship industry                   | 0   |
+| cruise       | n. **航游, 乘船游览**<br><br>vb. **乘船游览**; (尤指查看或寻找时)慢速行驶, 巡行; (在公共场所)寻觅性伙伴, 猎艳<br><br>vi. 以平稳的速度行驶; 轻而易举赢得(或获得), 轻取                                      | the **cruise** ship industry                   | 0   |
 | overtourism  | n. 过度旅游                                                                                       | the effects of **overtourism**                 | 0   |
-| excessive    | adj. 过度的                                                                                      | **excessive** numbers of tourists              | 0   |
-| significant  | adj. 重要的; 有所表明的(意味深长的); 统计显著的                                                                 | cause **significant** problems                 | 0   |
-| among        | prep. 在…之中; 是…之一; 在…中间普遍; 在…之间分配                                                              | is **among** the greatest threats              | 0   |
-| destinations | n. 目的地                                                                                        | popular tourist **destinations**               | 0   |
-| passengers   | n. 乘客                                                                                         | thousands of cruise ship **passengers**        | 0   |
-| spots        | n. 斑点(地点, 粉刺)                                                                                 | destroying the beauty **spots**                | 0   |
-| euros        | n. 欧元                                                                                         | only a couple of **euros**                     | 0   |
-| campaigners  | n. 活动家                                                                                        | many green **campaigners** think               | 0   |
-| deter        | vb. 威慑阻止(防止)                                                                                   | it won't **deter** enough people               | 0   |
-| souvenirs    | n. 纪念品                                                                                        | and other **souvenirs**                        | 0   |
-| manageable   | adj. 易管理的                                                                                     | a more **manageable** level                    | 0   |
-| entries      | n. 参赛作品(条目, 进入)                                                                               | all cruise ship **entries** to the city's port | 0   |
-| measure      | vt. 测量(尺寸为, 量尺寸, 量取); 评估(以…衡量, 达标, 打量)<br><br>n. 措施(议案); 计量单位(度量制, 定量, 量器); 程度(标志); 韵律(音步, 小节) | this **measure** does not go far enough        | 0   |
-| customers    | n. **顾客**; 某种类型的人                                                                             | appeal to younger **customers**                | 0   |
-| docked       | adj. 停靠的(靠港的)                                                                                 | keep their engines running while **docked**    | 0   |
-| décor        | n. 装饰(布置)                                                                                     | **décor** in these feels contemporary          | 0   |
-| standard     | n. 水平(规定标准); 衡量标准(道德准则, 标准语, 币制本位); 经典曲目; 旗帜<br><br>adj. **标准的**(常规规格的, 经典权威的, 标准语的)          | Vegan dishes are **standard**                  | 0   |
-| paperless    | adj. 无纸化的                                                                                     | have also gone **paperless**                   | 0   |
-| brochures    | n. 小册子                                                                                        | looking through cruise **brochures**           | 0   |
-| ads          | n. **广告**; 占先                                                                                 | TV **ads** for cruises                         | 0   |
-| dated        | adj. 标有日期的; **过时的**                                                                           | always felt **dated**                          | 0   |
-| retirees     | n. 退休人员                                                                                       | aimed at **retirees**                          | 0   |
-| agencies     | n. **代理机构**(政府机构, 代理); 作用(媒介); 能动性                                                            | employ top **agencies**                        | 0   |
-| imposing     | adj. 壮观的                                                                                      | responded by **imposing** a tax                | 0   |
+| excessive    | adj. 过分的, 过度的                                                                                      | **excessive** numbers of tourists              | 0   |
+| significant  | adj. 有重大意义的, 显著的; 有某种意义的; 别有含义的, 意味深长的                                                                 | cause **significant** problems                 | 0   |
+| among        | prep. 在…中, 周围是; 在(其)中, …之一; 在(三者或以上)中(分配或选择)                                                              | is **among** the greatest threats              | 0   |
+| destinations | n. 目的地, 终点<br><br>adj. 作为目的地的(旅馆, 商店, 饭店等)                                                                                        | popular tourist **destinations**               | 0   |
+| passengers   | n. 乘客, 旅客; 白吃饭的人, 闲散人员                                                                                         | thousands of cruise ship **passengers**        | 0   |
+| spots        | n. 斑点; (皮肤上的)丘疹, 疱疹, 粉刺, 脓疱; 污迹, 污渍, 脏点; 地点, 场所, 处所; (人或事物的)特别之处, 特点<br><br>v. 看见, 看出, 注意到, 发现; (对比赛对手)让分, 让子, 让步<br><br>adj. 现货交易的, 立即支付的                                                                                 | destroying the beauty **spots**                | 0   |
+| euros        | n. 欧元(欧盟中某些国家的货币单位); 欧元(货币体系), 欧元(对其他货币)的价值<br><br>adj. (尤用于报章)欧洲的, 欧盟的<br><br>comb. 欧洲的, 欧盟的                                                                                         | only a couple of **euros**                     | 0   |
+| campaigners  | n. (尤指社会或政治变革的)运动领导者, 运动参加者                                                                                        | many green **campaigners** think               | 0   |
+| deter        | vb. 制止, 阻止, 威慑, 使不敢                                                                                   | it won't **deter** enough people               | 0   |
+| souvenirs    | n. 纪念物, 纪念品, (度假时买回来送人的)手信                                                                                        | and other **souvenirs**                        | 0   |
+| manageable   | adj. 可操纵的, 可处理的                                                                                     | a more **manageable** level                    | 0   |
+| entries      | n. 进入(指行动); 进入(指权利, 机会); 参赛作品, 竞赛答题; 参赛; 参赛人数                                                                               | all cruise ship **entries** to the city's port | 0   |
+| measure      | vt. 测量, 度量; 估量, 判定(重要性, 价值或影响)<br><br>v. (指尺寸, 长短, 数量等)量度为<br><br>n. 措施, 方法; 度量单位, 计量标准; 标准量; 判断, 衡量; 尺度, 标准, 程度 | this **measure** does not go far enough        | 0   |
+| customers    | n. **顾客, 主顾, 客户**; (用于形容词之后描述某类型的人)家伙                                                                             | appeal to younger **customers**                | 0   |
+| docked       | n. 船坞, 船埠, 码头; 港区; 突堤, 栈桥, 登岸码头; (供运货汽车或铁路货车装卸货物的)月台; (法庭的)被告席<br><br>vb. (使船)进港, 停靠码头, 进入船坞; (使航天器在外层空间)对接<br><br>vt. 扣除(部分工资等); 入坞(将电脑连接到扩展坞); 剪短(动物的尾巴)                                                                                 | keep their engines running while **docked**    | 0   |
+| décor        | n. 装饰(布置)(AI补充)                                                                                     | **décor** in these feels contemporary          | 0   |
+| standard     | n. (品质的)标准, 水平, 规格, 规范; 正常的水平, 应达到的标准; 行为标准, 道德水准; 法定度量衡标准, 法定含量, 技术规范, 产品规格; 仪式上使用的旗帜, (尤指)军旗<br><br>adj. **普通的, 正常的, 通常的, 标准的**; **(符合)标准的, 按一定规格制作的**; 权威性的; **标准的, 规范的**          | Vegan dishes are **standard**                  | 0   |
+| paperless    | adj. 无纸的, 不用纸的                                                                                     | have also gone **paperless**                   | 0   |
+| brochures    | n. 资料(或广告)手册                                                                                        | looking through cruise **brochures**           | 0   |
+| ads          | n. 广告, 启事                                                                                 | TV **ads** for cruises                         | 0   |
+| dated        | adj. 过时的, 陈旧的                                                                           | always felt **dated**                          | 0   |
+| retirees     | n. 退休人员, 退休者                                                                                       | aimed at **retirees**                          | 0   |
+| agencies     | n. **服务机构, (尤指)代理机构, 经销机构**; (政府的)专门机构                                                            | employ top **agencies**                        | 0   |
+| imposing     | adj. 壮观的, 使人印象深刻的                                                                                      | responded by **imposing** a tax                | 0   |
 
 # 短语
 

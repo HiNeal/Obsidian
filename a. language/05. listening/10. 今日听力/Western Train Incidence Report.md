@@ -90,10 +90,10 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| rack | n. 架子(效果器机架, 草料架); 齿条; 三角框; 鹿角; 肋排<br><br>vt. 折磨; 放在架上; 齿条移动 | soft one on the **rack** | 0 |
-| 2 pockets | n. 两个口袋 | there are **two pockets** at the front | 0 |
-| leather | n. 皮革(皮衣); 擦光皮<br><br>v. 痛打(猛踢) | made up of **leather** | 0 |
-| notebook | n. 笔记本(笔记本电脑) | and my **notebook** were in it | 0 |
+| rack | n. 支架, 架子; (旧时的)拉肢刑具; (羊, 猪等带前肋的)颈脊肉; (机器的)齿条, 齿轨<br><br>vt. 使痛苦不堪, 使受折磨 | soft one on the **rack** | 0 |
+| 2 pockets | n. 两个口袋(AI补充) | there are **two pockets** at the front | 0 |
+| leather | n. 皮革; (尤指骑摩托车人穿的)皮衣, 皮外套 | made up of **leather** | 0 |
+| notebook | n. 笔记本; 练习本; 笔记本计算机, 笔记本电脑 | and my **notebook** were in it | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

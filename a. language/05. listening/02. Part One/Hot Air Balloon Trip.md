@@ -66,14 +66,14 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| certificate | n. 证明(出生证, 结业证书, 证书); 影片分级<br><br>vt. 发证书 | participant with a **certificate** | 0 |
-| online | adj. 在线的(联网的)<br><br>adv. 通过网络(联机, 实时处理); 投入运行 | you must book **online** | 0 |
-| night | n. 夜晚(夜间间隔, 夜色, 夜幕降临); 晚间(特定活动之夜)<br><br>adv. 在夜间 | **Night** flights are avoided | 0 |
-| autumn | n. 秋天 | **Autumn** is the best | 0 |
-| thunderstorm | n. 雷暴 | conditions like a **thunderstorm** | 0 |
-| helmet | n. 头盔 | Wearing a **helmet** for safety | 0 |
-| age | n. 年龄(阶段, 老年); 时代(期, 很长时间)<br><br>vb. 变老(显老, 陈化); 测定年代 | above the minimum **age** of nine | 0 |
-| stand | vb. 站立(起立, 直立移动, 竖放); 位于(屹立不倒, 仍然有效, 停驻); 处于某状态(持某立场, 身高为, 有可能做); 经受(容忍); 参选<br><br>n. 立场(坚决抗争, 坚守); 支架(摊位, 展台, 演出台); 站立位置(出租车候客站, 证人席); 看台; 停止(巡演停演点) | They must also **stand** unassisted | 0 |
+| certificate | n. 证明, 证明书; 文凭, 结业证书, 合格证书<br><br>vt. 发给结业证书, (尤指)发给职业培训证书 | participant with a **certificate** | 0 |
+| online | adj. 线上的, 网上的; 联网的, 可上网的<br><br>adv. 在网上, 利用网络; 在运行, 开始运作, 投入使用 | you must book **online** | 0 |
+| night | n. 夜, 夜晚; 晚上, 夜晚(夜里就寝前的一段时间); (举行盛事的)夜晚, …之夜 | **Night** flights are avoided | 0 |
+| autumn | n. 秋天, 秋季 | **Autumn** is the best | 0 |
+| thunderstorm | n. 雷雨, 雷暴, 雷雨交加 | conditions like a **thunderstorm** | 0 |
+| helmet | n. 头盔, 防护帽 | Wearing a **helmet** for safety | 0 |
+| age | n. 年龄; 很长时间, 很久; 年龄段; (历史上的)时代, 时期; 老年, 陈年, 破旧, 老化<br><br>suffix …的行为(或结果); (表示状态或状况); (表示一套或一组); (表示数量); (表示费用)<br><br>vi. 变老<br><br>vb. (使)显老, 变老, 苍老; (使)成熟, 陈化 | above the minimum **age** of nine | 0 |
+| stand | vi. 站立, 立, 直立; 站起来, 起立<br><br>vt. 使直立, 竖放, 使站立; (尤用于否定句和疑问句, 强调不喜欢)容忍, 忍受; (尤与 can／could 或 will 连用)经受, 承受, 经得起<br><br>n. 态度, 立场, 观点; 保卫, 捍卫, 维护, 抵抗; 货摊, 售货亭; (展示或推介物品的)桌, 台, 摊位; 架, 座 | They must also **stand** unassisted | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |

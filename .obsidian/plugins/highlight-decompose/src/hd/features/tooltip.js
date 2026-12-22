@@ -2,6 +2,7 @@ const { isChunkHeader, isPhraseCategoryHeader } = require("../../shared/headers"
 const { Platform } = require("obsidian");
 const { QTYPE, definitionOnly } = require("../columns");
 const { LEADING_BREAKS, cellMarkdown, cleanText, headerText, normalize, wordCellOf } = require("../dom");
+const { appendMorphemeHeadword } = require("../morpheme");
 const { candidates, cellHeadword, composeDecomp, detailColumn, libraryKind } = require("../library");
 const { parseSenseId, parseEnglishSenseId, englishSenseTarget, EN_POS, appendInline, appendMeaningInline, frontContextSense, frontContextEnglish, chunkMatchesContext, highlightReadingSense, readingNotePath, readingSenseMatches, unwrapCardMarks } = require("../reading");
 const { articleNotePath, isInScope, isPluginExcludedNote, listeningNotePath } = require("../../shared/notes");
@@ -654,22 +655,33 @@ class TooltipMethods {
 
     this.tip.empty();
     const phText = ph ? (ph.startsWith("/") ? ph : `/${ph}/`) : "";
-    const headword = !isRow && readingNotePath(path) ? (annotation?.word ? cleanText(annotation.word) : (entry.displayWord || entry.word)) : "";
     const libraryRow = isRow && !!el.closest(".hd-context-card");
-    if (libraryRow) {
+    const rowWord = isRow && !entry.isPhrase ? cleanText(cellHeadword(wordCellOf(el)) || entry.displayWord || entry.word) : "";
+    const headword = !isRow && readingNotePath(path)
+      ? (annotation?.word ? cleanText(annotation.word) : (entry.displayWord || entry.word))
+      : rowWord;
+    const decompText = decompParts.join("<br>");
+    if (libraryRow && entry.isPhrase) {
       const line = this.tip.createDiv({ cls: "hd-table-card-topline" });
       this.appendRowContext(el, line);
       if (phText) line.createSpan({ cls: "hd-ph", text: phText });
     } else if (headword) {
-      // 阅读卡片首行: search 词在左, 音标在右, 同一行对齐。
+      // 阅读卡片与单词表卡片首行一致: 单词在左(按记忆拆解深浅划分词根词缀), 音标在右, 同一行对齐。
       const head = this.tip.createDiv({ cls: "hd-head-row" });
-      const titleEl = head.createDiv({ cls: "hd-headword", text: headword });
+      const titleEl = head.createDiv({ cls: "hd-headword" });
+      appendMorphemeHeadword(titleEl, headword, decompText);
       if (entry.fromDictionary) titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
       if (phText) head.createDiv({ cls: "hd-ph", text: phText });
+      if (libraryRow) this.appendRowContext(el, this.tip);
+    } else if (libraryRow) {
+      const line = this.tip.createDiv({ cls: "hd-table-card-topline" });
+      this.appendRowContext(el, line);
+      if (phText) line.createSpan({ cls: "hd-ph", text: phText });
     } else if (phText || entry.fromDictionary) {
       const head = this.tip.createDiv({ cls: "hd-head-row" });
       if (entry.fromDictionary) {
-        const titleEl = head.createDiv({ cls: "hd-headword", text: entry.displayWord || entry.word || "" });
+        const titleEl = head.createDiv({ cls: "hd-headword" });
+        appendMorphemeHeadword(titleEl, entry.displayWord || entry.word || "", decompText);
         titleEl.createSpan({ cls: "hd-dict-badge", text: typeof entry.fromDictionary === "string" ? entry.fromDictionary : "词典" });
       }
       if (phText) head.createDiv({ cls: "hd-ph", text: phText });

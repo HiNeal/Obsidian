@@ -72,14 +72,14 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| self-assured | adj. 自信的 | in a very **self-assured** way | 0 |
-| split second | n. 一瞬间<br><br>adj. 极快的 | in just a **split second** that makes | 0 |
-| likely | adj. 很可能的; 有希望的<br><br>adv. 可能 | choose the most **likely** suspect | 0 |
-| unintelligent | adj. 愚笨的 | afraid of seeming **unintelligent** or lightweight | 0 |
-| scared | adj. 害怕的 | feel a bit **scared** about being | 0 |
-| puzzling | adj. 令人困惑的 | just gets more **puzzling** for them | 0 |
-| honesty | n. 诚实(无人收款自助付款制) | concepts such as **honesty** haven't | 0 |
-| suspicious | adj. 猜疑的(可疑的, 怀疑…的) | children often become **suspicious** | 0 |
+| self-assured | adj. 自信的, 胸有成竹的 | in a very **self-assured** way | 0 |
+| split second | n. 瞬间, 刹那间 | in just a **split second** that makes | 0 |
+| likely | adj. 很可能的, 预料中的, 有希望的; 似乎合适的, 仿佛恰当的 | choose the most **likely** suspect | 0 |
+| unintelligent | adj. 愚笨的, 迟钝的, 不聪明的 | afraid of seeming **unintelligent** or lightweight | 0 |
+| scared | adj. 害怕, 恐惧, 畏惧, 担心 | feel a bit **scared** about being | 0 |
+| puzzling | adj. 令人困惑的, 费解的 | just gets more **puzzling** for them | 0 |
+| honesty | n. 诚实, 老实, 正直 | concepts such as **honesty** haven't | 0 |
+| suspicious | adj. 感觉可疑的, 怀疑的; 令人怀疑的, 可疑的; 不信任的, 持怀疑态度的 | children often become **suspicious** | 0 |
 
 # 短语
 

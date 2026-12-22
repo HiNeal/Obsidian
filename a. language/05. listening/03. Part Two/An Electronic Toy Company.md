@@ -30,16 +30,16 @@ Okay, now that's all I want to share with you today. Are there any questions?
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| period | n. 一段时间(时代, 地质纪, 课时); 周期(自转或公转周期, 函数周期); 月经; 句号(说完了); 元素周期<br><br>adj. 古时风格的 | in a short **period** | 0 |
-| introduce | vt. 引进(引入物种, 介绍话题, 提出议案); 介绍认识; 插入; 作为开头(主持开场) | we've decided to **introduce** new electronic | 0 |
-| months | n. 月(一个月的时间, 四周) | here for six **months** | 0 |
-| goods | n. 商品或财物(货物, 真货) | for sending out **goods** | 0 |
-| paid | v. 向…付款(支付款项, 偿付债务或工资, 有利可图); 付出代价(给予应得之物); 给予关注或敬意(拜访)<br><br>n. 工资 | you won't get **paid** on time | 0 |
-| salary | n. 薪金<br><br>v. 向…支付薪金 | deal with the **salary** problem | 0 |
+| period | n. 一段时间, 时期; (人生或国家历史的)阶段, 时期, 时代; 纪(地质年代, 代下分纪, 纪下分世); 节, 学时, 课; 月经, 经期, 例假<br><br>adv. (用于句末, 强调不再多说)到此为止, 就是这话<br><br>adj. 具有某个时代特征的 | in a short **period** | 0 |
+| introduce | vt. 把…介绍(给), 引见, (自我)介绍; 主持(节目), 介绍(讲演者或演员); (在写作中)介绍, 初次提到; 使初次了解, 使尝试; 推行, 实施, 采用 | we've decided to **introduce** new electronic | 0 |
+| months | n. 月, 月份; 约 30 天的时间, 一个月的时间; 数月, 很长时间 | here for six **months** | 0 |
+| goods | n. 商品, 货品; 动产, 私人财产; (铁路或公路)运载的货物 | for sending out **goods** | 0 |
+| paid | adj. 有偿的, 付费的; 有报酬的, 有薪金的 | you won't get **paid** on time | 0 |
+| salary | n. 薪金, 薪水(尤指按月发放的) | deal with the **salary** problem | 0 |
 | manufacturing | n. 制造业 | working in the **manufacturing** line | 0 |
-| mechanical | adj. 机械的(机器的); 机械般的; 力学的<br><br>n. 机械部件 | look after the **mechanical** side | 0 |
+| mechanical | adj. 机动的, 机械驱动的, 机械的; 机器的, 机械的, 发动机的; 机械般的, 呆头呆脑的, 无思想的; 机械的, 机械学的; 擅长于机械原理的 | look after the **mechanical** side | 0 |
 | software | n. 软件 | problems related to **software** and hardware | 0 |
-| after-sale | adj. 售后的 | work in the **after-sale** service department | 0 |
+| after-sale | 售后; 售后的; 售后服务热线 | work in the **after-sale** service department | 0 |
 
 # 短语
 

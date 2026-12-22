@@ -82,30 +82,30 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| fish                                                        | n. 鱼(鱼肉, 双鱼座); 怪人<br><br>vb. 钓鱼(在…捕鱼); 摸索(套话, 捞出) | you really like **fish** dishes | 0 |
-| roof                                                        | n. 屋顶(顶部, 栖身之所); 最高限度<br><br>vt. 给…盖屋顶(充当…的顶) | up on the **roof** terrace | 0 |
-| Spanish                                                     | adj. 西班牙的或西班牙语的<br><br>n. 西班牙人; 西班牙语 | the food served is **Spanish** | 0 |
-| vegetarian                                                  | n. 素食者<br><br>adj. 素食的 | good choice of **vegetarian** dishes | 0 |
-| hotel                                                       | n. 旅馆(酒馆, 餐馆) | stay at that grand **hotel** | 0 |
-| reviews                                                     | n. 评论(评价, 复审) | had excellent **reviews** from newspapers | 0 |
-| local | adj. 本地的(市内电话的, 站站停的); 局部的(局部变量的, 本机的)<br><br>n. 当地人(附近的酒吧, 慢车, 工会分会) | likes cooking with **local** products | 0 |
-| average                                                     | n. 平均数(一般水平)<br><br>adj. 平均的(普通的, 典型的, 平庸的)<br><br>vt. 平均为(求平均数, 平均分配, 平均得出) | I imagine they’d be **average**                                                                       | 0 |
+| fish                                                        | n. 鱼; 鱼肉<br><br>vi. 钓鱼, 捕鱼; 钓鱼, 捕鱼; 摸找<br><br>vt. 在…捕鱼(或钓鱼) | you really like **fish** dishes | 0 |
+| roof                                                        | n. 顶部, 屋顶, 车顶; 有…顶的; 洞顶, 隧道顶; 口腔顶部, 腭部<br><br>vt. 给…盖顶, 盖上屋顶 | up on the **roof** terrace | 0 |
+| Spanish                                                     | adj. 西班牙的<br><br>n. 西班牙语 | the food served is **Spanish** | 0 |
+| vegetarian                                                  | n. 素食者, 吃素的人<br><br>adj. 素食的, 吃素的; 素食的 | good choice of **vegetarian** dishes | 0 |
+| hotel                                                       | n. 旅馆, 旅社; 酒吧, 酒馆; 餐馆 | stay at that grand **hotel** | 0 |
+| reviews                                                     | n. (对书, 戏剧, 电影, 产品等的)评介, 评论; (尤指为准备考试的)温习, 复习; 评审, 审查, 检查, 检讨(以进行必要的修改); 全面回顾, 综述; 阅兵式, 检阅<br><br>vt. 评论, 评介(书, 戏剧, 电影, 产品等); 校阅, 审核; 复查, 重新考虑; 审阅, 评述<br><br>vb. (尤指为准备考试而)温习, 复习 | had excellent **reviews** from newspapers | 0 |
+| local | adj. 地方的, 当地的, 本地的; (身体)局部的<br><br>n. 当地人, 本地人; 住处附近的酒吧; (工会的)地方分会; (沿线每站都停的)公共汽车, 火车 | likes cooking with **local** products | 0 |
+| average                                                     | adj. 平均的; 典型的, 正常的; 普通的, 平常的, 一般的<br><br>n. 平均数; 平均水平, 一般水准<br><br>vt. 平均为; 计算出…的平均数 | I imagine they’d be **average**                                                                       | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| birthday                                                    | n. 生日(出生之日, 诞辰纪念日) | celebrate my sister’s 30th **birthday**                                                               | 0 |
-| station                                                     | n. 车站(汽车站); 站所(军事基地, 邮政支局, 大牧场); 电台; 岗位<br><br>vt. 驻扎 | short walk from the **station** | 0 |
-| drive                                                       | vb. 驾驶(驱动, 驱使); 推动<br><br>n. 驾车出行; 动力 | prefer not to **drive** anywhere | 0 |
-| spectacular                                                 | adj. 壮观的(惊人的)<br><br>n. 盛大演出 | enjoy truly **spectacular** views | 0 |
-| formal                                                      | adj. 正式的(拘谨的, 书面的); 官方的(形式规范的); 形式上的(徒有形式的)<br><br>n. 晚礼服(正式舞会) | somewhere a bit less **formal**                                                                       | 0 |
-| reputation                                                  | n. 名声(名气) | got a great **reputation** already | 0 |
-| cinema                                                      | n. 电影院(电影业) | Right beside the **cinema**                                                                           | 0 |
-| share                                                       | n. 份额(共有产权份额, 应得或应承担份额, 贡献); 股份; 社交媒体分享<br><br>vb. 分享(共用, 共有看法或特质, 向…倾诉) | order small dishes to **share** | 0 |
-| deposit                                                     | n. 银行存款; 定金(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>vt. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | a **deposit** to book tables | 0 |
-| press                                                       | vb. 按压(按, 捏, 挤); 熨平(压花, 榨取, 榨汁); 力陈(催促, 硬塞, 紧迫); 推举; 临时征用<br><br>n. 压力机(冲床); 印刷机(出版社); 新闻界(报道); 按压(人群, 紧逼防守); 推举 | receive extensive coverage in **press** | 0 |
-| memorable                                                   | adj. 难忘的 | a **memorable** place for celebrations | 0 |
-| sourced                                                     | adj. 来源于…的(采购的) | **sourced within a short distance** | 0 |
-| portions                                                    | n. 份(部分) | serve dishes with **tiny portions** | 0 |
+| birthday                                                    | n. 生日 | celebrate my sister’s 30th **birthday**                                                               | 0 |
+| station                                                     | n. 火车站; 公共汽车站, 长途汽车站; 站, 所, 局; 电台, 电视台; 社会地位, 身份<br><br>vt. 派驻, 使驻扎; 到某处站(或坐), 把…安置到(某处) | short walk from the **station** | 0 |
+| drive                                                       | vb. 驾驶, 开车<br><br>vt. 驾车送(人); 拥有(或驾驶)…汽车; 迫使(某人生气, 发疯或做出极端事情)<br><br>vi. (在司机驾驶下)行驶<br><br>n. 驱车旅行, 驾车路程; 传动(或驱动)装置; (汽车排挡的)前进挡; (从街道通向住宅的宽阔或私人的)车道; (团体为达到某目的而进行的)有组织的努力, 运动 | prefer not to **drive** anywhere | 0 |
+| spectacular                                                 | adj. 壮观的, 壮丽的, 令人惊叹的<br><br>n. 壮观的场面, 精彩的表演 | enjoy truly **spectacular** views | 0 |
+| formal                                                      | adj. 适合正式场合的, 正规的, 庄重的; 正式的, 合乎规矩的; 正规的; 方式上的, 做法上的, 形式上的; 整齐的, 布置井然的 | somewhere a bit less **formal**                                                                       | 0 |
+| reputation                                                  | n. 名誉, 名声 | got a great **reputation** already | 0 |
+| cinema                                                      | n. 电影院; (去电影院)看电影; 电影艺术, 电影业 | Right beside the **cinema**                                                                           | 0 |
+| share                                                       | vb. 共有, 合用, 共同经历; 分别拥有(一部分), 分享; 分享, 共享; 有同样的感情(或想法, 经历等)<br><br>vt. 分配, 分摊<br><br>comb. (构成名词)分摊, 分担; 共用, 合用<br><br>n. (在若干人之间分得的)一份; (在多人参加的活动中所占的)一份; 正常的一份, 可接受的一份; (在社交媒体上的)信息分享, 转发; 股份 | order small dishes to **share** | 0 |
+| deposit                                                     | n. 订金, 订钱; 押金; 存款; 竞选保证金(英国议员候选人预付, 获得足够的票数则退还); (地下自然形成的)沉积物, 沉积层<br><br>vt. 将(钱)存入银行, 存储; 付(订金), 付(保证金), 付(押金); 放下, 放置; 使沉积, 使沉淀, 使淤积; 寄放, 寄存(贵重物品) | a **deposit** to book tables | 0 |
+| press                                                       | n. 报章杂志, 报刊, 平面媒体; 记者, 新闻工作者, 新闻界; 报道, 评论; 印刷机, 印刷; 出版社, 印刷所<br><br>vb. 按, 压(使启动); (被)压, 挤, 推, 施加压力<br><br>vt. 将…塞进, 把…按入; 握, 轻捏(某人的手或臂, 以示关心或友好)<br><br>vi. (向…)拥挤, 推搡着移动 | receive extensive coverage in **press** | 0 |
+| memorable                                                   | adj. 值得纪念的, 难忘的 | a **memorable** place for celebrations | 0 |
+| sourced                                                     | vt. 从(某地)获取 | **sourced within a short distance** | 0 |
+| portions                                                    | n. 部分; (食物的)一份, 一客; 分享的部分, 分担的责任<br><br>v. 把…分成若干份(或部分) | serve dishes with **tiny portions** | 0 |
 
 # 短语
 

@@ -12,6 +12,7 @@ const columns = require("./hd/columns");
 const tables = require("./hd/tables");
 const dom = require("./hd/dom");
 const marks = require("./hd/marks");
+const morpheme = require("./hd/morpheme");
 const scoreWrite = require("./hd/scoreWrite");
 const sharedHeaders = require("./shared/headers");
 const tableScoreEdit = require("./hd/features/tableScoreEdit");
@@ -65,4 +66,5 @@ module.exports.__test__ = {
   cellMarkdown: dom.cellMarkdown,
   hoverElement: dom.hoverElement,
   splitMarks: marks.splitMarks,
+  morphemeSegments: morpheme.morphemeSegments,
 };

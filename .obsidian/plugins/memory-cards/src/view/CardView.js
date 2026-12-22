@@ -84,8 +84,14 @@ class CardView extends ItemView {
       stopSpeech: () => { this.speakToken++; this.player.stop(); },
       delayAfter: (elapsed) => {
         const p = this.prefs;
-        const reveal = p.review && !p.dictation ? Math.max(0, p.revealDelay - elapsed) : 0;
-        return p.interval + reveal;
+        if (p.review && !p.dictation) {
+          if (this.face && !this.face.revealed) {
+            const reveal = Math.max(0, p.revealDelay - elapsed);
+            return p.interval + reveal + this.face.hintImmediateDurationSec();
+          }
+          return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+        }
+        return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
       },
       advance: () => this.move(1),
       onState: (on) => {

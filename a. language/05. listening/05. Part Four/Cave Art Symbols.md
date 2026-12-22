@@ -22,34 +22,34 @@ The idea is that around thirty-five thousand years ago, there was a <u>sudden in
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| triangle | n. **三角形**(三角形物, 三角铁, 三角板); 三角恋 | forms such as the **triangle** | 0 |
-| horse | n. **马**(公马, 马科动物, 骑兵); 支架; 海洛因 | a larger picture of a **horse** | 0 |
-| fat | n. **脂肪**(油脂, 肥胖); 甘油脂<br><br>adj. 胖的(育肥的, 油腻的, 富含挥发油的); 粗大的(丰厚的); 根本不可能的<br><br>v. 使变胖 | the **fat** from the animals | 0 |
-| straw | n. 稻草(一根稻草, 淡黄色); **吸管** | looked like a **straw** | 0 |
-| noise | n. **噪音**(嘈杂声, 客套话); 噪声干扰(随机波动)<br><br>v. 传扬; 喧闹 | a strange **noise** is produced | 0 |
-| code | n. **密码**(暗语, 代码); 程序代码; 法典(规范)<br><br>vb. 把…译成密码(隐晦表达, 给…编码); 编写程序; 编码(决定) | a type of **code** | 0 |
-| necklace | n. 项链 | a **necklace** made from the teeth | 0 |
-| boat | n. **小船**(船); 船形餐具<br><br>vi. 泛舟(用船运, 把鱼拉上船) | the invention of the **boat** | 0 |
-| arrows | n. **箭**(箭头标记)<br><br>v. 飞驰 | different sorts of **arrows** | 0 |
-| wood | n. **木材**(木桶, 木杆, 木杆击球); 树林 | such as **wood** | 0 |
+| triangle | n. **三角形, 三角形物体**; 三角铁(打击乐器); 三角关系; 三角板, 三角尺 | forms such as the **triangle** | 0 |
+| horse | n. **马**; 赛马; (体操器械)木马 | a larger picture of a **horse** | 0 |
+| fat | adj. 肥的, 肥胖的; **肥的, 多脂肪的**; 厚的, 宽大的; 大量的, 值钱的<br><br>n. **脂肪, 肥肉**; (烹调用的)动植物油; **(人体摄入的动植物)脂肪** | the **fat** from the animals | 0 |
+| straw | n. (收割后干燥的)禾秆, 麦秆, 稻草; 一根禾秆(或麦秆, 稻草); **(喝饮料用的)吸管** | looked like a **straw** | 0 |
+| noise | n. **声音, 响声, 噪声, 吵闹声**; 噪声, 干扰, 电子干扰信号; 干扰信息, 垃圾信息 | a strange **noise** is produced | 0 |
+| code | n. **密码, 暗码, 电码, 代码**; (电话的)区号; (代)码; 道德准则, 行为规范; 法典, 法规<br><br>vt. 为…编码; **把…译成密码**<br><br>vb. 编程序, 编码 | a type of **code** | 0 |
+| necklace | n. 项链<br><br>vt. 给(某人)戴火项链(将燃烧的轮胎挂在脖子上将其烧死) | a **necklace** made from the teeth | 0 |
+| boat | n. **小船, 汽艇, 舟**; (泛指)船 | the invention of the **boat** | 0 |
+| arrows | n. **箭**; 箭号, 箭头 | different sorts of **arrows** | 0 |
+| wood | n. **木, 木头, 木料, 木柴**; 树林, 林地; (草地滚球运动的)木瓶; 木头球杆(旧时通常有木制顶部的高尔夫球棒) | such as **wood** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| cave | n. **洞穴**<br><br>vi. 探洞; 屈服 | the **cave** paintings produced by prehistoric artists | 0 |
-| size | n. **大小**(巨大); 尺码(某尺码的人或衣物); 胶料<br><br>vt. 按大小分类; 估算尺寸(估量); 上胶<br><br>adj. 某尺寸的 | different shapes and **sizes** | 0 |
-| recognizable | adj. 可辨认的 | Some are easily **recognizable** | 0 |
-| wavy | adj. **波浪形的**(波浪纹饰的) | the **wavy** line | 0 |
-| frequently | adv. 经常 | This **frequently** appears on the walls of caves | 0 |
-| variety | n. 多样性(**种种**, 种类, 综艺节目); 变种(栽培品种, 变异体) | a **variety** of things | 0 |
-| hunt | vb. **狩猎**(纵犬猎狐, 捕食); 搜寻(追捕, 搜捕); 振荡(偏离航线摆动)<br><br>n. 打猎(狩猎会, 猎场); 搜寻 | the animals they would have **hunted** | 0 |
-| runny | adj. **稀的**; 流鼻涕的 | the **runny** paint | 0 |
-| hollow | adj. **空心的**(凹陷的, 空洞回响的); 空洞的(虚伪的)<br><br>n. 坑洞(空腔, 山谷)<br><br>vt. 挖空(挖洞); 掏空 | use something **hollow** | 0 |
-| vital | adj. **必不可少的**(维持生命的); 充满活力的<br><br>n. 要害器官 | of **vital** importance | 0 |
-| combination | n. 结合(组合过程, **组合方式**, 连招); 密码组合; 边车摩托; 组合 | used in particular **combinations** | 0 |
-| tribe | n. **部落**(一大群人); 群体; 族 | different **tribes** of cave people | 0 |
+| cave | n. **山洞, 洞穴**<br><br>vi. 让步, 屈服, 屈从 | the **cave** paintings produced by prehistoric artists | 0 |
+| size | n. **大小**; 大量, 大规模; 尺码, 号; **…大小的, …规模的**; (使织物等坚挺的)胶料, 浆料, (贴壁纸用的)涂料<br><br>vt. **标定…的大小, 确定…的尺寸**; **改变…的大小**; 上胶料, 上浆, 上涂料 | different shapes and **sizes** | 0 |
+| recognizable | adj. 容易认出的, 易于识别的 | Some are easily **recognizable** | 0 |
+| wavy | adj. 起伏不平的, 波浪形的, 拳曲的 | the **wavy** line | 0 |
+| frequently | adv. 频繁地, 经常 | This **frequently** appears on the walls of caves | 0 |
+| variety | n. **(同一事物的)不同种类, 多种式样**; 变化, 多样化, 多变性; (植物, 语言等的)变种, 变体, 异体, 品种; 综艺节目 | a **variety** of things | 0 |
+| hunt | vb. **打猎, 猎取, 猎杀**; 追踪, 追捕; 猎(狐)(骑马用狗猎狐, 英格兰和威尔士在 2005 年已立法禁止)<br><br>vi. 搜寻, 搜索<br><br>n. 搜寻, 搜索, 寻找; 打猎; (在英国经常一起猎狐的)猎狐队 | the animals they would have **hunted** | 0 |
+| runny | adj. 流鼻涕的, 流眼泪的; **太稀的, 水分过多的, 软的** | the **runny** paint | 0 |
+| hollow | adj. **中空的, 空心的**; 凹陷的; 沉闷回荡的, 空响的; 无诚意的, 虚伪的; 无真正价值的<br><br>n. 凹陷处, 坑洼处; 洞, 坑<br><br>vt. 使凹陷, 使塌陷 | use something **hollow** | 0 |
+| vital | adj. **必不可少的, 对…极重要的**; 生命的, 维持生命所必需的; 生气勃勃的, 充满生机的, 热情洋溢的 | of **vital** importance | 0 |
+| combination | n. 结合体, 联合体, 混合体; **结合, 联合, 混合**; (用于开密码锁的)数码组合, 字码组合; (旧时的)连裤内衣 | used in particular **combinations** | 0 |
+| tribe | n. **部落**; (尤指同一职业的)一伙(人), 一帮(人), 一类(人); (动物或植物的)族, 群; 一大家人 | different **tribes** of cave people | 0 |
 | deer | n. 鹿 | the teeth of a red **deer** | 0 |
-| significance | n. 重要性; **含义**; 统计显著性 | the **significance** of what we are seeing | 0 |
-| indicate | vt. 指出(**表明**, 暗示, 示意); 建议采用; 打转向灯 | seems to **indicate** that this increase in creativity happened much earlier | 0 |
+| significance | n. (尤指对将来有影响的)重要性, 意义; **意思, 含义** | the **significance** of what we are seeing | 0 |
+| indicate | vt. **表明, 显示**; 象征, 暗示; 暗示, 间接提及, 示意; 指示, 指出; 显示(信息), 标示 | seems to **indicate** that this increase in creativity happened much earlier | 0 |
 
 # 短语
 

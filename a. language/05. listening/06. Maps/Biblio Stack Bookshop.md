@@ -30,20 +30,20 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| centre | n. 圆心(中心点, 中间派, 中锋); 中心(要地); 中心区<br><br>vb. 集中于(以…为主题); 置于中央(传中, 开球, 打中锋) | Right in the **centre** | 0 |
-| immediate | adj. 立即的(当前的); 最近的(紧邻的, 直接的); 直觉的 | look to your **immediate** left | 0 |
+| centre | n. 中心点, 中心, 正中, 中央; (市镇的)中心区; 人口集中的地区, 商业中心区, 文化中心区; 中心, 活动中心; 居领先地位的中心, (某领域中成绩突出的)中心<br><br>vb. 以…为中心, 使…成为中心<br><br>vi. 集中在, 以…为中心<br><br>vt. 把…放在中央 | Right in the **centre** | 0 |
+| immediate | adj. 立即的, 立刻的; 目前的, 当前的, 迫切的; 接近的, 紧接的, 附近的; (关系或级别)最接近的, 直系的, 直接的; (作用)直接的 | look to your **immediate** left | 0 |
 | cushion | n. **软垫, 坐垫, 靠垫**; (隔离两个表面的)垫; 起保护(或缓冲)作用的事物; (台球桌内侧边缘的)弹性衬里<br><br>vt. (跌倒或碰撞时)起缓冲作用, 缓和冲击; 缓和打击 | piles of colourful **cushions** | 0 |
-| between | prep. 在…之间; 在…期间; 介于…之间; …之间的关系(冲突, 差异, 选择); 合力(共享)<br><br>adv. 在中间; 在其间 | **between** the two | 0 |
+| between | prep. (空间上)在…中间, 介于…之间; (时间上)在…之间, 在…中间; (数量, 重量, 距离等)介于…之间; 分隔着, 在…之间; 从(一地)到(另一地), 往返于<br><br>adv. (空间或时间上)在中间, 当中 | **between** the two | 0 |
 | catalogue | n. **目录, 目录簿**; 一连串(糟糕)事<br><br>vt. 列入目录, 编入目录; 记载, 登记(某人, 某事等的详情) | search through our entire **catalogue** | 0 |
 | assistant | n. 助理, 助手; **店员, 售货员**; 助教(在国外留学的大学生, 教授本国语)<br><br>adj. 助理的, 副的 | our sales **assistants** can't possibly know | 0 |
-| lift | vb. 举起(升起, 消散, 提高); 搬动(空运, 使摆脱); 振奋(高兴起来); 解除; 赢得(剽窃, 偷)<br><br>n. 电梯(缆车, 增高垫); 举起(升力, 升限, 上涨); 搭车; 鼓舞 | front of the **lift** | 0 |
-| cloakroom | n. 衣帽间; 洗手间 | door to the **cloakroom** | 0 |
-| coat | n. **外套**(工作罩衣); 皮毛; 外层(涂层, 被膜, 果皮)<br><br>vt. 给…涂上一层(覆盖于) | people can leave their **coats** | 0 |
-| stay | vi. 停留(留下参加); 保持; 暂住(居住); 阻止(暂时充饥, 抑制); 支撑<br><br>n. 逗留; 抑制(延期执行); 支撑物; 支索(旗杆拉索, 张线) | them want to **stay** and read | 0 |
-| top | n. 顶部(菜缨, 奶皮); 盖子; 最高位(极点, 佼佼者, 最高挡); 上衣; 陀螺<br><br>adj. 最高的(最远的)<br><br>vt. 超过(位居榜首, 高于, 胜过); 加盖(搭配, 去蒂); 登顶<br><br>adv. 至多 | on the very **top** level | 0 |
-| qualified | adj. 合格的(有能力的); 有保留的 | decided to employ **qualified** nursery staff | 0 |
-| purchase | vt. 购买; 用滑轮或杠杆提升<br><br>n. 购买(购得物, 非继承取得财产); 牢固抓握(起重滑轮) | will want to **purchase** the book | 0 |
-| encouraging | adj. 鼓舞人心的(有希望的) | was kind and **encouraging** | 0 |
+| lift | vb. (被)提起, 举起, 抬高, 吊起<br><br>vt. 移开, 移动; 空运; 使摆脱困境, 帮助…脱离艰难处境; 解除, 撤销, 停止(限制)<br><br>n. 电梯, 升降机; 免费搭车, 搭便车; 较好的心情, 更大的信心; 提, 抬, 举, 吊; 抬, 提, 举 | front of the **lift** | 0 |
+| cloakroom | n. 衣帽间, 衣帽寄放处; 厕所, 卫生间, 洗手间 | door to the **cloakroom** | 0 |
+| coat | n. **外套, 外衣, 大衣**; (套装的)上装, 上衣; 动物皮毛; 涂料层, 覆盖层<br><br>vt. 给…涂上一层, 用…覆盖 | people can leave their **coats** | 0 |
+| stay | vi. 停留, 待; 暂住, 逗留; 保持, 继续是<br><br>n. 停留, 逗留(时间), 做客; (船桅的)支索, (杆子等的)牵索, 撑条 | them want to **stay** and read | 0 |
+| top | n. 顶, 顶部, 顶端; 表面, 上面; 上衣; 帽, 盖, 塞; 最高的级别, 最重要的职位<br><br>adj. (位置)最高的; (级别, 程度或重要性)最高的; 很好的, 极棒的, 顶呱呱的<br><br>vt. 高于, 超过(某一数量); 居…之首, 为…之冠; 把(某物)放在…的上面; 胜过, 优于, 压倒(前人所做); 自杀 | on the very **top** level | 0 |
+| qualified | adj. 具备…的学历(或资历); 具备…的知识(或技能), 符合资格; 有限度的, 有保留的, 有条件的 | decided to employ **qualified** nursery staff | 0 |
+| purchase | vt. 买, 购买, 采购<br><br>n. 购买, 采购; 购买的东西, 购买项目; 握紧, 抓牢, 蹬稳 | will want to **purchase** the book | 0 |
+| encouraging | adj. 令人鼓舞的, 鼓舞人心的, 振奋人心的 | was kind and **encouraging** | 0 |
 
 # 短语
 

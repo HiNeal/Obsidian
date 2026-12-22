@@ -30,31 +30,31 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| transport | vt. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(运输, 运输舰); 强烈情感 | Make sure your **transport** costs | 0 |
-| ethnicities                                            | n. 种族(族群) | people of diverse cultural **ethnicities** | 1 |
-| impatient                                              | adj. 不耐烦的(急切的) | directors who become very **impatient** | 1 |
-| overwhelming                                           | adj. 压倒性的(强烈的) | found the pressure totally **overwhelming** | 1 |
-| essentials                                             | n. 必需品(要点) | Just the **essentials** will do                                                                       | 1 |
-| approval                                               | n. 批准(赞成) | obtain formal written **approval** | 1 |
-| wasting | vt. 浪费(白费在, 未充分利用, 处理掉); 消瘦; 毁坏; 流逝<br><br>adj. 废弃的; 荒芜的<br><br>n. 浪费; 废物; 荒地 | this done without **wasting** any time | 0 |
-| willing | adj. 愿意的(心甘情愿的) | attitude and being **willing** to do | 0 |
-| swift                                                  | adj. 迅速发生的(移动迅捷的)<br><br>adv. 迅速地<br><br>n. 雨燕 | maintain a **swift** working pace | 1 |
+| transport | n. 交通运输系统; 交通车辆, 运输工具, 旅行方式; 运输, 运送, 输送, 搬运; (运送部队, 给养等的)运输船, 运输机, 运输卡车; 强烈的情感, 激情, 激动<br><br>vt. (用交通工具)运输, 运送, 输送; (以自然方式)运输, 输送, 传播; 使产生身临其境的感觉; (旧时)流放 | Make sure your **transport** costs | 0 |
+| ethnicities                                            | n. 民族性, 种族渊源, 种族特点 | people of diverse cultural **ethnicities** | 1 |
+| impatient                                              | adj. 不耐烦的, 没有耐心的; 急于, 热切期待; (对不愉快的事)不能容忍, 不愿接受 | directors who become very **impatient** | 1 |
+| overwhelming                                           | adj. 巨大的, 压倒性的, 无法抗拒的 | found the pressure totally **overwhelming** | 1 |
+| essentials                                             | adj. 完全必要的, 必不可少的, 极其重要的; 本质的, 基本的, 根本的<br><br>n. 必不可少的东西, 必需品; 要点, 要素, 实质 | Just the **essentials** will do                                                                       | 1 |
+| approval                                               | n. 赞成, 同意; 批准, 通过, 认可(计划, 要求等); (商品)试用, 包退包换 | obtain formal written **approval** | 1 |
+| wasting | adj. (指疾病)消耗性的, 使消瘦的, 使虚弱的 | this done without **wasting** any time | 0 |
+| willing | adj. 愿意, 乐意; 自愿的, 乐于相助的, 积极肯干的 | attitude and being **willing** to do | 0 |
+| swift                                                  | adj. 迅即发生的, 马上做出的, 迅速的; 速度快的, 敏捷的, 矫健的<br><br>n. 雨燕 | maintain a **swift** working pace | 1 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| trainee                                                | n. 受训者 | working as a makeup **trainee**                                                                       | 1 |
-| catering                                               | n. 餐饮服务 | hot food and **catering** services | 1 |
-| portfolio                                              | n. 文件夹(作品集, 模特照片集); 投资组合(产品组合); 兼职组合式的; 部长职务 | important to build your **portfolio** | 1 |
-| prep                                                   | n. 准备工作(预习)<br><br>vb. 准备 | help **prep** actors for stage | 1 |
-| cleansed                                               | adj. 清洁过的(净化过的) | **cleansed** and moisturized their skin | 1 |
-| moisturized                                            | adj. 保湿的(滋润的) | cleansed and **moisturized** their skin | 1 |
-| continuity                                             | n. 连续性(稳定性, 连贯性); 场景连贯(串场解说) | ensure scene and prop **continuity** | 1 |
-| log                                                    | n. 原木; 航海日志(日志)<br><br>vt. 记入日志(航行, 记录); 伐木 | take photos, **log** them digitally                                                                   | 1 |
-| reshoot                                                | vt. 重拍<br><br>n. 重拍 | require an expensive film **reshoot** | 1 |
-| replicating                                            | vb. 复制(重现) | mean **replicating** makeup months later                                                              | 1 |
-| extras                                                 | n. 额外费用(临时演员) | apply makeup to background **extras** | 1 |
-| flexible                                               | adj. 柔韧的(灵活的, 能变通的) | maintain a **flexible** working attitude | 1 |
-| expenses (travel expenses)                             | n. 费用(差旅费) | reimburse daily travel **expenses** incurred | 1 |
+| trainee                                                | n. 接受培训者, 实习生, 见习生 | working as a makeup **trainee**                                                                       | 1 |
+| catering                                               | n. (会议或社交活动的)饮食服务, 餐宴承办 | hot food and **catering** services | 1 |
+| portfolio                                              | n. 文件夹, 公事包; (求职时用以证明资历的)作品, 整套照片; (个人或机构的)投资组合, 有价证券组合; (部长或大臣的)职责, 职务; (公司或机构提供的)系列产品, 系列服务 | important to build your **portfolio** | 1 |
+| prep                                                   | n. (某些私立学校的)课外作业<br><br>vb. 把…准备好, 预备<br><br>vt. 为(患者)做手术前准备 | help **prep** actors for stage | 1 |
+| cleansed                                               | vt. 清洗, 使清洁; 使(道德上)纯洁, 使净化 | **cleansed** and moisturized their skin | 1 |
+| moisturized                                            | vb. 润肤, 使皮肤湿润 | cleansed and **moisturized** their skin | 1 |
+| continuity                                             | n. 连续性, 持续性; (逻辑上的)连接, 联结; (电影或电视节目前后场景中服装, 物品等的)一致性, 衔接 | ensure scene and prop **continuity** | 1 |
+| log                                                    | n. 原木; (某时期事件的)正式记录, 日志, (尤指)航海日志, 飞行日志; (计算机或电话线路的)日志, 活动记录; 对数<br><br>comb. 谈话, 讲话<br><br>vt. 把…载入正式记录, 记录; 行驶, 行进(若干距离或时间); 采伐(森林的)树木, 伐木 | take photos, **log** them digitally                                                                   | 1 |
+| reshoot                                                | vt. 重拍<br><br>n. 重拍\|翻拍 | require an expensive film **reshoot** | 1 |
+| replicating                                            | vt. 使复现, 重复, 复制<br><br>vb. 再造, 再生, 自我复制 | mean **replicating** makeup months later                                                              | 1 |
+| extras                                                 | adj. 额外的, 分外的, 外加的, 附加的; 过分的, 夸张的, 做作的<br><br>n. 额外的事物, 另外收费的事物; (电影里的)临时演员, 群众演员<br><br>adv. 额外, 另外, 外加; 特别, 格外, 分外<br><br>prefix 在…之外, 超出, 越出; 非常, 格外, 十分 | apply makeup to background **extras** | 1 |
+| flexible                                               | adj. 能适应新情况的, 灵活的, 可变动的; 柔韧的, 可弯曲的, 有弹性的 | maintain a **flexible** working attitude | 1 |
+| expenses (travel expenses)                             | n. 费用, 价钱; 花钱的东西, 开销; 开支, 花费, 费用; (向雇主报销的)费用, 开支, 花销, 业务费用 | reimburse daily travel **expenses** incurred | 1 |
 
 # 短语
 

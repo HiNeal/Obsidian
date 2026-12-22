@@ -855,7 +855,12 @@ body .hd-tooltip.hd-tooltip :is(.hd-head-row, .hd-table-card-topline) {
   margin: 0;
   padding: 0;
 }
-body .hd-tooltip.hd-tooltip .hd-headword { float: none; margin: 0; font-size: 15px; font-weight: 500; color: var(--hd-peek-ink); }
+body .hd-tooltip.hd-tooltip .hd-headword { float: none; margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; color: var(--hd-peek-ink); }
+/* 仿照 memory-cards 的深浅交替构词划分: 浅色 #000000 / #7e7870, 深色 #ffffff / #8c867e。 */
+body .hd-tooltip.hd-tooltip .hd-word-part { color: #000000; }
+body .hd-tooltip.hd-tooltip .hd-word-part.is-alt { color: #7e7870; }
+body.theme-dark .hd-tooltip.hd-tooltip .hd-word-part { color: #ffffff; }
+body.theme-dark .hd-tooltip.hd-tooltip .hd-word-part.is-alt { color: #8c867e; }
 body .hd-tooltip.hd-tooltip .hd-ph { float: none; margin: 0 0 0 auto; font-size: 13px; color: var(--hd-peek-ink-3); font-family: inherit; white-space: nowrap; }
 /* 单词表卡片没有单词, 第一行只有音标: 上下留白与阅读卡片顶行一致 */
 body .hd-tooltip.hd-tooltip > .hd-ph { display: block; padding: 0; text-align: right; }

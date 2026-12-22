@@ -67,10 +67,18 @@ const MOTION = Object.freeze({
   swipeVelocity: 0.5,   // px/ms
 });
 
+// 构词深浅分层淡入动画时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+const WORD_HINT_MOTION = Object.freeze({
+  delay: 600,
+  duration: 450,
+  stagger: 60,
+  immediateStagger: 50,
+});
+
 // 单条录音的安全超时, 防止某条坏音频把自动播放卡死
 const AUDIO_ITEM_TIMEOUT = 15000;
 
 module.exports = {
   VIEW_TYPE, SCOPE_PREFIX, AUDIO_ROOT, AUDIO_EXTENSIONS, DECK_ROOTS, AUTO_CARD_CATEGORIES, LISTENING_CENTRAL,
-  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
+  SCORE_ORDER_MODES, DEFAULT_PREFS, LIMITS, RECENT_LIMIT, MOTION, WORD_HINT_MOTION, AUDIO_ITEM_TIMEOUT, TOP_LINE_MODES, DEFAULT_TOP_LINE,
 };

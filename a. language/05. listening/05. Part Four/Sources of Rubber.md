@@ -29,24 +29,24 @@ Another possibility is a desert shrub grown in Mexico and Texas …
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
 | metal / metals                                                      | n. 金属 | One of these is **metal**                                                                             | 0 |
-| slow                                                                | adj. 慢的(动作迟缓的, 耗时长的, 不宜快行的); 走得慢的; 迟钝的; 冷清的(生意清淡的); 慢工的(静观式的)<br><br>adv. 缓慢地<br><br>vb. 减速(放慢节奏) | commercial crop cultivation is **slow** | 0 |
-| demand                                                              | n. 强烈要求(迫切需求, 市场需求)<br><br>vt. 强求(坚持要, 需要) | consumer **demand** for crops rises | 0 |
-| equator                                                             | n. 赤道(天体赤道) | regions located around the **equator** | 0 |
-| recycle                                                             | vt. 回收利用(回流, 再用) | **recycle** discarded household materials properly | 0 |
-| fungus                                                              | n. 真菌(真菌感染) | a destructive plant parasitic **fungus** | 0 |
-| weather                                                             | n. 天气(恶劣天气, 迎风的)<br><br>vb. 风化(被风化); 安然渡过(经受住, 绕到…上风); 搭叠防雨(做泄水坡); 让鹰露天栖息 | vulnerable to extreme severe **weather** | 0 |
-| strong | adj. 强壮的(擅长的, 强有力的, 强大的); 坚固的(健壮的, 坚强的, 牢固的); 强烈的(鲜明的, 浓烈的, 浓的); 共计…人的; 强变化的 | anything like as **strong** | 0 |
-| roots                                                               | n. 根(根源, 根基) | extract compounds from plant **roots** | 0 |
-| soil                                                                | n. 土壤(国土); 粪便<br><br>vt. 弄脏(排泄污染, 玷污) | they don't need rich **soil**                                                                         | 0 |
+| slow                                                                | adj. 缓慢的, 迟缓的, 耗时的, 慢的; 慢速的, 低速的; 迟迟不…, 不乐意, 慢吞吞; 迟钝的, 笨的, 理解力差的; 不忙碌的, 清淡的, 冷清的<br><br>vb. (使)放慢速度, 减缓, 松劲<br><br>adv. 慢速地, 缓慢地 | commercial crop cultivation is **slow** | 0 |
+| demand                                                              | n. (坚决的)要求, 所需之物; (尤指困难, 使人劳累, 令人担忧等的)要求; (顾客的)需求, 需要<br><br>vt. 强烈要求; 质问, 盘问; 要求, 需求(商品或服务); 需要 | consumer **demand** for crops rises | 0 |
+| equator                                                             | n. 赤道 | regions located around the **equator** | 0 |
+| recycle                                                             | vt. 回收利用, 再利用; 再次应用, 重新使用(概念, 方法, 玩笑等) | **recycle** discarded household materials properly | 0 |
+| fungus                                                              | n. 真菌(如蘑菇和霉); 霉, 霉菌, 霉菌感染 | a destructive plant parasitic **fungus** | 0 |
+| weather                                                             | n. 天气, 气象; 天气预报<br><br>vb. (因受日晒, 雨淋或风吹使)褪色, 变色, 变形<br><br>vt. 经受住, 平安地度过(困难时期) | vulnerable to extreme severe **weather** | 0 |
+| strong | adj. 强壮的, 强健的; 强的, 强劲的; (对身, 心影响)强烈的, 深刻的; 有权势的, 有影响的, 有实力的; 有钱人, 有势者, 强势群体 | anything like as **strong** | 0 |
+| roots                                                               | n. 根, 根茎; (牙齿, 毛发, 指甲等的)根, 根部; 起因, 根源; 起源; 家族历史, 祖先<br><br>vt. 长出根, 生根; 使生根; 使(某人)无法移动<br><br>vi. 翻找, 搜寻 | extract compounds from plant **roots** | 0 |
+| soil                                                                | n. 土壤; 国土, 领土, 土地<br><br>vt. 弄脏, 玷污 | they don't need rich **soil**                                                                         | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| civilisation                                                        | n. 文明(开化, 文明社会, 现代生活便利) | modern globalized industrial **civilisation** today | 0 |
-| resources                                                           | n. 资源 | conserve scarce natural water **resources** | 0 |
-| rubber                                                              | n. 橡胶; 橡皮; 胶鞋; 避孕套; 系列赛(决胜局) | an alternative source of **rubber** | 0 |
-| latex                                                               | n. 乳胶(胶乳) | harvest natural liquid rubber **latex** | 0 |
+| civilisation                                                        | n. 文明; (特定时期或地区的)社会文明; 文明世界, 文明社会; 人类文明的生活 | modern globalized industrial **civilisation** today | 0 |
+| resources                                                           | n. 资源, 财力; 有助于实现目标的东西, 资料; 勇气, 才智, 谋略<br><br>v. 向…提供资金(或设备) | conserve scarce natural water **resources** | 0 |
+| rubber                                                              | n. 橡胶; 橡皮, 黑板擦, 白板擦; 杜蕾斯避孕套; (某些纸牌游戏或体育运动中相同的对手或队伍间)多轮决胜负的比赛<br><br>adj. 橡胶制的 | an alternative source of **rubber** | 0 |
+| latex                                                               | n. (天然)胶乳, 橡浆; 人工合成胶乳(用于制作油漆, 黏合剂等) | harvest natural liquid rubber **latex** | 0 |
 | labour-intensive                                                    | adj. 劳动密集型的 | It's very **labour intensive**                                                                        | 0 |
-| synthetically                                                       | adv. 合成地(人工地) | possible to make rubber **synthetically**                                                             | 0 |
+| synthetically                                                       | adv. 合成地, 以合成的方式 | possible to make rubber **synthetically**                                                             | 0 |
 | dandelion                                                           | n. 蒲公英 | extract latex from wild **dandelions** | 0 |
 
 # 短语

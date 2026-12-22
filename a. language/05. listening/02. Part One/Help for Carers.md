@@ -60,23 +60,23 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| time | n. 时间(时光, 时制); 时刻(时候, 时机, 时代); 可用时间(刑期); 次(经历); 倍<br><br>vt. 安排时间(把握时机); 计时 | carers sometimes need **time** for all | 0 |
-| break | vb. 打破(骨折, 擦破, 损坏); 中断(打破沉默, 中途停留, 暂停); 违反(中止); 摧垮(崩溃, 摧毁); 传开(告知坏消息)<br><br>n. 中断(决裂, 天气变化); 休息(课间休息, 短假); 缺口; 机会 | sometimes need a **break** | 0 |
-| shower | n. 阵雨(一阵, 大量); 淋浴间(淋浴器, 淋浴); 送礼会<br><br>vb. 纷纷落下(使纷纷落下, 抛向, 大量给予); 淋浴 | get into the **shower** | 0 |
-| money | n. 钱(款项, 财富, 收益) | can cope using **money** | 0 |
-| memory | n. 记忆力(记忆); 回忆(纪念, 被铭记时长); 内存(存储容量) | problems with her **memory** | 0 |
-| lifting | v. 举起(升起, 消散, 提高); 搬动(空运, 使摆脱); 振奋(高兴起来); 解除; 赢得(剽窃, 偷)<br><br>n. 电梯(缆车, 增高垫); 举起(升力, 升限, 上涨); 搭车; 鼓舞 | **Lifting** her, for example | 0 |
-| fall | vi. 落下(垂下, 下倾, 低垂); 跌倒(扑倒, 倒塌); 下降(读数下降); 陷落(阵亡, 下台); 变成(发生, 属于)<br><br>n. 落下(落差); 落下物(突然来临, 瀑布); 下降; 垮台(堕落, 人类堕落); 秋天 | mum having a **fall** | 0 |
-| taxi | n. 出租车(水上出租, 小巴)<br><br>vi. 滑行(使滑行); 乘出租车 | to get a **taxi** to take | 0 |
-| insurance | n. 保险(保险业, 保险费, 保险赔款); 防范措施 | claim for the **insurance** | 0 |
-| stress | n. 应力(应力值); 压力(压力源, 胁迫); 重视(重音)<br><br>vb. 强调(重读); 施加压力; 使紧张(焦虑) | a bit of **stress** | 0 |
+| time | n. (以分钟, 小时, 天等计量的)时间; (钟表所显示的)时间, 钟点, 时刻; (世界某一地区所计量的)时, 时间; (某事发生或应该发生的)时间, 时候; 一段时间, (可用于工作, 休息等的)一段时间<br><br>vt. 计时, 测定…所需的时间; 为…安排时间, 选择…的时机; 在某一时刻击球(或踢球) | carers sometimes need **time** for all | 0 |
+| break | vb. (使)破, 裂, 碎; 弄坏, 损坏, 坏掉; 稍停, 暂停<br><br>vt. 弄破, 使流血; 违犯, 背弃<br><br>n. 间歇, 休息; 课间休息; 间断, 暂停; (穿插在电视或广播节目中的)广告时间; 短期休假 | sometimes need a **break** | 0 |
+| shower | n. 淋浴器, 淋浴间; 淋浴; 阵雨, 阵雪; 一大批, 一阵, 一连串; 送礼聚会(为即将结婚或分娩的妇女举行)<br><br>vi. (洗)淋浴; 洒落, 纷纷降落<br><br>vt. 抛撒, 使纷纷降落; 大量地给 | get into the **shower** | 0 |
+| money | n. 钱, 金钱; 钱币, 钞票; 财产, 财富; 款项 | can cope using **money** | 0 |
+| memory | n. 记忆力, 记性; 记忆所及的时期, 回忆所及的范围; 回忆, 记忆; 对死者的记忆; 存储器, 内存, 记忆体 | problems with her **memory** | 0 |
+| lifting | vb. (被)提起, 举起, 抬高, 吊起<br><br>vt. 移开, 移动; 空运; 使摆脱困境, 帮助…脱离艰难处境; 解除, 撤销, 停止(限制)<br><br>n. 电梯, 升降机; 免费搭车, 搭便车; 较好的心情, 更大的信心; 提, 抬, 举, 吊; 抬, 提, 举 | **Lifting** her, for example | 0 |
+| fall | vi. 落下, 下落, 掉落, 跌落; 突然倒下, 跌倒, 倒塌; (数量)减少, 下降, (强度)减小; 进入(某状态), 开始变成(某事物); 下垂, 低垂<br><br>n. 落下, 下落, 跌落, 掉落; (雪, 雨, 岩石等的)降落; 秋天, 秋季; (大小)减小, (数量)减少, (比率, 水平)降低; (政权的)垮台, (经济的)崩溃, (城市, 国家等的)沦陷, 灭亡 | mum having a **fall** | 0 |
+| taxi | n. 出租汽车, 计程车, 的士; (走固定路线, 乘客可随时上下的)小公共汽车, 小巴士<br><br>vi. (起飞前或降落后在地面上)滑行 | to get a **taxi** to take | 0 |
+| insurance | n. 保险; 保险业; 保险费, 保费; (防备不测的)保障措施, 安全保证 | claim for the **insurance** | 0 |
+| stress | n. 精神压力, 心理负担, 紧张; 压力, 应力; 重音, 重读; 强调, 重要性; 加强(音)<br><br>vt. 重读, 用重音读; 强调, 着重<br><br>vb. (使)焦虑不安, 疲惫不堪 | a bit of **stress** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | :--- | :--- | :--- | --- |
-| carer                                                                  | n. 护理者 | family **carers** need respite care | 0 |
-| cheerful | adj. **快乐的**(令人愉快的) | she is very **cheerful** | 0 |
-| amount | n. 数量(金额)<br><br>v. 总计(等于, 发展成) | the **amount** of time spent | 0 |
-| eligible                                                               | adj. 有资格的(适婚的) | I’m **eligible**, what happens next | 0 |
+| carer                                                                  | n. (居家老弱病患的)照顾者, 家庭护理员 | family **carers** need respite care | 0 |
+| cheerful | adj. **快乐的, 高兴的, 兴高采烈的**; 令人愉快的 | she is very **cheerful** | 0 |
+| amount | n. 数量, 数额; 金额 | the **amount** of time spent | 0 |
+| eligible                                                               | adj. 有资格的, 合格的, 具备条件的; (指作为结婚对象)合意的, 合适的, 中意的 | I’m **eligible**, what happens next | 0 |
 
 # 短语
 

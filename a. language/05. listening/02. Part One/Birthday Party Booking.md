@@ -82,27 +82,27 @@
 
 | 答案词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| deposit | n. 银行存款; **定金**(押金, 竞选保证金); 沉积物(矿床); 放置<br><br>vt. 放下(沉积, 产卵); 存放保管(存款, 支付定金) | Just a **deposit** | 0 |
-| invitations | n. **邀请函**(邀请, 诱因) | buy some **invitations** | 0 |
-| transport | vt. 运输(使神游); 使欣喜若狂<br><br>n. 交通工具(**运输**, 运输舰); 强烈情感 | if they want **transport** | 0 |
-| presents | adj. 在场的(存在的, 专注当下的); 现在的(当前讨论的, 现在时的)<br><br>n. 现在; 现在时; **礼物**<br><br>v. 颁发(向…赠送, 提交审阅, 提示票据付款); 正式介绍(正式出场, 机会出现); 主持节目(公开演出或展出); 显示(造成问题, 描述呈现, 呈现性别外貌); 就诊(病症显现) | Dad doesn't want **presents** | 0 |
+| deposit | n. **订金, 订钱**; 押金; 存款; 竞选保证金(英国议员候选人预付, 获得足够的票数则退还); (地下自然形成的)沉积物, 沉积层<br><br>vt. 将(钱)存入银行, 存储; 付(订金), 付(保证金), 付(押金); 放下, 放置; 使沉积, 使沉淀, 使淤积; 寄放, 寄存(贵重物品) | Just a **deposit** | 0 |
+| invitations | n. (口头或书面的)邀请; 邀请, 获得邀请; **请柬, 请帖**; 鼓动, (尤指)怂恿, 招致 | buy some **invitations** | 0 |
+| transport | n. **交通运输系统**; **交通车辆, 运输工具, 旅行方式**; **运输, 运送, 输送, 搬运**; **(运送部队, 给养等的)运输船, 运输机, 运输卡车**; 强烈的情感, 激情, 激动<br><br>vt. **(用交通工具)运输, 运送, 输送**; **(以自然方式)运输, 输送, 传播**; 使产生身临其境的感觉; (旧时)流放 | if they want **transport** | 0 |
+| presents | adj. 现存的, 当前的; 在场, 出席; 存在<br><br>n. **礼物, 礼品**; 目前, 现在; 现在时, 现在式<br><br>v. 提出, 提交; 把…交给, 颁发, 授予; (以某种方式)展现, 显示, 表现; 使发生, 使经历; 突然出现, 显露, 产生 | Dad doesn't want **presents** | 0 |
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| arrangement | n. 排列(排列好的东西); **安排**(约定); 改编乐曲 | the **arrangements** for Dad's eightieth birthday party | 0 |
-| bay | n. **海湾**(山凹); 月桂树; 凸窗(开间); 隔间(划定区域); 枣红马<br><br>adj. 枣红色的<br><br>vi. 狂吠(叫嚷) | right out over the **bay** | 0 |
-| cliff | n. 悬崖 | on a **cliff** top | 0 |
-| valley | n. **山谷**; 屋面斜沟 | in the **valley** | 0 |
+| arrangement | n. **安排, 筹备**; **安排方式, 布置**; 商定, 约定; 整理好的东西, 整理, 排列, 布置; 改编乐曲 | the **arrangements** for Dad's eightieth birthday party | 0 |
+| bay | n. **(海或湖的)湾**; 分隔间(户外或室内的, 用以停放车辆, 存放货物等); (建筑物的)突出结构; 深棕色马, 栗色马; (尤指猎犬捕猎时的)低沉吠声<br><br>vi. (尤指捕猎时)发出长嗥, 低沉地吠叫; 厉声强要<br><br>adj. 栗色的, 深棕色的 | right out over the **bay** | 0 |
+| cliff | n. (常指海洋边的)悬崖, 峭壁 | on a **cliff** top | 0 |
+| valley | n. 谷, 山谷, 溪谷, 流域 | in the **valley** | 0 |
 | wheelchair | n. 轮椅 | What about Mom's **wheelchair** | 0 |
-| step | n. 脚步(步距, 步态, 舞步); **台阶**(门阶, 梯级, 折梯); 措施(阶段, 级别); 音级; 阶跃<br><br>vi. 迈步(请移步, 采取) | a lot of **steps** | 0 |
-| ramp | n. **坡道**(飞机舷梯, 减速带, 匝道); 楼梯扶手的上弯处; 斜坡波形; 骗局<br><br>vb. 给…设置坡道; 哄抬股价; 使电压线性升降 | it's had **ramps** installed recently | 0 |
-| variety | n. **多样性**(种种, 种类, 综艺节目); 变种(栽培品种, 变异体) | whether there's a **variety** or not | 0 |
-| separate | adj. 单独的(**分开的**, 不同的)<br><br>vb. 使分开(隔开, 分离, 分居); 分解(分离提取, 区分)<br><br>n. 可搭配的单件衣服; 分体音响组件 | in a **separate** area of the room | 0 |
-| slightly | adv. **稍微**; 纤细地 | The Star's **slightly** cheaper | 0 |
-| consideration | n. **考虑**(考虑因素, 体谅); 报酬(对价) | taking everything into **consideration** | 0 |
-| manage | vb. **管理**(监督员工, 担任经纪人或教练, 合理利用资源); 应付(设法完成, 成功处理, 能抽空出席) | could you **manage** the finances | 0 |
-| finance | n. 财政(资金, **财务状况**)<br><br>vt. 为…提供资金 | could you manage the **finances** | 0 |
-| amount | n. 数量(**金额**)<br><br>v. 总计(等于, 发展成) | the whole **amount** in advance | 0 |
+| step | n. 步骤, 措施; 步, 阶段; 迈步, 脚步声; 一步(的距离); **台阶, 梯级**<br><br>vi. 迈步, 踩, 踏, 行走<br><br>comb. (因父母再婚而构成的亲缘关系)继… | a lot of **steps** | 0 |
+| ramp | n. **斜坡, 坡道**; (进出高速公路等的)匝道, 引路, 支路; **(装车或上下飞机的)活动梯, 活动坡道**; (时装模特走秀的)狭长表演台, T 型台 | it's had **ramps** installed recently | 0 |
+| variety | n. (同一事物的)不同种类, 多种式样; **变化, 多样化, 多变性**; (植物, 语言等的)变种, 变体, 异体, 品种; 综艺节目 | whether there's a **variety** or not | 0 |
+| separate | adj. **单独的, 独立的, 分开的**; 不同的, 不相关的<br><br>vb. (使)分开, 分离, 分割, 划分; (使)分离, 分散<br><br>vt. 隔开, 阻隔; 区分, 区别<br><br>vi. 分居 | in a **separate** area of the room | 0 |
+| slightly | adv. **略微, 稍微**; (身材)瘦小, 纤细 | The Star's **slightly** cheaper | 0 |
+| consideration | n. **仔细考虑, 深思, 斟酌**; **(做计划或决定时)必须考虑的事(或因素, 原因)**; **(对他人的)考虑周到, 体谅, 顾及**; 报酬, 酬金, 支付款 | taking everything into **consideration** | 0 |
+| manage | vb. **管理, 负责(公司, 队伍, 组织等)**; 完成(困难的事), 勉力完成<br><br>vt. 成功获得(或做出)<br><br>vi. 能解决(问题), 应付(困难局面等); 勉强支撑, 凑合着过活 | could you **manage** the finances | 0 |
+| finance | n. 资金; 财政, 金融, 财务; **(个人, 组织, 国家的)财力, 财源, 财务管理**<br><br>vt. 提供资金 | could you manage the **finances** | 0 |
+| amount | n. 数量, 数额; **金额** | the whole **amount** in advance | 0 |
 
 # 短语
 

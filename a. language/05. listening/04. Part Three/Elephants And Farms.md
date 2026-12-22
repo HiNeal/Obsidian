@@ -70,22 +70,22 @@
 
 | 单词 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| note | n. **笔记**(注释); 便条(证明书, 照会); 纸币(票据); 音符(乐谱音符, 琴键, 鸟鸣音); 语气(香调)<br><br>vt. 注意(指出); 记下 | I've got some **notes** here | 0 |
-| assignment | n. **任务**(分配); 归类; 转让(转让契据) | our conservation **assignment** | 0 |
-| field | n. **田野**(场地, 产区, 现场); 领域(字段, 语义场); 视野; 全体参赛者; 场(场力)<br><br>vb. 接球(接住并回传); 派…上场(推出候选人, 部署); 应对<br><br>adj. 野外的(轻便的, 野生的) | elephants get into farmers' **field** | 0 |
-| crop | n. **作物**(收成, 浓密头发, 一批幼畜); 一批; 短发; 嗉囊(嗉囊状器官)<br><br>vb. 剪短(裁剪); 啃食; 收割(种植, 有收成) | destroy their **crops** | 0 |
-| hostile | adj. **敌意的**(反对的, 敌意收购的, 排斥性设计的); 敌方的<br><br>n. 敌人 | become very **hostile** to humans | 0 |
-| thick | adj. **厚的**(厚料的, 粗笔画的); 密集的(布满…的, 浓重的, 昏沉的); 浓稠的; 愚笨的; 含糊的(口音重的)<br><br>n. 最激烈处<br><br>adv. 厚厚地 | the **thick** skin on an adult elephant's body | 0 |
-| sting | n. 螫针(刺毛, **蜇**伤, 刺痛); 圈套<br><br>vb. 蜇(刺痛, 伤害, 激使); 敲竹杠 | even if they don't get **stung** themselves | 0 |
-| hang | vb. **悬挂**(挂在钩上, 挂饰, 铰接); 绞死(被绞死); 悬浮(威胁性地笼罩); 死机; 闲逛<br><br>n. 下垂(悬挂方式, 画作布展方式)<br><br>int. 表示强烈情感的感叹语 | They **hung** containers full of bees | 0 |
-| opposite | adj. 对面的; **相反的**(对立的)<br><br>n. 对立面<br><br>adv. 在对面<br><br>prep. 在…对面; 与…演对手戏 | in the **opposite** direction | 0 |
-| presumably | adv. 大概 | **Presumably** looking for the swarm of bees | 0 |
-| conclude | vb. 结束(缔结); **断定**(总结说) | researchers actually **concluded** | 0 |
-| encounter | vt. 遭遇困难; **偶遇**<br><br>n. 偶遇(冲突) | They've never **encountered** any | 0 |
-| herd | n. **兽群**(人群)<br><br>vb. 成群移动; 放牧 | fifty percent of the **herds** | 0 |
-| deterrent | n. **威慑物**(核威慑力量)<br><br>adj. 威慑的 | a good **deterrent** to elephants | 0 |
-| outlet | n. 出口(河口, **插座**); 销售点(市场, 工厂直销店, 媒体); 发泄途径 | electrical **outlet** | 0 |
-| plenty | pron. **大量**<br><br>n. 富足<br><br>adv. 非常 | we've got **plenty** of information | 0 |
+| note | n. **笔记, 记录**; 短笺, 便条; **(听讲或读书等时的)记录, 笔记**; 详细记录; (有关演出, 演员经历, 音乐等的)图书资料或录音等封套介绍<br><br>vt. 注意, 留意; 指出, 特别提到; 记录, 记下 | I've got some **notes** here | 0 |
+| assignment | n. **(分派的)工作, 任务**; (工作等的)分派, 布置 | our conservation **assignment** | 0 |
+| field | n. **田, 地, 牧场**; (作某种用途的)场地; (覆盖…的或有…的)大片地方; 运动场; 守队<br><br>vt. 使参加竞选, 使参加比赛; 接守, 接防; 处理, 应付(问题或意见)<br><br>vi. 担任守场员, 任守方 | elephants get into farmers' **field** | 0 |
+| crop | n. **庄稼, 作物**; (谷物, 水果等一季的)收成, 产量; (同时做某事的)一群人, 一批人, (同时发生的)一些事情; (骑手的)短马鞭; 短发<br><br>vt. 剪短; 剪裁, 裁切(图片); 啃吃(青草或其他植物上面的部分); 种地, 种庄稼<br><br>vi. 有收成 | destroy their **crops** | 0 |
+| hostile | adj. **敌意的, 敌对的**; 坚决否定, 强烈反对; 有阻碍的, 不利的; 敌军的, 敌人的; **不受(被购公司)欢迎的, 敌意的** | become very **hostile** to humans | 0 |
+| thick | adj. **厚的, 粗的**; (询问或说明厚度)有…厚; 浓密的, 稠密的, 茂密的; 浓的, 黏稠的; 能见度低的, 浓的, 阴霾的, 浑浊的, 不透气的<br><br>adv. 厚厚地 | the **thick** skin on an adult elephant's body | 0 |
+| sting | vb. **刺, 蜇, 叮**; (使)感觉刺痛, 感觉灼痛<br><br>vt. 激怒, 使不安; 对(某人)敲竹杠, 敲诈, 欺诈; 向某人借钱<br><br>n. (昆虫的)螫针, 刺, (植物的)刺, 刺毛; 刺伤, 蜇伤, 叮伤; (身体或心灵的)剧痛, 痛苦; (警察为抓捕罪犯而设的)圈套; (罪犯诈骗钱财的)骗局, 诡计 | even if they don't get **stung** themselves | 0 |
+| hang | vb. **悬挂, 吊**; (使)低垂, 下垂; (被)绞死, 施以绞刑<br><br>vi. 垂下, 垂落; 休闲, 玩耍<br><br>n. **(衣服, 织物等的)悬挂方式, 下垂** | They **hung** containers full of bees | 0 |
+| opposite | adj. 对面的, 另一边的; 对面的; **相反的, 迥然不同的**<br><br>n. 对立的人(或物), 对立面, 反面<br><br>prep. 与…相对, 在…对面; 与…合演, 与…联袂演出<br><br>adv. 对面地, 另一边地 | in the **opposite** direction | 0 |
+| presumably | adv. 很可能, 大概, 想必是 | **Presumably** looking for the swarm of bees | 0 |
+| conclude | vt. **断定, 推断出, 得出结论**; 达成, 订立, 缔结(协定)<br><br>vb. (使)结束, 终止 | researchers actually **concluded** | 0 |
+| encounter | vt. 遭遇, 遇到(尤指令人不快或困难的事); **偶然碰到, 意外遇见, 与…邂逅**<br><br>n. (尤指突然, 意外或暴力的)相遇, 邂逅, 遭遇, 冲突; (体育)比赛, 交锋; 警察击毙嫌疑犯事件 | They've never **encountered** any | 0 |
+| herd | n. **兽群, 牧群**; 人群, 芸芸众生<br><br>vb. (使)向…移动<br><br>vt. 牧放(牲畜), 把(牲畜)赶到一起 | fifty percent of the **herds** | 0 |
+| deterrent | n. **威慑因素, 遏制力**<br><br>adj. 威慑的, 遏制的, 制止的 | a good **deterrent** to elephants | 0 |
+| outlet | n. 专营店, 经销店; (某品牌的)折扣店; (感情, 思想, 精力发泄的)出路, 表现机会; 出口, 排放管; **(电源)插座** | electrical **outlet** | 0 |
+| plenty | pron. **大量, 众多, 充足**<br><br>adv. **大量, 许多**; 足够有余; 非常, 十分, 很<br><br>n. 富裕, 充裕<br><br>det. **很多, 大量** | we've got **plenty** of information | 0 |
 
 # 短语
 
