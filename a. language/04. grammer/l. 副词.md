@@ -120,6 +120,18 @@ enough 特殊——修饰形容词/副词时放后面：
 | ==onwards== | from the 1970s **onwards**                                             | 从某时起以后; 向后延续 |
 | recently    | I **recently** saw a rabbit.                                           | 最近           |
 
+### 中置（重成分后置）
+
+较短的时间状语（包括副词及省去介词 `on` 的时间名词短语）在后方宾语或表语较长时, 也可直接插在句中（如补语与后置的真正宾语 `to do` 之间）, 遵循 end-weight principle（尾重原则）, 语义不变, 书面叙事和学术文章常见。
+
+| 类型 | 例子 | 说明 |
+| --- | --- | --- |
+| 常规 | **One hot, steamy Tuesday**, she found it to be a paradox to easily find a seat... | 时间状语在句首 |
+| 中置 | she found it to be a paradox **one hot, steamy Tuesday** to easily find a seat... | 插在补语与后置宾语 `to easily find...` 之间 |
+| 单词中置 | What is **today** a simple children's toy... | 插在系动词与表语之间, 突出今昔对比 |
+
+- 读句子时先识别并跳过插在中间的时间状语, 把前面的 `find it to be ...` 与后面的真正宾语 `to do` 连起来读。
+
 ## 频率副词
 
 表示动作发生的频率。位置：实义动词前, be/助动词/情态动词后。

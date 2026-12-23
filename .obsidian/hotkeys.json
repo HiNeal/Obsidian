@@ -35,5 +35,14 @@
       ],
       "key": "B"
     }
+  ],
+  "markdown:toggle-preview": [],
+  "highlight-decompose:toggle-article-highlights": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "E"
+    }
   ]
 }

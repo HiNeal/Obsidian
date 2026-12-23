@@ -1178,14 +1178,16 @@ function isPluginExcludedNote(file) {
   return /(?:^|\/)01\. base\/(?:x\.word-prefix|y\.word-root|z\.word-suffix)\.md$/i.test(path);
 }
 
-// 听说读写篇章共用本篇词表、卡片与高亮交互。
+// 听说读写篇章与 02. word 词书共用本篇词表、卡片与高亮交互。
 function articleNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:02\. word|05\. listening|06\. reading|07\. writing|09\. speaking|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function articleModule(path) {
-  const kind = articleNotePath(path).match(/^\d+\. (listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
-  return kind === "books" || kind === "passages" ? "reading" : kind;
+  const matched = articleNotePath(path);
+  if (!matched) return "";
+  const kind = matched.match(/^\d+\. (word|listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
+  return kind === "books" || kind === "passages" || kind === "word" ? "reading" : kind;
 }
 
 function articleHighlightSetting(path) {
@@ -1216,7 +1218,7 @@ const EN_POS = /^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
 function readingNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:02\. word|06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function senseContext(text) {
@@ -5510,6 +5512,18 @@ class HighlightVisibilityMethods {
     this.registerEvent(workspace.on("layout-change", () => this.syncHighlightVisibility()));
     this.registerEvent(workspace.on("highlight-decompose:settings", () => this.refreshHighlightSettings()));
     workspace.onLayoutReady(() => this.syncHighlightVisibility());
+    if (typeof this.addCommand === "function") {
+      this.addCommand({
+        id: "toggle-article-highlights",
+        name: "显示 / 隐藏原文高亮",
+        checkCallback: (checking) => {
+          const path = workspace.getActiveFile?.()?.path || "";
+          if (!isInScope(path) || !articleHighlightSetting(path) || !this.tableSound?.settings) return false;
+          if (!checking) this.toggleArticleHighlights(path);
+          return true;
+        },
+      });
+    }
     this.setupHighlightToggleButton();
   }
 
@@ -7893,7 +7907,7 @@ class RuleMethods {
       || (activeView && activeView.file ? activeView.file : this.app.workspace.getActiveFile());
     if (!file) return false;
     const path = (typeof file === "string" ? file : (file.path || "")).toLowerCase();
-    return path.includes("06. reading") || path.includes("11. passages") || path.includes("10. practice/reading") || path.includes("/reading/");
+    return path.includes("02. word") || path.includes("06. reading") || path.includes("11. passages") || path.includes("10. practice/reading") || path.includes("/reading/");
   }
 
   // 01. base 默认把耳机留在最后一列；连音与重音笔记例外，按普通语音表挂在第一列。

@@ -743,6 +743,10 @@ function checkWritingSpeaking() {
   const path = "09. speaking/example.md";
   plugin.fileEntries.set(path, parseTables("| 表达 | 释义 | 类型 |\n| --- | --- | --- |\n| **a piece of cake** | 小菜一碟 | 口语 |", path));
   check("口语旧表达表按本篇查询", plugin.lookup("a piece of cake", path)?.decomp, "小菜一碟");
+  const barronPath = "02. word/d. 巴朗1100词汇/Week 01-05.md";
+  check("巴朗 1100 篇章路径放行", articleNotePath(`a. language/${barronPath}`), barronPath);
+  check("巴朗 1100 正文交互放行", readingNotePath(`a. language/${barronPath}`), barronPath);
+  check("巴朗 1100 复用阅读隐藏高亮开关", articleHighlightSetting(barronPath), "hideReadingArticleHighlights");
 
   const { previewHighlightChanges, toggleHighlightChange, selectionChanges } = require("./src/hd/features/doubleClickHighlight");
   const apply = (text, changes) => changes.slice().sort((a, b) => b.from - a.from).reduce((s, c) => s.slice(0, c.from) + c.insert + s.slice(c.to), text);

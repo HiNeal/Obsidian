@@ -1,13 +1,12 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
+  "lastDeck": "a. language/02. word/d. 巴朗1100词汇/Week 01-05.md",
   "recent": [
+    "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
     "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
     "a. language/02. word/a. 雅思词汇真经/17-法律法规.md",
     "a. language/02. word/a. 雅思词汇真经/16-社会经济.md",
-    "a. language/02. word/a. 雅思词汇真经/15-国家政府.md",
-    "a. language/06. reading/06. 研究报道/Ahead of its time.md",
-    "a. language/06. reading/05. 问题方案/Saving the Saiga.md"
+    "a. language/02. word/a. 雅思词汇真经/15-国家政府.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -959,6 +958,30 @@
         "word": "individuals",
         "occurrence": 0
       }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 01.md": {
+      "progress": 0,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "voracious",
+        "occurrence": 0
+      }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/01-Week 01-05.md": {
+      "progress": 105,
+      "bookmark": {
+        "tableKey": "[\"短语\",\"短语\",1]",
+        "word": "Pyrrhic victory",
+        "occurrence": 0
+      }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 01-05.md": {
+      "progress": 0,
+      "bookmark": {
+        "tableKey": "[\"Reading Wisely\",\"单词\",1]",
+        "word": "voracious",
+        "occurrence": 0
+      }
     }
   },
   "prefsVersion": 2,
@@ -972,5 +995,6 @@
   },
   "showMemory": true,
   "memoryHints": true,
-  "topLine": "word"
+  "topLine": "word",
+  "showPhonetic": false
 }

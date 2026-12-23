@@ -14,6 +14,18 @@ class HighlightVisibilityMethods {
     this.registerEvent(workspace.on("layout-change", () => this.syncHighlightVisibility()));
     this.registerEvent(workspace.on("highlight-decompose:settings", () => this.refreshHighlightSettings()));
     workspace.onLayoutReady(() => this.syncHighlightVisibility());
+    if (typeof this.addCommand === "function") {
+      this.addCommand({
+        id: "toggle-article-highlights",
+        name: "显示 / 隐藏原文高亮",
+        checkCallback: (checking) => {
+          const path = workspace.getActiveFile?.()?.path || "";
+          if (!isInScope(path) || !articleHighlightSetting(path) || !this.tableSound?.settings) return false;
+          if (!checking) this.toggleArticleHighlights(path);
+          return true;
+        },
+      });
+    }
     this.setupHighlightToggleButton();
   }
 
