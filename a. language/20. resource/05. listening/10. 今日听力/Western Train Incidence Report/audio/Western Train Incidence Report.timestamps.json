@@ -1,0 +1,524 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.96,
+    "text": "Good morning, madam.",
+    "p": "Paul: Good morning, madam. I lost my travel bag on the train. I "
+  },
+  {
+    "start": 1.22,
+    "end": 3.0,
+    "text": "I lost my travel bag on the train.",
+    "p": "Paul: Good morning, madam. I lost my travel bag on the train. I "
+  },
+  {
+    "start": 3.38,
+    "end": 5.04,
+    "text": "I was wondering if you could help me.",
+    "p": "Paul: Good morning, madam. I lost my travel bag on the train. I "
+  },
+  {
+    "start": 5.36,
+    "end": 5.72,
+    "text": "Of course.",
+    "p": "Staff: Of course. Sit down, please."
+  },
+  {
+    "start": 5.84,
+    "end": 6.54,
+    "text": "Sit down, please.",
+    "p": "Staff: Of course. Sit down, please."
+  },
+  {
+    "start": 7.0,
+    "end": 7.84,
+    "text": "Thank you very much.",
+    "p": "Paul: Thank you very much."
+  },
+  {
+    "start": 8.08,
+    "end": 9.46,
+    "text": "First, let me take some details.",
+    "p": "Staff: First, let me take some details. What's your name, please"
+  },
+  {
+    "start": 9.64,
+    "end": 10.6,
+    "text": "What's your name, please?",
+    "p": "Staff: First, let me take some details. What's your name, please"
+  },
+  {
+    "start": 11.04,
+    "end": 12.22,
+    "text": "My name is Paul Smithers.",
+    "p": "Paul: My name is Paul Smithers."
+  },
+  {
+    "start": 12.64,
+    "end": 13.12,
+    "text": "Smithers.",
+    "p": "Staff: Smithers. Could you please spell it?"
+  },
+  {
+    "start": 13.2,
+    "end": 14.16,
+    "text": "Could you please spell it?",
+    "p": "Staff: Smithers. Could you please spell it?"
+  },
+  {
+    "start": 14.48,
+    "end": 15.24,
+    "text": "Paul Smithers: S-M-I-T-H-E-R-S.",
+    "p": "Paul: Paul Smithers: S-M-I-T-H-E-R-S."
+  },
+  {
+    "start": 17.64,
+    "end": 18.1,
+    "text": "All right.",
+    "p": "Staff: All right. And when did you find you lost your travel bag"
+  },
+  {
+    "start": 18.36,
+    "end": 20.44,
+    "text": "And when did you find you lost your travel bag?",
+    "p": "Staff: All right. And when did you find you lost your travel bag"
+  },
+  {
+    "start": 20.88,
+    "end": 21.68,
+    "text": "Yesterday evening.",
+    "p": "Paul: Yesterday evening. I just finished a whole day's paperwork"
+  },
+  {
+    "start": 21.96,
+    "end": 25.38,
+    "text": "I just finished a whole day's paperwork and took the train to return home.",
+    "p": "Paul: Yesterday evening. I just finished a whole day's paperwork"
+  },
+  {
+    "start": 25.58,
+    "end": 27.04,
+    "text": "I was completely exhausted.",
+    "p": "Paul: Yesterday evening. I just finished a whole day's paperwork"
+  },
+  {
+    "start": 27.04,
+    "end": 28.02,
+    "text": "Yesterday.",
+    "p": "Staff: Yesterday. Today is the fifteenth of July, so it's the fo"
+  },
+  {
+    "start": 28.64,
+    "end": 31.66,
+    "text": "Today is the fifteenth of July, so it's the fourteenth.",
+    "p": "Staff: Yesterday. Today is the fifteenth of July, so it's the fo"
+  },
+  {
+    "start": 32.58,
+    "end": 35.24,
+    "text": "You said you were on the train when you lost your bag.",
+    "p": "Staff: Yesterday. Today is the fifteenth of July, so it's the fo"
+  },
+  {
+    "start": 35.74,
+    "end": 37.66,
+    "text": "Do you remember the number of the coach?",
+    "p": "Staff: Yesterday. Today is the fifteenth of July, so it's the fo"
+  },
+  {
+    "start": 38.02,
+    "end": 39.6,
+    "text": "Which coach were you in?",
+    "p": "Staff: Yesterday. Today is the fifteenth of July, so it's the fo"
+  },
+  {
+    "start": 39.86,
+    "end": 40.58,
+    "text": "What do you mean?",
+    "p": "Paul: What do you mean?"
+  },
+  {
+    "start": 40.86,
+    "end": 44.78,
+    "text": "Each coach has different letters represented its unique functions.",
+    "p": "Staff: Each coach has different letters represented its unique f"
+  },
+  {
+    "start": 45.3,
+    "end": 52.76,
+    "text": "For example, coach A is for smoking passengers, while coach B is for non-smoking passengers.",
+    "p": "Staff: Each coach has different letters represented its unique f"
+  },
+  {
+    "start": 53.26,
+    "end": 56.44,
+    "text": "So do you still remember the number of the coach?",
+    "p": "Staff: Each coach has different letters represented its unique f"
+  },
+  {
+    "start": 56.44,
+    "end": 61.9,
+    "text": "I don't remember the exact letter, but I do recall that I was trying to relax my brain with a cup of coffee.",
+    "p": "Paul: I don't remember the exact letter, but I do recall that I "
+  },
+  {
+    "start": 62.34,
+    "end": 63.94,
+    "text": "So it must be the buffet car.",
+    "p": "Paul: I don't remember the exact letter, but I do recall that I "
+  },
+  {
+    "start": 64.26,
+    "end": 64.9,
+    "text": "Wait a minute.",
+    "p": "Staff: Wait a minute. I'll check it up for you. You mean the buf"
+  },
+  {
+    "start": 65.08,
+    "end": 66.2,
+    "text": "I'll check it up for you.",
+    "p": "Staff: Wait a minute. I'll check it up for you. You mean the buf"
+  },
+  {
+    "start": 66.44,
+    "end": 67.9,
+    "text": "You mean the buffet car?",
+    "p": "Staff: Wait a minute. I'll check it up for you. You mean the buf"
+  },
+  {
+    "start": 68.12,
+    "end": 69.26,
+    "text": "That's the coach E.",
+    "p": "Staff: Wait a minute. I'll check it up for you. You mean the buf"
+  },
+  {
+    "start": 69.64,
+    "end": 70.22,
+    "text": "Oh, yes.",
+    "p": "Paul: Oh, yes. That's it then."
+  },
+  {
+    "start": 70.3,
+    "end": 70.74,
+    "text": "That's it then.",
+    "p": "Paul: Oh, yes. That's it then."
+  },
+  {
+    "start": 71.06,
+    "end": 71.44,
+    "text": "All right.",
+    "p": "Staff: All right. Now tell me something about the bag. What's th"
+  },
+  {
+    "start": 71.74,
+    "end": 73.3,
+    "text": "Now tell me something about the bag.",
+    "p": "Staff: All right. Now tell me something about the bag. What's th"
+  },
+  {
+    "start": 73.4,
+    "end": 73.74,
+    "text": "What's the color?",
+    "p": "Staff: All right. Now tell me something about the bag. What's th"
+  },
+  {
+    "start": 74.32,
+    "end": 78.78,
+    "text": "It is a brown one with a small blue carton race car image at the bottom in the left-hand corner.",
+    "p": "Paul: It is a brown one with a small blue carton race car image "
+  },
+  {
+    "start": 79.48,
+    "end": 79.82,
+    "text": "Okay, I know.",
+    "p": "Staff: Okay, I know. And what does it look like? What's the styl"
+  },
+  {
+    "start": 80.02,
+    "end": 81.12,
+    "text": "And what does it look like?",
+    "p": "Staff: Okay, I know. And what does it look like? What's the styl"
+  },
+  {
+    "start": 81.26,
+    "end": 82.1,
+    "text": "What's the style?",
+    "p": "Staff: Okay, I know. And what does it look like? What's the styl"
+  },
+  {
+    "start": 82.1,
+    "end": 83.2,
+    "text": "What do you mean?",
+    "p": "Paul: What do you mean?"
+  },
+  {
+    "start": 83.72,
+    "end": 85.92,
+    "text": "What kind of distinctive features does it have?",
+    "p": "Staff: What kind of distinctive features does it have? Like, is "
+  },
+  {
+    "start": 85.92,
+    "end": 88.04,
+    "text": "Like, is it a box type or a soft one?",
+    "p": "Staff: What kind of distinctive features does it have? Like, is "
+  },
+  {
+    "start": 88.34,
+    "end": 89.84,
+    "text": "Does it contain any pockets?",
+    "p": "Staff: What kind of distinctive features does it have? Like, is "
+  },
+  {
+    "start": 90.42,
+    "end": 92.46,
+    "text": "Well, it's a soft one on the rack.",
+    "p": "Paul: Well, it's a soft one on the rack. What's more, there are "
+  },
+  {
+    "start": 92.72,
+    "end": 94.86,
+    "text": "What's more, there are two pockets at the front.",
+    "p": "Paul: Well, it's a soft one on the rack. What's more, there are "
+  },
+  {
+    "start": 95.36,
+    "end": 97.38,
+    "text": "They have long straps and are made by nylon.",
+    "p": "Paul: Well, it's a soft one on the rack. What's more, there are "
+  },
+  {
+    "start": 97.82,
+    "end": 98.04,
+    "text": "Right.",
+    "p": "Staff: Right. Got that. Did you lose any other things besides yo"
+  },
+  {
+    "start": 98.24,
+    "end": 98.72,
+    "text": "Got that.",
+    "p": "Staff: Right. Got that. Did you lose any other things besides yo"
+  },
+  {
+    "start": 99.08,
+    "end": 101.6,
+    "text": "Did you lose any other things besides your bag?",
+    "p": "Staff: Right. Got that. Did you lose any other things besides yo"
+  },
+  {
+    "start": 102.76,
+    "end": 105.92,
+    "text": "Uh, my jacket, which is made up of leather, and my notebook were in it.",
+    "p": "Paul: Uh, my jacket, which is made up of leather, and my noteboo"
+  },
+  {
+    "start": 106.22,
+    "end": 107.26,
+    "text": "I am sorry to hear it.",
+    "p": "Staff: I am sorry to hear it. Do you remember where did you exac"
+  },
+  {
+    "start": 107.42,
+    "end": 109.44,
+    "text": "Do you remember where did you exactly put them?",
+    "p": "Staff: I am sorry to hear it. Do you remember where did you exac"
+  },
+  {
+    "start": 109.72,
+    "end": 118.6,
+    "text": "Well, I walked in the coach, sat down beside my table, ordered my coffee, then, uh, yeah, I found there was not enough space to put my stuff.",
+    "p": "Paul: Well, I walked in the coach, sat down beside my table, ord"
+  },
+  {
+    "start": 119.42,
+    "end": 123.08,
+    "text": "So I put them by the door, and I forgot to take them when I leave.",
+    "p": "Paul: Well, I walked in the coach, sat down beside my table, ord"
+  },
+  {
+    "start": 123.78,
+    "end": 124.12,
+    "text": "Okay, I know.",
+    "p": "Staff: Okay, I know. So how much do you think the lost item cost"
+  },
+  {
+    "start": 124.3,
+    "end": 126.52,
+    "text": "So how much do you think the lost item cost?",
+    "p": "Staff: Okay, I know. So how much do you think the lost item cost"
+  },
+  {
+    "start": 126.52,
+    "end": 137.56,
+    "text": "Well, my travel bag was about one hundred pounds, but the leather jacket cost me three hundred forty-five pounds, and the notebook, it is not worth much itself, but it contains all the contact I need.",
+    "p": "Paul: Well, my travel bag was about one hundred pounds, but the "
+  },
+  {
+    "start": 138.02,
+    "end": 139.18,
+    "text": "It's so frustrating.",
+    "p": "Paul: Well, my travel bag was about one hundred pounds, but the "
+  },
+  {
+    "start": 139.54,
+    "end": 141.6,
+    "text": "We also need your personal information.",
+    "p": "Staff: We also need your personal information."
+  },
+  {
+    "start": 142.0,
+    "end": 142.62,
+    "text": "No problem.",
+    "p": "Paul: No problem. Please."
+  },
+  {
+    "start": 142.78,
+    "end": 143.0,
+    "text": "Please.",
+    "p": "Paul: No problem. Please."
+  },
+  {
+    "start": 143.3,
+    "end": 144.1,
+    "text": "Where do you live?",
+    "p": "Staff: Where do you live?"
+  },
+  {
+    "start": 145.36,
+    "end": 145.68,
+    "text": "Twenty-one Kierke Street.",
+    "p": "Paul: Twenty-one Kierke Street. K-I-E-R-K-E Street, Canterbury."
+  },
+  {
+    "start": 147.64,
+    "end": 148.9,
+    "text": "K-I-E-R-K-E Street, Canterbury.",
+    "p": "Paul: Twenty-one Kierke Street. K-I-E-R-K-E Street, Canterbury."
+  },
+  {
+    "start": 149.72,
+    "end": 150.1,
+    "text": "Kierke Street.",
+    "p": "Staff: Kierke Street. My cousin also lives there, and I went the"
+  },
+  {
+    "start": 150.32,
+    "end": 153.6,
+    "text": "My cousin also lives there, and I went there sometimes.",
+    "p": "Staff: Kierke Street. My cousin also lives there, and I went the"
+  },
+  {
+    "start": 154.02,
+    "end": 156.02,
+    "text": "A quiet street, isn't it?",
+    "p": "Staff: Kierke Street. My cousin also lives there, and I went the"
+  },
+  {
+    "start": 156.02,
+    "end": 157.2,
+    "text": "Yes, indeed.",
+    "p": "Paul: Yes, indeed. Have you ever been to the park at the corner "
+  },
+  {
+    "start": 157.9,
+    "end": 160.68,
+    "text": "Have you ever been to the park at the corner of the street end?",
+    "p": "Paul: Yes, indeed. Have you ever been to the park at the corner "
+  },
+  {
+    "start": 161.2,
+    "end": 162.92,
+    "text": "It's very quiet and beautiful.",
+    "p": "Paul: Yes, indeed. Have you ever been to the park at the corner "
+  },
+  {
+    "start": 163.18,
+    "end": 166.3,
+    "text": "My aunt and uncle like there so much that they go there almost every week.",
+    "p": "Paul: Yes, indeed. Have you ever been to the park at the corner "
+  },
+  {
+    "start": 166.66,
+    "end": 169.14,
+    "text": "Not yet, but I'll certainly try there sometime.",
+    "p": "Staff: Not yet, but I'll certainly try there sometime. Uh, let m"
+  },
+  {
+    "start": 170.38,
+    "end": 171.0,
+    "text": "Uh, let me see.",
+    "p": "Staff: Not yet, but I'll certainly try there sometime. Uh, let m"
+  },
+  {
+    "start": 171.16,
+    "end": 171.92,
+    "text": "Where were we?",
+    "p": "Staff: Not yet, but I'll certainly try there sometime. Uh, let m"
+  },
+  {
+    "start": 172.22,
+    "end": 173.26,
+    "text": "Oh, yes, your post code.",
+    "p": "Staff: Not yet, but I'll certainly try there sometime. Uh, let m"
+  },
+  {
+    "start": 173.26,
+    "end": 174.79,
+    "text": "GW four three two HA.",
+    "p": "Paul: GW four three two HA."
+  },
+  {
+    "start": 176.32,
+    "end": 176.96,
+    "text": "Phone number.",
+    "p": "Staff: Phone number."
+  },
+  {
+    "start": 176.96,
+    "end": 177.95,
+    "text": "Three two one double eight nine two.",
+    "p": "Paul: Three two one double eight nine two."
+  },
+  {
+    "start": 177.95,
+    "end": 178.95,
+    "text": "Okay.",
+    "p": "Staff: Okay. I think that's all we need at the moment. We'll con"
+  },
+  {
+    "start": 179.94,
+    "end": 181.7,
+    "text": "I think that's all we need at the moment.",
+    "p": "Staff: Okay. I think that's all we need at the moment. We'll con"
+  },
+  {
+    "start": 181.9,
+    "end": 185.02,
+    "text": "We'll contact you as soon as we have any information on them.",
+    "p": "Staff: Okay. I think that's all we need at the moment. We'll con"
+  },
+  {
+    "start": 185.02,
+    "end": 186.28,
+    "text": "Thank you very much.",
+    "p": "Paul: Thank you very much."
+  },
+  {
+    "start": 186.52,
+    "end": 187.28,
+    "text": "You're welcome.",
+    "p": "Staff: You're welcome."
+  },
+  {
+    "start": 187.62,
+    "end": 187.92,
+    "text": "Bye.",
+    "p": "Paul: Bye."
+  },
+  {
+    "start": 188.28,
+    "end": 188.56,
+    "text": "Bye.",
+    "p": "Staff: Bye."
+  }
+]

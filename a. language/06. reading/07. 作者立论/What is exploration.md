@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/07. 作者立论/What is exploration/audio/What is exploration.mp3]]
-
 We are all explorers. Our desire to discover, and then share that new-found knowledge, is part of what makes us human – indeed, this has <u>played an important part in</u> our success as a ==species==. Long before the first ==caveman== slumped down beside the fire and ==grunted== news that there were plenty of ==wildebeest== over ==yonder==, our ancestors had learnt the value of <u>sending out</u> ==scouts== to investigate the unknown. This questing nature of ours undoubtedly helped our species spread around the globe, just as it nowadays no doubt helps the last ==nomadic== Penan maintain their existence in the depleted forests of Borneo, and a visitor ==negotiate== the subways of New York.
 
 Over the years, we have come to <u>think of</u> explorers as a ==peculiar== ==breed== – different from the rest of us, different from those of us who are ==merely== well travelled, even; and perhaps there is a type of person more <u>suited to</u> <u>seeking out</u> the new, a type of caveman more <u>inclined to</u> risk venturing out. That, however, does not <u>take away from</u> the fact that we all have this ==enquiring== instinct, even today; and that in all sorts of professions – whether artist, marine biologist or astronomer – ==borders== of the unknown are being tested each day.

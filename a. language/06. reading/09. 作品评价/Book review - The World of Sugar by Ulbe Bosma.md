@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/09. 作品评价/Book review - The World of Sugar by Ulbe Bosma/audio/Book review - The World of Sugar by Ulbe Bosma.mp3]]
-
 Ulbe Bosma's The World of Sugar is a ==genuinely== global history. Bosma discusses all the sugar-growing places of the world, beginning with Cuba and Java, the largest exporters of the early 20th century. But this is a history <u>not just</u> of ==cane== sugar but also of ==beet== sugar, an equally important form of traded sugar over the last hundred years. Beet sugar is grown mainly in Europe and the United States. It has also been ==massively== ==subsidised== and sold at ==artificially== low prices on world markets, threatening the ==livelihood== of producers of cane sugar.
 
 Bosma's discussion of the sugar market in Britain <u>gives a sense of</u> the book's range. The ==sweet-toothed== British first bought cane sugar from their own ==slavery-dependent== colonial ==plantations==. Following the ==abolition== of ==slavery== in the British Empire, cane sugar was imported to Britain from places which <u>retained the practice</u>, such as Cuba and Brazil. ==Towards== the end of the 19th century, the British started to import beet sugar from ==continental== Europe. Only in the 20th century was there a move to develop a national beet sugar industry.

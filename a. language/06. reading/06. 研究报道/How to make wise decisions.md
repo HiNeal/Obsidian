@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/How to make wise decisions/audio/How to make wise decisions.mp3]]
-
 Across cultures, wisdom has <u>been considered one of</u> the most ==revered== human qualities. Although the truly wise may seem <u>few and far between</u>, ==empirical== research ==examining== wisdom suggests that it isn't an ==exceptional== trait possessed by <u>a small handful of</u> bearded philosophers <u>after all</u> – <u>in fact</u>, the latest studies suggest that most of us have the ability to make wise decisions, <u>==given==</u> the right ==context==.
 
 '<u>It appears that</u> experiential, situational, and cultural factors are even more powerful in ==shaping== wisdom than ==previously== imagined,' says Associate Professor Igor Grossmann of the University of Waterloo in Ontario, Canada. 'Recent <u>empirical findings</u> from ==cognitive==, developmental, social, and personality psychology ==cumulatively== suggest that people's ability to ==reason== wisely varies dramatically across experiential and situational contexts. Understanding the role of such <u>contextual factors</u> offers unique <u>insights into</u> understanding wisdom in daily life, <u>as well as</u> how it can be ==enhanced== and taught.'

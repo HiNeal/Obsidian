@@ -1,12 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/d. 巴朗1100词汇/Week 01-05.md",
+  "lastDeck": "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
   "recent": [
+    "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
+    "a. language/06. reading/06. 研究报道/How could multilingualism benefit India's poorest schoolchildren.md",
     "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
     "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
     "a. language/02. word/a. 雅思词汇真经/17-法律法规.md",
-    "a. language/02. word/a. 雅思词汇真经/16-社会经济.md",
-    "a. language/02. word/a. 雅思词汇真经/15-国家政府.md"
+    "a. language/02. word/a. 雅思词汇真经/16-社会经济.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -980,6 +981,22 @@
       "bookmark": {
         "tableKey": "[\"Reading Wisely\",\"单词\",1]",
         "word": "voracious",
+        "occurrence": 0
+      }
+    },
+    "a. language/06. reading/06. 研究报道/How could multilingualism benefit India's poorest schoolchildren.md": {
+      "progress": 0,
+      "bookmark": {
+        "tableKey": "[\"语块\",\"对象\",1]",
+        "word": "little room for ...",
+        "occurrence": 0
+      }
+    },
+    "a. language/06. reading/06. 研究报道/How stress affects our judgement.md": {
+      "progress": 9,
+      "bookmark": {
+        "tableKey": "[\"语块\",\"动作\",1]",
+        "word": "hold on",
         "occurrence": 0
       }
     }

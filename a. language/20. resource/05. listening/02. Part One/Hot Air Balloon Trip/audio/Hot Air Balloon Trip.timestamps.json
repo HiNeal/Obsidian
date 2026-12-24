@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.38,
+    "text": "Good morning, Smart Travel.",
+    "p": "Man: Good morning, Smart Travel. Jason speaking."
+  },
+  {
+    "start": 2.68,
+    "end": 3.74,
+    "text": "Jason speaking.",
+    "p": "Man: Good morning, Smart Travel. Jason speaking."
+  },
+  {
+    "start": 4.64,
+    "end": 5.58,
+    "text": "Hi, good morning.",
+    "p": "Woman: Hi, good morning. I saw your advert in today's paper abou"
+  },
+  {
+    "start": 5.86,
+    "end": 10.74,
+    "text": "I saw your advert in today's paper about hot air balloon trips.",
+    "p": "Woman: Hi, good morning. I saw your advert in today's paper abou"
+  },
+  {
+    "start": 11.2,
+    "end": 15.54,
+    "text": "It sounds pretty exciting, and I wonder how much it costs.",
+    "p": "Woman: Hi, good morning. I saw your advert in today's paper abou"
+  },
+  {
+    "start": 15.94,
+    "end": 21.9,
+    "text": "Well, the price may vary depending on the location, number of participants, and add-ons.",
+    "p": "Man: Well, the price may vary depending on the location, number "
+  },
+  {
+    "start": 22.76,
+    "end": 27.8,
+    "text": "A single ride may cost you up to two hundred and eighty pounds per person.",
+    "p": "Man: Well, the price may vary depending on the location, number "
+  },
+  {
+    "start": 27.8,
+    "end": 31.08,
+    "text": "But if you choose group booking, there is a discount.",
+    "p": "Man: Well, the price may vary depending on the location, number "
+  },
+  {
+    "start": 31.76,
+    "end": 38.38,
+    "text": "And the cheapest flight is one hundred and twenty-five pounds each for a group booking of at least ten people.",
+    "p": "Man: Well, the price may vary depending on the location, number "
+  },
+  {
+    "start": 38.86,
+    "end": 40.78,
+    "text": "Oh, that's not too bad.",
+    "p": "Woman: Oh, that's not too bad. What do you mean by add-ons?"
+  },
+  {
+    "start": 41.16,
+    "end": 42.6,
+    "text": "What do you mean by add-ons?",
+    "p": "Woman: Oh, that's not too bad. What do you mean by add-ons?"
+  },
+  {
+    "start": 43.8,
+    "end": 52.18,
+    "text": "They are optional items like taking photos for you during the ride, champagne, and sit-down breakfast after the flight.",
+    "p": "Man: They are optional items like taking photos for you during t"
+  },
+  {
+    "start": 52.18,
+    "end": 60.5,
+    "text": "Upon completing the trip, we will provide each participant with a certificate, and that is entirely free of charge.",
+    "p": "Man: They are optional items like taking photos for you during t"
+  },
+  {
+    "start": 61.0,
+    "end": 63.28,
+    "text": "Can I book a ride over the phone?",
+    "p": "Woman: Can I book a ride over the phone?"
+  },
+  {
+    "start": 63.76,
+    "end": 65.16,
+    "text": "Yes, that's an option.",
+    "p": "Man: Yes, that's an option. Reservations can be made one year ah"
+  },
+  {
+    "start": 65.98,
+    "end": 70.02,
+    "text": "Reservations can be made one year ahead of your trip by telephone.",
+    "p": "Man: Yes, that's an option. Reservations can be made one year ah"
+  },
+  {
+    "start": 70.3,
+    "end": 73.66,
+    "text": "But to pick a specific date, you must book online.",
+    "p": "Man: Yes, that's an option. Reservations can be made one year ah"
+  },
+  {
+    "start": 74.28,
+    "end": 77.7,
+    "text": "A confirmation email will be sent to you right afterwards.",
+    "p": "Man: Yes, that's an option. Reservations can be made one year ah"
+  },
+  {
+    "start": 77.7,
+    "end": 80.56,
+    "text": "How high can the balloons go?",
+    "p": "Woman: How high can the balloons go?"
+  },
+  {
+    "start": 81.14,
+    "end": 87.42,
+    "text": "A hot air balloon's height is limited by the temperature of the air and how much fuel it can carry.",
+    "p": "Man: A hot air balloon's height is limited by the temperature of"
+  },
+  {
+    "start": 88.08,
+    "end": 96.12,
+    "text": "And the highest altitude ever recorded for a ride is one thousand eight hundred meters, but most rides stay below three hundred meters.",
+    "p": "Man: A hot air balloon's height is limited by the temperature of"
+  },
+  {
+    "start": 97.96,
+    "end": 98.68,
+    "text": "Oh boy.",
+    "p": "Woman: Oh boy. That's impressive. How long is a single ride?"
+  },
+  {
+    "start": 99.04,
+    "end": 100.26,
+    "text": "That's impressive.",
+    "p": "Woman: Oh boy. That's impressive. How long is a single ride?"
+  },
+  {
+    "start": 100.26,
+    "end": 102.88,
+    "text": "How long is a single ride?",
+    "p": "Woman: Oh boy. That's impressive. How long is a single ride?"
+  },
+  {
+    "start": 103.32,
+    "end": 106.86,
+    "text": "The average hot air balloon ride lasts about an hour.",
+    "p": "Man: The average hot air balloon ride lasts about an hour. The e"
+  },
+  {
+    "start": 107.36,
+    "end": 117.82,
+    "text": "The entire ballooning experience, which includes ground preparation, flight, and post-flight packing up and celebration, may take two to three hours.",
+    "p": "Man: The average hot air balloon ride lasts about an hour. The e"
+  },
+  {
+    "start": 118.26,
+    "end": 120.22,
+    "text": "And what time are the flights?",
+    "p": "Woman: And what time are the flights?"
+  },
+  {
+    "start": 120.98,
+    "end": 125.2,
+    "text": "Our flights generally meet about an hour before sunrise on the day.",
+    "p": "Man: Our flights generally meet about an hour before sunrise on "
+  },
+  {
+    "start": 125.2,
+    "end": 130.14,
+    "text": "You will be notified of the exact meeting time the evening before your flight.",
+    "p": "Man: Our flights generally meet about an hour before sunrise on "
+  },
+  {
+    "start": 130.78,
+    "end": 133.62,
+    "text": "Night flights are avoided due to weather conditions.",
+    "p": "Man: Our flights generally meet about an hour before sunrise on "
+  },
+  {
+    "start": 134.38,
+    "end": 135.18,
+    "text": "Fair enough.",
+    "p": "Woman: Fair enough."
+  },
+  {
+    "start": 135.54,
+    "end": 139.22,
+    "text": "Which month do you recommend for a hot air balloon trip?",
+    "p": "Woman: Which month do you recommend for a hot air balloon trip?"
+  },
+  {
+    "start": 139.96,
+    "end": 142.78,
+    "text": "Autumn is the best time of year to take the trip.",
+    "p": "Man: Autumn is the best time of year to take the trip. Not only "
+  },
+  {
+    "start": 143.24,
+    "end": 152.78,
+    "text": "Not only can you see the changing hues of the trees from above, but it is a great way to spend time with the whole family before it gets too cold.",
+    "p": "Man: Autumn is the best time of year to take the trip. Not only "
+  },
+  {
+    "start": 152.78,
+    "end": 154.02,
+    "text": "I see.",
+    "p": "Woman: I see."
+  },
+  {
+    "start": 154.5,
+    "end": 160.46,
+    "text": "But please note that our flight may be canceled, and you will be notified by phone the day before.",
+    "p": "Man: But please note that our flight may be canceled, and you wi"
+  },
+  {
+    "start": 160.94,
+    "end": 161.98,
+    "text": "Why is that?",
+    "p": "Woman: Why is that?"
+  },
+  {
+    "start": 162.48,
+    "end": 167.66,
+    "text": "It can be quite dangerous to fly under bad weather conditions like a thunderstorm.",
+    "p": "Man: It can be quite dangerous to fly under bad weather conditio"
+  },
+  {
+    "start": 168.44,
+    "end": 172.32,
+    "text": "So our experienced pilots will not go under such conditions.",
+    "p": "Man: It can be quite dangerous to fly under bad weather conditio"
+  },
+  {
+    "start": 173.04,
+    "end": 175.04,
+    "text": "What should I wear for the ride?",
+    "p": "Woman: What should I wear for the ride?"
+  },
+  {
+    "start": 175.7,
+    "end": 179.0,
+    "text": "We suggest wearing comfortable clothing like a jacket.",
+    "p": "Man: We suggest wearing comfortable clothing like a jacket. Mult"
+  },
+  {
+    "start": 179.62,
+    "end": 182.02,
+    "text": "Multiple layers are always better.",
+    "p": "Man: We suggest wearing comfortable clothing like a jacket. Mult"
+  },
+  {
+    "start": 182.02,
+    "end": 186.48,
+    "text": "Wearing a helmet for safety concerns is also a good idea.",
+    "p": "Man: We suggest wearing comfortable clothing like a jacket. Mult"
+  },
+  {
+    "start": 187.0,
+    "end": 188.7,
+    "text": "Sandals are not permitted.",
+    "p": "Man: We suggest wearing comfortable clothing like a jacket. Mult"
+  },
+  {
+    "start": 189.26,
+    "end": 192.52,
+    "text": "Can children or older people participate?",
+    "p": "Woman: Can children or older people participate?"
+  },
+  {
+    "start": 193.22,
+    "end": 202.16,
+    "text": "All children must be above the minimum age of nine years old, and they have to be accompanied by at least a parent or guardian.",
+    "p": "Man: All children must be above the minimum age of nine years ol"
+  },
+  {
+    "start": 202.16,
+    "end": 207.88,
+    "text": "However, an adult has no age limit as long as they meet the health requirements.",
+    "p": "Man: All children must be above the minimum age of nine years ol"
+  },
+  {
+    "start": 208.3,
+    "end": 211.32,
+    "text": "What exactly are the health requirements?",
+    "p": "Woman: What exactly are the health requirements?"
+  },
+  {
+    "start": 212.46,
+    "end": 215.66,
+    "text": "Participants must at least be in fair physical condition.",
+    "p": "Man: Participants must at least be in fair physical condition. F"
+  },
+  {
+    "start": 215.66,
+    "end": 224.4,
+    "text": "For example, they shall have no significant knee, hip, or back problems and no recent surgeries or broken bones.",
+    "p": "Man: Participants must at least be in fair physical condition. F"
+  },
+  {
+    "start": 224.96,
+    "end": 228.86,
+    "text": "They must also stand unassisted for an hour during the flight.",
+    "p": "Man: Participants must at least be in fair physical condition. F"
+  },
+  {
+    "start": 229.42,
+    "end": 232.32,
+    "text": "It is the required position during the whole flight.",
+    "p": "Man: Participants must at least be in fair physical condition. F"
+  },
+  {
+    "start": 232.32,
+    "end": 240.38,
+    "text": "As the balloon comes to land, all passengers will need to adopt the landing position with knees bent in front of them.",
+    "p": "Man: Participants must at least be in fair physical condition. F"
+  },
+  {
+    "start": 240.72,
+    "end": 242.48,
+    "text": "Are those rides safe?",
+    "p": "Woman: Are those rides safe?"
+  },
+  {
+    "start": 242.48,
+    "end": 253.64,
+    "text": "Hot air balloon companies are required to have a commercial balloon pilot license, and all our pilots go through rigorous training before they are allowed to fly.",
+    "p": "Man: Hot air balloon companies are required to have a commercial"
+  },
+  {
+    "start": 253.98,
+    "end": 256.8,
+    "text": "It is a relatively gentle activity.",
+    "p": "Man: Hot air balloon companies are required to have a commercial"
+  },
+  {
+    "start": 256.8,
+    "end": 264.82,
+    "text": "However, the impact of a balloon landing can vary drastically depending on factors like wind speed.",
+    "p": "Man: Hot air balloon companies are required to have a commercial"
+  },
+  {
+    "start": 265.32,
+    "end": 269.48,
+    "text": "Sometimes it is similar to the momentum of jumping off a small chair.",
+    "p": "Man: Hot air balloon companies are required to have a commercial"
+  },
+  {
+    "start": 269.9,
+    "end": 276.66,
+    "text": "If you cannot jump off a small chair, speaking to your doctor before booking a balloon flight is best.",
+    "p": "Man: Hot air balloon companies are required to have a commercial"
+  },
+  {
+    "start": 277.02,
+    "end": 278.48,
+    "text": "Thank you very much.",
+    "p": "Woman: Thank you very much. I think that's all I need to know."
+  },
+  {
+    "start": 278.72,
+    "end": 280.82,
+    "text": "I think that's all I need to know.",
+    "p": "Woman: Thank you very much. I think that's all I need to know."
+  },
+  {
+    "start": 281.18,
+    "end": 282.24,
+    "text": "Thanks for calling.",
+    "p": "Man: Thanks for calling. Goodbye."
+  },
+  {
+    "start": 282.62,
+    "end": 283.06,
+    "text": "Goodbye.",
+    "p": "Man: Thanks for calling. Goodbye."
+  }
+]

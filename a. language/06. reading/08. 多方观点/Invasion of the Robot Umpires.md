@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/08. 多方观点/Invasion of the Robot Umpires/audio/Invasion of the Robot Umpires.mp3]]
-
 A few years ago, Fred DeJesus from Brooklyn, New York became the first ==umpire== in a minor league baseball game to use something called the Automated Ball-==Strike== System (ABS), often <u>referred to as</u> the 'robo-umpire'. Instead of making any judgments himself about a strike*, DeJesus had decisions fed to him through an ==earpiece==, connected to a ==modified== missile-tracking system. The ==contraption== looked like a large black pizza box with one ==glowing== green eye; it was ==mounted== above the ==press== stand.
 
 Major League Baseball (MLB), who had ==commissioned== the system, wanted human umpires to announce the calls, just as they would have done in the past. When the first ==pitch== came in, a recorded voice told DeJesus it was a strike. Previously, calling a strike was a judgment call <u>on the part of</u> the umpire. Even if the ==batter== does not hit the ball, a pitch that passes through the 'strike zone' (an imaginary zone about seventeen ==inches== wide, stretching from the batter's knees to the middle of his ==chest==) is considered a strike. During that first game, when DeJesus announced calls, there was no ==heckling== and no shouted disagreement. Nobody said a word.

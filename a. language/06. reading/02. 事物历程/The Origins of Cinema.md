@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/The Origins of Cinema/audio/The Origins of Cinema.mp3]]
-
 A Ask most people when the movies began and they will <u>point to</u> the 1890s, but many historians ==trace== the story back to 1824. In that year the British ==physician== Peter Mark Roget described a curious ==property== of human ==sight==: when a series of ==still== pictures is shown to the eye <u>in quick succession</u>, the brain holds each image for <u>a fraction of a second</u>, so that the pictures appear to <u>blend into</u> ==continuous== movement. This effect, later <u>known as</u> '==persistence== of vision', was <u>the principle behind</u> every device that followed.
 
 B The most successful of the early devices was the Zoetrope, created in 1834 by another ==Briton==, the ==mathematician== William George Horner. It <u>consisted of</u> a ==hollow== drum, turned <u>by means of</u> a ==crank==. Around the inner surface of the drum ran a ==strip== of paper carrying a sequence of drawings or paintings, each showing a slightly different stage of an action. Cut into the wall of the drum, at regular ==intervals==, were ==narrow== vertical ==slits==. When the drum was ==spun== and the viewer looked through the slits, the pictures inside <u>appeared to</u> move. Sold as a toy from the 1860s ==onwards==, the Zoetrope remained popular for decades.

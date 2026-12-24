@@ -6,7 +6,8 @@ function isInScope(fileOrPath) {
 }
 
 function listeningNotePath(path) {
-  return String(path || "").match(/(?:^|\/)(05\. listening\/.*\.md)$/i)?.[1] || "";
+  const m = String(path || "").match(/(?:^|\/)(05\. listening\/.*\.md)$/i)?.[1] || "";
+  return /^05\. listening\/30\. 拓展语料\//i.test(m) ? "" : m;
 }
 
 // 听力集中表按文章分节: 表格前最近的一级标题即来源笔记 `文件夹/笔记名`。
@@ -38,6 +39,7 @@ function articleNotePath(path) {
 function articleModule(path) {
   const matched = articleNotePath(path);
   if (!matched) return "";
+  if (/^05\. listening\/30\. 拓展语料\//i.test(matched)) return "reading";
   const kind = matched.match(/^\d+\. (word|listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
   return kind === "books" || kind === "passages" || kind === "word" ? "reading" : kind;
 }

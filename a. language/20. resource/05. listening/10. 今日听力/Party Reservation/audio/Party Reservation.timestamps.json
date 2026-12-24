@@ -1,0 +1,560 @@
+[
+  {
+    "start": 21.22,
+    "end": 23.28,
+    "text": "Good morning, Shaw's Restaurant.",
+    "p": "Manager: Good morning, Shaw's Restaurant."
+  },
+  {
+    "start": 23.64,
+    "end": 24.0,
+    "text": "Hi.",
+    "p": "Maria: Hi. I'd like to book one of your function rooms for a par"
+  },
+  {
+    "start": 24.24,
+    "end": 27.46,
+    "text": "I'd like to book one of your function rooms for a party, please.",
+    "p": "Maria: Hi. I'd like to book one of your function rooms for a par"
+  },
+  {
+    "start": 27.46,
+    "end": 28.74,
+    "text": "Okay, fine.",
+    "p": "Manager: Okay, fine. How many people are you expecting for the p"
+  },
+  {
+    "start": 29.02,
+    "end": 31.42,
+    "text": "How many people are you expecting for the party?",
+    "p": "Manager: Okay, fine. How many people are you expecting for the p"
+  },
+  {
+    "start": 31.74,
+    "end": 34.46,
+    "text": "Well, I'm not quite sure yet, but about sixty.",
+    "p": "Maria: Well, I'm not quite sure yet, but about sixty."
+  },
+  {
+    "start": 35.44,
+    "end": 35.94,
+    "text": "Fine.",
+    "p": "Manager: Fine. So you will need a big room. And what day were yo"
+  },
+  {
+    "start": 36.18,
+    "end": 37.9,
+    "text": "So you will need a big room.",
+    "p": "Manager: Fine. So you will need a big room. And what day were yo"
+  },
+  {
+    "start": 38.12,
+    "end": 39.96,
+    "text": "And what day were you thinking of?",
+    "p": "Manager: Fine. So you will need a big room. And what day were yo"
+  },
+  {
+    "start": 40.14,
+    "end": 42.14,
+    "text": "The party's for my daughter's birthday.",
+    "p": "Maria: The party's for my daughter's birthday. It's her twenty-f"
+  },
+  {
+    "start": 42.4,
+    "end": 43.0,
+    "text": "It's her twenty-first.",
+    "p": "Maria: The party's for my daughter's birthday. It's her twenty-f"
+  },
+  {
+    "start": 44.02,
+    "end": 52.02,
+    "text": "Her birthday's actually on the seventeenth of November, but that's a Friday, so we thought we'd have her party on the eighteenth, as that's a Saturday.",
+    "p": "Maria: The party's for my daughter's birthday. It's her twenty-f"
+  },
+  {
+    "start": 52.38,
+    "end": 55.62,
+    "text": "There'll be lots of her friends there, as well as all the family.",
+    "p": "Maria: The party's for my daughter's birthday. It's her twenty-f"
+  },
+  {
+    "start": 55.62,
+    "end": 58.28,
+    "text": "And what time would you like the room for?",
+    "p": "Manager: And what time would you like the room for?"
+  },
+  {
+    "start": 58.58,
+    "end": 59.92,
+    "text": "Oh, I'm not sure.",
+    "p": "Maria: Oh, I'm not sure. Uh, seven forty-five? Not too late."
+  },
+  {
+    "start": 60.18,
+    "end": 60.3,
+    "text": "Uh, seven forty-five?",
+    "p": "Maria: Oh, I'm not sure. Uh, seven forty-five? Not too late."
+  },
+  {
+    "start": 61.68,
+    "end": 62.7,
+    "text": "Not too late.",
+    "p": "Maria: Oh, I'm not sure. Uh, seven forty-five? Not too late."
+  },
+  {
+    "start": 62.92,
+    "end": 63.28,
+    "text": "Okay.",
+    "p": "Manager: Okay."
+  },
+  {
+    "start": 63.82,
+    "end": 66.12,
+    "text": "And people will probably be leaving about eleven.",
+    "p": "Maria: And people will probably be leaving about eleven."
+  },
+  {
+    "start": 67.02,
+    "end": 67.46,
+    "text": "Fine.",
+    "p": "Manager: Fine. We're open until eleven-thirty."
+  },
+  {
+    "start": 67.7,
+    "end": 68.64,
+    "text": "We're open until eleven-thirty.",
+    "p": "Manager: Fine. We're open until eleven-thirty."
+  },
+  {
+    "start": 69.62,
+    "end": 70.18,
+    "text": "Excellent.",
+    "p": "Maria: Excellent. And what about the menu?"
+  },
+  {
+    "start": 70.38,
+    "end": 72.04,
+    "text": "And what about the menu?",
+    "p": "Maria: Excellent. And what about the menu?"
+  },
+  {
+    "start": 72.38,
+    "end": 75.72,
+    "text": "So, do you want a sit-down meal with waiter service?",
+    "p": "Manager: So, do you want a sit-down meal with waiter service?"
+  },
+  {
+    "start": 75.98,
+    "end": 77.36,
+    "text": "Yes, not a buffet.",
+    "p": "Maria: Yes, not a buffet."
+  },
+  {
+    "start": 77.36,
+    "end": 78.12,
+    "text": "Right.",
+    "p": "Manager: Right. Well, there are several options, including diffe"
+  },
+  {
+    "start": 78.5,
+    "end": 83.1,
+    "text": "Well, there are several options, including different menus at various prices.",
+    "p": "Manager: Right. Well, there are several options, including diffe"
+  },
+  {
+    "start": 83.38,
+    "end": 85.32,
+    "text": "So there's the standard menu.",
+    "p": "Manager: Right. Well, there are several options, including diffe"
+  },
+  {
+    "start": 85.48,
+    "end": 87.6,
+    "text": "That's twenty-five pounds per person.",
+    "p": "Manager: Right. Well, there are several options, including diffe"
+  },
+  {
+    "start": 87.74,
+    "end": 88.16,
+    "text": "Okay.",
+    "p": "Maria: Okay."
+  },
+  {
+    "start": 88.54,
+    "end": 91.5,
+    "text": "Or the celebration menu, which is three courses.",
+    "p": "Manager: Or the celebration menu, which is three courses. It's v"
+  },
+  {
+    "start": 91.5,
+    "end": 92.74,
+    "text": "It's very popular.",
+    "p": "Manager: Or the celebration menu, which is three courses. It's v"
+  },
+  {
+    "start": 93.0,
+    "end": 94.2,
+    "text": "That's thirty-five pounds.",
+    "p": "Manager: Or the celebration menu, which is three courses. It's v"
+  },
+  {
+    "start": 94.5,
+    "end": 94.98,
+    "text": "Okay.",
+    "p": "Maria: Okay. I think I'd rather go with that."
+  },
+  {
+    "start": 94.98,
+    "end": 96.98,
+    "text": "I think I'd rather go with that.",
+    "p": "Maria: Okay. I think I'd rather go with that."
+  },
+  {
+    "start": 97.12,
+    "end": 98.96,
+    "text": "And there's also our gold menu.",
+    "p": "Manager: And there's also our gold menu. That's a five-course me"
+  },
+  {
+    "start": 98.96,
+    "end": 101.66,
+    "text": "That's a five-course menu at fifty pounds.",
+    "p": "Manager: And there's also our gold menu. That's a five-course me"
+  },
+  {
+    "start": 101.66,
+    "end": 104.32,
+    "text": "No, that's definitely too expensive.",
+    "p": "Maria: No, that's definitely too expensive."
+  },
+  {
+    "start": 104.72,
+    "end": 105.06,
+    "text": "Okay.",
+    "p": "Manager: Okay."
+  },
+  {
+    "start": 105.66,
+    "end": 107.74,
+    "text": "Now, not all the guests eat meat.",
+    "p": "Maria: Now, not all the guests eat meat. Will there be something"
+  },
+  {
+    "start": 107.74,
+    "end": 109.38,
+    "text": "Will there be something for them?",
+    "p": "Maria: Now, not all the guests eat meat. Will there be something"
+  },
+  {
+    "start": 109.58,
+    "end": 110.24,
+    "text": "Of course.",
+    "p": "Manager: Of course. We'll make sure there's a vegetarian option "
+  },
+  {
+    "start": 110.6,
+    "end": 114.0,
+    "text": "We'll make sure there's a vegetarian option for each course.",
+    "p": "Manager: Of course. We'll make sure there's a vegetarian option "
+  },
+  {
+    "start": 114.2,
+    "end": 114.6,
+    "text": "Great.",
+    "p": "Maria: Great."
+  },
+  {
+    "start": 115.22,
+    "end": 118.08,
+    "text": "And do you know if any of the guests have food allergies?",
+    "p": "Manager: And do you know if any of the guests have food allergie"
+  },
+  {
+    "start": 118.4,
+    "end": 120.32,
+    "text": "Anything like shellfish, for example?",
+    "p": "Manager: And do you know if any of the guests have food allergie"
+  },
+  {
+    "start": 120.32,
+    "end": 126.28,
+    "text": "I'll need to check, but I do know that one of my daughter's friends is very allergic to strawberries.",
+    "p": "Maria: I'll need to check, but I do know that one of my daughter"
+  },
+  {
+    "start": 126.86,
+    "end": 129.02,
+    "text": "Even just being near them can be a problem.",
+    "p": "Maria: I'll need to check, but I do know that one of my daughter"
+  },
+  {
+    "start": 129.44,
+    "end": 129.74,
+    "text": "Okay.",
+    "p": "Manager: Okay. I'll make a note to our chef to avoid those compl"
+  },
+  {
+    "start": 130.12,
+    "end": 133.18,
+    "text": "I'll make a note to our chef to avoid those completely.",
+    "p": "Manager: Okay. I'll make a note to our chef to avoid those compl"
+  },
+  {
+    "start": 133.62,
+    "end": 135.82,
+    "text": "Do you have any other requests for desserts?",
+    "p": "Manager: Okay. I'll make a note to our chef to avoid those compl"
+  },
+  {
+    "start": 136.12,
+    "end": 138.38,
+    "text": "Well, I'd like a choice if possible.",
+    "p": "Maria: Well, I'd like a choice if possible. And could we have ch"
+  },
+  {
+    "start": 138.6,
+    "end": 140.78,
+    "text": "And could we have cheese as well?",
+    "p": "Maria: Well, I'd like a choice if possible. And could we have ch"
+  },
+  {
+    "start": 141.0,
+    "end": 141.66,
+    "text": "Of course.",
+    "p": "Manager: Of course. No problem. We can provide that."
+  },
+  {
+    "start": 141.66,
+    "end": 142.42,
+    "text": "No problem.",
+    "p": "Manager: Of course. No problem. We can provide that."
+  },
+  {
+    "start": 142.72,
+    "end": 143.84,
+    "text": "We can provide that.",
+    "p": "Manager: Of course. No problem. We can provide that."
+  },
+  {
+    "start": 159.28,
+    "end": 162.54,
+    "text": "Now, do you have any other requests I could help with?",
+    "p": "Manager: Now, do you have any other requests I could help with? "
+  },
+  {
+    "start": 162.8,
+    "end": 164.86,
+    "text": "What about after-dinner entertainment?",
+    "p": "Manager: Now, do you have any other requests I could help with? "
+  },
+  {
+    "start": 165.16,
+    "end": 167.38,
+    "text": "You can book a band if you'd like live music.",
+    "p": "Manager: Now, do you have any other requests I could help with? "
+  },
+  {
+    "start": 167.62,
+    "end": 171.56,
+    "text": "Actually, I think a disco would be best, if you can arrange that.",
+    "p": "Maria: Actually, I think a disco would be best, if you can arran"
+  },
+  {
+    "start": 171.76,
+    "end": 172.44,
+    "text": "No problem.",
+    "p": "Manager: No problem."
+  },
+  {
+    "start": 172.44,
+    "end": 176.2,
+    "text": "And I heard you might be able to put on a fireworks display.",
+    "p": "Maria: And I heard you might be able to put on a fireworks displ"
+  },
+  {
+    "start": 176.42,
+    "end": 177.44,
+    "text": "Is that possible?",
+    "p": "Maria: And I heard you might be able to put on a fireworks displ"
+  },
+  {
+    "start": 177.84,
+    "end": 180.68,
+    "text": "We aren't offering that service anymore, I'm afraid.",
+    "p": "Manager: We aren't offering that service anymore, I'm afraid. It"
+  },
+  {
+    "start": 180.68,
+    "end": 182.48,
+    "text": "It was just too expensive.",
+    "p": "Manager: We aren't offering that service anymore, I'm afraid. It"
+  },
+  {
+    "start": 182.8,
+    "end": 183.62,
+    "text": "Oh, I see.",
+    "p": "Maria: Oh, I see."
+  },
+  {
+    "start": 184.14,
+    "end": 187.66,
+    "text": "Now, the menu package you've chosen includes a few other nice things.",
+    "p": "Manager: Now, the menu package you've chosen includes a few othe"
+  },
+  {
+    "start": 187.86,
+    "end": 188.84,
+    "text": "Oh, like what?",
+    "p": "Maria: Oh, like what?"
+  },
+  {
+    "start": 189.14,
+    "end": 192.6,
+    "text": "We'll decorate the room for you, which creates a nice party atmosphere.",
+    "p": "Manager: We'll decorate the room for you, which creates a nice p"
+  },
+  {
+    "start": 192.74,
+    "end": 196.4,
+    "text": "We can use different colors for the balloons: silver, gold-",
+    "p": "Manager: We'll decorate the room for you, which creates a nice p"
+  },
+  {
+    "start": 196.4,
+    "end": 201.12,
+    "text": "She loves pink, but actually, I think she'd prefer flowers to balloons.",
+    "p": "Maria: She loves pink, but actually, I think she'd prefer flower"
+  },
+  {
+    "start": 201.16,
+    "end": 204.1,
+    "text": "So let's go for them instead in the same color.",
+    "p": "Maria: She loves pink, but actually, I think she'd prefer flower"
+  },
+  {
+    "start": 204.44,
+    "end": 205.12,
+    "text": "No problem.",
+    "p": "Manager: No problem. Now, you mentioned that the party's for you"
+  },
+  {
+    "start": 205.6,
+    "end": 207.92,
+    "text": "Now, you mentioned that the party's for your daughter.",
+    "p": "Manager: No problem. Now, you mentioned that the party's for you"
+  },
+  {
+    "start": 208.16,
+    "end": 210.46,
+    "text": "We make birthday cakes if you'd like one.",
+    "p": "Manager: No problem. Now, you mentioned that the party's for you"
+  },
+  {
+    "start": 210.64,
+    "end": 211.54,
+    "text": "Okay, yes.",
+    "p": "Maria: Okay, yes. We'll definitely want a cake."
+  },
+  {
+    "start": 211.72,
+    "end": 213.38,
+    "text": "We'll definitely want a cake.",
+    "p": "Maria: Okay, yes. We'll definitely want a cake."
+  },
+  {
+    "start": 213.38,
+    "end": 215.82,
+    "text": "And we can put a special message on top.",
+    "p": "Manager: And we can put a special message on top. What would you"
+  },
+  {
+    "start": 216.08,
+    "end": 217.16,
+    "text": "What would you like?",
+    "p": "Manager: And we can put a special message on top. What would you"
+  },
+  {
+    "start": 217.46,
+    "end": 220.22,
+    "text": "Um, congratulations, and then her name.",
+    "p": "Maria: Um, congratulations, and then her name. That's Susie."
+  },
+  {
+    "start": 220.38,
+    "end": 221.18,
+    "text": "That's Susie.",
+    "p": "Maria: Um, congratulations, and then her name. That's Susie."
+  },
+  {
+    "start": 221.48,
+    "end": 221.96,
+    "text": "Fine.",
+    "p": "Manager: Fine."
+  },
+  {
+    "start": 222.4,
+    "end": 231.16,
+    "text": "Now, one or two of the guests are coming by train, but they stop running quite early, so they'll need a taxi to take them to the Forest Hotel after the party.",
+    "p": "Maria: Now, one or two of the guests are coming by train, but th"
+  },
+  {
+    "start": 231.38,
+    "end": 233.5,
+    "text": "Is that something you can sort out?",
+    "p": "Maria: Now, one or two of the guests are coming by train, but th"
+  },
+  {
+    "start": 233.88,
+    "end": 234.46,
+    "text": "Absolutely.",
+    "p": "Manager: Absolutely. Anything else?"
+  },
+  {
+    "start": 234.9,
+    "end": 235.64,
+    "text": "Anything else?",
+    "p": "Manager: Absolutely. Anything else?"
+  },
+  {
+    "start": 235.64,
+    "end": 237.5,
+    "text": "I think that's all for now.",
+    "p": "Maria: I think that's all for now."
+  },
+  {
+    "start": 237.98,
+    "end": 238.34,
+    "text": "Okay.",
+    "p": "Manager: Okay. Well, just get in touch if you think of anything "
+  },
+  {
+    "start": 238.7,
+    "end": 241.54,
+    "text": "Well, just get in touch if you think of anything else.",
+    "p": "Manager: Okay. Well, just get in touch if you think of anything "
+  },
+  {
+    "start": 241.78,
+    "end": 247.18,
+    "text": "Now, if I can just take some contact details, I just need your name and phone number.",
+    "p": "Manager: Okay. Well, just get in touch if you think of anything "
+  },
+  {
+    "start": 247.42,
+    "end": 249.86,
+    "text": "I'm Maria Nelson, and my number's oh seven seven four nine one three two seven six oh.",
+    "p": "Maria: I'm Maria Nelson, and my number's oh seven seven four nin"
+  },
+  {
+    "start": 254.6,
+    "end": 255.16,
+    "text": "Excellent.",
+    "p": "Manager: Excellent. We look forward to seeing you soon."
+  },
+  {
+    "start": 255.28,
+    "end": 257.52,
+    "text": "We look forward to seeing you soon.",
+    "p": "Manager: Excellent. We look forward to seeing you soon."
+  }
+]

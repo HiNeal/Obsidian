@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/Plant' thermometer' triggers springtime growth by measuring night-time heat/audio/Plant thermometer triggers springtime growth by measuring night-time heat.mp3]]
-
 a ==photoreceptor== molecule in plant cells has been found to have a second job as a ==thermometer== after dark - <u>allowing</u> plants <u>to</u> read seasonal temperature changes. Scientists say the discovery could help ==breed== ==crops== that <u>are more ==resilient== to</u> the temperatures expected to <u>result from</u> climate change
 
 A  An international team of scientists <u>led by</u> the University of Cambridge has discovered that the 'thermometer' molecule in plants <u>enables</u> them <u>to</u> develop <u>according to</u> seasonal temperature changes. Researchers have ==revealed== that molecules called phytochromes - used by plants to ==detect== light during the day-actually change their function in darkness to become cellular temperature ==gauges== that ==measure== the heat of the night.The new findings, published in the journal Science, show that phytochromes control genetic ==switches== <u>in response to</u> temperature <u>as well as</u> light to ==dictate== plant development.

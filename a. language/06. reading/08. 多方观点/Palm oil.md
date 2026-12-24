@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/08. 多方观点/Palm oil/audio/Palm oil.mp3]]
-
 Palm oil is an ==edible== oil <u>derived from</u> the fruit of the African oil palm tree, and is ==currently== the most ==consumed== ==vegetable== oil in the world. It's almost certainly in the soap we wash with in the morning, the sandwich we have for lunch, and the biscuits we snack on during the day. Why is palm oil so attractive for ==manufacturers==? Primarily because its unique properties – such as remaining solid at room temperature – make it an ideal ==ingredient== for ==long-term== ==preservation==, allowing many packaged foods on supermarket shelves to have 'best before' dates of months, even years, into the future.
 
 Many farmers have ==seized== the opportunity to ==maximise== the planting of oil palm trees. Between 1990 and 2012, the global land area ==devoted== to growing oil palm trees grew from 6 to 17 million hectares, now <u>accounting for</u> around ten percent of total ==cropland== in the entire world. From a mere two million tonnes of palm oil being produced annually globally 50 years ago, there are now around 60 million tonnes produced every single year, a figure looking likely to double or even triple by the middle of the century.

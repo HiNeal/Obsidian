@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Can the planet's coral reefs be saved/audio/Can the planet's coral reefs be saved.mp3]]
-
 A    ==Conservationists== have <u>put the final touches to</u> a giant artificial reef they have been ==assembling== at the ==world-renowned== Zoological Society of London (London Zoo). Samples of the planet’s most spectacular ==corals== – vivid green branching coral, yellow scroll, blue ridge and many more species – have been added to the giant ==tank== <u>along with</u> fish that <u>thrive in</u> their presence: blue ==tang==, ==clownfish== and many others. The reef is in the zoo’s new gallery, Tiny ==Giants==, which <u>is dedicated to</u> the ==minuscule== ==invertebrate== creatures that <u>==sustain== life</u> <u>across the planet</u>. The coral reef tank and its seven-metre-wide window <u>form the core of</u> the exhibition.
 
 ‘Coral reefs are the most diverse ecosystems on Earth and we want to show people how wonderful they are,’ said Paul Pearce-Kelly, senior ==curator== of ==invertebrates== and fish at the Zoological Society of London. ‘However, we also want to highlight the research and <u>conservation efforts</u> that are now being carried out to try to <u>save</u> them <u>from</u> <u>the threat of</u> <u>global warming</u>.’ They want people to see what is being done to try to save these ==wonders==.

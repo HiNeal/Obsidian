@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/03. 人物生平/The Davies Sisters/audio/The Davies Sisters.mp3]]
-
 Between 1908 and 1924, Gwendoline and Margaret Davies ==amassed== one of the largest collections of late-nineteenth and early-twentieth-century French paintings in Britain
 
 Gwendoline (1882–1951) and Margaret (1884–1963) Davies were the granddaughters of David Davies, a ==Welshman== who amassed a ==fortune== in the shipping and mining industries. In 1907, when Gwendoline came into her ==inheritance== (Margaret would follow in 1909), the sisters <u>were said to</u> be the wealthiest unmarried women in ==Britain==. Their ==religious== ==upbringing== in ==rural== ==Wales== gave them <u>a deep sense of</u> social responsibility and they chose to use their inheritance for cultural and ==philanthropic==* purposes.

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/10. 推翻旧说/Insight or evolution?/audio/Insight or evolution.mp3]]
-
 Two scientists consider the origins of discoveries and other innovative behavior
 
 Scientific discovery is popularly believed to result from the ==sheer== genius of such ==intellectual== stars as ==naturalist== Charles Darwin and ==theoretical== physicist Albert Einstein. Our view of such unique contributions to science often ==disregards== the person's <u>prior experience</u> and the efforts of their ==lesser-known== ==predecessors==. ==Conventional== wisdom also places great weight on ==insight== in promoting breakthrough scientific achievements, as if ideas ==spontaneously== <u>pop into someone's head</u> - fully formed and functional.

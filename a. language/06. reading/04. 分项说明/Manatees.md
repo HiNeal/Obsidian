@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Manatees/audio/Manatees.mp3]]
-
 Manatees, <u>also known as</u> sea cows, are ==aquatic== mammals that belong to a group of animals called Sirenia. This group also contains dugongs. Dugongs and manatees look quite alike - they <u>are similar in</u> size, colour and shape, and both have flexible ==flippers== for ==forelimbs==. However, the manatee has a ==broad==, rounded tail, whereas the dugong's is ==fluked==, like that of a whale. There are three species of manatees: the West Indian manatee (Trichechus manatus), the African manatee (Trichechus senegalensis) and the Amazonian manatee (Trichechus inunguis).
 
 Unlike most mammals, manatees have only six bones in their neck - most others, including humans and giraffes, have seven. This short neck <u>allows</u> a manatee <u>to</u> move its head up and down, but not side to side. To see something on its left or its right, a manatee must turn its entire body, ==steering== with its flippers. Manatees have ==pectoral== flippers but no back ==limbs==, only a tail for ==propulsion==. They do have ==pelvic== bones, however - <u>a leftover from</u> their evolution from a four-legged to a fully aquatic animal. Manatees share some visual <u>similarities to</u> elephants. Like elephants, manatees have thick, ==wrinkled== skin. They also have some hairs covering their bodies which help them ==sense== ==vibrations== in the water around them.

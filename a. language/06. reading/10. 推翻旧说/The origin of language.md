@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/10. 推翻旧说/The origin of language/audio/The origin of language.mp3]]
-
 (A) Theories on the origin and evolution of language have been <u>a major area of</u> my research for many years. By 1859, when British scientist Charles Darwin published The Origin of Species, there was already <u>a great deal</u> of interest in this subject. However, the debate <u>became plagued by</u> strange theories, so much so that in 1866 the influential Société de Linguistique de Paris banned all discussions about the origin of language. The ban lasted for more than a century, before <u>a surge of</u> research began during the 1990s. Linguists, psychologists, anthropologists and archaeologists now frequently debate the origin of language and have published many articles and books on this topic. And yet, despite almost frenzied activity, limited progress has been made.
 
 (B) I believe there are four reasons for this. The first is an insufficient <u>concern with</u> the archaeological and fossil proof of the brains and behaviour of our human ancestors. Many theories <u>to date</u> rely on an ==assumed== association between brain size and language abilities, without ==acknowledging== the problem this creates: fossil evidence indicates that the Neanderthals had larger brains than modern humans, Homo sapiens, but archaeological evidence indicates that the Neanderthals lacked <u>a capacity for</u> language. So something <u>is seriously amiss with</u> those theories.

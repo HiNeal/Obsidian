@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Australia's Airborne Dentists/audio/Australia's Airborne Dentists.mp3]]
-
 (A) Australians living or travelling in ==rural== and <u>remote areas</u> can face particular difficulties when they need <u>medical care</u>. Hundreds of kilometres from major cities and many hours <u>by road</u> from the closest hospital or ==clinic==, some rural Australians do not have easy <u>access to</u> doctors, nurses and dentists. Organisations such as the Royal Flying Doctor Service (RFDS) have been established to bring <u>health services</u> to ==outback== Australian communities. The RFDS <u>provides</u> free medical care <u>to</u> people who live, work or travel in remote and regional parts of Australia. This non-profit organisation is the oldest and largest airborne health service <u>of its kind</u> in the world, and since 1928 it has used small aircraft to send doctors and nurses to some of Australia's most far-away communities.
 
 (B) <u>In recent years</u>, the RFDS has also started to ==fly== dentists to regional Australia. <u>As well as</u> offering mobile dental clinics, the RFDS offers <u>a range of</u> ==preventative== and educational services. <u>Looking after</u> the teeth of people in remote areas presents special challenges. These include providing care to ==disparate== communities with no established dental facilities, and <u>dealing with</u> higher ==incidences== of other diseases which <u>are linked to</u>, or <u>caused by</u> poor dental health.

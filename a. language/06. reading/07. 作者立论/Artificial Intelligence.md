@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/07. 作者立论/Artificial Intelligence/audio/Artificial Intelligence.mp3]]
-
 In many countries in the West, ==hysteria== about the future of artificial intelligence (AI) is everywhere. There seems to be <u>no ==shortage== of</u> ==sensationalist== news about how AI could cure diseases, accelerate human innovation and improve human creativity. Just looking at the media headlines, you might think that we are already living in a future where AI has ==infiltrated== <u>every aspect of</u> society.
 
 <u>While it is undeniable that</u> AI has <u>opened up</u> <u>a wealth of</u> promising opportunities, it has also <u>led to</u> the <u>==emergence== of</u> a mindset that can <u>be best described as</u> 'AI solutionism'. This is the ==philosophy== that, <u>==given==</u> enough data, machine learning algorithms can solve all of humanity's problems. But, in fact, instead of supporting AI progress, this mindset actually ==jeopardises== the value of machine intelligence by ==disregarding== important AI safety principles and <u>setting unrealistic expectations</u> about what AI can really do for humanity.

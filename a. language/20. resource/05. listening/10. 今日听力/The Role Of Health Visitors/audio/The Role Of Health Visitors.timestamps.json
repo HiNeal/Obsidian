@@ -1,0 +1,362 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.0,
+    "text": "Hi, Lisa.",
+    "p": "Dr. Harris: Hi, Lisa. Good to see you again, especially since yo"
+  },
+  {
+    "start": 1.3,
+    "end": 6.3,
+    "text": "Good to see you again, especially since you've chosen to do your master's with us.",
+    "p": "Dr. Harris: Hi, Lisa. Good to see you again, especially since yo"
+  },
+  {
+    "start": 6.48,
+    "end": 13.06,
+    "text": "Well, I enjoyed my 1st degree in nursing, and I decided I want to become a health visitor.",
+    "p": "Lisa: Well, I enjoyed my 1st degree in nursing, and I decided I "
+  },
+  {
+    "start": 13.32,
+    "end": 22.06,
+    "text": "You know, someone who promotes health and wellbeing and is part of a team within a community, getting out and meeting people of all ages.",
+    "p": "Lisa: Well, I enjoyed my 1st degree in nursing, and I decided I "
+  },
+  {
+    "start": 22.36,
+    "end": 25.5,
+    "text": "So that's why I chose this research project.",
+    "p": "Lisa: Well, I enjoyed my 1st degree in nursing, and I decided I "
+  },
+  {
+    "start": 25.5,
+    "end": 26.68,
+    "text": "Excellent.",
+    "p": "Dr. Harris: Excellent. And your focus, the role of a health visi"
+  },
+  {
+    "start": 27.1,
+    "end": 32.04,
+    "text": "And your focus, the role of a health visitor in the community, is spot on.",
+    "p": "Dr. Harris: Excellent. And your focus, the role of a health visi"
+  },
+  {
+    "start": 32.32,
+    "end": 39.24,
+    "text": "But at this stage, you need to keep an open mind so you can respond to initial findings once you get underway.",
+    "p": "Dr. Harris: Excellent. And your focus, the role of a health visi"
+  },
+  {
+    "start": 39.72,
+    "end": 43.84,
+    "text": "From what I read, the role seems to vary quite considerably.",
+    "p": "Lisa: From what I read, the role seems to vary quite considerabl"
+  },
+  {
+    "start": 44.3,
+    "end": 44.82,
+    "text": "Yes.",
+    "p": "Dr. Harris: Yes. Some health visitors tend to focus on liaising "
+  },
+  {
+    "start": 45.18,
+    "end": 49.58,
+    "text": "Some health visitors tend to focus on liaising with family doctors.",
+    "p": "Dr. Harris: Yes. Some health visitors tend to focus on liaising "
+  },
+  {
+    "start": 49.82,
+    "end": 52.66,
+    "text": "Others work independently with new patients.",
+    "p": "Dr. Harris: Yes. Some health visitors tend to focus on liaising "
+  },
+  {
+    "start": 52.66,
+    "end": 64.56,
+    "text": "The work of health visitors in future is most likely to rely on the relationship between these roles, and I think that would be an interesting angle for you to pursue at some stage.",
+    "p": "Dr. Harris: Yes. Some health visitors tend to focus on liaising "
+  },
+  {
+    "start": 64.98,
+    "end": 65.46,
+    "text": "Yes.",
+    "p": "Lisa: Yes. What I really want to impact is the problem of physic"
+  },
+  {
+    "start": 65.82,
+    "end": 74.42,
+    "text": "What I really want to impact is the problem of physical development checks, which start with babies when they are only a few days old.",
+    "p": "Lisa: Yes. What I really want to impact is the problem of physic"
+  },
+  {
+    "start": 74.68,
+    "end": 75.14,
+    "text": "Right.",
+    "p": "Dr. Harris: Right."
+  },
+  {
+    "start": 75.14,
+    "end": 82.68,
+    "text": "Another area which I am thinking of investigating is the monitoring of nurseries, which is currently under review.",
+    "p": "Lisa: Another area which I am thinking of investigating is the m"
+  },
+  {
+    "start": 82.94,
+    "end": 88.36,
+    "text": "And there is the issue of preschools, at what age they should take very young children.",
+    "p": "Lisa: Another area which I am thinking of investigating is the m"
+  },
+  {
+    "start": 88.74,
+    "end": 98.16,
+    "text": "I thought I'd also include child minders, the individuals in the area of Haynes that might not be qualified, but look after young children.",
+    "p": "Lisa: Another area which I am thinking of investigating is the m"
+  },
+  {
+    "start": 98.62,
+    "end": 102.66,
+    "text": "That's an area I'd stay clear of, as it's very complex.",
+    "p": "Dr. Harris: That's an area I'd stay clear of, as it's very compl"
+  },
+  {
+    "start": 102.66,
+    "end": 104.66,
+    "text": "Okay, will do.",
+    "p": "Lisa: Okay, will do. Anyway, I'd also like to make a short film "
+  },
+  {
+    "start": 105.0,
+    "end": 109.8,
+    "text": "Anyway, I'd also like to make a short film about a few children.",
+    "p": "Lisa: Okay, will do. Anyway, I'd also like to make a short film "
+  },
+  {
+    "start": 110.12,
+    "end": 118.62,
+    "text": "A good idea, but it will depend on building up a relationship with one or 2 health visitors willing to introduce you to a family.",
+    "p": "Dr. Harris: A good idea, but it will depend on building up a rel"
+  },
+  {
+    "start": 118.92,
+    "end": 126.02,
+    "text": "An opportunity like that would allow you to look at how young children begin to form words, for example.",
+    "p": "Dr. Harris: A good idea, but it will depend on building up a rel"
+  },
+  {
+    "start": 126.02,
+    "end": 140.2,
+    "text": "And peer relationships between children, as well as the ways in which they relate and play with each other, especially when they are around 2 to 3 years old, although early use of language is my main interest.",
+    "p": "Lisa: And peer relationships between children, as well as the wa"
+  },
+  {
+    "start": 140.2,
+    "end": 148.82,
+    "text": "Okay, but there are other topic areas I'd like you to consider before we finalize the content and structure of your research.",
+    "p": "Dr. Harris: Okay, but there are other topic areas I'd like you t"
+  },
+  {
+    "start": 149.06,
+    "end": 155.6,
+    "text": "An equally important area is the child's home environment and the effect of a newborn baby.",
+    "p": "Dr. Harris: Okay, but there are other topic areas I'd like you t"
+  },
+  {
+    "start": 155.86,
+    "end": 156.58,
+    "text": "Right.",
+    "p": "Lisa: Right."
+  },
+  {
+    "start": 156.58,
+    "end": 164.96,
+    "text": "You need to consider the impact of this on the parents, particularly if the family lives in poor economic circumstances.",
+    "p": "Dr. Harris: You need to consider the impact of this on the paren"
+  },
+  {
+    "start": 165.28,
+    "end": 171.82,
+    "text": "Of course, the additional expense could be a worry, especially if there are other children.",
+    "p": "Dr. Harris: You need to consider the impact of this on the paren"
+  },
+  {
+    "start": 172.2,
+    "end": 177.94,
+    "text": "Certainly, all those matters are very sensitive and not necessarily easy to detect.",
+    "p": "Dr. Harris: You need to consider the impact of this on the paren"
+  },
+  {
+    "start": 178.32,
+    "end": 184.34,
+    "text": "There's plenty of help available, but many people often feel too proud to ask for it.",
+    "p": "Dr. Harris: You need to consider the impact of this on the paren"
+  },
+  {
+    "start": 184.34,
+    "end": 189.86,
+    "text": "This is the area where I will need to be familiar with family law, isn't it?",
+    "p": "Lisa: This is the area where I will need to be familiar with fam"
+  },
+  {
+    "start": 190.16,
+    "end": 191.34,
+    "text": "Very much so.",
+    "p": "Dr. Harris: Very much so. By all means, be aware of the medical "
+  },
+  {
+    "start": 191.66,
+    "end": 197.98,
+    "text": "By all means, be aware of the medical conditions, and you also need to consider social practice.",
+    "p": "Dr. Harris: Very much so. By all means, be aware of the medical "
+  },
+  {
+    "start": 198.14,
+    "end": 206.52,
+    "text": "But you'll find that in most circumstances, you will have to refer to the law to understand how far a health visitor can intervene.",
+    "p": "Dr. Harris: Very much so. By all means, be aware of the medical "
+  },
+  {
+    "start": 206.92,
+    "end": 209.04,
+    "text": "Yes, I appreciate that.",
+    "p": "Lisa: Yes, I appreciate that."
+  },
+  {
+    "start": 209.04,
+    "end": 211.2,
+    "text": "Now, your book list.",
+    "p": "Dr. Harris: Now, your book list. I'm glad to see Worldwide Healt"
+  },
+  {
+    "start": 211.62,
+    "end": 216.24,
+    "text": "I'm glad to see Worldwide Health Care Policies tops your list.",
+    "p": "Dr. Harris: Now, your book list. I'm glad to see Worldwide Healt"
+  },
+  {
+    "start": 216.48,
+    "end": 223.52,
+    "text": "Well, I wasn't sure how relevant it would be, but it's a new edition, so the information is current.",
+    "p": "Lisa: Well, I wasn't sure how relevant it would be, but it's a n"
+  },
+  {
+    "start": 223.94,
+    "end": 233.84,
+    "text": "Yes, some of it may not be relevant, but it's important to keep abreast of developments in other countries which may inform our own government's legislation.",
+    "p": "Dr. Harris: Yes, some of it may not be relevant, but it's import"
+  },
+  {
+    "start": 233.84,
+    "end": 235.06,
+    "text": "I understand.",
+    "p": "Lisa: I understand. What about Supporting Vulnerable Families? I"
+  },
+  {
+    "start": 235.48,
+    "end": 238.62,
+    "text": "What about Supporting Vulnerable Families?",
+    "p": "Lisa: I understand. What about Supporting Vulnerable Families? I"
+  },
+  {
+    "start": 238.72,
+    "end": 242.58,
+    "text": "It's not as costly as some of the other books on my list.",
+    "p": "Lisa: I understand. What about Supporting Vulnerable Families? I"
+  },
+  {
+    "start": 242.76,
+    "end": 248.42,
+    "text": "It's an excellent buy considering the price, even though it does leave a few things out.",
+    "p": "Dr. Harris: It's an excellent buy considering the price, even th"
+  },
+  {
+    "start": 248.78,
+    "end": 252.56,
+    "text": "I've already ordered Health Visitors and Child Protection.",
+    "p": "Lisa: I've already ordered Health Visitors and Child Protection."
+  },
+  {
+    "start": 252.88,
+    "end": 254.84,
+    "text": "I hope that was right.",
+    "p": "Lisa: I've already ordered Health Visitors and Child Protection."
+  },
+  {
+    "start": 254.84,
+    "end": 263.4,
+    "text": "Well, it's very expensive, but it's a sound investment, and there aren't many textbooks which cover as much detail as this.",
+    "p": "Dr. Harris: Well, it's very expensive, but it's a sound investme"
+  },
+  {
+    "start": 263.72,
+    "end": 268.9,
+    "text": "It will be a valuable reference, even if the style is occasionally boring.",
+    "p": "Dr. Harris: Well, it's very expensive, but it's a sound investme"
+  },
+  {
+    "start": 269.22,
+    "end": 272.38,
+    "text": "And what about The Future of Health Visiting?",
+    "p": "Lisa: And what about The Future of Health Visiting? I'm unsure h"
+  },
+  {
+    "start": 272.68,
+    "end": 275.64,
+    "text": "I'm unsure how useful it will be.",
+    "p": "Lisa: And what about The Future of Health Visiting? I'm unsure h"
+  },
+  {
+    "start": 275.64,
+    "end": 278.8,
+    "text": "Useful in a utilitarian sense?",
+    "p": "Dr. Harris: Useful in a utilitarian sense? Probably not. But it'"
+  },
+  {
+    "start": 279.0,
+    "end": 280.06,
+    "text": "Probably not.",
+    "p": "Dr. Harris: Useful in a utilitarian sense? Probably not. But it'"
+  },
+  {
+    "start": 280.28,
+    "end": 286.76,
+    "text": "But it's stimulating in the way the writer considers what health visiting could be like in a perfect world.",
+    "p": "Dr. Harris: Useful in a utilitarian sense? Probably not. But it'"
+  },
+  {
+    "start": 287.06,
+    "end": 293.76,
+    "text": "I'd suggest dipping into it to discover the improvements which could be made if money were no object.",
+    "p": "Dr. Harris: Useful in a utilitarian sense? Probably not. But it'"
+  },
+  {
+    "start": 294.18,
+    "end": 296.74,
+    "text": "And Resources for Health Visitors?",
+    "p": "Lisa: And Resources for Health Visitors?"
+  },
+  {
+    "start": 297.58,
+    "end": 301.22,
+    "text": "Strangely enough, it's not as helpful as the title suggested.",
+    "p": "Dr. Harris: Strangely enough, it's not as helpful as the title s"
+  },
+  {
+    "start": 301.58,
+    "end": 314.12,
+    "text": "It offers a huge variety of activities and strategies which are great when working with young children, but they're presented in a rather haphazard way, and the index isn't much use either.",
+    "p": "Dr. Harris: Strangely enough, it's not as helpful as the title s"
+  },
+  {
+    "start": 314.48,
+    "end": 316.8,
+    "text": "Be very careful when using it.",
+    "p": "Dr. Harris: Strangely enough, it's not as helpful as the title s"
+  },
+  {
+    "start": 317.02,
+    "end": 317.52,
+    "text": "Okay.",
+    "p": "Lisa: Okay."
+  }
+]

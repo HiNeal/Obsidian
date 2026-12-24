@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/Ahead of its time/audio/Ahead of its time.mp3]]
-
 <u>A chance discovery</u> in New Zealand has challenged the country’s <u>recorded history</u>.
 
 (A) One October afternoon, a young New Zealander, Sam Tobin, <u>called his dogs</u> and went for a walk down to the nearby Ruamahanga River. Having been very high for days, the river had <u>at last</u> fallen, and Tobin <u>was eager to</u> see what changes the floods had brought. The family farm ==borders== the river, and a four-metre-high <u>flood ==bank==</u> <u>testifies to</u> its <u>natural ==tendency== to</u> flood.

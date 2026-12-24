@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/The Step Pyramid of Djoser/audio/The Step Pyramid of Djoser.mp3]]
-
 The ==pyramids== are the most famous ==monuments== of ancient Egypt and still <u>hold enormous interest for</u> people in the present day. These ==grand==, impressive ==tributes== to the memory of the Egyptian kings have <u>become linked with</u> the country even though other cultures, such as the Chinese and Mayan, also built pyramids. <u>The evolution of</u> the pyramid form has been written and argued about for centuries. However, <u>there is no question that</u>, <u>as far as</u> Egypt <u>is concerned</u>, it began with one monument to one king designed by one brilliant ==architect==: the Step Pyramid of Djoser at Saqqara.
 
 Djoser was the first king of the Third Dynasty of Egypt and the first to build in stone. <u>Prior to</u> Djoser's ==reign==, ==tombs== were ==rectangular== monuments made of dried clay brick, which covered underground ==passages== where the ==deceased== person was buried. For reasons which ==remain== unclear, Djoser's main ==official==, whose name was Imhotep, <u>conceived of</u> building a taller, more impressive tomb for his king by stacking stone ==slabs== <u>on top of one another</u>, progressively making them smaller, to form the shape now <u>known as</u> the Step Pyramid. Djoser <u>is thought to</u> have reigned for 19 years, but some historians and scholars ==attribute== a much longer time for his ==rule==, owing to the number and size of the monuments he built.

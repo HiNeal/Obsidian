@@ -1,0 +1,374 @@
+[
+  {
+    "start": 0.6,
+    "end": 5.06,
+    "text": "Hello, Steynford College external course registration, can I help you?",
+    "p": "Staff: Hello, Steynford College external course registration, ca"
+  },
+  {
+    "start": 5.64,
+    "end": 10.22,
+    "text": "Yeah, I'm ringing to find out about one-day classes next year.",
+    "p": "Caller: Yeah, I'm ringing to find out about one-day classes next"
+  },
+  {
+    "start": 10.7,
+    "end": 22.0,
+    "text": "I got a leaflet about them in the post but I lost it, and I understand some of the classes are filling up fast, so I might need to book quite soon if I want to go ahead.",
+    "p": "Caller: Yeah, I'm ringing to find out about one-day classes next"
+  },
+  {
+    "start": 22.38,
+    "end": 22.78,
+    "text": "Sure.",
+    "p": "Staff: Sure. Can you remember which one you were considering?"
+  },
+  {
+    "start": 23.18,
+    "end": 25.82,
+    "text": "Can you remember which one you were considering?",
+    "p": "Staff: Sure. Can you remember which one you were considering?"
+  },
+  {
+    "start": 25.82,
+    "end": 28.04,
+    "text": "There were a few actually.",
+    "p": "Caller: There were a few actually. I remember there was one on h"
+  },
+  {
+    "start": 28.42,
+    "end": 33.0,
+    "text": "I remember there was one on how to make Vietnamese food that sounded good.",
+    "p": "Caller: There were a few actually. I remember there was one on h"
+  },
+  {
+    "start": 33.26,
+    "end": 35.72,
+    "text": "I think that was on the 13th of January.",
+    "p": "Caller: There were a few actually. I remember there was one on h"
+  },
+  {
+    "start": 36.06,
+    "end": 37.66,
+    "text": "It cost about 60 pounds.",
+    "p": "Caller: There were a few actually. I remember there was one on h"
+  },
+  {
+    "start": 38.68,
+    "end": 42.9,
+    "text": "Yes, you're right about the date, but it's 59 pounds actually.",
+    "p": "Staff: Yes, you're right about the date, but it's 59 pounds actu"
+  },
+  {
+    "start": 43.42,
+    "end": 52.42,
+    "text": "It's a very popular class, and among other things the teacher explains how Vietnamese food includes lots of different herbs.",
+    "p": "Staff: Yes, you're right about the date, but it's 59 pounds actu"
+  },
+  {
+    "start": 53.22,
+    "end": 59.7,
+    "text": "I'm afraid that all the places are taken at present, but I can put you on the waiting list if you want?",
+    "p": "Staff: Yes, you're right about the date, but it's 59 pounds actu"
+  },
+  {
+    "start": 60.12,
+    "end": 61.5,
+    "text": "No, that's OK.",
+    "p": "Caller: No, that's OK. I'm quite interested in the bread making "
+  },
+  {
+    "start": 61.84,
+    "end": 64.74,
+    "text": "I'm quite interested in the bread making class.",
+    "p": "Caller: No, that's OK. I'm quite interested in the bread making "
+  },
+  {
+    "start": 65.06,
+    "end": 67.92,
+    "text": "That's in March sometime, isn't it?",
+    "p": "Caller: No, that's OK. I'm quite interested in the bread making "
+  },
+  {
+    "start": 68.38,
+    "end": 70.02,
+    "text": "Yeah, the 20th of March.",
+    "p": "Staff: Yeah, the 20th of March. Would you like to register for t"
+  },
+  {
+    "start": 70.36,
+    "end": 72.32,
+    "text": "Would you like to register for that?",
+    "p": "Staff: Yeah, the 20th of March. Would you like to register for t"
+  },
+  {
+    "start": 72.76,
+    "end": 74.02,
+    "text": "I'm not sure.",
+    "p": "Caller: I'm not sure. How much is it?"
+  },
+  {
+    "start": 74.28,
+    "end": 75.46,
+    "text": "How much is it?",
+    "p": "Caller: I'm not sure. How much is it?"
+  },
+  {
+    "start": 75.46,
+    "end": 88.18,
+    "text": "The actual cost is £48 but then there's an extra charge as well as that for the ingredients – I'm not sure how much that is, no more than twenty pounds I think.",
+    "p": "Staff: The actual cost is £48 but then there's an extra charge a"
+  },
+  {
+    "start": 88.5,
+    "end": 91.62,
+    "text": "So what sorts of things do they make in the class?",
+    "p": "Caller: So what sorts of things do they make in the class?"
+  },
+  {
+    "start": 92.08,
+    "end": 105.54,
+    "text": "Oh, various types of bread; I think they make white bread and then they make sourdough, that seems to be very fashionable at present, and they learn how to make pizza, which is apparently really good.",
+    "p": "Staff: Oh, various types of bread; I think they make white bread"
+  },
+  {
+    "start": 105.9,
+    "end": 112.88,
+    "text": "Well I'd definitely be interested in that, but there were also a few other classes that sounded interesting.",
+    "p": "Caller: Well I'd definitely be interested in that, but there wer"
+  },
+  {
+    "start": 113.22,
+    "end": 115.7,
+    "text": "I think there was one on face massage?",
+    "p": "Caller: Well I'd definitely be interested in that, but there wer"
+  },
+  {
+    "start": 116.06,
+    "end": 117.9,
+    "text": "I'd love to learn how to do that.",
+    "p": "Caller: Well I'd definitely be interested in that, but there wer"
+  },
+  {
+    "start": 118.34,
+    "end": 124.78,
+    "text": "Yeah, that's on the 23rd of February and it costs just £35 for the day.",
+    "p": "Staff: Yeah, that's on the 23rd of February and it costs just £3"
+  },
+  {
+    "start": 124.78,
+    "end": 135.04,
+    "text": "The teacher's great, the type of massage done is a traditional technique used in India and she actually did her training there.",
+    "p": "Staff: Yeah, that's on the 23rd of February and it costs just £3"
+  },
+  {
+    "start": 135.6,
+    "end": 140.32,
+    "text": "The massage is meant to relax you and get rid of lines and wrinkles.",
+    "p": "Staff: Yeah, that's on the 23rd of February and it costs just £3"
+  },
+  {
+    "start": 140.98,
+    "end": 147.72,
+    "text": "You practise it on yourself so you have to take a mirror to the class, so you can see what you're doing.",
+    "p": "Staff: Yeah, that's on the 23rd of February and it costs just £3"
+  },
+  {
+    "start": 148.06,
+    "end": 148.62,
+    "text": "OK.",
+    "p": "Caller: OK."
+  },
+  {
+    "start": 149.2,
+    "end": 152.1,
+    "text": "And I think there was a class in candle making?",
+    "p": "Caller: And I think there was a class in candle making?"
+  },
+  {
+    "start": 152.86,
+    "end": 155.38,
+    "text": "Yes that's sometime in April, I think.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 155.74,
+    "end": 160.08,
+    "text": "Let me check … yes, it's on the 6th.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 160.24,
+    "end": 164.94,
+    "text": "It was on the 23rd of January but they had to change the date.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 165.6,
+    "end": 167.28,
+    "text": "It's just £52.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 168.24,
+    "end": 170.22,
+    "text": "That's a popular course too.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 170.84,
+    "end": 177.6,
+    "text": "I think one reason why people like it is because the candles are all made out of natural products.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 178.44,
+    "end": 182.14,
+    "text": "It's filling up fast but there's still a few places left.",
+    "p": "Staff: Yes that's sometime in April, I think. Let me check … yes"
+  },
+  {
+    "start": 182.48,
+    "end": 185.08,
+    "text": "Yes one of my friends did that class.",
+    "p": "Caller: Yes one of my friends did that class. She said the candl"
+  },
+  {
+    "start": 185.34,
+    "end": 188.14,
+    "text": "She said the candles make really good presents.",
+    "p": "Caller: Yes one of my friends did that class. She said the candl"
+  },
+  {
+    "start": 188.72,
+    "end": 190.6,
+    "text": "In fact she gave me one.",
+    "p": "Caller: Yes one of my friends did that class. She said the candl"
+  },
+  {
+    "start": 191.64,
+    "end": 195.18,
+    "text": "By the way, have you heard about the class on silk painting?",
+    "p": "Staff: By the way, have you heard about the class on silk painti"
+  },
+  {
+    "start": 195.64,
+    "end": 198.0,
+    "text": "That's being held on the 18th of May.",
+    "p": "Staff: By the way, have you heard about the class on silk painti"
+  },
+  {
+    "start": 198.44,
+    "end": 204.84,
+    "text": "You learn how to create designs on silk fabric and colour them using special dyes.",
+    "p": "Staff: By the way, have you heard about the class on silk painti"
+  },
+  {
+    "start": 205.62,
+    "end": 216.04,
+    "text": "Apparently people can produce beautiful artworks that way, either to put on the wall as a picture or to use for something like a scarf.",
+    "p": "Staff: By the way, have you heard about the class on silk painti"
+  },
+  {
+    "start": 216.68,
+    "end": 225.48,
+    "text": "It's £67.50, which is really good value I think – there's a similar class I've seen that was £110.",
+    "p": "Staff: By the way, have you heard about the class on silk painti"
+  },
+  {
+    "start": 226.2,
+    "end": 227.68,
+    "text": "That sounds interesting.",
+    "p": "Caller: That sounds interesting. Would I need to bring the silk?"
+  },
+  {
+    "start": 228.02,
+    "end": 229.88,
+    "text": "Would I need to bring the silk?",
+    "p": "Caller: That sounds interesting. Would I need to bring the silk?"
+  },
+  {
+    "start": 229.88,
+    "end": 244.66,
+    "text": "No, the only thing is everyone has to bring something to protect their clothing, like an apron if you've got one, or a shirt that you don't use any more, because the dye can really stain your clothes.",
+    "p": "Staff: No, the only thing is everyone has to bring something to "
+  },
+  {
+    "start": 245.26,
+    "end": 245.74,
+    "text": "Right.",
+    "p": "Caller: Right. Then the last class I was considering was a bit d"
+  },
+  {
+    "start": 246.38,
+    "end": 252.48,
+    "text": "Then the last class I was considering was a bit different, that was on DIY for beginners.",
+    "p": "Caller: Right. Then the last class I was considering was a bit d"
+  },
+  {
+    "start": 252.88,
+    "end": 255.68,
+    "text": "I'd like to learn how to do household repairs.",
+    "p": "Caller: Right. Then the last class I was considering was a bit d"
+  },
+  {
+    "start": 256.1,
+    "end": 258.42,
+    "text": "Are there any places left on that?",
+    "p": "Caller: Right. Then the last class I was considering was a bit d"
+  },
+  {
+    "start": 259.22,
+    "end": 264.04,
+    "text": "That's on the 24th of February – yes, there are a few places.",
+    "p": "Staff: That's on the 24th of February – yes, there are a few pla"
+  },
+  {
+    "start": 264.76,
+    "end": 271.6,
+    "text": "It's a bit more expensive – it's £125 – but it's a very popular class.",
+    "p": "Staff: That's on the 24th of February – yes, there are a few pla"
+  },
+  {
+    "start": 272.14,
+    "end": 275.84,
+    "text": "You learn how to use an electric drill and a saw.",
+    "p": "Staff: That's on the 24th of February – yes, there are a few pla"
+  },
+  {
+    "start": 276.48,
+    "end": 283.88,
+    "text": "Yeah, that would be really useful, and I even need to learn how to use a hammer because I always end up hitting my fingers.",
+    "p": "Caller: Yeah, that would be really useful, and I even need to le"
+  },
+  {
+    "start": 284.54,
+    "end": 286.22,
+    "text": "Yes, you'll do that too.",
+    "p": "Staff: Yes, you'll do that too. And when you've learned how to u"
+  },
+  {
+    "start": 286.86,
+    "end": 294.4,
+    "text": "And when you've learned how to use the basic tools, you do a practical job which is fixing a shelf to a wall.",
+    "p": "Staff: Yes, you'll do that too. And when you've learned how to u"
+  },
+  {
+    "start": 294.82,
+    "end": 295.3,
+    "text": "Great.",
+    "p": "Caller: Great. Just what I need to know. Right, well I'd like to"
+  },
+  {
+    "start": 295.54,
+    "end": 296.78,
+    "text": "Just what I need to know.",
+    "p": "Caller: Great. Just what I need to know. Right, well I'd like to"
+  },
+  {
+    "start": 297.48,
+    "end": 300.98,
+    "text": "Right, well I'd like to enrol for that and also for …",
+    "p": "Caller: Great. Just what I need to know. Right, well I'd like to"
+  }
+]

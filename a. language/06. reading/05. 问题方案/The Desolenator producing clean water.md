@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/The Desolenator producing clean water/audio/The Desolenator.mp3]]
-
 A  Travelling around Thailand in the 1990s, William Janssen <u>was impressed with</u> the basic rooftop ==solar== heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water <u>for domestic use</u>. Two decades later Janssen ==developed== that basic idea he saw in Southeast Asia into a portable ==device== that uses the power from the sun to ==purify== water. 
 
 B  The Desolenator <u>operates as</u> a ==mobile== ==desalination== ==unit== that can take water from different places, such as the sea, rivers, ==boreholes== and rain, and purify it <u>for human consumption</u>. It is particularly valuable in regions where natural groundwater ==reserves== have been polluted, or where seawater is the only water source available. 

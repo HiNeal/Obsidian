@@ -2,6 +2,7 @@ const { normalize } = require("../dom");
 const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
+const { sentenceAround } = require("./tooltip");
 
 const NESTED_HIGHLIGHT_RE = /==([^=\n]+)==/g;
 
@@ -167,6 +168,7 @@ class ReadingWordMethods {
             return { className: classes.join(" "), attributes };
           },
         });
+        plugin.markPlainUnderlines(view.contentDOM, this.path);
       }
       update(update) {
         const path = update.state.field(editorInfoField, false)?.file?.path || "";
@@ -317,32 +319,62 @@ class ReadingWordMethods {
     this.activeReadingNodes = null;
   }
 
-  highlightReadingOccurrence(el, path, occurrence) {
-    this.clearReadingHighlight();
-    if (!occurrence || !readingNotePath(path)) return;
-    const nodes = [];
-    if (el.closest(".cm-editor")) {
-      const leaf = this.app.workspace.getLeavesOfType("markdown").find(l => l.view.containerEl.contains(el));
-      const cm = leaf?.view.editor?.cm;
-      if (!cm || occurrence.from === undefined) return;
-      // One source occurrence may have several rendered spans (bold, wrapping,
-      // token boundaries). Highlight only spans inside that exact occurrence.
-      for (const node of el.closest(".cm-editor").querySelectorAll(".hd-reading-word")) {
-        try {
-          if (node.dataset.hdHighlight && String(occurrence.from) === node.dataset.hdHighlight) {
-            nodes.push(node);
-            continue;
-          }
-          const at = cm.posAtDOM(node);
-          if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
-        } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
-      }
-    } else {
-      const mark = el.closest("mark.hd-reading-word");
-      if (mark) nodes.push(mark);
+  // 标记本篇查不到释义的 <u> 短语为 hd-plain-highlight，闭眼隐藏时仍保持高亮以便补录。
+  markPlainUnderlines(root, path) {
+    if (!root?.querySelectorAll || !path) return;
+    for (const u of root.querySelectorAll("u")) {
+      if (u.closest?.("table, .cm-table-widget, pre, code, .internal-embed") || u.dataset?.hdPara) continue;
+      const text = (u.textContent || "").trim();
+      if (!text) continue;
+      const context = sentenceAround(u);
+      const found = this.lookup(text, path, context, true);
+      u.classList.toggle("hd-plain-highlight", !found);
     }
-    const scope = el.closest(".markdown-rendered, .cm-content") || el.parentElement;
-    const background = scope && getComputedStyle(scope).getPropertyValue("--text-highlight-bg").trim();
+  }
+
+  highlightReadingOccurrence(el, path, occurrence, extraNodes = []) {
+    this.clearReadingHighlight();
+    if (!el || el.matches?.("tr.hd-row")) return;
+    let nodes = [];
+    const editor = el.closest?.(".cm-editor");
+    const isUnderline = Boolean(el.matches?.("u"));
+    if (!isUnderline && editor && occurrence?.from !== undefined) {
+      const targetAttr = String(occurrence.from);
+      for (const node of editor.querySelectorAll(`[data-hd-highlight="${targetAttr}"]`)) {
+        nodes.push(node);
+      }
+      if (!nodes.length) {
+        const leaf = this.app.workspace.getLeavesOfType("markdown").find(l => l.view.containerEl.contains(el));
+        const cm = leaf?.view.editor?.cm;
+        if (cm) {
+          // One source occurrence may have several rendered spans (bold, wrapping,
+          // token boundaries). Highlight only spans inside that exact occurrence.
+          for (const node of editor.querySelectorAll(".hd-reading-word, .hd-passage-highlight, .cm-highlight")) {
+            try {
+              const at = cm.posAtDOM(node);
+              if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
+            } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
+          }
+        }
+      }
+    }
+    if (!nodes.length) {
+      const direct = isUnderline ? el : (el.closest?.("mark, .cm-highlight, u") || (el.matches?.("mark, .cm-highlight, u") ? el : null));
+      if (direct) nodes.push(direct);
+    }
+    if (extraNodes?.length) {
+      for (const node of extraNodes) {
+        if (node && !nodes.includes(node)) nodes.push(node);
+      }
+    }
+    // 避免嵌套的 .cm-highlight 叠加出双层底色。
+    if (nodes.length > 1) {
+      nodes = nodes.filter(node => !nodes.some(other => other !== node && other.contains?.(node)));
+    }
+    const scope = el.closest?.(".markdown-rendered, .cm-content") || el.parentElement;
+    const background = scope && typeof getComputedStyle === "function"
+      ? getComputedStyle(scope).getPropertyValue("--text-highlight-bg").trim()
+      : "";
     for (const node of nodes) {
       if (background) node.style.setProperty("--hd-reading-active-bg", background);
       node.classList.add("hd-reading-active");

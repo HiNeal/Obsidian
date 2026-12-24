@@ -104,13 +104,14 @@ const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
 const { ReadingWordMethods } = require("./features/readingWords");
-const { TooltipMethods } = require("./features/tooltip");
+const { TooltipMethods, sentenceAround } = require("./features/tooltip");
 const { ReadingAudioMethods } = require("./features/readingAudio");
 const { HighlightVisibilityMethods } = require("./features/highlightVisibility");
 const { ScoreSortMethods } = require("./features/scoreSort");
 const { TableScoreEditMethods } = require("./features/tableScoreEdit");
 const { DoubleClickHighlightMethods } = require("./features/doubleClickHighlight");
 const { AudioSeekMethods } = require("./features/audioSeek");
+const { AudioSyncMethods } = require("./features/audioSync");
 const TableSoundPlugin = require("../audio/plugin");
 
 class HighlightDecomposePlugin extends Plugin {
@@ -155,6 +156,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupPromoteButton();
     this.setupDoubleClickHighlight();
     this.setupAudioSeek();
+    this.setupAudioSync();
     this.setupReadingWords();
     this.setupHighlightVisibility();
     this.setupScoreSortAction();
@@ -175,8 +177,9 @@ class HighlightDecomposePlugin extends Plugin {
           await this.ensureIndex(file);
           for (const mark of el.querySelectorAll("mark, u")) {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
-            mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
+            mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, sentenceAround(mark), true));
           }
+          await this.bindAudioSyncSentences(el, ctx.sourcePath);
         }
         return;
       }
@@ -199,6 +202,11 @@ class HighlightDecomposePlugin extends Plugin {
         question,
         slotMap ? (name) => Boolean(slotMap.get(name)?.length) : null,
       );
+      await this.ensureIndex(file);
+      if (!this.unloading && this.readingRenderVersions.get(el) === version) {
+        this.markPlainUnderlines(el, ctx.sourcePath);
+        await this.bindAudioSyncSentences(el, ctx.sourcePath);
+      }
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")
@@ -215,7 +223,7 @@ class HighlightDecomposePlugin extends Plugin {
     let scanAll = false;
     let forceAll = false;
     let dirtyTables = new Set();
-    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip";
+    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip, .hd-sync-sent";
     const isOwnNode = (node) => node?.nodeType === 1 && Boolean(node.matches?.(OWN_MUTATION_SELECTOR));
     const tableSignature = (table, path, settings) =>
       `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
@@ -497,6 +505,7 @@ class HighlightDecomposePlugin extends Plugin {
       delete t._hdMarkSig;
     });
     document.querySelectorAll(".hd-passage-phrase").forEach(span => span.replaceWith(...span.childNodes));
+    document.querySelectorAll(".hd-sync-sent").forEach(span => span.replaceWith(...span.childNodes));
     document.querySelectorAll("[data-hd-excluded]").forEach((el) => el.removeAttribute("data-hd-excluded"));
     document.querySelectorAll(".hd-decomp-table").forEach((t) => t.classList.remove("hd-decomp-table"));
     document.querySelectorAll(".hd-column-table").forEach((t) => {
@@ -546,7 +555,7 @@ class HighlightDecomposePlugin extends Plugin {
   }
 }
 
-installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
+installMixins(HighlightDecomposePlugin, AudioSeekMethods, AudioSyncMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
 
 module.exports = HighlightDecomposePlugin;
 
@@ -1154,7 +1163,8 @@ function isInScope(fileOrPath) {
 }
 
 function listeningNotePath(path) {
-  return String(path || "").match(/(?:^|\/)(05\. listening\/.*\.md)$/i)?.[1] || "";
+  const m = String(path || "").match(/(?:^|\/)(05\. listening\/.*\.md)$/i)?.[1] || "";
+  return /^05\. listening\/30\. 拓展语料\//i.test(m) ? "" : m;
 }
 
 // 听力集中表按文章分节: 表格前最近的一级标题即来源笔记 `文件夹/笔记名`。
@@ -1186,6 +1196,7 @@ function articleNotePath(path) {
 function articleModule(path) {
   const matched = articleNotePath(path);
   if (!matched) return "";
+  if (/^05\. listening\/30\. 拓展语料\//i.test(matched)) return "reading";
   const kind = matched.match(/^\d+\. (word|listening|reading|writing|speaking|passages|books)\//i)?.[1].toLowerCase() || "";
   return kind === "books" || kind === "passages" || kind === "word" ? "reading" : kind;
 }
@@ -1218,7 +1229,7 @@ const EN_POS = /^(n\.|v\.|vb\.|vt\.|vi\.|adj\.|adv\.|prep\.|conj\.|pron\.|int\.|
 // A reading occurrence owns its sense: ==issued==<!--search: issue | 签发-->.
 // The shared entry never owns an article's choice of sense.
 function readingNotePath(path) {
-  return String(path || "").match(/(?:^|\/)((?:02\. word|06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
+  return String(path || "").match(/(?:^|\/)((?:02\. word|05\. listening\/30\. 拓展语料|06\. reading|07\. writing|09\. speaking|10\. practice\/reading|11\. passages|12\. books)\/.*\.md)$/i)?.[1] || "";
 }
 
 function senseContext(text) {
@@ -3169,6 +3180,7 @@ const { normalize } = require("../dom");
 const { parseSlotTables } = require("../library");
 const { highlightsForDoc, readingNotePath, surfaceForm, questionBlanks } = require("../reading");
 const { articleNotePath, isInScope } = require("../../shared/notes");
+const { sentenceAround } = require("./tooltip");
 
 const NESTED_HIGHLIGHT_RE = /==([^=\n]+)==/g;
 
@@ -3334,6 +3346,7 @@ class ReadingWordMethods {
             return { className: classes.join(" "), attributes };
           },
         });
+        plugin.markPlainUnderlines(view.contentDOM, this.path);
       }
       update(update) {
         const path = update.state.field(editorInfoField, false)?.file?.path || "";
@@ -3484,32 +3497,62 @@ class ReadingWordMethods {
     this.activeReadingNodes = null;
   }
 
-  highlightReadingOccurrence(el, path, occurrence) {
-    this.clearReadingHighlight();
-    if (!occurrence || !readingNotePath(path)) return;
-    const nodes = [];
-    if (el.closest(".cm-editor")) {
-      const leaf = this.app.workspace.getLeavesOfType("markdown").find(l => l.view.containerEl.contains(el));
-      const cm = leaf?.view.editor?.cm;
-      if (!cm || occurrence.from === undefined) return;
-      // One source occurrence may have several rendered spans (bold, wrapping,
-      // token boundaries). Highlight only spans inside that exact occurrence.
-      for (const node of el.closest(".cm-editor").querySelectorAll(".hd-reading-word")) {
-        try {
-          if (node.dataset.hdHighlight && String(occurrence.from) === node.dataset.hdHighlight) {
-            nodes.push(node);
-            continue;
-          }
-          const at = cm.posAtDOM(node);
-          if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
-        } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
-      }
-    } else {
-      const mark = el.closest("mark.hd-reading-word");
-      if (mark) nodes.push(mark);
+  // 标记本篇查不到释义的 <u> 短语为 hd-plain-highlight，闭眼隐藏时仍保持高亮以便补录。
+  markPlainUnderlines(root, path) {
+    if (!root?.querySelectorAll || !path) return;
+    for (const u of root.querySelectorAll("u")) {
+      if (u.closest?.("table, .cm-table-widget, pre, code, .internal-embed") || u.dataset?.hdPara) continue;
+      const text = (u.textContent || "").trim();
+      if (!text) continue;
+      const context = sentenceAround(u);
+      const found = this.lookup(text, path, context, true);
+      u.classList.toggle("hd-plain-highlight", !found);
     }
-    const scope = el.closest(".markdown-rendered, .cm-content") || el.parentElement;
-    const background = scope && getComputedStyle(scope).getPropertyValue("--text-highlight-bg").trim();
+  }
+
+  highlightReadingOccurrence(el, path, occurrence, extraNodes = []) {
+    this.clearReadingHighlight();
+    if (!el || el.matches?.("tr.hd-row")) return;
+    let nodes = [];
+    const editor = el.closest?.(".cm-editor");
+    const isUnderline = Boolean(el.matches?.("u"));
+    if (!isUnderline && editor && occurrence?.from !== undefined) {
+      const targetAttr = String(occurrence.from);
+      for (const node of editor.querySelectorAll(`[data-hd-highlight="${targetAttr}"]`)) {
+        nodes.push(node);
+      }
+      if (!nodes.length) {
+        const leaf = this.app.workspace.getLeavesOfType("markdown").find(l => l.view.containerEl.contains(el));
+        const cm = leaf?.view.editor?.cm;
+        if (cm) {
+          // One source occurrence may have several rendered spans (bold, wrapping,
+          // token boundaries). Highlight only spans inside that exact occurrence.
+          for (const node of editor.querySelectorAll(".hd-reading-word, .hd-passage-highlight, .cm-highlight")) {
+            try {
+              const at = cm.posAtDOM(node);
+              if (occurrence.from + 2 <= at && at < occurrence.to - 2) nodes.push(node);
+            } catch (_) { /* A redraw can detach a span while moving the pointer. */ }
+          }
+        }
+      }
+    }
+    if (!nodes.length) {
+      const direct = isUnderline ? el : (el.closest?.("mark, .cm-highlight, u") || (el.matches?.("mark, .cm-highlight, u") ? el : null));
+      if (direct) nodes.push(direct);
+    }
+    if (extraNodes?.length) {
+      for (const node of extraNodes) {
+        if (node && !nodes.includes(node)) nodes.push(node);
+      }
+    }
+    // 避免嵌套的 .cm-highlight 叠加出双层底色。
+    if (nodes.length > 1) {
+      nodes = nodes.filter(node => !nodes.some(other => other !== node && other.contains?.(node)));
+    }
+    const scope = el.closest?.(".markdown-rendered, .cm-content") || el.parentElement;
+    const background = scope && typeof getComputedStyle === "function"
+      ? getComputedStyle(scope).getPropertyValue("--text-highlight-bg").trim()
+      : "";
     for (const node of nodes) {
       if (background) node.style.setProperty("--hd-reading-active-bg", background);
       node.classList.add("hd-reading-active");
@@ -3550,7 +3593,9 @@ function sameRoot(a, b) {
   if (n < 4) return false;
   let i = 0;
   while (i < n && a[i] === b[i]) i++;
-  return i >= Math.min(5, n) || (i >= 4 && i >= n - 1);
+  // 较短词最多允许 2 个词尾变化字符, 且共享前缀占比至少 75%, 避免 multi-/inter-/trans- 等前缀误撞。
+  if (i === n) return n >= 5;
+  return i >= 4 && n - i <= 2 && i / n >= 0.75;
 }
 function articleFallback(local, text) {
   const words = wordsOf(text);
@@ -4125,8 +4170,10 @@ class TooltipMethods {
     let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
       : isInlineMark ? this.lookup(occurrence?.text || text, path, context, isUnderline) : null;
-    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && isInlineMark) {
+    let fromDict = false;
+    if (!entry?.decomp && !isRow && !annotation && isInlineMark) {
       entry = await this.lookupDictionary(occurrence?.text || text);
+      fromDict = Boolean(entry?.decomp);
     }
     if (token !== this.hoverToken || this.activeEl !== el) return;
     if (!entry?.decomp) {
@@ -4141,12 +4188,13 @@ class TooltipMethods {
       return;
     }
 
-    if (!isRow && listeningNotePath(path)) {
+    if (!isRow && !fromDict && listeningNotePath(path)) {
       this.tip.empty();
       // 听力原文卡片: 词条来自本篇词表, 释义里的 **...** 是本篇最佳释义, 排到最前并加粗。
       this.renderMeaning(frontContextSense(definitionOnly(entry.decomp)), null, false, !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
       this.activeEntry = entry;
+      this.highlightReadingOccurrence(el, path, occurrence, this.siblingPhraseNodes(el, path, entry, context));
       this.tip.show();
       this.position(el, anchor);
       if (resolved?.paths.length && this.tableSound?.settings?.listeningHoverAudio) {
@@ -4232,10 +4280,33 @@ class TooltipMethods {
     if (!isRow) {
       this.activeEntry = entry;
       this.appendEntrySources(entry, path);
-      this.highlightReadingOccurrence(el, path, occurrence);
+      this.highlightReadingOccurrence(el, path, occurrence, this.siblingPhraseNodes(el, path, entry, context));
     }
     this.tip.show();
     this.position(el, anchor);
+  }
+
+  // 分段短语（如 `<u>point to</u> it <u>as</u>` 对应 `point to AAA as BBB`）：
+  // 悬停其中一段时，把同一句子里指向同一词条的其他 `<u>` 也一并高亮。
+  siblingPhraseNodes(el, path, entry, context) {
+    if (!el?.matches?.("u") || !entry?.isPhrase || !context) return [];
+    const block = el.closest?.("p, li, blockquote, .cm-line") || el.parentElement;
+    if (!block?.querySelectorAll) return [];
+    const sameEntry = (other) => other === entry || (
+      Boolean(other) && Boolean(entry.word)
+      && other.word === entry.word
+      && (other.chunk || "") === (entry.chunk || "")
+    );
+    const extras = [];
+    for (const sib of block.querySelectorAll("u")) {
+      if (sib === el) continue;
+      if (sib.closest?.("table, pre, code, .internal-embed")) continue;
+      if (!sib.textContent?.trim()) continue;
+      const sibCtx = sentenceAround(sib);
+      if (sibCtx !== context) continue;
+      if (sameEntry(this.lookup(sib.textContent, path, sibCtx, true))) extras.push(sib);
+    }
+    return extras;
   }
 
   // 同义词: 来自表格「同义词」列, `n. a, b<br>v. c, d` 每个词性一行, 词典没有的词该格为空, 不显示。
@@ -4385,6 +4456,7 @@ class TooltipMethods {
     const head = card.createDiv({ cls: "hd-slot-head" });
     head.createSpan({ cls: "hd-slot-name", text: slotName });
     if (slotRole) head.createSpan({ cls: "hd-slot-role", text: slotRole });
+    this.highlightReadingOccurrence(el, this.fileFor(el)?.path || "", null);
     this.tip.show();
     this.position(el, anchor);
   }
@@ -4400,6 +4472,7 @@ class TooltipMethods {
       const negated = phrase.includes("【反】");
       box.appendText((negated ? "（反）" : "") + phrase.replace(/【反】/g, "").trim());
     });
+    this.highlightReadingOccurrence(el, this.fileFor(el)?.path || "", null);
     this.tip.show();
     this.position(el, anchor);
   }
@@ -4434,7 +4507,7 @@ class TooltipMethods {
   }
 }
 
-module.exports = { TooltipMethods };
+module.exports = { TooltipMethods, sentenceAround };
 
 },
 "hd/morpheme": function (module, exports, require) {
@@ -5574,8 +5647,8 @@ class HighlightVisibilityMethods {
       const inScope = isInScope(path);
       const hidden = inScope && Boolean(settings?.[articleHighlightSetting(path)]);
       el.classList.toggle(HIDDEN_CLASS, hidden);
-      // 关闭时不论本篇词表是否收录, 正文高亮底色一律隐藏。
-      el.classList.toggle("hd-hide-unlisted-highlights", hidden);
+      // 闭眼隐藏时保留未入库/无解释的纯高亮(hd-plain-highlight), 方便标注时识别待入库项。
+      el.classList.toggle("hd-hide-unlisted-highlights", false);
       // 开关放进标签页标题栏的操作图标里, 与其他图标并排, 不随正文滚动。
       const view = leaf.view;
       if (!view.hdHlAction && typeof view.addAction === "function") {
@@ -7051,6 +7124,61 @@ class AudioSeekMethods {
     let recoveringAudio = false;
     let lastPosition = 0;
     let audioKeyboardActive = false;
+    const POS_STORAGE_KEY = 'hd-audio-positions-v1';
+    const RATE_STORAGE_KEY = 'hd-audio-rate-v1';
+    const RATES = [0.8, 0.9, 1.0, 1.1, 1.2, 1.5];
+    const loadPositions = () => {
+      try { const raw = localStorage.getItem(POS_STORAGE_KEY); return raw ? JSON.parse(raw) : {}; } catch (_) { return {}; }
+    };
+    const positions = loadPositions();
+    let lastSaveAt = 0;
+    const restoredAudios = new WeakSet();
+    let playbackRate = (() => {
+      try {
+        const v = Number(localStorage.getItem(RATE_STORAGE_KEY));
+        return RATES.includes(v) ? v : 1.0;
+      } catch (_) { return 1.0; }
+    })();
+    const savePosition = (audio, container, force = false) => {
+      const key = this.notePathForContainer?.(container) || audio?.getAttribute('src') || '';
+      if (!key || !audio) return;
+      const now = Date.now();
+      if (!force && now - lastSaveAt < 2000) return;
+      lastSaveAt = now;
+      const t = audio.currentTime || 0;
+      const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+      if (audio.ended || (dur > 5 && t >= dur - 2) || t < 2) delete positions[key];
+      else positions[key] = Math.round(t * 10) / 10;
+      const keys = Object.keys(positions);
+      if (keys.length > 200) delete positions[keys[0]];
+      try { localStorage.setItem(POS_STORAGE_KEY, JSON.stringify(positions)); } catch (_) {}
+    };
+    const restorePosition = (audio, container) => {
+      if (!audio || restoredAudios.has(audio)) return;
+      restoredAudios.add(audio);
+      audio.playbackRate = playbackRate;
+      const key = this.notePathForContainer?.(container) || audio.getAttribute('src') || '';
+      const saved = key ? Number(positions[key]) : 0;
+      if (!Number.isFinite(saved) || saved < 2 || audio.currentTime > 1) return;
+      const apply = () => {
+        if (audio.currentTime > 1) return;
+        const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+        if (dur > 0 && saved >= dur - 2) return;
+        audio.currentTime = dur > 0 ? Math.min(saved, dur) : saved;
+        lastPosition = audio.currentTime;
+        renderFloating();
+        void this.handleAudioSyncTimeUpdate?.(audio, container);
+      };
+      if (audio.readyState >= 1) apply();
+      else audio.addEventListener('loadedmetadata', apply, { once: true });
+    };
+    const setPlaybackRate = next => {
+      playbackRate = next;
+      try { localStorage.setItem(RATE_STORAGE_KEY, String(next)); } catch (_) {}
+      const audio = targetAudio();
+      if (audio) audio.playbackRate = next;
+      return next;
+    };
     const audioDock = document.createElement('div');
     audioDock.hidden = true;
     document.body.appendChild(audioDock);
@@ -7072,8 +7200,18 @@ class AudioSeekMethods {
       }
     };
     const isNoteAudio = audio => audio?.matches?.('.workspace-leaf-content audio[controls]');
+    const pauseOtherAudios = except => {
+      if (lastAudio && lastAudio !== except && !lastAudio.paused) lastAudio.pause();
+      for (const a of document.querySelectorAll('audio')) {
+        if (a !== except && !a.paused) a.pause();
+      }
+      for (const a of audioDock.querySelectorAll('audio')) {
+        if (a !== except) { a.pause(); a.remove(); }
+      }
+    };
     const remember = audio => {
       if (audio === lastAudio) { syncAudioObserver(); return audio; }
+      pauseOtherAudios(audio);
       if (lastAudio?.parentElement === audioDock) {
         lastAudio.pause();
         lastAudio.remove();
@@ -7085,6 +7223,7 @@ class AudioSeekMethods {
       lastSource = audio.getAttribute('src');
       lastContainer = audio.closest('.workspace-leaf-content');
       watchAudio(audio);
+      restorePosition(audio, lastContainer);
       syncAudioObserver();
       return audio;
     };
@@ -7127,15 +7266,114 @@ class AudioSeekMethods {
     const button = (label, icon, action) => {
       const el = document.createElement('button');
       el.type = 'button';
+      el.setAttribute('aria-label', label);
+      el.title = label;
       setIcon(el, icon);
-      this.registerDomEvent(el, 'click', () => { action(); renderFloating(); });
+      this.registerDomEvent(el, 'click', () => { el.blur(); action(); renderFloating(); });
       floating.appendChild(el);
       return el;
     };
-    button('后退', 'rotate-ccw', () => seek(-5));
+    const prevSentBtn = button('上一句', 'skip-back', () => { void this.audioSyncStep?.(lastContainer, -1); });
+    prevSentBtn.classList.add('hd-floating-audio-sync');
     const toggle = button('播放', 'play', togglePlayback);
     toggle.classList.add('hd-floating-audio-toggle');
-    button('前进', 'rotate-cw', () => seek(5));
+    const nextSentBtn = button('下一句', 'skip-forward', () => { void this.audioSyncStep?.(lastContainer, 1); });
+    nextSentBtn.classList.add('hd-floating-audio-sync');
+    const locateBtn = button('定位当前句', 'locate-fixed', () => { void this.audioSyncLocate?.(lastContainer); });
+    locateBtn.classList.add('hd-floating-audio-sync', 'hd-floating-audio-locate');
+    locateBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2.2" x2="12" y2="5.2"/><line x1="12" y1="18.8" x2="12" y2="21.8"/><line x1="2.2" y1="12" x2="5.2" y2="12"/><line x1="18.8" y1="12" x2="21.8" y2="12"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg>';
+    const REPEAT_COUNTS = [1, 2, 3, 5];
+    const repeatWrap = document.createElement('div');
+    repeatWrap.className = 'hd-floating-audio-rate-wrap hd-floating-audio-sync';
+    const repeatBtn = document.createElement('button');
+    repeatBtn.type = 'button';
+    repeatBtn.className = 'hd-floating-audio-pill';
+    repeatBtn.textContent = '1遍';
+    repeatBtn.setAttribute('aria-label', '每句朗读次数');
+    repeatBtn.setAttribute('aria-haspopup', 'listbox');
+    repeatBtn.setAttribute('aria-expanded', 'false');
+    repeatBtn.title = '选择每句朗读次数';
+    const repeatMenu = document.createElement('div');
+    repeatMenu.className = 'hd-floating-audio-rate-menu';
+    repeatMenu.setAttribute('role', 'listbox');
+    const closeRepeatMenu = () => {
+      repeatMenu.classList.remove('is-open');
+      repeatBtn.setAttribute('aria-expanded', 'false');
+    };
+    const repeatOptions = REPEAT_COUNTS.map(n => {
+      const opt = document.createElement('button');
+      opt.type = 'button';
+      opt.className = 'hd-floating-audio-rate-opt';
+      opt.setAttribute('role', 'option');
+      opt.dataset.repeat = String(n);
+      opt.textContent = `${n}遍`;
+      this.registerDomEvent(opt, 'click', event => {
+        event.stopPropagation();
+        this.audioSyncSetRepeat?.(n);
+        closeRepeatMenu();
+        renderFloating();
+      });
+      repeatMenu.appendChild(opt);
+      return opt;
+    });
+    repeatWrap.appendChild(repeatBtn);
+    repeatWrap.appendChild(repeatMenu);
+    floating.appendChild(repeatWrap);
+    const rateWrap = document.createElement('div');
+    rateWrap.className = 'hd-floating-audio-rate-wrap';
+    const rateBtn = document.createElement('button');
+    rateBtn.type = 'button';
+    rateBtn.className = 'hd-floating-audio-pill';
+    rateBtn.textContent = `${playbackRate.toFixed(1)}×`;
+    rateBtn.setAttribute('aria-label', '播放倍速');
+    rateBtn.setAttribute('aria-haspopup', 'listbox');
+    rateBtn.setAttribute('aria-expanded', 'false');
+    rateBtn.title = '选择播放倍速';
+    const rateMenu = document.createElement('div');
+    rateMenu.className = 'hd-floating-audio-rate-menu';
+    rateMenu.setAttribute('role', 'listbox');
+    const closeRateMenu = () => {
+      rateMenu.classList.remove('is-open');
+      rateBtn.setAttribute('aria-expanded', 'false');
+    };
+    const rateOptions = RATES.map(r => {
+      const opt = document.createElement('button');
+      opt.type = 'button';
+      opt.className = 'hd-floating-audio-rate-opt';
+      opt.setAttribute('role', 'option');
+      opt.dataset.rate = String(r);
+      opt.textContent = `${r.toFixed(1)}×`;
+      this.registerDomEvent(opt, 'click', event => {
+        event.stopPropagation();
+        setPlaybackRate(r);
+        closeRateMenu();
+        renderFloating();
+      });
+      rateMenu.appendChild(opt);
+      return opt;
+    });
+    this.registerDomEvent(repeatBtn, 'click', event => {
+      event.stopPropagation();
+      closeRateMenu();
+      const open = repeatMenu.classList.toggle('is-open');
+      repeatBtn.setAttribute('aria-expanded', String(open));
+    });
+    this.registerDomEvent(rateBtn, 'click', event => {
+      event.stopPropagation();
+      closeRepeatMenu();
+      const open = rateMenu.classList.toggle('is-open');
+      rateBtn.setAttribute('aria-expanded', String(open));
+    });
+    this.registerDomEvent(document, 'click', event => {
+      if (rateMenu.classList.contains('is-open') && !rateWrap.contains(event.target)) closeRateMenu();
+      if (repeatMenu.classList.contains('is-open') && !repeatWrap.contains(event.target)) closeRepeatMenu();
+    });
+    this.registerDomEvent(window, 'keydown', event => {
+      if (event.key === 'Escape') { closeRateMenu(); closeRepeatMenu(); }
+    });
+    rateWrap.appendChild(rateBtn);
+    rateWrap.appendChild(rateMenu);
+    floating.appendChild(rateWrap);
     const progress = document.createElement('input');
     progress.type = 'range';
     progress.min = '0';
@@ -7172,6 +7410,28 @@ class AudioSeekMethods {
         setIcon(toggle, icon);
         toggle.dataset.icon = icon;
       }
+      const hasSync = Boolean(this.hasAudioSyncForContainer?.(lastContainer));
+      prevSentBtn.hidden = !hasSync;
+      nextSentBtn.hidden = !hasSync;
+      locateBtn.hidden = !hasSync;
+      repeatWrap.hidden = !hasSync;
+      const repeatCount = this.audioSyncRepeatCount || 1;
+      repeatBtn.textContent = `${repeatCount}遍`;
+      repeatBtn.classList.toggle('is-active', repeatCount > 1);
+      repeatBtn.title = `每句朗读 ${repeatCount} 遍（点击选择）`;
+      for (const opt of repeatOptions) {
+        const active = Number(opt.dataset.repeat) === repeatCount;
+        opt.classList.toggle('is-selected', active);
+        opt.setAttribute('aria-selected', String(active));
+      }
+      rateBtn.textContent = `${playbackRate.toFixed(1)}×`;
+      rateBtn.classList.toggle('is-active', playbackRate !== 1.0);
+      rateBtn.title = `当前倍速 ${playbackRate.toFixed(1)}×（点击选择）`;
+      for (const opt of rateOptions) {
+        const active = Number(opt.dataset.rate) === playbackRate;
+        opt.classList.toggle('is-selected', active);
+        opt.setAttribute('aria-selected', String(active));
+      }
       const duration = Number.isFinite(audio.duration) ? audio.duration : 0;
       progress.disabled = duration <= 0;
       progress.max = String(duration || 1);
@@ -7199,18 +7459,33 @@ class AudioSeekMethods {
       if (!checking) run();
       return true;
     } });
+    const isEditableTarget = el => {
+      if (!(el instanceof Element)) return false;
+      return Boolean(el.closest('input:not([type="range"]), textarea, select, [contenteditable="true"], .cm-editor, .modal-container, .prompt, .suggestion-container'));
+    };
+    const isActiveAudioLeaf = () => {
+      if (!lastContainer?.isConnected) return false;
+      const activeEl = this.app.workspace.getMostRecentLeaf?.()?.view?.containerEl;
+      return !activeEl || activeEl === lastContainer || activeEl.contains(lastContainer) || lastContainer.contains(activeEl);
+    };
     // 使用单一键盘入口, 不再同时注册默认快捷键, 避免一次触发两遍。
     this.registerDomEvent(window, 'keydown', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.isComposing) return;
       const key = ({ MediaTrackPrevious: 'F7', MediaTrackNext: 'F9', MediaPlayPause: 'F8', AudioTrackPrevious: 'F7', AudioTrackNext: 'F9' })[event.key] || event.key;
       const localKey = [' ', 'ArrowLeft', 'ArrowRight'].includes(key);
-      if (localKey && (!audioKeyboardActive || !lastContainer?.isConnected || floating.hidden)) return;
-      if (!localKey && !['F7', 'F8', 'F9'].includes(key)) return;
+      if (localKey) {
+        if (!lastContainer?.isConnected || floating.hidden) return;
+        if (!audioKeyboardActive && !isActiveAudioLeaf()) return;
+        if (isEditableTarget(event.target) || isEditableTarget(document.activeElement)) return;
+      } else if (!['F7', 'F8', 'F9'].includes(key)) {
+        return;
+      }
       if (!targetAudio()) return;
       this.audioControlDiagnostics.lastKey = event.key;
       event.preventDefault();
       event.stopImmediatePropagation();
       if (key === 'F8' || key === ' ') { if (!event.repeat) togglePlayback(); }
+      else if (this.hasAudioSyncForContainer?.(lastContainer)) { void this.audioSyncStep?.(lastContainer, key === 'F7' || key === 'ArrowLeft' ? -1 : 1); }
       else seek(key === 'F7' || key === 'ArrowLeft' ? -5 : 5);
     }, true);
     // Mac 媒体键通过系统媒体会话接入, 不要求焦点位于播放器。
@@ -7240,21 +7515,24 @@ class AudioSeekMethods {
     };
     const onAudioState = event => {
       if (event.target !== lastAudio) return;
-      if (event.type === 'play') wantsPlayback = true;
-      if (event.type === 'pause' && event.target.isConnected && !recoveringAudio) wantsPlayback = false;
-      if (event.type === 'ended') wantsPlayback = false;
+      if (event.type === 'play') { pauseOtherAudios(event.target); wantsPlayback = true; event.target.playbackRate = playbackRate; }
+      if (event.type === 'pause' && event.target.isConnected && !recoveringAudio) { wantsPlayback = false; savePosition(event.target, lastContainer, true); }
+      if (event.type === 'ended') { wantsPlayback = false; savePosition(event.target, lastContainer, true); }
+      if (event.type === 'seeked') savePosition(event.target, lastContainer, true);
+      if (event.type === 'timeupdate') savePosition(event.target, lastContainer, false);
       if (event.target.currentTime > 0) lastPosition = event.target.currentTime;
       syncSession(event.target);
+      void this.handleAudioSyncTimeUpdate?.(event.target, lastContainer);
       // 原生播放器及宿主可能在播放事件中重设媒体会话, 在其后恢复控制入口。
       if (event.type === 'play') { bind(); queueMicrotask(bind); }
     };
     const watchAudio = audio => {
       if (watched.has(audio)) return;
       watched.add(audio);
-      for (const type of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'durationchange']) audio.addEventListener(type, onAudioState);
+      for (const type of ['play', 'pause', 'ended', 'timeupdate', 'seeked', 'loadedmetadata', 'durationchange']) audio.addEventListener(type, onAudioState);
     };
     this.registerDomEvent(document, 'play', event => {
-      if (isNoteAudio(event.target)) { remember(event.target); syncSession(event.target); bind(); queueMicrotask(bind); }
+      if (isNoteAudio(event.target)) { pauseOtherAudios(event.target); remember(event.target); syncSession(event.target); bind(); queueMicrotask(bind); }
     }, true);
     for (const type of ['pointerdown', 'focusin']) this.registerDomEvent(document, type, event => {
       const audio = event.composedPath().find(isNoteAudio);
@@ -7288,7 +7566,7 @@ class AudioSeekMethods {
       if (lastAudio.parentElement === audioDock) {
         const replacement = [...lastContainer.querySelectorAll('audio[controls]')]
           .find(audio => audio !== lastAudio && audio.getAttribute('src') === lastSource);
-        if (replacement) { lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
+        if (replacement) { replacement.pause(); lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
       }
     };
     audioObserver = new MutationObserver(records => {
@@ -7304,6 +7582,7 @@ class AudioSeekMethods {
     if (initialAudio) { bind(); syncSession(initialAudio); }
     syncAudioObserver();
     this.register(() => {
+      if (lastAudio) savePosition(lastAudio, lastContainer, true);
       audioObserver.disconnect();
       paneObserver.disconnect();
       floating.remove();
@@ -7313,7 +7592,7 @@ class AudioSeekMethods {
         if (lastAudioParent) lastAudioParent.appendChild(lastAudio);
       }
       audioDock.remove();
-      for (const audio of watched) for (const type of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'durationchange']) audio.removeEventListener(type, onAudioState);
+      for (const audio of watched) for (const type of ['play', 'pause', 'ended', 'timeupdate', 'seeked', 'loadedmetadata', 'durationchange']) audio.removeEventListener(type, onAudioState);
       if (!bound) return;
       for (const action of Object.keys(handlers)) {
         try { session.setActionHandler(action, null); } catch (_) {}
@@ -7322,6 +7601,557 @@ class AudioSeekMethods {
   }
 }
 module.exports = { AudioSeekMethods, seekAudio };
+
+},
+"hd/features/audioSync": function (module, exports, require) {
+const { isInScope } = require("../../shared/notes");
+
+// 将文本规范化为小写单空格，用于把旁路时间戳句子对齐到渲染后的段落 DOM。
+function normText(s) {
+  return String(s || "").replace(/\s+/g, " ").trim().toLowerCase();
+}
+
+// 构造规范化文本到原始字符偏移的映射表，确保切割文本节点时不破坏内部 <mark>/<u> 嵌套。
+function buildTextMap(root) {
+  const nodes = [];
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+      if (node.parentElement?.closest("table, pre, code, .internal-embed, .audio-playback-btn, .hd-sync-sent")) {
+        return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    },
+  });
+  let raw = "";
+  let n;
+  while ((n = walker.nextNode())) {
+    const start = raw.length;
+    raw += n.nodeValue;
+    nodes.push({ node: n, start, end: raw.length });
+  }
+  let norm = "";
+  const map = [];
+  let inSpace = true;
+  for (let i = 0; i < raw.length; i++) {
+    const ch = raw[i];
+    if (/\s/.test(ch)) {
+      if (!inSpace) {
+        norm += " ";
+        map.push(i);
+        inSpace = true;
+      }
+    } else {
+      norm += ch.toLowerCase();
+      map.push(i);
+      inSpace = false;
+    }
+  }
+  if (norm.endsWith(" ")) {
+    norm = norm.slice(0, -1);
+    map.pop();
+  }
+  return { nodes, raw, norm, map };
+}
+
+// 用单个 <span class="hd-sync-sent"> 整句连续包裹区间（含内部 <mark>/<u>），消除高亮分段断口。
+function wrapRawRange(root, nodes, rawStart, rawEnd, meta) {
+  const targets = nodes.filter(entry => entry.end > rawStart && entry.start < rawEnd && entry.node.isConnected);
+  if (!targets.length) return;
+
+  const first = targets[0];
+  const last = targets[targets.length - 1];
+  const startOffset = Math.max(0, rawStart - first.start);
+  const endOffset = Math.min(last.node.nodeValue.length, rawEnd - last.start);
+  if (first === last && endOffset <= startOffset) return;
+
+  const span = document.createElement("span");
+  span.className = "hd-sync-sent";
+  span.dataset.hdIdx = String(meta.idx);
+  span.dataset.hdStart = String(meta.start);
+  span.dataset.hdEnd = String(meta.end);
+
+  const range = document.createRange();
+  // 若句子起止正好贴着直接子元素（如 <mark>/<u>/<strong>）边界，把边界扩到该元素外侧，保持单一连续包裹。
+  let startEl = first.node.parentElement;
+  while (startEl && startEl !== root && startEl.parentElement !== root) startEl = startEl.parentElement;
+  if (startEl && startEl !== root && startOffset === 0 && first.node === startEl.firstChild) {
+    range.setStartBefore(startEl);
+  } else {
+    range.setStart(first.node, startOffset);
+  }
+
+  let endEl = last.node.parentElement;
+  while (endEl && endEl !== root && endEl.parentElement !== root) endEl = endEl.parentElement;
+  if (endEl && endEl !== root && endOffset === last.node.nodeValue.length && last.node === endEl.lastChild) {
+    range.setEndAfter(endEl);
+  } else {
+    range.setEnd(last.node, endOffset);
+  }
+
+  try {
+    const frag = range.extractContents();
+    span.appendChild(frag);
+    range.insertNode(span);
+  } catch (_) {
+    // 兜底：极端跨结构边界时退回逐节点包裹。
+    for (const entry of targets) {
+      let textNode = entry.node;
+      const localStart = Math.max(0, rawStart - entry.start);
+      const localEnd = Math.min(textNode.nodeValue.length, rawEnd - entry.start);
+      if (localEnd <= localStart) continue;
+      if (localEnd < textNode.nodeValue.length) textNode.splitText(localEnd);
+      if (localStart > 0) textNode = textNode.splitText(localStart);
+      const fallback = span.cloneNode(false);
+      textNode.parentNode.insertBefore(fallback, textNode);
+      fallback.appendChild(textNode);
+    }
+  }
+}
+
+function findSentenceAtTime(sentences, t) {
+  if (!Array.isArray(sentences) || !sentences.length) return -1;
+  let lo = 0;
+  let hi = sentences.length - 1;
+  let best = -1;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    if (sentences[mid].start <= t + 0.05) {
+      best = mid;
+      lo = mid + 1;
+    } else {
+      hi = mid - 1;
+    }
+  }
+  if (best >= 0 && t <= sentences[best].end + 0.35) return best;
+  return -1;
+}
+
+class AudioSyncMethods {
+  setupAudioSync() {
+    this.audioSyncCache = new Map();
+    this.audioSyncActiveIdx = new WeakMap();
+    this.audioSyncBinding = new WeakMap();
+    this.audioSyncRepeatCount = 1;
+    this.audioSyncRepeatState = { idx: -1, done: 0 };
+    this.audioSyncLastScroll = 0;
+
+    // 旁路时间戳 JSON 变更时清缓存，并解包已打开页面里的旧句子 span 以便自动重绑。
+    const invalidate = file => {
+      if (!file?.path?.endsWith(".timestamps.json")) return;
+      this.audioSyncCache.delete(file.path);
+      for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+        const notePath = leaf?.view?.file?.path;
+        if (!notePath || this.timestampPathFor(notePath) !== file.path) continue;
+        const root = leaf.view.containerEl;
+        if (!root) continue;
+        this.unwrapAudioSyncSpans(root);
+        void this.ensureBoundForContainer(root, notePath);
+      }
+    };
+    this.registerEvent(this.app.vault.on("modify", invalidate));
+    this.registerEvent(this.app.vault.on("delete", invalidate));
+    this.registerEvent(this.app.vault.on("create", invalidate));
+
+    // 插件加载/重载时，主动为已打开的阅读视图补绑句子，无需手动重开笔记。
+    this.app.workspace.onLayoutReady(() => {
+      for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+        const notePath = leaf?.view?.file?.path;
+        const root = leaf?.view?.containerEl;
+        if (notePath && root && this.timestampPathFor(notePath)) {
+          void this.ensureBoundForContainer(root, notePath);
+        }
+      }
+    });
+
+    // 检测用户手动滚轮，4 秒内不自动抢滚。
+    this.registerDomEvent(document, "wheel", () => {
+      this.audioSyncLastScroll = Date.now();
+    }, { passive: true, capture: true });
+
+    // 阅读视图按住 Command 时显示手指定位样式，Command+单击立即跳播对应句子。
+    const setCmdHeld = held => {
+      document.body.classList.toggle("hd-sync-cmd", Boolean(held));
+    };
+    this.registerDomEvent(window, "keydown", event => {
+      if (event.key === "Meta" || event.metaKey) setCmdHeld(true);
+    });
+    this.registerDomEvent(window, "keyup", event => {
+      if (event.key === "Meta" || !event.metaKey) setCmdHeld(false);
+    });
+    this.registerDomEvent(window, "blur", () => setCmdHeld(false));
+    this.registerDomEvent(document, "visibilitychange", () => {
+      if (document.hidden) setCmdHeld(false);
+    });
+
+    this.registerDomEvent(document, "click", event => {
+      if (!event.metaKey) return;
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const preview = target.closest(".markdown-preview-view");
+      if (!preview) return;
+      const sent = target.closest(".hd-sync-sent");
+      if (!sent) return;
+      if (target.closest("a, button, input, .audio-playback-btn")) return;
+
+      const idx = Number(sent.dataset.hdIdx);
+      const start = Number(sent.dataset.hdStart);
+      const end = Number(sent.dataset.hdEnd);
+      if (!Number.isFinite(start)) return;
+
+      const sel = window.getSelection();
+      if (sel && !sel.isCollapsed) return;
+
+      event.preventDefault();
+      this.audioSyncJumpTo(preview.closest(".workspace-leaf-content"), { idx, start, end });
+    });
+
+    this.register(() => {
+      setCmdHeld(false);
+      this.audioSyncCache.clear();
+    });
+  }
+
+  timestampPathFor(notePath) {
+    if (!notePath || !isInScope(notePath) || !notePath.endsWith(".md")) return "";
+    const rel = notePath.slice("a. language/".length, -3);
+    const base = rel.split("/").pop();
+    if (!base) return "";
+    return `a. language/20. resource/${rel}/audio/${base}.timestamps.json`;
+  }
+
+  async loadTimestampsForNote(notePath) {
+    const tsPath = this.timestampPathFor(notePath);
+    if (!tsPath) return null;
+    const file = this.app.vault.getAbstractFileByPath(tsPath);
+    if (!file) return null;
+    if (this.audioSyncCache.has(tsPath)) return this.audioSyncCache.get(tsPath);
+    try {
+      const raw = await this.app.vault.cachedRead(file);
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return null;
+      const items = parsed
+        .filter(x => x && typeof x.text === "string" && Number.isFinite(Number(x.start)) && Number.isFinite(Number(x.end)))
+        .map((x, idx) => ({
+          idx,
+          start: Number(x.start),
+          end: Number(x.end),
+          text: x.text,
+          norm: normText(x.text),
+          p: typeof x.p === "string" ? normText(x.p) : "",
+        }));
+      this.audioSyncCache.set(tsPath, items);
+      return items;
+    } catch (error) {
+      console.error("[HighlightDecompose] Failed to load timestamps", tsPath, error);
+      return null;
+    }
+  }
+
+  hasAudioSyncForContainer(container) {
+    const notePath = this.notePathForContainer(container);
+    if (!notePath) return false;
+    const tsPath = this.timestampPathFor(notePath);
+    return Boolean(tsPath && this.app.vault.getAbstractFileByPath(tsPath));
+  }
+
+  notePathForContainer(container) {
+    if (!container) return "";
+    const leaves = this.app.workspace.getLeavesOfType("markdown");
+    for (const leaf of leaves) {
+      if (leaf?.view?.containerEl && (leaf.view.containerEl === container || leaf.view.containerEl.contains(container) || container.contains(leaf.view.containerEl))) {
+        return leaf.view.file?.path || "";
+      }
+    }
+    return this.app.workspace.getActiveFile?.()?.path || "";
+  }
+
+  async bindAudioSyncSentences(el, sourcePath) {
+    if (!el || el.closest(".hd-tooltip")) return;
+    const items = await this.loadTimestampsForNote(sourcePath);
+    if (!items || !items.length || this.unloading) return;
+
+    const paragraphs = el.matches("p") ? [el] : [...el.querySelectorAll("p")];
+    for (const p of paragraphs) {
+      if (p.closest("table, pre, code, .internal-embed, blockquote")) continue;
+      if (p.querySelector(".hd-sync-sent")) continue;
+      const pNorm = normText(p.textContent || "");
+      if (!pNorm || pNorm.length < 4) continue;
+
+      // 优先筛选属于当前段落的时间戳项（解决对话里多处出现 "Yes." / "Hmm." 等短句的歧义）。
+      const hasParaTags = items.some(x => x.p);
+      const candidates = hasParaTags
+        ? items.filter(x => !x.p || x.p === pNorm || pNorm.startsWith(x.p) || x.p.startsWith(pNorm))
+        : items;
+      const pool = candidates.length ? candidates : items;
+
+      // 找出落在本段内的所有时间戳句子（允许连续匹配）。
+      const matched = [];
+      let cursor = 0;
+      for (const item of pool) {
+        if (!item.norm) continue;
+        const pos = pNorm.indexOf(item.norm, cursor);
+        if (pos !== -1) {
+          matched.push({ item, normStart: pos, normEnd: pos + item.norm.length });
+          cursor = pos + item.norm.length;
+        }
+      }
+      if (!matched.length) continue;
+
+      // 反向从后往前包裹，避免前面的文本节点切分偏移影响后面的区间。
+      const { nodes, map } = buildTextMap(p);
+      for (let i = matched.length - 1; i >= 0; i--) {
+        const { item, normStart, normEnd } = matched[i];
+        const rawStart = map[normStart];
+        const rawEnd = (map[normEnd - 1] ?? rawStart) + 1;
+        if (!Number.isFinite(rawStart) || !Number.isFinite(rawEnd) || rawEnd <= rawStart) continue;
+        wrapRawRange(p, nodes, rawStart, rawEnd, item);
+      }
+    }
+
+    // 懒加载段落刚绑定完时，若当前正在播放该段内的句子，立即补亮。
+    const container = el.closest?.(".workspace-leaf-content");
+    if (container) {
+      const audio = container.querySelector("audio[controls]") || this.audioControlTarget?.();
+      if (audio && Number.isFinite(audio.currentTime) && audio.currentTime > 0) {
+        const curIdx = findSentenceAtTime(items, audio.currentTime);
+        if (curIdx >= 0 && el.querySelector(`.hd-sync-sent[data-hd-idx="${curIdx}"]`)) {
+          this.highlightPlayingSentence(container, curIdx, false);
+        }
+      }
+    }
+  }
+
+  leafForContainer(container) {
+    if (!container) return null;
+    for (const leaf of this.app.workspace.getLeavesOfType("markdown")) {
+      if (leaf?.view?.containerEl && (leaf.view.containerEl === container || leaf.view.containerEl.contains(container) || container.contains(leaf.view.containerEl))) {
+        return leaf;
+      }
+    }
+    return null;
+  }
+
+  async scrollVirtualizedToItem(container, notePath, item) {
+    const leaf = this.leafForContainer(container);
+    const previewMode = leaf?.view?.previewMode;
+    const file = notePath ? this.app.vault.getAbstractFileByPath(notePath) : null;
+    if (!previewMode?.applyScroll || !file || !item) return false;
+    try {
+      const source = await this.app.vault.cachedRead(file);
+      const lines = source.split("\n");
+      const pTag = item.p || "";
+      const needle = item.norm || "";
+      let targetLine = -1;
+      for (let i = 0; i < lines.length; i++) {
+        const plain = normText(lines[i].replace(/==/g, "").replace(/<\/?u>/g, "").replace(/\*\*/g, ""));
+        if (!plain) continue;
+        if (pTag && (plain === pTag || plain.startsWith(pTag) || pTag.startsWith(plain)) && (!needle || plain.includes(needle))) {
+          targetLine = i;
+          break;
+        }
+      }
+      if (targetLine < 0 && needle) {
+        for (let i = 0; i < lines.length; i++) {
+          const plain = normText(lines[i].replace(/==/g, "").replace(/<\/?u>/g, "").replace(/\*\*/g, ""));
+          if (plain.includes(needle)) { targetLine = i; break; }
+        }
+      }
+      if (targetLine < 0) return false;
+      previewMode.applyScroll(Math.max(0, targetLine - 3));
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  unwrapAudioSyncSpans(root) {
+    if (!root) return;
+    for (const span of [...root.querySelectorAll(".hd-sync-sent")]) {
+      const parent = span.parentNode;
+      if (!parent) continue;
+      while (span.firstChild) parent.insertBefore(span.firstChild, span);
+      parent.removeChild(span);
+      parent.normalize();
+    }
+    this.audioSyncActiveIdx.delete(root);
+  }
+
+  async ensureBoundForContainer(container, notePath) {
+    if (!container?.isConnected || !notePath) return;
+    const preview = container.querySelector(".markdown-preview-view");
+    if (!preview) return;
+    const hasUnbound = [...preview.querySelectorAll("p")].some(
+      p => !p.closest("table, pre, code, .internal-embed, blockquote") && !p.querySelector(".hd-sync-sent") && normText(p.textContent || "").length >= 4
+    );
+    if (!hasUnbound) return;
+    const running = this.audioSyncBinding.get(container);
+    if (running) { await running; return; }
+    const task = this.bindAudioSyncSentences(preview, notePath).finally(() => {
+      if (this.audioSyncBinding.get(container) === task) this.audioSyncBinding.delete(container);
+    });
+    this.audioSyncBinding.set(container, task);
+    await task;
+  }
+
+  async audioSyncLocate(container) {
+    const target = container || this.app.workspace.getMostRecentLeaf?.()?.view?.containerEl;
+    if (!target?.isConnected) return;
+    const audio = target.querySelector("audio[controls]") || this.audioControlTarget?.();
+    const notePath = this.notePathForContainer(target);
+    const items = await this.loadTimestampsForNote(notePath);
+    if (!audio || !items || !items.length) return;
+
+    this.audioSyncLastScroll = 0;
+    const t = audio.currentTime || 0;
+    let idx = findSentenceAtTime(items, t);
+    if (idx < 0) {
+      idx = items.findIndex(s => s.start >= t);
+      if (idx < 0) idx = items.length - 1;
+    }
+
+    const focusSpan = () => {
+      const spans = [...target.querySelectorAll(`.hd-sync-sent[data-hd-idx="${idx}"]`)];
+      if (!spans.length) return false;
+      for (const el of target.querySelectorAll(".hd-sync-sent.hd-sync-playing")) {
+        el.classList.remove("hd-sync-playing");
+      }
+      for (const s of spans) s.classList.add("hd-sync-playing");
+      this.audioSyncActiveIdx.set(target, idx);
+      spans[0].scrollIntoView({ behavior: "smooth", block: "center" });
+      return true;
+    };
+
+    if (focusSpan()) return;
+    await this.ensureBoundForContainer(target, notePath);
+    if (focusSpan()) return;
+    const scrolled = await this.scrollVirtualizedToItem(target, notePath, items[idx]);
+    if (!scrolled) return;
+    for (const delay of [80, 200, 450]) {
+      setTimeout(() => { void this.ensureBoundForContainer(target, notePath).then(() => focusSpan()); }, delay);
+    }
+  }
+
+  audioSyncJumpTo(container, range) {
+    const audio = container?.querySelector("audio[controls]") || this.audioControlTarget?.();
+    if (!audio) return;
+    const seekAndPlay = () => {
+      const targetTime = Number.isFinite(audio.duration) ? Math.max(0, Math.min(audio.duration, range.start)) : Math.max(0, range.start);
+      audio.currentTime = targetTime;
+      this.audioSyncRepeatState = { idx: range.idx, done: 0 };
+      audio.play().catch(error => console.error("[HighlightDecompose] Audio sync play failed", error));
+      this.highlightPlayingSentence(container, range.idx, false);
+    };
+    if (audio.readyState >= 1) seekAndPlay();
+    else {
+      audio.addEventListener("loadedmetadata", seekAndPlay, { once: true });
+      audio.load();
+    }
+  }
+
+  highlightPlayingSentence(container, idx, allowScroll) {
+    if (!container?.isConnected) return;
+    const prev = this.audioSyncActiveIdx.get(container);
+    if (prev === idx) return;
+    for (const el of container.querySelectorAll(".hd-sync-sent.hd-sync-playing")) {
+      el.classList.remove("hd-sync-playing");
+    }
+    if (idx < 0) {
+      this.audioSyncActiveIdx.set(container, -1);
+      return;
+    }
+    const spans = [...container.querySelectorAll(`.hd-sync-sent[data-hd-idx="${idx}"]`)];
+    if (!spans.length) {
+      // 长文虚拟滚动尚未渲染出该段时，不锁死 activeIdx，以便段落加载后立即补亮。
+      this.audioSyncActiveIdx.set(container, -1);
+      if (allowScroll && Date.now() - this.audioSyncLastScroll > 4000) {
+        const notePath = this.notePathForContainer(container);
+        const items = this.audioSyncCache.get(this.timestampPathFor(notePath));
+        if (items?.[idx]) void this.scrollVirtualizedToItem(container, notePath, items[idx]);
+      }
+      return;
+    }
+    this.audioSyncActiveIdx.set(container, idx);
+    for (const s of spans) s.classList.add("hd-sync-playing");
+    if (allowScroll && Date.now() - this.audioSyncLastScroll > 4000) {
+      const preview = container.querySelector(".markdown-preview-view");
+      if (preview) {
+        const pRect = preview.getBoundingClientRect();
+        const sRect = spans[0].getBoundingClientRect();
+        if (sRect.top < pRect.top + 80 || sRect.bottom > pRect.bottom - 120) {
+          spans[0].scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+    }
+  }
+
+  async handleAudioSyncTimeUpdate(audio, container) {
+    if (!audio || !container?.isConnected) return;
+    const notePath = this.notePathForContainer(container);
+    if (!notePath) return;
+    const items = await this.loadTimestampsForNote(notePath);
+    if (!items || !items.length) return;
+
+    const t = audio.currentTime || 0;
+    const idx = findSentenceAtTime(items, t);
+    if (this.audioSyncRepeatCount > 1 && !audio.paused && !audio.ended) {
+      let st = this.audioSyncRepeatState;
+      if (st.idx < 0 && idx >= 0) {
+        st = this.audioSyncRepeatState = { idx, done: 0 };
+      }
+      const curSent = st.idx >= 0 ? items[st.idx] : null;
+      if (curSent) {
+        if (t >= curSent.end - 0.08) {
+          if (st.done + 1 < this.audioSyncRepeatCount) {
+            st.done += 1;
+            audio.currentTime = curSent.start;
+            this.highlightPlayingSentence(container, st.idx, false);
+            return;
+          }
+          if (idx >= 0 && idx !== st.idx) {
+            this.audioSyncRepeatState = { idx, done: 0 };
+          }
+        } else if (idx >= 0 && idx !== st.idx && (t < curSent.start - 0.5 || idx > st.idx)) {
+          this.audioSyncRepeatState = { idx, done: 0 };
+        }
+      }
+    } else if (idx >= 0 && this.audioSyncRepeatState.idx !== idx) {
+      this.audioSyncRepeatState = { idx, done: 0 };
+    }
+
+    if (idx >= 0 && !container.querySelector(`.hd-sync-sent[data-hd-idx="${idx}"]`)) {
+      await this.ensureBoundForContainer(container, notePath);
+    }
+    this.highlightPlayingSentence(container, idx, !audio.paused && !audio.ended);
+  }
+
+  async audioSyncStep(container, delta) {
+    const audio = container?.querySelector("audio[controls]") || this.audioControlTarget?.();
+    if (!audio) return;
+    const notePath = this.notePathForContainer(container);
+    const items = await this.loadTimestampsForNote(notePath);
+    if (!items || !items.length) return;
+
+    const t = audio.currentTime || 0;
+    let cur = findSentenceAtTime(items, t);
+    if (cur < 0) {
+      cur = items.findIndex(s => s.start > t);
+      if (cur < 0) cur = items.length - 1;
+      else if (delta < 0) cur = Math.max(0, cur - 1);
+    }
+    const nextIdx = Math.max(0, Math.min(items.length - 1, cur + delta));
+    this.audioSyncJumpTo(container, items[nextIdx]);
+  }
+
+  audioSyncSetRepeat(count) {
+    const n = Math.max(1, Number(count) || 1);
+    this.audioSyncRepeatCount = n;
+    this.audioSyncRepeatState.done = 0;
+    return n;
+  }
+}
+
+module.exports = { AudioSyncMethods, findSentenceAtTime };
 
 },
 "audio/plugin": function (module, exports, require) {

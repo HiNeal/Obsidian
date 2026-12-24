@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/03. 人物生平/Henry Moore (1898-1986)/audio/Henry Moore.mp3]]
-
 The British ==sculptor== Henry Moore was <u>a leading figure in</u> the 20th-century art world.
 
 Henry Moore was born in Castleford, a small town near Leeds in the north of England. He was the seventh child of Raymond Moore and his wife Mary Baker. He studied at Castleford Grammar School from 1909 to 1915, where his early interest in art was encouraged by his teacher Alice Gostick. After leaving school, Moore hoped to become a sculptor, but instead he <u>complied with</u> his father's wish that he train as a schoolteacher. He had to ==abandon== his training in 1917 when he was sent to France to fight in the First World War.

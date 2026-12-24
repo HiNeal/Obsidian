@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Silbo Gomero - the whistle language of the Canary Islands/audio/Silbo Gomero - the whistle language of the Canary Islands.mp3]]
-
 La Gomera is one of the Canary Islands <u>situated in</u> the Atlantic Ocean <u>off the northwest coast of</u> Africa. This small volcanic island is ==mountainous==, with ==steep== ==rocky== ==slopes== and deep, ==wooded== ==ravines==, rising to 1,487 metres at its highest ==peak==. It <u>is also home to</u> <u>the best known of</u> the world's ==whistle== 'languages', <u>a means of</u> <u>transmitting information</u> <u>over long distances</u> which <u>is perfectly adapted to</u> the extreme terrain of the island.
 
 This 'language', <u>known as</u> 'Silbo' or 'Silbo Gomero' – from the Spanish word for 'whistle' – is now <u>shedding light on</u> the language-processing abilities of the human brain, according to scientists. Researchers say that Silbo activates parts of the brain normally <u>associated with</u> <u>spoken language</u>, suggesting that the brain is remarkably ==flexible== in its ability to <u>interpret</u> sounds <u>as</u> language.

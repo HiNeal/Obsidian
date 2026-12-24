@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/09. 作品评价/The Globemakers - The Curious Story of an Ancient Craft/audio/The Globemakers - The Curious Story of an Ancient Craft.mp3]]
-
 A review of Peter Bellerby's book The Globemakers
 
 In 2008, Peter Bellerby, who lived in London, wanted to give his father a model globe for his eightieth birthday. What seemed simple enough to start with triggered an almost ==obsessive==, decade-long journey, <u>marked by</u> <u>a series of</u> obstacles that would have deterred anyone less determined. It ended with his establishing the world's only ==bespoke== globemaking company.

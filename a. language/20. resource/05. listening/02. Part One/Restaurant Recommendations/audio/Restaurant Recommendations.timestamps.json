@@ -1,0 +1,512 @@
+[
+  {
+    "start": 1.28,
+    "end": 4.4,
+    "text": "I’ve been meaning to ask you for some advice about restaurants.",
+    "p": "Woman: I’ve been meaning to ask you for some advice about restau"
+  },
+  {
+    "start": 4.78,
+    "end": 13.26,
+    "text": "I need to book somewhere to celebrate my sister’s 30th birthday, and I liked the sound of that place you went to for your mum’s 50th.",
+    "p": "Woman: I’ve been meaning to ask you for some advice about restau"
+  },
+  {
+    "start": 13.46,
+    "end": 14.08,
+    "text": "The Junction.",
+    "p": "Man: The Junction. Yeah, I’d definitely recommend that for a spe"
+  },
+  {
+    "start": 14.48,
+    "end": 17.66,
+    "text": "Yeah, I’d definitely recommend that for a special occasion.",
+    "p": "Man: The Junction. Yeah, I’d definitely recommend that for a spe"
+  },
+  {
+    "start": 18.02,
+    "end": 19.48,
+    "text": "We had a great time there.",
+    "p": "Man: The Junction. Yeah, I’d definitely recommend that for a spe"
+  },
+  {
+    "start": 19.96,
+    "end": 21.48,
+    "text": "Everyone really enjoyed it.",
+    "p": "Man: The Junction. Yeah, I’d definitely recommend that for a spe"
+  },
+  {
+    "start": 21.76,
+    "end": 23.0,
+    "text": "Where is it again?",
+    "p": "Woman: Where is it again? I can’t remember."
+  },
+  {
+    "start": 23.0,
+    "end": 24.08,
+    "text": "I can’t remember.",
+    "p": "Woman: Where is it again? I can’t remember."
+  },
+  {
+    "start": 24.54,
+    "end": 29.36,
+    "text": "It's on Grayson Street, only about a two-minute walk from the station.",
+    "p": "Man: It's on Grayson Street, only about a two-minute walk from t"
+  },
+  {
+    "start": 29.36,
+    "end": 30.78,
+    "text": "Oh, that's good.",
+    "p": "Woman: Oh, that's good. I prefer not to have to drive anywhere, "
+  },
+  {
+    "start": 31.54,
+    "end": 36.42,
+    "text": "I prefer not to have to drive anywhere, but I don't want to have to walk too far either.",
+    "p": "Woman: Oh, that's good. I prefer not to have to drive anywhere, "
+  },
+  {
+    "start": 37.14,
+    "end": 42.58,
+    "text": "Yes, the location’s perfect, but that’s not necessarily why I’d recommend it.",
+    "p": "Man: Yes, the location’s perfect, but that’s not necessarily why"
+  },
+  {
+    "start": 42.76,
+    "end": 44.86,
+    "text": "The food’s amazing.",
+    "p": "Man: Yes, the location’s perfect, but that’s not necessarily why"
+  },
+  {
+    "start": 45.34,
+    "end": 50.52,
+    "text": "If you like fish, it’s probably the best restaurant in town for that.",
+    "p": "Man: Yes, the location’s perfect, but that’s not necessarily why"
+  },
+  {
+    "start": 51.52,
+    "end": 56.06,
+    "text": "It’s always really fresh and there are lots of interesting dishes to choose from.",
+    "p": "Man: Yes, the location’s perfect, but that’s not necessarily why"
+  },
+  {
+    "start": 56.52,
+    "end": 58.72,
+    "text": "But all the food is good there.",
+    "p": "Man: Yes, the location’s perfect, but that’s not necessarily why"
+  },
+  {
+    "start": 59.36,
+    "end": 60.64,
+    "text": "Is it really expensive?",
+    "p": "Woman: Is it really expensive?"
+  },
+  {
+    "start": 62.12,
+    "end": 66.54,
+    "text": "It’s certainly not cheap, but for a special occasion I think it’s fine.",
+    "p": "Man: It’s certainly not cheap, but for a special occasion I thin"
+  },
+  {
+    "start": 67.64,
+    "end": 73.66,
+    "text": "It’s got a great atmosphere, and before dinner you can go up on the roof and have a drink.",
+    "p": "Man: It’s certainly not cheap, but for a special occasion I thin"
+  },
+  {
+    "start": 74.66,
+    "end": 77.68,
+    "text": "It’s really nice up there, but you need to book.",
+    "p": "Man: It’s certainly not cheap, but for a special occasion I thin"
+  },
+  {
+    "start": 78.7,
+    "end": 81.5,
+    "text": "It’s very popular as the views are spectacular.",
+    "p": "Man: It’s certainly not cheap, but for a special occasion I thin"
+  },
+  {
+    "start": 82.18,
+    "end": 83.12,
+    "text": "Sounds good.",
+    "p": "Woman: Sounds good. So that’s definitely a possibility then. Is "
+  },
+  {
+    "start": 83.48,
+    "end": 86.02,
+    "text": "So that’s definitely a possibility then.",
+    "p": "Woman: Sounds good. So that’s definitely a possibility then. Is "
+  },
+  {
+    "start": 86.56,
+    "end": 88.98,
+    "text": "Is there anywhere else you can think of?",
+    "p": "Woman: Sounds good. So that’s definitely a possibility then. Is "
+  },
+  {
+    "start": 90.34,
+    "end": 94.78,
+    "text": "If you want somewhere a bit less formal, then you could try Paloma.",
+    "p": "Man: If you want somewhere a bit less formal, then you could try"
+  },
+  {
+    "start": 95.7,
+    "end": 96.02,
+    "text": "Where’s that?",
+    "p": "Woman: Where’s that? I haven’t heard of it."
+  },
+  {
+    "start": 96.24,
+    "end": 97.32,
+    "text": "I haven’t heard of it.",
+    "p": "Woman: Where’s that? I haven’t heard of it."
+  },
+  {
+    "start": 97.58,
+    "end": 98.76,
+    "text": "No, it’s quite new.",
+    "p": "Man: No, it’s quite new. It’s only been open a few months, but i"
+  },
+  {
+    "start": 99.7,
+    "end": 103.48,
+    "text": "It’s only been open a few months, but it’s got a great reputation already.",
+    "p": "Man: No, it’s quite new. It’s only been open a few months, but i"
+  },
+  {
+    "start": 104.7,
+    "end": 107.96,
+    "text": "It’s in a really beautiful old building on Bow Street.",
+    "p": "Man: No, it’s quite new. It’s only been open a few months, but i"
+  },
+  {
+    "start": 108.3,
+    "end": 110.94,
+    "text": "Oh, I think I know where you mean.",
+    "p": "Woman: Oh, I think I know where you mean. Right beside the cinem"
+  },
+  {
+    "start": 111.36,
+    "end": 112.96,
+    "text": "Right beside the cinema.",
+    "p": "Woman: Oh, I think I know where you mean. Right beside the cinem"
+  },
+  {
+    "start": 112.96,
+    "end": 114.42,
+    "text": "Yes, that’s it.",
+    "p": "Man: Yes, that’s it. I’ve only been there a couple of times, but"
+  },
+  {
+    "start": 115.36,
+    "end": 118.7,
+    "text": "I’ve only been there a couple of times, but I was really impressed.",
+    "p": "Man: Yes, that’s it. I’ve only been there a couple of times, but"
+  },
+  {
+    "start": 119.3,
+    "end": 122.84,
+    "text": "The chef used to work at Don Felipe’s, apparently.",
+    "p": "Man: Yes, that’s it. I’ve only been there a couple of times, but"
+  },
+  {
+    "start": 123.14,
+    "end": 125.8,
+    "text": "I was really sorry when that closed down.",
+    "p": "Man: Yes, that’s it. I’ve only been there a couple of times, but"
+  },
+  {
+    "start": 126.06,
+    "end": 128.94,
+    "text": "So is all the food they serve Spanish, then?",
+    "p": "Woman: So is all the food they serve Spanish, then?"
+  },
+  {
+    "start": 129.3,
+    "end": 129.64,
+    "text": "Yeah.",
+    "p": "Man: Yeah. You can get lots of small dishes to share, which alwa"
+  },
+  {
+    "start": 129.96,
+    "end": 135.96,
+    "text": "You can get lots of small dishes to share, which always works really well if you’re in a group.",
+    "p": "Man: Yeah. You can get lots of small dishes to share, which alwa"
+  },
+  {
+    "start": 136.2,
+    "end": 136.48,
+    "text": "Hmm.",
+    "p": "Woman: Hmm. Worth thinking about."
+  },
+  {
+    "start": 136.84,
+    "end": 137.94,
+    "text": "Worth thinking about.",
+    "p": "Woman: Hmm. Worth thinking about."
+  },
+  {
+    "start": 137.94,
+    "end": 138.54,
+    "text": "Yeah.",
+    "p": "Man: Yeah. There’s a lively atmosphere and the waiters are reall"
+  },
+  {
+    "start": 139.38,
+    "end": 142.86,
+    "text": "There’s a lively atmosphere and the waiters are really friendly.",
+    "p": "Man: Yeah. There’s a lively atmosphere and the waiters are reall"
+  },
+  {
+    "start": 143.52,
+    "end": 148.56,
+    "text": "The only thing is that you need to pay a £50 deposit to book a table.",
+    "p": "Man: Yeah. There’s a lively atmosphere and the waiters are reall"
+  },
+  {
+    "start": 148.84,
+    "end": 151.14,
+    "text": "A lot of restaurants are doing that these days.",
+    "p": "Woman: A lot of restaurants are doing that these days. I should "
+  },
+  {
+    "start": 151.72,
+    "end": 156.3,
+    "text": "I should have a look at the menu to check there's a good choice of vegetarian dishes.",
+    "p": "Woman: A lot of restaurants are doing that these days. I should "
+  },
+  {
+    "start": 156.76,
+    "end": 159.72,
+    "text": "A couple of my friends have stopped eating meat.",
+    "p": "Woman: A lot of restaurants are doing that these days. I should "
+  },
+  {
+    "start": 160.08,
+    "end": 161.08,
+    "text": "Not sure.",
+    "p": "Man: Not sure. I'd say the selection of those would be quite lim"
+  },
+  {
+    "start": 161.18,
+    "end": 164.04,
+    "text": "I'd say the selection of those would be quite limited.",
+    "p": "Man: Not sure. I'd say the selection of those would be quite lim"
+  },
+  {
+    "start": 165.1,
+    "end": 166.5,
+    "text": "I’ve just thought of another idea.",
+    "p": "Man: I’ve just thought of another idea. Have you been to the Aud"
+  },
+  {
+    "start": 166.82,
+    "end": 168.68,
+    "text": "Have you been to the Audley?",
+    "p": "Man: I’ve just thought of another idea. Have you been to the Aud"
+  },
+  {
+    "start": 169.06,
+    "end": 171.38,
+    "text": "No, don’t think I’ve heard of it.",
+    "p": "Woman: No, don’t think I’ve heard of it. How’s it spelt?"
+  },
+  {
+    "start": 172.52,
+    "end": 173.06,
+    "text": "How’s it spelt?",
+    "p": "Woman: No, don’t think I’ve heard of it. How’s it spelt?"
+  },
+  {
+    "start": 173.06,
+    "end": 175.68,
+    "text": "A-U-D-L-E-Y.",
+    "p": "Man: A-U-D-L-E-Y. You must have heard of it. There’s been a lot "
+  },
+  {
+    "start": 178.3,
+    "end": 179.86,
+    "text": "You must have heard of it.",
+    "p": "Man: A-U-D-L-E-Y. You must have heard of it. There’s been a lot "
+  },
+  {
+    "start": 180.44,
+    "end": 182.22,
+    "text": "There’s been a lot about it in the press.",
+    "p": "Man: A-U-D-L-E-Y. You must have heard of it. There’s been a lot "
+  },
+  {
+    "start": 182.4,
+    "end": 185.62,
+    "text": "I don’t tend to pay much attention to that kind of thing.",
+    "p": "Woman: I don’t tend to pay much attention to that kind of thing."
+  },
+  {
+    "start": 186.26,
+    "end": 188.12,
+    "text": "So where is it exactly?",
+    "p": "Woman: I don’t tend to pay much attention to that kind of thing."
+  },
+  {
+    "start": 189.24,
+    "end": 193.24,
+    "text": "It’s in that hotel near Baxter Bridge, on the top floor.",
+    "p": "Man: It’s in that hotel near Baxter Bridge, on the top floor."
+  },
+  {
+    "start": 193.66,
+    "end": 196.6,
+    "text": "Oh, the views would be incredible from up there.",
+    "p": "Woman: Oh, the views would be incredible from up there."
+  },
+  {
+    "start": 196.94,
+    "end": 198.56,
+    "text": "Yeah, I’d love to go.",
+    "p": "Man: Yeah, I’d love to go. I can’t think of the chef’s name, but"
+  },
+  {
+    "start": 199.02,
+    "end": 205.24,
+    "text": "I can’t think of the chef’s name, but she was a judge on that TV cookery show recently.",
+    "p": "Man: Yeah, I’d love to go. I can’t think of the chef’s name, but"
+  },
+  {
+    "start": 205.24,
+    "end": 208.3,
+    "text": "And she’s written a couple of cookery books.",
+    "p": "Man: Yeah, I’d love to go. I can’t think of the chef’s name, but"
+  },
+  {
+    "start": 208.6,
+    "end": 210.76,
+    "text": "Oh, Angela Frayne.",
+    "p": "Woman: Oh, Angela Frayne."
+  },
+  {
+    "start": 211.4,
+    "end": 211.8,
+    "text": "That’s the one.",
+    "p": "Man: That’s the one. Anyway, it’s had excellent reviews from all"
+  },
+  {
+    "start": 212.2,
+    "end": 216.72,
+    "text": "Anyway, it’s had excellent reviews from all the newspapers.",
+    "p": "Man: That’s the one. Anyway, it’s had excellent reviews from all"
+  },
+  {
+    "start": 217.06,
+    "end": 220.3,
+    "text": "That would be a memorable place for a celebration.",
+    "p": "Woman: That would be a memorable place for a celebration."
+  },
+  {
+    "start": 220.72,
+    "end": 221.4,
+    "text": "Definitely.",
+    "p": "Man: Definitely. Obviously it’s worth going there just for the v"
+  },
+  {
+    "start": 222.4,
+    "end": 228.38,
+    "text": "Obviously it’s worth going there just for the view, but the food is supposed to be really special.",
+    "p": "Man: Definitely. Obviously it’s worth going there just for the v"
+  },
+  {
+    "start": 228.72,
+    "end": 232.72,
+    "text": "She only likes cooking with local products, doesn't she?",
+    "p": "Woman: She only likes cooking with local products, doesn't she?"
+  },
+  {
+    "start": 232.72,
+    "end": 233.44,
+    "text": "Yes.",
+    "p": "Man: Yes. Everything at the restaurant has to be sourced within "
+  },
+  {
+    "start": 233.78,
+    "end": 241.8,
+    "text": "Everything at the restaurant has to be sourced within a short distance and absolutely nothing flown in from abroad.",
+    "p": "Man: Yes. Everything at the restaurant has to be sourced within "
+  },
+  {
+    "start": 242.0,
+    "end": 244.58,
+    "text": "I imagine it’s really expensive, though.",
+    "p": "Woman: I imagine it’s really expensive, though."
+  },
+  {
+    "start": 245.0,
+    "end": 247.84,
+    "text": "Well, you could go for the set lunch.",
+    "p": "Man: Well, you could go for the set lunch. That’s quite reasonab"
+  },
+  {
+    "start": 248.76,
+    "end": 251.34,
+    "text": "That’s quite reasonable for a top-class restaurant.",
+    "p": "Man: Well, you could go for the set lunch. That’s quite reasonab"
+  },
+  {
+    "start": 252.68,
+    "end": 253.18,
+    "text": "£30 a head.",
+    "p": "Man: Well, you could go for the set lunch. That’s quite reasonab"
+  },
+  {
+    "start": 253.5,
+    "end": 256.72,
+    "text": "In the evening, I think it’d be more like £50.",
+    "p": "Man: Well, you could go for the set lunch. That’s quite reasonab"
+  },
+  {
+    "start": 257.56,
+    "end": 259.9,
+    "text": "At least that, I should think.",
+    "p": "Woman: At least that, I should think. But I’m sure everyone woul"
+  },
+  {
+    "start": 260.28,
+    "end": 262.8,
+    "text": "But I’m sure everyone would enjoy it.",
+    "p": "Woman: At least that, I should think. But I’m sure everyone woul"
+  },
+  {
+    "start": 263.86,
+    "end": 267.06,
+    "text": "It’s not the kind of place you leave feeling hungry, though, is it?",
+    "p": "Woman: At least that, I should think. But I’m sure everyone woul"
+  },
+  {
+    "start": 267.26,
+    "end": 268.7,
+    "text": "With tiny portions?",
+    "p": "Woman: At least that, I should think. But I’m sure everyone woul"
+  },
+  {
+    "start": 269.2,
+    "end": 272.0,
+    "text": "No, the reviews I’ve read didn’t mention that.",
+    "p": "Man: No, the reviews I’ve read didn’t mention that. I imagine th"
+  },
+  {
+    "start": 272.32,
+    "end": 274.72,
+    "text": "I imagine they’d be average.",
+    "p": "Man: No, the reviews I’ve read didn’t mention that. I imagine th"
+  },
+  {
+    "start": 275.32,
+    "end": 276.86,
+    "text": "Well, that’s all great.",
+    "p": "Woman: Well, that’s all great. Thanks so much."
+  },
+  {
+    "start": 276.86,
+    "end": 277.11,
+    "text": "Thanks so much.",
+    "p": "Woman: Well, that’s all great. Thanks so much."
+  }
+]

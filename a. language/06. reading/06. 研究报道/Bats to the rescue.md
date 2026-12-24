@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/Bats to the rescue/audio/Bats to the rescue.mp3]]
-
 How Madagascar's bats are helping to save the rainforest
 
 There are few places in the world where relations between agriculture and conservation are more ==strained==. Madagascar's forests <u>are being converted to</u> agricultural land <u>at a rate of</u> one percent every year. Much of this destruction <u>is fuelled by</u> the cultivation of the country's main <u>==staple== crop</u>: rice. And <u>a key reason for</u> this destruction <u>is that</u> insect pests are destroying <u>vast quantities of</u> what is grown by local ==subsistence== farmers, <u>leading</u> them <u>to</u> clear forest to create new <u>==paddy== fields</u>. The result is ==devastating== ==habitat== and <u>==biodiversity== loss</u> on the island, but not all species are suffering. <u>In fact</u>, some of the island's ==insectivorous== bats are currently ==thriving== and this <u>has important implications for</u> farmers and ==conservationists== alike.

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/08. 多方观点/The future of work/audio/The future of work.mp3]]
-
 According to a leading business ==consultancy==, 3–14% of the global ==workforce== will need to <u>switch to</u> a different ==occupation== within the next 10–15 years, and all workers will need to adapt as their ==occupations== ==evolve== alongside increasingly capable machines. Automation – or '==embodied== artificial ==intelligence==' (AI) – is one aspect of the disruptive ==effects== of technology on the ==labour== market. 'Disembodied AI', like the ==algorithms== running in our smartphones, is another.
 
 Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening <u>as a result of</u> the 'algorithmication' of jobs that <u>are dependent on</u> data <u>rather than</u> on production – the so-called knowledge economy. Algorithms are capable of learning from data to undertake tasks that ==previously== needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence.

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/A second attempt at domesticating the tomato/audio/A second attempt at domesticating the tomato.mp3]]
-
 A     It took at least 3,000 years for humans to learn how to ==domesticate== the wild tomato and ==cultivate== it for food. Now two separate teams in Brazil and China have done it <u>all over again</u> in less than three years. And they have done it better <u>in some ways</u>, as the re-domesticated tomatoes are more ==nutritious== than the ones we eat <u>at present</u>.
 
 This ==approach== <u>relies on</u> the ==revolutionary== CRISPR genome editing technique, in which changes are ==deliberately== made to the DNA of a living cell, <u>allowing</u> genetic material <u>to</u> be added, removed or ==altered==. The technique could <u>not only</u> improve existing crops, <u>but could also</u> be used to <u>turn</u> thousands of wild plants <u>into</u> useful and ==appealing== foods. In fact, a third team in the US has already begun to do this with <u>a relative of</u> the tomato called the groundcherry.

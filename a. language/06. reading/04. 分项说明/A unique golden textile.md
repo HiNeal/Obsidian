@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/A unique golden textile/audio/A unique golden textile.mp3]]
-
 A two-man project to use spider silk is ==achieved== after 4 years
 
 A A rare ==textile== made from the silk of more than a million wild spiders has been on display at the American Museum of Natural History in New York City. To produce this golden cloth, 70 people <u>spent four years collecting</u> golden-orb spiders from telephone ==poles== in Madagascar, while another ==dozen== workers carefully ==extracted== about 80 ==feet== of silk ==filament== from each of the ==arachnids==. The resulting 11-foot-by-4-foot textile is the only large piece of cloth made from natural spider silk in the world today.

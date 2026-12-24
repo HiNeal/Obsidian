@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/The White Horse of Uffington/audio/The White Horse of Uffington.mp3]]
-
 The ==cutting== of huge ==figures== or '==geoglyphs==' into the ==earth== of English ==hillsides== has <u>taken place</u> for more than 3,000 years. There are 56 hill figures <u>scattered around</u> England, with <u>the vast majority</u> on the <u>==chalk== downlands</u> of the country's southern ==counties==. The figures include ==giants==, horses, ==crosses== and ==regimental== badges. Although the majority of these geoglyphs <u>date within</u> the last 300 years <u>or so</u>, there are one or two that are much older.
 
 The most famous of these figures is perhaps also the most mysterious – the Uffington White Horse in Oxfordshire. The White Horse has recently been re-dated and <u>shown to</u> be even older than its ==previously== ==assigned== ancient pre-Roman Iron Age* date. More ==controversial== is the date of the ==enigmatic== Long Man of Wilmington in Sussex. While many historians <u>are convinced</u> the figure is ==prehistoric==, others believe that it was the work of an ==artistic== ==monk== from a nearby ==priory== and was created between the 11th and 15th centuries.

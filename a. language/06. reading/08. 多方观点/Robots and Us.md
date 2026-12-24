@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/08. 多方观点/Robots and Us/audio/Robots and Us.mp3]]
-
 Three leaders in their fields answer questions about our relationships with robot
 
 When asked 'Should robots be used to ==colonise== other planets?', ==cosmology== and ==astrophysics== Professor Martin Rees said he believed the solar system would be mapped by robotic craft by the end of the century. 'The next step would be mining of ==asteroids==, enabling ==fabrication== of large structures in space <u>without having to</u> bring all the raw materials from Earth. I think this is more realistic and ==benign== than the "terraforming"* of planets.' He maintains that colonised planets 'should be preserved with a status that is ==analogous== to Antarctica here on Earth.'

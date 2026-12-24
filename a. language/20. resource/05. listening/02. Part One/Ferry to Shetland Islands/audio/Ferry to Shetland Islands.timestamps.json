@@ -1,0 +1,398 @@
+[
+  {
+    "start": 0.56,
+    "end": 4.6,
+    "text": "You know when you went to the Shetland Islands last year, Paul?",
+    "p": "Tammy: You know when you went to the Shetland Islands last year,"
+  },
+  {
+    "start": 4.9,
+    "end": 7.78,
+    "text": "Did you go by ferry or did you fly?",
+    "p": "Tammy: You know when you went to the Shetland Islands last year,"
+  },
+  {
+    "start": 8.16,
+    "end": 9.84,
+    "text": "We went by ferry, Tammy.",
+    "p": "Paul: We went by ferry, Tammy. I prefer driving to flying – the "
+  },
+  {
+    "start": 10.24,
+    "end": 14.1,
+    "text": "I prefer driving to flying – the journey feels like part of the holiday.",
+    "p": "Paul: We went by ferry, Tammy. I prefer driving to flying – the "
+  },
+  {
+    "start": 14.1,
+    "end": 14.79,
+    "text": "Mmm.",
+    "p": "Tammy: Mmm. Which ferry company did you use?"
+  },
+  {
+    "start": 15.48,
+    "end": 17.92,
+    "text": "Which ferry company did you use?",
+    "p": "Tammy: Mmm. Which ferry company did you use?"
+  },
+  {
+    "start": 18.08,
+    "end": 21.4,
+    "text": "There's only one – it's called Northern Ferries.",
+    "p": "Paul: There's only one – it's called Northern Ferries. The ferri"
+  },
+  {
+    "start": 21.82,
+    "end": 23.6,
+    "text": "The ferries all leave from Aberdeen.",
+    "p": "Paul: There's only one – it's called Northern Ferries. The ferri"
+  },
+  {
+    "start": 23.9,
+    "end": 25.46,
+    "text": "How frequent are they?",
+    "p": "Tammy: How frequent are they?"
+  },
+  {
+    "start": 25.46,
+    "end": 34.7,
+    "text": "The service is pretty limited – there's only one ferry leaving every evening in summer anyway, seven days a week – I'm not sure about the winter months.",
+    "p": "Paul: The service is pretty limited – there's only one ferry lea"
+  },
+  {
+    "start": 34.92,
+    "end": 38.06,
+    "text": "They may only run on four or five days then.",
+    "p": "Paul: The service is pretty limited – there's only one ferry lea"
+  },
+  {
+    "start": 38.54,
+    "end": 38.86,
+    "text": "OK.",
+    "p": "Tammy: OK. So it's an overnight trip. I quite like that idea. Le"
+  },
+  {
+    "start": 39.26,
+    "end": 41.26,
+    "text": "So it's an overnight trip.",
+    "p": "Tammy: OK. So it's an overnight trip. I quite like that idea. Le"
+  },
+  {
+    "start": 41.62,
+    "end": 43.94,
+    "text": "I quite like that idea.",
+    "p": "Tammy: OK. So it's an overnight trip. I quite like that idea. Le"
+  },
+  {
+    "start": 44.38,
+    "end": 48.16,
+    "text": "Leaving at night and waking up as you arrive on the island.",
+    "p": "Tammy: OK. So it's an overnight trip. I quite like that idea. Le"
+  },
+  {
+    "start": 48.84,
+    "end": 52.2,
+    "text": "Can you remember how much you paid for your tickets?",
+    "p": "Tammy: OK. So it's an overnight trip. I quite like that idea. Le"
+  },
+  {
+    "start": 52.2,
+    "end": 57.22,
+    "text": "They were really cheap and four people and a car worked out at just under £250.",
+    "p": "Paul: They were really cheap and four people and a car worked ou"
+  },
+  {
+    "start": 58.0,
+    "end": 58.52,
+    "text": "Really?",
+    "p": "Tammy: Really? I was expecting it to be more like £400 during th"
+  },
+  {
+    "start": 59.0,
+    "end": 64.06,
+    "text": "I was expecting it to be more like £400 during the peak season.",
+    "p": "Tammy: Really? I was expecting it to be more like £400 during th"
+  },
+  {
+    "start": 64.16,
+    "end": 66.06,
+    "text": "So was I. It's great value.",
+    "p": "Paul: So was I. It's great value. It's a good idea to book in ad"
+  },
+  {
+    "start": 66.42,
+    "end": 73.14,
+    "text": "It's a good idea to book in advance because I think they get booked up quite quickly – especially during the school holidays.",
+    "p": "Paul: So was I. It's great value. It's a good idea to book in ad"
+  },
+  {
+    "start": 73.14,
+    "end": 75.74,
+    "text": "Yes, I suppose so.",
+    "p": "Tammy: Yes, I suppose so. I'm just not 100% sure of our plans ye"
+  },
+  {
+    "start": 76.08,
+    "end": 79.92,
+    "text": "I'm just not 100% sure of our plans yet.",
+    "p": "Tammy: Yes, I suppose so. I'm just not 100% sure of our plans ye"
+  },
+  {
+    "start": 80.56,
+    "end": 81.8,
+    "text": "What if I had to canc el?",
+    "p": "Tammy: Yes, I suppose so. I'm just not 100% sure of our plans ye"
+  },
+  {
+    "start": 82.68,
+    "end": 84.56,
+    "text": "That could be a problem.",
+    "p": "Paul: That could be a problem. I don't think it's their policy t"
+  },
+  {
+    "start": 84.92,
+    "end": 91.66,
+    "text": "I don't think it's their policy to give refunds – just a voucher – which you can use at a later date.",
+    "p": "Paul: That could be a problem. I don't think it's their policy t"
+  },
+  {
+    "start": 91.84,
+    "end": 95.0,
+    "text": "But you have to cancel a month in advance to get that.",
+    "p": "Paul: That could be a problem. I don't think it's their policy t"
+  },
+  {
+    "start": 95.0,
+    "end": 95.9,
+    "text": "Right.",
+    "p": "Tammy: Right. Well we need to make up our minds quickly then."
+  },
+  {
+    "start": 96.44,
+    "end": 99.26,
+    "text": "Well we need to make up our minds quickly then.",
+    "p": "Tammy: Right. Well we need to make up our minds quickly then."
+  },
+  {
+    "start": 99.72,
+    "end": 101.62,
+    "text": "You'd want to book a cabin too.",
+    "p": "Paul: You'd want to book a cabin too. We booked too late to get "
+  },
+  {
+    "start": 101.98,
+    "end": 104.9,
+    "text": "We booked too late to get a cabin with a window.",
+    "p": "Paul: You'd want to book a cabin too. We booked too late to get "
+  },
+  {
+    "start": 105.26,
+    "end": 108.94,
+    "text": "They're more expensive but much nicer than the inner cabins.",
+    "p": "Paul: You'd want to book a cabin too. We booked too late to get "
+  },
+  {
+    "start": 109.3,
+    "end": 113.22,
+    "text": "You don't have to book a cabin at all but I think it's worth paying for.",
+    "p": "Paul: You'd want to book a cabin too. We booked too late to get "
+  },
+  {
+    "start": 113.7,
+    "end": 121.0,
+    "text": "They also have luxury cabins, which are only for two people and have a TV – but I wouldn't bother with those.",
+    "p": "Paul: You'd want to book a cabin too. We booked too late to get "
+  },
+  {
+    "start": 121.0,
+    "end": 122.46,
+    "text": "No, I agree.",
+    "p": "Tammy: No, I agree."
+  },
+  {
+    "start": 122.72,
+    "end": 127.7,
+    "text": "The only other thing I can think of is to make sure you bring snacks for the kids.",
+    "p": "Paul: The only other thing I can think of is to make sure you br"
+  },
+  {
+    "start": 127.96,
+    "end": 132.02,
+    "text": "The selection on board is quite limited and not that healthy either.",
+    "p": "Paul: The only other thing I can think of is to make sure you br"
+  },
+  {
+    "start": 132.32,
+    "end": 132.68,
+    "text": "Mmm.",
+    "p": "Tammy: Mmm. What about wifi on board? Is that any good?"
+  },
+  {
+    "start": 133.48,
+    "end": 136.04,
+    "text": "What about wifi on board?",
+    "p": "Tammy: Mmm. What about wifi on board? Is that any good?"
+  },
+  {
+    "start": 136.3,
+    "end": 137.42,
+    "text": "Is that any good?",
+    "p": "Tammy: Mmm. What about wifi on board? Is that any good?"
+  },
+  {
+    "start": 137.6,
+    "end": 138.44,
+    "text": "Not really.",
+    "p": "Paul: Not really. So it's best to bring some books for them."
+  },
+  {
+    "start": 138.7,
+    "end": 141.12,
+    "text": "So it's best to bring some books for them.",
+    "p": "Paul: Not really. So it's best to bring some books for them."
+  },
+  {
+    "start": 141.34,
+    "end": 141.64,
+    "text": "OK.",
+    "p": "Tammy: OK. We may need to bring the dog if I can't get anyone to"
+  },
+  {
+    "start": 142.14,
+    "end": 146.34,
+    "text": "We may need to bring the dog if I can't get anyone to look after him.",
+    "p": "Tammy: OK. We may need to bring the dog if I can't get anyone to"
+  },
+  {
+    "start": 146.34,
+    "end": 148.54,
+    "text": "We brought ours and it was fine.",
+    "p": "Paul: We brought ours and it was fine. The kennels on board are "
+  },
+  {
+    "start": 148.94,
+    "end": 154.46,
+    "text": "The kennels on board are OK – they're quite big – you just need to provide a blanket.",
+    "p": "Paul: We brought ours and it was fine. The kennels on board are "
+  },
+  {
+    "start": 154.46,
+    "end": 155.02,
+    "text": "Uhuh.",
+    "p": "Tammy: Uhuh. Sounds good."
+  },
+  {
+    "start": 155.58,
+    "end": 156.28,
+    "text": "Sounds good.",
+    "p": "Tammy: Uhuh. Sounds good."
+  },
+  {
+    "start": 156.6,
+    "end": 160.98,
+    "text": "It was all very easy really – and it was quite an adventure for the kids.",
+    "p": "Paul: It was all very easy really – and it was quite an adventur"
+  },
+  {
+    "start": 161.46,
+    "end": 168.12,
+    "text": "They loved being on the sea at night and in the morning keeping a lookout for dolphins – we saw loads.",
+    "p": "Paul: It was all very easy really – and it was quite an adventur"
+  },
+  {
+    "start": 168.36,
+    "end": 170.46,
+    "text": "Oh, the kids would love that!",
+    "p": "Tammy: Oh, the kids would love that!"
+  },
+  {
+    "start": 170.46,
+    "end": 171.6,
+    "text": "One other thing.",
+    "p": "Paul: One other thing. We arrived in Aberdeen hours before the f"
+  },
+  {
+    "start": 171.76,
+    "end": 180.3,
+    "text": "We arrived in Aberdeen hours before the ferry was due to leave so we decided to go somewhere else rather than hang around at the port for so long.",
+    "p": "Paul: One other thing. We arrived in Aberdeen hours before the f"
+  },
+  {
+    "start": 180.72,
+    "end": 181.54,
+    "text": "Where did you go?",
+    "p": "Tammy: Where did you go?"
+  },
+  {
+    "start": 182.04,
+    "end": 183.24,
+    "text": "Drum Castle.",
+    "p": "Paul: Drum Castle."
+  },
+  {
+    "start": 183.74,
+    "end": 185.32,
+    "text": "I've never heard of it.",
+    "p": "Tammy: I've never heard of it. Is that spelt like the instrument"
+  },
+  {
+    "start": 185.52,
+    "end": 188.12,
+    "text": "Is that spelt like the instrument?",
+    "p": "Tammy: I've never heard of it. Is that spelt like the instrument"
+  },
+  {
+    "start": 188.36,
+    "end": 188.72,
+    "text": "Yeah.",
+    "p": "Paul: Yeah. It's really worth visiting. It's got an impressive t"
+  },
+  {
+    "start": 189.0,
+    "end": 190.66,
+    "text": "It's really worth visiting.",
+    "p": "Paul: Yeah. It's really worth visiting. It's got an impressive t"
+  },
+  {
+    "start": 191.12,
+    "end": 195.84,
+    "text": "It's got an impressive tower and beautiful gardens and ancient woodland.",
+    "p": "Paul: Yeah. It's really worth visiting. It's got an impressive t"
+  },
+  {
+    "start": 196.06,
+    "end": 197.14,
+    "text": "Sounds lovely.",
+    "p": "Tammy: Sounds lovely. Does it have a restaurant?"
+  },
+  {
+    "start": 197.82,
+    "end": 199.56,
+    "text": "Does it have a restaurant?",
+    "p": "Tammy: Sounds lovely. Does it have a restaurant?"
+  },
+  {
+    "start": 200.04,
+    "end": 202.74,
+    "text": "It's only got a coffee shop – no restaurant.",
+    "p": "Paul: It's only got a coffee shop – no restaurant. We looked up "
+  },
+  {
+    "start": 203.2,
+    "end": 207.76,
+    "text": "We looked up restaurants in the area and found an Italian one in a village nearby.",
+    "p": "Paul: It's only got a coffee shop – no restaurant. We looked up "
+  },
+  {
+    "start": 208.28,
+    "end": 210.9,
+    "text": "I can check the name of it for you if you're interested.",
+    "p": "Paul: It's only got a coffee shop – no restaurant. We looked up "
+  },
+  {
+    "start": 211.36,
+    "end": 213.6,
+    "text": "Oh thanks Paul that would be ….",
+    "p": "Tammy: Oh thanks Paul that would be …."
+  }
+]

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/Do animals dream/audio/Do animals dream.mp3]]
-
 Studies using ==electrodes== <u>attached to</u> the heads of sleepers have shown that when we sleep, we <u>do so</u> in two ways that ==alternate== throughout the night. The first is rapid eye movement (REM) or active sleep. During this stage our eyes move, <u>even though</u> our eyelids are closed. Our muscles also ==twitch== ==slightly==, though they are largely ==paralysed== so we don't hurt ourselves. <u>In contrast</u>, we also <u>engage in</u> non-REM sleep, <u>during which</u> we barely move <u>at all</u>. Most dream ==states==, and certainly those with the most vivid dreams, happen during REM sleep.
 
 There's some evidence that other ==mammals== may also dream. For example, researchers <u>compared</u> the <u>brain patterns</u> of rats running through a ==maze== when awake <u>with</u> their brain patterns during REM sleep. They found the patterns were very similar and ==concluded== that the sleeping rats were dreaming about going through the maze.

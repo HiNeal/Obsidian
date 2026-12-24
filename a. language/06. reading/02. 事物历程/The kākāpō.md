@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/The kākāpō/audio/The kākāpō.mp3]]
-
 The kākāpō is a ==nocturnal==, ==flightless== parrot that is ==critically== endangered and one of New Zealand's unique treasures
 
 The kākāpō, also <u>known as</u> the owl parrot, is a large, forest-dwelling bird, with a ==pale== owl-like face. Up to 64 cm in length, it has ==predominantly== yellow-green feathers, forward-facing eyes, a large grey beak, large blue feet, and relatively short wings and tail. It is the world's only flightless parrot, and is also possibly one of the world's longest-living birds, with a reported ==lifespan== of up to 100 years.

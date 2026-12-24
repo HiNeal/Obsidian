@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Driverless cars/audio/Driverless cars.mp3]]
-
 The automotive ==sector== <u>is well used to</u> <u>adapting to</u> ==automation== in ==manufacturing==. The ==implementation== of ==robotic== car manufacture <u>from</u> the 1970s <u>onwards</u> <u>led to</u> significant <u>cost savings</u> and improvements in the reliability and ==flexibility== of ==vehicle== <u>mass production</u>. A new challenge to vehicle production is now <u>on the horizon</u> and, again, it comes from automation. However, this time <u>it is not to do with</u> the manufacturing process, <u>but with</u> the vehicles themselves.
 
 Research projects on vehicle automation are not new. Vehicles with limited self-driving capabilities have <u>been around</u> for <u>more than</u> 50 years, <u>resulting in</u> significant <u>contributions towards</u> driver assistance systems. But since Google announced in 2010 that it had been ==trialling== self-driving cars on the streets of California, progress in this field has quickly <u>gathered pace</u>.

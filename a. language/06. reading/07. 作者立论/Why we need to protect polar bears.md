@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/07. 作者立论/Why we need to protect polar bears/audio/Why we need to protect polar bears.mp3]]
-
 ==Polar== bears are being increasingly threatened by the effects of climate change, but their disappearance could have <u>far-reaching consequences</u>. They <u>are uniquely adapted to</u> the extreme ==conditions== of the Arctic Circle, where temperatures can reach -40°C. One reason for this is that they have up to 11 centimeters of fat ==underneath== their skin. Humans with comparative levels of ==adipose== ==tissue== would be considered ==obese== and would be likely to suffer from diabetes and heart disease. Yet the polar bear experiences no such consequences.
 
 A 2014 study by Shi Ping Liu and colleagues <u>sheds light on</u> this mystery. They ==compared== the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears. This allowed them to ==determine== the genes that have allowed polar bears to survive in one of the toughest environments on Earth. Liu and his colleagues found the polar bears had a gene <u>known as</u> APoB, which reduces levels of ==low-density== lipoproteins (LDLs) - a form of 'bad' ==cholesterol==. In humans, ==mutations== of this gene <u>are associated with</u> increased risk of heart disease. Polar bears may therefore be an important study model to understand heart disease in humans.

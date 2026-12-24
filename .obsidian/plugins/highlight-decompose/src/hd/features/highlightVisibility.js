@@ -76,8 +76,8 @@ class HighlightVisibilityMethods {
       const inScope = isInScope(path);
       const hidden = inScope && Boolean(settings?.[articleHighlightSetting(path)]);
       el.classList.toggle(HIDDEN_CLASS, hidden);
-      // 关闭时不论本篇词表是否收录, 正文高亮底色一律隐藏。
-      el.classList.toggle("hd-hide-unlisted-highlights", hidden);
+      // 闭眼隐藏时保留未入库/无解释的纯高亮(hd-plain-highlight), 方便标注时识别待入库项。
+      el.classList.toggle("hd-hide-unlisted-highlights", false);
       // 开关放进标签页标题栏的操作图标里, 与其他图标并排, 不随正文滚动。
       const view = leaf.view;
       if (!view.hdHlAction && typeof view.addAction === "function") {

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/10. 推翻旧说/Rethinking the Past/audio/Rethinking the Past.mp3]]
-
 It is by now a ==truism== that the story of human evolution is being ==rethought==. Discoveries have <u>come thick and fast</u> over the last decade or so, and these have forced us to rethink many crucial points, such as how old our species is – about 300,000 years old <u>as opposed to</u> 200,000 – and what extinct ==hominins==, such as our ==cousins== the Neanderthals, were really like. But because there are so many species and ==eras== involved, it's hard to ==discern== the common ==threads== linking them.
 
 However, I do think it's possible to draw out some overall messages from <u>the blizzard of</u> archaeological ==Finds== in recent years. Two things stand out to me. One is the <u>growing evidence that</u> many ==supposedly== 'advanced' behaviours, such as architecture and art, can be traced much further back in time than we thought, often to ==hominin== species that existed before modern humans. And the other is that we have badly misunderstood gender roles in prehistoric societies, <u>imposing</u> patriarchal values <u>onto</u> cultures that had very different ideas about how women should behave.

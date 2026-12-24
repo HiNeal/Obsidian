@@ -1,0 +1,332 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.72,
+    "text": "Hello, can I help?",
+    "p": "Agent: Hello, can I help?"
+  },
+  {
+    "start": 2.48,
+    "end": 4.16,
+    "text": "Yes, I'm looking for accommodation.",
+    "p": "Student: Yes, I'm looking for accommodation. I'm a student in my"
+  },
+  {
+    "start": 4.74,
+    "end": 10.86,
+    "text": "I'm a student in my second year at the college, and I wanted to rent something from September for myself and a friend.",
+    "p": "Student: Yes, I'm looking for accommodation. I'm a student in my"
+  },
+  {
+    "start": 11.48,
+    "end": 13.78,
+    "text": "Well, we've got several choices at the moment.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 14.5,
+    "end": 20.94,
+    "text": "Near the college, we've got a flat, a house, or there's a student hostel, all at about the same rent.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 21.44,
+    "end": 25.76,
+    "text": "But of course, they all have different features and different things included in the rent.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 26.32,
+    "end": 29.76,
+    "text": "The properties don't all have gardens, I'm afraid.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 30.0,
+    "end": 33.52,
+    "text": "The house is quite small, not much space around it.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 33.9,
+    "end": 37.7,
+    "text": "It has got a bit of space at the back, but I wouldn't call it a garden.",
+    "p": "Agent: Well, we've got several choices at the moment. Near the c"
+  },
+  {
+    "start": 37.7,
+    "end": 38.01,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 38.32,
+    "end": 42.68,
+    "text": "The hostel is part of a city development, so there's no space for a garden.",
+    "p": "Agent: The hostel is part of a city development, so there's no s"
+  },
+  {
+    "start": 42.86,
+    "end": 46.98,
+    "text": "But the flat has a communal garden that is shared by all the tenants.",
+    "p": "Agent: The hostel is part of a city development, so there's no s"
+  },
+  {
+    "start": 47.5,
+    "end": 51.26,
+    "text": "I would say that that's very good value for the price.",
+    "p": "Agent: The hostel is part of a city development, so there's no s"
+  },
+  {
+    "start": 52.12,
+    "end": 53.24,
+    "text": "Have you got a car?",
+    "p": "Agent: Have you got a car?"
+  },
+  {
+    "start": 53.58,
+    "end": 54.04,
+    "text": "Yes.",
+    "p": "Student: Yes."
+  },
+  {
+    "start": 55.34,
+    "end": 58.48,
+    "text": "Um, there are garages round the corner from the house.",
+    "p": "Agent: Um, there are garages round the corner from the house. Ah"
+  },
+  {
+    "start": 58.48,
+    "end": 63.5,
+    "text": "Ah, but you have to rent those separately, and they might not be available.",
+    "p": "Agent: Um, there are garages round the corner from the house. Ah"
+  },
+  {
+    "start": 63.5,
+    "end": 63.8,
+    "text": "Oh.",
+    "p": "Student: Oh."
+  },
+  {
+    "start": 63.82,
+    "end": 68.52,
+    "text": "But each flat is allotted a garage in the grounds as part of the deal.",
+    "p": "Agent: But each flat is allotted a garage in the grounds as part"
+  },
+  {
+    "start": 69.02,
+    "end": 72.9,
+    "text": "The hostel doesn't have the space, I'm afraid.",
+    "p": "Agent: But each flat is allotted a garage in the grounds as part"
+  },
+  {
+    "start": 72.9,
+    "end": 73.2,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 73.12,
+    "end": 76.1,
+    "text": "I guess you might also want to know about security as well.",
+    "p": "Agent: I guess you might also want to know about security as wel"
+  },
+  {
+    "start": 76.1,
+    "end": 76.44,
+    "text": "Mm.",
+    "p": "Student: Mm."
+  },
+  {
+    "start": 76.78,
+    "end": 80.2,
+    "text": "Uh, the house is the only one which is alarmed.",
+    "p": "Agent: Uh, the house is the only one which is alarmed. The flats"
+  },
+  {
+    "start": 80.2,
+    "end": 87.9,
+    "text": "The flats and the hostel are accessed through a main door, which has an intercom for visitors, so they're quite safe.",
+    "p": "Agent: Uh, the house is the only one which is alarmed. The flats"
+  },
+  {
+    "start": 89.46,
+    "end": 91.52,
+    "text": "Now, they're all furnished.",
+    "p": "Agent: Now, they're all furnished."
+  },
+  {
+    "start": 91.52,
+    "end": 91.82,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 91.56,
+    "end": 98.78,
+    "text": "The stuff in the flat's quite modern-looking, which most people like, and it's in quite good condition, considering the use it's had.",
+    "p": "Agent: The stuff in the flat's quite modern-looking, which most "
+  },
+  {
+    "start": 98.78,
+    "end": 99.08,
+    "text": "Mm.",
+    "p": "Student: Mm."
+  },
+  {
+    "start": 98.78,
+    "end": 106.5,
+    "text": "All the furniture and fittings in the house have just been replaced after the last tenants left, so they'll be in excellent condition.",
+    "p": "Agent: All the furniture and fittings in the house have just bee"
+  },
+  {
+    "start": 106.84,
+    "end": 109.34,
+    "text": "And the furniture in the hostel is okay.",
+    "p": "Agent: All the furniture and fittings in the house have just bee"
+  },
+  {
+    "start": 110.36,
+    "end": 112.22,
+    "text": "It's about what you'd expect, really.",
+    "p": "Agent: All the furniture and fittings in the house have just bee"
+  },
+  {
+    "start": 112.68,
+    "end": 115.56,
+    "text": "Well, I think I'd better go and look at them all.",
+    "p": "Student: Well, I think I'd better go and look at them all. Uh, w"
+  },
+  {
+    "start": 115.9,
+    "end": 116.78,
+    "text": "Uh, where are they?",
+    "p": "Student: Well, I think I'd better go and look at them all. Uh, w"
+  },
+  {
+    "start": 117.08,
+    "end": 118.84,
+    "text": "Here, let me show you on the map.",
+    "p": "Agent: Here, let me show you on the map."
+  },
+  {
+    "start": 119.98,
+    "end": 120.68,
+    "text": "Uh, right.",
+    "p": "Agent: Uh, right. Um, we're here in the accommodation agency on "
+  },
+  {
+    "start": 121.28,
+    "end": 126.5,
+    "text": "Um, we're here in the accommodation agency on the High Street, facing north.",
+    "p": "Agent: Uh, right. Um, we're here in the accommodation agency on "
+  },
+  {
+    "start": 126.5,
+    "end": 126.95,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 127.4,
+    "end": 129.46,
+    "text": "Directly opposite us is the bank.",
+    "p": "Agent: Directly opposite us is the bank. Okay?"
+  },
+  {
+    "start": 129.46,
+    "end": 129.76,
+    "text": "Okay?",
+    "p": "Agent: Directly opposite us is the bank. Okay?"
+  },
+  {
+    "start": 129.76,
+    "end": 130.06,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 130.28,
+    "end": 137.22,
+    "text": "If you stay on this side of the road and walk towards West Street, the house is not that far.",
+    "p": "Agent: If you stay on this side of the road and walk towards Wes"
+  },
+  {
+    "start": 138.1,
+    "end": 142.64,
+    "text": "It's next but one to the swimming pool, just before West Street.",
+    "p": "Agent: It's next but one to the swimming pool, just before West "
+  },
+  {
+    "start": 142.88,
+    "end": 145.7,
+    "text": "It's very convenient because it's near the shops.",
+    "p": "Agent: It's next but one to the swimming pool, just before West "
+  },
+  {
+    "start": 146.6,
+    "end": 153.12,
+    "text": "The hostel is on the corner of West Street and St. Anne's Road, near the roundabout.",
+    "p": "Agent: The hostel is on the corner of West Street and St. Anne's"
+  },
+  {
+    "start": 153.86,
+    "end": 158.14,
+    "text": "It's not a very wonderful building, but it's nice and close to the college.",
+    "p": "Agent: It's not a very wonderful building, but it's nice and clo"
+  },
+  {
+    "start": 159.04,
+    "end": 164.36,
+    "text": "The flat is a bit of a walk, but it's in very nice surroundings.",
+    "p": "Agent: The flat is a bit of a walk, but it's in very nice surrou"
+  },
+  {
+    "start": 164.82,
+    "end": 175.38,
+    "text": "To get to the flat, you go down West Street towards the center of the city, and the building is on the corner just before the first turning on the left.",
+    "p": "Agent: The flat is a bit of a walk, but it's in very nice surrou"
+  },
+  {
+    "start": 175.38,
+    "end": 175.85,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 176.32,
+    "end": 180.6,
+    "text": "Although we're a bit outside the city center, the facilities aren't bad.",
+    "p": "Agent: Although we're a bit outside the city center, the facilit"
+  },
+  {
+    "start": 181.08,
+    "end": 183.92,
+    "text": "There's a post office just round the corner from here.",
+    "p": "Agent: Although we're a bit outside the city center, the facilit"
+  },
+  {
+    "start": 184.24,
+    "end": 189.52,
+    "text": "You go down the High Street and turn right into West Street, and it's on your right.",
+    "p": "Agent: Although we're a bit outside the city center, the facilit"
+  },
+  {
+    "start": 189.52,
+    "end": 189.86,
+    "text": "Mm-hmm.",
+    "p": "Student: Mm-hmm."
+  },
+  {
+    "start": 190.2,
+    "end": 198.18,
+    "text": "Or if you want to go to the city center, you could get the bus from here, just a few meters down the road from the agency, going east.",
+    "p": "Agent: Or if you want to go to the city center, you could get th"
+  },
+  {
+    "start": 198.18,
+    "end": 200.08,
+    "text": "You don't even need to cross the road.",
+    "p": "Agent: Or if you want to go to the city center, you could get th"
+  }
+]

@@ -26,7 +26,9 @@ function sameRoot(a, b) {
   if (n < 4) return false;
   let i = 0;
   while (i < n && a[i] === b[i]) i++;
-  return i >= Math.min(5, n) || (i >= 4 && i >= n - 1);
+  // 较短词最多允许 2 个词尾变化字符, 且共享前缀占比至少 75%, 避免 multi-/inter-/trans- 等前缀误撞。
+  if (i === n) return n >= 5;
+  return i >= 4 && n - i <= 2 && i / n >= 0.75;
 }
 function articleFallback(local, text) {
   const words = wordsOf(text);
@@ -601,8 +603,10 @@ class TooltipMethods {
     let entry = isRow ? this.lookupRow(el, path) : annotation
       ? this.lookupAnnotation(annotation, path)
       : isInlineMark ? this.lookup(occurrence?.text || text, path, context, isUnderline) : null;
-    if (!entry?.decomp && !isRow && !annotation && !listeningNotePath(path) && isInlineMark) {
+    let fromDict = false;
+    if (!entry?.decomp && !isRow && !annotation && isInlineMark) {
       entry = await this.lookupDictionary(occurrence?.text || text);
+      fromDict = Boolean(entry?.decomp);
     }
     if (token !== this.hoverToken || this.activeEl !== el) return;
     if (!entry?.decomp) {
@@ -617,12 +621,13 @@ class TooltipMethods {
       return;
     }
 
-    if (!isRow && listeningNotePath(path)) {
+    if (!isRow && !fromDict && listeningNotePath(path)) {
       this.tip.empty();
       // 听力原文卡片: 词条来自本篇词表, 释义里的 **...** 是本篇最佳释义, 排到最前并加粗。
       this.renderMeaning(frontContextSense(definitionOnly(entry.decomp)), null, false, !entry.isPhrase);
       const resolved = this.tableSound?.resolveListeningAudio(entry);
       this.activeEntry = entry;
+      this.highlightReadingOccurrence(el, path, occurrence, this.siblingPhraseNodes(el, path, entry, context));
       this.tip.show();
       this.position(el, anchor);
       if (resolved?.paths.length && this.tableSound?.settings?.listeningHoverAudio) {
@@ -708,10 +713,33 @@ class TooltipMethods {
     if (!isRow) {
       this.activeEntry = entry;
       this.appendEntrySources(entry, path);
-      this.highlightReadingOccurrence(el, path, occurrence);
+      this.highlightReadingOccurrence(el, path, occurrence, this.siblingPhraseNodes(el, path, entry, context));
     }
     this.tip.show();
     this.position(el, anchor);
+  }
+
+  // 分段短语（如 `<u>point to</u> it <u>as</u>` 对应 `point to AAA as BBB`）：
+  // 悬停其中一段时，把同一句子里指向同一词条的其他 `<u>` 也一并高亮。
+  siblingPhraseNodes(el, path, entry, context) {
+    if (!el?.matches?.("u") || !entry?.isPhrase || !context) return [];
+    const block = el.closest?.("p, li, blockquote, .cm-line") || el.parentElement;
+    if (!block?.querySelectorAll) return [];
+    const sameEntry = (other) => other === entry || (
+      Boolean(other) && Boolean(entry.word)
+      && other.word === entry.word
+      && (other.chunk || "") === (entry.chunk || "")
+    );
+    const extras = [];
+    for (const sib of block.querySelectorAll("u")) {
+      if (sib === el) continue;
+      if (sib.closest?.("table, pre, code, .internal-embed")) continue;
+      if (!sib.textContent?.trim()) continue;
+      const sibCtx = sentenceAround(sib);
+      if (sibCtx !== context) continue;
+      if (sameEntry(this.lookup(sib.textContent, path, sibCtx, true))) extras.push(sib);
+    }
+    return extras;
   }
 
   // 同义词: 来自表格「同义词」列, `n. a, b<br>v. c, d` 每个词性一行, 词典没有的词该格为空, 不显示。
@@ -861,6 +889,7 @@ class TooltipMethods {
     const head = card.createDiv({ cls: "hd-slot-head" });
     head.createSpan({ cls: "hd-slot-name", text: slotName });
     if (slotRole) head.createSpan({ cls: "hd-slot-role", text: slotRole });
+    this.highlightReadingOccurrence(el, this.fileFor(el)?.path || "", null);
     this.tip.show();
     this.position(el, anchor);
   }
@@ -876,6 +905,7 @@ class TooltipMethods {
       const negated = phrase.includes("【反】");
       box.appendText((negated ? "（反）" : "") + phrase.replace(/【反】/g, "").trim());
     });
+    this.highlightReadingOccurrence(el, this.fileFor(el)?.path || "", null);
     this.tip.show();
     this.position(el, anchor);
   }
@@ -910,4 +940,4 @@ class TooltipMethods {
   }
 }
 
-module.exports = { TooltipMethods };
+module.exports = { TooltipMethods, sentenceAround };

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/03. 人物生平/Katherine Mansfield/audio/Katherine Mansfield.mp3]]
-
 (A) Katherine Mansfield Beauchamp Murry was born in 1888, into a ==prominent== family in ==Wellington==, New Zealand. She became one of New Zealand's best-known writers, using the pen name of Katherine Mansfield. The daughter of a banker, and <u>born into</u> a middle-class family, she was also a first ==cousin== of Countess Elizabeth von Arnim, a ==distinguished== novelist in her time. Mansfield had two older sisters and a younger brother. Her father, Harold Beauchamp, <u>went on to</u> become the ==chairman== of the Bank of New Zealand. In 1893, the Mansfield family moved to Karori, a suburb of Wellington, where Mansfield would spend the happiest years of her childhood; she later used her memories of this time as an ==inspiration== for her ==Prelude== story.
 
 (B) Her first published stories appeared in the High School Reporter and the Wellington Girls' High School magazine in 1898 and 1899. In 1902, she <u>developed strong feelings</u> for a musician who played the ==cello==, Arnold Trowell, although her feelings were not, for the most part, returned. Mansfield herself was an ==accomplished== cellist, having received lessons from Trowell's father. Mansfield wrote in her journals of feeling isolated <u>to some extent</u> in New Zealand, and, <u>in general terms</u>, of her interest in the Maori people (New Zealand's native people), who were often ==portrayed== in a ==sympathetic== light in her later stories, such as How Pearl Button Was Kidnapped.

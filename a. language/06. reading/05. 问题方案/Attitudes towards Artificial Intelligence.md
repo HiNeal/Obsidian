@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Attitudes towards Artificial Intelligence/audio/Attitudes towards Artificial Intelligence.mp3]]
-
 A  <u>Artificial intelligence</u> (AI) can already predict the future. Police ==forces== are using it to ==map== when and where crime <u>is likely to</u> occur. Doctors can use it to predict when a patient is most likely to have a <u>heart attack</u> or ==stroke==. Researchers are even trying to give AI imagination so it can <u>plan for</u> unexpected consequences.
 
 Many decisions in our lives require a good ==forecast==, and AI is almost always better at forecasting than we are. Yet <u>for all</u> these technological ==advances==, we still seem to deeply <u>lack ==confidence== in</u> AI predictions. Recent cases show that people don't like relying on AI and <u>prefer to</u> trust human experts, <u>even if</u> these experts are wrong.

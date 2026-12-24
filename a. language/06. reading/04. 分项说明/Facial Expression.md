@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Facial Expression/audio/Facial Expression.mp3]]
-
 A facial expression is one or more motions or positions of the muscles in the skin. These movements convey the emotional state of the individual to observers. Facial expressions are <u>a form of</u> nonverbal communication. They are <u>a primary means of</u> conveying social information among humans, but also ==occur== in most other mammals and some other animal species. Facial expressions and their ==significance== in the ==perceiver== can, to some extent, ==vary== between cultures <u>with evidence from</u> descriptions in the works of Charles Darwin.
 
 B Human can adopt a facial expression to read as a ==voluntary== action. However, because expressions are closely tied to emotion, they are more often ==involuntary==. It can be nearly impossible to avoid ==expressions== for ==certain== emotions, even when it would be strongly ==desirable== to do so; a person who is trying to avoid ==insulting== an individual he or she finds highly unattractive might, nevertheless, show a brief expression of ==disgust== before being able to ==reassume== a ==neutral== expression. Microexpressions are one example of this phenomenon. The close link between emotion and expression can also work <u>in the other direction</u>; <u>it has been observed that</u> ==voluntarily== ==assuming== an expression can actually cause the ==associated== emotion.

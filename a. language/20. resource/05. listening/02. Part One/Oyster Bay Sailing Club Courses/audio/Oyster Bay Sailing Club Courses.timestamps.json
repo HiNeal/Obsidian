@@ -1,0 +1,428 @@
+[
+  {
+    "start": 0.62,
+    "end": 3.0,
+    "text": "Hello, Oyster Bay Sailing Club.",
+    "p": "Staff: Hello, Oyster Bay Sailing Club. How can I help you?"
+  },
+  {
+    "start": 3.22,
+    "end": 4.14,
+    "text": "How can I help you?",
+    "p": "Staff: Hello, Oyster Bay Sailing Club. How can I help you?"
+  },
+  {
+    "start": 4.68,
+    "end": 5.48,
+    "text": "Oh hi.",
+    "p": "Caller: Oh hi. I'd like to find out about sailing courses for be"
+  },
+  {
+    "start": 5.76,
+    "end": 9.2,
+    "text": "I'd like to find out about sailing courses for beginners.",
+    "p": "Caller: Oh hi. I'd like to find out about sailing courses for be"
+  },
+  {
+    "start": 9.58,
+    "end": 10.4,
+    "text": "No problem.",
+    "p": "Staff: No problem. Is it for yourself?"
+  },
+  {
+    "start": 10.68,
+    "end": 11.78,
+    "text": "Is it for yourself?",
+    "p": "Staff: No problem. Is it for yourself?"
+  },
+  {
+    "start": 12.22,
+    "end": 12.72,
+    "text": "Yes.",
+    "p": "Caller: Yes. I had a look online but I'm not sure which course w"
+  },
+  {
+    "start": 12.96,
+    "end": 17.06,
+    "text": "I had a look online but I'm not sure which course would be best.",
+    "p": "Caller: Yes. I had a look online but I'm not sure which course w"
+  },
+  {
+    "start": 17.36,
+    "end": 17.84,
+    "text": "OK.",
+    "p": "Staff: OK. Well you might be interested in our Taster Days?"
+  },
+  {
+    "start": 18.28,
+    "end": 21.82,
+    "text": "Well you might be interested in our Taster Days?",
+    "p": "Staff: OK. Well you might be interested in our Taster Days?"
+  },
+  {
+    "start": 22.28,
+    "end": 22.96,
+    "text": "Possibly.",
+    "p": "Caller: Possibly."
+  },
+  {
+    "start": 23.44,
+    "end": 33.22,
+    "text": "So these are for people who've never sailed before – it's basically an introduction to sailing to find out whether you enjoy it and want to carry on with it.",
+    "p": "Staff: So these are for people who've never sailed before – it's"
+  },
+  {
+    "start": 33.56,
+    "end": 35.02,
+    "text": "And how much is that?",
+    "p": "Caller: And how much is that?"
+  },
+  {
+    "start": 35.28,
+    "end": 42.5,
+    "text": "It's £120 for the day – but it's reduced to £110 each if there are two of you.",
+    "p": "Staff: It's £120 for the day – but it's reduced to £110 each if "
+  },
+  {
+    "start": 42.88,
+    "end": 44.5,
+    "text": "No, it would just be me.",
+    "p": "Caller: No, it would just be me."
+  },
+  {
+    "start": 44.82,
+    "end": 45.64,
+    "text": "Oh that's fine.",
+    "p": "Staff: Oh that's fine. You'd be in a small group, usually about "
+  },
+  {
+    "start": 46.08,
+    "end": 54.24,
+    "text": "You'd be in a small group, usually about eight people but no more than ten – and everyone's always very friendly.",
+    "p": "Staff: Oh that's fine. You'd be in a small group, usually about "
+  },
+  {
+    "start": 54.24,
+    "end": 55.2,
+    "text": "Uh huh.",
+    "p": "Caller: Uh huh. And are there any other suitable courses?"
+  },
+  {
+    "start": 55.58,
+    "end": 58.24,
+    "text": "And are there any other suitable courses?",
+    "p": "Caller: Uh huh. And are there any other suitable courses?"
+  },
+  {
+    "start": 58.8,
+    "end": 62.16,
+    "text": "The other option is the Level 1 course.",
+    "p": "Staff: The other option is the Level 1 course. These are two-day"
+  },
+  {
+    "start": 62.46,
+    "end": 67.46,
+    "text": "These are two-day weekend courses and we run those all year round.",
+    "p": "Staff: The other option is the Level 1 course. These are two-day"
+  },
+  {
+    "start": 67.94,
+    "end": 68.52,
+    "text": "OK.",
+    "p": "Caller: OK. And what do you learn on that course?"
+  },
+  {
+    "start": 68.8,
+    "end": 71.14,
+    "text": "And what do you learn on that course?",
+    "p": "Caller: OK. And what do you learn on that course?"
+  },
+  {
+    "start": 71.14,
+    "end": 75.24,
+    "text": "This is a mix of theory and practical skills.",
+    "p": "Staff: This is a mix of theory and practical skills. So you lear"
+  },
+  {
+    "start": 75.46,
+    "end": 86.08,
+    "text": "So you learn about things like the weather, which is obviously really important and also the tides, as well as learning basic sailing skills.",
+    "p": "Staff: This is a mix of theory and practical skills. So you lear"
+  },
+  {
+    "start": 86.08,
+    "end": 95.9,
+    "text": "You go out into the harbour in special training dinghies for beginners, two people in each dinghy and an instructor.",
+    "p": "Staff: You go out into the harbour in special training dinghies "
+  },
+  {
+    "start": 96.56,
+    "end": 101.9,
+    "text": "He or she will make sure you understand everything you need to know about safety.",
+    "p": "Staff: You go out into the harbour in special training dinghies "
+  },
+  {
+    "start": 102.22,
+    "end": 103.84,
+    "text": "It sounds like hard work!",
+    "p": "Caller: It sounds like hard work!"
+  },
+  {
+    "start": 104.0,
+    "end": 106.88,
+    "text": "Yes, but you'll have a lot of fun too.",
+    "p": "Staff: Yes, but you'll have a lot of fun too."
+  },
+  {
+    "start": 107.4,
+    "end": 109.62,
+    "text": "And the cost of that one is…?",
+    "p": "Caller: And the cost of that one is…?"
+  },
+  {
+    "start": 109.62,
+    "end": 110.62,
+    "text": "£200.",
+    "p": "Staff: £200. But it's a bit cheaper if you decide to join the cl"
+  },
+  {
+    "start": 111.62,
+    "end": 115.2,
+    "text": "But it's a bit cheaper if you decide to join the club.",
+    "p": "Staff: £200. But it's a bit cheaper if you decide to join the cl"
+  },
+  {
+    "start": 115.58,
+    "end": 117.34,
+    "text": "There's a discount for members.",
+    "p": "Staff: £200. But it's a bit cheaper if you decide to join the cl"
+  },
+  {
+    "start": 117.68,
+    "end": 119.78,
+    "text": "Well, I'm not sure about that yet.",
+    "p": "Caller: Well, I'm not sure about that yet."
+  },
+  {
+    "start": 120.12,
+    "end": 122.5,
+    "text": "You've got plenty of time to decide.",
+    "p": "Staff: You've got plenty of time to decide."
+  },
+  {
+    "start": 123.12,
+    "end": 125.44,
+    "text": "And does the cost include everything?",
+    "p": "Caller: And does the cost include everything?"
+  },
+  {
+    "start": 125.44,
+    "end": 134.44,
+    "text": "Yes, everything's included and you also get a really good dictionary explaining all the sailing terminology.",
+    "p": "Staff: Yes, everything's included and you also get a really good"
+  },
+  {
+    "start": 134.82,
+    "end": 137.68,
+    "text": "A lot of people struggle with this at first.",
+    "p": "Staff: Yes, everything's included and you also get a really good"
+  },
+  {
+    "start": 137.94,
+    "end": 142.54,
+    "text": "It's got lots of pictures, so I'm sure you'd find it really helpful.",
+    "p": "Staff: Yes, everything's included and you also get a really good"
+  },
+  {
+    "start": 143.06,
+    "end": 146.5,
+    "text": "And on completion of the course you get a certificate.",
+    "p": "Staff: And on completion of the course you get a certificate. Th"
+  },
+  {
+    "start": 146.94,
+    "end": 150.28,
+    "text": "Then you're ready to move on to the Level 2 course.",
+    "p": "Staff: And on completion of the course you get a certificate. Th"
+  },
+  {
+    "start": 150.56,
+    "end": 151.36,
+    "text": "Sounds good.",
+    "p": "Caller: Sounds good."
+  },
+  {
+    "start": 151.36,
+    "end": 155.32,
+    "text": "I think that's all the info you need for now.",
+    "p": "Staff: I think that's all the info you need for now. Just a coup"
+  },
+  {
+    "start": 155.6,
+    "end": 157.7,
+    "text": "Just a couple of general things.",
+    "p": "Staff: I think that's all the info you need for now. Just a coup"
+  },
+  {
+    "start": 157.94,
+    "end": 162.5,
+    "text": "For example, it's really important that you know how to swim.",
+    "p": "Staff: I think that's all the info you need for now. Just a coup"
+  },
+  {
+    "start": 162.98,
+    "end": 165.22,
+    "text": "Yes, I'm pretty confident in the water.",
+    "p": "Caller: Yes, I'm pretty confident in the water."
+  },
+  {
+    "start": 165.62,
+    "end": 166.0,
+    "text": "Great.",
+    "p": "Staff: Great. The other thing I should tell you is that we provi"
+  },
+  {
+    "start": 166.44,
+    "end": 175.62,
+    "text": "The other thing I should tell you is that we provide wetsuits and life jackets but you need to bring swimming trunks and some old trainers.",
+    "p": "Staff: Great. The other thing I should tell you is that we provi"
+  },
+  {
+    "start": 176.02,
+    "end": 177.14,
+    "text": "And a towel?",
+    "p": "Caller: And a towel?"
+  },
+  {
+    "start": 177.36,
+    "end": 178.28,
+    "text": "Yes definitely.",
+    "p": "Staff: Yes definitely. And you might want to bring your own toil"
+  },
+  {
+    "start": 178.28,
+    "end": 182.94,
+    "text": "And you might want to bring your own toiletries, things like shampoo.",
+    "p": "Staff: Yes definitely. And you might want to bring your own toil"
+  },
+  {
+    "start": 183.72,
+    "end": 183.94,
+    "text": "OK.",
+    "p": "Caller: OK. What about food and drink? Do I need to bring that o"
+  },
+  {
+    "start": 184.54,
+    "end": 186.4,
+    "text": "What about food and drink?",
+    "p": "Caller: OK. What about food and drink? Do I need to bring that o"
+  },
+  {
+    "start": 186.62,
+    "end": 189.84,
+    "text": "Do I need to bring that or is there a café at the club?",
+    "p": "Caller: OK. What about food and drink? Do I need to bring that o"
+  },
+  {
+    "start": 190.24,
+    "end": 194.08,
+    "text": "Yes, you can get sandwiches, cakes and snacks there.",
+    "p": "Staff: Yes, you can get sandwiches, cakes and snacks there. The "
+  },
+  {
+    "start": 194.4,
+    "end": 195.92,
+    "text": "The food's pretty reasonable.",
+    "p": "Staff: Yes, you can get sandwiches, cakes and snacks there. The "
+  },
+  {
+    "start": 197.12,
+    "end": 197.34,
+    "text": "Okay, good.",
+    "p": "Caller: Okay, good. Well, I think I'm interested in the level on"
+  },
+  {
+    "start": 197.78,
+    "end": 203.98,
+    "text": "Well, I think I'm interested in the level one course, but I know absolutely nothing about sailing.",
+    "p": "Caller: Okay, good. Well, I think I'm interested in the level on"
+  },
+  {
+    "start": 203.98,
+    "end": 208.08,
+    "text": "So is there anything I can do to prepare myself a bit?",
+    "p": "Caller: So is there anything I can do to prepare myself a bit?"
+  },
+  {
+    "start": 208.32,
+    "end": 211.78,
+    "text": "I recommend you watch some videos we use for training.",
+    "p": "Staff: I recommend you watch some videos we use for training. Th"
+  },
+  {
+    "start": 212.44,
+    "end": 213.94,
+    "text": "They're available online.",
+    "p": "Staff: I recommend you watch some videos we use for training. Th"
+  },
+  {
+    "start": 214.26,
+    "end": 215.8,
+    "text": "I can send you the link.",
+    "p": "Staff: I can send you the link."
+  },
+  {
+    "start": 216.06,
+    "end": 218.46,
+    "text": "They'll give you an idea of what to expect.",
+    "p": "Staff: They'll give you an idea of what to expect."
+  },
+  {
+    "start": 218.9,
+    "end": 219.9,
+    "text": "Perfect, thanks.",
+    "p": "Caller: Perfect, thanks. That would be very helpful."
+  },
+  {
+    "start": 220.16,
+    "end": 221.06,
+    "text": "That would be very helpful.",
+    "p": "Caller: Perfect, thanks. That would be very helpful."
+  },
+  {
+    "start": 221.74,
+    "end": 223.36,
+    "text": "Oh, and just one other thing.",
+    "p": "Caller: Oh, and just one other thing. I'll be cycling to the clu"
+  },
+  {
+    "start": 223.62,
+    "end": 227.8,
+    "text": "I'll be cycling to the club and will need somewhere to put valuables.",
+    "p": "Caller: Oh, and just one other thing. I'll be cycling to the clu"
+  },
+  {
+    "start": 227.8,
+    "end": 231.58,
+    "text": "I'm just wondering if there are lockers for people to use?",
+    "p": "Caller: I'm just wondering if there are lockers for people to us"
+  },
+  {
+    "start": 231.84,
+    "end": 234.68,
+    "text": "Yes, there are plenty in the changing rooms.",
+    "p": "Staff: Yes, there are plenty in the changing rooms."
+  },
+  {
+    "start": 235.06,
+    "end": 235.62,
+    "text": "Great.",
+    "p": "Caller: Great. OK well could you book me onto…"
+  },
+  {
+    "start": 235.94,
+    "end": 238.08,
+    "text": "OK well could you book me onto…",
+    "p": "Caller: Great. OK well could you book me onto…"
+  }
+]

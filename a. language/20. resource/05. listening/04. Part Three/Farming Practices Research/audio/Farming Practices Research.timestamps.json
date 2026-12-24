@@ -1,0 +1,530 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.16,
+    "text": "Dr. Owen?",
+    "p": "Joel: Dr. Owen?"
+  },
+  {
+    "start": 1.68,
+    "end": 2.72,
+    "text": "Come in, Joel.",
+    "p": "Dr Owen: Come in, Joel. Right. So how's your research going? You"
+  },
+  {
+    "start": 3.4,
+    "end": 3.64,
+    "text": "Right.",
+    "p": "Dr Owen: Come in, Joel. Right. So how's your research going? You"
+  },
+  {
+    "start": 3.88,
+    "end": 5.74,
+    "text": "So how's your research going?",
+    "p": "Dr Owen: Come in, Joel. Right. So how's your research going? You"
+  },
+  {
+    "start": 6.02,
+    "end": 11.58,
+    "text": "You're looking at how farmers feel about new technology in agriculture, aren't you?",
+    "p": "Dr Owen: Come in, Joel. Right. So how's your research going? You"
+  },
+  {
+    "start": 12.06,
+    "end": 15.24,
+    "text": "Well, actually, it's more general than that.",
+    "p": "Joel: Well, actually, it's more general than that. I'm looking a"
+  },
+  {
+    "start": 15.68,
+    "end": 20.38,
+    "text": "I'm looking at their attitudes to a variety of new developments in agriculture.",
+    "p": "Joel: Well, actually, it's more general than that. I'm looking a"
+  },
+  {
+    "start": 20.38,
+    "end": 21.0,
+    "text": "Okay.",
+    "p": "Dr Owen: Okay. Have you got a title for the project yet?"
+  },
+  {
+    "start": 21.62,
+    "end": 24.46,
+    "text": "Have you got a title for the project yet?",
+    "p": "Dr Owen: Okay. Have you got a title for the project yet?"
+  },
+  {
+    "start": 24.46,
+    "end": 32.5,
+    "text": "I was thinking of something simple, like Farmers' Attitudes Towards the Adoption of New Farming Practices.",
+    "p": "Joel: I was thinking of something simple, like Farmers' Attitude"
+  },
+  {
+    "start": 32.84,
+    "end": 33.2,
+    "text": "Hmm.",
+    "p": "Dr Owen: Hmm. That's possibly a bit too general. I think the tit"
+  },
+  {
+    "start": 33.54,
+    "end": 35.94,
+    "text": "That's possibly a bit too general.",
+    "p": "Dr Owen: Hmm. That's possibly a bit too general. I think the tit"
+  },
+  {
+    "start": 36.32,
+    "end": 39.7,
+    "text": "I think the title needs to be a bit more specific.",
+    "p": "Dr Owen: Hmm. That's possibly a bit too general. I think the tit"
+  },
+  {
+    "start": 40.4,
+    "end": 43.32,
+    "text": "What kind of farming will you be looking at?",
+    "p": "Dr Owen: Hmm. That's possibly a bit too general. I think the tit"
+  },
+  {
+    "start": 43.72,
+    "end": 45.74,
+    "text": "Well, that'll vary actually.",
+    "p": "Joel: Well, that'll vary actually."
+  },
+  {
+    "start": 45.74,
+    "end": 46.06,
+    "text": "Hmm.",
+    "p": "Dr Owen: Hmm."
+  },
+  {
+    "start": 46.38,
+    "end": 53.6,
+    "text": "But I want to speak to each of the ten farmers in my sample, so I've chosen farms which are all in the same region.",
+    "p": "Joel: But I want to speak to each of the ten farmers in my sampl"
+  },
+  {
+    "start": 53.6,
+    "end": 54.23,
+    "text": "Okay.",
+    "p": "Dr Owen: Okay. Well, I'd specify where they are then."
+  },
+  {
+    "start": 54.86,
+    "end": 58.76,
+    "text": "Well, I'd specify where they are then.",
+    "p": "Dr Owen: Okay. Well, I'd specify where they are then."
+  },
+  {
+    "start": 59.28,
+    "end": 59.72,
+    "text": "Right.",
+    "p": "Joel: Right. I'll amend the title to do that."
+  },
+  {
+    "start": 59.94,
+    "end": 62.2,
+    "text": "I'll amend the title to do that.",
+    "p": "Joel: Right. I'll amend the title to do that."
+  },
+  {
+    "start": 62.2,
+    "end": 62.76,
+    "text": "Okay.",
+    "p": "Dr Owen: Okay. Is there any particular reason why you've decided"
+  },
+  {
+    "start": 63.32,
+    "end": 68.32,
+    "text": "Is there any particular reason why you've decided to do face-to-face interviews?",
+    "p": "Dr Owen: Okay. Is there any particular reason why you've decided"
+  },
+  {
+    "start": 69.04,
+    "end": 71.82,
+    "text": "It'll be quite time-consuming, won't it?",
+    "p": "Dr Owen: Okay. Is there any particular reason why you've decided"
+  },
+  {
+    "start": 71.82,
+    "end": 76.4,
+    "text": "Yes, and I did consider doing telephone interviews-",
+    "p": "Joel: Yes, and I did consider doing telephone interviews-"
+  },
+  {
+    "start": 76.4,
+    "end": 76.7,
+    "text": "Mm-hmm.",
+    "p": "Dr Owen: Mm-hmm."
+  },
+  {
+    "start": 76.4,
+    "end": 82.84,
+    "text": "-for that reason, especially as it's unnecessary for me to actually see the places where they work.",
+    "p": "Joel: -for that reason, especially as it's unnecessary for me to"
+  },
+  {
+    "start": 83.5,
+    "end": 93.24,
+    "text": "It's just that in my experience, a lot of farmers don't like talking on the phone, so they'll be more likely to talk freely if I see them in person.",
+    "p": "Joel: -for that reason, especially as it's unnecessary for me to"
+  },
+  {
+    "start": 93.24,
+    "end": 96.2,
+    "text": "Yes, you're probably right.",
+    "p": "Dr Owen: Yes, you're probably right. Good."
+  },
+  {
+    "start": 97.12,
+    "end": 97.86,
+    "text": "Good.",
+    "p": "Dr Owen: Yes, you're probably right. Good."
+  },
+  {
+    "start": 97.86,
+    "end": 110.54,
+    "text": "Then the first thing I want to investigate is how the farmers actually find out about new developments in agriculture that they might want to adopt, what sources they use.",
+    "p": "Joel: Then the first thing I want to investigate is how the farm"
+  },
+  {
+    "start": 110.84,
+    "end": 111.12,
+    "text": "Right.",
+    "p": "Dr Owen: Right. So how are you going to do this?"
+  },
+  {
+    "start": 111.48,
+    "end": 114.02,
+    "text": "So how are you going to do this?",
+    "p": "Dr Owen: Right. So how are you going to do this?"
+  },
+  {
+    "start": 114.02,
+    "end": 123.56,
+    "text": "Well, I could make a checklist of sources of information for them to look at in advance, so they could tick off the ones they actually use.",
+    "p": "Joel: Well, I could make a checklist of sources of information f"
+  },
+  {
+    "start": 123.56,
+    "end": 131.98,
+    "text": "Things like farming magazines, farm product advertisements, television and the Internet, and so on.",
+    "p": "Joel: Well, I could make a checklist of sources of information f"
+  },
+  {
+    "start": 132.24,
+    "end": 137.0,
+    "text": "It might be more useful to ask them rather than show them a list.",
+    "p": "Dr Owen: It might be more useful to ask them rather than show th"
+  },
+  {
+    "start": 137.64,
+    "end": 143.96,
+    "text": "A spontaneous response to one or two open questions might give you a more accurate picture.",
+    "p": "Dr Owen: It might be more useful to ask them rather than show th"
+  },
+  {
+    "start": 144.56,
+    "end": 144.9,
+    "text": "All right.",
+    "p": "Joel: All right. I'll do that then."
+  },
+  {
+    "start": 145.16,
+    "end": 146.08,
+    "text": "I'll do that then.",
+    "p": "Joel: All right. I'll do that then."
+  },
+  {
+    "start": 146.36,
+    "end": 149.9,
+    "text": "Now, talk me through some of the other issues you want to cover.",
+    "p": "Dr Owen: Now, talk me through some of the other issues you want "
+  },
+  {
+    "start": 149.9,
+    "end": 154.88,
+    "text": "Well, there's the way the government communicates with farmers.",
+    "p": "Joel: Well, there's the way the government communicates with far"
+  },
+  {
+    "start": 155.06,
+    "end": 155.58,
+    "text": "Right.",
+    "p": "Dr Owen: Right. Well, one thing is farmers complain that the gov"
+  },
+  {
+    "start": 155.58,
+    "end": 167.76,
+    "text": "Well, one thing is farmers complain that the government sends out the same information to all of them, whether they're poultry farmers or dairy farmers or arable farmers.",
+    "p": "Dr Owen: Right. Well, one thing is farmers complain that the gov"
+  },
+  {
+    "start": 167.76,
+    "end": 172.9,
+    "text": "So they get all this information, but half of it doesn't actually apply to them.",
+    "p": "Joel: So they get all this information, but half of it doesn't a"
+  },
+  {
+    "start": 173.1,
+    "end": 173.78,
+    "text": "Exactly.",
+    "p": "Dr Owen: Exactly."
+  },
+  {
+    "start": 173.78,
+    "end": 174.08,
+    "text": "Mm-hmm.",
+    "p": "Joel: Mm-hmm."
+  },
+  {
+    "start": 174.22,
+    "end": 176.42,
+    "text": "So you could look at that.",
+    "p": "Dr Owen: So you could look at that."
+  },
+  {
+    "start": 176.42,
+    "end": 177.02,
+    "text": "Right.",
+    "p": "Joel: Right. Then I wanted to look at attitudes of British farme"
+  },
+  {
+    "start": 177.78,
+    "end": 184.58,
+    "text": "Then I wanted to look at attitudes of British farmers to the cost of making any changes on their farms.",
+    "p": "Joel: Right. Then I wanted to look at attitudes of British farme"
+  },
+  {
+    "start": 185.18,
+    "end": 201.28,
+    "text": "According to articles I've read, farmers in Britain aren't in principle against investing money in new machinery and new practices, but they're actually just too busy to work out what the financial implications are.",
+    "p": "Joel: Right. Then I wanted to look at attitudes of British farme"
+  },
+  {
+    "start": 201.82,
+    "end": 209.16,
+    "text": "Yes, and a lot of them don't seem to consider getting financial advice from their accountants about it either.",
+    "p": "Dr Owen: Yes, and a lot of them don't seem to consider getting f"
+  },
+  {
+    "start": 209.44,
+    "end": 209.88,
+    "text": "Right.",
+    "p": "Joel: Right."
+  },
+  {
+    "start": 210.18,
+    "end": 214.62,
+    "text": "There's also been some research in Australia on sheep rearing practices.",
+    "p": "Dr Owen: There's also been some research in Australia on sheep r"
+  },
+  {
+    "start": 214.62,
+    "end": 218.28,
+    "text": "I can give you the reference if you like.",
+    "p": "Dr Owen: There's also been some research in Australia on sheep r"
+  },
+  {
+    "start": 218.74,
+    "end": 231.5,
+    "text": "Uh, basically, it appears that the majority of Australian sheep farmers are willing to risk adopting new practices on the basis of just a few pieces of research.",
+    "p": "Dr Owen: There's also been some research in Australia on sheep r"
+  },
+  {
+    "start": 232.25,
+    "end": 237.9,
+    "text": "They don't usually wait until the evidence in favor of the changes is overwhelming.",
+    "p": "Dr Owen: There's also been some research in Australia on sheep r"
+  },
+  {
+    "start": 237.9,
+    "end": 243.56,
+    "text": "They're quite happy to act before then, so they can get ahead of the game.",
+    "p": "Dr Owen: There's also been some research in Australia on sheep r"
+  },
+  {
+    "start": 243.56,
+    "end": 244.22,
+    "text": "Okay.",
+    "p": "Joel: Okay. I'll take a look at that. Thanks. We said we'd also "
+  },
+  {
+    "start": 244.88,
+    "end": 246.48,
+    "text": "I'll take a look at that.",
+    "p": "Joel: Okay. I'll take a look at that. Thanks. We said we'd also "
+  },
+  {
+    "start": 246.76,
+    "end": 247.2,
+    "text": "Thanks.",
+    "p": "Joel: Okay. I'll take a look at that. Thanks. We said we'd also "
+  },
+  {
+    "start": 247.74,
+    "end": 252.18,
+    "text": "We said we'd also look at some of the reading material I've been reviewing.",
+    "p": "Joel: Okay. I'll take a look at that. Thanks. We said we'd also "
+  },
+  {
+    "start": 252.48,
+    "end": 252.98,
+    "text": "Yes.",
+    "p": "Dr Owen: Yes. I had another look at Contemporary Farming Manual,"
+  },
+  {
+    "start": 252.98,
+    "end": 259.48,
+    "text": "I had another look at Contemporary Farming Manual, which is clearly bang up to date.",
+    "p": "Dr Owen: Yes. I had another look at Contemporary Farming Manual,"
+  },
+  {
+    "start": 259.48,
+    "end": 264.98,
+    "text": "It covers a lot of things a farmer might want to know, but It's so dull.",
+    "p": "Dr Owen: Yes. I had another look at Contemporary Farming Manual,"
+  },
+  {
+    "start": 265.46,
+    "end": 266.06,
+    "text": "Absolutely.",
+    "p": "Joel: Absolutely. I found it really hard going, and I can't imag"
+  },
+  {
+    "start": 266.48,
+    "end": 271.84,
+    "text": "I found it really hard going, and I can't imagine any farmer wading through it.",
+    "p": "Joel: Absolutely. I found it really hard going, and I can't imag"
+  },
+  {
+    "start": 272.44,
+    "end": 274.34,
+    "text": "There aren't even any decent pictures.",
+    "p": "Joel: Absolutely. I found it really hard going, and I can't imag"
+  },
+  {
+    "start": 274.68,
+    "end": 277.86,
+    "text": "Did you have time to look at Running a Small Farm?",
+    "p": "Dr Owen: Did you have time to look at Running a Small Farm?"
+  },
+  {
+    "start": 278.2,
+    "end": 278.8,
+    "text": "Yes.",
+    "p": "Joel: Yes. Although I only read bits of it because despite being"
+  },
+  {
+    "start": 279.1,
+    "end": 285.12,
+    "text": "Although I only read bits of it because despite being entertaining, it wasn't very academic.",
+    "p": "Joel: Yes. Although I only read bits of it because despite being"
+  },
+  {
+    "start": 285.12,
+    "end": 290.92,
+    "text": "I know, and a lot of the information is either misleading or simply wrong.",
+    "p": "Dr Owen: I know, and a lot of the information is either misleadi"
+  },
+  {
+    "start": 291.52,
+    "end": 293.84,
+    "text": "I'm surprised it got published at all.",
+    "p": "Dr Owen: I know, and a lot of the information is either misleadi"
+  },
+  {
+    "start": 294.1,
+    "end": 297.72,
+    "text": "I don't imagine the farming press will rate it very highly.",
+    "p": "Dr Owen: I know, and a lot of the information is either misleadi"
+  },
+  {
+    "start": 297.72,
+    "end": 298.5,
+    "text": "Mm.",
+    "p": "Joel: Mm. You recommend Agriculture and Economics."
+  },
+  {
+    "start": 299.28,
+    "end": 302.86,
+    "text": "You recommend Agriculture and Economics.",
+    "p": "Joel: Mm. You recommend Agriculture and Economics."
+  },
+  {
+    "start": 302.86,
+    "end": 303.22,
+    "text": "Mm.",
+    "p": "Dr Owen: Mm."
+  },
+  {
+    "start": 303.58,
+    "end": 306.52,
+    "text": "I expected that it would be really difficult.",
+    "p": "Joel: I expected that it would be really difficult. The title's "
+  },
+  {
+    "start": 306.74,
+    "end": 312.6,
+    "text": "The title's a bit off-putting, but I thought it was brilliant, so I've bought it.",
+    "p": "Joel: I expected that it would be really difficult. The title's "
+  },
+  {
+    "start": 312.6,
+    "end": 313.36,
+    "text": "Yes.",
+    "p": "Dr Owen: Yes. Some people think it relies too heavily on farming"
+  },
+  {
+    "start": 313.66,
+    "end": 329.48,
+    "text": "Some people think it relies too heavily on farming practices in specific parts of the world, but the theories that underpin these are universal, and that's why it's a required textbook for anyone studying agriculture.",
+    "p": "Dr Owen: Yes. Some people think it relies too heavily on farming"
+  },
+  {
+    "start": 329.84,
+    "end": 330.2,
+    "text": "Right.",
+    "p": "Joel: Right."
+  },
+  {
+    "start": 330.82,
+    "end": 332.66,
+    "text": "What else did you come across?",
+    "p": "Dr Owen: What else did you come across?"
+  },
+  {
+    "start": 333.12,
+    "end": 337.08,
+    "text": "I borrowed How to Survive in Farming from the library.",
+    "p": "Joel: I borrowed How to Survive in Farming from the library. I t"
+  },
+  {
+    "start": 337.08,
+    "end": 345.5,
+    "text": "I thought it'd be interesting background, and I liked the informal style, but it turned out to have been written years ago.",
+    "p": "Joel: I borrowed How to Survive in Farming from the library. I t"
+  },
+  {
+    "start": 345.66,
+    "end": 350.02,
+    "text": "Yes, and like everything else, farming fashions have changed.",
+    "p": "Dr Owen: Yes, and like everything else, farming fashions have ch"
+  },
+  {
+    "start": 350.02,
+    "end": 350.32,
+    "text": "Mm.",
+    "p": "Joel: Mm."
+  },
+  {
+    "start": 350.2,
+    "end": 352.98,
+    "text": "So it's badly in need of a new edition.",
+    "p": "Dr Owen: So it's badly in need of a new edition."
+  },
+  {
+    "start": 354.0,
+    "end": 356.32,
+    "text": "Can I ask you a question about what we-",
+    "p": "Joel: Can I ask you a question about what we-"
+  }
+]

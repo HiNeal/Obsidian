@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Procrastination/audio/Procrastination.mp3]]
-
 A psychologist explains why we <u>put off</u> important tasks and how we can <u>break</u> this <u>habit</u>
 
 A    ==Procrastination== is <u>the habit of</u> delaying a necessary task, usually by <u>focusing on</u> less urgent, more enjoyable, and easier activities instead. We all do it <u>from time to time</u>. We might be <u>==composing== a message</u> to a friend who we have to <u>let down</u>, or <u>putting together</u> an important report for college or work; we're <u>doing our best to</u> <u>avoid doing</u> the job <u>at hand</u>, but <u>deep down</u> we know that we should just be <u>getting on with</u> it. Unfortunately, ==berating== ourselves won't stop us procrastinating again. <u>In fact</u>, it's one of the worst things we can do. This matters because, as my research shows, procrastination doesn't just waste time, but <u>is actually linked to</u> other problems, too.

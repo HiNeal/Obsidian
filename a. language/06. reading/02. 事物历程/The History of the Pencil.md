@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/The History of the Pencil/audio/The History of the Pencil.mp3]]
-
 (A) Pencils have existed for millennia. <u>It is known that</u> the ancient Egyptians, Greeks and Romans all used small pieces of metal as writing instruments, and that 14th-century European artists made ==pale== grey ==drawings== with thin ==rods== of ==lead==, silver or ==zinc==. It is, however, generally accepted that the history of the modern pencil began in the 16th century, in the hilly, rural county of Cumberland in north-west England.
 
 (B) Some time before 1565, an enormous ==deposit== of the soft, dark grey ==mineral== now known as ==graphite== was discovered in the Borrowdale district of the county. Then, as now, Cumberland was a farming area, and the ==locals== found the mineral useful for marking their ==sheep== so ==they== could identify the ones that belonged to ==them==. It <u>was thought to be</u> <u>a form of</u> lead, and so was ==referred== to as ==plumbago==, a ==term== <u>deriving from</u> the Latin name for that element. However, the mineral was later identified as a form of carbon, and in 1789 the German geologist Abraham Gottlob Werner renamed it graphite, a word <u>based on</u> the ancient Greek grapho, meaning ‘draw’ or ‘write’.

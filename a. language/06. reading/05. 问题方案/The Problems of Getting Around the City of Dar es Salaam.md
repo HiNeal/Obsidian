@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/The Problems of Getting Around the City of Dar es Salaam/audio/The Problems of Getting Around the City of Dar es Salaam.mp3]]
-
 Dar es Salaam in Tanzania is one of the fastest growing cities in Africa. Its population has increased ==eightfold== since 1980 and <u>==swells== by</u> half a million people every year. United Nations ==projections== ==anticipate== it will become a ==megacity== within seven years as its population passes 10 million, reaching 13.4 million by 2035. Daniel Hoornweg for the Global Cities Institute ==forecasts== the city could <u>be home to</u> an ==incredible== 73.7 million people by 2100.
 
 Today, <u>four out of five</u> of its people live in ==single-storey== ==informal== ==settlements== on the ==spreading== edges of the city, where the journey <u>to and from</u> the centre regularly takes over two hours. It can be longer if rain <u>turns</u> the ==dirt== roads <u>to</u> mud.

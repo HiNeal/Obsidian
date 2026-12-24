@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Mapungubwe/audio/Mapungubwe.mp3]]
-
 Located in southern Africa just below the Limpopo River, the kingdom of Mapungubwe, ==flourished== between the 11th and 13th century CE
 
 A   Mapungubwe, which was one of the first states in southern Africa, <u>was formed by</u> Bantu-speaking peoples who were farmers. The area controlled by the rulers of Mapungubwe <u>had at its heart</u> a large ==sandstone== ==plateau==, which was easily defended ==due to== its inaccessibility. <u>As with</u> other kingdoms in the ==region== of southern Africa, ==cattle== ==herding== and other types of ==farming== brought plenty of food and a ==surplus== that could <u>be traded for</u> needed goods. Archaeology has revealed ==extensive== layers of bones and ==manure==, which ==indicate== that from the 9th century CE there were large cattle ==herds==, the traditional source of political power in southern African communities. The archaeological record for the 10th century shows <u>a marked increase in</u> the number of ==domesticated== cattle in the area as well as cotton cultivation and ==weaving==, as <u>indicated by</u> abundant finds of ==spindle== ==whorls==.

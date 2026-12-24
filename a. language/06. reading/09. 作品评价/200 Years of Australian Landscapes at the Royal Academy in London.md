@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/09. 作品评价/200 Years of Australian Landscapes at the Royal Academy in London/audio/200 Years of Australian Landscapes at the Royal Academy in London.mp3]]
-
 This exhibition promises to ==chart== the evolution of a nation through its art, but not everyone agrees with the reasons behind the choice of artwork.
 
 A For the casual viewer, the exhibition of landscapes, Australia, selected by the Royal Academy of Art, will be a ==spectacular== guide through Australian art history. Included in the exhibition are <u>a range of</u> artists and styles, <u>dating from</u> the earliest days of ==colonial== art and progressing through ==expressionism== and ==modernism== to the greats of the 20th century, culminating with the current generation of Australian artists. <u>It is hardly surprising</u>, then, that this <u>results in</u> a ==flexible==, wide-ranging ==notion== of ==landscape==.

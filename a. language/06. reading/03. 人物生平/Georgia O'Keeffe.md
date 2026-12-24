@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/03. 人物生平/Georgia O'Keeffe/audio/Georgia O'Keeffe.mp3]]
-
 For seven decades, Georgia O'Keeffe (1887-1986) was <u>a major figure in</u> American art. Remarkably, she <u>remained independent from</u> ==shifting== art trends and her work stayed true to her own vision, which was based on finding the essential, abstract ==forms== in nature. With ==exceptionally== ==keen== <u>powers of observation</u> and great ==finesse== with a ==paintbrush==, she recorded <u>subtle nuances of</u> colour, shape, and light that ==enlivened== her paintings and attracted a wide audience.
 
 Born in 1887 near Sun Prairie, ==Wisconsin== to <u>cattle breeders</u> Francis and Ida O'Keeffe, Georgia was raised on their farm along with her six ==siblings==. <u>By the time</u> she graduated from high school in 1905, she had determined to make her way as an artist. She studied the techniques of traditional painting at the Art Institute of Chicago school (1905) and the Art Students League of New York (1907-8). After attending university and then training college, she became an art teacher and taught in elementary schools, high schools, and colleges in ==Virginia==, Texas, and South Carolina from 1911 to 1918.

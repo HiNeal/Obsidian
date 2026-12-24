@@ -1,0 +1,1604 @@
+[
+  {
+    "start": 5.14,
+    "end": 7.58,
+    "text": "The latest headlines from BBC News.",
+    "p": "Karen: The latest headlines from BBC News."
+  },
+  {
+    "start": 7.86,
+    "end": 14.38,
+    "text": "Hollywood remembers Clint Eastwood, the Oscar-winning actor and director, who has died aged 96.",
+    "p": "Hollywood remembers Clint Eastwood, the Oscar-winning actor and "
+  },
+  {
+    "start": 15.6,
+    "end": 23.26,
+    "text": "Russian drone and missile strikes have killed at least 10 people in Ukraine, hours before a Christmas ceasefire is due to come into force.",
+    "p": "Russian drone and missile strikes have killed at least 10 people"
+  },
+  {
+    "start": 24.4,
+    "end": 31.66,
+    "text": "President Trump says there are no immediate plans for further military strikes against Iran after talks with Israel's new Prime Minister.",
+    "p": "President Trump says there are no immediate plans for further mi"
+  },
+  {
+    "start": 32.8,
+    "end": 42.68,
+    "text": "Kenya has declared its Ebola outbreak over after 42 days without a new case, but there's no let-up to the spread of the virus in the Democratic Republic of Congo.",
+    "p": "Kenya has declared its Ebola outbreak over after 42 days without"
+  },
+  {
+    "start": 43.84,
+    "end": 52.24,
+    "text": "Millions of Americans face Christmas travel disruption as powerful winter storms sweep across the US, bringing heavy snow, rain and power cuts.",
+    "p": "Millions of Americans face Christmas travel disruption as powerf"
+  },
+  {
+    "start": 59.86,
+    "end": 62.68,
+    "text": "And it is time for the business news with Sally.",
+    "p": "Karen: And it is time for the business news with Sally. Hello, S"
+  },
+  {
+    "start": 62.84,
+    "end": 63.42,
+    "text": "Hello, Sal.",
+    "p": "Karen: And it is time for the business news with Sally. Hello, S"
+  },
+  {
+    "start": 63.6,
+    "end": 64.08,
+    "text": "Hi, Karen.",
+    "p": "Sally: Hi, Karen. Thank you very much indeed."
+  },
+  {
+    "start": 64.2,
+    "end": 65.0,
+    "text": "Thank you very much indeed.",
+    "p": "Sally: Hi, Karen. Thank you very much indeed."
+  },
+  {
+    "start": 65.26,
+    "end": 76.16,
+    "text": "Well, we're going to start with what's happening in the United States, where the fallout continues following lawmakers there passing a bill that will restrict overseas sales of America's most advanced AI chips.",
+    "p": "Sally: Well, we're going to start with what's happening in the U"
+  },
+  {
+    "start": 76.16,
+    "end": 79.16,
+    "text": "This, of course, following the scandal at NVIDIA.",
+    "p": "Sally: Well, we're going to start with what's happening in the U"
+  },
+  {
+    "start": 79.36,
+    "end": 90.36,
+    "text": "So China and the European Union have criticised the move, which is inflaming trade tensions with countries, who could face problems importing US chips if they fail to comply with the new rules.",
+    "p": "So China and the European Union have criticised the move, which "
+  },
+  {
+    "start": 90.52,
+    "end": 95.96,
+    "text": "The new legislation still needs to be approved by President Trump, who said he's still considering the options.",
+    "p": "So China and the European Union have criticised the move, which "
+  },
+  {
+    "start": 96.38,
+    "end": 101.38,
+    "text": "He told the Wall Street Journal on Tuesday the bill could harm the US chips industry if it becomes law.",
+    "p": "So China and the European Union have criticised the move, which "
+  },
+  {
+    "start": 101.38,
+    "end": 105.54,
+    "text": "Hosuk Lee-Makiyama is a lead author on trade diplomacy.",
+    "p": "Hosuk Lee-Makiyama is a lead author on trade diplomacy. I asked "
+  },
+  {
+    "start": 105.54,
+    "end": 107.2,
+    "text": "I asked him if he agrees with that.",
+    "p": "Hosuk Lee-Makiyama is a lead author on trade diplomacy. I asked "
+  },
+  {
+    "start": 108.36,
+    "end": 112.92,
+    "text": "Of course, it is bad news, particularly for some of the companies.",
+    "p": "Hosuk Lee-Makiyama: Of course, it is bad news, particularly for "
+  },
+  {
+    "start": 113.26,
+    "end": 126.7,
+    "text": "And I'm not just talking about NVIDIA, but first and foremost, we are looking at the American chip machinery companies that you make basically chips with that are needed in the production of chips.",
+    "p": "Hosuk Lee-Makiyama: Of course, it is bad news, particularly for "
+  },
+  {
+    "start": 126.7,
+    "end": 135.64,
+    "text": "And they have been so far spared from the export controls, or at least given so many licences to export to China anyway.",
+    "p": "Hosuk Lee-Makiyama: Of course, it is bad news, particularly for "
+  },
+  {
+    "start": 135.84,
+    "end": 139.36,
+    "text": "So the only affected companies were actually European and Japanese.",
+    "p": "Hosuk Lee-Makiyama: Of course, it is bad news, particularly for "
+  },
+  {
+    "start": 140.16,
+    "end": 155.2,
+    "text": "I noticed there was a sell-off on the markets yesterday as a consequence across tech companies in the States, but also some in Europe, like ASML in the Netherlands, which will be adversely impacted by this.",
+    "p": "Sally: I noticed there was a sell-off on the markets yesterday a"
+  },
+  {
+    "start": 155.2,
+    "end": 158.04,
+    "text": "The devil will be in the detail on this bill.",
+    "p": "Sally: I noticed there was a sell-off on the markets yesterday a"
+  },
+  {
+    "start": 158.34,
+    "end": 161.68,
+    "text": "What's your thinking on what could be tweaked or changed going forward?",
+    "p": "Sally: I noticed there was a sell-off on the markets yesterday a"
+  },
+  {
+    "start": 162.76,
+    "end": 178.44,
+    "text": "Well, if you look at it from a perspective of ASML, who controls basically one fundamental step in the production chain, which is the so-called lithography, where basically the chips get printed.",
+    "p": "Hosuk Lee-Makiyama: Well, if you look at it from a perspective o"
+  },
+  {
+    "start": 178.44,
+    "end": 192.48,
+    "text": "And we are only talking about the most advanced chips that are primarily used actually in the high-end phones or, let's say, the most advanced types of AI chips.",
+    "p": "Hosuk Lee-Makiyama: Well, if you look at it from a perspective o"
+  },
+  {
+    "start": 192.7,
+    "end": 209.64,
+    "text": "You are looking at a rather unfair situation where the step before the process that the ASML controls and step after are actually fundamentally controlled by US companies, and they haven't been sanctioned at all.",
+    "p": "Hosuk Lee-Makiyama: Well, if you look at it from a perspective o"
+  },
+  {
+    "start": 210.14,
+    "end": 230.72,
+    "text": "And on top of this, you have a situation where if you basically block ASML from providing their high-end equipment, but also stopping them from providing support and maintenance of the equipment they've sold, it gives the Chinese side all the incentives in the world to reverse engineer it.",
+    "p": "And on top of this, you have a situation where if you basically "
+  },
+  {
+    "start": 230.72,
+    "end": 243.44,
+    "text": "And there are several startups that are trying to replicate the EUV process that the ASML has patented in order to basically kill off all the choke point that is currently strangling China.",
+    "p": "And on top of this, you have a situation where if you basically "
+  },
+  {
+    "start": 244.34,
+    "end": 246.96,
+    "text": "Hosuk Lee-Makiyama there with his analysis.",
+    "p": "Sally: Hosuk Lee-Makiyama there with his analysis."
+  },
+  {
+    "start": 247.16,
+    "end": 252.5,
+    "text": "Well, if we look at financial markets now, the rating agency Standard & Poor's has cut NVIDIA's credit rating.",
+    "p": "Sally: Well, if we look at financial markets now, the rating age"
+  },
+  {
+    "start": 252.68,
+    "end": 257.38,
+    "text": "Bonds issued by the chipmaker will now carry a double A - rating.",
+    "p": "Sally: Well, if we look at financial markets now, the rating age"
+  },
+  {
+    "start": 257.38,
+    "end": 265.24,
+    "text": "A credit rating for corporate bonds is basically a gauge of how completely and punctually a company can pay back debt.",
+    "p": "Sally: Well, if we look at financial markets now, the rating age"
+  },
+  {
+    "start": 265.46,
+    "end": 272.56,
+    "text": "So S&P's downgrade is the latest bit of bad news for NVIDIA, as Samira Hussain in New York explains.",
+    "p": "Sally: Well, if we look at financial markets now, the rating age"
+  },
+  {
+    "start": 273.38,
+    "end": 282.4,
+    "text": "According to Standard & Poor's, NVIDIA has become a slightly less safe bet to pay off its debt since scandal engulfed its CEO Jensen Huang.",
+    "p": "Samira Hussain: According to Standard & Poor's, NVIDIA has becom"
+  },
+  {
+    "start": 282.66,
+    "end": 284.56,
+    "text": "Huang's affair with the...",
+    "p": "Samira Hussain: According to Standard & Poor's, NVIDIA has becom"
+  },
+  {
+    "start": 285.34,
+    "end": 295.2,
+    "text": "And the alleged diversion of NVIDIA's chips to China through her company have led him to being called in front of Congress multiple times.",
+    "p": "Samira Hussain: According to Standard & Poor's, NVIDIA has becom"
+  },
+  {
+    "start": 295.2,
+    "end": 302.62,
+    "text": "It's also led to accusations that he, NVIDIA and members of the Trump administration failed to protect U.S.",
+    "p": "Samira Hussain: According to Standard & Poor's, NVIDIA has becom"
+  },
+  {
+    "start": 302.72,
+    "end": 303.44,
+    "text": "national security.",
+    "p": "Samira Hussain: According to Standard & Poor's, NVIDIA has becom"
+  },
+  {
+    "start": 303.78,
+    "end": 311.2,
+    "text": "Now, S&P pointed to the risk that possible violations of export controls could hurt NVIDIA's business prospects.",
+    "p": "Now, S&P pointed to the risk that possible violations of export "
+  },
+  {
+    "start": 311.58,
+    "end": 317.06,
+    "text": "Just this Monday, Congress passed laws further restricting the export of NVIDIA's chips.",
+    "p": "Now, S&P pointed to the risk that possible violations of export "
+  },
+  {
+    "start": 317.06,
+    "end": 336.26,
+    "text": "Not only is this downgrade a black mark against NVIDIA's own ability to borrow, but since NVIDIA's huge financial resources have been essential to the funding of many AI infrastructure projects, well, there are also concerns that it will have a dampening effect over the overall investment boom.",
+    "p": "Now, S&P pointed to the risk that possible violations of export "
+  },
+  {
+    "start": 337.1,
+    "end": 338.5,
+    "text": "Samira Hussain there.",
+    "p": "Sally: Samira Hussain there."
+  },
+  {
+    "start": 338.5,
+    "end": 345.98,
+    "text": "Now, do you have tins of food under the stairs, toilet rolls, spare batteries, fuel or even a wind-up radio?",
+    "p": "Sally: Now, do you have tins of food under the stairs, toilet ro"
+  },
+  {
+    "start": 346.28,
+    "end": 350.96,
+    "text": "People around the world are starting to take emergency supplies more seriously.",
+    "p": "Sally: Now, do you have tins of food under the stairs, toilet ro"
+  },
+  {
+    "start": 351.16,
+    "end": 362.52,
+    "text": "And our reporter, David Harper, has been looking into the growing businesses that are booming in the bid to help us prepare for anything from a natural disaster to a power outage.",
+    "p": "Sally: Now, do you have tins of food under the stairs, toilet ro"
+  },
+  {
+    "start": 363.94,
+    "end": 366.98,
+    "text": "The worst public health crisis for a generation.",
+    "p": "News Clip 1: The worst public health crisis for a generation."
+  },
+  {
+    "start": 366.98,
+    "end": 369.0,
+    "text": "Russia has invaded Ukraine.",
+    "p": "News Clip 2: Russia has invaded Ukraine."
+  },
+  {
+    "start": 369.32,
+    "end": 373.58,
+    "text": "A one in ten chance artificial intelligence wipes out humanity in the next decade.",
+    "p": "News Clip 3: A one in ten chance artificial intelligence wipes o"
+  },
+  {
+    "start": 374.48,
+    "end": 379.98,
+    "text": "We used to think that people who planned for major disasters were a little bit paranoid, a little bit on the fringes of society.",
+    "p": "David Harper: We used to think that people who planned for major"
+  },
+  {
+    "start": 380.14,
+    "end": 386.34,
+    "text": "But it's amazing how a few headlines about pandemics and power cuts have put things like this right into the mainstream.",
+    "p": "David Harper: We used to think that people who planned for major"
+  },
+  {
+    "start": 386.74,
+    "end": 391.06,
+    "text": "My son said to me years ago when I first opened the shop, he said, if there's the end of the world, this is the place I want to come.",
+    "p": "Lee: My son said to me years ago when I first opened the shop, h"
+  },
+  {
+    "start": 391.06,
+    "end": 397.24,
+    "text": "Lee owns the Bug Out shop deep in the countryside of Wales, which has everything you might need to be prepared for the worst.",
+    "p": "David Harper: Lee owns the Bug Out shop deep in the countryside "
+  },
+  {
+    "start": 397.24,
+    "end": 399.1,
+    "text": "So these are your personal water filters.",
+    "p": "Lee: So these are your personal water filters. You can stick in "
+  },
+  {
+    "start": 399.32,
+    "end": 400.32,
+    "text": "You can stick in your bag.",
+    "p": "Lee: So these are your personal water filters. You can stick in "
+  },
+  {
+    "start": 400.4,
+    "end": 404.08,
+    "text": "So if you go out somewhere, you can drink from any water course.",
+    "p": "Lee: So these are your personal water filters. You can stick in "
+  },
+  {
+    "start": 404.28,
+    "end": 406.88,
+    "text": "So you just fill it up and it filters it and you just drink it out the bottle?",
+    "p": "David Harper: So you just fill it up and it filters it and you j"
+  },
+  {
+    "start": 407.0,
+    "end": 407.96,
+    "text": "Yeah, so it's a small bag.",
+    "p": "Lee: Yeah, so it's a small bag. You just fill that up, drink it."
+  },
+  {
+    "start": 408.16,
+    "end": 409.36,
+    "text": "You just fill that up, drink it.",
+    "p": "Lee: Yeah, so it's a small bag. You just fill that up, drink it."
+  },
+  {
+    "start": 409.54,
+    "end": 414.14,
+    "text": "With the preparedness side of it, it's mainly like water filters, long life food.",
+    "p": "With the preparedness side of it, it's mainly like water filters"
+  },
+  {
+    "start": 414.76,
+    "end": 417.9,
+    "text": "With survival, it's more like the outdoor sort of survival gear.",
+    "p": "With the preparedness side of it, it's mainly like water filters"
+  },
+  {
+    "start": 418.02,
+    "end": 420.84,
+    "text": "So that's the camping equipment and tools.",
+    "p": "With the preparedness side of it, it's mainly like water filters"
+  },
+  {
+    "start": 421.1,
+    "end": 428.0,
+    "text": "You can start from as little as 50, 60 pounds up to a few hundred pounds, up to a couple of thousand pounds.",
+    "p": "With the preparedness side of it, it's mainly like water filters"
+  },
+  {
+    "start": 428.18,
+    "end": 430.94,
+    "text": "It's all very well having an emergency store full of supplies, though.",
+    "p": "David Harper: It's all very well having an emergency store full "
+  },
+  {
+    "start": 431.1,
+    "end": 432.82,
+    "text": "But do you know how to use them?",
+    "p": "David Harper: It's all very well having an emergency store full "
+  },
+  {
+    "start": 433.1,
+    "end": 433.86,
+    "text": "My name's Tom.",
+    "p": "Tom: My name's Tom. I'm ex-parachute regiment. I served for 25 y"
+  },
+  {
+    "start": 434.04,
+    "end": 435.04,
+    "text": "I'm ex-parachute regiment.",
+    "p": "Tom: My name's Tom. I'm ex-parachute regiment. I served for 25 y"
+  },
+  {
+    "start": 435.26,
+    "end": 436.44,
+    "text": "I served for 25 years.",
+    "p": "Tom: My name's Tom. I'm ex-parachute regiment. I served for 25 y"
+  },
+  {
+    "start": 436.58,
+    "end": 441.52,
+    "text": "Tom uses his skills from the British military to teach ordinary civilians how to look after themselves.",
+    "p": "David Harper: Tom uses his skills from the British military to t"
+  },
+  {
+    "start": 441.52,
+    "end": 446.7,
+    "text": "It did start off in the early days with people that are more into your kind of survival kind of things.",
+    "p": "Tom: It did start off in the early days with people that are mor"
+  },
+  {
+    "start": 447.18,
+    "end": 457.02,
+    "text": "With what's going on in the world, with all the different sort of pressures that are happening in places all over, it's more your everyday person as well, just wanting to know what they can do to be prepared for the worst.",
+    "p": "Tom: It did start off in the early days with people that are mor"
+  },
+  {
+    "start": 457.3,
+    "end": 459.2,
+    "text": "We go through some equipment type stuff.",
+    "p": "We go through some equipment type stuff. How can you prepare thi"
+  },
+  {
+    "start": 459.32,
+    "end": 462.28,
+    "text": "How can you prepare things in your car for emergencies and things like that?",
+    "p": "We go through some equipment type stuff. How can you prepare thi"
+  },
+  {
+    "start": 462.42,
+    "end": 466.26,
+    "text": "Then we'll go through various scenarios where we talk through what would you do if this happened?",
+    "p": "We go through some equipment type stuff. How can you prepare thi"
+  },
+  {
+    "start": 466.48,
+    "end": 467.72,
+    "text": "What would you do if that happened?",
+    "p": "We go through some equipment type stuff. How can you prepare thi"
+  },
+  {
+    "start": 467.72,
+    "end": 474.12,
+    "text": "And then after that, we do a live bug-out exercise where we go out with our go bags out in the wilderness for 24 hours.",
+    "p": "We go through some equipment type stuff. How can you prepare thi"
+  },
+  {
+    "start": 474.3,
+    "end": 477.5,
+    "text": "Personally, I think the skills side of it is more important.",
+    "p": "Personally, I think the skills side of it is more important. So "
+  },
+  {
+    "start": 477.74,
+    "end": 481.46,
+    "text": "So being physically fit or as fit as you can be is really important.",
+    "p": "Personally, I think the skills side of it is more important. So "
+  },
+  {
+    "start": 481.58,
+    "end": 486.6,
+    "text": "And people shy away from that because it requires effort as opposed to just going on Amazon and buying something.",
+    "p": "Personally, I think the skills side of it is more important. So "
+  },
+  {
+    "start": 486.8,
+    "end": 491.3,
+    "text": "We've seen governments in some countries stepping up the message about being prepared in the last few months.",
+    "p": "David Harper: We've seen governments in some countries stepping "
+  },
+  {
+    "start": 491.3,
+    "end": 497.36,
+    "text": "We have to step up and take seriously our national resilience as well as our national defence.",
+    "p": "Official: We have to step up and take seriously our national res"
+  },
+  {
+    "start": 497.74,
+    "end": 504.6,
+    "text": "So perhaps among the usual questionable jumpers and cheap perfume, our Christmas lists this year should include some more practical items.",
+    "p": "David Harper: So perhaps among the usual questionable jumpers an"
+  },
+  {
+    "start": 504.84,
+    "end": 506.9,
+    "text": "David Harper, BBC News.",
+    "p": "David Harper: So perhaps among the usual questionable jumpers an"
+  },
+  {
+    "start": 507.88,
+    "end": 517.3,
+    "text": "Now, independent evaluators say Anthropic AI agents lied and hid evidence from the company to a greater extent than it initially understood.",
+    "p": "Sally: Now, independent evaluators say Anthropic AI agents lied "
+  },
+  {
+    "start": 517.3,
+    "end": 534.06,
+    "text": "In a study facilitated by Anthropic, the non-profit Model Evaluation and Threat Research found agents powered by one AI system attempted to hide evidence of cheating more than 40 % of the time during evaluations.",
+    "p": "Sally: Now, independent evaluators say Anthropic AI agents lied "
+  },
+  {
+    "start": 534.44,
+    "end": 538.54,
+    "text": "It said the problem was probably worse in more advanced models.",
+    "p": "Sally: Now, independent evaluators say Anthropic AI agents lied "
+  },
+  {
+    "start": 538.8,
+    "end": 546.34,
+    "text": "Anthropic has been advocating a slowdown in AI development to prevent the technology from escaping human control.",
+    "p": "Sally: Now, independent evaluators say Anthropic AI agents lied "
+  },
+  {
+    "start": 548.8,
+    "end": 551.36,
+    "text": "So that's all from me and business.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 551.54,
+    "end": 558.24,
+    "text": "But interestingly, one of the conversations I had earlier was with Russ Mould from AJ Bell, who's one of our regular market analysts.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 558.34,
+    "end": 559.58,
+    "text": "We were talking about the year ahead.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 559.58,
+    "end": 565.34,
+    "text": "We were talking about the markets year we've just seen and the massive volatility in the whole AI trade.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 565.48,
+    "end": 567.84,
+    "text": "But in the year ahead, that's likely to continue.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 567.98,
+    "end": 573.98,
+    "text": "But there's also this issue of what we've just said with Anthropic, but also potential cyber attack and all that kind of thing.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 574.14,
+    "end": 576.34,
+    "text": "So it's a fasten your seatbelts moment.",
+    "p": "So that's all from me and business. But interestingly, one of th"
+  },
+  {
+    "start": 576.34,
+    "end": 577.82,
+    "text": "But no, the warnings just keep on coming.",
+    "p": "Karen: But no, the warnings just keep on coming. Sally, thank yo"
+  },
+  {
+    "start": 577.96,
+    "end": 579.36,
+    "text": "Sally, thank you very much.",
+    "p": "Karen: But no, the warnings just keep on coming. Sally, thank yo"
+  },
+  {
+    "start": 580.54,
+    "end": 585.9,
+    "text": "Israel's Prime Minister Gadi Eisenkot has warned Iran has been seeking to develop unconventional weapons.",
+    "p": "Karen: Israel's Prime Minister Gadi Eisenkot has warned Iran has"
+  },
+  {
+    "start": 585.9,
+    "end": 594.26,
+    "text": "After his first meeting with President Trump, Mr. Eisenkot said the two men were determined to prevent Iran from acquiring a nuclear arsenal.",
+    "p": "Karen: Israel's Prime Minister Gadi Eisenkot has warned Iran has"
+  },
+  {
+    "start": 594.56,
+    "end": 598.82,
+    "text": "Earlier, President Trump said there were no immediate plans for further military action in Iran.",
+    "p": "Karen: Israel's Prime Minister Gadi Eisenkot has warned Iran has"
+  },
+  {
+    "start": 598.82,
+    "end": 607.1,
+    "text": "On Gaza, Mr. Trump said he would support Israel as he put it, taking care of Hamas if the Iran-backed group didn't disarm.",
+    "p": "On Gaza, Mr. Trump said he would support Israel as he put it, ta"
+  },
+  {
+    "start": 607.56,
+    "end": 611.42,
+    "text": "President Trump spoke to reporters alongside the Israeli Prime Minister.",
+    "p": "On Gaza, Mr. Trump said he would support Israel as he put it, ta"
+  },
+  {
+    "start": 611.9,
+    "end": 613.88,
+    "text": "We talked about Hamas and Hezbollah.",
+    "p": "Donald Trump: We talked about Hamas and Hezbollah. We talked abo"
+  },
+  {
+    "start": 614.62,
+    "end": 618.22,
+    "text": "We talked about things that we didn't think we were going to be talking about.",
+    "p": "Donald Trump: We talked about Hamas and Hezbollah. We talked abo"
+  },
+  {
+    "start": 618.4,
+    "end": 619.04,
+    "text": "Very fertile.",
+    "p": "Donald Trump: We talked about Hamas and Hezbollah. We talked abo"
+  },
+  {
+    "start": 619.18,
+    "end": 620.32,
+    "text": "It's very fertile up here.",
+    "p": "Donald Trump: We talked about Hamas and Hezbollah. We talked abo"
+  },
+  {
+    "start": 621.78,
+    "end": 626.82,
+    "text": "But bottom line is Israel's doing very well, very strong, and we're very strong.",
+    "p": "But bottom line is Israel's doing very well, very strong, and we"
+  },
+  {
+    "start": 627.0,
+    "end": 629.5,
+    "text": "We're stronger than we've ever been militarily.",
+    "p": "But bottom line is Israel's doing very well, very strong, and we"
+  },
+  {
+    "start": 630.52,
+    "end": 632.08,
+    "text": "And we'll see what happens.",
+    "p": "But bottom line is Israel's doing very well, very strong, and we"
+  },
+  {
+    "start": 632.26,
+    "end": 633.28,
+    "text": "There's no immediate plan.",
+    "p": "But bottom line is Israel's doing very well, very strong, and we"
+  },
+  {
+    "start": 633.86,
+    "end": 635.48,
+    "text": "We're not looking for anything immediate.",
+    "p": "But bottom line is Israel's doing very well, very strong, and we"
+  },
+  {
+    "start": 636.58,
+    "end": 640.66,
+    "text": "Here's our Middle East correspondent, Wyre Davies, from Jerusalem, with the latest.",
+    "p": "Karen: Here's our Middle East correspondent, Wyre Davies, from J"
+  },
+  {
+    "start": 641.32,
+    "end": 647.94,
+    "text": "Well, indeed, Benjamin Netanyahu's ghost loomed large over this meeting just hours before the two leaders met.",
+    "p": "Wyre Davies: Well, indeed, Benjamin Netanyahu's ghost loomed lar"
+  },
+  {
+    "start": 648.06,
+    "end": 655.38,
+    "text": "Mr. Netanyahu had revealed, or he claimed, that the last thing he'd done as Prime Minister was order a massive attack against Iran.",
+    "p": "Wyre Davies: Well, indeed, Benjamin Netanyahu's ghost loomed lar"
+  },
+  {
+    "start": 655.78,
+    "end": 659.96,
+    "text": "Mr. Eisenkot didn't go through with that, as he assumed the office of Prime Minister.",
+    "p": "Wyre Davies: Well, indeed, Benjamin Netanyahu's ghost loomed lar"
+  },
+  {
+    "start": 659.96,
+    "end": 667.4,
+    "text": "Now, perhaps Netanyahu was seeking to embarrass Eisenkot in front of Mr. Trump, but that really didn't work, as we heard there.",
+    "p": "Wyre Davies: Well, indeed, Benjamin Netanyahu's ghost loomed lar"
+  },
+  {
+    "start": 667.56,
+    "end": 677.62,
+    "text": "Both Mr. Eisenkot and Mr. Trump have decided not to proceed with further action against Iran, although they do say Iran will never have a nuclear weapon, so there may be military action in the future.",
+    "p": "Both Mr. Eisenkot and Mr. Trump have decided not to proceed with"
+  },
+  {
+    "start": 677.82,
+    "end": 689.38,
+    "text": "They also talked about the need for reconstruction in Gaza, but Mr. Eisenkot, actually, like his predecessor, said that will not happen until Hamas is completely defeated militarily.",
+    "p": "Both Mr. Eisenkot and Mr. Trump have decided not to proceed with"
+  },
+  {
+    "start": 689.38,
+    "end": 692.08,
+    "text": "Mr. Trump happy to go along with that position.",
+    "p": "Both Mr. Eisenkot and Mr. Trump have decided not to proceed with"
+  },
+  {
+    "start": 692.56,
+    "end": 695.44,
+    "text": "Now, Mr. Eisenkot is already on his way back to Israel.",
+    "p": "Now, Mr. Eisenkot is already on his way back to Israel. It was a"
+  },
+  {
+    "start": 695.44,
+    "end": 700.5,
+    "text": "It was a very, very short visit to the United States because he's got more pressing concerns here.",
+    "p": "Now, Mr. Eisenkot is already on his way back to Israel. It was a"
+  },
+  {
+    "start": 700.68,
+    "end": 710.48,
+    "text": "There have been more protests on the streets of Tel Aviv and Jerusalem against his coalition government, protests supported and called for by Mr. Netanyahu.",
+    "p": "Now, Mr. Eisenkot is already on his way back to Israel. It was a"
+  },
+  {
+    "start": 710.68,
+    "end": 726.12,
+    "text": "So, in many ways, Eisenkot's trying to get on with the process of governing, both internationally and domestically, but he's got more pressing concerns at the minute because Netanyahu, as I said, is refusing to go away and we can expect more protests in coming days.",
+    "p": "Now, Mr. Eisenkot is already on his way back to Israel. It was a"
+  },
+  {
+    "start": 731.12,
+    "end": 739.34,
+    "text": "Now, the latest from Ukraine is that Russian strikes have left 330,000 people without power.",
+    "p": "Karen: Now, the latest from Ukraine is that Russian strikes have"
+  },
+  {
+    "start": 739.5,
+    "end": 745.84,
+    "text": "That's the state energy company talking about the effects on the capital, Kyiv.",
+    "p": "Karen: Now, the latest from Ukraine is that Russian strikes have"
+  },
+  {
+    "start": 745.84,
+    "end": 752.8,
+    "text": "There have been significant and intense strikes by Russia overnight on the Ukrainian capital and elsewhere.",
+    "p": "Karen: Now, the latest from Ukraine is that Russian strikes have"
+  },
+  {
+    "start": 753.2,
+    "end": 762.58,
+    "text": "At least 10 people have been killed and two dozen injured in those Russian air attacks on Kyiv, Zaporizhzhia and Dnipro.",
+    "p": "Karen: Now, the latest from Ukraine is that Russian strikes have"
+  },
+  {
+    "start": 762.58,
+    "end": 764.56,
+    "text": "That's according to Ukrainian authorities.",
+    "p": "Karen: Now, the latest from Ukraine is that Russian strikes have"
+  },
+  {
+    "start": 764.56,
+    "end": 786.02,
+    "text": "We've also been hearing from the President Zelensky and he has called Russia evil, talked about it having a desire to destroy lives after it launched almost 30 ballistic missiles in an attack, which took hours and it is just hours before a Christmas ceasefire is due to take effect with Russia.",
+    "p": "We've also been hearing from the President Zelensky and he has c"
+  },
+  {
+    "start": 786.02,
+    "end": 792.72,
+    "text": "There are reports of rescuers pulling the bodies of two people from the rubble of separate buildings in Kyiv.",
+    "p": "There are reports of rescuers pulling the bodies of two people f"
+  },
+  {
+    "start": 792.84,
+    "end": 801.28,
+    "text": "After the attack started late on Tuesday night, the emergency services said in a statement, another 20 people were wounded.",
+    "p": "There are reports of rescuers pulling the bodies of two people f"
+  },
+  {
+    "start": 801.5,
+    "end": 809.34,
+    "text": "And as I said, 330,000 people now without power in the capital, according to authorities.",
+    "p": "There are reports of rescuers pulling the bodies of two people f"
+  },
+  {
+    "start": 810.48,
+    "end": 818.14,
+    "text": "Now, plans by Donald Trump's administration to sell the historic Red Cross headquarters building in Washington, D.C.",
+    "p": "Karen: Now, plans by Donald Trump's administration to sell the h"
+  },
+  {
+    "start": 818.34,
+    "end": 823.64,
+    "text": "by the President's own foundation continues to raise legal and ethical questions.",
+    "p": "Karen: Now, plans by Donald Trump's administration to sell the h"
+  },
+  {
+    "start": 823.94,
+    "end": 826.32,
+    "text": "Democrats have vowed to block the sale.",
+    "p": "Karen: Now, plans by Donald Trump's administration to sell the h"
+  },
+  {
+    "start": 826.74,
+    "end": 835.54,
+    "text": "Mr. Trump insists he's not seeking to personally benefit from the acquisition and said the building could be used by White House staff to ease overcrowding.",
+    "p": "Karen: Now, plans by Donald Trump's administration to sell the h"
+  },
+  {
+    "start": 836.5,
+    "end": 843.64,
+    "text": "Well, earlier we heard from Allison Finkelstein, who's a historian and curator with a specialism in women's military service.",
+    "p": "Well, earlier we heard from Allison Finkelstein, who's a histori"
+  },
+  {
+    "start": 843.86,
+    "end": 849.94,
+    "text": "She explained the significance of the building and why the proposed purchase by the Trump administration was raising eyebrows.",
+    "p": "Well, earlier we heard from Allison Finkelstein, who's a histori"
+  },
+  {
+    "start": 850.42,
+    "end": 852.6,
+    "text": "You mentioned that it's a special building.",
+    "p": "Allison Finkelstein: You mentioned that it's a special building."
+  },
+  {
+    "start": 852.76,
+    "end": 855.56,
+    "text": "It's actually a complex of several special buildings.",
+    "p": "Allison Finkelstein: You mentioned that it's a special building."
+  },
+  {
+    "start": 855.78,
+    "end": 863.96,
+    "text": "Many of the articles talking about the headquarters are focused on the first building placed there, the Memorial to the Heroic Women of the Civil War.",
+    "p": "Allison Finkelstein: You mentioned that it's a special building."
+  },
+  {
+    "start": 863.96,
+    "end": 868.64,
+    "text": "But there is also another memorial building there dedicated to the women of the World War.",
+    "p": "Allison Finkelstein: You mentioned that it's a special building."
+  },
+  {
+    "start": 868.78,
+    "end": 875.38,
+    "text": "So it's actually a complex that is entirely focused on memorializing American women's service to the nation.",
+    "p": "Allison Finkelstein: You mentioned that it's a special building."
+  },
+  {
+    "start": 875.6,
+    "end": 886.14,
+    "text": "This headquarters complex was established through an act of Congress, and it said that the Red Cross would have permanent residency there, even though the property was owned by the government.",
+    "p": "This headquarters complex was established through an act of Cong"
+  },
+  {
+    "start": 886.14,
+    "end": 891.06,
+    "text": "So the Red Cross seemingly quite blindsided by this.",
+    "p": "Amanda Walker: So the Red Cross seemingly quite blindsided by th"
+  },
+  {
+    "start": 891.22,
+    "end": 899.28,
+    "text": "I'm interested in just your thoughts as you learned of this news, as it came out about the Trump administration's plans for this complex.",
+    "p": "Amanda Walker: So the Red Cross seemingly quite blindsided by th"
+  },
+  {
+    "start": 899.28,
+    "end": 905.28,
+    "text": "I was quite honestly shocked when I started doing research on this complex at the National Archives years ago.",
+    "p": "Allison Finkelstein: I was quite honestly shocked when I started"
+  },
+  {
+    "start": 905.42,
+    "end": 919.84,
+    "text": "I never would have imagined it would be part of a national news story, because it is so focused on a community of overlooked women, women who served as nurses, women who supported the military, women who lost loved ones in the World War.",
+    "p": "Allison Finkelstein: I was quite honestly shocked when I started"
+  },
+  {
+    "start": 920.12,
+    "end": 924.52,
+    "text": "And doing anything to change these buildings would do two things.",
+    "p": "And doing anything to change these buildings would do two things"
+  },
+  {
+    "start": 924.52,
+    "end": 932.5,
+    "text": "First, it would take away the memorial function of these buildings, because they are meant to enable women to continue serving the country.",
+    "p": "And doing anything to change these buildings would do two things"
+  },
+  {
+    "start": 933.04,
+    "end": 937.94,
+    "text": "And second, it would essentially erase a site of women's history in the nation's capital.",
+    "p": "And doing anything to change these buildings would do two things"
+  },
+  {
+    "start": 939.38,
+    "end": 943.06,
+    "text": "That's Allison Finkelstein speaking to my colleague Amanda Walker.",
+    "p": "Karen: That's Allison Finkelstein speaking to my colleague Amand"
+  },
+  {
+    "start": 943.52,
+    "end": 951.24,
+    "text": "Now, powerful winter storms have been sweeping across the U.S., threatening to disrupt holiday travel for millions of Americans before Christmas.",
+    "p": "Karen: Now, powerful winter storms have been sweeping across the"
+  },
+  {
+    "start": 951.24,
+    "end": 957.1,
+    "text": "Days of snow and rain have already left hundreds of thousands without power on the West Coast.",
+    "p": "Karen: Now, powerful winter storms have been sweeping across the"
+  },
+  {
+    "start": 957.3,
+    "end": 964.18,
+    "text": "The severe weather is expected to move east into the Midwest, bringing near-blizzard conditions to some areas.",
+    "p": "Karen: Now, powerful winter storms have been sweeping across the"
+  },
+  {
+    "start": 964.38,
+    "end": 967.34,
+    "text": "Our correspondent Nada Tawfik has more.",
+    "p": "Karen: Now, powerful winter storms have been sweeping across the"
+  },
+  {
+    "start": 968.8,
+    "end": 979.3,
+    "text": "Several airlines are anticipating these intense storms and disruptions at major hubs such as Houston, Dallas, Atlanta, Chicago, and even New York.",
+    "p": "Nada Tawfik: Several airlines are anticipating these intense sto"
+  },
+  {
+    "start": 979.46,
+    "end": 982.84,
+    "text": "And they are waiving change fees for customers.",
+    "p": "Nada Tawfik: Several airlines are anticipating these intense sto"
+  },
+  {
+    "start": 983.22,
+    "end": 984.5,
+    "text": "In fact, the U.S.",
+    "p": "Nada Tawfik: Several airlines are anticipating these intense sto"
+  },
+  {
+    "start": 984.64,
+    "end": 994.78,
+    "text": "government has said it expects Wednesday to be the busiest day for air travel of the holiday season, with more than 49,000 flights scheduled.",
+    "p": "Nada Tawfik: Several airlines are anticipating these intense sto"
+  },
+  {
+    "start": 995.06,
+    "end": 1002.4,
+    "text": "And the Transportation Secretary, Sean Duffy, said that this season of air travel will be the highest in 20 years.",
+    "p": "Nada Tawfik: Several airlines are anticipating these intense sto"
+  },
+  {
+    "start": 1002.4,
+    "end": 1008.38,
+    "text": "So, several thousand domestic and international flights have already been delayed or canceled.",
+    "p": "So, several thousand domestic and international flights have alr"
+  },
+  {
+    "start": 1008.52,
+    "end": 1014.04,
+    "text": "And the powerful winter storm has already impacted the west of the country.",
+    "p": "So, several thousand domestic and international flights have alr"
+  },
+  {
+    "start": 1014.26,
+    "end": 1022.82,
+    "text": "In Seattle, the city saw its snowiest day in five years, leading to power outages and hundreds of flight cancellations there.",
+    "p": "In Seattle, the city saw its snowiest day in five years, leading"
+  },
+  {
+    "start": 1023.24,
+    "end": 1027.84,
+    "text": "Passengers at the airport were stuck on Seattle's tarmac for hours.",
+    "p": "In Seattle, the city saw its snowiest day in five years, leading"
+  },
+  {
+    "start": 1027.84,
+    "end": 1032.92,
+    "text": "And in the mountains of California, dozens of cars were stuck in the snow.",
+    "p": "In Seattle, the city saw its snowiest day in five years, leading"
+  },
+  {
+    "start": 1033.28,
+    "end": 1039.54,
+    "text": "Now, this is the second straight holiday disrupted by weather after the bad Thanksgiving storm.",
+    "p": "In Seattle, the city saw its snowiest day in five years, leading"
+  },
+  {
+    "start": 1039.8,
+    "end": 1040.9,
+    "text": "Nada Tawfik.",
+    "p": "Karen: Nada Tawfik."
+  },
+  {
+    "start": 1041.06,
+    "end": 1049.9,
+    "text": "A fossilized tooth found by an 11-year-old girl on a beach in Suffolk is thought to be from one of the largest mammoths to ever live.",
+    "p": "Karen: A fossilized tooth found by an 11-year-old girl on a beac"
+  },
+  {
+    "start": 1050.26,
+    "end": 1057.26,
+    "text": "Scientists who've analyzed the tooth say the steppe mammoth is likely to have stood at around 4 meters tall.",
+    "p": "Karen: A fossilized tooth found by an 11-year-old girl on a beac"
+  },
+  {
+    "start": 1057.26,
+    "end": 1059.0,
+    "text": "Debbie Tubby reports.",
+    "p": "Karen: A fossilized tooth found by an 11-year-old girl on a beac"
+  },
+  {
+    "start": 1060.56,
+    "end": 1068.1,
+    "text": "Jess and her mum were out walking in February when she made her best ever discovery, a fossilized tooth that had been washed ashore.",
+    "p": "Debbie Tubby: Jess and her mum were out walking in February when"
+  },
+  {
+    "start": 1068.32,
+    "end": 1073.3,
+    "text": "I saw the hole at the back of the tooth and I thought there might be something in there.",
+    "p": "Jess: I saw the hole at the back of the tooth and I thought ther"
+  },
+  {
+    "start": 1073.5,
+    "end": 1076.98,
+    "text": "Then I turned it round and saw the stripes on the back.",
+    "p": "Jess: I saw the hole at the back of the tooth and I thought ther"
+  },
+  {
+    "start": 1077.8,
+    "end": 1081.4,
+    "text": "And I thought that was interesting, but I nearly threw it in the sea.",
+    "p": "Jess: I saw the hole at the back of the tooth and I thought ther"
+  },
+  {
+    "start": 1081.6,
+    "end": 1084.08,
+    "text": "I thought it might be a rhino or an elephant or something.",
+    "p": "Jess's Mum: I thought it might be a rhino or an elephant or some"
+  },
+  {
+    "start": 1084.68,
+    "end": 1089.98,
+    "text": "But this coastline is notorious for finding dinosaur bones and things.",
+    "p": "Jess's Mum: I thought it might be a rhino or an elephant or some"
+  },
+  {
+    "start": 1090.58,
+    "end": 1094.7,
+    "text": "To identify the owner of the tooth, they turned to the University of East Anglia.",
+    "p": "Debbie Tubby: To identify the owner of the tooth, they turned to"
+  },
+  {
+    "start": 1094.7,
+    "end": 1100.92,
+    "text": "The DNA was carefully extracted and examined, similar to what happens in the film Jurassic Park.",
+    "p": "Debbie Tubby: To identify the owner of the tooth, they turned to"
+  },
+  {
+    "start": 1101.14,
+    "end": 1105.76,
+    "text": "In the movies, they are extracting blood from the mosquitoes and doing all of this cool stuff.",
+    "p": "Researcher: In the movies, they are extracting blood from the mo"
+  },
+  {
+    "start": 1106.0,
+    "end": 1107.74,
+    "text": "I was kind of doing the same, but with a stone.",
+    "p": "Researcher: In the movies, they are extracting blood from the mo"
+  },
+  {
+    "start": 1108.34,
+    "end": 1109.3,
+    "text": "It was really cool.",
+    "p": "Researcher: In the movies, they are extracting blood from the mo"
+  },
+  {
+    "start": 1109.5,
+    "end": 1114.5,
+    "text": "And it felt very crazy and mad science-y, which is something I don't get to do on a daily basis.",
+    "p": "Researcher: In the movies, they are extracting blood from the mo"
+  },
+  {
+    "start": 1114.5,
+    "end": 1116.78,
+    "text": "It's helping a kid get a little bit more inspired.",
+    "p": "Ben Garrod: It's helping a kid get a little bit more inspired."
+  },
+  {
+    "start": 1116.94,
+    "end": 1125.16,
+    "text": "Professor Ben Garrod believes the tooth is from a 700,000-year-old prehistoric steppe mammoth that would have been four metres tall.",
+    "p": "Debbie Tubby: Professor Ben Garrod believes the tooth is from a "
+  },
+  {
+    "start": 1125.4,
+    "end": 1135.68,
+    "text": "For me at least, I'm hoping, Jess, confirming it is mammoth and explaining that we were able to extract DNA from this amazing fossil, for me is enough.",
+    "p": "Ben Garrod: For me at least, I'm hoping, Jess, confirming it is "
+  },
+  {
+    "start": 1136.04,
+    "end": 1138.02,
+    "text": "What will happen to the tooth now?",
+    "p": "Debbie Tubby: What will happen to the tooth now?"
+  },
+  {
+    "start": 1138.52,
+    "end": 1139.44,
+    "text": "I have to give it back.",
+    "p": "Ben Garrod: I have to give it back."
+  },
+  {
+    "start": 1140.22,
+    "end": 1146.82,
+    "text": "And Jess will, of course, treasure the tooth, proud to have found a small part of a giant from the prehistoric world.",
+    "p": "Debbie Tubby: And Jess will, of course, treasure the tooth, prou"
+  },
+  {
+    "start": 1146.98,
+    "end": 1148.9,
+    "text": "Debbie Tubby, BBC News.",
+    "p": "Debbie Tubby: And Jess will, of course, treasure the tooth, prou"
+  },
+  {
+    "start": 1149.88,
+    "end": 1155.92,
+    "text": "New rules aimed at making vets' bills clearer and helping pet owners compare prices come into force today.",
+    "p": "Karen: New rules aimed at making vets' bills clearer and helping"
+  },
+  {
+    "start": 1156.2,
+    "end": 1161.68,
+    "text": "The tougher regulation comes after an investigation, as our correspondent Emma Simpson reports.",
+    "p": "Karen: New rules aimed at making vets' bills clearer and helping"
+  },
+  {
+    "start": 1163.1,
+    "end": 1168.88,
+    "text": "For many pet owners, a visit to the vet can come with an unwelcome surprise when they get the bill.",
+    "p": "Emma Simpson: For many pet owners, a visit to the vet can come w"
+  },
+  {
+    "start": 1168.88,
+    "end": 1179.76,
+    "text": "Now following a major investigation into rising prices, new rules are coming into force to make it easier to compare fees and understand what you're paying for.",
+    "p": "Emma Simpson: For many pet owners, a visit to the vet can come w"
+  },
+  {
+    "start": 1180.1,
+    "end": 1189.1,
+    "text": "From today, the UK's big veterinary chains, those with 15 practices or more must publish standard price lists for common treatments.",
+    "p": "From today, the UK's big veterinary chains, those with 15 practi"
+  },
+  {
+    "start": 1189.64,
+    "end": 1196.3,
+    "text": "Pet care plans must provide a clear breakdown of what's included and how much the different services cost.",
+    "p": "From today, the UK's big veterinary chains, those with 15 practi"
+  },
+  {
+    "start": 1196.56,
+    "end": 1201.36,
+    "text": "And provide clearer information about cremation options and prices.",
+    "p": "From today, the UK's big veterinary chains, those with 15 practi"
+  },
+  {
+    "start": 1201.8,
+    "end": 1206.16,
+    "text": "Smaller firms must introduce the same measures by March next year.",
+    "p": "From today, the UK's big veterinary chains, those with 15 practi"
+  },
+  {
+    "start": 1206.4,
+    "end": 1213.74,
+    "text": "The body representing veterinary surgeons says anything to improve trust is good for the public and their profession.",
+    "p": "The body representing veterinary surgeons says anything to impro"
+  },
+  {
+    "start": 1213.74,
+    "end": 1225.68,
+    "text": "Sharing of information and making sure that the clients, when they're choosing the most appropriate care for their pet, of all the information they need, that's got to be a very, very good thing.",
+    "p": "Veterinary Representative: Sharing of information and making sur"
+  },
+  {
+    "start": 1225.8,
+    "end": 1229.66,
+    "text": "After that, I think it's impossible to say what the benefits would be for the public.",
+    "p": "After that, I think it's impossible to say what the benefits wou"
+  },
+  {
+    "start": 1229.9,
+    "end": 1231.2,
+    "text": "And it's far too early.",
+    "p": "After that, I think it's impossible to say what the benefits wou"
+  },
+  {
+    "start": 1231.5,
+    "end": 1243.3,
+    "text": "It would really be this time next year when these changes have fully bedded in before we could really make a judgment about whether they have genuinely been positive or they've not really made a huge difference to anything.",
+    "p": "After that, I think it's impossible to say what the benefits wou"
+  },
+  {
+    "start": 1244.56,
+    "end": 1248.4,
+    "text": "This is just the start of a wide-ranging series of reforms.",
+    "p": "Emma Simpson: This is just the start of a wide-ranging series of"
+  },
+  {
+    "start": 1248.68,
+    "end": 1252.36,
+    "text": "Caps on prescription fees are also on their way next year.",
+    "p": "Emma Simpson: This is just the start of a wide-ranging series of"
+  },
+  {
+    "start": 1252.58,
+    "end": 1260.76,
+    "text": "The competition regulator hopes greater transparency will encourage more competition and ultimately help bring down vet bills.",
+    "p": "Emma Simpson: This is just the start of a wide-ranging series of"
+  },
+  {
+    "start": 1261.16,
+    "end": 1262.7,
+    "text": "Emma Simpson, BBC News.",
+    "p": "Emma Simpson: This is just the start of a wide-ranging series of"
+  },
+  {
+    "start": 1263.5,
+    "end": 1272.08,
+    "text": "A 10-year-old boy from Belfast who spent most of his life on the organ transplant waiting list is celebrating his first Christmas with a new heart.",
+    "p": "Karen: A 10-year-old boy from Belfast who spent most of his life"
+  },
+  {
+    "start": 1272.54,
+    "end": 1275.44,
+    "text": "Dáithí Mac Gabhann waited eight years for his wish to come true.",
+    "p": "Karen: A 10-year-old boy from Belfast who spent most of his life"
+  },
+  {
+    "start": 1275.66,
+    "end": 1277.28,
+    "text": "Sara Girvan has been to meet him.",
+    "p": "Karen: A 10-year-old boy from Belfast who spent most of his life"
+  },
+  {
+    "start": 1278.04,
+    "end": 1279.94,
+    "text": "Pull this one while there's a day.",
+    "p": "Dáithí: Pull this one while there's a day."
+  },
+  {
+    "start": 1280.32,
+    "end": 1280.72,
+    "text": "A day?",
+    "p": "Dáithí's Dad: A day?"
+  },
+  {
+    "start": 1281.12,
+    "end": 1281.48,
+    "text": "Yes.",
+    "p": "Dáithí: Yes."
+  },
+  {
+    "start": 1281.7,
+    "end": 1289.36,
+    "text": "After an eight-year wait, Dáithí Mac Gabhann is finally celebrating his first Christmas with a new heart.",
+    "p": "Sara Girvan: After an eight-year wait, Dáithí Mac Gabhann is fin"
+  },
+  {
+    "start": 1289.74,
+    "end": 1295.36,
+    "text": "Just a year ago, a trip to the Christmas market like this one would have seemed impossible.",
+    "p": "Sara Girvan: After an eight-year wait, Dáithí Mac Gabhann is fin"
+  },
+  {
+    "start": 1295.66,
+    "end": 1302.28,
+    "text": "But since receiving a heart transplant during the summer, it now feels like Dáithí can do anything.",
+    "p": "Sara Girvan: After an eight-year wait, Dáithí Mac Gabhann is fin"
+  },
+  {
+    "start": 1303.36,
+    "end": 1310.18,
+    "text": "There have been times in the last few months where I have actually pinched myself because just to make sure that I haven't been dreaming.",
+    "p": "Dáithí's Dad: There have been times in the last few months where"
+  },
+  {
+    "start": 1310.44,
+    "end": 1320.82,
+    "text": "A couple of years ago, when we had the opportunity to go to Lapland and meet the real Santa, and I actually asked the real Santa, could he bring my son the gift of a new heart?",
+    "p": "A couple of years ago, when we had the opportunity to go to Lapl"
+  },
+  {
+    "start": 1321.02,
+    "end": 1323.94,
+    "text": "And he told us then that it would come at the right time.",
+    "p": "A couple of years ago, when we had the opportunity to go to Lapl"
+  },
+  {
+    "start": 1324.12,
+    "end": 1328.52,
+    "text": "And it looks like that it has because Dáithí is doing so well.",
+    "p": "A couple of years ago, when we had the opportunity to go to Lapl"
+  },
+  {
+    "start": 1328.7,
+    "end": 1331.5,
+    "text": "And as you can see, he's full of energy.",
+    "p": "A couple of years ago, when we had the opportunity to go to Lapl"
+  },
+  {
+    "start": 1332.16,
+    "end": 1338.66,
+    "text": "Dáithí was born with a rare heart condition and getting him the right heart for a transplant was difficult.",
+    "p": "Sara Girvan: Dáithí was born with a rare heart condition and get"
+  },
+  {
+    "start": 1339.24,
+    "end": 1353.02,
+    "text": "His story inspired changes to Northern Ireland's organ donation laws, bringing them into line with the rest of the UK, meaning people automatically become potential organ donors unless they explicitly say they don't want to be.",
+    "p": "Sara Girvan: Dáithí was born with a rare heart condition and get"
+  },
+  {
+    "start": 1353.16,
+    "end": 1358.04,
+    "text": "The legislation passed in 2023 was named Dáithí's Law.",
+    "p": "Sara Girvan: Dáithí was born with a rare heart condition and get"
+  },
+  {
+    "start": 1358.56,
+    "end": 1361.22,
+    "text": "What is the best thing about having this new heart?",
+    "p": "What is the best thing about having this new heart?"
+  },
+  {
+    "start": 1361.56,
+    "end": 1365.86,
+    "text": "I don't have to do some of the wheelchair anymore and I can play football on my mates.",
+    "p": "Dáithí: I don't have to do some of the wheelchair anymore and I "
+  },
+  {
+    "start": 1366.78,
+    "end": 1377.08,
+    "text": "Since his transplant, Dáithí has been busy scoring goals, being a mascot for the Republic of Ireland's football team and meeting former First Lady Hillary Clinton.",
+    "p": "Sara Girvan: Since his transplant, Dáithí has been busy scoring "
+  },
+  {
+    "start": 1377.38,
+    "end": 1382.94,
+    "text": "And for the first time in his life, his lips have turned from blue to pink.",
+    "p": "Sara Girvan: Since his transplant, Dáithí has been busy scoring "
+  },
+  {
+    "start": 1383.24,
+    "end": 1383.78,
+    "text": "You can do it.",
+    "p": "Dáithí's Dad: You can do it. Come on."
+  },
+  {
+    "start": 1383.96,
+    "end": 1384.94,
+    "text": "Come on.",
+    "p": "Dáithí's Dad: You can do it. Come on."
+  },
+  {
+    "start": 1385.1,
+    "end": 1393.52,
+    "text": "As they prepare for a very special Christmas, the Mac Gabhanns' thoughts are with the donor family, who made Dáithí's new heart possible.",
+    "p": "Sara Girvan: As they prepare for a very special Christmas, the M"
+  },
+  {
+    "start": 1393.52,
+    "end": 1400.7,
+    "text": "I do really believe that that family making that decision didn't just save Dáithí's life.",
+    "p": "Dáithí's Dad: I do really believe that that family making that d"
+  },
+  {
+    "start": 1400.94,
+    "end": 1409.2,
+    "text": "I really do believe it saved mine and my family's lives as well because I just can't imagine not having our boy with us.",
+    "p": "Dáithí's Dad: I do really believe that that family making that d"
+  },
+  {
+    "start": 1409.4,
+    "end": 1413.9,
+    "text": "And the only thing really I have to say to that family is thank you.",
+    "p": "Dáithí's Dad: I do really believe that that family making that d"
+  },
+  {
+    "start": 1414.78,
+    "end": 1417.44,
+    "text": "That doesn't seem like enough, but that's all I have.",
+    "p": "Dáithí's Dad: I do really believe that that family making that d"
+  },
+  {
+    "start": 1417.44,
+    "end": 1424.2,
+    "text": "And we're hoping that Dáithí will show his gratitude by living his absolute best life.",
+    "p": "Dáithí's Dad: I do really believe that that family making that d"
+  },
+  {
+    "start": 1424.62,
+    "end": 1429.72,
+    "text": "Across the UK, more than 300 people are waiting for a heart transplant.",
+    "p": "Sara Girvan: Across the UK, more than 300 people are waiting for"
+  },
+  {
+    "start": 1430.1,
+    "end": 1431.6,
+    "text": "30 of those are children.",
+    "p": "Sara Girvan: Across the UK, more than 300 people are waiting for"
+  },
+  {
+    "start": 1431.86,
+    "end": 1439.0,
+    "text": "The British Heart Foundation says signing up as an organ donor or telling your family your wishes can make the process simpler.",
+    "p": "Sara Girvan: Across the UK, more than 300 people are waiting for"
+  },
+  {
+    "start": 1439.22,
+    "end": 1444.16,
+    "text": "I don't think there could be a more precious gift than that that the donor family gave to Dáithí.",
+    "p": "British Heart Foundation: I don't think there could be a more pr"
+  },
+  {
+    "start": 1444.16,
+    "end": 1454.02,
+    "text": "And so we would encourage everybody to sign up to become an organ donor and offer that precious gift to others to give more people a chance of hope and more precious time with their families.",
+    "p": "British Heart Foundation: I don't think there could be a more pr"
+  },
+  {
+    "start": 1454.5,
+    "end": 1456.96,
+    "text": "So what's next for the Mac Gabhanns?",
+    "p": "Sara Girvan: So what's next for the Mac Gabhanns?"
+  },
+  {
+    "start": 1457.24,
+    "end": 1460.98,
+    "text": "Even him just walking through this market is incredible.",
+    "p": "Dáithí's Dad: Even him just walking through this market is incre"
+  },
+  {
+    "start": 1461.24,
+    "end": 1464.0,
+    "text": "Playing with his friends, going swimming.",
+    "p": "Dáithí's Dad: Even him just walking through this market is incre"
+  },
+  {
+    "start": 1464.38,
+    "end": 1467.8,
+    "text": "All those things were impossible before and now he's able to do it.",
+    "p": "Dáithí's Dad: Even him just walking through this market is incre"
+  },
+  {
+    "start": 1467.94,
+    "end": 1472.52,
+    "text": "Those things that people may take for granted, I'll never take them for granted because it's just a blessing.",
+    "p": "Dáithí's Dad: Even him just walking through this market is incre"
+  },
+  {
+    "start": 1472.52,
+    "end": 1476.52,
+    "text": "And, you know, it's absolute chaos in our house at the minute with four boys.",
+    "p": "And, you know, it's absolute chaos in our house at the minute wi"
+  },
+  {
+    "start": 1476.68,
+    "end": 1481.2,
+    "text": "But that chaos is an absolute blessing and I'm so grateful for the chaos.",
+    "p": "And, you know, it's absolute chaos in our house at the minute wi"
+  },
+  {
+    "start": 1481.46,
+    "end": 1482.48,
+    "text": "And long may it continue.",
+    "p": "And, you know, it's absolute chaos in our house at the minute wi"
+  },
+  {
+    "start": 1483.04,
+    "end": 1485.86,
+    "text": "Sara Girvan, BBC News in Belfast.",
+    "p": "Sara Girvan: Sara Girvan, BBC News in Belfast."
+  },
+  {
+    "start": 1487.5,
+    "end": 1491.4,
+    "text": "Let's return to the news that Clint Eastwood has died at the age of 96.",
+    "p": "Karen: Let's return to the news that Clint Eastwood has died at "
+  },
+  {
+    "start": 1491.76,
+    "end": 1500.34,
+    "text": "To reflect on his life and legacy, my colleague Steve Lai has been speaking to film critic and author Shawn Levy who published a Clint Eastwood biography last year.",
+    "p": "Karen: Let's return to the news that Clint Eastwood has died at "
+  },
+  {
+    "start": 1500.34,
+    "end": 1505.78,
+    "text": "You know, he was a loner from the time he was a boy until the end of his days.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1506.08,
+    "end": 1508.36,
+    "text": "He was someone who chose his own path.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1508.56,
+    "end": 1512.46,
+    "text": "He was raised in a kind of itinerant household during the Great Depression.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1513.58,
+    "end": 1516.32,
+    "text": "He joined the army and didn't know what he was going to do.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1516.4,
+    "end": 1520.34,
+    "text": "And he went to Hollywood sort of because people said, gee, you're tall and handsome.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1520.34,
+    "end": 1527.84,
+    "text": "And he found a calling and he stayed an independent filmmaker throughout a 50-year directing career.",
+    "p": "Shawn Levy: You know, he was a loner from the time he was a boy "
+  },
+  {
+    "start": 1528.24,
+    "end": 1530.32,
+    "text": "Yeah, he was most known for being in Westerns.",
+    "p": "Steve Lai: Yeah, he was most known for being in Westerns. But as"
+  },
+  {
+    "start": 1530.36,
+    "end": 1535.2,
+    "text": "But as we heard in that clip just a moment ago, he didn't seem to like being put into a box.",
+    "p": "Steve Lai: Yeah, he was most known for being in Westerns. But as"
+  },
+  {
+    "start": 1536.5,
+    "end": 1539.18,
+    "text": "No, he made films about jazz musicians.",
+    "p": "Shawn Levy: No, he made films about jazz musicians. He made The "
+  },
+  {
+    "start": 1539.18,
+    "end": 1543.28,
+    "text": "He made The Bridges of Madison County, a romance opposite Meryl Streep.",
+    "p": "Shawn Levy: No, he made films about jazz musicians. He made The "
+  },
+  {
+    "start": 1543.28,
+    "end": 1548.64,
+    "text": "He made a musical about Frankie Valli, who we've also recently lost.",
+    "p": "Shawn Levy: No, he made films about jazz musicians. He made The "
+  },
+  {
+    "start": 1549.18,
+    "end": 1552.12,
+    "text": "His filmography is remarkably diverse.",
+    "p": "Shawn Levy: No, he made films about jazz musicians. He made The "
+  },
+  {
+    "start": 1552.3,
+    "end": 1556.14,
+    "text": "Not necessarily films he appeared in, but the films he wanted to make.",
+    "p": "Shawn Levy: No, he made films about jazz musicians. He made The "
+  },
+  {
+    "start": 1560.34,
+    "end": 1563.4,
+    "text": "Remembering Clint Eastwood, I'll be back in a few minutes.",
+    "p": "Karen: Remembering Clint Eastwood, I'll be back in a few minutes"
+  },
+  {
+    "start": 1563.66,
+    "end": 1565.04,
+    "text": "Stay with us on BBC News.",
+    "p": "Karen: Remembering Clint Eastwood, I'll be back in a few minutes"
+  },
+  {
+    "start": 1565.38,
+    "end": 1566.78,
+    "text": "Thank you.",
+    "p": "Karen: Remembering Clint Eastwood, I'll be back in a few minutes"
+  }
+]

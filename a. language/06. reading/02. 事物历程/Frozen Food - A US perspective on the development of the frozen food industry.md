@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/Frozen Food - A US perspective on the development of the frozen food industry/audio/Frozen Food - A US perspective on the development of the frozen food industry.mp3]]
-
 A US ==perspective== on the development of the frozen food industry
 
 At some point in history, humans discovered that ice preserved food. <u>There is evidence that</u> winter ice was stored to ==preserve== food in the summer <u>as far back as</u> 10,000 years ago. Two thousand years ago, the ==inhabitants== of South America's Andean mountains had a unique ==means== of conserving potatoes for later consumption. They froze them overnight, then ==trampled== them to squeeze out the ==moisture==, then dried them in the sun. This preserved their ==nutritional== value—<u>if not</u> their ==aesthetic== appeal.

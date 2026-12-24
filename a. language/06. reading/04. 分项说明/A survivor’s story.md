@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/A survivor’s story/audio/A survivor’s story.mp3]]
-
 One native bird in New Zealand that has managed to ==survive== <u>the introduction of</u> non-native species
 
 (A) As an island country with a ==fauna== <u>dominated by</u> birds, New Zealand was once home to an owl species which is now extinct, the laughing owl, <u>named for</u> its ==distinctive== ==cry==. This bird was widespread throughout the islands when European settlers arrived <u>in the middle of</u> the 19th century and it remained in good numbers for some years ==thereafter==. ==Where== other native birds <u>suffered from</u> predation by the Polynesian rat, the laughing owl <u>turned the tables</u> and adapted its diet to include the ==rodent==. It was also capable of catching and killing the other New Zealand owl, the morepork, and even larger birds, such as the weka. However, the laughing owl was <u>wiped out</u> around the beginning of the 20th century, its ==demise== caused by specimen collectors, habitat changes, and non-native predators including cats and ==stoats==. Surprisingly, it is the smaller owl, the morepork, that has managed to survive until this day.

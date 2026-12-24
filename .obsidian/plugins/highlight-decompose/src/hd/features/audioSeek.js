@@ -14,6 +14,61 @@ class AudioSeekMethods {
     let recoveringAudio = false;
     let lastPosition = 0;
     let audioKeyboardActive = false;
+    const POS_STORAGE_KEY = 'hd-audio-positions-v1';
+    const RATE_STORAGE_KEY = 'hd-audio-rate-v1';
+    const RATES = [0.8, 0.9, 1.0, 1.1, 1.2, 1.5];
+    const loadPositions = () => {
+      try { const raw = localStorage.getItem(POS_STORAGE_KEY); return raw ? JSON.parse(raw) : {}; } catch (_) { return {}; }
+    };
+    const positions = loadPositions();
+    let lastSaveAt = 0;
+    const restoredAudios = new WeakSet();
+    let playbackRate = (() => {
+      try {
+        const v = Number(localStorage.getItem(RATE_STORAGE_KEY));
+        return RATES.includes(v) ? v : 1.0;
+      } catch (_) { return 1.0; }
+    })();
+    const savePosition = (audio, container, force = false) => {
+      const key = this.notePathForContainer?.(container) || audio?.getAttribute('src') || '';
+      if (!key || !audio) return;
+      const now = Date.now();
+      if (!force && now - lastSaveAt < 2000) return;
+      lastSaveAt = now;
+      const t = audio.currentTime || 0;
+      const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+      if (audio.ended || (dur > 5 && t >= dur - 2) || t < 2) delete positions[key];
+      else positions[key] = Math.round(t * 10) / 10;
+      const keys = Object.keys(positions);
+      if (keys.length > 200) delete positions[keys[0]];
+      try { localStorage.setItem(POS_STORAGE_KEY, JSON.stringify(positions)); } catch (_) {}
+    };
+    const restorePosition = (audio, container) => {
+      if (!audio || restoredAudios.has(audio)) return;
+      restoredAudios.add(audio);
+      audio.playbackRate = playbackRate;
+      const key = this.notePathForContainer?.(container) || audio.getAttribute('src') || '';
+      const saved = key ? Number(positions[key]) : 0;
+      if (!Number.isFinite(saved) || saved < 2 || audio.currentTime > 1) return;
+      const apply = () => {
+        if (audio.currentTime > 1) return;
+        const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+        if (dur > 0 && saved >= dur - 2) return;
+        audio.currentTime = dur > 0 ? Math.min(saved, dur) : saved;
+        lastPosition = audio.currentTime;
+        renderFloating();
+        void this.handleAudioSyncTimeUpdate?.(audio, container);
+      };
+      if (audio.readyState >= 1) apply();
+      else audio.addEventListener('loadedmetadata', apply, { once: true });
+    };
+    const setPlaybackRate = next => {
+      playbackRate = next;
+      try { localStorage.setItem(RATE_STORAGE_KEY, String(next)); } catch (_) {}
+      const audio = targetAudio();
+      if (audio) audio.playbackRate = next;
+      return next;
+    };
     const audioDock = document.createElement('div');
     audioDock.hidden = true;
     document.body.appendChild(audioDock);
@@ -35,8 +90,18 @@ class AudioSeekMethods {
       }
     };
     const isNoteAudio = audio => audio?.matches?.('.workspace-leaf-content audio[controls]');
+    const pauseOtherAudios = except => {
+      if (lastAudio && lastAudio !== except && !lastAudio.paused) lastAudio.pause();
+      for (const a of document.querySelectorAll('audio')) {
+        if (a !== except && !a.paused) a.pause();
+      }
+      for (const a of audioDock.querySelectorAll('audio')) {
+        if (a !== except) { a.pause(); a.remove(); }
+      }
+    };
     const remember = audio => {
       if (audio === lastAudio) { syncAudioObserver(); return audio; }
+      pauseOtherAudios(audio);
       if (lastAudio?.parentElement === audioDock) {
         lastAudio.pause();
         lastAudio.remove();
@@ -48,6 +113,7 @@ class AudioSeekMethods {
       lastSource = audio.getAttribute('src');
       lastContainer = audio.closest('.workspace-leaf-content');
       watchAudio(audio);
+      restorePosition(audio, lastContainer);
       syncAudioObserver();
       return audio;
     };
@@ -90,15 +156,114 @@ class AudioSeekMethods {
     const button = (label, icon, action) => {
       const el = document.createElement('button');
       el.type = 'button';
+      el.setAttribute('aria-label', label);
+      el.title = label;
       setIcon(el, icon);
-      this.registerDomEvent(el, 'click', () => { action(); renderFloating(); });
+      this.registerDomEvent(el, 'click', () => { el.blur(); action(); renderFloating(); });
       floating.appendChild(el);
       return el;
     };
-    button('后退', 'rotate-ccw', () => seek(-5));
+    const prevSentBtn = button('上一句', 'skip-back', () => { void this.audioSyncStep?.(lastContainer, -1); });
+    prevSentBtn.classList.add('hd-floating-audio-sync');
     const toggle = button('播放', 'play', togglePlayback);
     toggle.classList.add('hd-floating-audio-toggle');
-    button('前进', 'rotate-cw', () => seek(5));
+    const nextSentBtn = button('下一句', 'skip-forward', () => { void this.audioSyncStep?.(lastContainer, 1); });
+    nextSentBtn.classList.add('hd-floating-audio-sync');
+    const locateBtn = button('定位当前句', 'locate-fixed', () => { void this.audioSyncLocate?.(lastContainer); });
+    locateBtn.classList.add('hd-floating-audio-sync', 'hd-floating-audio-locate');
+    locateBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2.2" x2="12" y2="5.2"/><line x1="12" y1="18.8" x2="12" y2="21.8"/><line x1="2.2" y1="12" x2="5.2" y2="12"/><line x1="18.8" y1="12" x2="21.8" y2="12"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg>';
+    const REPEAT_COUNTS = [1, 2, 3, 5];
+    const repeatWrap = document.createElement('div');
+    repeatWrap.className = 'hd-floating-audio-rate-wrap hd-floating-audio-sync';
+    const repeatBtn = document.createElement('button');
+    repeatBtn.type = 'button';
+    repeatBtn.className = 'hd-floating-audio-pill';
+    repeatBtn.textContent = '1遍';
+    repeatBtn.setAttribute('aria-label', '每句朗读次数');
+    repeatBtn.setAttribute('aria-haspopup', 'listbox');
+    repeatBtn.setAttribute('aria-expanded', 'false');
+    repeatBtn.title = '选择每句朗读次数';
+    const repeatMenu = document.createElement('div');
+    repeatMenu.className = 'hd-floating-audio-rate-menu';
+    repeatMenu.setAttribute('role', 'listbox');
+    const closeRepeatMenu = () => {
+      repeatMenu.classList.remove('is-open');
+      repeatBtn.setAttribute('aria-expanded', 'false');
+    };
+    const repeatOptions = REPEAT_COUNTS.map(n => {
+      const opt = document.createElement('button');
+      opt.type = 'button';
+      opt.className = 'hd-floating-audio-rate-opt';
+      opt.setAttribute('role', 'option');
+      opt.dataset.repeat = String(n);
+      opt.textContent = `${n}遍`;
+      this.registerDomEvent(opt, 'click', event => {
+        event.stopPropagation();
+        this.audioSyncSetRepeat?.(n);
+        closeRepeatMenu();
+        renderFloating();
+      });
+      repeatMenu.appendChild(opt);
+      return opt;
+    });
+    repeatWrap.appendChild(repeatBtn);
+    repeatWrap.appendChild(repeatMenu);
+    floating.appendChild(repeatWrap);
+    const rateWrap = document.createElement('div');
+    rateWrap.className = 'hd-floating-audio-rate-wrap';
+    const rateBtn = document.createElement('button');
+    rateBtn.type = 'button';
+    rateBtn.className = 'hd-floating-audio-pill';
+    rateBtn.textContent = `${playbackRate.toFixed(1)}×`;
+    rateBtn.setAttribute('aria-label', '播放倍速');
+    rateBtn.setAttribute('aria-haspopup', 'listbox');
+    rateBtn.setAttribute('aria-expanded', 'false');
+    rateBtn.title = '选择播放倍速';
+    const rateMenu = document.createElement('div');
+    rateMenu.className = 'hd-floating-audio-rate-menu';
+    rateMenu.setAttribute('role', 'listbox');
+    const closeRateMenu = () => {
+      rateMenu.classList.remove('is-open');
+      rateBtn.setAttribute('aria-expanded', 'false');
+    };
+    const rateOptions = RATES.map(r => {
+      const opt = document.createElement('button');
+      opt.type = 'button';
+      opt.className = 'hd-floating-audio-rate-opt';
+      opt.setAttribute('role', 'option');
+      opt.dataset.rate = String(r);
+      opt.textContent = `${r.toFixed(1)}×`;
+      this.registerDomEvent(opt, 'click', event => {
+        event.stopPropagation();
+        setPlaybackRate(r);
+        closeRateMenu();
+        renderFloating();
+      });
+      rateMenu.appendChild(opt);
+      return opt;
+    });
+    this.registerDomEvent(repeatBtn, 'click', event => {
+      event.stopPropagation();
+      closeRateMenu();
+      const open = repeatMenu.classList.toggle('is-open');
+      repeatBtn.setAttribute('aria-expanded', String(open));
+    });
+    this.registerDomEvent(rateBtn, 'click', event => {
+      event.stopPropagation();
+      closeRepeatMenu();
+      const open = rateMenu.classList.toggle('is-open');
+      rateBtn.setAttribute('aria-expanded', String(open));
+    });
+    this.registerDomEvent(document, 'click', event => {
+      if (rateMenu.classList.contains('is-open') && !rateWrap.contains(event.target)) closeRateMenu();
+      if (repeatMenu.classList.contains('is-open') && !repeatWrap.contains(event.target)) closeRepeatMenu();
+    });
+    this.registerDomEvent(window, 'keydown', event => {
+      if (event.key === 'Escape') { closeRateMenu(); closeRepeatMenu(); }
+    });
+    rateWrap.appendChild(rateBtn);
+    rateWrap.appendChild(rateMenu);
+    floating.appendChild(rateWrap);
     const progress = document.createElement('input');
     progress.type = 'range';
     progress.min = '0';
@@ -135,6 +300,28 @@ class AudioSeekMethods {
         setIcon(toggle, icon);
         toggle.dataset.icon = icon;
       }
+      const hasSync = Boolean(this.hasAudioSyncForContainer?.(lastContainer));
+      prevSentBtn.hidden = !hasSync;
+      nextSentBtn.hidden = !hasSync;
+      locateBtn.hidden = !hasSync;
+      repeatWrap.hidden = !hasSync;
+      const repeatCount = this.audioSyncRepeatCount || 1;
+      repeatBtn.textContent = `${repeatCount}遍`;
+      repeatBtn.classList.toggle('is-active', repeatCount > 1);
+      repeatBtn.title = `每句朗读 ${repeatCount} 遍（点击选择）`;
+      for (const opt of repeatOptions) {
+        const active = Number(opt.dataset.repeat) === repeatCount;
+        opt.classList.toggle('is-selected', active);
+        opt.setAttribute('aria-selected', String(active));
+      }
+      rateBtn.textContent = `${playbackRate.toFixed(1)}×`;
+      rateBtn.classList.toggle('is-active', playbackRate !== 1.0);
+      rateBtn.title = `当前倍速 ${playbackRate.toFixed(1)}×（点击选择）`;
+      for (const opt of rateOptions) {
+        const active = Number(opt.dataset.rate) === playbackRate;
+        opt.classList.toggle('is-selected', active);
+        opt.setAttribute('aria-selected', String(active));
+      }
       const duration = Number.isFinite(audio.duration) ? audio.duration : 0;
       progress.disabled = duration <= 0;
       progress.max = String(duration || 1);
@@ -162,18 +349,33 @@ class AudioSeekMethods {
       if (!checking) run();
       return true;
     } });
+    const isEditableTarget = el => {
+      if (!(el instanceof Element)) return false;
+      return Boolean(el.closest('input:not([type="range"]), textarea, select, [contenteditable="true"], .cm-editor, .modal-container, .prompt, .suggestion-container'));
+    };
+    const isActiveAudioLeaf = () => {
+      if (!lastContainer?.isConnected) return false;
+      const activeEl = this.app.workspace.getMostRecentLeaf?.()?.view?.containerEl;
+      return !activeEl || activeEl === lastContainer || activeEl.contains(lastContainer) || lastContainer.contains(activeEl);
+    };
     // 使用单一键盘入口, 不再同时注册默认快捷键, 避免一次触发两遍。
     this.registerDomEvent(window, 'keydown', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.isComposing) return;
       const key = ({ MediaTrackPrevious: 'F7', MediaTrackNext: 'F9', MediaPlayPause: 'F8', AudioTrackPrevious: 'F7', AudioTrackNext: 'F9' })[event.key] || event.key;
       const localKey = [' ', 'ArrowLeft', 'ArrowRight'].includes(key);
-      if (localKey && (!audioKeyboardActive || !lastContainer?.isConnected || floating.hidden)) return;
-      if (!localKey && !['F7', 'F8', 'F9'].includes(key)) return;
+      if (localKey) {
+        if (!lastContainer?.isConnected || floating.hidden) return;
+        if (!audioKeyboardActive && !isActiveAudioLeaf()) return;
+        if (isEditableTarget(event.target) || isEditableTarget(document.activeElement)) return;
+      } else if (!['F7', 'F8', 'F9'].includes(key)) {
+        return;
+      }
       if (!targetAudio()) return;
       this.audioControlDiagnostics.lastKey = event.key;
       event.preventDefault();
       event.stopImmediatePropagation();
       if (key === 'F8' || key === ' ') { if (!event.repeat) togglePlayback(); }
+      else if (this.hasAudioSyncForContainer?.(lastContainer)) { void this.audioSyncStep?.(lastContainer, key === 'F7' || key === 'ArrowLeft' ? -1 : 1); }
       else seek(key === 'F7' || key === 'ArrowLeft' ? -5 : 5);
     }, true);
     // Mac 媒体键通过系统媒体会话接入, 不要求焦点位于播放器。
@@ -203,21 +405,24 @@ class AudioSeekMethods {
     };
     const onAudioState = event => {
       if (event.target !== lastAudio) return;
-      if (event.type === 'play') wantsPlayback = true;
-      if (event.type === 'pause' && event.target.isConnected && !recoveringAudio) wantsPlayback = false;
-      if (event.type === 'ended') wantsPlayback = false;
+      if (event.type === 'play') { pauseOtherAudios(event.target); wantsPlayback = true; event.target.playbackRate = playbackRate; }
+      if (event.type === 'pause' && event.target.isConnected && !recoveringAudio) { wantsPlayback = false; savePosition(event.target, lastContainer, true); }
+      if (event.type === 'ended') { wantsPlayback = false; savePosition(event.target, lastContainer, true); }
+      if (event.type === 'seeked') savePosition(event.target, lastContainer, true);
+      if (event.type === 'timeupdate') savePosition(event.target, lastContainer, false);
       if (event.target.currentTime > 0) lastPosition = event.target.currentTime;
       syncSession(event.target);
+      void this.handleAudioSyncTimeUpdate?.(event.target, lastContainer);
       // 原生播放器及宿主可能在播放事件中重设媒体会话, 在其后恢复控制入口。
       if (event.type === 'play') { bind(); queueMicrotask(bind); }
     };
     const watchAudio = audio => {
       if (watched.has(audio)) return;
       watched.add(audio);
-      for (const type of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'durationchange']) audio.addEventListener(type, onAudioState);
+      for (const type of ['play', 'pause', 'ended', 'timeupdate', 'seeked', 'loadedmetadata', 'durationchange']) audio.addEventListener(type, onAudioState);
     };
     this.registerDomEvent(document, 'play', event => {
-      if (isNoteAudio(event.target)) { remember(event.target); syncSession(event.target); bind(); queueMicrotask(bind); }
+      if (isNoteAudio(event.target)) { pauseOtherAudios(event.target); remember(event.target); syncSession(event.target); bind(); queueMicrotask(bind); }
     }, true);
     for (const type of ['pointerdown', 'focusin']) this.registerDomEvent(document, type, event => {
       const audio = event.composedPath().find(isNoteAudio);
@@ -251,7 +456,7 @@ class AudioSeekMethods {
       if (lastAudio.parentElement === audioDock) {
         const replacement = [...lastContainer.querySelectorAll('audio[controls]')]
           .find(audio => audio !== lastAudio && audio.getAttribute('src') === lastSource);
-        if (replacement) { lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
+        if (replacement) { replacement.pause(); lastAudioParent = replacement.parentElement; replacement.replaceWith(lastAudio); }
       }
     };
     audioObserver = new MutationObserver(records => {
@@ -267,6 +472,7 @@ class AudioSeekMethods {
     if (initialAudio) { bind(); syncSession(initialAudio); }
     syncAudioObserver();
     this.register(() => {
+      if (lastAudio) savePosition(lastAudio, lastContainer, true);
       audioObserver.disconnect();
       paneObserver.disconnect();
       floating.remove();
@@ -276,7 +482,7 @@ class AudioSeekMethods {
         if (lastAudioParent) lastAudioParent.appendChild(lastAudio);
       }
       audioDock.remove();
-      for (const audio of watched) for (const type of ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'durationchange']) audio.removeEventListener(type, onAudioState);
+      for (const audio of watched) for (const type of ['play', 'pause', 'ended', 'timeupdate', 'seeked', 'loadedmetadata', 'durationchange']) audio.removeEventListener(type, onAudioState);
       if (!bound) return;
       for (const action of Object.keys(handlers)) {
         try { session.setActionHandler(action, null); } catch (_) {}

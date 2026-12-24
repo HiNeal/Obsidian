@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/10. 推翻旧说/Why fairy tales are really scary tales/audio/Why fairy tales are really scary tales.mp3]]
-
 Some people think that ==fairy== ==tales== are just stories to ==amuse== children, but their universal and ==enduring== appeal may <u>be due to</u> more serious reasons.
 
 People of every culture tell each other fairy tales but the same story often takes a variety of forms in different parts of the world. In the story of Little Red Riding Hood that European children are familiar with, a young girl on the way to see her grandmother meets a wolf and tells him where she is going. The wolf runs on ahead and ==disposes== of the grandmother, then gets into bed <u>dressed in</u> the grandmother's clothes to wait for Little Red Riding Hood. You may think you know the story – but which ==version==? In some versions, the wolf swallows up the grandmother, while in others it locks her in a ==cupboard==. In some stories Red Riding Hood gets the better of the wolf <u>on her own</u>, while in others a hunter or a woodcutter hears her cries and comes to her rescue.

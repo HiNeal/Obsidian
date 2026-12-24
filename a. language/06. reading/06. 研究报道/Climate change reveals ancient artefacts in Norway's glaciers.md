@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/06. 研究报道/Climate change reveals ancient artefacts in Norway's glaciers/audio/Climate change reveals ancient artefacts in Norway's glaciers.mp3]]
-
 A   <u>Well above</u> the ==treeline== in Norway's highest mountains, ancient fields of ice are ==shrinking== as Earth's climate warms. As the ice has ==vanished==, it has been <u>giving up</u> the ==treasures== it has ==preserved== <u>in cold ==storage==</u> for the last 6,000 years - ==items== such as ancient ==arrows== and skis from Viking Age* traders. And those ==artefacts== have <u>provided</u> archaeologists <u>with</u> some surprising <u>insights into</u> how ancient Norwegians <u>made their livings</u>
 
 B <u>Organic materials</u> like ==textiles== and ==hides== are relatively rare finds at archaeological sites. This is because unless they' re <u>protected from</u> the ==microorganisms== that cause ==decay==, they <u>tend not to</u> last long. Extreme cold is one reliable way to keep artefacts relatively fresh for a few thousand years, but once <u>thawed out</u>, these materials experience ==degradation== relatively ==swiftly==.

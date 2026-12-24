@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/The thylacine/audio/The thylacine.mp3]]
-
 The ==extinct== thylacine, also <u>known as</u> the Tasmanian tiger, was a ==marsupial==* that ==bore== a ==superficial== ==resemblance== to a dog. Its most ==distinguishing== feature was the 13-19 dark brown ==stripes== over its back, beginning at the ==rear== of the body and extending onto the tail. The thylacine's average nose to tail length for adult males was 162.6 cm, compared to 153.7 cm for females.
 
 The thylacine <u>appeared to</u> occupy most types of ==terrain== except dense rainforest, with open ==eucalyptus== forest thought to be its ==prime== habitat. ==In terms of== feeding, it was ==exclusively== ==carnivorous==, and its stomach was ==muscular== with an ability to ==distend== so that it could eat <u>large amounts of</u> food at one time, probably an ==adaptation== to ==compensate== for long periods when hunting was ==unsuccessful== and food ==scarce==. The thylacine was not a fast runner and probably caught its prey by ==exhausting== it during a long ==pursuit==. During long-distance chases, thylacines were likely to have <u>relied more on</u> ==scent== than any other sense. They ==emerged== to hunt during the evening, night and early morning and <u>tended to</u> ==retreat== to the hills and forest for ==shelter== during the day. Despite the common name 'tiger', the thylacine had a shy, nervous ==temperament==. Although mainly ==nocturnal==, it was ==sighted== moving during the day and some ==individuals== were even recorded ==basking== in the sun.

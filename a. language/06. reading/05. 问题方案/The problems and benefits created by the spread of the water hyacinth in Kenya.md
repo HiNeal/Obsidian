@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/The problems and benefits created by the spread of the water hyacinth in Kenya/audio/The problems and benefits created by the spread of the water hyacinth in Kenya.mp3]]
-
 Water hyacinth (Eichhornia crassipes), an ==aquatic== plant <u>native to</u> South America, first appeared in countries in Africa in the early 1900s. Scientists there called it the 'world's worst <u>aquatic ==weed==</u>', after it spread from the <u>southernmost ==tip==</u> of Africa in the early 1900s and started ==obstructing== major <u>dams and rivers</u>.
 
 In east Africa the plant arrived with Belgian ==colonists== in Rwanda, who <u>liked the look of</u> its ==glossy== leaves and ==delicate== purple flowers floating in their ==ponds==. But by the 1980s, it had 'escaped' out of the country ==via== the Kagera river and <u>made its way downstream to</u> Lake Victoria. There, with no <u>natural ==predators==</u> and perfect temperature conditions, the plant began spreading in the open water, blocking fishing routes and providing a new habitat for disease-carrying mosquitoes.

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/09. 作品评价/Building the skyline/audio/Building the skyline.mp3]]
-
 Building the ==Skyline==: The Birth and Growth of Manhattan's Skyscrapers
 
 *Katharine L. Shester reviews a book by Jason Barr about the ==development== of New York City*

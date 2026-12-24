@@ -28,13 +28,14 @@ const { PromoteMethods } = require("./features/promote");
 const { TableSessionMethods } = require("./features/tableSession");
 const { LibraryMethods } = require("./features/library");
 const { ReadingWordMethods } = require("./features/readingWords");
-const { TooltipMethods } = require("./features/tooltip");
+const { TooltipMethods, sentenceAround } = require("./features/tooltip");
 const { ReadingAudioMethods } = require("./features/readingAudio");
 const { HighlightVisibilityMethods } = require("./features/highlightVisibility");
 const { ScoreSortMethods } = require("./features/scoreSort");
 const { TableScoreEditMethods } = require("./features/tableScoreEdit");
 const { DoubleClickHighlightMethods } = require("./features/doubleClickHighlight");
 const { AudioSeekMethods } = require("./features/audioSeek");
+const { AudioSyncMethods } = require("./features/audioSync");
 const TableSoundPlugin = require("../audio/plugin");
 
 class HighlightDecomposePlugin extends Plugin {
@@ -79,6 +80,7 @@ class HighlightDecomposePlugin extends Plugin {
     this.setupPromoteButton();
     this.setupDoubleClickHighlight();
     this.setupAudioSeek();
+    this.setupAudioSync();
     this.setupReadingWords();
     this.setupHighlightVisibility();
     this.setupScoreSortAction();
@@ -99,8 +101,9 @@ class HighlightDecomposePlugin extends Plugin {
           await this.ensureIndex(file);
           for (const mark of el.querySelectorAll("mark, u")) {
             if (mark.closest("table, pre, code, .internal-embed") || mark.dataset.hdPara) continue;
-            mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, "", true));
+            mark.classList.toggle("hd-plain-highlight", !this.lookup(mark.textContent || "", ctx.sourcePath, sentenceAround(mark), true));
           }
+          await this.bindAudioSyncSentences(el, ctx.sourcePath);
         }
         return;
       }
@@ -123,6 +126,11 @@ class HighlightDecomposePlugin extends Plugin {
         question,
         slotMap ? (name) => Boolean(slotMap.get(name)?.length) : null,
       );
+      await this.ensureIndex(file);
+      if (!this.unloading && this.readingRenderVersions.get(el) === version) {
+        this.markPlainUnderlines(el, ctx.sourcePath);
+        await this.bindAudioSyncSentences(el, ctx.sourcePath);
+      }
     });
     this.app.workspace.onLayoutReady(() => {
       this.loadLibraries().then(() => Promise.all(this.app.workspace.getLeavesOfType("markdown")
@@ -139,7 +147,7 @@ class HighlightDecomposePlugin extends Plugin {
     let scanAll = false;
     let forceAll = false;
     let dirtyTables = new Set();
-    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip";
+    const OWN_MUTATION_SELECTOR = ".audio-playback-btn, .hd-promote, .hd-slot-display, .hd-sense-lead, .hd-meaning-pos, .hd-br-space, .hd-mobile-meaning, .hd-floating-audio, .hd-score-badge, .mc-table-study, .hd-tooltip, .hd-sync-sent";
     const isOwnNode = (node) => node?.nodeType === 1 && Boolean(node.matches?.(OWN_MUTATION_SELECTOR));
     const tableSignature = (table, path, settings) =>
       `${path}\0${settings.vocabColumn1 || ""}\0${settings.vocabColumn2 || ""}\0${settings.vocabColumn3 || ""}\0${settings.sortTablesByScore ? "1" : "0"}\0${table.rows?.length || 0}\0${table.rows?.[0]?.cells?.length || 0}`;
@@ -421,6 +429,7 @@ class HighlightDecomposePlugin extends Plugin {
       delete t._hdMarkSig;
     });
     document.querySelectorAll(".hd-passage-phrase").forEach(span => span.replaceWith(...span.childNodes));
+    document.querySelectorAll(".hd-sync-sent").forEach(span => span.replaceWith(...span.childNodes));
     document.querySelectorAll("[data-hd-excluded]").forEach((el) => el.removeAttribute("data-hd-excluded"));
     document.querySelectorAll(".hd-decomp-table").forEach((t) => t.classList.remove("hd-decomp-table"));
     document.querySelectorAll(".hd-column-table").forEach((t) => {
@@ -470,6 +479,6 @@ class HighlightDecomposePlugin extends Plugin {
   }
 }
 
-installMixins(HighlightDecomposePlugin, AudioSeekMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
+installMixins(HighlightDecomposePlugin, AudioSeekMethods, AudioSyncMethods, DoubleClickHighlightMethods, PromoteMethods, TableSessionMethods, LibraryMethods, ReadingWordMethods, TooltipMethods, ReadingAudioMethods, HighlightVisibilityMethods, ScoreSortMethods, TableScoreEditMethods);
 
 module.exports = HighlightDecomposePlugin;

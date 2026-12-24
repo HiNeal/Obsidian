@@ -1,0 +1,362 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.26,
+    "text": "Hi, Jamie.",
+    "p": "Eleanor: Hi, Jamie. I've just been reading this book about eyewi"
+  },
+  {
+    "start": 1.62,
+    "end": 5.34,
+    "text": "I've just been reading this book about eyewitness testimonies.",
+    "p": "Eleanor: Hi, Jamie. I've just been reading this book about eyewi"
+  },
+  {
+    "start": 5.64,
+    "end": 15.04,
+    "text": "It really goes into how much we can actually rely on what the people who witness crimes actually say and what things influence eyewitness reliability.",
+    "p": "Eleanor: Hi, Jamie. I've just been reading this book about eyewi"
+  },
+  {
+    "start": 15.8,
+    "end": 18.84,
+    "text": "Oh, I've read a couple of case studies on that too.",
+    "p": "Jamie: Oh, I've read a couple of case studies on that too. Can w"
+  },
+  {
+    "start": 19.2,
+    "end": 20.6,
+    "text": "Can we compare notes?",
+    "p": "Jamie: Oh, I've read a couple of case studies on that too. Can w"
+  },
+  {
+    "start": 20.6,
+    "end": 21.52,
+    "text": "Good idea.",
+    "p": "Eleanor: Good idea. It's fascinating to learn that eyewitness id"
+  },
+  {
+    "start": 22.08,
+    "end": 30.14,
+    "text": "It's fascinating to learn that eyewitness identification is such compelling evidence in both civil and criminal trials.",
+    "p": "Eleanor: Good idea. It's fascinating to learn that eyewitness id"
+  },
+  {
+    "start": 30.44,
+    "end": 34.18,
+    "text": "You mean if a witness says something, generally they're believed?",
+    "p": "Jamie: You mean if a witness says something, generally they're b"
+  },
+  {
+    "start": 34.38,
+    "end": 49.3,
+    "text": "And reading between the lines, I'd say that when a witness gives evidence in a very self-assured way, everyone takes them at their word, whether they're a doctor who speaks with an assumed authority or the average person in the street.",
+    "p": "Eleanor: And reading between the lines, I'd say that when a witn"
+  },
+  {
+    "start": 49.56,
+    "end": 52.4,
+    "text": "It doesn't seem to matter as much as their manner.",
+    "p": "Eleanor: And reading between the lines, I'd say that when a witn"
+  },
+  {
+    "start": 52.86,
+    "end": 53.18,
+    "text": "Right.",
+    "p": "Jamie: Right. So is that textbook worth reading?"
+  },
+  {
+    "start": 53.62,
+    "end": 56.0,
+    "text": "So is that textbook worth reading?",
+    "p": "Jamie: Right. So is that textbook worth reading?"
+  },
+  {
+    "start": 56.3,
+    "end": 60.64,
+    "text": "Yes, it's a good book, divided into user-friendly sections.",
+    "p": "Eleanor: Yes, it's a good book, divided into user-friendly secti"
+  },
+  {
+    "start": 61.22,
+    "end": 65.54,
+    "text": "It refers to case studies, and the conclusions are clearly underlined.",
+    "p": "Eleanor: Yes, it's a good book, divided into user-friendly secti"
+  },
+  {
+    "start": 65.88,
+    "end": 69.74,
+    "text": "But actually, some of the cases are more than ten years old now.",
+    "p": "Eleanor: Yes, it's a good book, divided into user-friendly secti"
+  },
+  {
+    "start": 69.74,
+    "end": 74.18,
+    "text": "Well, it's the same problem with the survey reports our tutor gave us.",
+    "p": "Jamie: Well, it's the same problem with the survey reports our t"
+  },
+  {
+    "start": 74.56,
+    "end": 77.72,
+    "text": "But at least they draw on a representative sample.",
+    "p": "Jamie: Well, it's the same problem with the survey reports our t"
+  },
+  {
+    "start": 77.86,
+    "end": 78.56,
+    "text": "That's good.",
+    "p": "Eleanor: That's good."
+  },
+  {
+    "start": 78.88,
+    "end": 83.2,
+    "text": "All the books point out that eyewitness statements are very often unreliable.",
+    "p": "Jamie: All the books point out that eyewitness statements are ve"
+  },
+  {
+    "start": 83.38,
+    "end": 89.2,
+    "text": "But there can be good reasons for that, like an incident may happen at night in the dark.",
+    "p": "Eleanor: But there can be good reasons for that, like an inciden"
+  },
+  {
+    "start": 89.2,
+    "end": 91.56,
+    "text": "Or it happens some way away.",
+    "p": "Eleanor: Or it happens some way away. But it's the fact that it "
+  },
+  {
+    "start": 91.96,
+    "end": 98.52,
+    "text": "But it's the fact that it can happen in just a split second that makes the witness's account so unreliable.",
+    "p": "Eleanor: Or it happens some way away. But it's the fact that it "
+  },
+  {
+    "start": 98.78,
+    "end": 101.8,
+    "text": "That point's made very strongly in what I've read, too.",
+    "p": "Jamie: That point's made very strongly in what I've read, too."
+  },
+  {
+    "start": 102.24,
+    "end": 102.62,
+    "text": "Yeah.",
+    "p": "Eleanor: Yeah."
+  },
+  {
+    "start": 103.22,
+    "end": 106.26,
+    "text": "Have you read anything about photo identifications?",
+    "p": "Jamie: Have you read anything about photo identifications?"
+  },
+  {
+    "start": 106.26,
+    "end": 114.14,
+    "text": "Yes, about the procedure and the reliability of witnesses looking at photos of different people and picking out the suspect.",
+    "p": "Eleanor: Yes, about the procedure and the reliability of witness"
+  },
+  {
+    "start": 114.56,
+    "end": 123.0,
+    "text": "The case studies all clearly show how easy it is to sway a witness's choice of photo, even just by the flicker of an eye.",
+    "p": "Eleanor: Yes, about the procedure and the reliability of witness"
+  },
+  {
+    "start": 123.32,
+    "end": 126.14,
+    "text": "But steps have been taken now to avoid this happening.",
+    "p": "Eleanor: Yes, about the procedure and the reliability of witness"
+  },
+  {
+    "start": 126.5,
+    "end": 129.68,
+    "text": "And are the witnesses told exactly what they have to do?",
+    "p": "Jamie: And are the witnesses told exactly what they have to do?"
+  },
+  {
+    "start": 129.68,
+    "end": 130.48,
+    "text": "Mostly.",
+    "p": "Eleanor: Mostly. But the trouble is, most people focus on the ph"
+  },
+  {
+    "start": 130.84,
+    "end": 141.12,
+    "text": "But the trouble is, most people focus on the photos and choose the most likely suspect from the bunch and forget about the actual incident and who they saw at the time.",
+    "p": "Eleanor: Mostly. But the trouble is, most people focus on the ph"
+  },
+  {
+    "start": 141.44,
+    "end": 144.38,
+    "text": "And I read something about a naive observer.",
+    "p": "Jamie: And I read something about a naive observer. Do you know "
+  },
+  {
+    "start": 144.64,
+    "end": 145.72,
+    "text": "Do you know what that is?",
+    "p": "Jamie: And I read something about a naive observer. Do you know "
+  },
+  {
+    "start": 145.96,
+    "end": 148.98,
+    "text": "Is it a witness who's never been in a court before?",
+    "p": "Jamie: And I read something about a naive observer. Do you know "
+  },
+  {
+    "start": 149.4,
+    "end": 157.78,
+    "text": "Oh, I understood it to mean someone who's had nothing to do with the event, and they're asked to look at the photos and pick out the potential suspect.",
+    "p": "Eleanor: Oh, I understood it to mean someone who's had nothing t"
+  },
+  {
+    "start": 157.78,
+    "end": 158.94,
+    "text": "That figures.",
+    "p": "Jamie: That figures. Then they can see if the photos are a good "
+  },
+  {
+    "start": 159.26,
+    "end": 164.6,
+    "text": "Then they can see if the photos are a good set and make sure one person doesn't stand out.",
+    "p": "Jamie: That figures. Then they can see if the photos are a good "
+  },
+  {
+    "start": 165.26,
+    "end": 171.52,
+    "text": "Another thing I read was that witnesses don't like to change their minds once they've made a particular statement.",
+    "p": "Jamie: Another thing I read was that witnesses don't like to cha"
+  },
+  {
+    "start": 172.12,
+    "end": 178.44,
+    "text": "I thought people might worry about the fact that they told a lie in court and think they might be punished in some way.",
+    "p": "Jamie: Another thing I read was that witnesses don't like to cha"
+  },
+  {
+    "start": 178.58,
+    "end": 183.48,
+    "text": "But it's simply that they're afraid of seeming unintelligent or lightweight.",
+    "p": "Jamie: Another thing I read was that witnesses don't like to cha"
+  },
+  {
+    "start": 183.48,
+    "end": 184.22,
+    "text": "Yeah.",
+    "p": "Eleanor: Yeah. People are reluctant to lose face. Imagine if a c"
+  },
+  {
+    "start": 184.6,
+    "end": 187.04,
+    "text": "People are reluctant to lose face.",
+    "p": "Eleanor: Yeah. People are reluctant to lose face. Imagine if a c"
+  },
+  {
+    "start": 187.76,
+    "end": 193.86,
+    "text": "Imagine if a case had been going on for weeks and you suddenly realized you'd got something wrong right at the beginning.",
+    "p": "Eleanor: Yeah. People are reluctant to lose face. Imagine if a c"
+  },
+  {
+    "start": 194.36,
+    "end": 204.56,
+    "text": "Changing the topic slightly, can I just check with you what you've understood about the problems of interviewing child witnesses when they've witnessed, for example, a robbery?",
+    "p": "Jamie: Changing the topic slightly, can I just check with you wh"
+  },
+  {
+    "start": 204.56,
+    "end": 205.38,
+    "text": "Yes.",
+    "p": "Eleanor: Yes. Did you get the handout about the stages that shou"
+  },
+  {
+    "start": 205.78,
+    "end": 210.0,
+    "text": "Did you get the handout about the stages that should be followed when children are interviewed?",
+    "p": "Eleanor: Yes. Did you get the handout about the stages that shou"
+  },
+  {
+    "start": 210.32,
+    "end": 210.88,
+    "text": "Yes.",
+    "p": "Jamie: Yes. The rapport stage, when a relationship between the c"
+  },
+  {
+    "start": 211.12,
+    "end": 217.7,
+    "text": "The rapport stage, when a relationship between the child and the interviewer is built up, seems to be crucial.",
+    "p": "Jamie: Yes. The rapport stage, when a relationship between the c"
+  },
+  {
+    "start": 217.7,
+    "end": 222.0,
+    "text": "But many children fail to say anything that provides any real information.",
+    "p": "Eleanor: But many children fail to say anything that provides an"
+  },
+  {
+    "start": 222.48,
+    "end": 228.42,
+    "text": "It must be hard for them not to feel a bit scared about being in a formal setting like a court building.",
+    "p": "Eleanor: But many children fail to say anything that provides an"
+  },
+  {
+    "start": 228.98,
+    "end": 236.6,
+    "text": "Still, it's a good lead-in to open-ended questions where the interviewer carefully sticks to their prepared questions in order to remain neutral.",
+    "p": "Eleanor: But many children fail to say anything that provides an"
+  },
+  {
+    "start": 236.6,
+    "end": 247.78,
+    "text": "I can see the point of that, but the handout discusses the issue of children simply not understanding the specialist language used, so the whole interview just gets more puzzling for them.",
+    "p": "Jamie: I can see the point of that, but the handout discusses th"
+  },
+  {
+    "start": 248.2,
+    "end": 253.08,
+    "text": "I think the stage called closed questions is easier for children to handle.",
+    "p": "Jamie: I can see the point of that, but the handout discusses th"
+  },
+  {
+    "start": 253.36,
+    "end": 255.76,
+    "text": "They just have to answer yes or no.",
+    "p": "Jamie: I can see the point of that, but the handout discusses th"
+  },
+  {
+    "start": 256.02,
+    "end": 265.12,
+    "text": "But everything's not so clear cut in a child's world, and abstract concepts such as honesty haven't been fully grasped by young children.",
+    "p": "Eleanor: But everything's not so clear cut in a child's world, a"
+  },
+  {
+    "start": 265.12,
+    "end": 267.16,
+    "text": "You mean they make things up?",
+    "p": "Jamie: You mean they make things up?"
+  },
+  {
+    "start": 267.46,
+    "end": 268.1,
+    "text": "Apparently.",
+    "p": "Eleanor: Apparently. And in the final stage, closure, where the "
+  },
+  {
+    "start": 268.6,
+    "end": 280.56,
+    "text": "And in the final stage, closure, where the interviewer has to check anything that hasn't been made clear to them by repeating previous questions, children often become suspicious of the questioner.",
+    "p": "Eleanor: Apparently. And in the final stage, closure, where the "
+  },
+  {
+    "start": 280.74,
+    "end": 284.92,
+    "text": "It must require lots of training to be able to interview children successfully.",
+    "p": "Jamie: It must require lots of training to be able to interview "
+  },
+  {
+    "start": 285.26,
+    "end": 286.34,
+    "text": "Yes, I think...",
+    "p": "Eleanor: Yes, I think..."
+  }
+]

@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/A new role for livestock guard dogs/audio/A new role for livestock guard dogs.mp3]]
-
 _Livestock guard dogs, ==traditionally== used to protect farm animals from predators, are now being used to protect the predators themselves_
 
 A    For thousands of years, livestock guard dogs <u>worked alongside</u> shepherds to protect their sheep, goats and cattle from ==predators== such as wolves and bears. But in the 19th and 20th centuries, when such predators were largely ==exterminated==, most guard dogs lost their jobs. In recent years, however, as <u>increased efforts have been made to</u> protect wild animals, predators have become more widespread again. As a result, farmers once more need to protect their livestock, and guard dogs are <u>enjoying an unexpected ==revival==</u>.

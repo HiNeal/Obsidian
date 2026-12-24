@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/The return of the huarango/audio/The return of the huarango.mp3]]
-
 The ==arid== ==valleys== of southern Peru are welcoming <u>the return of</u> a native plant.
 
 The south coast of Peru is a narrow, 2,000-kilometre-long <u>strip of desert</u> <u>squeezed between</u> the Andes and the Pacific Ocean. It is also one of the most ==fragile== ==ecosystems== on Earth. It <u>hardly ever</u> rains there, and the only ==year-round== source of water is located tens of metres <u>below the surface</u>. <u>This is why</u> the huarango tree <u>is so suited to</u> life there: it has the longest roots of any tree in the world. They <u>==stretch== down</u> 50–80 metres and, <u>as well as</u> <u>sucking up</u> water for the tree, they bring it into the higher subsoil, creating a water source for other plant life.

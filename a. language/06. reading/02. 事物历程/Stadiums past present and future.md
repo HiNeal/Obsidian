@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/02. 事物历程/Stadiums past present and future/audio/Stadiums past present and future.mp3]]
-
 ==Stadiums== are among the oldest forms of urban ==architecture==: ==vast== stadiums where the public could watch sporting events were <u>at the centre of</u> western city life <u>as far back as</u> the ancient Greek and Roman Empires, well before the construction of the great ==medieval== cathedrals and the grand 19th- and 20th-century railway stations which ==dominated== urban skylines in later eras.
 
 Today, however, stadiums are regarded with growing ==scepticism==. Construction costs can soar above £1 billion, and stadiums finished for major events such as the Olympic Games or the FIFA World Cup have ==notably== <u>fallen into</u> ==disuse== and ==disrepair==.

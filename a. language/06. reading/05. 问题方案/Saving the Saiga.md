@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/05. 问题方案/Saving the Saiga/audio/Saving the Saiga.mp3]]
-
 The saiga, <u>a species of</u> ==antelope== <u>native to</u> Central Asia, once ==roamed== the <u>==vast== grasslands</u> of this region <u>in enormous herds</u>, many millions strong. ==Regrettably==, such <u>spectacular sights</u> are <u>a thing of the past</u>. Today, the saiga <u>is largely ==confined== to</u> a single country: Kazakhstan. This country <u>is ==estimated== to</u> <u>be home to</u> <u>well over</u> 90% of the global saiga ==population==, with Russia, Mongolia and Uzbekistan <u>accounting for</u> the rest.
 
 The saiga <u>is perfectly adapted to</u> the <u>tough conditions</u> of the <u>remote ==wilderness==</u> of the ==steppes== of Central Asia. One such adaptation is its ==bizarre== ==bulbous== nose, which <u>enables</u> the animal <u>to</u> survive the extreme seasonal <u>temperature ==swings==</u> of the region. The ==swollen== ==nostrils== of the nose <u>serve several purposes</u>: they <u>filter out</u> dust and cool the blood during hot, dry summers, and they warm the cold air before it enters the saiga's lungs in winter. Other seasonal adaptations include a heavy winter coat that the saiga ==sheds== when the weather <u>warms up</u>.

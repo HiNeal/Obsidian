@@ -122,6 +122,16 @@ body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .c
   text-decoration: none !important;
 }
 
+/* 隐藏高亮时, 鼠标悬停展示卡片的同时恢复对应范围的高亮底色（不改动 padding 以避免文字抖动）。 */
+body .hd-highlight-hidden.hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight, u).hd-reading-active:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *),
+body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight, u).hd-reading-active:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
+  background-color: var(--hd-reading-active-bg, var(--text-highlight-bg)) !important;
+  box-shadow: 0 0 0 2px var(--hd-reading-active-bg, var(--text-highlight-bg)) !important;
+  border-radius: var(--radius-s) !important;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .hd-current-sense {
   margin-bottom: 6px;
   color: var(--text-muted);
@@ -579,10 +589,12 @@ body .cm-s-obsidian span.hd-slot-word.hd-slot-no-table:hover {
 body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word, span.hd-slot-word) {
   background-color: transparent !important;
 }
-body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-has-table:hover, span.hd-slot-word.hd-slot-has-table:hover) {
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-has-table:hover, span.hd-slot-word.hd-slot-has-table:hover),
+body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-has-table, span.hd-slot-word.hd-slot-has-table):is(:hover, .hd-reading-active) {
   background-color: rgba(74, 174, 120, 0.22) !important;
 }
-body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-no-table:hover, span.hd-slot-word.hd-slot-no-table:hover) {
+body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-no-table:hover, span.hd-slot-word.hd-slot-no-table:hover),
+body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word.hd-slot-no-table, span.hd-slot-word.hd-slot-no-table):is(:hover, .hd-reading-active) {
   background-color: color-mix(in srgb, var(--hd-sense-lead) 22%, transparent) !important;
 }
 body .hd-tooltip.hd-tooltip:has(.hd-slot-card) {
@@ -779,10 +791,97 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
   cursor: pointer;
 }
 .hd-floating-audio button:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
-.hd-floating-audio button svg { width: 19px; height: 19px; stroke-width: 1.8; }
+.hd-floating-audio button svg { width: 19px; height: 19px; stroke-width: 1.8; transition: transform 140ms ease; }
+.hd-floating-audio button.hd-floating-audio-locate:hover { color: var(--interactive-accent); }
+.hd-floating-audio button.hd-floating-audio-locate:active svg { transform: scale(0.86); }
 .hd-floating-audio button.hd-floating-audio-toggle { background: var(--interactive-accent); color: var(--text-on-accent); }
 .hd-floating-audio button.hd-floating-audio-toggle:hover { background: var(--interactive-accent-hover); }
-.hd-floating-audio input[type="range"] { width: 160px; min-width: 50px; margin: 0; }
+.hd-floating-audio .hd-floating-audio-sync[hidden] { display: none; }
+.hd-floating-audio button.hd-floating-audio-pill {
+  width: auto;
+  min-width: 38px;
+  padding: 0 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.hd-floating-audio button.is-active {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+.hd-floating-audio-rate-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.hd-floating-audio-rate-menu {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px) scale(0.95);
+  opacity: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 68px;
+  padding: 5px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  background: var(--background-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .2);
+  transition: opacity 150ms ease, transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  z-index: 1010;
+}
+.hd-floating-audio-rate-menu.is-open {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0) scale(1);
+  pointer-events: auto;
+}
+.hd-floating-audio button.hd-floating-audio-rate-opt {
+  width: 100%;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-normal);
+}
+.hd-floating-audio button.hd-floating-audio-rate-opt.is-selected {
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+}
+.hd-sync-sent {
+  border-radius: var(--radius-s);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color 140ms ease, box-shadow 140ms ease;
+}
+body.hd-sync-cmd .markdown-preview-view .hd-sync-sent {
+  cursor: pointer;
+}
+body.hd-sync-cmd .markdown-preview-view .hd-sync-sent:not(.hd-sync-playing):hover {
+  background-color: rgba(29, 78, 216, 0.16);
+}
+.hd-sync-sent.hd-sync-playing {
+  background-color: rgba(29, 78, 216, 0.32);
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.32);
+}
+.hd-floating-audio input[type="range"] { width: clamp(220px, 34vw, 420px); flex: 1 1 260px; min-width: 100px; margin: 0; }
+.hd-floating-audio input[type="range"]::-webkit-slider-thumb {
+  width: 18px !important;
+  height: 18px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.28), 0 0 1px rgba(0, 0, 0, 0.16);
+}
+.hd-floating-audio input[type="range"]::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.34), 0 0 1px rgba(0, 0, 0, 0.2);
+}
 .hd-floating-audio-time {
   white-space: nowrap;
   font-size: var(--font-ui-smaller);

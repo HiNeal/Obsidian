@@ -1,7 +1,5 @@
 # 原文
 
-![[20. resource/06. reading/04. 分项说明/Roman shipbuilding and navigation/audio/Roman shipbuilding and navigation.mp3]]
-
 Shipbuilding today <u>is based on</u> science and ships are built using computers and ==sophisticated== tools. Shipbuilding in ancient Rome, however, <u>was more of</u> an art relying on ==estimation==, ==inherited== techniques and personal experience. The Romans were not traditionally ==sailors== but mostly land-based people, who learned to build ships from the people that they conquered, ==namely== the Greeks and the Egyptians.
 
 ==Warships== were built to be ==lightweight== and very speedy. They had to be able to ==sail== near the ==coast==, <u>which is why</u> they had no ==ballast== or excess load and were built with a long, narrow hull. They did not ==sink== when damaged and often would lie ==crippled== on the sea's surface following ==naval== battles. They had a ==bronze== ==battering== ==ram==, which was used to ==pierce== the ==timber== hulls or break the ==oars== of enemy ==vessels==. Warships used both wind (==sails==) and human power (==oarsmen==) and were therefore very fast. Eventually, Rome's navy became the largest and most powerful in the Mediterranean, and the Romans had control over <u>what they therefore called</u> Mare Nostrum meaning 'our sea'.
