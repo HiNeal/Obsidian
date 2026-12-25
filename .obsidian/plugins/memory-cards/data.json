@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
+  "lastDeck": "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
   "recent": [
+    "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
+    "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
     "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
     "a. language/06. reading/06. 研究报道/How could multilingualism benefit India's poorest schoolchildren.md",
     "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
-    "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md",
-    "a. language/02. word/a. 雅思词汇真经/17-法律法规.md",
-    "a. language/02. word/a. 雅思词汇真经/16-社会经济.md"
+    "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -998,6 +998,24 @@
         "tableKey": "[\"语块\",\"动作\",1]",
         "word": "hold on",
         "occurrence": 0
+      }
+    },
+    "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md": {
+      "progress": 212,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "explicitly",
+        "occurrence": 0
+      },
+      "tableProgress": {
+        "heading:单词": 91
+      },
+      "tableBookmarks": {
+        "heading:单词": {
+          "tableKey": "[\"单词\",\"单词\",1]",
+          "word": "filmography",
+          "occurrence": 0
+        }
       }
     }
   },

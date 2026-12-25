@@ -163,15 +163,29 @@ class AudioSyncMethods {
       this.audioSyncLastScroll = Date.now();
     }, { passive: true, capture: true });
 
-    // 阅读视图按住 Command 时显示手指定位样式，Command+单击立即跳播对应句子。
+    // 阅读视图仅在纯按住 Command（且无文本选区、未组合快捷键）时显示手指定位样式，Command+单击立即跳播对应句子。
     const setCmdHeld = held => {
       document.body.classList.toggle("hd-sync-cmd", Boolean(held));
     };
+    const hasSelection = () => {
+      const sel = window.getSelection();
+      return Boolean(sel && !sel.isCollapsed);
+    };
     this.registerDomEvent(window, "keydown", event => {
-      if (event.key === "Meta" || event.metaKey) setCmdHeld(true);
+      if (event.key === "Meta" && !event.ctrlKey && !event.altKey && !event.shiftKey && !hasSelection()) {
+        setCmdHeld(true);
+      } else {
+        setCmdHeld(false);
+      }
     });
     this.registerDomEvent(window, "keyup", event => {
       if (event.key === "Meta" || !event.metaKey) setCmdHeld(false);
+    });
+    this.registerDomEvent(window, "pointermove", event => {
+      if (document.body.classList.contains("hd-sync-cmd") && !event.metaKey) setCmdHeld(false);
+    }, { passive: true });
+    this.registerDomEvent(document, "selectionchange", () => {
+      if (document.body.classList.contains("hd-sync-cmd") && hasSelection()) setCmdHeld(false);
     });
     this.registerDomEvent(window, "blur", () => setCmdHeld(false));
     this.registerDomEvent(document, "visibilitychange", () => {
@@ -179,7 +193,10 @@ class AudioSyncMethods {
     });
 
     this.registerDomEvent(document, "click", event => {
-      if (!event.metaKey) return;
+      if (!event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) {
+        if (document.body.classList.contains("hd-sync-cmd") && !event.metaKey) setCmdHeld(false);
+        return;
+      }
       const target = event.target;
       if (!(target instanceof Element)) return;
       const preview = target.closest(".markdown-preview-view");

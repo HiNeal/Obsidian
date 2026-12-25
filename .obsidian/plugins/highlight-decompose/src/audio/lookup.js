@@ -38,18 +38,22 @@ function vaultPathExists(app, vaultPath) {
   if (app.vault.getAbstractFileByPath(vaultPath)) return true;
 
   const slash = vaultPath.lastIndexOf("/");
-  if (slash > 0) {
-    const dir = vaultPath.slice(0, slash);
-    const listed = dirListingCache.get(dir);
-    if (listed) return listed.has(vaultPath.normalize("NFC").toLowerCase());
-  }
+  const dir = slash > 0 ? vaultPath.slice(0, slash) : "";
+  const listed = dir ? dirListingCache.get(dir) : null;
+  const normKey = vaultPath.normalize("NFC").toLowerCase();
+  if (listed && listed.has(normKey)) return true;
 
   // MP3 files are deliberately excluded from the file explorer, so they do
-  // not appear in Vault.getFiles(). Use the desktop adapter as a fallback.
+  // not appear in Vault.getFiles(). Use the desktop adapter as a fallback
+  // (also catches newly sliced/generated mp3s after dirListingCache was populated).
   try {
     const adapter = app.vault.adapter;
     if (!adapter || typeof adapter.getFullPath !== "function") return false;
-    return require("fs").existsSync(adapter.getFullPath(vaultPath));
+    if (require("fs").existsSync(adapter.getFullPath(vaultPath))) {
+      if (listed) listed.add(normKey);
+      return true;
+    }
+    return false;
   } catch (e) {
     return false;
   }

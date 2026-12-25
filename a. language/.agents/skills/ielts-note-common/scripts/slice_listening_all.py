@@ -12,19 +12,20 @@ ROOT = S.ROOT
 LISTENING = ROOT / "05. listening"
 
 def sections():
-    """{笔记相对 05. listening 的路径(无 .md): [(词头, 意群)]}, 只取本篇 # 单词(含答案词表) / # 短语 表。"""
+    """{笔记相对 05. listening 的路径(无 .md): [(词头, 意群)]}, 支持 # 音频(# 单词/# 短语) 与 # 原文(# 语块)。"""
     out = {}
     for note in sorted(LISTENING.rglob("*.md")):
         text = note.read_text()
-        if not text.startswith("# 音频"): continue
+        if not (text.startswith("# 音频") or text.startswith("# 原文")): continue
         key = str(note.relative_to(LISTENING))[:-3]
-        for sec in ("单词", "短语"):
+        for sec in ("单词", "短语", "语块"):
             m = re.search(r"\n# " + sec + r"\n(.*?)(?=\n# |\Z)", text, re.S)
             if not m: continue
             for line in m.group(1).splitlines():
                 if not line.startswith("|") or re.match(r"^\|\s*:?-{3}", line): continue
                 c = [x.strip() for x in line.strip().strip("|").split("|")]
-                if len(c) < 3 or c[0] in ("答案词", "单词", "短语"): continue
+                if len(c) < 3 or c[0] in ("答案词", "单词", "短语", "对象", "动作", "修饰", "句型"): continue
+                if sec == "单词" and len(c) >= 8: continue  # 拓展语料九列单词表意群非原声切片, 跳过
                 word, chunk = re.sub(r"[=*]", "", c[0]).split("<br>")[0].strip(), c[2]
                 if "**" in chunk: out.setdefault(key, []).append((word, chunk))
     return out
@@ -36,7 +37,8 @@ def main():
     for sec, rows in sections().items():
         if only and only not in sec: continue
         note = ROOT / "05. listening" / (sec + ".md")
-        m = re.search(r"# 音频\s*\n\s*!\[\[([^\]]+\.mp3)\]\]", note.read_text())
+        m = re.search(r"# (?:音频|原文)\s*\n\s*!\[\[([^\]]+\.mp3)\]\]", note.read_text())
+        if not m: continue
         mp3 = ROOT / m.group(1)
         todo = [(h, c) for h, c in rows if not (mp3.parent / f"chunk_{S.to_slug(c.replace('**',''))}.mp3").exists()]
         for h, _ in rows:
