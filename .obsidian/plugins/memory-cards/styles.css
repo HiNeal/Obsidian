@@ -125,6 +125,15 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+/* 移动端卡片页顶栏精简：隐藏左侧目录入口键与右侧「更多(…)」按钮，只保留合集与返回笔记；左侧边缘右滑仍可唤出文件目录 */
+body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-header .mod-left-split-toggle,
+body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions > .view-action:not(.mc-merge-action):not(.mc-note-action) {
+  display: none !important;
+}
+/* iOS 原生悬浮栏下保留绝对居中，按右侧胶囊宽度对称收窄最大宽度，避免长标题碰到右侧按钮 */
+body.has-native-chrome.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-header-title-container {
+  max-width: calc(100% - max(var(--native-header-actions-width, 108px), 96px) * 2 - 20px);
+}
 body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions button.view-action {
   opacity: 1 !important;
   pointer-events: auto !important;
@@ -152,7 +161,7 @@ body.is-mobile .workspace-leaf-content[data-type="memory-cards-view"] .view-cont
 body.is-mobile .mc-root {
   flex: 1 1 0;
   max-width: none;
-  padding: 0 16px calc(44px + env(safe-area-inset-bottom, 0px));
+  padding: 0 16px calc(24px + env(safe-area-inset-bottom, 0px));
   justify-content: flex-start;
 }
 body.is-mobile .mc-root::before,

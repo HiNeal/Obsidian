@@ -154,7 +154,9 @@ class CardView extends ItemView {
 
   async onOpen() {
     this.ensureBuilt();
-    this.addAction("mc-note", "返回笔记", () => this.backToNote()).removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
+    this.noteButton = this.addAction("mc-note", "返回笔记", () => this.backToNote());
+    this.noteButton.addClass("mc-note-action");
+    this.noteButton.removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
     this.mergeButton = this.addAction("layers", "合并同级文章", () => this.openMergeSheet());
     this.mergeButton.addClass("mc-merge-action");
     this.mergeButton.removeAttribute("aria-label");

@@ -80,9 +80,16 @@ class MemoryCardsPlugin extends Plugin {
       this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => this.addHeaderButton(leaf.view));
       this.syncActiveClass();
     };
-    this.app.workspace.onLayoutReady(onWorkspaceChange);
+    this.app.workspace.onLayoutReady(() => {
+      this.patchNativeChrome();
+      onWorkspaceChange();
+    });
     this.registerEvent(this.app.workspace.on("layout-change", onWorkspaceChange));
     this.registerEvent(this.app.workspace.on("active-leaf-change", onWorkspaceChange));
+    // iOS 1.16 原生悬浮底栏: 键盘收起时 Obsidian 会重新调用 mobileNavbar.show(), 卡片模式下需立刻压回隐藏
+    this.registerDomEvent(window, "keyboardWillHide", () => {
+      if (this._hidMobileNavbar) setTimeout(() => this.syncMobileNavbar(), 0);
+    });
   }
 
   activeCardView() {
@@ -131,8 +138,68 @@ class MemoryCardsPlugin extends Plugin {
     });
   }
 
+  isCardActive() {
+    return Boolean(this.app.workspace.getActiveViewOfType(CardView));
+  }
+
+  /** iOS 1.16 原生顶栏会给每个视图强行追加右侧边栏按钮; 卡片模式下过滤掉它并重新收紧胶囊宽度。 */
+  patchNativeChrome() {
+    const nc = this.app.nativeChrome;
+    if (!this.app.isMobile || !nc || this._origGetViewActions) return;
+    if (typeof nc.getViewActions !== "function") return;
+    const plugin = this;
+    const orig = nc.getViewActions;
+    this._origGetViewActions = orig;
+    nc.getViewActions = function (openSidebar) {
+      const res = orig.call(this, openSidebar);
+      if (!openSidebar && plugin.isCardActive() && res && Array.isArray(res.buttons)) {
+        const filtered = res.buttons.filter((b) => b.id !== "view-actions:right-sidebar");
+        if (filtered.length !== res.buttons.length) {
+          if (!filtered.length) return { ...res, hidden: true, interactive: false, buttons: [] };
+          const last = filtered[filtered.length - 1].frame;
+          const rightEdge = res.frame.x + res.frame.width;
+          const newWidth = last.x + last.width;
+          return {
+            ...res,
+            frame: { ...res.frame, x: rightEdge - newWidth, width: newWidth },
+            buttons: filtered,
+          };
+        }
+      }
+      return res;
+    };
+  }
+
+  unpatchNativeChrome() {
+    const nc = this.app.nativeChrome;
+    if (nc && this._origGetViewActions) {
+      nc.getViewActions = this._origGetViewActions;
+      this._origGetViewActions = null;
+      nc.requestPost && nc.requestPost();
+    }
+  }
+
+  syncMobileNavbar(active = this.isCardActive()) {
+    const navbar = this.app.mobileNavbar;
+    if (!this.app.isMobile || !navbar) return;
+    if (active) {
+      this._hidMobileNavbar = true;
+      if (typeof navbar.hide === "function") navbar.hide();
+      if (navbar.buttons && !navbar.buttons.hidden && typeof navbar.buttons.setHidden === "function") {
+        navbar.buttons.setHidden(true);
+      }
+    } else if (this._hidMobileNavbar) {
+      this._hidMobileNavbar = false;
+      if (typeof navbar.show === "function") navbar.show();
+    }
+  }
+
   syncActiveClass() {
-    document.body.classList.toggle("mc-card-active", Boolean(this.app.workspace.getActiveViewOfType(CardView)));
+    const active = this.isCardActive();
+    document.body.classList.toggle("mc-card-active", active);
+    this.patchNativeChrome();
+    this.syncMobileNavbar(active);
+    this.app.nativeChrome?.requestPost?.();
     this.syncFileExplorer();
   }
 
@@ -151,6 +218,8 @@ class MemoryCardsPlugin extends Plugin {
     for (const view of this.views || []) view.pausePlayback();
     this.views && this.views.clear();
     document.body.classList.remove("mc-card-active");
+    this.syncMobileNavbar(false);
+    this.unpatchNativeChrome();
     if (document.body.mcSheet) document.body.mcSheet.close();
     this.store.flush();
     this.app.workspace.getLeavesOfType("markdown").forEach((leaf) => {
