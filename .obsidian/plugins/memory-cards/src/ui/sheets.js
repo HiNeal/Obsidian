@@ -1,12 +1,14 @@
 // 三个弹窗: 播放顺序、设置、切换卡组。全部继承 Sheet, 纯文字, 不放图标。
 // 只通过 view 的公开方法改状态, 不直接碰卡片 DOM。
 
-const { Platform } = require("obsidian");
+const { Platform, TFile } = require("obsidian");
 const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
+const { parseDeck } = require("../parse");
 const { SCORE_MAX } = require("../score");
 const { isHeadingScope } = require("../tableScopes");
+const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, countCardKinds, formatMergeTitle } = require("../multiDeck");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -38,10 +40,39 @@ class OrderSheet extends Sheet {
 
     const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
     this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
-    this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+    this.row(basic, {
+      title: "智能播放",
+      desc: this.view.isMulti ? "单词与语块各自合并, 按评分从高到低" : "每张表各自按评分从高到低",
+      selected: current === "smart",
+      onClick: choose("smart"),
+    });
+
+    const currentScope = this.view.tableKey ?? null;
+    if (this.view.isMulti) {
+      const files = this.view.files || [];
+      if (files.length > 0 || currentScope != null) {
+        const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
+        const byFile = this.group(body, { label: "按文章", footnote: "可只刷合集里的某一篇, 各自记住进度。" });
+        const totalCount = (this.view.allCards || cards).length;
+        this.row(byFile, {
+          title: "全部合集",
+          desc: `${this.view.deckPaths.length} 篇 · 共 ${totalCount} 个词`,
+          selected: currentScope == null,
+          onClick: chooseScope(null),
+        });
+        for (const f of files) {
+          this.row(byFile, {
+            title: f.label,
+            desc: `${f.count} 个词`,
+            selected: currentScope === f.key,
+            onClick: chooseScope(f.key),
+          });
+        }
+      }
+      return;
+    }
 
     const headings = this.view.headings || [];
-    const currentScope = this.view.tableKey ?? null;
     if (headings.length > 1 || currentScope != null) {
       const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
       const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
@@ -131,12 +162,15 @@ class SettingsSheet extends Sheet {
     });
 
     const deck = this.group(body, { label: "卡组" });
+    const cardDesc = session.card
+      ? (view.isMulti && session.card.sourcePath ? `${session.card.word} · ${baseName(session.card.sourcePath)}` : session.card.word)
+      : "";
     this.row(deck, {
-      title: "在笔记中定位本词", desc: session.card ? session.card.word : "", disabled: !session.card,
+      title: "在笔记中定位本词", desc: cardDesc, disabled: !session.card,
       onClick: () => { this.close(); view.backToNote(); },
     });
     this.row(deck, {
-      title: "切换卡组", desc: baseName(view.deckPath),
+      title: "切换卡组", desc: deckDisplayTitle(view.deckPaths),
       onClick: () => { this.close(); view.openDeckSheet(); },
     });
   }
@@ -175,10 +209,13 @@ class RoundSheet extends Sheet {
 
 class DeckSheet extends Sheet {
   /** host: 从卡片页打开时传卡片页的内容区, 弹窗在该标签页内居中; 从功能区 / 命令打开时为空, 相对窗口居中。 */
-  constructor(app, { store, currentPath, onChoose, host = null }) {
+  constructor(app, { store, currentPath = "", currentPaths = null, onChoose, host = null }) {
     super(app, { title: "切换卡组", host });
     this.store = store;
-    this.currentPath = currentPath;
+    const initPaths = Array.isArray(currentPaths) && currentPaths.length
+      ? currentPaths
+      : (currentPath ? decodeDeckKey(currentPath) : []);
+    this.currentKey = encodeDeckKey(initPaths);
     this.onChoose = onChoose;
     this.query = "";
   }
@@ -206,17 +243,44 @@ class DeckSheet extends Sheet {
   build(body) {
     const tokens = this.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const all = this.decks();
-    const choose = (path) => () => { this.close(); this.onChoose(path); };
+    const byPath = new Map(all.map((item) => [item.path, item]));
+    const choose = (target) => () => { this.close(); this.onChoose(target); };
     const addRow = (group, item) => this.row(group, {
-      title: item.title, desc: item.folder, selected: item.path === this.currentPath, onClick: choose(item.path),
+      title: item.title, desc: item.folder, selected: item.path === this.currentKey, onClick: choose(item.path),
     });
 
     if (!tokens.length) {
-      const byPath = new Map(all.map((item) => [item.path, item]));
-      const recent = this.store.recent.map((p) => byPath.get(p)).filter(Boolean);
-      if (recent.length) {
+      const recentEntries = [];
+      for (const entry of this.store.recent) {
+        if (isMultiDeckKey(entry)) {
+          const paths = decodeDeckKey(entry).filter((p) => byPath.has(p));
+          if (paths.length >= 2) {
+            recentEntries.push({
+              multi: true,
+              key: entry,
+              paths,
+              title: deckDisplayTitle(paths),
+              desc: `合集 · ${paths.map((p) => baseName(p)).slice(0, 3).join(" / ")}${paths.length > 3 ? " …" : ""}`,
+            });
+          }
+        } else if (byPath.has(entry)) {
+          recentEntries.push({ multi: false, item: byPath.get(entry) });
+        }
+      }
+      if (recentEntries.length) {
         const group = this.group(body, { label: "最近学习" });
-        recent.forEach((item) => addRow(group, item));
+        for (const rec of recentEntries) {
+          if (rec.multi) {
+            this.row(group, {
+              title: rec.title,
+              desc: rec.desc,
+              selected: rec.key === this.currentKey,
+              onClick: choose(rec.paths),
+            });
+          } else {
+            addRow(group, rec.item);
+          }
+        }
       }
     }
 
@@ -228,6 +292,113 @@ class DeckSheet extends Sheet {
     });
     if (!shown.length) this.row(group, { title: "没有匹配的笔记" });
     shown.forEach((item) => addRow(group, item));
+  }
+}
+
+/** 同层级文章多选合并弹窗: 直接列出同目录文章, 勾选打钩, 标题实时显示单词与语块数, 点右上角「完成」即合并。 */
+class MergeSheet extends Sheet {
+  constructor(app, view) {
+    super(app, { title: "合并文章", host: view.contentEl });
+    this.view = view;
+    this.anchorPath = view.deckPaths[0] || "";
+    this.folder = folderOf(this.anchorPath);
+    this.selected = new Set(view.deckPaths);
+    this.counts = new Map(); // path -> { words, chunks, total }
+    // 已加载的文章直接复用内存卡片计数, 零 IO
+    const byPath = new Map();
+    for (const card of view.allCards || []) {
+      const p = card.sourcePath || this.anchorPath;
+      if (!p) continue;
+      if (!byPath.has(p)) byPath.set(p, []);
+      byPath.get(p).push(card);
+    }
+    for (const [p, cards] of byPath) this.counts.set(p, countCardKinds(cards));
+  }
+
+  onOpen() {
+    this.updateTitle();
+    this.preloadCounts();
+  }
+
+  async preloadCounts() {
+    const items = this.siblings();
+    await Promise.all(items.map(async ({ path }) => {
+      if (this.counts.has(path)) return;
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (!(file instanceof TFile)) {
+        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+        return;
+      }
+      try {
+        const data = await this.app.vault.cachedRead(file);
+        if (!this.isOpen) return;
+        this.counts.set(path, countCardKinds(parseDeck(data, { path })));
+        if (this.selected.has(path)) this.updateTitle();
+      } catch (e) {
+        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+      }
+    }));
+    if (this.isOpen) this.updateTitle();
+  }
+
+  updateTitle() {
+    if (!this.titleEl) return;
+    let words = 0;
+    let chunks = 0;
+    let total = 0;
+    for (const path of this.selected) {
+      const c = this.counts.get(path);
+      if (!c) continue;
+      words += c.words;
+      chunks += c.chunks;
+      total += c.total;
+    }
+    this.titleEl.textContent = formatMergeTitle({ words, chunks, total });
+  }
+
+  siblings() {
+    if (!this._siblings) {
+      const targetFolder = this.folder;
+      this._siblings = this.app.vault.getMarkdownFiles()
+        .filter((f) => folderOf(f.path) === targetFolder)
+        .map((f) => f.path)
+        .sort((a, b) => a.localeCompare(b, "zh", { numeric: true }))
+        .map((path) => ({ path, title: baseName(path) }));
+    }
+    return this._siblings;
+  }
+
+  onDone() {
+    if (!this.selected.size) { this.close(); return; }
+    const ordered = this.siblings().map((s) => s.path).filter((p) => this.selected.has(p));
+    const paths = ordered.length ? ordered : [...this.selected];
+    const changed = encodeDeckKey(paths) !== this.view.deckKey;
+    this.close();
+    if (changed) this.view.loadDeck(paths.length === 1 ? paths[0] : paths);
+  }
+
+  build(body) {
+    const items = this.siblings();
+    const group = this.group(body);
+    if (!items.length) {
+      this.row(group, { title: "当前目录没有其他文章" });
+      return;
+    }
+    for (const item of items) {
+      const checked = this.selected.has(item.path);
+      this.row(group, {
+        title: item.title,
+        selected: checked,
+        trailing: checked ? createSpan({ cls: "mc-row-check", text: "✓" }) : null,
+        onClick: () => {
+          if (this.selected.has(item.path)) this.selected.delete(item.path);
+          else this.selected.add(item.path);
+          if (this.closeBtn) this.closeBtn.disabled = this.selected.size === 0;
+          this.updateTitle();
+          this.refresh();
+        },
+      });
+    }
   }
 }
 
@@ -279,4 +450,4 @@ class DeleteConfirmSheet extends Sheet {
   }
 }
 
-module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet, DeleteConfirmSheet };
+module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, MergeSheet, ScopeSheet, DeleteConfirmSheet };

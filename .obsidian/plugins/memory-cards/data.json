@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/06. reading/06. 研究报道/Insect-inspired robots.md",
+  "lastDeck": "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md\na. language/02. word/d. 巴朗1100词汇/Week 06.md\na. language/02. word/d. 巴朗1100词汇/Week 07.md\na. language/02. word/d. 巴朗1100词汇/Week 08.md\na. language/02. word/d. 巴朗1100词汇/Week 09.md\na. language/02. word/d. 巴朗1100词汇/Week 10.md",
   "recent": [
+    "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md\na. language/02. word/d. 巴朗1100词汇/Week 06.md\na. language/02. word/d. 巴朗1100词汇/Week 07.md\na. language/02. word/d. 巴朗1100词汇/Week 08.md\na. language/02. word/d. 巴朗1100词汇/Week 09.md\na. language/02. word/d. 巴朗1100词汇/Week 10.md",
+    "a. language/02. word/d. 巴朗1100词汇/Week 02.md",
     "a. language/06. reading/06. 研究报道/Insect-inspired robots.md",
     "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
     "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
-    "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
-    "a. language/06. reading/06. 研究报道/How could multilingualism benefit India's poorest schoolchildren.md",
-    "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
+    "a. language/06. reading/06. 研究报道/How stress affects our judgement.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -1025,6 +1025,25 @@
         "word": "cockroach",
         "occurrence": 0
       }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 02.md": {
+      "progress": 14,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "incipient",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 02.md"
+      }
+    },
+    "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md\na. language/02. word/d. 巴朗1100词汇/Week 06.md\na. language/02. word/d. 巴朗1100词汇/Week 07.md\na. language/02. word/d. 巴朗1100词汇/Week 08.md\na. language/02. word/d. 巴朗1100词汇/Week 09.md\na. language/02. word/d. 巴朗1100词汇/Week 10.md": {
+      "progress": 1,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "adroit",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
+      },
+      "interval": 1.5
     }
   },
   "prefsVersion": 2,

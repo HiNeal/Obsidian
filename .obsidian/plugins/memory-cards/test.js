@@ -183,7 +183,7 @@ test("自动播放停顿在构词渐变动画播放完后才开始计算", () =>
   const face = { memoryHints: true, hintAltCount: 2, hintReadyAt: 1000 + WORD_HINT_MOTION.delay + WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration };
   assert.strictEqual(CardFace.prototype.hintRemainingSec.call(face, 1600), (1000 + 600 + 60 + 450 - 1600) / 1000);
   assert.strictEqual(CardFace.prototype.hintRemainingSec.call(face, 3000), 0);
-  assert.strictEqual(CardFace.prototype.hintImmediateDurationSec.call(face), (50 + 450) / 1000);
+  assert.strictEqual(CardFace.prototype.hintImmediateDurationSec.call(face), (60 + 450) / 1000);
   assert.strictEqual(CardFace.prototype.hintRemainingSec.call({ ...face, memoryHints: false }, 1600), 0);
   assert.strictEqual(CardFace.prototype.hintRemainingSec.call({ ...face, hintAltCount: 0 }, 1600), 0);
 });
@@ -1494,6 +1494,134 @@ test("删卡片同步取消正文所有对应高亮, 嵌套与特殊注释互不
   const todoCard = cards5.find(c => c.tableHeader === "待整理");
   const after5 = removeCardRow(after4, todoCard, cards5, { path });
   assert.ok(!after5.includes("| 待整理 |"));
+});
+
+test("多篇文章合集: 键编解码、改名迁移、打通排序、按文章范围与书签", () => {
+  const {
+    normalizeDeckPaths, encodeDeckKey, decodeDeckKey, renameDeckKey, deckDisplayTitle, fileScopes, fileScopeKey,
+  } = require("./src/multiDeck");
+  const { scopeCards } = require("./src/tableScopes");
+  const { makeBookmark, restorePosition } = require("./src/progress");
+  const { AudioLibrary } = require("./src/audio");
+  const { PrefsStore } = require("./src/store");
+
+  const pA = "a. language/06. reading/Passage A.md";
+  const pB = "a. language/06. reading/Passage B.md";
+  const pC = "a. language/06. reading/Passage C.md";
+
+  // 1. 路径归一化与键编解码 (顺序无关、单篇向后兼容)
+  assert.deepStrictEqual(normalizeDeckPaths([pA, pB, pA]), [pA, pB]);
+  assert.strictEqual(encodeDeckKey([pA]), pA);
+  assert.strictEqual(encodeDeckKey([pA, pB]), encodeDeckKey([pB, pA]));
+  assert.deepStrictEqual(decodeDeckKey(encodeDeckKey([pB, pA])), [pA, pB]);
+  assert.strictEqual(deckDisplayTitle([pA]), "Passage A");
+  assert.strictEqual(deckDisplayTitle([pA, pB]), "合集");
+
+  // 2. 改名迁移 (同时覆盖 PrefsStore 的 decks / lastDeck / recent)
+  const keyAB = encodeDeckKey([pA, pB]);
+  const keyAC = encodeDeckKey([pA, pC]);
+  assert.strictEqual(renameDeckKey(keyAB, pB, pC), keyAC);
+  const store = new PrefsStore({ saveData: () => {} }, {
+    prefsVersion: 2,
+    lastDeck: keyAB,
+    recent: [keyAB, pB],
+    decks: { [keyAB]: { order: "score4", progress: 3 } },
+  });
+  store.rename(pB, pC);
+  assert.strictEqual(store.lastDeck, keyAC);
+  assert.deepStrictEqual(store.recent, [keyAC, pC]);
+  assert.strictEqual(store.deck(keyAC).order, "score4");
+  assert.strictEqual(store.deck(keyAC).progress, 3);
+  clearTimeout(store.timer);
+
+  // 3. 多篇合并按大类 (单词与单词合并、语块与语块合并) 排序 + 按文章筛选 + 同名词跨文章书签
+  const mdA = [
+    "| 对象 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| chunkA | 块A | a **chunkA** | 2 |",
+    "",
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| alpha | 甲 | 2 |",
+    "| shared | 共A | 5 |",
+  ].join("\n");
+  const mdB = [
+    "| 动作 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| chunkB | 块B | **chunkB** it | 5 |",
+    "",
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| beta | 乙 | 5 |",
+    "| shared | 共B | 3 |",
+  ].join("\n");
+  const cardsA = parseDeck(mdA, { path: pA }).map((c) => Object.assign(c, { sourcePath: pA }));
+  const cardsB = parseDeck(mdB, { path: pB }).map((c) => Object.assign(c, { sourcePath: pB }));
+  const all = [...cardsA, ...cardsB];
+
+  // groupByKind 循环播放: 语块和语块合并、单词和单词合并
+  const { deck: loopDeck } = arrangeDeck(all, { order: "loop", groupByKind: true });
+  assert.deepStrictEqual(
+    loopDeck.map((c) => c.word),
+    ["chunkA", "chunkB", "alpha", "shared", "beta", "shared"],
+  );
+
+  // groupByKind 智能排序: 语块组内 5→0, 单词组内 5→0, 两者不混排
+  const { deck: smartDeck } = arrangeDeck(all, { order: "smart", groupByKind: true });
+  assert.deepStrictEqual(
+    smartDeck.map((c) => `${c.word}:${c.score}:${c.sourcePath === pA ? "A" : "B"}`),
+    ["chunkB:5:B", "chunkA:2:A", "shared:5:A", "beta:5:B", "shared:3:B", "alpha:2:A"],
+  );
+
+  // 评分筛选: 4 分及以上, 同样语块归语块、单词归单词
+  const { deck: score4Deck } = arrangeDeck(all, { order: "score4", groupByKind: true });
+  assert.deepStrictEqual(score4Deck.map((c) => c.word), ["chunkB", "shared", "beta"]);
+
+  // 按文章分组与筛选
+  const scopes = fileScopes(all);
+  assert.strictEqual(scopes.length, 2);
+  assert.strictEqual(scopes[0].label, "Passage A");
+  assert.strictEqual(scopes[0].count, 3);
+  const onlyB = scopeCards(all, fileScopeKey(pB));
+  assert.deepStrictEqual(onlyB.map((c) => c.word), ["chunkB", "beta", "shared"]);
+
+  // 书签精确区分不同文章里的同名单词 shared
+  const sess = new StudySession();
+  sess.arrange(all, { order: "smart", groupByKind: true });
+  sess.index = sess.deck.findIndex((c) => c.word === "shared" && c.sourcePath === pB);
+  const bm = makeBookmark(sess);
+  assert.strictEqual(bm.sourcePath, pB);
+  const sess2 = new StudySession();
+  sess2.arrange(all, { order: "loop" });
+  const restored = restorePosition(sess2, bm, 0);
+  assert.strictEqual(sess2.deck[restored].sourcePath, pB);
+  assert.strictEqual(sess2.deck[restored].meaning, "共B");
+
+  // 音频目录按 card.sourcePath 解析到各自文章的镜像目录
+  const audioLib = new AudioLibrary({});
+  assert.deepStrictEqual(
+    audioLib.directoriesFor("", cardsB[0]),
+    ["a. language/20. resource/06. reading/Passage B/audio"],
+  );
+
+  // 合并标题实时统计单词与语块数
+  const { countCardKinds, formatMergeTitle } = require("./src/multiDeck");
+  const mixedMd = [
+    "| 对象 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| study | 研究 | a **study** | 1 |",
+    "",
+    "| 动作 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| carry out | 执行 | **carry out** a test | 1 |",
+    "",
+    "| 单词 | 释义 | 评分 |",
+    "| --- | --- | --- |",
+    "| examine | 考察 | 1 |",
+  ].join("\n");
+  const mixedCounts = countCardKinds(parseDeck(mixedMd, { path: pA }));
+  assert.deepStrictEqual(mixedCounts, { words: 1, chunks: 2, total: 3 });
+  assert.strictEqual(formatMergeTitle(mixedCounts), "合并文章 (1 词 · 2 语块)");
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

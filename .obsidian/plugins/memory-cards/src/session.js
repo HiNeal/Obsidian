@@ -1,6 +1,7 @@
 // 牌堆逻辑: 播放顺序、评分筛选、当前位置。纯数据, 不碰 DOM, test.js 直接测。
 
 const { SCORE_MAX } = require("./score");
+const { cardKind } = require("./multiDeck");
 
 /** 按评分筛选模式的最低分 (score5 → 5, ..., score1 → 1); loop / smart 返回 0。 */
 function scoreMinOf(order) {
@@ -13,27 +14,45 @@ function scoreMinOf(order) {
  * 组内按评分 5 → 0 分桶, 同分保持笔记顺序 (分桶本身稳定, 不依赖 sort 的稳定性)。
  * 所以 5 分的短语排在短语表那一组的最前, 而不是跑到单词前面。
  */
-function bySmartOrder(cards) {
+function bySmartOrder(cards, { groupByKind = false, kindOrder = null } = {}) {
   const groups = new Map();
+  if (groupByKind && kindOrder) {
+    for (const k of kindOrder) groups.set(k, Array.from({ length: SCORE_MAX + 1 }, () => []));
+  }
   for (const card of cards) {
-    const key = card.table || 0;
+    const key = groupByKind ? cardKind(card) : (card.table || 0);
     if (!groups.has(key)) groups.set(key, Array.from({ length: SCORE_MAX + 1 }, () => []));
     groups.get(key)[SCORE_MAX - (card.score || 0)].push(card);
   }
   return [...groups.values()].flatMap((buckets) => buckets.flat());
 }
 
+/** 多篇合集循环播放: 单词与单词合并, 语块与语块合并, 组内保持文章与笔记顺序。 */
+function byKindOrder(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    const key = cardKind(card);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(card);
+  }
+  return [...groups.values()].flat();
+}
+
 /**
- * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的);
- * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 每张表各自按评分从高到低。
+ * 循环播放保持笔记顺序 (多篇合集按单词/语块分别合并);
+ * 智能播放按评分从高到低 (单篇按表格隔离, 多篇合集按单词/语块分别合并后排序);
+ * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 按评分从高到低。
  */
-function arrangeDeck(cards, { order } = {}) {
+function arrangeDeck(cards, { order, groupByKind = false } = {}) {
   const scoreMin = scoreMinOf(order);
+  const kindOrder = groupByKind ? [...new Set(cards.map(cardKind))] : null;
   let deck;
   if (scoreMin > 0) {
-    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin));
+    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin), { groupByKind, kindOrder });
+  } else if (order === "smart") {
+    deck = bySmartOrder(cards, { groupByKind, kindOrder });
   } else {
-    deck = order === "smart" ? bySmartOrder(cards) : cards.slice();
+    deck = groupByKind ? byKindOrder(cards) : cards.slice();
   }
   return { deck, scoreMin };
 }
@@ -75,7 +94,7 @@ class StudySession {
   refresh(cards, keepScore = null) {
     const old = this.cards;
     if (cards.length !== old.length) return false;
-    if (!cards.every((c, i) => c.word === old[i].word && c.table === old[i].table)) return false;
+    if (!cards.every((c, i) => (c.sourcePath || "") === (old[i].sourcePath || "") && c.word === old[i].word && c.table === old[i].table)) return false;
     cards.forEach((fresh, i) => {
       const { score, focus } = old[i];
       Object.assign(old[i], fresh);

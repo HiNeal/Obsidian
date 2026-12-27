@@ -62,6 +62,7 @@ class CardFace {
     this.revealed = true;
     this.hintAltCount = 0;
     this.hintReadyAt = 0;
+    this.hintWaiting = false;
     this.scoreTimer = null;
     this.peekTimer = null;
     this.hovering = false;
@@ -166,16 +167,26 @@ class CardFace {
     if (this.memoryHints === enabled) return;
     this.memoryHints = enabled;
     this.el.toggleClass("hide-memory-hints", !enabled);
-    if (!enabled || !this.hintAltCount) {
+    if (!enabled || !this.hintAltCount || this.hintWaiting) {
       this.hintReadyAt = 0;
     } else if (this.revealed) {
       const immediate = this.el.hasClass("is-hint-immediate");
       const delay = immediate ? 0 : WORD_HINT_MOTION.delay;
-      const stagger = immediate ? WORD_HINT_MOTION.immediateStagger : WORD_HINT_MOTION.stagger;
-      this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * stagger + WORD_HINT_MOTION.duration;
+      this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
     }
     this.peekCard = null;
     this.hidePeek();
+  }
+
+  /** 音频播放结束后放行构词颜色变化: 去掉等待态并立即从左到右轻缓褪色。 */
+  releaseWordHints() {
+    if (!this.hintWaiting) return;
+    this.hintWaiting = false;
+    this.el.removeClass("is-hint-waiting");
+    this.el.addClass("is-hint-immediate");
+    this.hintReadyAt = this.hintAltCount > 0 && this.revealed && this.memoryHints !== false
+      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      : 0;
   }
 
   /** 当前卡构词分层动画还剩多少秒结束 (无动画或已结束返回 0)。 */
@@ -187,7 +198,7 @@ class CardFace {
   /** 复习模式揭晓后即时淡入构词分层所需的总时长 (秒)。 */
   hintImmediateDurationSec() {
     if (this.memoryHints === false || !this.hintAltCount) return 0;
-    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration) / 1000;
+    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
   }
 
   schedulePeek(delay = PEEK_DELAY) {
@@ -312,16 +323,18 @@ class CardFace {
   }
 
   /** dictation: 遮住单词并藏释义; review: 只藏释义, 到点淡入。 */
-  render(card, { dictation, review }) {
+  render(card, { dictation, review, deferHints = false }) {
     this.card = card;
     const zhFirst = Boolean(card.tableHeader === "中文" || card.zhEn);
     this.revealed = !(dictation || review);
+    this.hintWaiting = Boolean(deferHints);
     this.el.toggleClass("is-paired", card.paired);
     this.el.toggleClass("is-zh-first", zhFirst);
     this.el.toggleClass("is-dictation", dictation);
     this.el.toggleClass("is-concealed", !this.revealed);
     this.el.removeClass("is-hinted");
     this.el.removeClass("is-hint-immediate");
+    this.el.toggleClass("is-hint-waiting", this.hintWaiting);
     this.scoreEl.removeClass("is-visible");
     this.meaningEl.style.fontSize = "";
 
@@ -359,7 +372,7 @@ class CardFace {
       word.appendText(card.word.slice(offset));
     }
     this.hintAltCount = altOrder;
-    this.hintReadyAt = altOrder > 0 && this.revealed && this.memoryHints !== false
+    this.hintReadyAt = altOrder > 0 && this.revealed && !this.hintWaiting && this.memoryHints !== false
       ? performance.now() + WORD_HINT_MOTION.delay + (altOrder - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     if (dictation) word.addClass("mc-mask");
@@ -579,10 +592,10 @@ class CardFace {
   reveal() {
     if (this.revealed) return false;
     this.revealed = true;
-    this.el.addClass("is-hint-immediate");
+    if (!this.hintWaiting) this.el.addClass("is-hint-immediate");
     this.el.removeClass("is-concealed");
-    this.hintReadyAt = this.hintAltCount > 0 && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration
+    this.hintReadyAt = this.hintAltCount > 0 && !this.hintWaiting && this.memoryHints !== false
+      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     this.el.querySelectorAll(".mc-mask").forEach((m) => m.addClass("is-revealed"));
     this.schedulePeek();

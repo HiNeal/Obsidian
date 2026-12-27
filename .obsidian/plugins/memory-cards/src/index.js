@@ -3,6 +3,7 @@
 const { Plugin, MarkdownView, TFile, addIcon } = require("obsidian");
 const { VIEW_TYPE, DECK_ROOTS } = require("./constants");
 const { hasDeckCards } = require("./parse");
+const { normalizeDeckPaths } = require("./multiDeck");
 const { PrefsStore } = require("./store");
 const { MemoryCardsSettingTab } = require("./settings");
 const { AudioLibrary } = require("./audio");
@@ -261,15 +262,19 @@ class MemoryCardsPlugin extends Plugin {
     new DeckSheet(this.app, {
       store: this.store,
       currentPath: cardView ? cardView.deckPath : "",
+      currentPaths: cardView ? cardView.deckPaths : [],
       host: cardView ? cardView.contentEl : null,
-      onChoose: (path) => this.openDeck(path, leaf),
+      onChoose: (target) => this.openDeck(target, leaf),
     }).open();
   }
 
-  /** 传入 leaf 时在原标签页切换 (笔记 ⇄ 卡片), 否则复用已有卡片页或新开一个。 */
-  async openDeck(path, leaf, tableKey = null) {
+  /** 传入 leaf 时在原标签页切换 (笔记 ⇄ 卡片), 否则复用已有卡片页或新开一个。支持单篇路径或多篇路径数组。 */
+  async openDeck(pathOrPaths, leaf, tableKey = null) {
+    const paths = normalizeDeckPaths(pathOrPaths);
+    if (!paths.length) return;
     const target = leaf || this.app.workspace.getLeavesOfType(VIEW_TYPE)[0] || this.app.workspace.getLeaf(true);
-    await target.setViewState({ type: VIEW_TYPE, active: true, state: { file: path, tableKey } });
+    const state = paths.length > 1 ? { files: paths, tableKey } : { file: paths[0], tableKey };
+    await target.setViewState({ type: VIEW_TYPE, active: true, state });
     this.app.workspace.revealLeaf(target);
   }
 }
@@ -279,3 +284,4 @@ module.exports.parseDeck = require("./parse").parseDeck;
 module.exports.arrangeDeck = require("./session").arrangeDeck;
 module.exports.StudySession = require("./session").StudySession;
 module.exports.toSlug = require("./text").toSlug;
+module.exports.multiDeck = require("./multiDeck");

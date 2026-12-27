@@ -2,6 +2,7 @@
 // 写入合并 600ms 再落盘, 卸载时立即落盘。
 
 const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES, TOP_LINE_MODES, DEFAULT_TOP_LINE } = require("./constants");
+const { renameDeckKey } = require("./multiDeck");
 
 class PrefsStore {
   constructor(plugin, data) {
@@ -77,13 +78,35 @@ class PrefsStore {
   }
 
   rename(from, to) {
-    if (this.data.decks[from]) {
-      this.data.decks[to] = this.data.decks[from];
-      delete this.data.decks[from];
+    let changed = false;
+    const decks = this.data.decks || {};
+    for (const key of Object.keys(decks)) {
+      const next = renameDeckKey(key, from, to);
+      if (next !== key) {
+        decks[next] = decks[key];
+        delete decks[key];
+        changed = true;
+      }
     }
-    if (this.data.lastDeck === from) this.data.lastDeck = to;
-    this.data.recent = this.data.recent.map((p) => (p === from ? to : p));
-    this.save();
+    const nextLast = renameDeckKey(this.data.lastDeck, from, to);
+    if (nextLast !== this.data.lastDeck) {
+      this.data.lastDeck = nextLast;
+      changed = true;
+    }
+    const seen = new Set();
+    const nextRecent = [];
+    for (const item of this.data.recent) {
+      const mapped = renameDeckKey(item, from, to);
+      if (mapped !== item) changed = true;
+      if (mapped && !seen.has(mapped)) {
+        seen.add(mapped);
+        nextRecent.push(mapped);
+      }
+    }
+    if (changed || nextRecent.length !== this.data.recent.length) {
+      this.data.recent = nextRecent;
+      this.save();
+    }
   }
 
   forget(path) {

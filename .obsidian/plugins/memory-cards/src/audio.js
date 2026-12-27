@@ -34,9 +34,10 @@ class AudioLibrary {
 
   /** 笔记路径 → 音频目录。集中听力词块按行来源; 阅读笔记额外试去掉 (Cxx-Test x-Passage x) 的标题。 */
   directoriesFor(deckPath, card) {
-    let note = deckPath;
+    const owner = (card && card.sourcePath) || deckPath;
+    let note = owner;
     if (card.source) note = card.source;
-    else if (LISTENING_CENTRAL.test(deckPath) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
+    else if (LISTENING_CENTRAL.test(owner) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
     const rel = note.replace(new RegExp(`^${SCOPE_PREFIX.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`), "").replace(/\.md$/i, "");
     const dirs = [`${AUDIO_ROOT}/${rel}/audio`];
     if (/^(06\. reading|10\. practice\/reading|11\. passages)\//.test(rel)) {

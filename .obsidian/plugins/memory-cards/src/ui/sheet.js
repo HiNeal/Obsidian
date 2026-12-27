@@ -45,10 +45,10 @@ class Sheet {
     window.addEventListener("keydown", this.onKeyDown, true);
 
     const header = this.contentEl.createDiv("mc-sheet-header");
-    header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
+    this.titleEl = header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
     if (this.showClose) {
-      const done = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
-      done.addEventListener("click", () => this.close());
+      this.closeBtn = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
+      this.closeBtn.addEventListener("click", () => this.onDone());
     }
 
     this.body = this.contentEl.createDiv("mc-sheet-body");
@@ -65,6 +65,9 @@ class Sheet {
     this.containerEl.remove();
     if (this.onClosed) this.onClosed();
   }
+
+  /** 子类可覆盖: 点击右上角「完成」时触发, 默认直接关闭。 */
+  onDone() { this.close(); }
 
   /** 子类可覆盖: 骨架建好、第一次 build 之前调用 (比如加搜索框)。 */
   onOpen() {}

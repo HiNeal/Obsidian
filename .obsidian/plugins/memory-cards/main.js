@@ -6,6 +6,7 @@ const __defs = {
 const { Plugin, MarkdownView, TFile, addIcon } = require("obsidian");
 const { VIEW_TYPE, DECK_ROOTS } = require("./constants");
 const { hasDeckCards } = require("./parse");
+const { normalizeDeckPaths } = require("./multiDeck");
 const { PrefsStore } = require("./store");
 const { MemoryCardsSettingTab } = require("./settings");
 const { AudioLibrary } = require("./audio");
@@ -264,15 +265,19 @@ class MemoryCardsPlugin extends Plugin {
     new DeckSheet(this.app, {
       store: this.store,
       currentPath: cardView ? cardView.deckPath : "",
+      currentPaths: cardView ? cardView.deckPaths : [],
       host: cardView ? cardView.contentEl : null,
-      onChoose: (path) => this.openDeck(path, leaf),
+      onChoose: (target) => this.openDeck(target, leaf),
     }).open();
   }
 
-  /** 传入 leaf 时在原标签页切换 (笔记 ⇄ 卡片), 否则复用已有卡片页或新开一个。 */
-  async openDeck(path, leaf, tableKey = null) {
+  /** 传入 leaf 时在原标签页切换 (笔记 ⇄ 卡片), 否则复用已有卡片页或新开一个。支持单篇路径或多篇路径数组。 */
+  async openDeck(pathOrPaths, leaf, tableKey = null) {
+    const paths = normalizeDeckPaths(pathOrPaths);
+    if (!paths.length) return;
     const target = leaf || this.app.workspace.getLeavesOfType(VIEW_TYPE)[0] || this.app.workspace.getLeaf(true);
-    await target.setViewState({ type: VIEW_TYPE, active: true, state: { file: path, tableKey } });
+    const state = paths.length > 1 ? { files: paths, tableKey } : { file: paths[0], tableKey };
+    await target.setViewState({ type: VIEW_TYPE, active: true, state });
     this.app.workspace.revealLeaf(target);
   }
 }
@@ -282,6 +287,7 @@ module.exports.parseDeck = require("./parse").parseDeck;
 module.exports.arrangeDeck = require("./session").arrangeDeck;
 module.exports.StudySession = require("./session").StudySession;
 module.exports.toSlug = require("./text").toSlug;
+module.exports.multiDeck = require("./multiDeck");
 
 },
 "constants": function (module, exports, require) {
@@ -359,7 +365,6 @@ const WORD_HINT_MOTION = Object.freeze({
   delay: 600,
   duration: 450,
   stagger: 60,
-  immediateStagger: 50,
 });
 
 // 单条录音的安全超时, 防止某条坏音频把自动播放卡死
@@ -1621,11 +1626,139 @@ function resolveRootHints(memory, word, index) {
 module.exports = { ROOT_BASE_PATH, BASE_SOURCES, createRootIndex, resolveRootHints, pickRoots };
 
 },
+"multiDeck": function (module, exports, require) {
+// 多篇文章合集工具: 路径归一化、持久化键编解码、展示标题与按文章范围分组。纯函数, 不依赖 Obsidian。
+
+const { baseName, folderOf } = require("./text");
+
+const MULTI_PREFIX = "multi:\n";
+const FILE_SCOPE_PREFIX = "file:";
+const WORD_HEADER_RE = /单词|答案词|考点词/;
+const CHUNK_HEADER_RE = /短语|词块|语块|^表达$|待整理|对象|动作|修饰|关系|句型/;
+
+const isMultiDeckKey = (key) => typeof key === "string" && key.startsWith(MULTI_PREFIX);
+const isFileScope = (key) => typeof key === "string" && key.startsWith(FILE_SCOPE_PREFIX);
+const fileScopeKey = (path) => `${FILE_SCOPE_PREFIX}${path}`;
+
+/** 归一化为去重后的路径数组, 保持首次出现顺序。接受单路径、multi 键或路径数组。 */
+function normalizeDeckPaths(input) {
+  let raw = [];
+  if (Array.isArray(input)) raw = input;
+  else if (isMultiDeckKey(input)) raw = input.slice(MULTI_PREFIX.length).split("\n");
+  else if (typeof input === "string" && input) raw = [input];
+  const seen = new Set();
+  const out = [];
+  for (const item of raw) {
+    if (typeof item !== "string") continue;
+    const p = item.trim();
+    if (!p || seen.has(p)) continue;
+    seen.add(p);
+    out.push(p);
+  }
+  return out;
+}
+
+/** 持久化键: 单篇保持原路径 (完全兼容旧数据), 多篇排序后编码确保 [A,B] 与 [B,A] 共享偏好与进度。 */
+function encodeDeckKey(paths) {
+  const list = normalizeDeckPaths(paths);
+  if (list.length <= 1) return list[0] || "";
+  const sorted = list.slice().sort((a, b) => a.localeCompare(b));
+  return `${MULTI_PREFIX}${sorted.join("\n")}`;
+}
+
+function decodeDeckKey(key) {
+  return normalizeDeckPaths(key);
+}
+
+/** 笔记改名时同步迁移单篇键或多篇合集键。 */
+function renameDeckKey(key, from, to) {
+  if (!key || !from || !to) return key;
+  if (key === from) return to;
+  if (!isMultiDeckKey(key)) return key;
+  const paths = decodeDeckKey(key);
+  if (!paths.includes(from)) return key;
+  return encodeDeckKey(paths.map((p) => (p === from ? to : p)));
+}
+
+function deckDisplayTitle(paths) {
+  const list = normalizeDeckPaths(paths);
+  if (!list.length) return "单词卡";
+  if (list.length === 1) return baseName(list[0]);
+  return "合集";
+}
+
+/** 按来源文章统计卡片数量, 保持文章在合集中的顺序。 */
+function fileScopes(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    const path = card.sourcePath || "";
+    if (!path) continue;
+    if (!groups.has(path)) {
+      groups.set(path, {
+        key: fileScopeKey(path),
+        path,
+        label: baseName(path),
+        folder: folderOf(path),
+        count: 0,
+      });
+    }
+    groups.get(path).count++;
+  }
+  return [...groups.values()];
+}
+
+/** 卡片大类: 单词表归一为 "word", 语块/短语/对象/动作/修饰/句型等归一为 "chunk", 其余归为 "other"。 */
+function cardKind(card) {
+  const header = (card && card.tableHeader) || "";
+  if (WORD_HEADER_RE.test(header)) return "word";
+  if (CHUNK_HEADER_RE.test(header)) return "chunk";
+  return "other";
+}
+
+/** 统计一组卡片中的单词数、语块数与总数。 */
+function countCardKinds(cards) {
+  let words = 0;
+  let chunks = 0;
+  for (const card of cards || []) {
+    const kind = cardKind(card);
+    if (kind === "word") words++;
+    else if (kind === "chunk") chunks++;
+  }
+  return { words, chunks, total: (cards || []).length };
+}
+
+function formatMergeTitle({ words, chunks, total }) {
+  if (words > 0 && chunks > 0) return `合并文章 (${words} 词 · ${chunks} 语块)`;
+  if (words > 0) return `合并文章 (${words} 词)`;
+  if (chunks > 0) return `合并文章 (${chunks} 语块)`;
+  if (total > 0) return `合并文章 (${total} 张)`;
+  return "合并文章";
+}
+
+module.exports = {
+  MULTI_PREFIX,
+  FILE_SCOPE_PREFIX,
+  isMultiDeckKey,
+  isFileScope,
+  fileScopeKey,
+  normalizeDeckPaths,
+  encodeDeckKey,
+  decodeDeckKey,
+  renameDeckKey,
+  deckDisplayTitle,
+  fileScopes,
+  cardKind,
+  countCardKinds,
+  formatMergeTitle,
+};
+
+},
 "store": function (module, exports, require) {
 // 持久化: 插件 data.json。每个卡组 (笔记路径) 一份学习偏好, 另有全局发音开关与最近卡组。
 // 写入合并 600ms 再落盘, 卸载时立即落盘。
 
 const { DEFAULT_PREFS, RECENT_LIMIT, AUTO_CARD_CATEGORIES, TOP_LINE_MODES, DEFAULT_TOP_LINE } = require("./constants");
+const { renameDeckKey } = require("./multiDeck");
 
 class PrefsStore {
   constructor(plugin, data) {
@@ -1701,13 +1834,35 @@ class PrefsStore {
   }
 
   rename(from, to) {
-    if (this.data.decks[from]) {
-      this.data.decks[to] = this.data.decks[from];
-      delete this.data.decks[from];
+    let changed = false;
+    const decks = this.data.decks || {};
+    for (const key of Object.keys(decks)) {
+      const next = renameDeckKey(key, from, to);
+      if (next !== key) {
+        decks[next] = decks[key];
+        delete decks[key];
+        changed = true;
+      }
     }
-    if (this.data.lastDeck === from) this.data.lastDeck = to;
-    this.data.recent = this.data.recent.map((p) => (p === from ? to : p));
-    this.save();
+    const nextLast = renameDeckKey(this.data.lastDeck, from, to);
+    if (nextLast !== this.data.lastDeck) {
+      this.data.lastDeck = nextLast;
+      changed = true;
+    }
+    const seen = new Set();
+    const nextRecent = [];
+    for (const item of this.data.recent) {
+      const mapped = renameDeckKey(item, from, to);
+      if (mapped !== item) changed = true;
+      if (mapped && !seen.has(mapped)) {
+        seen.add(mapped);
+        nextRecent.push(mapped);
+      }
+    }
+    if (changed || nextRecent.length !== this.data.recent.length) {
+      this.data.recent = nextRecent;
+      this.save();
+    }
   }
 
   forget(path) {
@@ -1824,9 +1979,10 @@ class AudioLibrary {
 
   /** 笔记路径 → 音频目录。集中听力词块按行来源; 阅读笔记额外试去掉 (Cxx-Test x-Passage x) 的标题。 */
   directoriesFor(deckPath, card) {
-    let note = deckPath;
+    const owner = (card && card.sourcePath) || deckPath;
+    let note = owner;
     if (card.source) note = card.source;
-    else if (LISTENING_CENTRAL.test(deckPath) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
+    else if (LISTENING_CENTRAL.test(owner) && card.h1 && card.h1 !== "音义词块") note = `05. listening/${card.h1}.md`;
     const rel = note.replace(new RegExp(`^${SCOPE_PREFIX.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`), "").replace(/\.md$/i, "");
     const dirs = [`${AUDIO_ROOT}/${rel}/audio`];
     if (/^(06\. reading|10\. practice\/reading|11\. passages)\//.test(rel)) {
@@ -2042,12 +2198,14 @@ module.exports = { icon, setIconEl, registerIcons, ICONS };
 // 三个弹窗: 播放顺序、设置、切换卡组。全部继承 Sheet, 纯文字, 不放图标。
 // 只通过 view 的公开方法改状态, 不直接碰卡片 DOM。
 
-const { Platform } = require("obsidian");
+const { Platform, TFile } = require("obsidian");
 const { Sheet } = require("./sheet");
 const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
+const { parseDeck } = require("../parse");
 const { SCORE_MAX } = require("../score");
 const { isHeadingScope } = require("../tableScopes");
+const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, countCardKinds, formatMergeTitle } = require("../multiDeck");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -2079,10 +2237,39 @@ class OrderSheet extends Sheet {
 
     const basic = this.group(body, { label: "全部", footnote: "切换后回到第一张, 并停止自动播放。" });
     this.row(basic, { title: "循环播放", desc: "按笔记顺序", selected: current === "loop", onClick: choose("loop") });
-    this.row(basic, { title: "智能播放", desc: "每张表各自按评分从高到低", selected: current === "smart", onClick: choose("smart") });
+    this.row(basic, {
+      title: "智能播放",
+      desc: this.view.isMulti ? "单词与语块各自合并, 按评分从高到低" : "每张表各自按评分从高到低",
+      selected: current === "smart",
+      onClick: choose("smart"),
+    });
+
+    const currentScope = this.view.tableKey ?? null;
+    if (this.view.isMulti) {
+      const files = this.view.files || [];
+      if (files.length > 0 || currentScope != null) {
+        const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
+        const byFile = this.group(body, { label: "按文章", footnote: "可只刷合集里的某一篇, 各自记住进度。" });
+        const totalCount = (this.view.allCards || cards).length;
+        this.row(byFile, {
+          title: "全部合集",
+          desc: `${this.view.deckPaths.length} 篇 · 共 ${totalCount} 个词`,
+          selected: currentScope == null,
+          onClick: chooseScope(null),
+        });
+        for (const f of files) {
+          this.row(byFile, {
+            title: f.label,
+            desc: `${f.count} 个词`,
+            selected: currentScope === f.key,
+            onClick: chooseScope(f.key),
+          });
+        }
+      }
+      return;
+    }
 
     const headings = this.view.headings || [];
-    const currentScope = this.view.tableKey ?? null;
     if (headings.length > 1 || currentScope != null) {
       const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
       const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
@@ -2172,12 +2359,15 @@ class SettingsSheet extends Sheet {
     });
 
     const deck = this.group(body, { label: "卡组" });
+    const cardDesc = session.card
+      ? (view.isMulti && session.card.sourcePath ? `${session.card.word} · ${baseName(session.card.sourcePath)}` : session.card.word)
+      : "";
     this.row(deck, {
-      title: "在笔记中定位本词", desc: session.card ? session.card.word : "", disabled: !session.card,
+      title: "在笔记中定位本词", desc: cardDesc, disabled: !session.card,
       onClick: () => { this.close(); view.backToNote(); },
     });
     this.row(deck, {
-      title: "切换卡组", desc: baseName(view.deckPath),
+      title: "切换卡组", desc: deckDisplayTitle(view.deckPaths),
       onClick: () => { this.close(); view.openDeckSheet(); },
     });
   }
@@ -2216,10 +2406,13 @@ class RoundSheet extends Sheet {
 
 class DeckSheet extends Sheet {
   /** host: 从卡片页打开时传卡片页的内容区, 弹窗在该标签页内居中; 从功能区 / 命令打开时为空, 相对窗口居中。 */
-  constructor(app, { store, currentPath, onChoose, host = null }) {
+  constructor(app, { store, currentPath = "", currentPaths = null, onChoose, host = null }) {
     super(app, { title: "切换卡组", host });
     this.store = store;
-    this.currentPath = currentPath;
+    const initPaths = Array.isArray(currentPaths) && currentPaths.length
+      ? currentPaths
+      : (currentPath ? decodeDeckKey(currentPath) : []);
+    this.currentKey = encodeDeckKey(initPaths);
     this.onChoose = onChoose;
     this.query = "";
   }
@@ -2247,17 +2440,44 @@ class DeckSheet extends Sheet {
   build(body) {
     const tokens = this.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const all = this.decks();
-    const choose = (path) => () => { this.close(); this.onChoose(path); };
+    const byPath = new Map(all.map((item) => [item.path, item]));
+    const choose = (target) => () => { this.close(); this.onChoose(target); };
     const addRow = (group, item) => this.row(group, {
-      title: item.title, desc: item.folder, selected: item.path === this.currentPath, onClick: choose(item.path),
+      title: item.title, desc: item.folder, selected: item.path === this.currentKey, onClick: choose(item.path),
     });
 
     if (!tokens.length) {
-      const byPath = new Map(all.map((item) => [item.path, item]));
-      const recent = this.store.recent.map((p) => byPath.get(p)).filter(Boolean);
-      if (recent.length) {
+      const recentEntries = [];
+      for (const entry of this.store.recent) {
+        if (isMultiDeckKey(entry)) {
+          const paths = decodeDeckKey(entry).filter((p) => byPath.has(p));
+          if (paths.length >= 2) {
+            recentEntries.push({
+              multi: true,
+              key: entry,
+              paths,
+              title: deckDisplayTitle(paths),
+              desc: `合集 · ${paths.map((p) => baseName(p)).slice(0, 3).join(" / ")}${paths.length > 3 ? " …" : ""}`,
+            });
+          }
+        } else if (byPath.has(entry)) {
+          recentEntries.push({ multi: false, item: byPath.get(entry) });
+        }
+      }
+      if (recentEntries.length) {
         const group = this.group(body, { label: "最近学习" });
-        recent.forEach((item) => addRow(group, item));
+        for (const rec of recentEntries) {
+          if (rec.multi) {
+            this.row(group, {
+              title: rec.title,
+              desc: rec.desc,
+              selected: rec.key === this.currentKey,
+              onClick: choose(rec.paths),
+            });
+          } else {
+            addRow(group, rec.item);
+          }
+        }
       }
     }
 
@@ -2269,6 +2489,113 @@ class DeckSheet extends Sheet {
     });
     if (!shown.length) this.row(group, { title: "没有匹配的笔记" });
     shown.forEach((item) => addRow(group, item));
+  }
+}
+
+/** 同层级文章多选合并弹窗: 直接列出同目录文章, 勾选打钩, 标题实时显示单词与语块数, 点右上角「完成」即合并。 */
+class MergeSheet extends Sheet {
+  constructor(app, view) {
+    super(app, { title: "合并文章", host: view.contentEl });
+    this.view = view;
+    this.anchorPath = view.deckPaths[0] || "";
+    this.folder = folderOf(this.anchorPath);
+    this.selected = new Set(view.deckPaths);
+    this.counts = new Map(); // path -> { words, chunks, total }
+    // 已加载的文章直接复用内存卡片计数, 零 IO
+    const byPath = new Map();
+    for (const card of view.allCards || []) {
+      const p = card.sourcePath || this.anchorPath;
+      if (!p) continue;
+      if (!byPath.has(p)) byPath.set(p, []);
+      byPath.get(p).push(card);
+    }
+    for (const [p, cards] of byPath) this.counts.set(p, countCardKinds(cards));
+  }
+
+  onOpen() {
+    this.updateTitle();
+    this.preloadCounts();
+  }
+
+  async preloadCounts() {
+    const items = this.siblings();
+    await Promise.all(items.map(async ({ path }) => {
+      if (this.counts.has(path)) return;
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (!(file instanceof TFile)) {
+        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+        return;
+      }
+      try {
+        const data = await this.app.vault.cachedRead(file);
+        if (!this.isOpen) return;
+        this.counts.set(path, countCardKinds(parseDeck(data, { path })));
+        if (this.selected.has(path)) this.updateTitle();
+      } catch (e) {
+        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+      }
+    }));
+    if (this.isOpen) this.updateTitle();
+  }
+
+  updateTitle() {
+    if (!this.titleEl) return;
+    let words = 0;
+    let chunks = 0;
+    let total = 0;
+    for (const path of this.selected) {
+      const c = this.counts.get(path);
+      if (!c) continue;
+      words += c.words;
+      chunks += c.chunks;
+      total += c.total;
+    }
+    this.titleEl.textContent = formatMergeTitle({ words, chunks, total });
+  }
+
+  siblings() {
+    if (!this._siblings) {
+      const targetFolder = this.folder;
+      this._siblings = this.app.vault.getMarkdownFiles()
+        .filter((f) => folderOf(f.path) === targetFolder)
+        .map((f) => f.path)
+        .sort((a, b) => a.localeCompare(b, "zh", { numeric: true }))
+        .map((path) => ({ path, title: baseName(path) }));
+    }
+    return this._siblings;
+  }
+
+  onDone() {
+    if (!this.selected.size) { this.close(); return; }
+    const ordered = this.siblings().map((s) => s.path).filter((p) => this.selected.has(p));
+    const paths = ordered.length ? ordered : [...this.selected];
+    const changed = encodeDeckKey(paths) !== this.view.deckKey;
+    this.close();
+    if (changed) this.view.loadDeck(paths.length === 1 ? paths[0] : paths);
+  }
+
+  build(body) {
+    const items = this.siblings();
+    const group = this.group(body);
+    if (!items.length) {
+      this.row(group, { title: "当前目录没有其他文章" });
+      return;
+    }
+    for (const item of items) {
+      const checked = this.selected.has(item.path);
+      this.row(group, {
+        title: item.title,
+        selected: checked,
+        trailing: checked ? createSpan({ cls: "mc-row-check", text: "✓" }) : null,
+        onClick: () => {
+          if (this.selected.has(item.path)) this.selected.delete(item.path);
+          else this.selected.add(item.path);
+          if (this.closeBtn) this.closeBtn.disabled = this.selected.size === 0;
+          this.updateTitle();
+          this.refresh();
+        },
+      });
+    }
   }
 }
 
@@ -2320,7 +2647,7 @@ class DeleteConfirmSheet extends Sheet {
   }
 }
 
-module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, ScopeSheet, DeleteConfirmSheet };
+module.exports = { OrderSheet, SettingsSheet, RoundSheet, DeckSheet, MergeSheet, ScopeSheet, DeleteConfirmSheet };
 
 },
 "ui/sheet": function (module, exports, require) {
@@ -2371,10 +2698,10 @@ class Sheet {
     window.addEventListener("keydown", this.onKeyDown, true);
 
     const header = this.contentEl.createDiv("mc-sheet-header");
-    header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
+    this.titleEl = header.createDiv({ cls: "mc-sheet-title", text: this.sheetTitle });
     if (this.showClose) {
-      const done = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
-      done.addEventListener("click", () => this.close());
+      this.closeBtn = header.createEl("button", { cls: "mc-sheet-close", text: this.closeLabel, attr: { type: "button" } });
+      this.closeBtn.addEventListener("click", () => this.onDone());
     }
 
     this.body = this.contentEl.createDiv("mc-sheet-body");
@@ -2391,6 +2718,9 @@ class Sheet {
     this.containerEl.remove();
     if (this.onClosed) this.onClosed();
   }
+
+  /** 子类可覆盖: 点击右上角「完成」时触发, 默认直接关闭。 */
+  onDone() { this.close(); }
 
   /** 子类可覆盖: 骨架建好、第一次 build 之前调用 (比如加搜索框)。 */
   onOpen() {}
@@ -2522,6 +2852,7 @@ module.exports = { paintRange, toggle, rangeField };
 },
 "tableScopes": function (module, exports, require) {
 const { scanTables } = require("./parse");
+const { FILE_SCOPE_PREFIX, isFileScope } = require("./multiDeck");
 
 const HEADING_PREFIX = "heading:";
 const headingScopeKey = (heading) => `${HEADING_PREFIX}${heading}`;
@@ -2577,6 +2908,10 @@ const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opt
 
 function scopeCards(cards, key) {
   if (key == null) return cards;
+  if (isFileScope(key)) {
+    const path = key.slice(FILE_SCOPE_PREFIX.length);
+    return cards.filter(c => c.sourcePath === path);
+  }
   if (isHeadingScope(key)) {
     const heading = key.slice(HEADING_PREFIX.length);
     return cards.filter(c => c.tableHeading === heading);
@@ -2759,13 +3094,16 @@ const { parseDeck } = require("../parse");
 const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
 const { tableScopes, headingScopes, isHeadingScope, scopeCards } = require("../tableScopes");
+const {
+  FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes,
+} = require("../multiDeck");
 const { baseName, splitRow, plain, spellKey } = require("../text");
-const cardKey = (card) => `${card.table || 0}\u0000${card.word}`;
+const cardKey = (card) => `${card.sourcePath || ""}\u0000${card.table || 0}\u0000${card.word}`;
 const { StudySession, scoreMinOf } = require("../session");
 const { SCORE_MAX, clampScore, rewriteRow } = require("../score");
 const { Player } = require("../audio");
 const { icon } = require("../ui/icons");
-const { OrderSheet, SettingsSheet, RoundSheet, DeleteConfirmSheet } = require("../ui/sheets");
+const { OrderSheet, SettingsSheet, RoundSheet, DeleteConfirmSheet, MergeSheet } = require("../ui/sheets");
 const { DetailSheet } = require("../ui/detailSheet");
 const { CardFace } = require("./cardFace");
 const { ProgressBar } = require("./progress");
@@ -2810,9 +3148,12 @@ class CardView extends ItemView {
     this.plugin = plugin;
     this.store = plugin.store;
     this.deckPath = "";
+    this.deckPaths = [];
+    this.deckKey = "";
     this.tableKey = null;
     this.tables = [];
     this.headings = [];
+    this.files = [];
     this.allCards = [];
     this.session = new StudySession();
     this.player = new Player();
@@ -2821,8 +3162,9 @@ class CardView extends ItemView {
     this.pendingScores = new Map(); // card -> 待写回的分数
     this.scoreSaveTimer = null;
     this.reloadTimer = null;
-    this.ownWriteHash = null; // 最近一次评分写盘后的内容指纹: modify 事件读到同样内容就是自己写的
-    this.ownWriteMtime = 0;   // 最近一次评分写盘后的文件 mtime: 直接跳过重复读盘
+    this.ownWrites = new Map(); // path -> { hash, mtime } 最近一次评分写盘记录, 跳过重复读盘
+    this.ownWriteHash = null;
+    this.ownWriteMtime = 0;
     this._headerTitle = "";
     this.loadToken = 0;      // 每次切换卡组自增, 晚到的旧结果直接丢弃
     this.speakToken = 0;     // 每次播音或被暂停自增, 晚到的异步取音频结果直接丢弃
@@ -2854,21 +3196,27 @@ class CardView extends ItemView {
     this.plugin.views && this.plugin.views.add(this);
   }
 
+  get isMulti() { return Array.isArray(this.deckPaths) && this.deckPaths.length > 1; }
+
   currentScope() {
     if (this.tableKey == null) return null;
+    if (isFileScope(this.tableKey)) return (this.files || []).find(f => f.key === this.tableKey) || null;
     if (isHeadingScope(this.tableKey)) return (this.headings || []).find(h => h.key === this.tableKey) || null;
     return (this.tables || []).find(t => t.key === this.tableKey) || null;
   }
 
   getViewType() { return VIEW_TYPE; }
   getDisplayText() {
-    if (!this.deckPath) return "单词卡";
-    const name = baseName(this.deckPath);
+    if (!this.deckPaths.length) return "单词卡";
+    const name = deckDisplayTitle(this.deckPaths);
     const scope = this.currentScope();
     return scope ? `${name} · ${scope.label}` : name;
   }
   getIcon() { return "mc-cards"; }
-  getState() { return { file: this.deckPath, tableKey: this.tableKey }; }
+  getState() {
+    if (this.isMulti) return { files: this.deckPaths.slice(), tableKey: this.tableKey };
+    return { file: this.deckPath, tableKey: this.tableKey };
+  }
 
   syncHeaderTitle() {
     const title = this.getDisplayText();
@@ -2881,18 +3229,22 @@ class CardView extends ItemView {
 
   async setState(state, result) {
     this.ensureBuilt();
-    if (state && state.file) await this.loadDeck(state.file, state.tableKey ?? null);
+    const target = state && Array.isArray(state.files) && state.files.length ? state.files : state?.file;
+    if (target) await this.loadDeck(target, state.tableKey ?? null);
     return super.setState(state, result);
   }
 
-  get prefs() { return this.store.deck(this.deckPath); }
-  setPrefs(patch) { this.store.setDeck(this.deckPath, patch); }
+  get prefs() { return this.store.deck(this.deckKey); }
+  setPrefs(patch) { this.store.setDeck(this.deckKey, patch); }
 
   // ==================== 生命周期 ====================
 
   async onOpen() {
     this.ensureBuilt();
     this.addAction("mc-note", "返回笔记", () => this.backToNote()).removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
+    this.mergeButton = this.addAction("layers", "合并同级文章", () => this.openMergeSheet());
+    this.mergeButton.addClass("mc-merge-action");
+    this.mergeButton.removeAttribute("aria-label");
     this.deleteButton = this.addAction("trash-2", "删除当前卡片及笔记整行 (⌘⌫)", () => this.deleteCurrentCard());
     this.deleteButton.addClass("mc-delete-action");
     // 删除键挪到左侧: 紧跟 Obsidian 自带的 后退/前进 按钮
@@ -2901,19 +3253,31 @@ class CardView extends ItemView {
     this.renderChrome();
 
     this.registerEvent(this.app.vault.on("modify", (file) => {
-      if (file.path !== this.deckPath) return;
-      if (!this.pendingScores.size && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
+      if (!this.deckPaths.includes(file.path)) return;
+      const own = this.ownWrites.get(file.path);
+      if (!this.pendingScores.size && own?.mtime && file.stat?.mtime === own.mtime) return;
       this.scheduleReload();
     }));
     // 偏好的改名迁移由插件统一处理 (卡片页没开时也要迁移), 这里只跟着改自己的路径
     this.registerEvent(this.app.vault.on("rename", (file, oldPath) => {
-      if (oldPath !== this.deckPath) return;
-      this.deckPath = file.path;
+      const idx = this.deckPaths.indexOf(oldPath);
+      if (idx < 0) return;
+      this.deckPaths[idx] = file.path;
+      this.deckKey = encodeDeckKey(this.deckPaths);
+      this.deckPath = this.deckPaths.length === 1 ? this.deckPaths[0] : "";
+      if (this.tableKey === fileScopeKey(oldPath)) this.tableKey = fileScopeKey(file.path);
+      for (const c of this.allCards) if (c.sourcePath === oldPath) c.sourcePath = file.path;
+      for (const c of this.session.cards) if (c.sourcePath === oldPath) c.sourcePath = file.path;
+      if (this.ownWrites.has(oldPath)) {
+        this.ownWrites.set(file.path, this.ownWrites.get(oldPath));
+        this.ownWrites.delete(oldPath);
+      }
+      this.files = fileScopes(this.allCards);
       this.syncHeaderTitle();
       this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
     }));
     this.registerEvent(this.app.vault.on("delete", (file) => {
-      if (file.path === this.deckPath) this.loadDeck(this.deckPath);
+      if (this.deckPaths.includes(file.path)) this.loadDeck(this.deckPaths, this.tableKey);
     }));
     this.registerDomEvent(window, "keydown", (e) => this.onKey(e), true);
   }
@@ -2921,7 +3285,7 @@ class CardView extends ItemView {
   async onClose() {
     // 先停下所有会继续动的东西, 再等评分写盘, 避免关闭途中还在翻页或发声
     this.closed = true;
-    const returningToNote = this.plugin.noteByChoice && this.plugin.noteByChoice.get(this.leaf) === this.deckPath;
+    const returningToNote = Boolean(this.deckPath) && this.plugin.noteByChoice && this.plugin.noteByChoice.get(this.leaf) === this.deckPath;
     if (!returningToNote && !this.plugin._userDisabled && this.plugin.markCardLeaf) {
       this.plugin.markCardLeaf(this.leaf);
     }
@@ -2992,7 +3356,7 @@ class CardView extends ItemView {
 
   // ==================== 卡组 ====================
 
-  async loadDeck(path, tableKey = null) {
+  async loadDeck(pathOrPaths, tableKey = null) {
     const token = ++this.loadToken;
     this.loading = true;
     this.progress && this.progress.cancel();
@@ -3003,35 +3367,45 @@ class CardView extends ItemView {
       await this.deleteWrite;
       await this.flushScores();
       if (token !== this.loadToken || this.closed) return;
-      const file = this.app.vault.getAbstractFileByPath(path);
-      const changedFile = path !== this.deckPath;
-      this.deckPath = path;
+      const paths = normalizeDeckPaths(pathOrPaths);
+      const nextKey = encodeDeckKey(paths);
+      const changedDeck = nextKey !== this.deckKey;
+      this.deckPaths = paths;
+      this.deckKey = nextKey;
+      this.deckPath = paths.length === 1 ? paths[0] : "";
       this.tableKey = tableKey;
       this.syncHeaderTitle();
       this.plugin.syncFileExplorer && this.plugin.syncFileExplorer();
+      this.ownWrites.clear();
       this.ownWriteHash = null;
       this.ownWriteMtime = 0;
-      if (changedFile) this.plugin.audio.clear();
-      if (!(file instanceof TFile)) {
-        this.store.forget(path);
+      if (changedDeck) this.plugin.audio.clear();
+      const existing = paths
+        .map((p) => ({ path: p, file: this.app.vault.getAbstractFileByPath(p) }))
+        .filter(({ file }) => file instanceof TFile);
+      if (!existing.length) {
+        if (nextKey) this.store.forget(nextKey);
         this.allCards = [];
         this.tables = [];
         this.headings = [];
+        this.files = [];
         this.session.arrange([], this.arrangePrefs());
         this.render();
         return;
       }
-      const data = await this.app.vault.cachedRead(file);
+      const entries = await Promise.all(
+        existing.map(async ({ path, file }) => ({ path, data: await this.app.vault.cachedRead(file) })),
+      );
       if (token !== this.loadToken || this.closed) return;
       this.appliedSeq = this.reloadSeq;
-      const cards = this.readScope(data);
+      const cards = this.readEntries(entries);
       this.resetRound();
       const prefs = this.prefs;
       const index = tableKey == null ? prefs.progress : (prefs.tableProgress?.[tableKey] || 0);
       const bookmark = tableKey == null ? prefs.bookmark : prefs.tableBookmarks?.[tableKey];
       this.session.arrange(cards, this.arrangePrefs());
       this.session.index = restorePosition(this.session, bookmark, index);
-      this.store.touch(path);
+      if (nextKey) this.store.touch(nextKey);
       this.syncHeaderTitle();
       this.render();
     } finally {
@@ -3059,19 +3433,34 @@ class CardView extends ItemView {
     const token = this.loadToken;
     const tableKey = this.tableKey;
     const seq = ++this.reloadSeq;
-    const path = this.deckPath;
-    const file = this.app.vault.getAbstractFileByPath(path);
-    if (!(file instanceof TFile)) return;
+    const deckKey = this.deckKey || this.deckPath;
+    const paths = this.deckPaths && this.deckPaths.length ? this.deckPaths.slice() : (this.deckPath ? [this.deckPath] : []);
+    if (!this.ownWrites) this.ownWrites = new Map();
+    const existing = paths
+      .map((p) => ({ path: p, file: this.app.vault.getAbstractFileByPath(p) }))
+      .filter(({ file }) => file instanceof TFile);
+    if (!existing.length) return;
     const hadPending = this.pendingScores.size > 0;
     if (hadPending) await this.flushScores();
-    if (!force && !hadPending && this.ownWriteMtime && file.stat?.mtime === this.ownWriteMtime) return;
-    const data = await this.app.vault.read(file);
-    if (this.closed || this.loading || this.deleting || token !== this.loadToken || tableKey !== this.tableKey || path !== this.deckPath || seq < this.appliedSeq) return;
+    if (!force && !hadPending && existing.every(({ path, file }) => {
+      const own = this.ownWrites.get(path);
+      const mtime = own?.mtime || (path === this.deckPath ? this.ownWriteMtime : 0);
+      return mtime && file.stat?.mtime === mtime;
+    })) return;
+    const entries = await Promise.all(
+      existing.map(async ({ path, file }) => ({ path, data: await this.app.vault.read(file) })),
+    );
+    const currentKey = this.deckKey || this.deckPath;
+    if (this.closed || this.loading || this.deleting || token !== this.loadToken || tableKey !== this.tableKey || deckKey !== currentKey || seq < this.appliedSeq) return;
     // 内容正好是自己刚写的评分: 卡片已在内存里更新过, 不重排。
     // 先写了待存评分的那次除外: 它读到的内容里还带着外部的编辑, 必须应用。
-    if (!force && !hadPending && this.ownWriteHash && fastHash(data) === this.ownWriteHash) return;
+    if (!force && !hadPending && entries.every(({ path, data }) => {
+      const own = this.ownWrites.get(path);
+      const hash = own?.hash || (path === this.deckPath ? this.ownWriteHash : null);
+      return hash && fastHash(data) === hash;
+    })) return;
     this.appliedSeq = seq;
-    const cards = this.readScope(data);
+    const cards = this.readEntries(entries);
     // 表格结构没变 (只是评分、高亮、释义等内容变了): 原地更新卡片, 牌堆顺序不动,
     // 新分数等刷完这一轮回到第一张时才参与排序。只有增删行、改词头或当前筛选牌堆为空时才重排。
     if (!this.session.size || !this.session.refresh(cards, this.pendingScores)) {
@@ -3083,16 +3472,29 @@ class CardView extends ItemView {
     this.render({ keepReveal: true });
   }
 
-  readScope(data) {
-    this.allCards = parseDeck(data, { path: this.deckPath });
-    this.tables = tableScopes(this.allCards);
-    this.headings = headingScopes(this.allCards);
-    return scopeCards(this.allCards, this.tableKey);
+  readEntries(entries) {
+    const all = [];
+    for (const { path, data } of entries) {
+      const parsed = parseDeck(data, { path });
+      for (const card of parsed) card.sourcePath = path;
+      all.push(...parsed);
+    }
+    this.allCards = all;
+    if (this.isMulti) {
+      this.tables = [];
+      this.headings = [];
+      this.files = fileScopes(all);
+    } else {
+      this.tables = tableScopes(all);
+      this.headings = headingScopes(all);
+      this.files = [];
+    }
+    return scopeCards(all, this.tableKey);
   }
 
   async selectScope(key) {
     if (key === this.tableKey || this.transitioning) return;
-    await this.loadDeck(this.deckPath, key);
+    await this.loadDeck(this.deckPaths, key);
     this.app.workspace.requestSaveLayout();
   }
 
@@ -3102,7 +3504,8 @@ class CardView extends ItemView {
   }
 
   arrangePrefs() {
-    return this.prefs;
+    const prefs = this.prefs;
+    return this.isMulti && !isFileScope(this.tableKey) ? { ...prefs, groupByKind: true } : prefs;
   }
 
   rearrange() {
@@ -3116,7 +3519,7 @@ class CardView extends ItemView {
 
   // ==================== 渲染 ====================
 
-  render({ keepReveal = false, deferLayout = true, save = true } = {}) {
+  render({ keepReveal = false, deferLayout = true, save = true, deferHints = false } = {}) {
     const card = this.session.card;
     const prefs = this.prefs;
     const wasRevealed = this.face.revealed;
@@ -3128,7 +3531,11 @@ class CardView extends ItemView {
       this.face.setMemoryHints(this.store.memoryHints);
       this.face.setShowPhonetic(this.store.showPhonetic);
       this.face.setTopLine(this.store.topLine);
-      this.face.render(card, { dictation: prefs.dictation, review: prefs.review && !prefs.dictation });
+      this.face.render(card, {
+        dictation: prefs.dictation,
+        review: prefs.review && !prefs.dictation,
+        deferHints: Boolean(deferHints && this.store.speech && !prefs.dictation),
+      });
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });
       else { this.face.fit(); this.placeDict(); }
@@ -3152,13 +3559,24 @@ class CardView extends ItemView {
       return;
     }
     if (this.tableKey != null && this.allCards.length > 0) {
-      this.emptyEl.createDiv({ cls: "mc-empty-title", text: isHeadingScope(this.tableKey) ? "该标题已移除或没有可学习的表格" : "这张表已移除或没有可学习的条目" });
-      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "可切回整篇笔记继续学习" });
-      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "切回整篇笔记", attr: { type: "button" } });
+      const title = isFileScope(this.tableKey)
+        ? "该文章已移除或没有可学习的表格"
+        : isHeadingScope(this.tableKey)
+          ? "该标题已移除或没有可学习的表格"
+          : "这张表已移除或没有可学习的条目";
+      const backLabel = this.isMulti ? "切回全部合集" : "切回整篇笔记";
+      this.emptyEl.createDiv({ cls: "mc-empty-title", text: title });
+      this.emptyEl.createDiv({ cls: "mc-empty-desc", text: `可${backLabel}继续学习` });
+      const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: backLabel, attr: { type: "button" } });
       btn.addEventListener("click", () => this.selectScope(null));
       return;
     }
-    this.emptyEl.createDiv({ cls: "mc-empty-title", text: this.tableKey != null ? "这张表已移除或没有可学习的条目" : this.deckPath ? "这篇笔记没有可学习的表格" : "还没有选择卡组" });
+    const emptyTitle = this.tableKey != null
+      ? "这张表已移除或没有可学习的条目"
+      : this.deckPaths.length
+        ? (this.isMulti ? "所选文章没有可学习的表格" : "这篇笔记没有可学习的表格")
+        : "还没有选择卡组";
+    this.emptyEl.createDiv({ cls: "mc-empty-title", text: emptyTitle });
     this.emptyEl.createDiv({ cls: "mc-empty-desc", text: "带「释义」列的单词表、短语表都会变成卡片" });
     const btn = this.emptyEl.createEl("button", { cls: "mc-empty-btn", text: "选择卡组", attr: { type: "button" } });
     btn.addEventListener("click", () => this.openDeckSheet());
@@ -3166,6 +3584,12 @@ class CardView extends ItemView {
 
   renderChrome() {
     const prefs = this.prefs;
+    if (this.mergeButton) {
+      const disabled = !this.deckPaths.length || this.deleting || this.loading;
+      this.mergeButton.setAttribute("aria-disabled", String(disabled));
+      this.mergeButton.toggleClass("is-disabled", disabled);
+      this.mergeButton.toggleClass("is-active", this.isMulti);
+    }
     if (this.deleteButton) {
       const disabled = !this.session.card || Boolean(this.session.card.grid) || this.deleting || this.loading;
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
@@ -3204,7 +3628,7 @@ class CardView extends ItemView {
     let spoke = false;
     try {
       this.session.advance(direction, this.arrangePrefs());
-      this.render({ deferLayout: false, save: false });
+      this.render({ deferLayout: false, save: false, deferHints: true });
       card.style.transform = "";
       card.style.opacity = "";
       const inAnim = card.animate(
@@ -3242,7 +3666,7 @@ class CardView extends ItemView {
     if (target === this.session.index) { this.progress.set(target, this.session.size); return; }
     this.player.stop();
     this.session.index = target;
-    this.render();
+    this.render({ deferHints: true });
     this.startCardCycle();
   }
 
@@ -3263,12 +3687,17 @@ class CardView extends ItemView {
   async speakCurrent() {
     const card = this.session.card;
     // 听写靠听音拼写 (单词与释义都遮着): 听写模式下不管「发音」开关都朗读
-    if (this.closed || !card || !(this.store.speech || this.prefs.dictation)) return true;
+    if (this.closed || !card || !(this.store.speech || this.prefs.dictation)) {
+      if (this.face) this.face.releaseWordHints();
+      return true;
+    }
     const token = ++this.speakToken;
     this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
     const urls = await this.plugin.audio.urlsFor(this.deckPath, card);
     if (this.closed || token !== this.speakToken || card !== this.session.card) return false;
-    return this.player.play(urls);
+    const finished = await this.player.play(urls);
+    if (!this.closed && card === this.session.card && finished) this.face.releaseWordHints();
+    return finished;
   }
 
   // ==================== 揭晓 ====================
@@ -3339,7 +3768,7 @@ class CardView extends ItemView {
     const cards = this.session.deck.filter((c) => keys.has(cardKey(c)));
     this.player.stop();
     if (!this.session.drill(cards)) { this.move(1, 0, { skipSummary: true }); return; }
-    this.render();
+    this.render({ deferHints: true });
     this.startCardCycle();
   }
 
@@ -3478,34 +3907,52 @@ class CardView extends ItemView {
     this.scoreSaveTimer = setTimeout(() => this.flushScores(), SCORE_SAVE_DELAY);
   }
 
-  /** 把待写的分数一次性写回笔记: 只改每行的评分格和词头高亮, 其余字符不动。 */
+  /** 把待写的分数一次性写回对应原笔记: 只改每行的评分格和词头高亮, 其余字符不动。 */
   async flushScores() {
     clearTimeout(this.scoreSaveTimer);
     this.scoreSaveTimer = null;
     if (!this.pendingScores.size) return;
     const pending = [...this.pendingScores];
     this.pendingScores.clear();
-    const file = this.app.vault.getAbstractFileByPath(this.deckPath);
-    if (!(file instanceof TFile)) return;
+    const byPath = new Map();
+    for (const [card, score] of pending) {
+      const path = card.sourcePath || this.deckPath;
+      if (!path) continue;
+      if (!byPath.has(path)) byPath.set(path, []);
+      byPath.get(path).push([card, score]);
+    }
     const failed = [];
-    const mtimeBefore = file.stat?.mtime || 0;
-    try {
-      const written = await this.app.vault.process(file, (data) => {
-        const lines = data.split("\n");
-        for (const [card, score] of pending) {
-          const index = this.locateRow(lines, card);
-          const next = index < 0 ? null : rewriteRow(lines[index], { wordCol: card.wordCol, scoreCol: card.scoreCol, score });
-          if (next == null) failed.push(card.word);
-          else lines[index] = next;
+    for (const [path, items] of byPath) {
+      const file = this.app.vault.getAbstractFileByPath(path);
+      if (!(file instanceof TFile)) {
+        failed.push(...items.map(([card]) => card.word));
+        continue;
+      }
+      const mtimeBefore = file.stat?.mtime || 0;
+      try {
+        const written = await this.app.vault.process(file, (data) => {
+          const lines = data.split("\n");
+          for (const [card, score] of items) {
+            const index = this.locateRow(lines, card);
+            const next = index < 0 ? null : rewriteRow(lines[index], { wordCol: card.wordCol, scoreCol: card.scoreCol, score });
+            if (next == null) failed.push(card.word);
+            else lines[index] = next;
+          }
+          return lines.join("\n");
+        });
+        const hash = fastHash(written);
+        const mtimeAfter = file.stat?.mtime || 0;
+        const mtime = mtimeAfter > mtimeBefore ? mtimeAfter : 0;
+        if (!this.ownWrites) this.ownWrites = new Map();
+        this.ownWrites.set(path, { hash, mtime });
+        if (path === this.deckPath) {
+          this.ownWriteHash = hash;
+          this.ownWriteMtime = mtime;
         }
-        return lines.join("\n");
-      });
-      this.ownWriteHash = fastHash(written);
-      const mtimeAfter = file.stat?.mtime || 0;
-      this.ownWriteMtime = mtimeAfter > mtimeBefore ? mtimeAfter : 0;
-    } catch (error) {
-      console.error("[MemoryCards] 评分写回失败", error);
-      failed.push(...pending.map(([card]) => card.word));
+      } catch (error) {
+        console.error("[MemoryCards] 评分写回失败", error);
+        failed.push(...items.map(([card]) => card.word));
+      }
     }
     if (failed.length) new Notice(`评分未写回: ${failed.join(", ")} (笔记里找不到这一行)`, 4000);
   }
@@ -3560,37 +4007,55 @@ class CardView extends ItemView {
   }
 
   async removeCurrentRow(card) {
-    const path = this.deckPath;
+    const deckKey = this.deckKey;
+    const cardPath = card.sourcePath || this.deckPath;
     const token = this.loadToken;
     const tableKey = this.tableKey;
-    const expectedCards = this.session.cards.slice();
+    const expectedCards = this.allCards.filter((c) => (c.sourcePath || this.deckPath) === cardPath);
     const index = this.session.index;
     const next = this.session.deck[(index + 1) % this.session.size];
     const bookmark = next !== card ? makeBookmark({ cards: this.session.cards, card: next }) : null;
     const removedBookmark = makeBookmark({ cards: this.session.cards, card });
-    if (bookmark && bookmark.tableKey === removedBookmark.tableKey && bookmark.word === removedBookmark.word && bookmark.occurrence > removedBookmark.occurrence) bookmark.occurrence--;
-    const isCurrent = () => !this.closed && token === this.loadToken && path === this.deckPath && tableKey === this.tableKey;
+    if (bookmark && (bookmark.sourcePath || "") === (removedBookmark.sourcePath || "")
+      && bookmark.tableKey === removedBookmark.tableKey && bookmark.word === removedBookmark.word
+      && bookmark.occurrence > removedBookmark.occurrence) bookmark.occurrence--;
+    const isCurrent = () => !this.closed && token === this.loadToken && deckKey === this.deckKey && tableKey === this.tableKey;
     let removed = false;
     const deleteMeta = { removedHighlights: 0 };
     try {
       // 先存完待写评分, 免得删除后旧队列又命中别的同名行。
       await this.flushScores();
-      const file = this.app.vault.getAbstractFileByPath(path);
+      const file = this.app.vault.getAbstractFileByPath(cardPath);
       if (!(file instanceof TFile)) return;
-      const data = await this.app.vault.process(file, text => {
+      const updatedText = await this.app.vault.process(file, text => {
         deleteMeta.removedHighlights = 0;
-        const updated = removeCardRow(text, card, expectedCards, { path, meta: deleteMeta });
+        const updated = removeCardRow(text, card, expectedCards, { path: cardPath, meta: deleteMeta });
         removed = updated !== null;
         return updated ?? text;
       });
       if (isCurrent()) {
         this.appliedSeq = ++this.reloadSeq;
-        this.ownWriteHash = null;
-        this.ownWriteMtime = 0;
+        this.ownWrites.delete(cardPath);
         this.resetRound();
-        this.session.arrange(this.readScope(data), this.arrangePrefs());
-        this.session.index = restorePosition(this.session, bookmark, index);
-        this.render();
+        let entries;
+        if (this.isMulti) {
+          entries = [];
+          for (const p of this.deckPaths) {
+            if (p === cardPath) {
+              entries.push({ path: p, data: updatedText });
+            } else {
+              const f = this.app.vault.getAbstractFileByPath(p);
+              if (f instanceof TFile) entries.push({ path: p, data: await this.app.vault.read(f) });
+            }
+          }
+        } else {
+          entries = [{ path: cardPath, data: updatedText }];
+        }
+        if (isCurrent()) {
+          this.session.arrange(this.readEntries(entries), this.arrangePrefs());
+          this.session.index = restorePosition(this.session, bookmark, index);
+          this.render();
+        }
       }
       const msg = !removed
         ? "这一行已变更, 卡片已刷新, 请重新选择后删除"
@@ -3647,7 +4112,10 @@ class CardView extends ItemView {
 
   setSpeech(on) {
     this.store.speech = on;
-    if (!on) this.player.stop();
+    if (!on) {
+      this.player.stop();
+      this.face && this.face.releaseWordHints();
+    }
     this.autoplay.restart();
   }
 
@@ -3655,14 +4123,24 @@ class CardView extends ItemView {
     this.plugin.pickDeck(this.leaf);
   }
 
+  openMergeSheet() {
+    if (!this.deckPaths.length || this.loading || this.deleting || this.closed) return;
+    new MergeSheet(this.app, this).open();
+  }
+
   async backToNote() {
-    const file = this.app.vault.getAbstractFileByPath(this.deckPath);
+    const card = this.session && this.session.card;
+    const scope = this.currentScope();
+    const targetPath = card?.sourcePath
+      || (isFileScope(this.tableKey) ? this.tableKey.slice(FILE_SCOPE_PREFIX.length) : "")
+      || this.deckPath
+      || this.deckPaths[0];
+    if (!targetPath) return;
+    const file = this.app.vault.getAbstractFileByPath(targetPath);
     if (!(file instanceof TFile)) return;
     this.autoplay.stop();
-    const card = this.session && this.session.card;
-    this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, this.deckPath); // 别再被自动切回卡片
-    const scope = this.currentScope();
-    const line = scope?.line ?? card?.line;
+    this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, targetPath); // 别再被自动切回卡片
+    const line = (!this.isMulti && scope?.line != null) ? scope.line : card?.line;
     await this.leaf.openFile(file, line != null ? { eState: { line } } : undefined);
   }
 }
@@ -3935,16 +4413,22 @@ module.exports = { removeCardRow, stripProseHighlightsForCard };
 
 },
 "progress": function (module, exports, require) {
-// 序号兼容旧进度; 书签优先跟随同一表中的同一个词, 不随智能排序漂移。
+// 序号兼容旧进度; 书签优先跟随同一文章同一表中的同一个词, 不随智能排序漂移。
 function makeBookmark(session) {
   const card = session.card;
   if (!card) return null;
-  const same = session.cards.filter(c => c.tableKey === card.tableKey && c.word === card.word);
-  return { tableKey: card.tableKey, word: card.word, occurrence: same.indexOf(card) };
+  const sourcePath = card.sourcePath || "";
+  const same = session.cards.filter(c => (c.sourcePath || "") === sourcePath && c.tableKey === card.tableKey && c.word === card.word);
+  const bm = { tableKey: card.tableKey, word: card.word, occurrence: same.indexOf(card) };
+  if (sourcePath) bm.sourcePath = sourcePath;
+  return bm;
 }
 function restorePosition(session, bookmark, fallback = 0) {
   if (bookmark) {
-    const same = session.cards.filter(c => c.tableKey === bookmark.tableKey && c.word === bookmark.word);
+    const same = session.cards.filter(c =>
+      (!bookmark.sourcePath || (c.sourcePath || "") === bookmark.sourcePath)
+      && c.tableKey === bookmark.tableKey
+      && c.word === bookmark.word);
     const card = same[bookmark.occurrence || 0];
     const index = session.deck.indexOf(card);
     if (index >= 0) return index;
@@ -3968,6 +4452,7 @@ module.exports = { makeBookmark, restorePosition, progressPatch };
 // 牌堆逻辑: 播放顺序、评分筛选、当前位置。纯数据, 不碰 DOM, test.js 直接测。
 
 const { SCORE_MAX } = require("./score");
+const { cardKind } = require("./multiDeck");
 
 /** 按评分筛选模式的最低分 (score5 → 5, ..., score1 → 1); loop / smart 返回 0。 */
 function scoreMinOf(order) {
@@ -3980,27 +4465,45 @@ function scoreMinOf(order) {
  * 组内按评分 5 → 0 分桶, 同分保持笔记顺序 (分桶本身稳定, 不依赖 sort 的稳定性)。
  * 所以 5 分的短语排在短语表那一组的最前, 而不是跑到单词前面。
  */
-function bySmartOrder(cards) {
+function bySmartOrder(cards, { groupByKind = false, kindOrder = null } = {}) {
   const groups = new Map();
+  if (groupByKind && kindOrder) {
+    for (const k of kindOrder) groups.set(k, Array.from({ length: SCORE_MAX + 1 }, () => []));
+  }
   for (const card of cards) {
-    const key = card.table || 0;
+    const key = groupByKind ? cardKind(card) : (card.table || 0);
     if (!groups.has(key)) groups.set(key, Array.from({ length: SCORE_MAX + 1 }, () => []));
     groups.get(key)[SCORE_MAX - (card.score || 0)].push(card);
   }
   return [...groups.values()].flatMap((buckets) => buckets.flat());
 }
 
+/** 多篇合集循环播放: 单词与单词合并, 语块与语块合并, 组内保持文章与笔记顺序。 */
+function byKindOrder(cards) {
+  const groups = new Map();
+  for (const card of cards) {
+    const key = cardKind(card);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(card);
+  }
+  return [...groups.values()].flat();
+}
+
 /**
- * 循环播放保持笔记顺序; 智能播放按评分从高到低 (每张表格各排各的);
- * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 每张表各自按评分从高到低。
+ * 循环播放保持笔记顺序 (多篇合集按单词/语块分别合并);
+ * 智能播放按评分从高到低 (单篇按表格隔离, 多篇合集按单词/语块分别合并后排序);
+ * 评分模式 (score5..score1) 只保留评分 ≥ N 的词, 按评分从高到低。
  */
-function arrangeDeck(cards, { order } = {}) {
+function arrangeDeck(cards, { order, groupByKind = false } = {}) {
   const scoreMin = scoreMinOf(order);
+  const kindOrder = groupByKind ? [...new Set(cards.map(cardKind))] : null;
   let deck;
   if (scoreMin > 0) {
-    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin));
+    deck = bySmartOrder(cards.filter((c) => (c.score || 0) >= scoreMin), { groupByKind, kindOrder });
+  } else if (order === "smart") {
+    deck = bySmartOrder(cards, { groupByKind, kindOrder });
   } else {
-    deck = order === "smart" ? bySmartOrder(cards) : cards.slice();
+    deck = groupByKind ? byKindOrder(cards) : cards.slice();
   }
   return { deck, scoreMin };
 }
@@ -4042,7 +4545,7 @@ class StudySession {
   refresh(cards, keepScore = null) {
     const old = this.cards;
     if (cards.length !== old.length) return false;
-    if (!cards.every((c, i) => c.word === old[i].word && c.table === old[i].table)) return false;
+    if (!cards.every((c, i) => (c.sourcePath || "") === (old[i].sourcePath || "") && c.word === old[i].word && c.table === old[i].table)) return false;
     cards.forEach((fresh, i) => {
       const { score, focus } = old[i];
       Object.assign(old[i], fresh);
@@ -4237,6 +4740,7 @@ class CardFace {
     this.revealed = true;
     this.hintAltCount = 0;
     this.hintReadyAt = 0;
+    this.hintWaiting = false;
     this.scoreTimer = null;
     this.peekTimer = null;
     this.hovering = false;
@@ -4341,16 +4845,26 @@ class CardFace {
     if (this.memoryHints === enabled) return;
     this.memoryHints = enabled;
     this.el.toggleClass("hide-memory-hints", !enabled);
-    if (!enabled || !this.hintAltCount) {
+    if (!enabled || !this.hintAltCount || this.hintWaiting) {
       this.hintReadyAt = 0;
     } else if (this.revealed) {
       const immediate = this.el.hasClass("is-hint-immediate");
       const delay = immediate ? 0 : WORD_HINT_MOTION.delay;
-      const stagger = immediate ? WORD_HINT_MOTION.immediateStagger : WORD_HINT_MOTION.stagger;
-      this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * stagger + WORD_HINT_MOTION.duration;
+      this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
     }
     this.peekCard = null;
     this.hidePeek();
+  }
+
+  /** 音频播放结束后放行构词颜色变化: 去掉等待态并立即从左到右轻缓褪色。 */
+  releaseWordHints() {
+    if (!this.hintWaiting) return;
+    this.hintWaiting = false;
+    this.el.removeClass("is-hint-waiting");
+    this.el.addClass("is-hint-immediate");
+    this.hintReadyAt = this.hintAltCount > 0 && this.revealed && this.memoryHints !== false
+      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      : 0;
   }
 
   /** 当前卡构词分层动画还剩多少秒结束 (无动画或已结束返回 0)。 */
@@ -4362,7 +4876,7 @@ class CardFace {
   /** 复习模式揭晓后即时淡入构词分层所需的总时长 (秒)。 */
   hintImmediateDurationSec() {
     if (this.memoryHints === false || !this.hintAltCount) return 0;
-    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration) / 1000;
+    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
   }
 
   schedulePeek(delay = PEEK_DELAY) {
@@ -4487,16 +5001,18 @@ class CardFace {
   }
 
   /** dictation: 遮住单词并藏释义; review: 只藏释义, 到点淡入。 */
-  render(card, { dictation, review }) {
+  render(card, { dictation, review, deferHints = false }) {
     this.card = card;
     const zhFirst = Boolean(card.tableHeader === "中文" || card.zhEn);
     this.revealed = !(dictation || review);
+    this.hintWaiting = Boolean(deferHints);
     this.el.toggleClass("is-paired", card.paired);
     this.el.toggleClass("is-zh-first", zhFirst);
     this.el.toggleClass("is-dictation", dictation);
     this.el.toggleClass("is-concealed", !this.revealed);
     this.el.removeClass("is-hinted");
     this.el.removeClass("is-hint-immediate");
+    this.el.toggleClass("is-hint-waiting", this.hintWaiting);
     this.scoreEl.removeClass("is-visible");
     this.meaningEl.style.fontSize = "";
 
@@ -4534,7 +5050,7 @@ class CardFace {
       word.appendText(card.word.slice(offset));
     }
     this.hintAltCount = altOrder;
-    this.hintReadyAt = altOrder > 0 && this.revealed && this.memoryHints !== false
+    this.hintReadyAt = altOrder > 0 && this.revealed && !this.hintWaiting && this.memoryHints !== false
       ? performance.now() + WORD_HINT_MOTION.delay + (altOrder - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     if (dictation) word.addClass("mc-mask");
@@ -4754,10 +5270,10 @@ class CardFace {
   reveal() {
     if (this.revealed) return false;
     this.revealed = true;
-    this.el.addClass("is-hint-immediate");
+    if (!this.hintWaiting) this.el.addClass("is-hint-immediate");
     this.el.removeClass("is-concealed");
-    this.hintReadyAt = this.hintAltCount > 0 && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.immediateStagger + WORD_HINT_MOTION.duration
+    this.hintReadyAt = this.hintAltCount > 0 && !this.hintWaiting && this.memoryHints !== false
+      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     this.el.querySelectorAll(".mc-mask").forEach((m) => m.addClass("is-revealed"));
     this.schedulePeek();

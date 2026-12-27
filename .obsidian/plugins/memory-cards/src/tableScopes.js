@@ -1,4 +1,5 @@
 const { scanTables } = require("./parse");
+const { FILE_SCOPE_PREFIX, isFileScope } = require("./multiDeck");
 
 const HEADING_PREFIX = "heading:";
 const headingScopeKey = (heading) => `${HEADING_PREFIX}${heading}`;
@@ -54,6 +55,10 @@ const scanTableScopes = (markdown, opts) => tableScopes(scanTables(markdown, opt
 
 function scopeCards(cards, key) {
   if (key == null) return cards;
+  if (isFileScope(key)) {
+    const path = key.slice(FILE_SCOPE_PREFIX.length);
+    return cards.filter(c => c.sourcePath === path);
+  }
   if (isHeadingScope(key)) {
     const heading = key.slice(HEADING_PREFIX.length);
     return cards.filter(c => c.tableHeading === heading);

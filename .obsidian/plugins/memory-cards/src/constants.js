@@ -72,7 +72,6 @@ const WORD_HINT_MOTION = Object.freeze({
   delay: 600,
   duration: 450,
   stagger: 60,
-  immediateStagger: 50,
 });
 
 // 单条录音的安全超时, 防止某条坏音频把自动播放卡死
