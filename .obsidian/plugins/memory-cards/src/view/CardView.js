@@ -819,13 +819,15 @@ class CardView extends ItemView {
     if (bookmark && bookmark.tableKey === removedBookmark.tableKey && bookmark.word === removedBookmark.word && bookmark.occurrence > removedBookmark.occurrence) bookmark.occurrence--;
     const isCurrent = () => !this.closed && token === this.loadToken && path === this.deckPath && tableKey === this.tableKey;
     let removed = false;
+    const deleteMeta = { removedHighlights: 0 };
     try {
       // 先存完待写评分, 免得删除后旧队列又命中别的同名行。
       await this.flushScores();
       const file = this.app.vault.getAbstractFileByPath(path);
       if (!(file instanceof TFile)) return;
       const data = await this.app.vault.process(file, text => {
-        const updated = removeCardRow(text, card, expectedCards, { path });
+        deleteMeta.removedHighlights = 0;
+        const updated = removeCardRow(text, card, expectedCards, { path, meta: deleteMeta });
         removed = updated !== null;
         return updated ?? text;
       });
@@ -838,7 +840,12 @@ class CardView extends ItemView {
         this.session.index = restorePosition(this.session, bookmark, index);
         this.render();
       }
-      new Notice(removed ? `已删除 ${card.word} 及笔记对应整行` : "这一行已变更, 卡片已刷新, 请重新选择后删除", 3500);
+      const msg = !removed
+        ? "这一行已变更, 卡片已刷新, 请重新选择后删除"
+        : deleteMeta.removedHighlights > 0
+          ? `已删除 ${card.word}、笔记对应整行及正文 ${deleteMeta.removedHighlights} 处高亮`
+          : `已删除 ${card.word} 及笔记对应整行`;
+      new Notice(msg, 3500);
     } catch (error) {
       console.error("[MemoryCards] 删除卡片失败", error);
       new Notice("删除失败, 请重新打开笔记后重试", 4000);

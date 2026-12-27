@@ -12,7 +12,7 @@ Grossmann and his colleagues have also found that one of the most reliable ways 
 
 What are we to do, then, when <u>confronted with</u> situations like a disagreement with a ==spouse== or ==negotiating== a ==contract== at work, that <u>require</u> us <u>to</u> <u>take a personal stake</u>? Grossmann argues that even when we aren't able to change the situation, we can still ==evaluate== these experiences from different perspectives.
 
-For example, in one experiment that <u>took place</u> <u>during the peak of</u> a recent economic ==recession==, graduating college ==seniors== were asked to <u>reflect on</u> their job prospects. The students <u>were instructed to</u> imagine their career <u>==either==</u> 'as if you were a distant observer' <u>or</u> 'before your own eyes as if you were right there'. ==Participants== in the group <u>assigned to</u> the 'distant observer' role ==displayed== more wisdom-related reasoning (intellectual humility and recognition of change) than did participants in <u>the control group</u>.
+For example, in one experiment that <u>took place</u> <u>during the peak of</u> a recent economic ==recession==, graduating college ==seniors== were asked to <u>reflect on</u> their job prospects. The students <u>were instructed to</u> imagine their career <u>==either==</u> 'as if you were a distant observer' or 'before your own eyes as if you were right there'. ==Participants== in the group <u>assigned to</u> the 'distant observer' role ==displayed== more wisdom-related reasoning (intellectual humility and recognition of change) than did participants in <u>the control group</u>.
 
 In another study, couples in long-term romantic relationships were instructed to ==visualize== an ==unresolved== relationship conflict either <u>through the eyes of</u> an outsider or from their own perspective. Participants then discussed the ==incident== with their partner for 10 minutes, <u>after which</u> they wrote down their thoughts about it. Couples in the 'other's eyes' condition were significantly more likely to <u>rely on</u> wise reasoning – recognizing others' perspectives and searching for a compromise – compared to the couples in the ==egocentric== condition.
 
@@ -23,7 +23,7 @@ We might <u>associate</u> wisdom <u>with</u> intelligence or particular personal
 
 | 对象 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| the control group | 对照组 | than did participants in **the control group** | 0 |
+| the control group | 对照组 | than did participants in **the control group** | 3 |
 | contextual factors | 情境因素 | Understanding the role of such **contextual factors** offers unique insights | 1 |
 | empirical findings | 实证研究结果; 经验性发现 | Recent **empirical findings** from cognitive, developmental, social, and personality psychology | 0 |
 | expansive viewpoint | 开阔的视角 | Looking at problems from this more **expansive viewpoint** appears to foster cognitive processes | 0 |
@@ -37,7 +37,7 @@ We might <u>associate</u> wisdom <u>with</u> intelligence or particular personal
 | rely on ... | 依赖 ...; 依靠 ... | were significantly more likely to **rely on** wise reasoning | 0 |
 | focus on ... | 专注于 ...; 聚焦于 ... | we **focus on** 'the focal features of the environment' | 0 |
 | depend on ... | 取决于 ...; 依赖 ... | our ability to reason wisely **depends on** a variety of external factors | 0 |
-| reflect on ... | 反思 ...; 认真思考 ... | graduating college seniors were asked to **reflect on** their job prospects | 0 |
+| reflect on ... | 反思 ...; 认真思考 ... | graduating college seniors were asked to **reflect on** their job prospects | 5 |
 | come up with ... | 想出 ...; 提出 ... | **Coming up with** a definition of wisdom is challenging | 0 |
 | be instructed to do | 被指示去 ...; 按要求做 ... | The students **were instructed to** imagine their career | 0 |
 | be considered one of ... | 被视为 ... 之一 | Across cultures, wisdom **has been considered one of** the most revered human qualities | 1 |

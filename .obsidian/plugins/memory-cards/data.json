@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
+  "lastDeck": "a. language/06. reading/06. 研究报道/Insect-inspired robots.md",
   "recent": [
+    "a. language/06. reading/06. 研究报道/Insect-inspired robots.md",
     "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
     "a. language/02. word/a. 雅思词汇真经/03-动物保护.md",
     "a. language/06. reading/06. 研究报道/How stress affects our judgement.md",
     "a. language/06. reading/06. 研究报道/How could multilingualism benefit India's poorest schoolchildren.md",
-    "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
-    "a. language/06. reading/06. 研究报道/Does education fuel economic growth.md"
+    "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -1016,6 +1016,14 @@
           "word": "filmography",
           "occurrence": 0
         }
+      }
+    },
+    "a. language/06. reading/06. 研究报道/Insect-inspired robots.md": {
+      "progress": 32,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "cockroach",
+        "occurrence": 0
       }
     }
   },

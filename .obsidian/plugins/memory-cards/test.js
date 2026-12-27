@@ -1427,4 +1427,73 @@ test("主卡音标: 单词卡展示音标, 无音标/对仗卡/语块模式隐�
   assert.strictEqual(CardFace.prototype.inTrigger.call(face, { closest: (sel) => sel === ".mc-phonetic" }), true);
 });
 
+test("删卡片同步取消正文所有对应高亮, 嵌套与特殊注释互不误伤", () => {
+  const path = "a. language/06. reading/06. 研究报道/How to make wise decisions.md";
+  const doc = [
+    "# 原文",
+    "",
+    "Recent ==examining== and ==examined== studies show <u>==given==</u> the right ==context==. Situations <u>require</u> us <u>to</u> act, and ==extra==<!--para: more--> stays.",
+    "",
+    "# 题目",
+    "",
+    "Do not touch ==examine== in questions.",
+    "",
+    "# 语块",
+    "",
+    "| 修饰 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| given ... | 考虑到 | **given** the right context | 1 |",
+    "",
+    "| 句型 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| require AAA to do BBB | 要求 AAA 做 BBB | Situations **require** us **to** act | 1 |",
+    "",
+    "| 待整理 | 释义 | 语块 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| right context |  |  | 1 |",
+    "",
+    "# 单词",
+    "",
+    "| 单词 | 音标 | 释义 | 评分 |",
+    "| --- | --- | --- | --- |",
+    "| examine | /ɪɡˈzæmɪn/ | vt. 考察 | 1 |",
+    "| given | /ˈɡɪvn/ | prep. 考虑到 | 1 |",
+  ].join("\n");
+
+  // 1. 删单词卡 examine → 取消正文 examining 和 examined 两处高亮, 但保留 # 题目 里的 ==examine== 和 para 注释
+  const cards1 = parseDeck(doc, { path });
+  const examineCard = cards1.find(c => c.word === "examine");
+  const meta1 = { removedHighlights: 0 };
+  const after1 = removeCardRow(doc, examineCard, cards1, { path, meta: meta1 });
+  assert.strictEqual(meta1.removedHighlights, 2);
+  assert.ok(after1.includes("Recent examining and examined studies"));
+  assert.ok(after1.includes("==extra==<!--para: more-->"));
+  assert.ok(after1.includes("Do not touch ==examine== in questions."));
+  assert.ok(!after1.includes("| examine |"));
+
+  // 2. 删嵌套单词卡 given → 只拆 ==given==, 保留外层 <u>given</u>
+  const cards2 = parseDeck(after1, { path });
+  const givenWordCard = cards2.find(c => c.word === "given" && c.tableHeader === "单词");
+  const after2 = removeCardRow(after1, givenWordCard, cards2, { path });
+  assert.ok(after2.includes("<u>given</u> the right ==context=="));
+
+  // 3. 删短语卡 given ... → 拆掉 <u>given</u>
+  const cards3 = parseDeck(after2, { path });
+  const givenPhraseCard = cards3.find(c => c.word === "given ...");
+  const after3 = removeCardRow(after2, givenPhraseCard, cards3, { path });
+  assert.ok(after3.includes("show given the right ==context=="));
+
+  // 4. 删分段句型卡 require AAA to do BBB → 同时拆掉 <u>require</u> 和 <u>to</u>
+  const cards4 = parseDeck(after3, { path });
+  const reqCard = cards4.find(c => c.word === "require AAA to do BBB");
+  const after4 = removeCardRow(after3, reqCard, cards4, { path });
+  assert.ok(after4.includes("Situations require us to act"));
+
+  // 5. 删掉「待整理」表最后一条卡 → 连带移除空「待整理」表
+  const cards5 = parseDeck(after4, { path });
+  const todoCard = cards5.find(c => c.tableHeader === "待整理");
+  const after5 = removeCardRow(after4, todoCard, cards5, { path });
+  assert.ok(!after5.includes("| 待整理 |"));
+});
+
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);
