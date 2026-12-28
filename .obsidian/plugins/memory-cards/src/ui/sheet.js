@@ -93,7 +93,7 @@ class Sheet {
   }
 
   /**
-   * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧标「当前」。
+   * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧显示 ✓。
    * trailing: 控件元素 (开关等); onClick 存在时整行可点。
    */
   row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false, danger = false }) {
@@ -106,7 +106,7 @@ class Sheet {
     if (desc) text.createDiv({ cls: "mc-row-desc", text: desc });
     const tail = row.createDiv("mc-row-trailing");
     if (trailing) tail.appendChild(trailing);
-    else if (selected) tail.createSpan({ cls: "mc-row-current", text: "当前" });
+    else if (selected) tail.createSpan({ cls: "mc-row-check", text: "✓" });
     if (onClick && !disabled) {
       row.addClass("is-clickable");
       row.setAttr("role", "button");

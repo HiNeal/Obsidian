@@ -10,6 +10,8 @@ const ICONS = {
   // 两张错落叠放的卡片: 插件图标
   cards: `<g ${S}><rect x="4" y="7" width="12" height="14" rx="2.6"/><path d="M8.5 4.6A2.6 2.6 0 0 1 10.8 3h6.6A2.6 2.6 0 0 1 20 5.6v10.2a2.6 2.6 0 0 1-1.7 2.4"/></g>`,
   note: `<g ${S}><path d="M13.5 3H7.4A2.4 2.4 0 0 0 5 5.4v13.2A2.4 2.4 0 0 0 7.4 21h9.2a2.4 2.4 0 0 0 2.4-2.4V8.5z"/><path d="M13.5 3v3.6a1.9 1.9 0 0 0 1.9 1.9H19"/><path d="M8.8 13h6.4M8.8 16.6h4"/></g>`,
+  // 三层叠放: 合并同级文章 (注册为 mc-layers 避免 iOS 原生栏把 lucide-layers 替换成 SF Symbol square.stack)
+  layers: `<g ${S}><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g>`,
   // 三角形的视觉重心在左侧 1/3 处, 包围盒中心比按钮中心偏右 1 个单位才显得居中
   play: `<path ${F} d="M6.7 5.9v12.2c0 1.2 1.3 1.9 2.3 1.3l9.7-6.1c1-.6 1-2 0-2.6L9 4.6C8 4 6.7 4.7 6.7 5.9z"/>`,
   pause: `<g ${F}><rect x="6.2" y="5" width="4" height="14" rx="1.6"/><rect x="13.8" y="5" width="4" height="14" rx="1.6"/></g>`,
@@ -39,7 +41,7 @@ function setIconEl(el, name) {
 
 /** Obsidian 的 addIcon 用 0-100 视口; 等比放大 24 网格。 */
 function registerIcons(addIcon) {
-  for (const name of ["cards", "note"]) {
+  for (const name of ["cards", "note", "layers"]) {
     addIcon(`mc-${name}`, `<g transform="scale(4.1667)">${ICONS[name]}</g>`);
   }
 }

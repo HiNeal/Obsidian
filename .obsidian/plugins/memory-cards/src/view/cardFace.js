@@ -171,34 +171,55 @@ class CardFace {
       this.hintReadyAt = 0;
     } else if (this.revealed) {
       const immediate = this.el.hasClass("is-hint-immediate");
-      const delay = immediate ? 0 : WORD_HINT_MOTION.delay;
+      const delay = immediate ? WORD_HINT_MOTION.immediateDelay : WORD_HINT_MOTION.delay;
       this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
     }
     this.peekCard = null;
     this.hidePeek();
   }
 
-  /** 音频播放结束后放行构词颜色变化: 去掉等待态并立即从左到右轻缓褪色。 */
+  /** 音频播放结束后放行合拢动画: 从拆解态略作停留后平滑合拢成完整词。 */
   releaseWordHints() {
     if (!this.hintWaiting) return;
     this.hintWaiting = false;
     this.el.removeClass("is-hint-waiting");
     this.el.addClass("is-hint-immediate");
     this.hintReadyAt = this.hintAltCount > 0 && this.revealed && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      ? performance.now() + WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
   }
 
-  /** 当前卡构词分层动画还剩多少秒结束 (无动画或已结束返回 0)。 */
+  /** 暂停后重新播放时, 从头重跑当前卡的「完整 → 拆解 → 回归完整」构词动画并重置结束时间。 */
+  restartWordHints({ immediate = false } = {}) {
+    if (this.memoryHints === false || !this.revealed || !this.hintAltCount) {
+      this.hintReadyAt = 0;
+      return;
+    }
+    this.hintWaiting = false;
+    this.el.removeClass("is-hint-waiting");
+    this.el.toggleClass("is-hint-immediate", immediate);
+    const parts = this.wordEl.querySelectorAll(".mc-word-part.is-alt");
+    if (!parts.length) {
+      this.hintReadyAt = 0;
+      return;
+    }
+    for (const part of parts) part.style.animation = "none";
+    void this.wordEl.offsetWidth;
+    for (const part of parts) part.style.animation = "";
+    const delay = immediate ? WORD_HINT_MOTION.immediateDelay : WORD_HINT_MOTION.delay;
+    this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
+  }
+
+  /** 当前卡构词合拢动画还剩多少秒结束 (无动画或已结束返回 0)。 */
   hintRemainingSec(now = performance.now()) {
     if (this.memoryHints === false || !this.hintAltCount || !this.hintReadyAt) return 0;
     return Math.max(0, (this.hintReadyAt - now) / 1000);
   }
 
-  /** 复习模式揭晓后即时淡入构词分层所需的总时长 (秒)。 */
+  /** 复习模式揭晓后构词合拢所需的总时长 (秒)。 */
   hintImmediateDurationSec() {
     if (this.memoryHints === false || !this.hintAltCount) return 0;
-    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
+    return (WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
   }
 
   schedulePeek(delay = PEEK_DELAY) {
@@ -595,7 +616,7 @@ class CardFace {
     if (!this.hintWaiting) this.el.addClass("is-hint-immediate");
     this.el.removeClass("is-concealed");
     this.hintReadyAt = this.hintAltCount > 0 && !this.hintWaiting && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      ? performance.now() + WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     this.el.querySelectorAll(".mc-mask").forEach((m) => m.addClass("is-revealed"));
     this.schedulePeek();

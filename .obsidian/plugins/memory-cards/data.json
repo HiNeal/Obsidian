@@ -961,13 +961,32 @@
       }
     },
     "a. language/02. word/d. 巴朗1100词汇/Week 01.md": {
-      "progress": 33,
+      "progress": 35,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "perceive",
+        "word": "laconic",
         "occurrence": 0,
         "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
-      }
+      },
+      "tableProgress": {
+        "heading:短语": 0,
+        "heading:单词": 0
+      },
+      "tableBookmarks": {
+        "heading:短语": {
+          "tableKey": "[\"短语\",\"对象\",1]",
+          "word": "wet blanket",
+          "occurrence": 0,
+          "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
+        },
+        "heading:单词": {
+          "tableKey": "[\"单词\",\"单词\",1]",
+          "word": "intrepid",
+          "occurrence": 0,
+          "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
+        }
+      },
+      "interval": 0
     },
     "a. language/02. word/d. 巴朗1100词汇/01-Week 01-05.md": {
       "progress": 105,
@@ -1059,5 +1078,5 @@
   "showMemory": true,
   "memoryHints": true,
   "topLine": "word",
-  "showPhonetic": false
+  "showPhonetic": true
 }

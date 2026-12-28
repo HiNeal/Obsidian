@@ -142,39 +142,79 @@ class MemoryCardsPlugin extends Plugin {
     return Boolean(this.app.workspace.getActiveViewOfType(CardView));
   }
 
-  /** iOS 1.16 原生顶栏会给每个视图强行追加右侧边栏按钮; 卡片模式下过滤掉它并重新收紧胶囊宽度。 */
+  /**
+   * iOS 1.16 原生顶栏适配:
+   * - 顶部左侧: 卡片模式下把目录入口键换成 iOS 导航返回箭头 (chevron.backward), 点击返回原文;
+   * - 顶部右侧: 过滤掉强行追加的右侧大纲按钮, 并重新收紧胶囊宽度。
+   */
   patchNativeChrome() {
     const nc = this.app.nativeChrome;
-    if (!this.app.isMobile || !nc || this._origGetViewActions) return;
-    if (typeof nc.getViewActions !== "function") return;
+    if (!this.app.isMobile || !nc || this._nativeChromePatched) return;
+    this._nativeChromePatched = true;
     const plugin = this;
-    const orig = nc.getViewActions;
-    this._origGetViewActions = orig;
-    nc.getViewActions = function (openSidebar) {
-      const res = orig.call(this, openSidebar);
-      if (!openSidebar && plugin.isCardActive() && res && Array.isArray(res.buttons)) {
-        const filtered = res.buttons.filter((b) => b.id !== "view-actions:right-sidebar");
-        if (filtered.length !== res.buttons.length) {
-          if (!filtered.length) return { ...res, hidden: true, interactive: false, buttons: [] };
-          const last = filtered[filtered.length - 1].frame;
-          const rightEdge = res.frame.x + res.frame.width;
-          const newWidth = last.x + last.width;
+    if (typeof nc.getSidebarToggle === "function") {
+      const origLeft = nc.getSidebarToggle;
+      this._origGetSidebarToggle = origLeft;
+      nc.getSidebarToggle = function (openSidebar) {
+        if (!openSidebar && plugin.isCardActive()) {
+          const metrics = typeof this.getHeaderMetrics === "function" ? this.getHeaderMetrics() : { left: 16, top: 54, height: 44 };
+          const size = metrics.height || 44;
+          const backId = "left-sidebar:mc-back";
+          if (this.sources && typeof this.sources.set === "function") {
+            this.sources.set(backId, {
+              el: null,
+              onClick: () => plugin.activeCardView()?.backToNote(),
+            });
+          }
           return {
-            ...res,
-            frame: { ...res.frame, x: rightEdge - newWidth, width: newWidth },
-            buttons: filtered,
+            id: "left-sidebar",
+            hidden: false,
+            interactive: true,
+            frame: { x: metrics.left, y: metrics.top, width: size, height: size },
+            buttons: [{
+              id: backId,
+              title: "返回原文",
+              enabled: true,
+              symbol: "chevron.backward",
+              frame: { x: 0, y: 0, width: size, height: size },
+            }],
           };
         }
-      }
-      return res;
-    };
+        return origLeft.call(this, openSidebar);
+      };
+    }
+    if (typeof nc.getViewActions === "function") {
+      const origRight = nc.getViewActions;
+      this._origGetViewActions = origRight;
+      nc.getViewActions = function (openSidebar) {
+        const res = origRight.call(this, openSidebar);
+        if (!openSidebar && plugin.isCardActive() && res && Array.isArray(res.buttons)) {
+          const filtered = res.buttons.filter((b) => b.id !== "view-actions:right-sidebar");
+          if (filtered.length !== res.buttons.length) {
+            if (!filtered.length) return { ...res, hidden: true, interactive: false, buttons: [] };
+            const last = filtered[filtered.length - 1].frame;
+            const rightEdge = res.frame.x + res.frame.width;
+            const newWidth = last.x + last.width;
+            return {
+              ...res,
+              frame: { ...res.frame, x: rightEdge - newWidth, width: newWidth },
+              buttons: filtered,
+            };
+          }
+        }
+        return res;
+      };
+    }
   }
 
   unpatchNativeChrome() {
     const nc = this.app.nativeChrome;
-    if (nc && this._origGetViewActions) {
-      nc.getViewActions = this._origGetViewActions;
+    if (nc && this._nativeChromePatched) {
+      if (this._origGetSidebarToggle) nc.getSidebarToggle = this._origGetSidebarToggle;
+      if (this._origGetViewActions) nc.getViewActions = this._origGetViewActions;
+      this._origGetSidebarToggle = null;
       this._origGetViewActions = null;
+      this._nativeChromePatched = false;
       nc.requestPost && nc.requestPost();
     }
   }
@@ -343,7 +383,8 @@ class MemoryCardsPlugin extends Plugin {
     if (!paths.length) return;
     const target = leaf || this.app.workspace.getLeavesOfType(VIEW_TYPE)[0] || this.app.workspace.getLeaf(true);
     const state = paths.length > 1 ? { files: paths, tableKey } : { file: paths[0], tableKey };
-    await target.setViewState({ type: VIEW_TYPE, active: true, state });
+    const sameNote = paths.length === 1 && target.view?.file?.path === paths[0];
+    await target.setViewState({ type: VIEW_TYPE, active: true, state, ...(sameNote ? { popstate: true } : {}) });
     this.app.workspace.revealLeaf(target);
   }
 }

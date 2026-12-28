@@ -67,10 +67,12 @@ const MOTION = Object.freeze({
   swipeVelocity: 0.5,   // px/ms
 });
 
-// 构词深浅分层淡入动画时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+// 构词「完整 → 拆解 → 回归完整」时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+// 450ms 完整词初看 + 750ms 柔和拆解 + 1200ms 拆解停留 + 750ms 柔和合拢 = 2700ms 动画
 const WORD_HINT_MOTION = Object.freeze({
-  delay: 600,
-  duration: 450,
+  delay: 450,
+  immediateDelay: 0,
+  duration: 2700,
   stagger: 60,
 });
 

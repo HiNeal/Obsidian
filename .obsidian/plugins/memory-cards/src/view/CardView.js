@@ -2,11 +2,11 @@
 // 对弹窗公开 setXxx() 一组方法, 弹窗只调这些方法, 不碰 DOM。
 
 const { ItemView, TFile, Notice } = require("obsidian");
-const { VIEW_TYPE, MOTION } = require("../constants");
+const { VIEW_TYPE, MOTION, WORD_HINT_MOTION } = require("../constants");
 const { parseDeck } = require("../parse");
 const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
-const { tableScopes, headingScopes, isHeadingScope, scopeCards } = require("../tableScopes");
+const { tableScopes, headingScopes, isHeadingScope, isHeadingsScope, isAnyHeadingScope, decodeHeadingScopes, scopeCards } = require("../tableScopes");
 const {
   FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes,
 } = require("../multiDeck");
@@ -91,18 +91,33 @@ class CardView extends ItemView {
       stopSpeech: () => { this.speakToken++; this.player.stop(); },
       delayAfter: (elapsed) => {
         const p = this.prefs;
+        const deckHasHints = this.store.memoryHints !== false
+          && Boolean(this.session?.cards?.some((c) => c.memory && !c.paired && !c.zhEn));
+        const pause = p.interval > 0 ? p.interval : (deckHasHints ? 0.35 : 0);
         if (p.review && !p.dictation) {
+          const minAfterReveal = deckHasHints ? WORD_HINT_MOTION.duration / 1000 : 0;
           if (this.face && !this.face.revealed) {
             const reveal = Math.max(0, p.revealDelay - elapsed);
-            return p.interval + reveal + this.face.hintImmediateDurationSec();
+            const hint = Math.max(minAfterReveal, this.face.hintImmediateDurationSec());
+            return reveal + hint + pause;
           }
-          return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+          const rem = this.face ? this.face.hintRemainingSec() : 0;
+          const afterReveal = Math.max(0, elapsed - p.revealDelay);
+          const baseRem = Math.max(0, minAfterReveal - afterReveal, rem);
+          return baseRem + pause;
         }
-        return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+        const minTotal = deckHasHints ? (WORD_HINT_MOTION.delay + WORD_HINT_MOTION.duration) / 1000 : 0;
+        const rem = this.face ? this.face.hintRemainingSec() : 0;
+        const baseRem = Math.max(0, minTotal - elapsed, rem);
+        return baseRem + pause;
       },
       advance: () => this.move(1),
       onState: (on) => {
-        if (on) this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
+        if (on) {
+          this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
+          const p = this.prefs;
+          this.face && this.face.restartWordHints({ immediate: Boolean(p.review && !p.dictation) });
+        }
         this.controls && this.controls.setPlaying(on);
       },
     });
@@ -115,6 +130,15 @@ class CardView extends ItemView {
     if (this.tableKey == null) return null;
     if (isFileScope(this.tableKey)) return (this.files || []).find(f => f.key === this.tableKey) || null;
     if (isHeadingScope(this.tableKey)) return (this.headings || []).find(h => h.key === this.tableKey) || null;
+    if (isHeadingsScope(this.tableKey)) {
+      const selected = new Set(decodeHeadingScopes(this.tableKey));
+      const matched = (this.headings || []).filter(h => selected.has(h.heading));
+      if (!matched.length) return null;
+      return {
+        key: this.tableKey,
+        label: matched.length === 1 ? matched[0].label : `${matched[0].label} 等 ${matched.length} 项`,
+      };
+    }
     return (this.tables || []).find(t => t.key === this.tableKey) || null;
   }
 
@@ -154,17 +178,23 @@ class CardView extends ItemView {
 
   async onOpen() {
     this.ensureBuilt();
+    this.backButton = this.addAction("chevron-left", "返回原文", () => this.backToNote());
+    this.backButton.addClass("mc-back-action");
+    this.backButton.removeAttribute("aria-label");
     this.noteButton = this.addAction("mc-note", "返回笔记", () => this.backToNote());
     this.noteButton.addClass("mc-note-action");
-    this.noteButton.removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
-    this.mergeButton = this.addAction("layers", "合并同级文章", () => this.openMergeSheet());
+    this.noteButton.removeAttribute("aria-label"); // 不要悬浮提示，仅作非原生移动端兜底
+    this.mergeButton = this.addAction("mc-layers", "合并同级文章", () => this.openMergeSheet());
     this.mergeButton.addClass("mc-merge-action");
     this.mergeButton.removeAttribute("aria-label");
     this.deleteButton = this.addAction("trash-2", "删除当前卡片及笔记整行 (⌘⌫)", () => this.deleteCurrentCard());
     this.deleteButton.addClass("mc-delete-action");
-    // 删除键挪到左侧: 紧跟 Obsidian 自带的 后退/前进 按钮
+    // 桌面端左侧导航区: 返回原文箭头 + 删除键 (替代原先后退/前进按钮)
     const nav = this.containerEl.querySelector(".view-header-nav-buttons");
-    if (nav) nav.appendChild(this.deleteButton);
+    if (nav) {
+      nav.prepend(this.backButton);
+      nav.appendChild(this.deleteButton);
+    }
     this.renderChrome();
 
     this.registerEvent(this.app.vault.on("modify", (file) => {
@@ -449,7 +479,7 @@ class CardView extends ItemView {
       this.face.render(card, {
         dictation: prefs.dictation,
         review: prefs.review && !prefs.dictation,
-        deferHints: Boolean(deferHints && this.store.speech && !prefs.dictation),
+        deferHints: false,
       });
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });
@@ -476,8 +506,8 @@ class CardView extends ItemView {
     if (this.tableKey != null && this.allCards.length > 0) {
       const title = isFileScope(this.tableKey)
         ? "该文章已移除或没有可学习的表格"
-        : isHeadingScope(this.tableKey)
-          ? "该标题已移除或没有可学习的表格"
+        : isAnyHeadingScope(this.tableKey)
+          ? "所选标题已移除或没有可学习的表格"
           : "这张表已移除或没有可学习的条目";
       const backLabel = this.isMulti ? "切回全部合集" : "切回整篇笔记";
       this.emptyEl.createDiv({ cls: "mc-empty-title", text: title });
@@ -510,6 +540,7 @@ class CardView extends ItemView {
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
       this.deleteButton.toggleClass("is-disabled", disabled);
     }
+    this.app.nativeChrome?.requestPost?.();
     this.controls.setOrder(prefs.order);
     this.controls.setPlaying(this.autoplay.on);
     this.syncHeaderTitle();
@@ -553,9 +584,13 @@ class CardView extends ItemView {
         ],
         { duration: inDuration, easing: "cubic-bezier(.22,1,.36,1)" },
       );
-      if (!this.closed && !this.autoplay.on) {
+      if (!this.closed) {
         spoke = true;
-        requestAnimationFrame(() => { if (!this.closed) this.speakCurrent(); });
+        requestAnimationFrame(() => {
+          if (this.closed) return;
+          if (this.autoplay.on) this.autoplay.cycle();
+          else this.speakCurrent();
+        });
       }
       await settle(inAnim, inDuration);
     } finally {
@@ -569,7 +604,11 @@ class CardView extends ItemView {
         this.autoplay.stop();
       } else {
         this.saveProgress();
-        this.startCardCycle({ speak: !spoke });
+        this.scheduleReveal();
+        if (!spoke) {
+          if (this.autoplay.on) this.autoplay.cycle();
+          else this.speakCurrent();
+        }
       }
     }
   }
@@ -1045,7 +1084,6 @@ class CardView extends ItemView {
 
   async backToNote() {
     const card = this.session && this.session.card;
-    const scope = this.currentScope();
     const targetPath = card?.sourcePath
       || (isFileScope(this.tableKey) ? this.tableKey.slice(FILE_SCOPE_PREFIX.length) : "")
       || this.deckPath
@@ -1055,8 +1093,11 @@ class CardView extends ItemView {
     if (!(file instanceof TFile)) return;
     this.autoplay.stop();
     this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, targetPath); // 别再被自动切回卡片
-    const line = (!this.isMulti && scope?.line != null) ? scope.line : card?.line;
-    await this.leaf.openFile(file, line != null ? { eState: { line } } : undefined);
+    // popstate: true 避免把卡片视图写入标签页的前进/后退历史, 保持原文原本的导航历史不变
+    await this.leaf.setViewState(
+      { type: "markdown", active: true, state: { file: file.path }, popstate: true },
+      { scroll: 0 },
+    );
   }
 }
 

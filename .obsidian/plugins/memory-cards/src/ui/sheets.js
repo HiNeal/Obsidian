@@ -7,7 +7,7 @@ const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
 const { parseDeck } = require("../parse");
 const { SCORE_MAX } = require("../score");
-const { isHeadingScope } = require("../tableScopes");
+const { isAnyHeadingScope, decodeHeadingScopes, encodeHeadingScopes } = require("../tableScopes");
 const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, countCardKinds, formatMergeTitle } = require("../multiDeck");
 const { baseName, folderOf } = require("../text");
 
@@ -74,39 +74,45 @@ class OrderSheet extends Sheet {
 
     const headings = this.view.headings || [];
     if (headings.length > 1 || currentScope != null) {
-      const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
-      const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
-      const totalCount = (this.view.allCards || cards).length;
-      this.row(byHeading, {
-        title: "整篇笔记",
-        desc: `共 ${totalCount} 个词`,
-        selected: currentScope == null,
-        onClick: chooseScope(null),
-      });
-      if (currentScope != null && !isHeadingScope(currentScope)) {
+      const byHeading = this.group(body, { label: "按标题", footnote: "不选为全部, 可勾选一个或多个标题。" });
+      const allHeadingNames = headings.map((h) => h.heading);
+      const selectedHeadings = isAnyHeadingScope(currentScope)
+        ? new Set(decodeHeadingScopes(currentScope))
+        : new Set();
+
+      if (currentScope != null && !isAnyHeadingScope(currentScope)) {
         const table = (this.view.tables || []).find((t) => t.key === currentScope);
         if (table) {
           this.row(byHeading, {
             title: table.label,
             desc: `当前单表 · ${table.count} 个词`,
             selected: true,
-            onClick: chooseScope(table.key),
+            onClick: () => { this.close(); this.view.selectScope(table.key); },
           });
         }
       }
       for (const h of headings) {
+        const checked = selectedHeadings.has(h.heading);
         this.row(byHeading, {
           title: h.label,
           desc: h.tableCount > 1 ? `${h.tableCount} 张表 · ${h.count} 个词` : `${h.count} 个词`,
-          selected: currentScope === h.key,
-          onClick: chooseScope(h.key),
+          selected: checked,
+          onClick: async () => {
+            const next = new Set(selectedHeadings);
+            if (next.has(h.heading)) next.delete(h.heading);
+            else next.add(h.heading);
+            const ordered = allHeadingNames.filter((name) => next.has(name));
+            const nextKey = encodeHeadingScopes(ordered);
+            await this.view.selectScope(nextKey);
+            if (this.isOpen) this.refresh();
+          },
         });
       }
     }
   }
 }
 
-/** 设置: 学习方式、自动播放、复习、发音、卡组, 合在一个弹窗里。 */
+/** 设置: 学习方式、显示、播放, 合在一个弹窗里。 */
 class SettingsSheet extends Sheet {
   constructor(app, view) {
     super(app, { title: "设置", host: view.contentEl });
@@ -116,7 +122,6 @@ class SettingsSheet extends Sheet {
   build(body) {
     const view = this.view;
     const prefs = view.prefs;
-    const session = view.session;
     const reviewOn = prefs.review && !prefs.dictation;
 
     const study = this.group(body, { label: "学习方式", footnote: "按 ↑ / ↓ 给单词表、短语表的词加减分 (0–5)。" });
@@ -151,27 +156,14 @@ class SettingsSheet extends Sheet {
       trailing: toggle({ value: view.store.showPhonetic, onChange: (v) => view.plugin.setShowPhonetic(v) }).el,
     });
 
-    const play = this.group(body, { label: "播放", footnote: "发音只读单词本身, 没有录音就跳过。" });
+    const play = this.group(body, { label: "播放", footnote: "动画与发音结束后再按此停顿切卡；无录音自动跳过。" });
     this.block(play, rangeField({
-      title: reviewOn ? "释义后停顿" : "读完后停顿", ...LIMITS.interval, value: prefs.interval, format: seconds,
+      title: reviewOn ? "释义后停顿" : "切卡前停顿", ...LIMITS.interval, value: prefs.interval, format: seconds,
       onInput: (v) => view.setPause(v),
     }).el);
     this.row(play, {
       title: "播放发音",
       trailing: toggle({ value: view.store.speech, onChange: (v) => view.setSpeech(v) }).el,
-    });
-
-    const deck = this.group(body, { label: "卡组" });
-    const cardDesc = session.card
-      ? (view.isMulti && session.card.sourcePath ? `${session.card.word} · ${baseName(session.card.sourcePath)}` : session.card.word)
-      : "";
-    this.row(deck, {
-      title: "在笔记中定位本词", desc: cardDesc, disabled: !session.card,
-      onClick: () => { this.close(); view.backToNote(); },
-    });
-    this.row(deck, {
-      title: "切换卡组", desc: deckDisplayTitle(view.deckPaths),
-      onClick: () => { this.close(); view.openDeckSheet(); },
     });
   }
 }
@@ -389,7 +381,6 @@ class MergeSheet extends Sheet {
       this.row(group, {
         title: item.title,
         selected: checked,
-        trailing: checked ? createSpan({ cls: "mc-row-check", text: "✓" }) : null,
         onClick: () => {
           if (this.selected.has(item.path)) this.selected.delete(item.path);
           else this.selected.add(item.path);

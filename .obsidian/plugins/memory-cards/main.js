@@ -145,39 +145,79 @@ class MemoryCardsPlugin extends Plugin {
     return Boolean(this.app.workspace.getActiveViewOfType(CardView));
   }
 
-  /** iOS 1.16 原生顶栏会给每个视图强行追加右侧边栏按钮; 卡片模式下过滤掉它并重新收紧胶囊宽度。 */
+  /**
+   * iOS 1.16 原生顶栏适配:
+   * - 顶部左侧: 卡片模式下把目录入口键换成 iOS 导航返回箭头 (chevron.backward), 点击返回原文;
+   * - 顶部右侧: 过滤掉强行追加的右侧大纲按钮, 并重新收紧胶囊宽度。
+   */
   patchNativeChrome() {
     const nc = this.app.nativeChrome;
-    if (!this.app.isMobile || !nc || this._origGetViewActions) return;
-    if (typeof nc.getViewActions !== "function") return;
+    if (!this.app.isMobile || !nc || this._nativeChromePatched) return;
+    this._nativeChromePatched = true;
     const plugin = this;
-    const orig = nc.getViewActions;
-    this._origGetViewActions = orig;
-    nc.getViewActions = function (openSidebar) {
-      const res = orig.call(this, openSidebar);
-      if (!openSidebar && plugin.isCardActive() && res && Array.isArray(res.buttons)) {
-        const filtered = res.buttons.filter((b) => b.id !== "view-actions:right-sidebar");
-        if (filtered.length !== res.buttons.length) {
-          if (!filtered.length) return { ...res, hidden: true, interactive: false, buttons: [] };
-          const last = filtered[filtered.length - 1].frame;
-          const rightEdge = res.frame.x + res.frame.width;
-          const newWidth = last.x + last.width;
+    if (typeof nc.getSidebarToggle === "function") {
+      const origLeft = nc.getSidebarToggle;
+      this._origGetSidebarToggle = origLeft;
+      nc.getSidebarToggle = function (openSidebar) {
+        if (!openSidebar && plugin.isCardActive()) {
+          const metrics = typeof this.getHeaderMetrics === "function" ? this.getHeaderMetrics() : { left: 16, top: 54, height: 44 };
+          const size = metrics.height || 44;
+          const backId = "left-sidebar:mc-back";
+          if (this.sources && typeof this.sources.set === "function") {
+            this.sources.set(backId, {
+              el: null,
+              onClick: () => plugin.activeCardView()?.backToNote(),
+            });
+          }
           return {
-            ...res,
-            frame: { ...res.frame, x: rightEdge - newWidth, width: newWidth },
-            buttons: filtered,
+            id: "left-sidebar",
+            hidden: false,
+            interactive: true,
+            frame: { x: metrics.left, y: metrics.top, width: size, height: size },
+            buttons: [{
+              id: backId,
+              title: "返回原文",
+              enabled: true,
+              symbol: "chevron.backward",
+              frame: { x: 0, y: 0, width: size, height: size },
+            }],
           };
         }
-      }
-      return res;
-    };
+        return origLeft.call(this, openSidebar);
+      };
+    }
+    if (typeof nc.getViewActions === "function") {
+      const origRight = nc.getViewActions;
+      this._origGetViewActions = origRight;
+      nc.getViewActions = function (openSidebar) {
+        const res = origRight.call(this, openSidebar);
+        if (!openSidebar && plugin.isCardActive() && res && Array.isArray(res.buttons)) {
+          const filtered = res.buttons.filter((b) => b.id !== "view-actions:right-sidebar");
+          if (filtered.length !== res.buttons.length) {
+            if (!filtered.length) return { ...res, hidden: true, interactive: false, buttons: [] };
+            const last = filtered[filtered.length - 1].frame;
+            const rightEdge = res.frame.x + res.frame.width;
+            const newWidth = last.x + last.width;
+            return {
+              ...res,
+              frame: { ...res.frame, x: rightEdge - newWidth, width: newWidth },
+              buttons: filtered,
+            };
+          }
+        }
+        return res;
+      };
+    }
   }
 
   unpatchNativeChrome() {
     const nc = this.app.nativeChrome;
-    if (nc && this._origGetViewActions) {
-      nc.getViewActions = this._origGetViewActions;
+    if (nc && this._nativeChromePatched) {
+      if (this._origGetSidebarToggle) nc.getSidebarToggle = this._origGetSidebarToggle;
+      if (this._origGetViewActions) nc.getViewActions = this._origGetViewActions;
+      this._origGetSidebarToggle = null;
       this._origGetViewActions = null;
+      this._nativeChromePatched = false;
       nc.requestPost && nc.requestPost();
     }
   }
@@ -346,7 +386,8 @@ class MemoryCardsPlugin extends Plugin {
     if (!paths.length) return;
     const target = leaf || this.app.workspace.getLeavesOfType(VIEW_TYPE)[0] || this.app.workspace.getLeaf(true);
     const state = paths.length > 1 ? { files: paths, tableKey } : { file: paths[0], tableKey };
-    await target.setViewState({ type: VIEW_TYPE, active: true, state });
+    const sameNote = paths.length === 1 && target.view?.file?.path === paths[0];
+    await target.setViewState({ type: VIEW_TYPE, active: true, state, ...(sameNote ? { popstate: true } : {}) });
     this.app.workspace.revealLeaf(target);
   }
 }
@@ -429,10 +470,12 @@ const MOTION = Object.freeze({
   swipeVelocity: 0.5,   // px/ms
 });
 
-// 构词深浅分层淡入动画时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+// 构词「完整 → 拆解 → 回归完整」时长 (毫秒, 与 styles.css 中 .mc-word-part.is-alt 保持一致)
+// 450ms 完整词初看 + 750ms 柔和拆解 + 1200ms 拆解停留 + 750ms 柔和合拢 = 2700ms 动画
 const WORD_HINT_MOTION = Object.freeze({
-  delay: 600,
-  duration: 450,
+  delay: 450,
+  immediateDelay: 0,
+  duration: 2700,
   stagger: 60,
 });
 
@@ -2226,6 +2269,8 @@ const ICONS = {
   // 两张错落叠放的卡片: 插件图标
   cards: `<g ${S}><rect x="4" y="7" width="12" height="14" rx="2.6"/><path d="M8.5 4.6A2.6 2.6 0 0 1 10.8 3h6.6A2.6 2.6 0 0 1 20 5.6v10.2a2.6 2.6 0 0 1-1.7 2.4"/></g>`,
   note: `<g ${S}><path d="M13.5 3H7.4A2.4 2.4 0 0 0 5 5.4v13.2A2.4 2.4 0 0 0 7.4 21h9.2a2.4 2.4 0 0 0 2.4-2.4V8.5z"/><path d="M13.5 3v3.6a1.9 1.9 0 0 0 1.9 1.9H19"/><path d="M8.8 13h6.4M8.8 16.6h4"/></g>`,
+  // 三层叠放: 合并同级文章 (注册为 mc-layers 避免 iOS 原生栏把 lucide-layers 替换成 SF Symbol square.stack)
+  layers: `<g ${S}><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></g>`,
   // 三角形的视觉重心在左侧 1/3 处, 包围盒中心比按钮中心偏右 1 个单位才显得居中
   play: `<path ${F} d="M6.7 5.9v12.2c0 1.2 1.3 1.9 2.3 1.3l9.7-6.1c1-.6 1-2 0-2.6L9 4.6C8 4 6.7 4.7 6.7 5.9z"/>`,
   pause: `<g ${F}><rect x="6.2" y="5" width="4" height="14" rx="1.6"/><rect x="13.8" y="5" width="4" height="14" rx="1.6"/></g>`,
@@ -2255,7 +2300,7 @@ function setIconEl(el, name) {
 
 /** Obsidian 的 addIcon 用 0-100 视口; 等比放大 24 网格。 */
 function registerIcons(addIcon) {
-  for (const name of ["cards", "note"]) {
+  for (const name of ["cards", "note", "layers"]) {
     addIcon(`mc-${name}`, `<g transform="scale(4.1667)">${ICONS[name]}</g>`);
   }
 }
@@ -2273,7 +2318,7 @@ const { toggle, rangeField } = require("./components");
 const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
 const { parseDeck } = require("../parse");
 const { SCORE_MAX } = require("../score");
-const { isHeadingScope } = require("../tableScopes");
+const { isAnyHeadingScope, decodeHeadingScopes, encodeHeadingScopes } = require("../tableScopes");
 const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, countCardKinds, formatMergeTitle } = require("../multiDeck");
 const { baseName, folderOf } = require("../text");
 
@@ -2340,39 +2385,45 @@ class OrderSheet extends Sheet {
 
     const headings = this.view.headings || [];
     if (headings.length > 1 || currentScope != null) {
-      const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
-      const byHeading = this.group(body, { label: "按标题", footnote: "同一标题下的表格合为一个卡片组, 各自记住进度。" });
-      const totalCount = (this.view.allCards || cards).length;
-      this.row(byHeading, {
-        title: "整篇笔记",
-        desc: `共 ${totalCount} 个词`,
-        selected: currentScope == null,
-        onClick: chooseScope(null),
-      });
-      if (currentScope != null && !isHeadingScope(currentScope)) {
+      const byHeading = this.group(body, { label: "按标题", footnote: "不选为全部, 可勾选一个或多个标题。" });
+      const allHeadingNames = headings.map((h) => h.heading);
+      const selectedHeadings = isAnyHeadingScope(currentScope)
+        ? new Set(decodeHeadingScopes(currentScope))
+        : new Set();
+
+      if (currentScope != null && !isAnyHeadingScope(currentScope)) {
         const table = (this.view.tables || []).find((t) => t.key === currentScope);
         if (table) {
           this.row(byHeading, {
             title: table.label,
             desc: `当前单表 · ${table.count} 个词`,
             selected: true,
-            onClick: chooseScope(table.key),
+            onClick: () => { this.close(); this.view.selectScope(table.key); },
           });
         }
       }
       for (const h of headings) {
+        const checked = selectedHeadings.has(h.heading);
         this.row(byHeading, {
           title: h.label,
           desc: h.tableCount > 1 ? `${h.tableCount} 张表 · ${h.count} 个词` : `${h.count} 个词`,
-          selected: currentScope === h.key,
-          onClick: chooseScope(h.key),
+          selected: checked,
+          onClick: async () => {
+            const next = new Set(selectedHeadings);
+            if (next.has(h.heading)) next.delete(h.heading);
+            else next.add(h.heading);
+            const ordered = allHeadingNames.filter((name) => next.has(name));
+            const nextKey = encodeHeadingScopes(ordered);
+            await this.view.selectScope(nextKey);
+            if (this.isOpen) this.refresh();
+          },
         });
       }
     }
   }
 }
 
-/** 设置: 学习方式、自动播放、复习、发音、卡组, 合在一个弹窗里。 */
+/** 设置: 学习方式、显示、播放, 合在一个弹窗里。 */
 class SettingsSheet extends Sheet {
   constructor(app, view) {
     super(app, { title: "设置", host: view.contentEl });
@@ -2382,7 +2433,6 @@ class SettingsSheet extends Sheet {
   build(body) {
     const view = this.view;
     const prefs = view.prefs;
-    const session = view.session;
     const reviewOn = prefs.review && !prefs.dictation;
 
     const study = this.group(body, { label: "学习方式", footnote: "按 ↑ / ↓ 给单词表、短语表的词加减分 (0–5)。" });
@@ -2417,27 +2467,14 @@ class SettingsSheet extends Sheet {
       trailing: toggle({ value: view.store.showPhonetic, onChange: (v) => view.plugin.setShowPhonetic(v) }).el,
     });
 
-    const play = this.group(body, { label: "播放", footnote: "发音只读单词本身, 没有录音就跳过。" });
+    const play = this.group(body, { label: "播放", footnote: "动画与发音结束后再按此停顿切卡；无录音自动跳过。" });
     this.block(play, rangeField({
-      title: reviewOn ? "释义后停顿" : "读完后停顿", ...LIMITS.interval, value: prefs.interval, format: seconds,
+      title: reviewOn ? "释义后停顿" : "切卡前停顿", ...LIMITS.interval, value: prefs.interval, format: seconds,
       onInput: (v) => view.setPause(v),
     }).el);
     this.row(play, {
       title: "播放发音",
       trailing: toggle({ value: view.store.speech, onChange: (v) => view.setSpeech(v) }).el,
-    });
-
-    const deck = this.group(body, { label: "卡组" });
-    const cardDesc = session.card
-      ? (view.isMulti && session.card.sourcePath ? `${session.card.word} · ${baseName(session.card.sourcePath)}` : session.card.word)
-      : "";
-    this.row(deck, {
-      title: "在笔记中定位本词", desc: cardDesc, disabled: !session.card,
-      onClick: () => { this.close(); view.backToNote(); },
-    });
-    this.row(deck, {
-      title: "切换卡组", desc: deckDisplayTitle(view.deckPaths),
-      onClick: () => { this.close(); view.openDeckSheet(); },
     });
   }
 }
@@ -2655,7 +2692,6 @@ class MergeSheet extends Sheet {
       this.row(group, {
         title: item.title,
         selected: checked,
-        trailing: checked ? createSpan({ cls: "mc-row-check", text: "✓" }) : null,
         onClick: () => {
           if (this.selected.has(item.path)) this.selected.delete(item.path);
           else this.selected.add(item.path);
@@ -2815,7 +2851,7 @@ class Sheet {
   }
 
   /**
-   * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧标「当前」。
+   * 一行: 标题 / 说明 [尾部控件]。selected 的行标题换强调色并在右侧显示 ✓。
    * trailing: 控件元素 (开关等); onClick 存在时整行可点。
    */
   row(group, { title, desc = "", trailing = null, onClick = null, disabled = false, selected = false, danger = false }) {
@@ -2828,7 +2864,7 @@ class Sheet {
     if (desc) text.createDiv({ cls: "mc-row-desc", text: desc });
     const tail = row.createDiv("mc-row-trailing");
     if (trailing) tail.appendChild(trailing);
-    else if (selected) tail.createSpan({ cls: "mc-row-current", text: "当前" });
+    else if (selected) tail.createSpan({ cls: "mc-row-check", text: "✓" });
     if (onClick && !disabled) {
       row.addClass("is-clickable");
       row.setAttr("role", "button");
@@ -2924,8 +2960,29 @@ const { scanTables } = require("./parse");
 const { FILE_SCOPE_PREFIX, isFileScope } = require("./multiDeck");
 
 const HEADING_PREFIX = "heading:";
+const HEADINGS_PREFIX = "headings:";
 const headingScopeKey = (heading) => `${HEADING_PREFIX}${heading}`;
 const isHeadingScope = (key) => typeof key === "string" && key.startsWith(HEADING_PREFIX);
+const isHeadingsScope = (key) => typeof key === "string" && key.startsWith(HEADINGS_PREFIX);
+const isAnyHeadingScope = (key) => isHeadingScope(key) || isHeadingsScope(key);
+
+function decodeHeadingScopes(key) {
+  if (isHeadingScope(key)) return [key.slice(HEADING_PREFIX.length)];
+  if (isHeadingsScope(key)) {
+    try {
+      const list = JSON.parse(key.slice(HEADINGS_PREFIX.length));
+      if (Array.isArray(list)) return list.filter((s) => typeof s === "string" && s);
+    } catch { /* ignore */ }
+  }
+  return [];
+}
+
+function encodeHeadingScopes(headings) {
+  const unique = [...new Set(headings.filter(Boolean))];
+  if (!unique.length) return null;
+  if (unique.length === 1) return headingScopeKey(unique[0]);
+  return `${HEADINGS_PREFIX}${JSON.stringify(unique)}`;
+}
 
 // 表格身份来自标题、首列表头与同名表顺序; 不依赖渲染出的表格数量。
 function tableScopes(cards) {
@@ -2985,10 +3042,25 @@ function scopeCards(cards, key) {
     const heading = key.slice(HEADING_PREFIX.length);
     return cards.filter(c => c.tableHeading === heading);
   }
+  if (isHeadingsScope(key)) {
+    const set = new Set(decodeHeadingScopes(key));
+    return cards.filter(c => set.has(c.tableHeading));
+  }
   return cards.filter(c => c.tableKey === key);
 }
 
-module.exports = { tableScopes, headingScopes, headingScopeKey, isHeadingScope, scanTableScopes, scopeCards };
+module.exports = {
+  tableScopes,
+  headingScopes,
+  headingScopeKey,
+  isHeadingScope,
+  isHeadingsScope,
+  isAnyHeadingScope,
+  decodeHeadingScopes,
+  encodeHeadingScopes,
+  scanTableScopes,
+  scopeCards,
+};
 
 },
 "noteTables": function (module, exports, require) {
@@ -3158,11 +3230,11 @@ module.exports = { registerNoteTables };
 // 对弹窗公开 setXxx() 一组方法, 弹窗只调这些方法, 不碰 DOM。
 
 const { ItemView, TFile, Notice } = require("obsidian");
-const { VIEW_TYPE, MOTION } = require("../constants");
+const { VIEW_TYPE, MOTION, WORD_HINT_MOTION } = require("../constants");
 const { parseDeck } = require("../parse");
 const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
-const { tableScopes, headingScopes, isHeadingScope, scopeCards } = require("../tableScopes");
+const { tableScopes, headingScopes, isHeadingScope, isHeadingsScope, isAnyHeadingScope, decodeHeadingScopes, scopeCards } = require("../tableScopes");
 const {
   FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes,
 } = require("../multiDeck");
@@ -3247,18 +3319,33 @@ class CardView extends ItemView {
       stopSpeech: () => { this.speakToken++; this.player.stop(); },
       delayAfter: (elapsed) => {
         const p = this.prefs;
+        const deckHasHints = this.store.memoryHints !== false
+          && Boolean(this.session?.cards?.some((c) => c.memory && !c.paired && !c.zhEn));
+        const pause = p.interval > 0 ? p.interval : (deckHasHints ? 0.35 : 0);
         if (p.review && !p.dictation) {
+          const minAfterReveal = deckHasHints ? WORD_HINT_MOTION.duration / 1000 : 0;
           if (this.face && !this.face.revealed) {
             const reveal = Math.max(0, p.revealDelay - elapsed);
-            return p.interval + reveal + this.face.hintImmediateDurationSec();
+            const hint = Math.max(minAfterReveal, this.face.hintImmediateDurationSec());
+            return reveal + hint + pause;
           }
-          return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+          const rem = this.face ? this.face.hintRemainingSec() : 0;
+          const afterReveal = Math.max(0, elapsed - p.revealDelay);
+          const baseRem = Math.max(0, minAfterReveal - afterReveal, rem);
+          return baseRem + pause;
         }
-        return p.interval + (this.face ? this.face.hintRemainingSec() : 0);
+        const minTotal = deckHasHints ? (WORD_HINT_MOTION.delay + WORD_HINT_MOTION.duration) / 1000 : 0;
+        const rem = this.face ? this.face.hintRemainingSec() : 0;
+        const baseRem = Math.max(0, minTotal - elapsed, rem);
+        return baseRem + pause;
       },
       advance: () => this.move(1),
       onState: (on) => {
-        if (on) this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
+        if (on) {
+          this.plugin.pauseOtherViews && this.plugin.pauseOtherViews(this);
+          const p = this.prefs;
+          this.face && this.face.restartWordHints({ immediate: Boolean(p.review && !p.dictation) });
+        }
         this.controls && this.controls.setPlaying(on);
       },
     });
@@ -3271,6 +3358,15 @@ class CardView extends ItemView {
     if (this.tableKey == null) return null;
     if (isFileScope(this.tableKey)) return (this.files || []).find(f => f.key === this.tableKey) || null;
     if (isHeadingScope(this.tableKey)) return (this.headings || []).find(h => h.key === this.tableKey) || null;
+    if (isHeadingsScope(this.tableKey)) {
+      const selected = new Set(decodeHeadingScopes(this.tableKey));
+      const matched = (this.headings || []).filter(h => selected.has(h.heading));
+      if (!matched.length) return null;
+      return {
+        key: this.tableKey,
+        label: matched.length === 1 ? matched[0].label : `${matched[0].label} 等 ${matched.length} 项`,
+      };
+    }
     return (this.tables || []).find(t => t.key === this.tableKey) || null;
   }
 
@@ -3310,17 +3406,23 @@ class CardView extends ItemView {
 
   async onOpen() {
     this.ensureBuilt();
+    this.backButton = this.addAction("chevron-left", "返回原文", () => this.backToNote());
+    this.backButton.addClass("mc-back-action");
+    this.backButton.removeAttribute("aria-label");
     this.noteButton = this.addAction("mc-note", "返回笔记", () => this.backToNote());
     this.noteButton.addClass("mc-note-action");
-    this.noteButton.removeAttribute("aria-label"); // 不要悬浮提示，放最后以便移动端优先露出
-    this.mergeButton = this.addAction("layers", "合并同级文章", () => this.openMergeSheet());
+    this.noteButton.removeAttribute("aria-label"); // 不要悬浮提示，仅作非原生移动端兜底
+    this.mergeButton = this.addAction("mc-layers", "合并同级文章", () => this.openMergeSheet());
     this.mergeButton.addClass("mc-merge-action");
     this.mergeButton.removeAttribute("aria-label");
     this.deleteButton = this.addAction("trash-2", "删除当前卡片及笔记整行 (⌘⌫)", () => this.deleteCurrentCard());
     this.deleteButton.addClass("mc-delete-action");
-    // 删除键挪到左侧: 紧跟 Obsidian 自带的 后退/前进 按钮
+    // 桌面端左侧导航区: 返回原文箭头 + 删除键 (替代原先后退/前进按钮)
     const nav = this.containerEl.querySelector(".view-header-nav-buttons");
-    if (nav) nav.appendChild(this.deleteButton);
+    if (nav) {
+      nav.prepend(this.backButton);
+      nav.appendChild(this.deleteButton);
+    }
     this.renderChrome();
 
     this.registerEvent(this.app.vault.on("modify", (file) => {
@@ -3605,7 +3707,7 @@ class CardView extends ItemView {
       this.face.render(card, {
         dictation: prefs.dictation,
         review: prefs.review && !prefs.dictation,
-        deferHints: Boolean(deferHints && this.store.speech && !prefs.dictation),
+        deferHints: false,
       });
       if (keepReveal && wasRevealed) this.face.reveal();
       if (deferLayout) requestAnimationFrame(() => { this.face.fit(); this.placeDict(); });
@@ -3632,8 +3734,8 @@ class CardView extends ItemView {
     if (this.tableKey != null && this.allCards.length > 0) {
       const title = isFileScope(this.tableKey)
         ? "该文章已移除或没有可学习的表格"
-        : isHeadingScope(this.tableKey)
-          ? "该标题已移除或没有可学习的表格"
+        : isAnyHeadingScope(this.tableKey)
+          ? "所选标题已移除或没有可学习的表格"
           : "这张表已移除或没有可学习的条目";
       const backLabel = this.isMulti ? "切回全部合集" : "切回整篇笔记";
       this.emptyEl.createDiv({ cls: "mc-empty-title", text: title });
@@ -3666,6 +3768,7 @@ class CardView extends ItemView {
       this.deleteButton.setAttribute("aria-disabled", String(disabled));
       this.deleteButton.toggleClass("is-disabled", disabled);
     }
+    this.app.nativeChrome?.requestPost?.();
     this.controls.setOrder(prefs.order);
     this.controls.setPlaying(this.autoplay.on);
     this.syncHeaderTitle();
@@ -3709,9 +3812,13 @@ class CardView extends ItemView {
         ],
         { duration: inDuration, easing: "cubic-bezier(.22,1,.36,1)" },
       );
-      if (!this.closed && !this.autoplay.on) {
+      if (!this.closed) {
         spoke = true;
-        requestAnimationFrame(() => { if (!this.closed) this.speakCurrent(); });
+        requestAnimationFrame(() => {
+          if (this.closed) return;
+          if (this.autoplay.on) this.autoplay.cycle();
+          else this.speakCurrent();
+        });
       }
       await settle(inAnim, inDuration);
     } finally {
@@ -3725,7 +3832,11 @@ class CardView extends ItemView {
         this.autoplay.stop();
       } else {
         this.saveProgress();
-        this.startCardCycle({ speak: !spoke });
+        this.scheduleReveal();
+        if (!spoke) {
+          if (this.autoplay.on) this.autoplay.cycle();
+          else this.speakCurrent();
+        }
       }
     }
   }
@@ -4201,7 +4312,6 @@ class CardView extends ItemView {
 
   async backToNote() {
     const card = this.session && this.session.card;
-    const scope = this.currentScope();
     const targetPath = card?.sourcePath
       || (isFileScope(this.tableKey) ? this.tableKey.slice(FILE_SCOPE_PREFIX.length) : "")
       || this.deckPath
@@ -4211,8 +4321,11 @@ class CardView extends ItemView {
     if (!(file instanceof TFile)) return;
     this.autoplay.stop();
     this.plugin.noteByChoice && this.plugin.noteByChoice.set(this.leaf, targetPath); // 别再被自动切回卡片
-    const line = (!this.isMulti && scope?.line != null) ? scope.line : card?.line;
-    await this.leaf.openFile(file, line != null ? { eState: { line } } : undefined);
+    // popstate: true 避免把卡片视图写入标签页的前进/后退历史, 保持原文原本的导航历史不变
+    await this.leaf.setViewState(
+      { type: "markdown", active: true, state: { file: file.path }, popstate: true },
+      { scroll: 0 },
+    );
   }
 }
 
@@ -4920,34 +5033,55 @@ class CardFace {
       this.hintReadyAt = 0;
     } else if (this.revealed) {
       const immediate = this.el.hasClass("is-hint-immediate");
-      const delay = immediate ? 0 : WORD_HINT_MOTION.delay;
+      const delay = immediate ? WORD_HINT_MOTION.immediateDelay : WORD_HINT_MOTION.delay;
       this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
     }
     this.peekCard = null;
     this.hidePeek();
   }
 
-  /** 音频播放结束后放行构词颜色变化: 去掉等待态并立即从左到右轻缓褪色。 */
+  /** 音频播放结束后放行合拢动画: 从拆解态略作停留后平滑合拢成完整词。 */
   releaseWordHints() {
     if (!this.hintWaiting) return;
     this.hintWaiting = false;
     this.el.removeClass("is-hint-waiting");
     this.el.addClass("is-hint-immediate");
     this.hintReadyAt = this.hintAltCount > 0 && this.revealed && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      ? performance.now() + WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
   }
 
-  /** 当前卡构词分层动画还剩多少秒结束 (无动画或已结束返回 0)。 */
+  /** 暂停后重新播放时, 从头重跑当前卡的「完整 → 拆解 → 回归完整」构词动画并重置结束时间。 */
+  restartWordHints({ immediate = false } = {}) {
+    if (this.memoryHints === false || !this.revealed || !this.hintAltCount) {
+      this.hintReadyAt = 0;
+      return;
+    }
+    this.hintWaiting = false;
+    this.el.removeClass("is-hint-waiting");
+    this.el.toggleClass("is-hint-immediate", immediate);
+    const parts = this.wordEl.querySelectorAll(".mc-word-part.is-alt");
+    if (!parts.length) {
+      this.hintReadyAt = 0;
+      return;
+    }
+    for (const part of parts) part.style.animation = "none";
+    void this.wordEl.offsetWidth;
+    for (const part of parts) part.style.animation = "";
+    const delay = immediate ? WORD_HINT_MOTION.immediateDelay : WORD_HINT_MOTION.delay;
+    this.hintReadyAt = performance.now() + delay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration;
+  }
+
+  /** 当前卡构词合拢动画还剩多少秒结束 (无动画或已结束返回 0)。 */
   hintRemainingSec(now = performance.now()) {
     if (this.memoryHints === false || !this.hintAltCount || !this.hintReadyAt) return 0;
     return Math.max(0, (this.hintReadyAt - now) / 1000);
   }
 
-  /** 复习模式揭晓后即时淡入构词分层所需的总时长 (秒)。 */
+  /** 复习模式揭晓后构词合拢所需的总时长 (秒)。 */
   hintImmediateDurationSec() {
     if (this.memoryHints === false || !this.hintAltCount) return 0;
-    return ((this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
+    return (WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration) / 1000;
   }
 
   schedulePeek(delay = PEEK_DELAY) {
@@ -5344,7 +5478,7 @@ class CardFace {
     if (!this.hintWaiting) this.el.addClass("is-hint-immediate");
     this.el.removeClass("is-concealed");
     this.hintReadyAt = this.hintAltCount > 0 && !this.hintWaiting && this.memoryHints !== false
-      ? performance.now() + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
+      ? performance.now() + WORD_HINT_MOTION.immediateDelay + (this.hintAltCount - 1) * WORD_HINT_MOTION.stagger + WORD_HINT_MOTION.duration
       : 0;
     this.el.querySelectorAll(".mc-mask").forEach((m) => m.addClass("is-revealed"));
     this.schedulePeek();

@@ -125,14 +125,20 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-/* 移动端卡片页顶栏精简：隐藏左侧目录入口键与右侧「更多(…)」按钮，只保留合集与返回笔记；左侧边缘右滑仍可唤出文件目录 */
-body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-header .mod-left-split-toggle,
-body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions > .view-action:not(.mc-merge-action):not(.mc-note-action) {
+/* 桌面端卡片页顶栏: 左侧用「返回原文」箭头替代原先后退/前进历史按钮, 右侧只保留「合集」图标 */
+body:not(.is-phone) .workspace-leaf-content[data-type="memory-cards-view"] .view-header-nav-buttons > .clickable-icon:not(.mc-back-action):not(.mc-delete-action),
+body:not(.is-phone) .workspace-leaf-content[data-type="memory-cards-view"] .view-actions > .view-action:not(.mc-merge-action) {
   display: none !important;
 }
-/* iOS 原生悬浮栏下保留绝对居中，按右侧胶囊宽度对称收窄最大宽度，避免长标题碰到右侧按钮 */
+/* 移动端卡片页顶栏精简：隐藏右侧「更多(…)」按钮；iOS 原生栏下返回原文已移到左上角箭头，右上角只留合集 */
+body.is-phone:not(.has-native-chrome) .workspace-leaf-content[data-type="memory-cards-view"] .view-header .mod-left-split-toggle,
+body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions > .view-action:not(.mc-merge-action):not(.mc-note-action),
+body.has-native-chrome.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions > .mc-note-action {
+  display: none !important;
+}
+/* iOS 原生悬浮栏下左右各 1 个圆按钮（返回原文 / 合集），标题正中对齐且不碰撞 */
 body.has-native-chrome.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-header-title-container {
-  max-width: calc(100% - max(var(--native-header-actions-width, 108px), 96px) * 2 - 20px);
+  max-width: calc(100% - max(var(--native-header-actions-width, 64px), 64px) * 2 - 20px);
 }
 body.is-phone .workspace-leaf-content[data-type="memory-cards-view"] .view-actions button.view-action {
   opacity: 1 !important;
@@ -319,39 +325,39 @@ body.is-mobile .mc-view input.mc-progress-range::-webkit-slider-thumb {
 
 .mc-card.hide-memory-hints .mc-root-annotations { display: none; }
 /* 相邻构词成分用两档文字深浅交替区分边界, 不加线条也不改变字距, 保持完整词形。
- * 切卡后先保持纯深色过完入场与约 0.44s 自主识别窗口 (总计 600ms), 再按视觉亮度均匀曲线从左到右轻缓褪色。 */
+ * 完整 → 拆解 → 回归完整 (Whole-Part-Whole, 不等音频, 节奏统一):
+ * 先保持 450ms 纯深色完整词, 再用 750ms 柔和渐变成浅灰拆解, 停留 1200ms,
+ * 最后用 750ms 柔和回暖合拢回纯深色完整词定格 (总 2700ms)。 */
 @keyframes mc-word-part-fade {
   0% { color: var(--mc-word-deep); }
-  25% { color: var(--mc-word-mid1); }
-  55% { color: var(--mc-word-mid2); }
-  100% { color: var(--mc-word-alt); }
+  27.78% { color: var(--mc-word-alt); }
+  72.22% { color: var(--mc-word-alt); }
+  100% { color: var(--mc-word-deep); }
 }
 .mc-word-part {
   --mc-word-deep: #000000;
-  --mc-word-mid1: #161514;
-  --mc-word-mid2: #44413d;
   --mc-word-alt: #7e7870;
   color: var(--mc-word-deep);
 }
 .theme-dark .mc-word-part {
   --mc-word-deep: #ffffff;
-  --mc-word-mid1: #e8e6e2;
-  --mc-word-mid2: #bdb8b1;
   --mc-word-alt: #8c867e;
 }
 .mc-word-part.is-alt {
   color: var(--mc-word-deep);
-  animation: mc-word-part-fade 450ms cubic-bezier(0.37, 0, 0.63, 1) calc(600ms + var(--mc-part-i, 0) * 60ms) both;
+  animation: mc-word-part-fade 2700ms cubic-bezier(0.45, 0, 0.55, 1) calc(450ms + var(--mc-part-i, 0) * 60ms) both;
 }
 .mc-card.is-hint-immediate .mc-word-part.is-alt {
   animation-delay: calc(var(--mc-part-i, 0) * 60ms);
 }
+.mc-card.is-hint-waiting .mc-word-part.is-alt {
+  color: inherit;
+  animation: none;
+}
 .mc-card.hide-memory-hints .mc-word-part,
 .mc-card.hide-memory-hints .mc-word-part.is-alt,
 .mc-card.is-concealed .mc-word-part,
-.mc-card.is-concealed .mc-word-part.is-alt,
-.mc-card.is-hint-waiting .mc-word-part,
-.mc-card.is-hint-waiting .mc-word-part.is-alt {
+.mc-card.is-concealed .mc-word-part.is-alt {
   color: inherit;
   animation: none;
 }
