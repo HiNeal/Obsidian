@@ -51,10 +51,10 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| allow AAA to BBB | 使AAA能够BBB; 允许AAA做BBB | This **allowed** one spinner **to** produce eight threads | 0 |
-| cause AAA to BBB | 导致AAA做BBB; 促使AAA... | which **caused** all the spindles **to** revolve | 0 |
-| it is AAA that BBB | 正是AAA才BBB | But **it was** the invention of the Spinning Jenny by James Hargreaves **that** is credited with moving the textile industry | 0 |
-| not only AAA but also BBB | 不仅AAA, 而且BBB | played a crucial role **not only** in increasing output **but also** in laying the foundation | 0 |
+| allow sb to sth | 使AAA能够BBB; 允许AAA做BBB | This **allowed** one spinner **to** produce eight threads | 0 |
+| cause sb/sth to sth | 导致AAA做BBB; 促使AAA... | which **caused** all the spindles **to** revolve | 0 |
+| it is A that B | 正是AAA才BBB | But **it was** the invention of the Spinning Jenny by James Hargreaves **that** is credited with moving the textile industry | 0 |
+| not only A but also B | 不仅AAA, 而且BBB | played a crucial role **not only** in increasing output **but also** in laying the foundation | 0 |
 
 # 单词
 

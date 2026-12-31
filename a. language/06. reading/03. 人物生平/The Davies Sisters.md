@@ -71,10 +71,10 @@ The sisters collected French Impressionist paintings <u>at a time</u> when such 
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| AAA rather than BBB | 是 AAA 而不是 BBB; 与其说是 BBB, 不如说是 AAA | focused on cultural **rather than** academic study | 0 |
-| if not AAA, then BBB | 即使算不上 AAA, 也是 BBB | Quite simply, high quality Old Master works were, **if not** beyond their means, **then** beyond what they were willing to pay for them. | 0 |
+| A rather than B | 是 A 而不是 B; 与其说是 B, 不如说是 A | focused on cultural **rather than** academic study | 0 |
+| if not A, then B | 即使算不上 A, 也是 B | Quite simply, high quality Old Master works were, **if not** beyond their means, **then** beyond what they were willing to pay for them. | 0 |
 | it is long assumed that ... | 人们长期以来认为... | While **it was long assumed that** these men were largely responsible for the nature of the sisters' collection | 0 |
-| AAA is nothing compared to BBB | AAA 与 BBB 相比微不足道; AAA 远不及 BBB | their income **was nothing compared to** the fortunes of American art collectors of this period | 0 |
+| A is nothing compared to B | A 与 B 相比微不足道; A 远不及 B | their income **was nothing compared to** the fortunes of American art collectors of this period | 0 |
 | it is only a few years before ... | 没过几年就...; 仅仅几年后就... | **it was only a few years before** their collecting took a new direction | 0 |
 | it has recently been accepted that ... | 近来人们逐渐认可...; 目前公认... | **it has recently been accepted that** Gwendoline and Margaret retained a far more active role in the process | 0 |
 

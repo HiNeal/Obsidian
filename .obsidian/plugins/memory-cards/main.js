@@ -1827,6 +1827,31 @@ function cardKind(card) {
   return "other";
 }
 
+/**
+ * 多篇合集去重: 同大类 (单词/语块) 下拼写相同的词头 (忽略大小写与首尾空白) 只保留一张。
+ * 保留评分更高的一张, 同分保留首次出现; 位置保持首次出现顺序。
+ */
+function dedupeCards(cards) {
+  const out = [];
+  const indexByKey = new Map();
+  for (const card of cards || []) {
+    const word = typeof card?.word === "string" ? card.word.trim().toLowerCase() : "";
+    if (!word || card.grid) {
+      out.push(card);
+      continue;
+    }
+    const key = `${cardKind(card)}\0${word}`;
+    if (!indexByKey.has(key)) {
+      indexByKey.set(key, out.length);
+      out.push(card);
+    } else {
+      const idx = indexByKey.get(key);
+      if ((card.score || 0) > (out[idx].score || 0)) out[idx] = card;
+    }
+  }
+  return out;
+}
+
 /** 统计一组卡片中的单词数、语块数与总数。 */
 function countCardKinds(cards) {
   let words = 0;
@@ -1860,6 +1885,7 @@ module.exports = {
   deckDisplayTitle,
   fileScopes,
   cardKind,
+  dedupeCards,
   countCardKinds,
   formatMergeTitle,
 };
@@ -2319,7 +2345,7 @@ const { LIMITS, DECK_ROOTS, SCORE_ORDER_MODES } = require("../constants");
 const { parseDeck } = require("../parse");
 const { SCORE_MAX } = require("../score");
 const { isAnyHeadingScope, decodeHeadingScopes, encodeHeadingScopes } = require("../tableScopes");
-const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, countCardKinds, formatMergeTitle } = require("../multiDeck");
+const { isMultiDeckKey, decodeDeckKey, encodeDeckKey, deckDisplayTitle, dedupeCards, countCardKinds, formatMergeTitle } = require("../multiDeck");
 const { baseName, folderOf } = require("../text");
 
 const seconds = (v) => (v === 0 ? "不停顿" : `${Number(v).toFixed(1)} 秒`);
@@ -2364,7 +2390,7 @@ class OrderSheet extends Sheet {
       if (files.length > 0 || currentScope != null) {
         const chooseScope = (key) => () => { this.close(); this.view.selectScope(key); };
         const byFile = this.group(body, { label: "按文章", footnote: "可只刷合集里的某一篇, 各自记住进度。" });
-        const totalCount = (this.view.allCards || cards).length;
+        const totalCount = (this.view.mergedCards || this.view.allCards || cards).length;
         this.row(byFile, {
           title: "全部合集",
           desc: `${this.view.deckPaths.length} 篇 · 共 ${totalCount} 个词`,
@@ -2606,16 +2632,14 @@ class MergeSheet extends Sheet {
     this.anchorPath = view.deckPaths[0] || "";
     this.folder = folderOf(this.anchorPath);
     this.selected = new Set(view.deckPaths);
-    this.counts = new Map(); // path -> { words, chunks, total }
-    // 已加载的文章直接复用内存卡片计数, 零 IO
-    const byPath = new Map();
+    this.cardsByPath = new Map(); // path -> Card[]
+    // 已加载的文章直接复用内存卡片, 零 IO
     for (const card of view.allCards || []) {
       const p = card.sourcePath || this.anchorPath;
       if (!p) continue;
-      if (!byPath.has(p)) byPath.set(p, []);
-      byPath.get(p).push(card);
+      if (!this.cardsByPath.has(p)) this.cardsByPath.set(p, []);
+      this.cardsByPath.get(p).push(card);
     }
-    for (const [p, cards] of byPath) this.counts.set(p, countCardKinds(cards));
   }
 
   onOpen() {
@@ -2626,19 +2650,19 @@ class MergeSheet extends Sheet {
   async preloadCounts() {
     const items = this.siblings();
     await Promise.all(items.map(async ({ path }) => {
-      if (this.counts.has(path)) return;
+      if (this.cardsByPath.has(path)) return;
       const file = this.app.vault.getAbstractFileByPath(path);
       if (!(file instanceof TFile)) {
-        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+        this.cardsByPath.set(path, []);
         return;
       }
       try {
         const data = await this.app.vault.cachedRead(file);
         if (!this.isOpen) return;
-        this.counts.set(path, countCardKinds(parseDeck(data, { path })));
+        this.cardsByPath.set(path, parseDeck(data, { path }));
         if (this.selected.has(path)) this.updateTitle();
       } catch (e) {
-        this.counts.set(path, { words: 0, chunks: 0, total: 0 });
+        this.cardsByPath.set(path, []);
       }
     }));
     if (this.isOpen) this.updateTitle();
@@ -2646,17 +2670,13 @@ class MergeSheet extends Sheet {
 
   updateTitle() {
     if (!this.titleEl) return;
-    let words = 0;
-    let chunks = 0;
-    let total = 0;
+    const combined = [];
     for (const path of this.selected) {
-      const c = this.counts.get(path);
-      if (!c) continue;
-      words += c.words;
-      chunks += c.chunks;
-      total += c.total;
+      const cards = this.cardsByPath.get(path);
+      if (cards) combined.push(...cards);
     }
-    this.titleEl.textContent = formatMergeTitle({ words, chunks, total });
+    const list = this.selected.size > 1 ? dedupeCards(combined) : combined;
+    this.titleEl.textContent = formatMergeTitle(countCardKinds(list));
   }
 
   siblings() {
@@ -3236,7 +3256,7 @@ const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
 const { tableScopes, headingScopes, isHeadingScope, isHeadingsScope, isAnyHeadingScope, decodeHeadingScopes, scopeCards } = require("../tableScopes");
 const {
-  FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes,
+  FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes, dedupeCards,
 } = require("../multiDeck");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.sourcePath || ""}\u0000${card.table || 0}\u0000${card.word}`;
@@ -3559,6 +3579,7 @@ class CardView extends ItemView {
       if (!existing.length) {
         if (nextKey) this.store.forget(nextKey);
         this.allCards = [];
+        this.mergedCards = [];
         this.tables = [];
         this.headings = [];
         this.files = [];
@@ -3654,14 +3675,16 @@ class CardView extends ItemView {
     }
     this.allCards = all;
     if (this.isMulti) {
+      this.mergedCards = dedupeCards(all);
       this.tables = [];
       this.headings = [];
       this.files = fileScopes(all);
-    } else {
-      this.tables = tableScopes(all);
-      this.headings = headingScopes(all);
-      this.files = [];
+      return this.tableKey == null ? this.mergedCards : scopeCards(all, this.tableKey);
     }
+    this.mergedCards = all;
+    this.tables = tableScopes(all);
+    this.headings = headingScopes(all);
+    this.files = [];
     return scopeCards(all, this.tableKey);
   }
 

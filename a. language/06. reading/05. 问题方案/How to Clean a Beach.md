@@ -91,17 +91,17 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| skim AAA off BBB | 从 BBB 表面撇去 AAA | **skim** the spilled oil **off** the surface of the water | 0 |
-| leave AAA to BBB | 把 BBB 留给 AAA; 任由 AAA 去 BBB | **leaving** nature **to** do the job is a bad idea | 0 |
-| supply AAA to BBB | 向 BBB 供应 AAA | the pipe that **supplied** water **to** a large fish farm | 0 |
-| sift AAA out of BBB | 从 BBB 中筛出 AAA; 从 BBB 中滤出 AAA | **sifting** the oil **out of** the run-off | 0 |
-| combine AAA with BBB | 将 AAA 与 BBB 结合起来 | specialists **combined** their own professional experience **with** local knowledge | 0 |
-| move from AAA to BBB | 从 AAA 转向 BBB; 从 AAA 过渡到 BBB | the Prestige spill **moved from** the emergency phase—high profile, high pressure—**to** a long-term painstaking project | 0 |
+| skim A off B | 从 B 表面撇去 A | **skim** the spilled oil **off** the surface of the water | 0 |
+| leave A to B | 把 B 留给 A; 任由 A 去 B | **leaving** nature **to** do the job is a bad idea | 0 |
+| supply A to B | 向 B 供应 A | the pipe that **supplied** water **to** a large fish farm | 0 |
+| sift A out of B | 从 B 中筛出 A; 从 B 中滤出 A | **sifting** the oil **out of** the run-off | 0 |
+| combine A with B | 将 A 与 B 结合起来 | specialists **combined** their own professional experience **with** local knowledge | 0 |
+| move from A to B | 从 A 转向 B; 从 A 过渡到 B | the Prestige spill **moved from** the emergency phase—high profile, high pressure—**to** a long-term painstaking project | 0 |
 | it is feared that ... | 人们担心 ...; 恐怕 ... | **it was feared that** building them would harm the surrounding landscape | 0 |
 | there be no tracks to ... | 没有通往 ... 的道路; 没有去往 ... 的小路 | **There were no tracks to** the worst-affected beaches | 0 |
-| such AAA as BBB | 诸如 BBB 之类的 AAA | **such** practical realities **as** the cost incurred | 0 |
+| such A as B | 诸如 B 之类的 A | **such** practical realities **as** the cost incurred | 0 |
 | too adj. for ... | 太 adj. 以至于不适合 ... | the sea around the Prestige was **too** rough **for** the former | 0 |
-| such AAA that BBB | 如此 AAA 以至于 BBB | Salt-marshes and estuaries are **such** delicate terrain **that** almost any activity does more damage than the oil | 0 |
+| such A that B | 如此 A 以至于 B | Salt-marshes and estuaries are **such** delicate terrain **that** almost any activity does more damage than the oil | 0 |
 
 # 单词
 

@@ -64,9 +64,9 @@ Today, the US frozen food industry <u>has a turnover of</u> over $67 billion ann
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| allow AAA to BBB | 使AAA能够做BBB; 允许AAA做BBB | which **allowed** consumers **to** see the quality of the product | 0 |
-| spend AAA on BBB | 在BBB上花费AAA | Americans were **spending** $2.7 billion annually **on** frozen foods | 0 |
-| force AAA through BBB | 迫使AAA穿过BBB; 将AAA压入BBB | used a compressor to **force** a gas—ammonia at first and later Freon—**through** a condenser | 0 |
+| allow sb to sth | 使AAA能够做BBB; 允许AAA做BBB | which **allowed** consumers **to** see the quality of the product | 0 |
+| spend A on B | 在BBB上花费AAA | Americans were **spending** $2.7 billion annually **on** frozen foods | 0 |
+| force A through B | 迫使AAA穿过BBB; 将AAA压入BBB | used a compressor to **force** a gas—ammonia at first and later Freon—**through** a condenser | 0 |
 | there is evidence that ... | 有证据表明... | **There is evidence that** winter ice was stored to preserve food in the summer | 0 |
 
 # 单词

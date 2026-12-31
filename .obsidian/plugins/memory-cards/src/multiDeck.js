@@ -86,6 +86,31 @@ function cardKind(card) {
   return "other";
 }
 
+/**
+ * 多篇合集去重: 同大类 (单词/语块) 下拼写相同的词头 (忽略大小写与首尾空白) 只保留一张。
+ * 保留评分更高的一张, 同分保留首次出现; 位置保持首次出现顺序。
+ */
+function dedupeCards(cards) {
+  const out = [];
+  const indexByKey = new Map();
+  for (const card of cards || []) {
+    const word = typeof card?.word === "string" ? card.word.trim().toLowerCase() : "";
+    if (!word || card.grid) {
+      out.push(card);
+      continue;
+    }
+    const key = `${cardKind(card)}\0${word}`;
+    if (!indexByKey.has(key)) {
+      indexByKey.set(key, out.length);
+      out.push(card);
+    } else {
+      const idx = indexByKey.get(key);
+      if ((card.score || 0) > (out[idx].score || 0)) out[idx] = card;
+    }
+  }
+  return out;
+}
+
 /** 统计一组卡片中的单词数、语块数与总数。 */
 function countCardKinds(cards) {
   let words = 0;
@@ -119,6 +144,7 @@ module.exports = {
   deckDisplayTitle,
   fileScopes,
   cardKind,
+  dedupeCards,
   countCardKinds,
   formatMergeTitle,
 };

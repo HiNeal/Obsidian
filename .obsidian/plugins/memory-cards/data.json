@@ -1,13 +1,13 @@
 {
   "speech": true,
-  "lastDeck": "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
+  "lastDeck": "a. language/02. word/d. 巴朗1100词汇/Week 06.md",
   "recent": [
-    "a. language/02. word/d. 巴朗1100词汇/Week 01.md",
-    "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md\na. language/02. word/d. 巴朗1100词汇/Week 06.md\na. language/02. word/d. 巴朗1100词汇/Week 07.md\na. language/02. word/d. 巴朗1100词汇/Week 08.md\na. language/02. word/d. 巴朗1100词汇/Week 09.md\na. language/02. word/d. 巴朗1100词汇/Week 10.md",
+    "a. language/02. word/d. 巴朗1100词汇/Week 06.md",
+    "a. language/02. word/d. 巴朗1100词汇/Week 05.md",
+    "a. language/02. word/d. 巴朗1100词汇/Week 04.md",
     "a. language/02. word/d. 巴朗1100词汇/Week 02.md",
-    "a. language/06. reading/06. 研究报道/Insect-inspired robots.md",
-    "a. language/05. listening/30. 拓展语料/BBC News 2026-12-24.md",
-    "a. language/02. word/a. 雅思词汇真经/03-动物保护.md"
+    "a. language/02. word/d. 巴朗1100词汇/Week 03.md",
+    "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
   ],
   "decks": {
     "a. language/02. word/未整理单词.md": {
@@ -961,10 +961,10 @@
       }
     },
     "a. language/02. word/d. 巴朗1100词汇/Week 01.md": {
-      "progress": 35,
+      "progress": 0,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "laconic",
+        "word": "plethora",
         "occurrence": 0,
         "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
       },
@@ -1047,13 +1047,14 @@
       }
     },
     "a. language/02. word/d. 巴朗1100词汇/Week 02.md": {
-      "progress": 14,
+      "progress": 25,
       "bookmark": {
         "tableKey": "[\"单词\",\"单词\",1]",
-        "word": "incipient",
+        "word": "buzz",
         "occurrence": 0,
         "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 02.md"
-      }
+      },
+      "order": "loop"
     },
     "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md\na. language/02. word/d. 巴朗1100词汇/Week 06.md\na. language/02. word/d. 巴朗1100词汇/Week 07.md\na. language/02. word/d. 巴朗1100词汇/Week 08.md\na. language/02. word/d. 巴朗1100词汇/Week 09.md\na. language/02. word/d. 巴朗1100词汇/Week 10.md": {
       "progress": 13,
@@ -1064,6 +1065,77 @@
         "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 01.md"
       },
       "interval": 1.5
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 05.md": {
+      "progress": 74,
+      "bookmark": {
+        "tableKey": "[\"短语\",\"对象\",1]",
+        "word": "warped minds",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 05.md"
+      }
+    },
+    "multi:\na. language/02. word/d. 巴朗1100词汇/Week 01.md\na. language/02. word/d. 巴朗1100词汇/Week 02.md\na. language/02. word/d. 巴朗1100词汇/Week 03.md\na. language/02. word/d. 巴朗1100词汇/Week 04.md\na. language/02. word/d. 巴朗1100词汇/Week 05.md": {
+      "progress": 0,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "belligerent",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 02.md"
+      }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 06.md": {
+      "progress": 86,
+      "bookmark": {
+        "tableKey": "[\"短语\",\"对象\",1]",
+        "word": "others of that ilk",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 06.md"
+      }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 03.md": {
+      "progress": 12,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "intimidate",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 03.md"
+      }
+    },
+    "a. language/02. word/d. 巴朗1100词汇/Week 04.md": {
+      "progress": 4,
+      "bookmark": {
+        "tableKey": "[\"单词\",\"单词\",1]",
+        "word": "honor",
+        "occurrence": 0,
+        "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 04.md"
+      },
+      "tableProgress": {
+        "heading:单词": 0,
+        "headings:[\"单词\",\"短语\"]": 0,
+        "heading:短语": 0
+      },
+      "tableBookmarks": {
+        "heading:单词": {
+          "tableKey": "[\"单词\",\"单词\",1]",
+          "word": "ado",
+          "occurrence": 0,
+          "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 04.md"
+        },
+        "headings:[\"单词\",\"短语\"]": {
+          "tableKey": "[\"单词\",\"单词\",1]",
+          "word": "ado",
+          "occurrence": 0,
+          "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 04.md"
+        },
+        "heading:短语": {
+          "tableKey": "[\"短语\",\"对象\",1]",
+          "word": "public opinion",
+          "occurrence": 0,
+          "sourcePath": "a. language/02. word/d. 巴朗1100词汇/Week 04.md"
+        }
+      },
+      "order": "loop"
     }
   },
   "prefsVersion": 2,

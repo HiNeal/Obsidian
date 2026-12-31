@@ -57,8 +57,8 @@ Today, nutmeg is grown in Indonesia, the Caribbean, India, Malaysia, Papua New G
 | --- | --- | --- | --- |
 | which is how ... | 这正是...如何发生的; 这就是...的由来 | **which is how** New Amsterdam became New York | 0 |
 | there is no chance ... | 不可能...; 毫无...的可能 | to make sure **there was no chance** a fertile seed which could be grown elsewhere would leave the islands | 0 |
-| concentrate AAA into BBB | 将AAA集中到BBB中 | They **concentrated** all nutmeg production **into** a few easily guarded areas | 0 |
-| the former AAA, the latter BBB | 前者 AAA, 后者 BBB | These are the sources of the two spices nutmeg and mace, **the former** being produced from the dried seed and **the latter** from the aril. | 0 |
+| concentrate A into B | 将AAA集中到BBB中 | They **concentrated** all nutmeg production **into** a few easily guarded areas | 0 |
+| the former A, the latter B | 前者 A, 后者 B | These are the sources of the two spices nutmeg and mace, **the former** being produced from the dried seed and **the latter** from the aril. | 0 |
 
 # 单词
 

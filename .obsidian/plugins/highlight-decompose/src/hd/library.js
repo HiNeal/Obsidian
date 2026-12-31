@@ -178,17 +178,35 @@ function candidates(text) {
     overtook: "overtake", overtaken: "overtake", spun: "spin", stuck: "stick", misled: "mislead", woven: "weave", wove: "weave", felt: "feel", sawn: "saw", done: "do", did: "do", blown: "blow", blew: "blow", bacteria: "bacterium", rebuilt: "rebuild", drawn: "draw", drew: "draw",
     spoilt: "spoil", rethought: "rethink", fishermen: "fisherman" })[t]);
   if (t.endsWith("ies") || t.endsWith("ied")) add(t.slice(0, -3) + "y");
+  if (t.endsWith("ves") && t.length > 4) {
+    add(t.slice(0, -3) + "f");
+    add(t.slice(0, -3) + "fe");
+  }
   if (t.endsWith("es")) add(t.slice(0, -2));
   if (t.endsWith("s")) add(t.slice(0, -1));
   if (t.endsWith("ed")) {
+    if (t.endsWith("cked") && t.length > 5) add(t.slice(0, -3));
+    if (/[sczvg]ed$/.test(t)) add(t.slice(0, -1));
     add(t.slice(0, -2));
     add(t.slice(0, -1));
   }
   if (t.endsWith("ing")) {
+    if (t.endsWith("ying") && t.length > 4) add(t.slice(0, -4) + "ie");
+    if (t.endsWith("cking") && t.length > 6) add(t.slice(0, -4));
     // emphasising → emphasise 先于 emphasis; 词表里只有一个时两种都能命中。
     if (/[sczv]ing$/.test(t)) add(t.slice(0, -3) + "e");
     add(t.slice(0, -3));
     add(t.slice(0, -3) + "e");
+  }
+  if (t.endsWith("ier") && t.length > 4) add(t.slice(0, -3) + "y");
+  if (t.endsWith("iest") && t.length > 5) add(t.slice(0, -4) + "y");
+  if (t.endsWith("er") && t.length > 4) {
+    add(t.slice(0, -2));
+    add(t.slice(0, -1));
+  }
+  if (t.endsWith("est") && t.length > 5) {
+    add(t.slice(0, -3));
+    add(t.slice(0, -2));
   }
   for (const s of out.slice(1)) if (/([b-df-hj-np-tv-z])\1$/.test(s)) add(s.slice(0, -1));
   return out;

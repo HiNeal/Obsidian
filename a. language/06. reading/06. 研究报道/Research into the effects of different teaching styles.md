@@ -63,13 +63,13 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| arrange for AAA to BBB | 安排 AAA 去 BBB | They **arranged for** three groups of five boys each **to** be taught in very different ways | 0 |
-| concentrate AAA on BBB | 将 AAA 集中在 BBB 上 | **concentrated** his analysis of this climate **on** the study of teachers' verbal behavior | 0 |
-| no sooner AAA than BBB | 刚一 AAA 就 BBB | **No sooner** had one investigator found a relationship which appeared to be significant, **than** another discovered the opposite effect | 0 |
-| away from AAA and towards BBB | 从 AAA 转向 BBB | a shift in interest in the United States **away from** attentiveness, with its emphasis on the authority of the teacher, **and towards** a scrutiny of authoritarianism itself | 0 |
-| seek links between AAA and BBB | 寻找 AAA 与 BBB 之间的联系 | numerous investigations **sought links between** personality or attitude **and** 'success' at teaching | 0 |
-| correlation between AAA and BBB | AAA 与 BBB 之间的相关性 | found no **correlation between** intelligence **and** teaching efficiency | 0 |
-| the relationship between AAA and BBB | AAA 与 BBB 之间的关系 | explored **the relationship between** factors such as children's social background, personality or measured intelligence **and** their achievement | 0 |
+| arrange for A to B | 安排 A 去 B | They **arranged for** three groups of five boys each **to** be taught in very different ways | 0 |
+| concentrate A on B | 将 A 集中在 B 上 | **concentrated** his analysis of this climate **on** the study of teachers' verbal behavior | 0 |
+| no sooner A than B | 刚一 A 就 B | **No sooner** had one investigator found a relationship which appeared to be significant, **than** another discovered the opposite effect | 0 |
+| away from A and towards B | 从 A 转向 B | a shift in interest in the United States **away from** attentiveness, with its emphasis on the authority of the teacher, **and towards** a scrutiny of authoritarianism itself | 0 |
+| seek links between A and B | 寻找 A 与 B 之间的联系 | numerous investigations **sought links between** personality or attitude **and** 'success' at teaching | 0 |
+| correlation between A and B | A 与 B 之间的相关性 | found no **correlation between** intelligence **and** teaching efficiency | 0 |
+| the relationship between A and B | A 与 B 之间的关系 | explored **the relationship between** factors such as children's social background, personality or measured intelligence **and** their achievement | 0 |
 
 # 单词
 

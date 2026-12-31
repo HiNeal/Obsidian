@@ -70,17 +70,28 @@ body .cm-s-obsidian .cm-highlight .cm-highlight {
   padding: 0 !important;
   border-radius: 0 !important;
 }
+/* 隐藏 <u> 与 == 紧贴时产生的空 .cm-highlight / mark 胶囊（避免高亮左侧出现小缺口）。 */
+body :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):empty {
+  display: none !important;
+}
 
-/* 正文短语 <u>...</u>: 与 Baseline 主题的 mark 保持像素级一致的高度、圆角与字重(去除默认下划线)。 */
+/* 正文短语 <u>...</u>: 用连续 border-bottom 画下划线，避免被内部 ==word== 的 <mark> 截断。 */
 body :is(.markdown-rendered, .cm-s-obsidian) u:not(table *, .cm-table-widget *, pre *, code *, .internal-embed *) {
   text-decoration: none;
-  background-color: var(--text-highlight-bg);
+  border-bottom: 1.5px dashed currentColor;
+  padding: 0 0 2px 0;
+  background-color: transparent;
+  color: inherit;
+  font-weight: inherit;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-  border-radius: var(--radius-s);
-  padding: 2px 4px;
-  color: var(--text-highlight, var(--text-normal));
-  font-weight: var(--font-medium);
+}
+/* 统一调浅正文 ==word== 单词高亮底色（不影响播放高亮与隐藏高亮规则）。 */
+body:not(.hd-highlight-hidden) :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-sync-playing *) {
+  background-color: rgba(74, 174, 120, 0.1) !important;
+}
+body:not(.hd-highlight-hidden) :is(.markdown-rendered, .cm-s-obsidian) :is(mark, .cm-highlight):not(table *, .cm-table-widget *, pre *, code *, .internal-embed *, .hd-sync-playing *):hover {
+  background-color: rgba(74, 174, 120, 0.22) !important;
 }
 
 /* 实时预览里 <u> 内嵌套 ==word== 转成的 <mark>, 保持与阅读视图一致的叠加高亮样式, 避免浏览器默认黄色 mark 底色。 */
@@ -105,6 +116,7 @@ body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) u:not(table *,
   padding: 0 !important;
   border-radius: 0 !important;
   text-decoration: none !important;
+  border-bottom: none !important;
 }
 
 /* 写作、口语隐藏全部正文高亮, 不要求词表收录; 表格与嵌入内容保持原样。 */
@@ -120,6 +132,7 @@ body .hd-highlight-hidden.hd-hide-unlisted-highlights :is(.markdown-rendered, .c
   padding: 0 !important;
   border-radius: 0 !important;
   text-decoration: none !important;
+  border-bottom: none !important;
 }
 
 /* 隐藏高亮时, 鼠标悬停展示卡片的同时恢复对应范围的高亮底色（不改动 padding 以避免文字抖动）。 */
@@ -568,11 +581,11 @@ body .cm-s-obsidian span.hd-slot-word {
 }
 body .markdown-rendered mark.hd-slot-word.hd-slot-has-table,
 body .cm-s-obsidian span.hd-slot-word.hd-slot-has-table {
-  background-color: rgba(74, 174, 120, 0.16) !important;
+  background-color: rgba(74, 174, 120, 0.02) !important;
 }
 body .markdown-rendered mark.hd-slot-word.hd-slot-has-table:hover,
 body .cm-s-obsidian span.hd-slot-word.hd-slot-has-table:hover {
-  background-color: rgba(74, 174, 120, 0.27) !important;
+  background-color: rgba(74, 174, 120, 0.08) !important;
 }
 body .cm-s-obsidian .cm-highlight:has(> .hd-slot-word) {
   background: transparent !important;
@@ -580,11 +593,11 @@ body .cm-s-obsidian .cm-highlight:has(> .hd-slot-word) {
 }
 body .markdown-rendered mark.hd-slot-word.hd-slot-no-table,
 body .cm-s-obsidian span.hd-slot-word.hd-slot-no-table {
-  background-color: rgba(138, 118, 214, 0.16) !important;
+  background-color: rgba(138, 118, 214, 0.10) !important;
 }
 body .markdown-rendered mark.hd-slot-word.hd-slot-no-table:hover,
 body .cm-s-obsidian span.hd-slot-word.hd-slot-no-table:hover {
-  background-color: rgba(138, 118, 214, 0.26) !important;
+  background-color: rgba(138, 118, 214, 0.18) !important;
 }
 body .hd-highlight-hidden :is(.markdown-rendered, .cm-s-obsidian) :is(mark.hd-slot-word, span.hd-slot-word) {
   background-color: transparent !important;
@@ -754,25 +767,62 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
 .audio-embed > audio {
   display: block;
 }
+/* 单音频笔记由底部悬浮播放器接管，默认隐藏正文原生音频控件；多音频笔记(.hd-multi-audio)保留原生控件 */
+.workspace-leaf-content:not(.hd-multi-audio) .markdown-preview-view p:has(> .internal-embed:only-child audio[controls]),
+.workspace-leaf-content:not(.hd-multi-audio) .internal-embed:has(audio[controls]),
+.workspace-leaf-content:not(.hd-multi-audio) .cm-embed-block:has(audio[controls]),
+.workspace-leaf-content:not(.hd-multi-audio) .audio-embed,
+.workspace-leaf-content:not(.hd-multi-audio) audio[controls] {
+  display: none !important;
+}
 
 .workspace-leaf-content:has(> .hd-floating-audio) {
   position: relative;
 }
 .hd-floating-audio {
-  position: absolute;
+  position: fixed;
   z-index: 1000;
-  bottom: calc(36px + env(safe-area-inset-bottom, 0px));
-  left: 50%;
-  transform: translateX(-50%);
+  bottom: calc(44px + env(safe-area-inset-bottom, 0px));
+  left: 0;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  gap: 10px;
-  max-width: var(--hd-audio-pane-width, calc(100vw - 32px));
-  padding: 10px 14px;
+  gap: 6px;
+  max-width: none;
+  padding: 4px 10px;
   border: 1px solid var(--background-modifier-border);
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--background-primary);
   box-shadow: 0 6px 28px rgba(0, 0, 0, .2);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.hd-floating-audio.is-dragging {
+  cursor: grabbing;
+}
+.hd-floating-audio-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 10px;
+  height: 24px;
+  margin-left: -2px;
+  color: var(--text-faint);
+  cursor: grab;
+  transition: color 140ms ease;
+}
+.hd-floating-audio:hover .hd-floating-audio-handle {
+  color: var(--text-muted);
+}
+.hd-floating-audio.is-dragging .hd-floating-audio-handle {
+  cursor: grabbing;
+  color: var(--text-normal);
+}
+.hd-floating-audio-handle svg {
+  width: 8px;
+  height: 16px;
 }
 .hd-floating-audio[hidden] { display: none; }
 .hd-floating-audio button {
@@ -780,8 +830,8 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: 36px;
-  height: 36px;
+  width: 28px;
+  height: 28px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -791,7 +841,7 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
   cursor: pointer;
 }
 .hd-floating-audio button:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
-.hd-floating-audio button svg { width: 19px; height: 19px; stroke-width: 1.8; transition: transform 140ms ease; }
+.hd-floating-audio button svg { width: 16px; height: 16px; stroke-width: 1.8; transition: transform 140ms ease; }
 .hd-floating-audio button.hd-floating-audio-locate:hover { color: var(--interactive-accent); }
 .hd-floating-audio button.hd-floating-audio-locate:active svg { transform: scale(0.86); }
 .hd-floating-audio button.hd-floating-audio-toggle { background: var(--interactive-accent); color: var(--text-on-accent); }
@@ -799,10 +849,10 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
 .hd-floating-audio .hd-floating-audio-sync[hidden] { display: none; }
 .hd-floating-audio button.hd-floating-audio-pill {
   width: auto;
-  min-width: 38px;
-  padding: 0 8px;
-  border-radius: 10px;
-  font-size: 12px;
+  min-width: 34px;
+  padding: 0 6px;
+  border-radius: 8px;
+  font-size: 11px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -840,6 +890,14 @@ table.hd-phrase-table td:nth-child(3) .table-cell-wrapper,
   transform: translateX(-50%) translateY(0) scale(1);
   pointer-events: auto;
 }
+.hd-floating-audio-rate-menu.is-down {
+  bottom: auto;
+  top: calc(100% + 10px);
+  transform: translateX(-50%) translateY(-6px) scale(0.95);
+}
+.hd-floating-audio-rate-menu.is-down.is-open {
+  transform: translateX(-50%) translateY(0) scale(1);
+}
 .hd-floating-audio button.hd-floating-audio-rate-opt {
   width: 100%;
   height: 28px;
@@ -865,16 +923,25 @@ body.hd-sync-cmd .markdown-preview-view .hd-sync-sent {
   cursor: pointer;
 }
 body.hd-sync-cmd .markdown-preview-view .hd-sync-sent:not(.hd-sync-playing):hover {
-  background-color: rgba(29, 78, 216, 0.16);
+  background-color: rgba(59, 130, 246, 0.12);
 }
 .hd-sync-sent.hd-sync-playing {
-  background-color: rgba(29, 78, 216, 0.32);
-  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.32);
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.09) 0%, rgba(59, 130, 246, 0.13) 100%);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.08);
+  border-radius: 5px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
-.hd-floating-audio input[type="range"] { width: clamp(220px, 34vw, 420px); flex: 1 1 260px; min-width: 100px; margin: 0; }
+.hd-sync-sent.hd-sync-playing mark,
+.hd-sync-sent.hd-sync-playing u {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.hd-floating-audio input[type="range"] { flex: 1 1 auto; min-width: 100px; width: auto; margin: 0; }
 .hd-floating-audio input[type="range"]::-webkit-slider-thumb {
-  width: 18px !important;
-  height: 18px !important;
+  width: 14px !important;
+  height: 14px !important;
   border-radius: 50% !important;
   border: 1px solid rgba(0, 0, 0, 0.14);
   box-shadow: 0 1px 5px rgba(0, 0, 0, 0.28), 0 0 1px rgba(0, 0, 0, 0.16);
@@ -889,7 +956,7 @@ body.hd-sync-cmd .markdown-preview-view .hd-sync-sent:not(.hd-sync-playing):hove
   color: var(--text-muted);
 }
 @media (max-width: 600px) {
-  .hd-floating-audio { gap: 6px; flex-wrap: wrap; justify-content: center; width: calc(100vw - 32px); }
+  .hd-floating-audio { gap: 6px; flex-wrap: wrap; justify-content: center; }
   .hd-floating-audio input[type="range"] { flex: 1; }
 }
 

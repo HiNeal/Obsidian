@@ -78,15 +78,15 @@ But <u>even if</u> Whaley can <u>convince</u> the local people <u>to</u> <u>fall
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| see AAA as BBB | 把 AAA 视为 BBB; 将 AAA 看作 BBB | He **sees** his project **as** a model | 0 |
+| see A as B | 把 A 视为 B; 将 A 看作 B | He **sees** his project **as** a model | 0 |
 | this is why ... | 这就是 ... 的原因; 这就是为什么 ... | **This is why** the huarango tree is so suited to life there | 0 |
-| turn AAA into BBB | 把 AAA 变成 BBB | by **turning** their products **into** foodstuffs | 0 |
-| allow AAA to do BBB | 使 AAA 能够做 BBB | it **allowed** local people **to** withstand years of drought | 0 |
-| provide AAA with BBB | 向 AAA 提供 BBB | doesn't yet **provide** him **with** enough to live on | 0 |
-| convince AAA to do BBB | 说服 AAA 做 BBB | **convince** the local people **to** fall in love with the huarango again | 0 |
-| persuade AAA to do BBB | 说服 AAA 做 BBB | he's **persuading** farmers **to** let him plant forest corridors on their land | 0 |
-| encourage AAA to do BBB | 鼓励 AAA 做 BBB | Whaley is **encouraging** locals **to** love the huarangos again | 0 |
-| get AAA interested in BBB | 使 AAA 对 BBB 产生兴趣 | **get** people **interested in** habitat restoration | 0 |
+| turn A into B | 把 A 变成 B | by **turning** their products **into** foodstuffs | 0 |
+| allow sb to do sth | 使 sb 能够做 sth | it **allowed** local people **to** withstand years of drought | 0 |
+| provide sb/sth with sth | 向 sb/sth 提供 sth | doesn't yet **provide** him **with** enough to live on | 0 |
+| convince sb to do sth | 说服 sb 做 sth | **convince** the local people **to** fall in love with the huarango again | 0 |
+| persuade sb to do sth | 说服 sb 做 sth | he's **persuading** farmers **to** let him plant forest corridors on their land | 0 |
+| encourage sb to do sth | 鼓励 sb 做 sth | Whaley is **encouraging** locals **to** love the huarangos again | 0 |
+| get A interested in B | 使 A 对 B 产生兴趣 | **get** people **interested in** habitat restoration | 0 |
 
 # 单词
 

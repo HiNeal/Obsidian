@@ -8,7 +8,7 @@ const { removeCardRow } = require("../delete");
 const { makeBookmark, restorePosition, progressPatch } = require("../progress");
 const { tableScopes, headingScopes, isHeadingScope, isHeadingsScope, isAnyHeadingScope, decodeHeadingScopes, scopeCards } = require("../tableScopes");
 const {
-  FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes,
+  FILE_SCOPE_PREFIX, isFileScope, fileScopeKey, normalizeDeckPaths, encodeDeckKey, deckDisplayTitle, fileScopes, dedupeCards,
 } = require("../multiDeck");
 const { baseName, splitRow, plain, spellKey } = require("../text");
 const cardKey = (card) => `${card.sourcePath || ""}\u0000${card.table || 0}\u0000${card.word}`;
@@ -331,6 +331,7 @@ class CardView extends ItemView {
       if (!existing.length) {
         if (nextKey) this.store.forget(nextKey);
         this.allCards = [];
+        this.mergedCards = [];
         this.tables = [];
         this.headings = [];
         this.files = [];
@@ -426,14 +427,16 @@ class CardView extends ItemView {
     }
     this.allCards = all;
     if (this.isMulti) {
+      this.mergedCards = dedupeCards(all);
       this.tables = [];
       this.headings = [];
       this.files = fileScopes(all);
-    } else {
-      this.tables = tableScopes(all);
-      this.headings = headingScopes(all);
-      this.files = [];
+      return this.tableKey == null ? this.mergedCards : scopeCards(all, this.tableKey);
     }
+    this.mergedCards = all;
+    this.tables = tableScopes(all);
+    this.headings = headingScopes(all);
+    this.files = [];
     return scopeCards(all, this.tableKey);
   }
 

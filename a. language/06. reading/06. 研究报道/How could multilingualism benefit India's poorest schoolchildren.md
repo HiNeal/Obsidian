@@ -78,9 +78,9 @@ The project has already <u>caught the attention of</u> <u>government ministers</
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
 | it may be that ... | 可能是 ...; 也许 ... | **It may be that** these low learning outcomes are because of the way education is provided | 0 |
-| bridge AAA with BBB | 把 AAA 与 BBB 衔接起来 | The trick may be to **bridge** school skills **with** life skills | 1 |
+| bridge A with B | 把 A 与 B 衔接起来 | The trick may be to **bridge** school skills **with** life skills | 1 |
 | that ship has sailed | 时机已过 | not suggesting that English be withdrawn – **that ship has sailed** | 0 |
-| not only AAA, but also BBB | 不仅 AAA, 而且 BBB | They intend to look **not only** at test results, **but also** at variables | 0 |
+| not only A, but also B | 不仅 A, 而且 B | They intend to look **not only** at test results, **but also** at variables | 0 |
 
 # 单词
 
@@ -111,7 +111,7 @@ The project has already <u>caught the attention of</u> <u>government ministers</
 | deprivation  | /ˌdeprɪˈveɪʃn/ | n. 贫困, 丧失, 剥夺 | n. the fact of not having something that you need, like enough food, money or a home; the process that causes this | de-(脱离, 取消, 除去), **priv(个人, 私下)**, -ation(行为, 结果)<br><br>被夺去所需的匮乏 | endure severe physical **deprivation**              | n. poverty, dispossession, impoverishment, penury, privation, hardship, destitution, need | n. children living in poverty and deprivation; a study of the effects of sleep deprivation; the deprivation of war (= the suffering caused by not having enough of some things); the deprivations and hardships resulting from the blockade | 3 |
 | attenuate                    | /əˈtenjueɪt/ | vt. 使减弱, 使降低效力 | v. [T] to make something weaker or less effective | at-(到, 朝, 向), **tenu(细, 薄; 微弱)**, -ate(做, 使)<br><br>慢慢变细、减弱下去 | effects of deprivation are **attenuated**                |  | v. The drug attenuates the effects of the virus. | 5   |
 | doomed                     | /duːmd/ | adj. 注定要失败(死亡, 毁灭等)的 | adj. certain to fail, suffer, die, etc. | **doom(厄运; 判决)**, -ed(…的)<br><br>注定要遭厄运的 | **doomed** to failure                                 | adj. ill-fated, ill-starred, ill-omened, star-crossed, under a curse, cursed, jinxed, foredoomed | adj. The movie tells the story of a doomed love affair.; He thinks the company is utterly doomed. | 1   |
-| detriment           | /ˈdetrɪmənt/ | n. 伤害, 损害, 造成伤害(或损害)的事物 | n. the act of causing harm or damage; something that causes harm or damage | de-(下降, 降低), **tri(擦, 磨)**, -ment(行为, 物)<br><br>对身体造成的损害 | severe **detriment** to health                        | n. harm, damage, injury, hurt, impairment, loss, prejudice, disadvantage | n. Wood accounts for 90% of energy production in some countries, with consequent environmental detriment.; Too many tests are a detriment to good education. | 5   |
+| detriment           | /ˈdetrɪmənt/ | n. 伤害, 损害, 造成伤害(或损害)的事物 | n. the act of causing harm or damage; something that causes harm or damage | de-(向下, 减去), **tri(磨损)**, -ment(结果)<br><br>不断摩擦损耗掉原有价值, 造成切实伤害 | severe **detriment** to health                        | n. harm, damage, injury, hurt, impairment, loss, prejudice, disadvantage | n. Wood accounts for 90% of energy production in some countries, with consequent environmental detriment.; Too many tests are a detriment to good education. | 5   |
 | richness                           | /ˈrɪtʃnəs/ | n. 丰富, 富饶, 浓烈 | n. the state of being rich in something, such as colour, minerals or interesting qualities | **rich(丰富)**, -ness(性质, 状态)<br><br>丰富、醇厚 | the **richness** of literature                           |  | n. the richness and variety of marine life; This new colour will add warmth and richness to your natural hair shade.; the richness of his singing voice | 0   |
 # 同义改写
 

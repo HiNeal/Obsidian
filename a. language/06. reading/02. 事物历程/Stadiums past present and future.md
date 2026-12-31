@@ -74,10 +74,10 @@ Sporting arenas have always been central to the life and culture of cities. In e
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| open AAA up to BBB | 向 BBB 开放 AAA | This **opens the space up to** families and a wider cross-section of society, instead of catering only to sportspeople and supporters. | 0 |
-| see scope for AAA to BBB | 认为 AAA 有空间去 BBB; 看到 AAA 在 BBB 方面的潜力 | most innovative architects **see scope for** the stadium **to** help improve the city | 0 |
-| supply AAA percent of BBB | 提供 BBB 的百分之 AAA | This reduces the annual output of carbon dioxide by 660 tons and **supplies up to 80 percent of** the surrounding area when the stadium is not in use. | 0 |
-| there is a growing trend for AAA to BBB | AAA 有越来越明显的趋势去 BBB; 越来越多的 AAA 开始 BBB | **There's a growing trend for** stadiums **to** be equipped with public spaces and services | 0 |
+| open A up to B | 向 B 开放 A | This **opens the space up to** families and a wider cross-section of society, instead of catering only to sportspeople and supporters. | 0 |
+| see scope for A to B | 认为 A 有空间去 B; 看到 A 在 B 方面的潜力 | most innovative architects **see scope for** the stadium **to** help improve the city | 0 |
+| supply A percent of B | 提供 B 的百分之 A | This reduces the annual output of carbon dioxide by 660 tons and **supplies up to 80 percent of** the surrounding area when the stadium is not in use. | 0 |
+| there is a growing trend for A to B | A 有越来越明显的趋势去 B; 越来越多的 A 开始 B | **There's a growing trend for** stadiums **to** be equipped with public spaces and services | 0 |
 
 # 单词
 

@@ -63,11 +63,11 @@ The time of travel along the many sailing routes could <u>vary widely</u>. ==Nav
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| estimate AAA from BBB | 根据 BBB 估算 AAA; 从 BBB 推算 AAA | Roman mariners **estimated** directions **from** the pole star or, with less accuracy, from the Sun at noon. | 0 |
+| estimate A from B | 根据 B 估算 A; 从 B 推算 A | Roman mariners **estimated** directions **from** the pole star or, with less accuracy, from the Sun at noon. | 0 |
 | it is worth noting that ... | 值得注意的是... | **It is worth noting that** contrary to popular perception, rowers were not slaves | 0 |
 | what they therefore called ... | 他们因此称之为 ... 的事物; 他们因此称为 ... 的地方 | the Romans had control over **what they therefore called** Mare Nostrum meaning 'our sea'. | 0 |
-| not AAA but BBB | 不是 AAA 而是 BBB | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
-| not rely on AAA but on BBB | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
+| not A but B | 不是 A 而是 B | rowers were **not** slaves **but** mostly Roman citizens enrolled in the military. | 0 |
+| not rely on A but on B | 不依赖AAA, 而是依赖BBB | Navigation in ancient Rome **did not rely on** sophisticated instruments such as compasses **but on** experience, local knowledge and observation of natural phenomena. | 0 |
 
 # 单词
 

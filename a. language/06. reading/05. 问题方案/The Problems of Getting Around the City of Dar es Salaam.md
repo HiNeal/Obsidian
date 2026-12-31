@@ -75,12 +75,12 @@ The ITDP ==regrets== Africa's <u>==obsession== with</u> metros. 'With a metro, a
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| cut AAA by BBB | 把 AAA 削减 BBB; 将 AAA 缩短 BBB | He takes the bus every day and it has **cut** his journey time **by** two-thirds. | 0 |
-| turn AAA to BBB | 把 AAA 变成 BBB | It can be longer if rain **turns** the dirt roads **to** mud. | 0 |
-| rely on AAA to BBB | 依靠 AAA 去 BBB; 依赖 AAA 做 BBB | many **rely on** boda boda (motorbike taxis) **to** navigate the narrow side streets | 0 |
-| allow AAA to do BBB | 使 AAA 能够做 BBB; 允许 AAA 做 BBB | Bus rapid transit **allows** existing stakeholders **to** get involved. | 0 |
-| force AAA to do BBB | 迫使 AAA 做 BBB | **forcing** passengers **to** buy individual paper tickets for every journey | 0 |
-| it is not unusual for AAA to BBB | AAA 做 BBB 并不罕见; 对 AAA 来说 BBB 很常见 | **It is not unusual for** cars and minibuses **to** queue for 20 minutes at a key intersection | 0 |
+| cut A by B | 把 A 削减 B; 将 A 缩短 B | He takes the bus every day and it has **cut** his journey time **by** two-thirds. | 0 |
+| turn A to B | 把 A 变成 B | It can be longer if rain **turns** the dirt roads **to** mud. | 0 |
+| rely on A to B | 依靠 A 去 B; 依赖 A 做 B | many **rely on** boda boda (motorbike taxis) **to** navigate the narrow side streets | 0 |
+| allow sb to do sth | 使 sb 能够做 sth; 允许 sb 做 sth | Bus rapid transit **allows** existing stakeholders **to** get involved. | 0 |
+| force sb to do sth | 迫使 sb 做 sth | **forcing** passengers **to** buy individual paper tickets for every journey | 0 |
+| it is not unusual for A to B | A 做 B 并不罕见; 对 A 来说 B 很常见 | **It is not unusual for** cars and minibuses **to** queue for 20 minutes at a key intersection | 0 |
 
 # 单词
 

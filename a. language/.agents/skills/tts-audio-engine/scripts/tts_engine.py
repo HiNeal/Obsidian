@@ -96,6 +96,15 @@ def clean_spoken_text(text):
     return re.sub(r'\s+([,;.!?])', r'\1', text)
 
 
+def expand_spoken_placeholders(text):
+    """Expand Oxford dictionary semantic placeholders for natural TTS speech."""
+    text = re.sub(r'\bsb\s*/\s*sth\b\.?', 'somebody or something', text)
+    text = re.sub(r'\bsb\b\.?', 'somebody', text)
+    text = re.sub(r'\bsth\b\.?', 'something', text)
+    text = re.sub(r'\badj\.\s*', 'adjective ', text)
+    return re.sub(r'\s+', ' ', text).strip()
+
+
 def to_slug(text):
     text = unicodedata.normalize('NFD', clean_spoken_text(text).lower())
     text = re.sub(r'[\u0300-\u036f]', '', text)
@@ -340,7 +349,7 @@ class KokoroMLX:
         if swap_bytes() > self.initial_swap+256*1024**2:
             raise ResourcePressure('Swap grew by more than 256 MiB; stopping before another GPU job')
         try:
-            result = self._tts.generate(clean_spoken_text(text), voice=voice, speed=speed,
+            result = self._tts.generate(expand_spoken_placeholders(clean_spoken_text(text)), voice=voice, speed=speed,
                                         sample_rate=NATIVE_RATE, language=lang or 'en-gb')
             audio = np.asarray(result.audio, dtype=np.float32).copy()
             if result.sample_rate != NATIVE_RATE or audio.ndim != 1 or len(audio) < 2400:

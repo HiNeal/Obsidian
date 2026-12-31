@@ -83,10 +83,10 @@ Similarly, a report <u>recently emerged</u> of a sleeping octopus apparently hav
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| think of AAA as BBB | 把 AAA 看作 BBB | we tend to **think of** whales and dolphins **as** having complex inner lives | 0 |
-| compare AAA with BBB | 将 AAA 与 BBB 进行比较 | researchers **compared** the brain patterns of rats ... **with** their brain patterns during REM sleep | 0 |
+| think of A as B | 把 A 看作 B | we tend to **think of** whales and dolphins **as** having complex inner lives | 0 |
+| compare A with B | 将 A 与 B 进行比较 | researchers **compared** the brain patterns of rats ... **with** their brain patterns during REM sleep | 0 |
 | it is likely that ... | 很可能 ... | **It is likely that** dreaming has served multiple purposes | 0 |
-| integrate AAA into BBB | 将 AAA 整合进 BBB | helps to **integrate** memories **into** longer-term storage | 0 |
+| integrate A into B | 将 A 整合进 B | helps to **integrate** memories **into** longer-term storage | 0 |
 | what it is like to ... | 做 ... 是什么感觉; 成为 ... 是什么体验 | impossible to know **what it is like to** be a rat or a pigeon | 0 |
 | it is believed that ... | 人们相信 ...; 据认为 ... | **It is believed that** when events are replayed in dreams | 0 |
 | it is possible that ... | 有可能 ... | **it is possible that** better understanding of these purposes | 0 |

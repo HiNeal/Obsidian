@@ -76,15 +76,15 @@ H  The new findings are <u>the culmination of</u> twelve years of research invo
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| use AAA as BBB | 把 AAA 用作 BBB | Some plants mainly **use** day length **as** an indicator of the season. | 0 |
-| reduce AAA by BBB | 将 AAA 减少 BBB | Thermal stress **reduces** crop yields **by** around 10% | 0 |
-| compare AAA to BBB | 把 AAA 比作 BBB | who **compare** phytochromes **to** mercury in a thermometer | 0 |
-| allow AAA to do BBB | 使 AAA 能够做 BBB | **allowing** plants **to** read seasonal temperature changes | 0 |
-| cause AAA to do BBB | 使 AAA 做 BBB; 导致 AAA 做 BBB | warm winters **cause** many trees and flowers **to** bud early | 0 |
-| enable AAA to do BBB | 使 AAA 能够做 BBB | **enables** them **to** develop according to seasonal temperature changes | 0 |
+| use A as B | 把 A 用作 B | Some plants mainly **use** day length **as** an indicator of the season. | 0 |
+| reduce A by B | 将 A 减少 B | Thermal stress **reduces** crop yields **by** around 10% | 0 |
+| compare A to B | 把 A 比作 B | who **compare** phytochromes **to** mercury in a thermometer | 0 |
+| allow sb to do sth | 使 sb 能够做 sth | **allowing** plants **to** read seasonal temperature changes | 0 |
+| cause sb/sth to do sth | 使 sb/sth 做 sth; 导致 sb/sth 做 sth | warm winters **cause** many trees and flowers **to** bud early | 0 |
+| enable sb to do sth | 使 sb 能够做 sth | **enables** them **to** develop according to seasonal temperature changes | 0 |
 | it is estimated that ... | 据估计 ... | **It is estimated that** agricultural yields will need to double by 2050 | 0 |
-| change from AAA to BBB | 从 AAA 转变为 BBB | the molecules gradually **change from** their active **to** inactive state | 0 |
-| the more AAA, the more BBB | 越 AAA, 越 BBB | **The warmer** it is, **the faster** the molecular change | 0 |
+| change from A to B | 从 A 转变为 B | the molecules gradually **change from** their active **to** inactive state | 0 |
+| the more A, the more B | 越 A, 越 B | **The warmer** it is, **the faster** the molecular change | 0 |
 
 # 单词
 

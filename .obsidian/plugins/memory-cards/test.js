@@ -1622,6 +1622,25 @@ test("多篇文章合集: 键编解码、改名迁移、打通排序、按文章
   const mixedCounts = countCardKinds(parseDeck(mixedMd, { path: pA }));
   assert.deepStrictEqual(mixedCounts, { words: 1, chunks: 2, total: 3 });
   assert.strictEqual(formatMergeTitle(mixedCounts), "合并文章 (1 词 · 2 语块)");
+
+  // 多篇合集去重: 同大类同名单词只保留一张 (高分优先, 同分保留首次出现, 大小写不敏感, 单词与语块不互相吞并)
+  const { dedupeCards } = require("./src/multiDeck");
+  const dedupedAB = dedupeCards(all);
+  assert.deepStrictEqual(
+    dedupedAB.map((c) => `${c.word}:${c.score}:${c.sourcePath === pA ? "A" : "B"}`),
+    ["chunkA:2:A", "alpha:2:A", "shared:5:A", "chunkB:5:B", "beta:5:B"],
+  );
+  // 后出现的重复词评分更高时, 替换到首次出现位置并保留高分项
+  const mdLow = "| 单词 | 释义 | 评分 |\n| --- | --- | --- |\n| Shared | 共低 | 1 |\n| unique | 独 | 2 |";
+  const mdHigh = "| 单词 | 释义 | 评分 |\n| --- | --- | --- |\n| shared | 共高 | 4 |\n\n| 对象 | 释义 | 语块 | 评分 |\n| --- | --- | --- | --- |\n| shared | 块 | a **shared** | 1 |";
+  const lowCards = parseDeck(mdLow, { path: pA }).map((c) => Object.assign(c, { sourcePath: pA }));
+  const highCards = parseDeck(mdHigh, { path: pB }).map((c) => Object.assign(c, { sourcePath: pB }));
+  const dedupedLH = dedupeCards([...lowCards, ...highCards]);
+  assert.deepStrictEqual(
+    dedupedLH.map((c) => `${c.word}:${c.score}:${c.sourcePath === pA ? "A" : "B"}`),
+    ["shared:4:B", "unique:2:A", "shared:1:B"],
+  );
+  assert.deepStrictEqual(countCardKinds(dedupedLH), { words: 2, chunks: 1, total: 3 });
 });
 
 console.log(process.exitCode ? `有失败, 通过 ${passed} 项` : `全部通过 ${passed} 项`);

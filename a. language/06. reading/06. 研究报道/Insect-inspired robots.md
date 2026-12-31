@@ -51,10 +51,10 @@ F International experts believe there are tremendous opportunities in biorobotic
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| inform AAA of BBB | 通知 AAA 有关 BBB; 告知 AAA 某事 | periodically **informs** the ant **of** its current position | 0 |
-| enable AAA to do BBB | 使 AAA 能够做 BBB | **enabling** it **to** fly slowly or hover in the thin Martian air | 0 |
-| compare AAA with BBB | 将 AAA 与 BBB 进行比较 | **compares** this **with** what it sees as it returns | 0 |
-| not only AAA but also BBB | 不仅 AAA, 而且 BBB | a flying robot that can **not only** navigate **but also** stay aloft and hover | 0 |
+| inform A of B | 通知 A 有关 B; 告知 A 某事 | periodically **informs** the ant **of** its current position | 0 |
+| enable sb to do sth | 使 sb 能够做 sth | **enabling** it **to** fly slowly or hover in the thin Martian air | 0 |
+| compare A with B | 将 A 与 B 进行比较 | **compares** this **with** what it sees as it returns | 0 |
+| not only A but also B | 不仅 A, 而且 B | a flying robot that can **not only** navigate **but also** stay aloft and hover | 0 |
 
 # 单词
 

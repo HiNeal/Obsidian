@@ -76,8 +76,8 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| take AAA to be BBB | 把 AAA 误认为 BBB; 以为 AAA 是 BBB | where he noticed what he initially **took to be** a whitish rock | 0 |
-| AAA, let alone BBB | AAA, 更不用说 BBB | how a skull of this race, **let alone** this gender, had reached | 0 |
+| take A to be B | 把 A 误认为 B; 以为 A 是 B | where he noticed what he initially **took to be** a whitish rock | 0 |
+| A, let alone B | A, 更不用说 B | how a skull of this race, **let alone** this gender, had reached | 0 |
 | it is unlikely ... | ... 是不太可能的 | However, **it is unlikely** the Ruamahanga skull originated from this expedition | 0 |
 
 # 单词

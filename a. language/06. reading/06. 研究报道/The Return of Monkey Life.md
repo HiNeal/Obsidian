@@ -54,12 +54,12 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| put AAA into BBB | 把 AAA 投入到 BBB 中 | trees **put** most of their limited energy **into** growing wood, leaves and fruit | 0 |
-| allow AAA to do BBB | 使 AAA 能够做 BBB | Some of the same traits that **allow** howlers **to survive** at La Pacifica | 0 |
-| protect AAA from BBB | 保护 AAA 免受 BBB 的侵害 | to **protect** both cattle and their food crops **from** dry-season winds | 0 |
-| give AAA an advantage over BBB | 使 AAA 相对 BBB 占优势 | This ability **gives** them a real **advantage over** capuchin and spider monkeys | 0 |
-| as many AAA as BBB | 与 BBB 一样多的 AAA | support about **as many** monkeys **as** would a same-sized patch of wild forest | 0 |
-| a conflict between AAA and BBB | AAA 与 BBB 之间的冲突 | viewed as **a conflict between** farming practices **and** the need to preserve nature | 0 |
+| put A into B | 把 A 投入到 B 中 | trees **put** most of their limited energy **into** growing wood, leaves and fruit | 0 |
+| allow sb to do sth | 使 sb 能够做 sth | Some of the same traits that **allow** howlers **to survive** at La Pacifica | 0 |
+| protect sb/sth from sth | 保护 sb/sth 免受 sth 的侵害 | to **protect** both cattle and their food crops **from** dry-season winds | 0 |
+| give A an advantage over B | 使 A 相对 B 占优势 | This ability **gives** them a real **advantage over** capuchin and spider monkeys | 0 |
+| as many A as B | 与 B 一样多的 A | support about **as many** monkeys **as** would a same-sized patch of wild forest | 0 |
+| a conflict between A and B | A 与 B 之间的冲突 | viewed as **a conflict between** farming practices **and** the need to preserve nature | 0 |
 
 # 单词
 

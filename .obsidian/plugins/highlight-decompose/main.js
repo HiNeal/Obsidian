@@ -923,17 +923,35 @@ function candidates(text) {
     overtook: "overtake", overtaken: "overtake", spun: "spin", stuck: "stick", misled: "mislead", woven: "weave", wove: "weave", felt: "feel", sawn: "saw", done: "do", did: "do", blown: "blow", blew: "blow", bacteria: "bacterium", rebuilt: "rebuild", drawn: "draw", drew: "draw",
     spoilt: "spoil", rethought: "rethink", fishermen: "fisherman" })[t]);
   if (t.endsWith("ies") || t.endsWith("ied")) add(t.slice(0, -3) + "y");
+  if (t.endsWith("ves") && t.length > 4) {
+    add(t.slice(0, -3) + "f");
+    add(t.slice(0, -3) + "fe");
+  }
   if (t.endsWith("es")) add(t.slice(0, -2));
   if (t.endsWith("s")) add(t.slice(0, -1));
   if (t.endsWith("ed")) {
+    if (t.endsWith("cked") && t.length > 5) add(t.slice(0, -3));
+    if (/[sczvg]ed$/.test(t)) add(t.slice(0, -1));
     add(t.slice(0, -2));
     add(t.slice(0, -1));
   }
   if (t.endsWith("ing")) {
+    if (t.endsWith("ying") && t.length > 4) add(t.slice(0, -4) + "ie");
+    if (t.endsWith("cking") && t.length > 6) add(t.slice(0, -4));
     // emphasising → emphasise 先于 emphasis; 词表里只有一个时两种都能命中。
     if (/[sczv]ing$/.test(t)) add(t.slice(0, -3) + "e");
     add(t.slice(0, -3));
     add(t.slice(0, -3) + "e");
+  }
+  if (t.endsWith("ier") && t.length > 4) add(t.slice(0, -3) + "y");
+  if (t.endsWith("iest") && t.length > 5) add(t.slice(0, -4) + "y");
+  if (t.endsWith("er") && t.length > 4) {
+    add(t.slice(0, -2));
+    add(t.slice(0, -1));
+  }
+  if (t.endsWith("est") && t.length > 5) {
+    add(t.slice(0, -3));
+    add(t.slice(0, -2));
   }
   for (const s of out.slice(1)) if (/([b-df-hj-np-tv-z])\1$/.test(s)) add(s.slice(0, -1));
   return out;
@@ -3734,33 +3752,38 @@ class TooltipMethods {
   }
 
   async lookupDictionary(text) {
-    const keys = candidates(text);
-    // 第一轮: 严格按词头候选顺序在五本词典里找独立词条或拼写变体(如 organise -> organize)，
-    // 跳过派生跳转(如 OALD 里 tokenize -> token)，避免抢占后续词典里真正的独立词条(如剑桥 tokenize)。
-    // 第二轮: 五本词典都没有独立词条时，才回退到派生跳转。
-    for (const allowDerivedRedirect of [false, true]) {
-      for (const key of keys) {
-        if (!key) continue;
-        const bucket = /^[a-z]/.test(key) ? key[0] : "_";
-        for (const source of DICT_SOURCES) {
-          const shard = await this.loadDictShard(source.dir, bucket);
-          if (!shard || !(key in shard)) continue;
-          let val = shard[key];
-          let headword = key;
-          if (typeof val === "string") {
-            const target = val;
-            if (!allowDerivedRedirect && !isSpellingVariant(key, target)) continue;
-            const targetBucket = /^[a-z]/.test(target) ? target[0] : "_";
-            const targetShard = targetBucket === bucket ? shard : await this.loadDictShard(source.dir, targetBucket);
-            if (!targetShard || typeof targetShard[target] !== "object" || !targetShard[target]) continue;
-            val = targetShard[target];
-            headword = target;
+    const rawKeys = candidates(text);
+    // 优先查找还原后的原型（如 Casting -> cast），找不到再回退原词（如 morning 等无更好原型时）。
+    const keys = rawKeys.length > 1 ? [...rawKeys.slice(1), rawKeys[0]] : rawKeys;
+    const primarySources = DICT_SOURCES.slice(0, 4);
+    const secondarySources = DICT_SOURCES.slice(4);
+    // 先在主流词典（牛津高阶、剑桥、韦氏、新牛津）里按原型优先找独立词条，
+    // 避免 Little 等补充词典里的冷门缩写（如 accus）抢占主流词典里的真词（如 accuse）。
+    for (const sources of [primarySources, secondarySources]) {
+      for (const allowDerivedRedirect of [false, true]) {
+        for (const key of keys) {
+          if (!key) continue;
+          const bucket = /^[a-z]/.test(key) ? key[0] : "_";
+          for (const source of sources) {
+            const shard = await this.loadDictShard(source.dir, bucket);
+            if (!shard || !(key in shard)) continue;
+            let val = shard[key];
+            let headword = key;
+            if (typeof val === "string") {
+              const target = val;
+              if (!allowDerivedRedirect && !isSpellingVariant(key, target)) continue;
+              const targetBucket = /^[a-z]/.test(target) ? target[0] : "_";
+              const targetShard = targetBucket === bucket ? shard : await this.loadDictShard(source.dir, targetBucket);
+              if (!targetShard || typeof targetShard[target] !== "object" || !targetShard[target]) continue;
+              val = targetShard[target];
+              headword = target;
+            }
+            if (!val || typeof val !== "object") continue;
+            const mem = (await this.lookupRootMemory(headword)) || (headword !== key ? await this.lookupRootMemory(key) : "");
+            const decomp = composeDecomp(val.zh || "", val.en || "", mem);
+            if (!decomp.trim()) continue;
+            return { word: headword, decomp, ph: val.ph || "", fromDictionary: source.label };
           }
-          if (!val || typeof val !== "object") continue;
-          const mem = (await this.lookupRootMemory(headword)) || (headword !== key ? await this.lookupRootMemory(key) : "");
-          const decomp = composeDecomp(val.zh || "", val.en || "", mem);
-          if (!decomp.trim()) continue;
-          return { word: headword, decomp, ph: val.ph || "", fromDictionary: source.label };
         }
       }
     }
@@ -7267,6 +7290,66 @@ class AudioSeekMethods {
     floating.setAttribute('role', 'region');
     floating.setAttribute('aria-label', '悬浮音频播放器');
     floating.hidden = true;
+    const POS_KEY = 'hd-floating-audio-pos';
+    const applySavedPos = () => {
+      try {
+        const raw = localStorage.getItem(POS_KEY);
+        if (!raw) return;
+        const pos = JSON.parse(raw);
+        if (typeof pos?.top === 'number') {
+          floating.style.top = `${pos.top}px`;
+          floating.style.bottom = 'auto';
+        }
+      } catch {}
+    };
+    const resetPos = () => {
+      floating.style.top = '';
+      floating.style.bottom = '';
+      floating.style.transform = '';
+      try { localStorage.removeItem(POS_KEY); } catch {}
+      positionFloating();
+    };
+    applySavedPos();
+    let dragState = null;
+    this.registerDomEvent(floating, 'pointerdown', (e) => {
+      if (e.button !== 0 || e.target.closest('button, input, select, .hd-floating-audio-rate-menu, .hd-floating-audio-rate-opt')) return;
+      const parent = floating.parentElement;
+      if (!parent) return;
+      const pRect = parent.getBoundingClientRect();
+      const fRect = floating.getBoundingClientRect();
+      dragState = {
+        id: e.pointerId,
+        startY: e.clientY,
+        origTop: fRect.top - pRect.top,
+        maxTop: Math.max(0, window.innerHeight - fRect.height),
+      };
+      floating.style.top = `${dragState.origTop}px`;
+      floating.style.bottom = 'auto';
+      floating.classList.add('is-dragging');
+      floating.setPointerCapture?.(e.pointerId);
+      e.preventDefault();
+    });
+    this.registerDomEvent(floating, 'pointermove', (e) => {
+      if (!dragState || e.pointerId !== dragState.id) return;
+      const top = Math.min(dragState.maxTop, Math.max(0, dragState.origTop + e.clientY - dragState.startY));
+      floating.style.top = `${Math.round(top)}px`;
+    });
+    const endDrag = (e) => {
+      if (!dragState || (e.pointerId != null && e.pointerId !== dragState.id)) return;
+      const top = parseFloat(floating.style.top);
+      floating.classList.remove('is-dragging');
+      floating.releasePointerCapture?.(dragState.id);
+      dragState = null;
+      if (Number.isFinite(top)) {
+        try { localStorage.setItem(POS_KEY, JSON.stringify({ top: Math.round(top) })); } catch {}
+      }
+    };
+    this.registerDomEvent(floating, 'pointerup', endDrag);
+    this.registerDomEvent(floating, 'pointercancel', endDrag);
+    this.registerDomEvent(floating, 'dblclick', (e) => {
+      if (e.target.closest('button, input, select, .hd-floating-audio-rate-menu')) return;
+      resetPos();
+    });
     const button = (label, icon, action) => {
       const el = document.createElement('button');
       el.type = 'button';
@@ -7277,6 +7360,12 @@ class AudioSeekMethods {
       floating.appendChild(el);
       return el;
     };
+    const handle = document.createElement('span');
+    handle.className = 'hd-floating-audio-handle';
+    handle.setAttribute('aria-hidden', 'true');
+    handle.title = '拖动移动（双击重置位置）';
+    handle.innerHTML = '<svg viewBox="0 0 8 16" fill="currentColor" aria-hidden="true"><circle cx="4" cy="3" r="1.3"/><circle cx="4" cy="8" r="1.3"/><circle cx="4" cy="13" r="1.3"/></svg>';
+    floating.appendChild(handle);
     const prevSentBtn = button('上一句', 'skip-back', () => { void this.audioSyncStep?.(lastContainer, -1); });
     prevSentBtn.classList.add('hd-floating-audio-sync');
     const toggle = button('播放', 'play', togglePlayback);
@@ -7356,16 +7445,30 @@ class AudioSeekMethods {
       rateMenu.appendChild(opt);
       return opt;
     });
+    const updateMenuDirection = (btn, menu) => {
+      const rect = btn.getBoundingClientRect();
+      const parentRect = lastContainer?.isConnected ? lastContainer.getBoundingClientRect() : null;
+      const topLimit = parentRect ? Math.max(0, parentRect.top) : 0;
+      const bottomLimit = parentRect ? Math.min(window.innerHeight, parentRect.bottom) : window.innerHeight;
+      const spaceAbove = rect.top - topLimit;
+      const spaceBelow = bottomLimit - rect.bottom;
+      const openDown = spaceAbove < 200 && spaceBelow > spaceAbove;
+      menu.classList.toggle('is-down', openDown);
+    };
     this.registerDomEvent(repeatBtn, 'click', event => {
       event.stopPropagation();
       closeRateMenu();
-      const open = repeatMenu.classList.toggle('is-open');
+      const open = !repeatMenu.classList.contains('is-open');
+      if (open) updateMenuDirection(repeatBtn, repeatMenu);
+      repeatMenu.classList.toggle('is-open', open);
       repeatBtn.setAttribute('aria-expanded', String(open));
     });
     this.registerDomEvent(rateBtn, 'click', event => {
       event.stopPropagation();
       closeRepeatMenu();
-      const open = rateMenu.classList.toggle('is-open');
+      const open = !rateMenu.classList.contains('is-open');
+      if (open) updateMenuDirection(rateBtn, rateMenu);
+      rateMenu.classList.toggle('is-open', open);
       rateBtn.setAttribute('aria-expanded', String(open));
     });
     this.registerDomEvent(document, 'click', event => {
@@ -7390,15 +7493,37 @@ class AudioSeekMethods {
       const seconds = Math.floor(Number.isFinite(value) ? value : 0);
       return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
     };
+    const syncMultiAudioClass = () => {
+      for (const leaf of document.querySelectorAll('.workspace-leaf-content')) {
+        const srcs = new Set(
+          [...leaf.querySelectorAll('audio[controls]')].map(a => a.getAttribute('src') || '')
+        );
+        leaf.classList.toggle('hd-multi-audio', srcs.size > 1);
+      }
+    };
     const positionFloating = () => {
       if (!lastContainer?.isConnected) return;
-      // 直接锚定文章窗格, 避免窗口坐标与 Obsidian 缩放后的 CSS 坐标混用。
-      if (floating.parentElement !== lastContainer) lastContainer.appendChild(floating);
-      floating.style.setProperty('--hd-audio-pane-width', `${Math.max(0, lastContainer.clientWidth - 32)}px`);
+      // 挂载到 document.body 以突破窗格 stacking context, 确保始终在状态栏之上。
+      if (floating.parentElement !== document.body) document.body.appendChild(floating);
+      const rect = lastContainer.getBoundingClientRect();
+      if (rect.width > 0) {
+        floating.style.left = `${Math.round(rect.left)}px`;
+        floating.style.width = `${Math.round(rect.width)}px`;
+        floating.style.right = 'auto';
+      }
+      if (floating.style.top) {
+        const maxTop = Math.max(0, window.innerHeight - floating.offsetHeight);
+        const curTop = parseFloat(floating.style.top);
+        if (Number.isFinite(curTop) && curTop > maxTop) {
+          floating.style.top = '';
+          floating.style.bottom = '';
+        }
+      }
     };
     const paneObserver = new ResizeObserver(positionFloating);
     let observedPane = null;
     const renderFloating = () => {
+      syncMultiAudioClass();
       const audio = lastAudio;
       floating.hidden = !audio || !lastContainer?.isConnected;
       if (floating.hidden) return;
@@ -7544,7 +7669,30 @@ class AudioSeekMethods {
       audioKeyboardActive = !!audio || event.composedPath().includes(floating);
       if (audio) { remember(audio); bind(); renderFloating(); }
     }, true);
-    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; if (targetAudio()) bind(); syncAudioObserver(); renderFloating(); }));
+    const discoverActiveAudio = () => {
+      syncMultiAudioClass();
+      const active = this.app.workspace.getMostRecentLeaf?.()?.view?.containerEl;
+      const audio = active?.querySelector('audio[controls]');
+      if (audio) {
+        if (audio !== lastAudio) remember(audio);
+        bind();
+        syncSession(audio);
+        syncAudioObserver();
+      } else {
+        renderFloating();
+      }
+    };
+    let discoverTimers = [];
+    const scheduleDiscoverAudio = () => {
+      for (const t of discoverTimers) clearTimeout(t);
+      discoverTimers = [];
+      discoverActiveAudio();
+      for (const delay of [120, 400, 900]) {
+        discoverTimers.push(setTimeout(discoverActiveAudio, delay));
+      }
+    };
+    this.registerEvent(this.app.workspace.on('active-leaf-change', () => { audioKeyboardActive = false; scheduleDiscoverAudio(); }));
+    this.registerEvent(this.app.workspace.on('layout-change', () => { syncAudioObserver(); positionFloating(); scheduleDiscoverAudio(); }));
     // 实时预览滚动会卸载播放器。将同一个媒体节点暂存到页面外的隐藏容器,
     // 回滚时再交还给新建的播放器位置, 进度与原生控件共用同一音频对象。
     const keepAudioAlive = () => {
@@ -7585,7 +7733,13 @@ class AudioSeekMethods {
     const initialAudio = targetAudio();
     if (initialAudio) { bind(); syncSession(initialAudio); }
     syncAudioObserver();
+    scheduleDiscoverAudio();
     this.register(() => {
+      for (const t of discoverTimers) clearTimeout(t);
+      discoverTimers = [];
+      for (const leaf of document.querySelectorAll('.workspace-leaf-content.hd-multi-audio')) {
+        leaf.classList.remove('hd-multi-audio');
+      }
       if (lastAudio) savePosition(lastAudio, lastContainer, true);
       audioObserver.disconnect();
       paneObserver.disconnect();

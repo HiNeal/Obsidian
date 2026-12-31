@@ -65,11 +65,11 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| hail AAA as BBB | 把 AAA 盛赞为 BBB | When the important designer Russell Page visited Hidcote in 1934, he **hailed the half-hardy plants in the summer house as** one of the highlights. | 0 |
-| donate AAA to BBB | 向BBB捐赠AAA | an anonymous American has **donated** £1.6 million **to** the gardens | 0 |
-| regard AAA as BBB | 将AAA视作BBB; 认为AAA是BBB | a design I **regard as** the greatest in British art | 0 |
-| mix of AAA and BBB | AAA与BBB的结合; AAA与BBB的交融 | this **mix of** glamour **and** the everyday | 0 |
-| acquire AAA from BBB | 从BBB手中收购AAA; 自BBB处获得AAA | the National Trust subsequently **acquired** the garden **from** Johnston | 0 |
+| hail A as B | 把 A 盛赞为 B | When the important designer Russell Page visited Hidcote in 1934, he **hailed the half-hardy plants in the summer house as** one of the highlights. | 0 |
+| donate A to B | 向BBB捐赠AAA | an anonymous American has **donated** £1.6 million **to** the gardens | 0 |
+| regard A as B | 将AAA视作BBB; 认为AAA是BBB | a design I **regard as** the greatest in British art | 0 |
+| mix of A and B | AAA与BBB的结合; AAA与BBB的交融 | this **mix of** glamour **and** the everyday | 0 |
+| acquire A from B | 从BBB手中收购AAA; 自BBB处获得AAA | the National Trust subsequently **acquired** the garden **from** Johnston | 0 |
 
 # 单词
 

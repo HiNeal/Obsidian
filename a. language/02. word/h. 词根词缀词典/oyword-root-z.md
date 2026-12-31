@@ -7,7 +7,7 @@
 | zeal | /ziːl/ | n. 热情, 激情 | n. great energy or enthusiasm connected with something that you feel strongly about | zeal(热心)<br>核心义为强烈的热心、热情 |  work with **zeal**  | n. passion, zealousness, committedness, ardour, love, fervour, fire, avidity | n. her missionary/reforming/religious/political zeal | 0 |
 | zealot | /ˈzelət/ | n. (尤指宗教或政治的)狂热分子, 狂热者 | n. a person who is extremely enthusiastic about something, especially religion or politics | **zeal(热心)**, -ot(人)<br>围绕“热心”这一核心含义构成, 表示“热心者” |  a fanatical religious **zealot**  | n. fanatic, enthusiast, extremist, radical, diehard, activist, militant, bigot | n. - | 0 |
 | zealotry | /ˈzelətri/ | n. 狂热分子的态度(或行为) | n. the attitude or behaviour of a zealot | **zeal(热心)**, -ot(人), -ry(行为, 状态)<br>在前词基础上加“-ry”构成名词, 表示“极度热心” | the dangers of religious **zealotry** | n. fanaticism, zeal, zealousness, extremism, radicalism, militancy, dogmatism, bigotry | n. religious zealotry | 0 |
-| zealous | /ˈzeləs/ | adj. 热情的, 热烈的, 充满激情的 | adj. showing great energy and enthusiasm for something, especially because you feel strongly about it | **zeal(热心)**, -ous(…的)<br>在前词基础上加“-ous”构成形容词, 表示“热心的, 热情的” |  a **zealous** defender of rights  | adj. fervent, committed, ardent, fervid, fiery, passionate, impassioned, devout | adj. a zealous reformer | 0 |
+| zealous | /ˈzeləs/ | adj. 热情的, 热烈的, 充满激情的 | adj. showing great energy and enthusiasm for something, especially because you feel strongly about it | **zeal(热心, 激情)**, -ous(…的)<br><br>内心燃起熊熊热忱, 倾尽全力投入的 |  a **zealous** defender of rights  | adj. fervent, committed, ardent, fervid, fiery, passionate, impassioned, devout | adj. a zealous reformer | 0 |
 
 # zinc(i), zinc(o)
 

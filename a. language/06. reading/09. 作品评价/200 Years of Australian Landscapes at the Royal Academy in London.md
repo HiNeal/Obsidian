@@ -56,12 +56,12 @@ F Meanwhile, Australian critic Mendelssohn also points out that London is increa
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| reduce AAA to BBB | 把AAA简化为BBB; 将AAA归结为BBB | for Britain to **reduce** Australian art **to** the genre of landscape | 0 |
-| fusion of AAA with BBB | AAA 与 BBB 的融合 | D The **fusion of tradition of the European kind with** something more specifically Australian, and often personal, is crucial to the exhibition, and extends particularly to some of the more contemporary artists involved. | 1 |
-| it appeared to AAA that BBB | 在 AAA 看来似乎 BBB | Since the landscape is a very strong British artistic theme, **it appeared to her that** when the British looked to the art of a former colony, there was a tendency for them to think that those colonies would continue to be like the British themselves. | 0 |
+| reduce A to B | 把AAA简化为BBB; 将AAA归结为BBB | for Britain to **reduce** Australian art **to** the genre of landscape | 0 |
+| fusion of A with B | A 与 B 的融合 | D The **fusion of tradition of the European kind with** something more specifically Australian, and often personal, is crucial to the exhibition, and extends particularly to some of the more contemporary artists involved. | 1 |
+| it appeared to A that B | 在 A 看来似乎 B | Since the landscape is a very strong British artistic theme, **it appeared to her that** when the British looked to the art of a former colony, there was a tendency for them to think that those colonies would continue to be like the British themselves. | 0 |
 | there is no such thing as ... | 不存在所谓的...; 根本没有...这回事 | **There's no such thing as** the centre and the periphery like there used to be. | 0 |
 | it is hardly surprising that ... | ...也就不足为奇了; 难怪... | **It is hardly surprising**, then, **that** this results in a flexible, wide-ranging notion of landscape. | 0 |
-| there is a tendency for AAA to BBB | AAA倾向于BBB; AAA有做BBB的趋势 | **there was a tendency for** them **to** think that those colonies would continue to be like the British themselves. | 0 |
+| there is a tendency for A to B | AAA倾向于BBB; AAA有做BBB的趋势 | **there was a tendency for** them **to** think that those colonies would continue to be like the British themselves. | 0 |
 | there can be little denying that ... | 不可否认...; 毫无疑问... | **there can be little denying that** British landscape painting is still relevant to a current generation of Australian practitioners | 0 |
 
 # 单词

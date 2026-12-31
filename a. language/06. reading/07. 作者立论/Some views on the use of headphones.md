@@ -45,11 +45,11 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| link AAA to BBB | 将 AAA 与 BBB 联系起来 | A Taiwanese study **linked** music that has lyrics **to** lower marks on concentration tests | 0 |
-| separate AAA from BBB | 将 AAA 与 BBB 隔离开来 | **separating** them **from** other people and their surroundings | 0 |
+| link A to B | 将 A 与 B 联系起来 | A Taiwanese study **linked** music that has lyrics **to** lower marks on concentration tests | 0 |
+| separate A from B | 将 A 与 B 隔离开来 | **separating** them **from** other people and their surroundings | 0 |
 | it be advisable that ... | ...是明智的; 建议... | **it would** still **be advisable that** people work in silence | 0 |
-| it be not just that AAA, but also that BBB | 不仅因为 AAA, 而且还因为 BBB | **It is not just that** headphones create privacy out of public areas, **but also that** music causes people to relax | 0 |
-| move from AAA to BBB | 从 AAA 转向 BBB; 从 AAA 发展为 BBB | have **moved from** a farming and manufacturing economy **to** a service economy | 0 |
+| it be not just that A, but also that B | 不仅因为 A, 而且还因为 B | **It is not just that** headphones create privacy out of public areas, **but also that** music causes people to relax | 0 |
+| move from A to B | 从 A 转向 B; 从 A 发展为 B | have **moved from** a farming and manufacturing economy **to** a service economy | 0 |
 
 # 单词
 

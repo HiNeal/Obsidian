@@ -73,14 +73,14 @@
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| allow AAA to do BBB | 使 AAA 能够做 BBB; 允许 AAA 做 BBB | The interlocking spines along the margin of the leaf **allowed** tiny insects **to** escape. | 0 |
-| cause AAA to do BBB | 导致 AAA 做 BBB; 使 AAA 做 BBB | ...**causing** the leaf **to** rapidly flip in shape from convex to concave. | 0 |
-| pump AAA out of BBB | 把 AAA 从 BBB 中泵出; 将 AAA 从 BBB 中抽出 | It **pumps** water **out of** tiny air sacs or bladders, lowering the pressure inside. | 0 |
-| enable AAA to do BBB | 使 AAA 能够做 BBB | Unfortunately, the adaptations that **enable** carnivorous plants **to** survive in harsh habitats also make them extremely sensitive. | 0 |
-| keep AAA from doing BBB | 阻止 AAA 做 BBB; 使 AAA 免于做 BBB | ...which **keeps** the Venus flytrap **from** reacting to false alarms, such as raindrops. | 0 |
-| save AAA the expense of BBB | 为 AAA 省去 BBB 的代价; 免去 AAA 在 BBB 上的消耗 | ...**saving** the plant **the expense of** digesting an insufficient meal. | 0 |
+| allow sb to do sth | 使 sb 能够做 sth; 允许 sb 做 sth | The interlocking spines along the margin of the leaf **allowed** tiny insects **to** escape. | 0 |
+| cause sb/sth to do sth | 导致 sb/sth 做 sth; 使 sb/sth 做 sth | ...**causing** the leaf **to** rapidly flip in shape from convex to concave. | 0 |
+| pump A out of B | 把 A 从 B 中泵出; 将 A 从 B 中抽出 | It **pumps** water **out of** tiny air sacs or bladders, lowering the pressure inside. | 0 |
+| enable sb to do sth | 使 sb 能够做 sth | Unfortunately, the adaptations that **enable** carnivorous plants **to** survive in harsh habitats also make them extremely sensitive. | 0 |
+| keep sb/sth from doing sth | 阻止 sb/sth 做 sth; 使 sb/sth 免于做 sth | ...which **keeps** the Venus flytrap **from** reacting to false alarms, such as raindrops. | 0 |
+| save A the expense of B | 为 A 省去 B 的代价; 免去 A 在 B 上的消耗 | ...**saving** the plant **the expense of** digesting an insufficient meal. | 0 |
 | so adj. that ... | 如此 adj. 以至于 ... | Carnivorous plants are **so** finely adapted to low levels of nitrogen **that** this extra fertilizer is overloading their systems. | 0 |
-| care more AAA than BBB | 相比 BBB 更在意 AAA; 较 BBB 更关心 AAA | I **care more** about Drosera **than** the origin of all the species in the world. | 0 |
+| care more A than B | 相比 B 更在意 A; 较 B 更关心 A | I **care more** about Drosera **than** the origin of all the species in the world. | 0 |
 
 # 单词
 

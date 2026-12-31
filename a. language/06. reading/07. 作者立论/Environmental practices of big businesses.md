@@ -51,10 +51,10 @@ To me, the conclusion that the public has the ultimate responsibility for the be
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| place AAA on BBB | 把 AAA 归于 BBB; 把 AAA 放在 BBB 身上 | **place** the ultimate responsibility for business practices harming the public **on** the public itself | 0 |
-| it is AAA that BBB | 正是 AAA 才 BBB（强调句型） | **it is** the public, either directly or through its politicians, **that** has the power to make such destructive policies unprofitable | 0 |
-| make AAA liable for BBB | 使 AAA 对 BBB 负有法律责任; 使 AAA 承担 BBB 的责任 | US laws **make** a company's directors legally **liable for** something termed 'breach of fiduciary responsibility' | 0 |
-| not only AAA, BBB also ... | 不仅 AAA, 而且 BBB 也... | **not only** did moral principles need to be made explicit, **they also** needed to be enforced | 0 |
+| place A on B | 把 A 归于 B; 把 A 放在 B 身上 | **place** the ultimate responsibility for business practices harming the public **on** the public itself | 0 |
+| it is A that B | 正是 A 才 B（强调句型） | **it is** the public, either directly or through its politicians, **that** has the power to make such destructive policies unprofitable | 0 |
+| make A liable for B | 使 A 对 B 负有法律责任; 使 A 承担 B 的责任 | US laws **make** a company's directors legally **liable for** something termed 'breach of fiduciary responsibility' | 0 |
+| not only A, B also ... | 不仅 A, 而且 B 也... | **not only** did moral principles need to be made explicit, **they also** needed to be enforced | 0 |
 
 # 单词
 

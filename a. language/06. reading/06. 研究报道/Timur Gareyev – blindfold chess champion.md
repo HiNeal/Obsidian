@@ -71,8 +71,8 @@ H     For the world record ==attempt==, Gareyev hopes to play 47 blindfold ga
 
 | 句型 | 释义 | 语块 | 评分 |
 | --- | --- | --- | --- |
-| have AAA do BBB | 让 AAA 做 BBB | The scientists first **had Gareyev perform** some standard memory tests. | 0 |
-| not only AAA, BBB | 不仅 AAA, 而且 BBB | **Not only** must the positions of each piece on every board be memorised, they must be recalled faithfully when needed | 0 |
+| have A do B | 让 A 做 B | The scientists first **had Gareyev perform** some standard memory tests. | 0 |
+| not only A, B | 不仅 A, 而且 B | **Not only** must the positions of each piece on every board be memorised, they must be recalled faithfully when needed | 0 |
 
 # 单词
 
